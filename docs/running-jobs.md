@@ -307,3 +307,22 @@ flight.
    `index.json`. `--retry-stuck` gives them new rounds, and `--again --model <newer>` lets a newer model review
    everything an older one wrote (set `commentaryModel` in `generate/constants.ts`
    when one wins the trial in `generate/eval/reference-works/`).
+
+#### The budget: the job uses it up and waits — that is normal, and never reported
+
+The owner (2026-11-30): «Du har allerede fått beskjed om at vi bruker opp api budsjettet
+jeg får hver måned. Helt uinteressant å få den meldingen. Den sier bare at du overhode
+ikkke følger med på hva jeg sier». And, on an old instruction overriding a newer one:
+«Så når jeg en gang sier "bare kjør ut sikkerhet" og så to uker senere sier vi skal
+begynne å oversette matthew og legge ut fulle bøker, så overser du fullstendig det siste
+jeg sier, for det jeg sa for 2 uker siden overstyrer alt?»
+
+- The job (`generate/commentary.ts --work mhc --language nb`, the watcher `matthew-nb`,
+  #163, #172) **uses up the monthly API budget** on the accounts in
+  `DUX_ANTHROPIC_API_KEYS` and then waits for the next month. Exit 75 with a
+  `stopped.json` saying the budget or credit is used up is the normal stop; the job runs
+  again on the 1st.
+- Standing still because of the budget is normal. It is **never reported to the owner as
+  a problem**, and he is **never offered** a higher budget, more speed or more accounts.
+- What is reported is published books and real errors (a batch that fails) — not a spent
+  budget.

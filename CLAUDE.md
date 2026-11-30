@@ -184,6 +184,9 @@ hand-maintained coverage numbers were wrong the same day they were written (the 
 titles still say 301). Never write a coverage number into prose; regenerate instead.
 `docs/running-jobs.md` says *how to run* — models, memory, adoption, concurrency — and
 carries no counts at all.
+The Matthew Henry job *uses up the monthly API budget and waits* — normal, never reported, never a reason to
+offer more budget, speed or accounts — «vi bruker opp api budsjettet jeg får hver måned. Helt uinteressant å få den
+meldingen» (owner, 2026-11-30; `docs/running-jobs.md` → *The budget*).
 
 
 Live and used regularly: `bible.ts`, `translate.ts`, `references.ts`,
