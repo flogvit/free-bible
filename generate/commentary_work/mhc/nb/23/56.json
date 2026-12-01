@@ -7,13 +7,61 @@
    "section": 0,
    "start": 0,
    "end": 1,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
-   "versions": [],
-   "reviews": [],
+   "versions": [
+    {
+     "text": [
+      "I det foregående kapitlet fikk vi evangeliets nådeløfter, overmåte store og dyrebare, forbilledlig framstilt ved timelige utfrielser. Etter dem får vi her: I. En alvorlig formaning til oss alle om å ta vår plikt på samvittigheten, så sant vi håper å få del i disse løftene, <ref osisRef=\"Isa.56.1-Isa.56.2\">v. 1–2</ref>. II. Stor oppmuntring til de fremmede som var villige til å gå inn under paktens forpliktelser; de blir forsikret om at paktens velsignelser tilhører dem, <ref osisRef=\"Isa.56.3-Isa.56.8\">v. 3–8</ref>. III. En tung anklage mot Israels vektere, som var likegyldige og troløse i utførelsen av sin plikt (<ref osisRef=\"Isa.56.9-Isa.56.12\">v. 9–12</ref>). Dette ser ut til å være begynnelsen på en ny preken, med irettesettelse og trusler, som fortsetter i de følgende kapitlene. For Guds ord var ment til å overbevise om synd, så vel som til trøst og opplæring i rettferdighet."
+     ],
+     "explanation": "Kilden har «And», en sideordnet tilleggsbemerkning. «For» gjør setningen til en begrunnelse for det foregående, en logisk kobling kilden ikke har. | Kilden har bare «for conviction». «om synd» er en forklarende utvidelse, og oppdraget tillater ikke at noe legges til eller forklares. | «Make conscience of our duty» betyr å være samvittighetsfull med plikten. «Ta noe på samvittigheten» betyr på norsk å kunne forsvare noe moralsk, så uttrykket er uidiomatisk og misvisende her.",
+     "model": "claude-fable-5-2"
+    }
+   ],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": "Tredelingen av kapitlet og alle tre vershenvisningene er bevart med samme innhold. Sluttbemerkningen er lett forskjøvet: kildens «And» er blitt «For», slik at en sideordnet tilleggsbemerkning blir en begrunnelse, og «conviction» er utvidet til «overbevise om synd»."
+     },
+     "issues": [
+      {
+       "paragraph": 1,
+       "quote": "For Guds ord",
+       "replacement": "Og Guds ord",
+       "type": "meaning",
+       "severity": "minor",
+       "explanation": "Kilden har «And», en sideordnet tilleggsbemerkning. «For» gjør setningen til en begrunnelse for det foregående, en logisk kobling kilden ikke har."
+      },
+      {
+       "paragraph": 1,
+       "quote": "til å overbevise om synd",
+       "replacement": "til overbevisning",
+       "type": "addition",
+       "severity": "minor",
+       "explanation": "Kilden har bare «for conviction». «om synd» er en forklarende utvidelse, og oppdraget tillater ikke at noe legges til eller forklares."
+      },
+      {
+       "paragraph": 1,
+       "quote": "ta vår plikt på samvittigheten",
+       "replacement": "gjøre vår plikt til en samvittighetssak",
+       "type": "language",
+       "severity": "minor",
+       "explanation": "«Make conscience of our duty» betyr å være samvittighetsfull med plikten. «Ta noe på samvittigheten» betyr på norsk å kunne forsvare noe moralsk, så uttrykket er uidiomatisk og misvisende her."
+      }
+     ],
+     "summary": "Trofast og velskrevet gjengivelse med alle ledd, henvisninger og merking på plass. Det som gjenstår er tre små ting: et uheldig idiom for «make conscience of», og i siste setning «For» for «And» og tillegget «om synd».",
+     "score": 8,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
-    "I det foregående kapitlet fikk vi evangeliets nådeløfter, overmåte store og dyrebare, forbilledlig framstilt ved timelige utfrielser. Etter dem får vi her: I. En alvorlig formaning til oss alle om å ta vår plikt på samvittigheten, så sant vi håper å få del i disse løftene, <ref osisRef=\"Isa.56.1-Isa.56.2\">v. 1–2</ref>. II. Stor oppmuntring til de fremmede som var villige til å gå inn under paktens forpliktelser; de blir forsikret om at paktens velsignelser tilhører dem, <ref osisRef=\"Isa.56.3-Isa.56.8\">v. 3–8</ref>. III. En tung anklage mot Israels vektere, som var likegyldige og troløse i utførelsen av sin plikt (<ref osisRef=\"Isa.56.9-Isa.56.12\">v. 9–12</ref>). Dette ser ut til å være begynnelsen på en ny preken, med irettesettelse og trusler, som fortsetter i de følgende kapitlene. For Guds ord var ment til å overbevise om synd, så vel som til trøst og opplæring i rettferdighet."
+    "I det foregående kapitlet fikk vi evangeliets nådeløfter, overmåte store og dyrebare, forbilledlig framstilt ved timelige utfrielser. Etter dem får vi her: I. En alvorlig formaning til oss alle om å gjøre vår plikt til en samvittighetssak, så sant vi håper å få del i disse løftene, <ref osisRef=\"Isa.56.1-Isa.56.2\">v. 1–2</ref>. II. Stor oppmuntring til de fremmede som var villige til å gå inn under paktens forpliktelser; de blir forsikret om at paktens velsignelser tilhører dem, <ref osisRef=\"Isa.56.3-Isa.56.8\">v. 3–8</ref>. III. En tung anklage mot Israels vektere, som var likegyldige og troløse i utførelsen av sin plikt (<ref osisRef=\"Isa.56.9-Isa.56.12\">v. 9–12</ref>). Dette ser ut til å være begynnelsen på en ny preken, med irettesettelse og trusler, som fortsetter i de følgende kapitlene. Og Guds ord var ment til overbevisning, så vel som til trøst og opplæring i rettferdighet."
    ],
    "translator": "claude-fable-5-2",
    "model": "claude-fable-5-2"
@@ -23,11 +71,26 @@
    "section": 1,
    "start": 0,
    "end": 8,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
    "versions": [],
-   "reviews": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "Gjengivelsen er trofast og naturlig; alle resonnementer, sitater, henvisninger og merking er bevart, og det er ingenting å rette.",
+     "score": 10,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<h>Evangeliske løfter; formaninger til plikt. (706 f.Kr.)</h>",
     "<sup>1</sup> Så sier Herren: Hold retten og gjør rettferdighet, for min frelse <i>er</i> nær ved å komme, og min rettferdighet ved å bli åpenbart. <sup>2</sup> Salig <i>er</i> det mennesket <i>som</i> gjør dette, og det menneskebarnet <i>som</i> griper tak i det; som holder sabbaten så han ikke vanhelliger den, og holder sin hånd fra å gjøre noe ondt.",
@@ -46,11 +109,26 @@
    "section": 2,
    "start": 0,
    "end": 10,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
    "versions": [],
-   "reviews": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "Gjengivelsen er trofast og velskrevet. Alle ti avsnitt er med i riktig rekkefølge, og hvert resonnement, hver «Merk»-setning og alle nummererte ledd (1.–2., I.–II., (1.)–(3.), [1.]–[5.]) er bevart med samme innhold og vekt. Skrifthenvisningene er korrekt omskrevet til norsk form med uendret osisRef, og kursiv og versnumre står der de skal. Frie valg som «falske krav» for «pretenders» og «Guds vilje» for «God's pleasure» ligger innenfor oppdragets frihet og endrer ikke argumentet.",
+     "score": 10,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<h>Oppmuntring til de oppriktige; oppmuntring til hedningene. (706 f.Kr.)</h>",
     "<sup>3</sup> Heller ikke skal den fremmedes sønn, som har sluttet seg til Herren, tale og si: Herren har fullstendig skilt meg fra sitt folk. Og evnukken skal ikke si: Se, jeg <i>er</i> et tørt tre. <sup>4</sup> For så sier Herren til evnukkene som holder mine sabbater og velger <i>det</i> som behager meg, og griper tak i min pakt: <sup>5</sup> Til dem vil jeg gi i mitt hus og innenfor mine murer et sted og et navn som er bedre enn sønners og døtres; jeg vil gi dem et evig navn som ikke skal bli avskåret. <sup>6</sup> Også de fremmedes sønner som slutter seg til Herren for å tjene ham og for å elske Herrens navn, for å være hans tjenere, hver den som holder sabbaten så han ikke vanhelliger den, og griper tak i min pakt: <sup>7</sup> Dem vil jeg føre til mitt hellige fjell og gjøre dem glade i mitt bønnens hus; deres brennoffer og deres slaktoffer <i>skal bli</i> tatt imot på mitt alter; for mitt hus skal kalles et bønnens hus for alle folk. <sup>8</sup> Herren Gud, som samler de fordrevne av Israel, sier: Ennå vil jeg samle <i>andre</i> til ham, foruten dem som er samlet til ham.",
@@ -71,13 +149,46 @@
    "section": 2,
    "start": 10,
    "end": 12,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
-   "versions": [],
-   "reviews": [],
+   "versions": [
+    {
+     "text": [
+      "(2.) Hvilke privilegier de skal være velkomne til, <ref osisRef=\"Isa.56.7\">v. 7</ref>. Tre ting loves dem her når de kommer til Gud: [1.] Hjelp: «<i>Jeg vil føre dem til mitt hellige berg,</i> ikke bare ønske dem velkommen når de kommer, men gi dem lyst til å komme, vise dem veien og lede dem på den.» David selv ber om at Gud ved sitt lys og sin sannhet må føre dem til hans <i>hellige berg,</i> <ref osisRef=\"Ps.43.3\">Sal 43,3</ref>. Og den fremmedes sønner skal stå under den samme ledelsen. Kirken er Guds hellige berg, der han har innsatt sin Konge, og når han fører dem til Sions berg, fører han dem dit for at de skal være undersåtter under Sions Konge, like mye som tilbedere i Sions hellige tempel. [2.] Godkjennelse: «<i>Deres brennoffer og deres slaktoffer skal bli tatt imot på mitt alter,</i> og de skal ikke være mindre velkomne fordi de er deres, selv om de er den fremmedes sønner.» Bønnene og lovsangene (disse åndelige ofrene) fra gudfryktige hedninger skal behage Gud like mye som dem som kommer fra fromme jøder, og det skal ikke gjøres noen forskjell på dem. For selv om de er hedninger av fødsel, skal de av nåde bli regnet som den trofaste Abrahams troende ætt og den kjempende Jakobs bedende ætt, for i Kristus Jesus er det verken greker eller jøde, omskåret eller uomskåret. [3.] Trøst. Ikke bare skal de bli tatt imot, de skal også selv få gleden av det: <i>Jeg vil gjøre dem glade i mitt bønnens hus.</i> De skal få nåde ikke bare til å tjene Gud, men til å tjene ham frimodig og med glede, og det skal gjøre tjenesten enda mer velbehagelig for ham. For når vi synger på Herrens veier, da er vår Guds ære stor. De skal gå bort og <i>spise sitt brød med glede,</i> fordi <i>Gud nå tar imot deres gjerninger,</i> <ref osisRef=\"Eccl.9.7\">Fork 9,7</ref>. Ja, selv om de kom sørgende til bønnens hus, skal de gå derfra med fryd. For der skal de finne en slik lettelse ved å kaste sine bekymringer og byrder på Gud og overlate seg til ham, at de, som Hanna, skal gå bort uten lenger å være triste i ansiktet. Mang en sorgfull ånd er blitt gjort glad i bønnens hus.",
+      "2. Her loves det at store mengder av hedningene skal komme til kirken. Det er ikke bare slik at de få som kommer drypende inn, skal bli ønsket velkommen, men store skarer skal komme inn, og døren skal slås opp på vidt gap for dem: <i>Mitt hus skal kalles et bønnens hus for alle folk.</i> Templet var den gangen Guds hus, og det er det Kristus anvender disse ordene på (<ref osisRef=\"Matt.21.13\">Matt 21,13</ref>), men med tanke på det som et forbilde på evangeliets kirke, <ref osisRef=\"Heb.9.8-Heb.9.9\">Hebr 9,8–9</ref>. For Kristus kaller den <i>sitt hus,</i> <ref osisRef=\"Heb.3.6\">Hebr 3,6</ref>. Om dette huset loves det nå: (1.) At det ikke skal være et offerhus, men et bønnens hus. De gudstjenestelige samlingene til Guds folk skal være samlinger for bønn, der de slutter seg sammen som et tegn på sin felles tro og sin innbyrdes kjærlighet. (2.) At det skal være et bønnens hus, ikke bare for det jødiske folket, men for alle folk. Dette ble oppfylt da Peter ble brakt til ikke bare å innse det selv, men også å kunngjøre for verden at <i>i hvert folk er den som frykter Gud og gjør rettferdighet, godtatt av ham,</i> <ref osisRef=\"Acts.10.35\">Apg 10,35</ref>. Gang på gang var det blitt slått fast at <i>den fremmede som kommer nær, skal dø,</i> men nå skal hedningene ikke lenger bli sett på som fremmede og utlendinger, <ref osisRef=\"Eph.2.19\">Ef 2,19</ref>. Og av Salomos bønn ved innvielsen av templet går det fram både at det først og fremst var ment som et bønnens hus, og at fremmede skulle være velkomne der, <ref osisRef=\"1Kgs.8.30\">1 Kong 8,30</ref>, <ref osisRef=\"1Kgs.8.41\">41</ref>, <ref osisRef=\"1Kgs.8.43\">43</ref>. Og her (<ref osisRef=\"Isa.56.8\">v. 8</ref>) antydes det at når hedningene blir kalt inn, skal de bli innlemmet i ett legeme sammen med jødene, slik at det (som Kristus sier, <ref osisRef=\"John.10.16\">Joh 10,16</ref>) kan bli <i>én hjord og én Hyrde.</i> For: [1.] Gud vil <i>samle Israels fordrevne.</i> Mange av jødene som ved sin vantro hadde støtt seg selv ut, skal ved troen bli ført inn igjen, <i>en rest etter nådens utvelgelse,</i> <ref osisRef=\"Rom.11.5\">Rom 11,5</ref>. Kristus kom til <i>de fortapte får av Israels hus</i> (<ref osisRef=\"Matt.15.24\">Matt 15,24</ref>), for å <i>samle deres fordrevne</i> (<ref osisRef=\"Ps.147.2\">Sal 147,2</ref>), for å <i>føre tilbake de bevarte blant dem</i> (<ref osisRef=\"Isa.49.6\">kap. 49,6</ref>) og <i>for å være deres herlighet,</i> <ref osisRef=\"Luke.2.32\">Luk 2,32</ref>. [2.] Han vil også samle andre til seg, i tillegg til sine egne fordrevne som blir samlet til ham. Eller: Selv om noen av hedningene nå og da har gått over til kirken, skal ikke det (slik noen kanskje tror) være nok til å svare til rekkevidden av disse løftene. Nei, det er stadig flere og flere som skal føres inn: «<i>Jeg vil samle andre til ham i tillegg til disse;</i> disse er bare førstegrøden sammenlignet med den høsten som skal samles inn for Kristus blant jordens folkeslag, når hedningenes fylde kommer inn.» Merk: Kirken er et legeme som vokser. Når noen er samlet til den, kan vi fortsatt håpe at det kommer flere, helt til det mystiske legemet er fullendt. <i>Jeg har også andre får.</i>"
+     ],
+     "explanation": "«cheerfully» betyr glad/med lyst, ikke «frimodig» (dristig, uredd). Poenget i kilden er gleden i tjenesten.",
+     "model": "claude-fable-5-2"
+    }
+   ],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [
+      {
+       "paragraph": 1,
+       "quote": "frimodig og med glede",
+       "replacement": "med glad sinn og med glede",
+       "type": "meaning",
+       "severity": "minor",
+       "explanation": "«cheerfully» betyr glad/med lyst, ikke «frimodig» (dristig, uredd). Poenget i kilden er gleden i tjenesten."
+      }
+     ],
+     "summary": "Gjengivelsen er trofast og velskrevet. Alle ledd i resonnementet, alle sitater og alle henvisninger er med i riktig rekkefølge, og merkingen er intakt. Eneste funn er en liten nyanseforskyvning («frimodig» for «cheerfully»).",
+     "score": 9,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
-    "(2.) Hvilke privilegier de skal være velkomne til, <ref osisRef=\"Isa.56.7\">v. 7</ref>. Tre ting loves dem her når de kommer til Gud: [1.] Hjelp: «<i>Jeg vil føre dem til mitt hellige berg,</i> ikke bare ønske dem velkommen når de kommer, men gi dem lyst til å komme, vise dem veien og lede dem på den.» David selv ber om at Gud ved sitt lys og sin sannhet må føre dem til hans <i>hellige berg,</i> <ref osisRef=\"Ps.43.3\">Sal 43,3</ref>. Og den fremmedes sønner skal stå under den samme ledelsen. Kirken er Guds hellige berg, der han har innsatt sin Konge, og når han fører dem til Sions berg, fører han dem dit for at de skal være undersåtter under Sions Konge, like mye som tilbedere i Sions hellige tempel. [2.] Godkjennelse: «<i>Deres brennoffer og deres slaktoffer skal bli tatt imot på mitt alter,</i> og de skal ikke være mindre velkomne fordi de er deres, selv om de er den fremmedes sønner.» Bønnene og lovsangene (disse åndelige ofrene) fra gudfryktige hedninger skal behage Gud like mye som dem som kommer fra fromme jøder, og det skal ikke gjøres noen forskjell på dem. For selv om de er hedninger av fødsel, skal de av nåde bli regnet som den trofaste Abrahams troende ætt og den kjempende Jakobs bedende ætt, for i Kristus Jesus er det verken greker eller jøde, omskåret eller uomskåret. [3.] Trøst. Ikke bare skal de bli tatt imot, de skal også selv få gleden av det: <i>Jeg vil gjøre dem glade i mitt bønnens hus.</i> De skal få nåde ikke bare til å tjene Gud, men til å tjene ham frimodig og med glede, og det skal gjøre tjenesten enda mer velbehagelig for ham. For når vi synger på Herrens veier, da er vår Guds ære stor. De skal gå bort og <i>spise sitt brød med glede,</i> fordi <i>Gud nå tar imot deres gjerninger,</i> <ref osisRef=\"Eccl.9.7\">Fork 9,7</ref>. Ja, selv om de kom sørgende til bønnens hus, skal de gå derfra med fryd. For der skal de finne en slik lettelse ved å kaste sine bekymringer og byrder på Gud og overlate seg til ham, at de, som Hanna, skal gå bort uten lenger å være triste i ansiktet. Mang en sorgfull ånd er blitt gjort glad i bønnens hus.",
+    "(2.) Hvilke privilegier de skal være velkomne til, <ref osisRef=\"Isa.56.7\">v. 7</ref>. Tre ting loves dem her når de kommer til Gud: [1.] Hjelp: «<i>Jeg vil føre dem til mitt hellige berg,</i> ikke bare ønske dem velkommen når de kommer, men gi dem lyst til å komme, vise dem veien og lede dem på den.» David selv ber om at Gud ved sitt lys og sin sannhet må føre dem til hans <i>hellige berg,</i> <ref osisRef=\"Ps.43.3\">Sal 43,3</ref>. Og den fremmedes sønner skal stå under den samme ledelsen. Kirken er Guds hellige berg, der han har innsatt sin Konge, og når han fører dem til Sions berg, fører han dem dit for at de skal være undersåtter under Sions Konge, like mye som tilbedere i Sions hellige tempel. [2.] Godkjennelse: «<i>Deres brennoffer og deres slaktoffer skal bli tatt imot på mitt alter,</i> og de skal ikke være mindre velkomne fordi de er deres, selv om de er den fremmedes sønner.» Bønnene og lovsangene (disse åndelige ofrene) fra gudfryktige hedninger skal behage Gud like mye som dem som kommer fra fromme jøder, og det skal ikke gjøres noen forskjell på dem. For selv om de er hedninger av fødsel, skal de av nåde bli regnet som den trofaste Abrahams troende ætt og den kjempende Jakobs bedende ætt, for i Kristus Jesus er det verken greker eller jøde, omskåret eller uomskåret. [3.] Trøst. Ikke bare skal de bli tatt imot, de skal også selv få gleden av det: <i>Jeg vil gjøre dem glade i mitt bønnens hus.</i> De skal få nåde ikke bare til å tjene Gud, men til å tjene ham med glad sinn og med glede, og det skal gjøre tjenesten enda mer velbehagelig for ham. For når vi synger på Herrens veier, da er vår Guds ære stor. De skal gå bort og <i>spise sitt brød med glede,</i> fordi <i>Gud nå tar imot deres gjerninger,</i> <ref osisRef=\"Eccl.9.7\">Fork 9,7</ref>. Ja, selv om de kom sørgende til bønnens hus, skal de gå derfra med fryd. For der skal de finne en slik lettelse ved å kaste sine bekymringer og byrder på Gud og overlate seg til ham, at de, som Hanna, skal gå bort uten lenger å være triste i ansiktet. Mang en sorgfull ånd er blitt gjort glad i bønnens hus.",
     "2. Her loves det at store mengder av hedningene skal komme til kirken. Det er ikke bare slik at de få som kommer drypende inn, skal bli ønsket velkommen, men store skarer skal komme inn, og døren skal slås opp på vidt gap for dem: <i>Mitt hus skal kalles et bønnens hus for alle folk.</i> Templet var den gangen Guds hus, og det er det Kristus anvender disse ordene på (<ref osisRef=\"Matt.21.13\">Matt 21,13</ref>), men med tanke på det som et forbilde på evangeliets kirke, <ref osisRef=\"Heb.9.8-Heb.9.9\">Hebr 9,8–9</ref>. For Kristus kaller den <i>sitt hus,</i> <ref osisRef=\"Heb.3.6\">Hebr 3,6</ref>. Om dette huset loves det nå: (1.) At det ikke skal være et offerhus, men et bønnens hus. De gudstjenestelige samlingene til Guds folk skal være samlinger for bønn, der de slutter seg sammen som et tegn på sin felles tro og sin innbyrdes kjærlighet. (2.) At det skal være et bønnens hus, ikke bare for det jødiske folket, men for alle folk. Dette ble oppfylt da Peter ble brakt til ikke bare å innse det selv, men også å kunngjøre for verden at <i>i hvert folk er den som frykter Gud og gjør rettferdighet, godtatt av ham,</i> <ref osisRef=\"Acts.10.35\">Apg 10,35</ref>. Gang på gang var det blitt slått fast at <i>den fremmede som kommer nær, skal dø,</i> men nå skal hedningene ikke lenger bli sett på som fremmede og utlendinger, <ref osisRef=\"Eph.2.19\">Ef 2,19</ref>. Og av Salomos bønn ved innvielsen av templet går det fram både at det først og fremst var ment som et bønnens hus, og at fremmede skulle være velkomne der, <ref osisRef=\"1Kgs.8.30\">1 Kong 8,30</ref>, <ref osisRef=\"1Kgs.8.41\">41</ref>, <ref osisRef=\"1Kgs.8.43\">43</ref>. Og her (<ref osisRef=\"Isa.56.8\">v. 8</ref>) antydes det at når hedningene blir kalt inn, skal de bli innlemmet i ett legeme sammen med jødene, slik at det (som Kristus sier, <ref osisRef=\"John.10.16\">Joh 10,16</ref>) kan bli <i>én hjord og én Hyrde.</i> For: [1.] Gud vil <i>samle Israels fordrevne.</i> Mange av jødene som ved sin vantro hadde støtt seg selv ut, skal ved troen bli ført inn igjen, <i>en rest etter nådens utvelgelse,</i> <ref osisRef=\"Rom.11.5\">Rom 11,5</ref>. Kristus kom til <i>de fortapte får av Israels hus</i> (<ref osisRef=\"Matt.15.24\">Matt 15,24</ref>), for å <i>samle deres fordrevne</i> (<ref osisRef=\"Ps.147.2\">Sal 147,2</ref>), for å <i>føre tilbake de bevarte blant dem</i> (<ref osisRef=\"Isa.49.6\">kap. 49,6</ref>) og <i>for å være deres herlighet,</i> <ref osisRef=\"Luke.2.32\">Luk 2,32</ref>. [2.] Han vil også samle andre til seg, i tillegg til sine egne fordrevne som blir samlet til ham. Eller: Selv om noen av hedningene nå og da har gått over til kirken, skal ikke det (slik noen kanskje tror) være nok til å svare til rekkevidden av disse løftene. Nei, det er stadig flere og flere som skal føres inn: «<i>Jeg vil samle andre til ham i tillegg til disse;</i> disse er bare førstegrøden sammenlignet med den høsten som skal samles inn for Kristus blant jordens folkeslag, når hedningenes fylde kommer inn.» Merk: Kirken er et legeme som vokser. Når noen er samlet til den, kan vi fortsatt håpe at det kommer flere, helt til det mystiske legemet er fullendt. <i>Jeg har også andre får.</i>"
    ],
    "translator": "claude-fable-5-2",
@@ -88,11 +199,26 @@
    "section": 3,
    "start": 0,
    "end": 5,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
    "versions": [],
-   "reviews": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "Gjengivelsen er trofast og godt skrevet. Alle fem avsnitt er med i riktig rekkefølge, og hele resonnementet er bevart: de to hoveddelene, de tre mulige tolkningene av hvem vekterne er, og de seks punktene i anklagen. Alle skriftsteder og osisRef-henvisninger stemmer, det latinske sitatet står uendret, og merkingen er intakt. Ingen feil å rette.",
+     "score": 10,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<h>En anklage mot profetene. (706 f.Kr.)</h>",
     "<sup>9</sup> Alle dere markens dyr, kom for å ete, <i>ja,</i> alle dere dyr i skogen. <sup>10</sup> Hans vektere <i>er</i> blinde: de er alle uvitende, de <i>er</i> alle stumme hunder, de kan ikke gjø; de sover, ligger nede og elsker å slumre. <sup>11</sup> Ja, <i>de er</i> grådige hunder <i>som</i> aldri kan få nok, og de <i>er</i> hyrder <i>som</i> ikke kan forstå: alle ser de til sin egen vei, hver og en etter sin vinning, fra sin kant. <sup>12</sup> Kom, <i>sier de,</i> jeg vil hente vin, og vi vil fylle oss med sterk drikk; og i morgen skal bli som denne dag, <i>og</i> langt rikeligere.",
