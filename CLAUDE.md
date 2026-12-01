@@ -186,7 +186,9 @@ titles still say 301). Never write a coverage number into prose; regenerate inst
 carries no counts at all.
 The Matthew Henry job *uses up the monthly API budget and waits* — normal, never reported, never a reason to
 offer more budget, speed or accounts — «vi bruker opp api budsjettet jeg får hver måned. Helt uinteressant å få den
-meldingen» (owner, 2026-11-30; `docs/running-jobs.md` → *The budget*).
+meldingen» (owner, 2026-11-30; `docs/running-jobs.md` → *The budget*). **It never starts itself, not even
+on the 1st:** `generate/kjor-na.ts` makes every script on the Dux API key exit 75 unless the owner has said «kjør nå»
+and `generate/commentary_work/.kjor-na` exists — «meg jeg sier i fra når de skal kjøres» (owner, 2026-12-01, API balance -$24.37).
 
 
 Live and used regularly: `bible.ts`, `translate.ts`, `references.ts`,

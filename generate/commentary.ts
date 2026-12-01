@@ -30,6 +30,8 @@
  *                as the source with the model(s) that wrote and checked each section. A stuck unit is
  *                published marked as not checked (`unchecked`), in its English if it has no rendering.
  *
+ * The owner's word: nothing is sent unless generate/commentary_work/.kjor-na exists (kjor-na.ts, #177).
+ *
  * Money: only the key Dux gives the session, DUX_ANTHROPIC_API_KEY — never ANTHROPIC_API_KEY
  * (Claude Code's own) and never generate/.env. When the API says the credit is used up, the
  * run stops with exit code 75; the same command later goes on from where it stopped.
@@ -43,6 +45,7 @@ import path from 'path';
 import {readModule, type SwordEntry} from './sword.js';
 import {referenceProblems, formatProblem} from './refcheck.js';
 import {anthropicCacheReads, anthropicPrices, commentaryModel} from './constants.js';
+import {requireKjorNa, releaseKjorNa} from './kjor-na.js';
 import {parseArgs, formatHelp, COMMON_FLAGS, type FlagSpec, type Range} from './cli.js';
 
 const GENERATE = import.meta.dir;
@@ -820,11 +823,20 @@ function report(store: Store, books: number[]) {
     }
 }
 
+/** True once a run has passed the gate: only such a run uses up the owner's word. */
+let spendsTheWord = false;
+
 async function main() {
     const {flags} = parseArgs(process.argv.slice(2), SPEC);
     if (flags.help) {
         console.log(formatHelp('generate/commentary.ts', 'Render an old commentary into today\'s language through the Batches API, check it, publish it per book.', SPEC));
         return 0;
+    }
+    // The owner's word first (#177): no file, no API call — whatever the month, stopped.json or a restart says.
+    if (!flags['dry-run']) {
+        const waiting = requireKjorNa();
+        if (waiting !== null) return waiting;
+        spendsTheWord = true;
     }
     const work = flags.work as string, lang = flags.language as string, model = flags.model as string;
     if (!WORKS[work]) throw new Error(`unknown --work ${work}`);
@@ -982,4 +994,8 @@ async function main() {
     }
 }
 
-if (import.meta.main) process.exit(await main());
+if (import.meta.main) {
+    let code: number;
+    try { code = await main(); } finally { if (spendsTheWord) releaseKjorNa(); }
+    process.exit(code);
+}

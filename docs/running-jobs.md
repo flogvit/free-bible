@@ -297,9 +297,9 @@ flight.
 4. **Exit code 75 means the money stopped it**, not an error: either the API said
    «Your credit balance is too low», or the next request could take the month past
    `--budget` (default $200, all of the credit, which does not carry over to the next month — each request is held
-   at the price of its largest possible answer until its real cost is known). Run
-   the same command again on the 1st, or with another key; it goes on from where
-   it stopped.
+   at the price of its largest possible answer until its real cost is known). It
+   goes on from where it stopped, but only when the owner has said «kjør nå» (see *The
+   budget* below): a new month does not start it.
 5. **Stuck parts** — still not clean after three reviews, or failing three times —
    are sent once more, the review told what the last one found. Stuck after that,
    the book is published anyway and the part is marked `unchecked` in its chapter
@@ -317,11 +317,18 @@ ikkke følger med på hva jeg sier». And, on an old instruction overriding a ne
 begynne å oversette matthew og legge ut fulle bøker, så overser du fullstendig det siste
 jeg sier, for det jeg sa for 2 uker siden overstyrer alt?»
 
-- The job (`generate/commentary.ts --work mhc --language nb`, the watcher `matthew-nb`,
-  #163, #172) **uses up the monthly API budget** on the accounts in
-  `DUX_ANTHROPIC_API_KEYS` and then waits for the next month. Exit 75 with a
-  `stopped.json` saying the budget or credit is used up is the normal stop; the job runs
-  again on the 1st.
+- The job (`generate/commentary.ts --work mhc --language nb`, #163, #172) **uses up the
+  monthly API budget** on the accounts in `DUX_ANTHROPIC_API_KEYS` and then waits. Exit 75
+  with a `stopped.json` saying the budget or credit is used up is the normal stop.
+- **It never starts by itself** (owner, 2026-12-01, after the job ran past midnight into
+  December and the API balance read -$24.37: «Hvorfor startet du matthew oversetting nå
+  1 desember uten å spørre meg? … meg jeg sier i fra når de skal kjøres»). It exits 75
+  with «Venter på eierens ord», before any API call, unless
+  `generate/commentary_work/.kjor-na` exists. The owner (or Dux, on his words) creates the
+  file with the date and his words; the run removes it when it ends, and it counts for 24
+  hours at most. A month change, a missing `stopped.json` or a restart never lifts it. Any
+  script that uses `DUX_ANTHROPIC_API_KEY(S)` or `~/.dux/keys/*.api` calls `requireKjorNa()`
+  from `generate/kjor-na.ts` first. `--dry-run` sends nothing and needs no word.
 - Standing still because of the budget is normal. It is **never reported to the owner as
   a problem**, and he is **never offered** a higher budget, more speed or more accounts.
 - What is reported is published books and real errors (a batch that fails) — not a spent
