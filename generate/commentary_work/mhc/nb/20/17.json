@@ -7,11 +7,26 @@
    "section": 0,
    "start": 0,
    "end": 3,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
    "versions": [],
-   "reviews": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "Gjengivelsen er trofast mot kilden i alle tre avsnitt. Begge de nummererte punktene og sluttsetningene om kjærlighet, trette og ondskapens surdeig er med, med samme innhold og vekt. Merkingen er bevart, verset ligger nær King James-ordlyden, og språket er naturlig bokmål. Ingen feil funnet.",
+     "score": 10,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<h>Falskhet og undertrykkelse irettesatt.</h>",
     "<sup>1</sup> Bedre <i>er</i> en tørr brødbit, og ro med den, enn et hus fullt av slaktoffer <i>med</i> trette.",
@@ -25,14 +40,47 @@
    "section": 1,
    "start": 0,
    "end": 2,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
-   "versions": [],
-   "reviews": [],
+   "versions": [
+    {
+     "text": [
+      "<sup>2</sup> En klok tjener skal råde over en sønn som volder skam, og skal ha del i arven blant brødrene.",
+      "Merk: 1. Sann fortjeneste følger ikke rang. Alle er enige om at sønnen i huset har høyere rang enn tjeneren (<ref osisRef=\"John.8.35\">Joh 8,35</ref>). Likevel hender det at tjeneren er klok og til velsignelse og ære for familien, mens sønnen er en dåre og til byrde og skam for den. Eliezer fra Damaskus var en støtte for familien da han skaffet Isak en kone, enda Abram ikke kunne holde ut tanken på at han skulle bli hans arving. Ismael var derimot en sønn, og han var til skam for familien da han spottet Isak. 2. Sann rang vil følge fortjeneste. Er en tjener klok og styrer tingene godt, skal han bli betrodd mer. Han skal ikke bare <i>råde</i> sammen med, men <i>råde over en sønn som volder skam;</i> for Gud og naturen har bestemt at <i>dåren skal være tjener for den som er vis i hjertet.</i> Ja, en forstandig tjener kan kanskje vinne en slik plass hos sin herre at han blir tatt med til en barnelodd av eiendommen og får <i>del i arven blant brødrene.</i>"
+     ],
+     "explanation": "«tatt med til en barnelodd» er unorsk og uklart; «taken in for a child's share» betyr at han regnes med og får samme arvepart som et barn.",
+     "model": "claude-fable-5-2"
+    }
+   ],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [
+      {
+       "paragraph": 2,
+       "quote": "blir tatt med til en barnelodd av eiendommen",
+       "replacement": "blir regnet med og får et barns part av eiendommen",
+       "type": "language",
+       "severity": "minor",
+       "explanation": "«tatt med til en barnelodd» er unorsk og uklart; «taken in for a child's share» betyr at han regnes med og får samme arvepart som et barn."
+      }
+     ],
+     "summary": "Trofast og naturlig gjengivelse. Begge punkter, eksemplene med Eliezer og Ismael, henvisningen til Joh 8,35 og de kursiverte sitatene er bevart med riktig innhold og merking. Bare én klønete formulering mot slutten.",
+     "score": 9,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<sup>2</sup> En klok tjener skal råde over en sønn som volder skam, og skal ha del i arven blant brødrene.",
-    "Merk: 1. Sann fortjeneste følger ikke rang. Alle er enige om at sønnen i huset har høyere rang enn tjeneren (<ref osisRef=\"John.8.35\">Joh 8,35</ref>). Likevel hender det at tjeneren er klok og til velsignelse og ære for familien, mens sønnen er en dåre og til byrde og skam for den. Eliezer fra Damaskus var en støtte for familien da han skaffet Isak en kone, enda Abram ikke kunne holde ut tanken på at han skulle bli hans arving. Ismael var derimot en sønn, og han var til skam for familien da han spottet Isak. 2. Sann rang vil følge fortjeneste. Er en tjener klok og styrer tingene godt, skal han bli betrodd mer. Han skal ikke bare <i>råde</i> sammen med, men <i>råde over en sønn som volder skam;</i> for Gud og naturen har bestemt at <i>dåren skal være tjener for den som er vis i hjertet.</i> Ja, en forstandig tjener kan kanskje vinne en slik plass hos sin herre at han blir tatt med til en barnelodd av eiendommen og får <i>del i arven blant brødrene.</i>"
+    "Merk: 1. Sann fortjeneste følger ikke rang. Alle er enige om at sønnen i huset har høyere rang enn tjeneren (<ref osisRef=\"John.8.35\">Joh 8,35</ref>). Likevel hender det at tjeneren er klok og til velsignelse og ære for familien, mens sønnen er en dåre og til byrde og skam for den. Eliezer fra Damaskus var en støtte for familien da han skaffet Isak en kone, enda Abram ikke kunne holde ut tanken på at han skulle bli hans arving. Ismael var derimot en sønn, og han var til skam for familien da han spottet Isak. 2. Sann rang vil følge fortjeneste. Er en tjener klok og styrer tingene godt, skal han bli betrodd mer. Han skal ikke bare <i>råde</i> sammen med, men <i>råde over en sønn som volder skam;</i> for Gud og naturen har bestemt at <i>dåren skal være tjener for den som er vis i hjertet.</i> Ja, en forstandig tjener kan kanskje vinne en slik plass hos sin herre at han blir regnet med og får et barns part av eiendommen og får <i>del i arven blant brødrene.</i>"
    ],
    "translator": "claude-fable-5-2",
    "model": "claude-fable-5-2"
@@ -42,11 +90,26 @@
    "section": 2,
    "start": 0,
    "end": 2,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
    "versions": [],
-   "reviews": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "Gjengivelsen er trofast mot kilden: begge punktene, alle tre skriftstedshenvisningene og all merking er bevart, og språket er naturlig bokmål. Ingen feil funnet.",
+     "score": 10,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<sup>3</sup> Smeltedigelen <i>er</i> for sølv, og ovnen for gull; men Herren prøver hjertene.",
     "Merk: 1. Menneskebarnas hjerter ligger ikke bare åpne for Guds blikk, de er også underlagt hans dom. Slik <i>smeltedigelen er for sølv,</i> både for å prøve det og for å forbedre det, slik <i>prøver Herren hjertene.</i> Han undersøker om de holder mål eller ikke, og dem som gjør det, lutrer han og gjør renere, <ref osisRef=\"Jer.17.10\">Jer 17,10</ref>. Gud prøver hjertet ved lidelse (<ref osisRef=\"Ps.66.10-Ps.66.11\">Sal 66,10–11</ref>), og ofte utvelger han sitt folk i den ovnen (<ref osisRef=\"Isa.48.10\">Jes 48,10</ref>) og gjør dem utsøkte. 2. Det er bare Gud som <i>prøver hjertene.</i> Mennesker kan prøve sitt <i>sølv</i> og <i>gull</i> med <i>smeltedigelen og ovnen,</i> men de har ingen slik måte å prøve hverandres hjerter på. Det gjør bare Gud, han som både ransaker hjertet og er dets suverene herre."
@@ -59,11 +122,26 @@
    "section": 3,
    "start": 0,
    "end": 2,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
    "versions": [],
-   "reviews": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "Gjengivelsen er trofast og på naturlig bokmål. Begge punktene, de kursiverte versordene og sluttkonklusjonen om at syndere styrker hverandres hender er bevart med samme innhold og vekt. Merkingen stemmer med kilden. Den uklare overgangen i kilden («to those that aim …») er løst ved å dele setningen, uten at noe faller bort.",
+     "score": 10,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<sup>4</sup> En ugjerningsmann gir akt på falske lepper; <i>og</i> en løgner låner øre til en ond tunge.",
     "Merk: 1. De som har tenkt å gjøre ondt, støtter seg på falskhet og løgn: <i>En ugjerningsmann låner</i> med stor fornøyelse øre <i>til falske lepper</i> som vil rettferdiggjøre ham i det onde han gjør. De som er ute etter å skape offentlig uro, griper grådig etter smedeskrifter og falske historier som sverter styresmaktene og måten landet blir styrt på. 2. De som tar seg den frihet å lyve, har glede av å høre andre lyve: <i>En løgner gir</i> akt på en ondskapsfull, baktalende tunge, for å få noe å pode løgnene sine på, noe som kan gi dem et skinn av sannhet og slik holde dem oppe. Syndere styrker hverandres hender; og de som søker omgang med onde mennesker og trenger deres hjelp, viser at de selv er onde."
@@ -76,11 +154,26 @@
    "section": 4,
    "start": 0,
    "end": 2,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
    "versions": [],
-   "reviews": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "Gjengivelsen er trofast mot kilden: begge punktene, alle premisser, konklusjoner og skriftbelegg er med, med riktig merking og riktige henvisninger. Språket er naturlig norsk bokmål, og jeg fant ingen feil.",
+     "score": 10,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<sup>5</sup> Den som spotter den fattige, håner hans Skaper, <i>og</i> den som gleder seg over ulykker, skal ikke bli ustraffet.",
     "Se her: 1. Hvor stor synd de gjør seg skyldige i, de som tråkker på de fattige. De gjør narr av deres nød og deres tarvelige ytre, de bebreider dem fattigdommen og utnytter deres svakhet til å krenke og skade dem. De <i>håner deres Skaper</i>. De viser stor forakt for ham og fornærmer ham grovt, han som har tildelt de fattige de kårene de lever under, som vedkjenner seg dem og har omsorg for dem, og som når han vil, kan bringe oss ned i de samme kårene. De som håner sin Skaper på denne måten, skal vite at de vil bli krevd til regnskap for det, <ref osisRef=\"Matt.25.40-Matt.25.41\">Matt 25,40–41</ref>; <ref osisRef=\"Prov.14.31\">Ordsp 14,31</ref>. 2. Hvor stor fare for selv å komme i ulykke de er i, de som liker å se og høre om andres ulykker. <i>Den som gleder seg over ulykker</i> for selv å bygge seg opp på andres ruiner, og som fryder seg over Guds straffedommer når de går over landet, han skal vite at han <i>ikke skal slippe ustraffet</i>. Begeret skal bli satt i hånden på ham, <ref osisRef=\"Ezek.25.6-Ezek.25.7\">Esek 25,6–7</ref>."
@@ -93,15 +186,49 @@
    "section": 5,
    "start": 0,
    "end": 3,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
-   "versions": [],
-   "reviews": [],
+   "versions": [
+    {
+     "text": [
+      "<h>Allmenne sannheter.</h>",
+      "<sup>6</sup> Barnebarn <i>er</i> de gamles krone, og barnas ære <i>er</i> deres fedre.",
+      "Slik er det, det vil si: Slik bør det være, og slik er det når de oppfører seg verdig. 1. Det er en ære for foreldre på deres gamle dager å etterlate seg barn og <i>barnebarn</i> som vokser opp, som går i fotsporene etter deres dyder, og som ser ut til å ville bevare og øke slektens gode navn. Det er en ære for en mann å leve så lenge at han får se sine barnebarn (<ref osisRef=\"Ps.128.6\">Sal 128,6</ref>; <ref osisRef=\"Gen.50.23\">1 Mos 50,23</ref>), se sitt hus bli bygd opp gjennom dem, og se at de ligger an til å tjene sin slekt etter Guds vilje. Dette kroner og fullender foreldrenes trøst og glede i denne verden. 2. Det er en ære for barn å ha kloke og gudfryktige foreldre, og å få beholde dem også etter at de selv er blitt voksne og har slått seg ned i verden. De barna er unaturlige som regner sine gamle foreldre som en byrde og synes de lever for lenge. Er barna derimot kloke og gode, kan de ikke ha noen større ære enn at de på den måten er til trøst for foreldrene i alderdommens tunge dager."
+     ],
+     "explanation": "«Their generation» betyr deres samtid (jf. Apg 13,36). Like før er «slektens gode navn» brukt om familien, så «sin slekt» leses lett som familien og ikke som generasjonen.",
+     "model": "claude-fable-5-2"
+    }
+   ],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [
+      {
+       "paragraph": 3,
+       "quote": "tjene sin slekt",
+       "replacement": "tjene sin samtid",
+       "type": "meaning",
+       "severity": "minor",
+       "explanation": "«Their generation» betyr deres samtid (jf. Apg 13,36). Like før er «slektens gode navn» brukt om familien, så «sin slekt» leses lett som familien og ikke som generasjonen."
+      }
+     ],
+     "summary": "Trofast og naturlig gjengivelse. Begge punktene, alle premisser og konklusjoner og begge skrifthenvisningene er med, og merkingen er intakt. Eneste funn er et tvetydig ordvalg («slekt» for «generation»).",
+     "score": 9,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<h>Allmenne sannheter.</h>",
     "<sup>6</sup> Barnebarn <i>er</i> de gamles krone, og barnas ære <i>er</i> deres fedre.",
-    "Slik er det, det vil si: Slik bør det være, og slik er det når de oppfører seg verdig. 1. Det er en ære for foreldre på deres gamle dager å etterlate seg barn og <i>barnebarn</i> som vokser opp, som går i fotsporene etter deres dyder, og som ser ut til å ville bevare og øke slektens gode navn. Det er en ære for en mann å leve så lenge at han får se sine barnebarn (<ref osisRef=\"Ps.128.6\">Sal 128,6</ref>; <ref osisRef=\"Gen.50.23\">1 Mos 50,23</ref>), se sitt hus bli bygd opp gjennom dem, og se at de ligger an til å tjene sin slekt etter Guds vilje. Dette kroner og fullender foreldrenes trøst og glede i denne verden. 2. Det er en ære for barn å ha kloke og gudfryktige foreldre, og å få beholde dem også etter at de selv er blitt voksne og har slått seg ned i verden. De barna er unaturlige som regner sine gamle foreldre som en byrde og synes de lever for lenge. Er barna derimot kloke og gode, kan de ikke ha noen større ære enn at de på den måten er til trøst for foreldrene i alderdommens tunge dager."
+    "Slik er det, det vil si: Slik bør det være, og slik er det når de oppfører seg verdig. 1. Det er en ære for foreldre på deres gamle dager å etterlate seg barn og <i>barnebarn</i> som vokser opp, som går i fotsporene etter deres dyder, og som ser ut til å ville bevare og øke slektens gode navn. Det er en ære for en mann å leve så lenge at han får se sine barnebarn (<ref osisRef=\"Ps.128.6\">Sal 128,6</ref>; <ref osisRef=\"Gen.50.23\">1 Mos 50,23</ref>), se sitt hus bli bygd opp gjennom dem, og se at de ligger an til å tjene sin samtid etter Guds vilje. Dette kroner og fullender foreldrenes trøst og glede i denne verden. 2. Det er en ære for barn å ha kloke og gudfryktige foreldre, og å få beholde dem også etter at de selv er blitt voksne og har slått seg ned i verden. De barna er unaturlige som regner sine gamle foreldre som en byrde og synes de lever for lenge. Er barna derimot kloke og gode, kan de ikke ha noen større ære enn at de på den måten er til trøst for foreldrene i alderdommens tunge dager."
    ],
    "translator": "claude-fable-5-2",
    "model": "claude-fable-5-2"
@@ -111,11 +238,26 @@
    "section": 6,
    "start": 0,
    "end": 2,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
    "versions": [],
-   "reviews": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "Gjengivelsen er trofast og idiomatisk. Begge leddene i resonnementet (dårer som vil belære, fyrster som lyver), slutningen fra det mindre til det større, skriftbeleggene (Sal 50,16; Apg 16,17–18) og det latinske sitatet er bevart med riktig innhold og merking. «Dictators» er gjengitt med en dobbel omskrivning («læremestre og fortelle andre hva som gjelder»), som er innenfor fri gjengivelse.",
+     "score": 9,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<sup>7</sup> Fremragende tale sømmer seg ikke for en dåre, enda mindre løgnaktige lepper for en fyrste.",
     "To ting framstilles her som helt urimelige: 1. At menn uten anseelse skal opptre som læremestre og fortelle andre hva som gjelder. Hva kan være mer upassende enn at dårer, som alle vet har lite vett og dømmekraft, gjør krav på noe som ligger over dem, og som de aldri var skapt for? I Salomos ordspråk betyr en dåre et ugudelig menneske. <i>Fremragende tale</i> sømmer seg ikke for ham, fordi livsførselen hans gjør den fremragende talen til løgn. Hva har de med å forkynne Guds forskrifter, de som <i>hater formaning?</i> <ref osisRef=\"Ps.50.16\">Sal 50,16</ref>. Kristus tillot ikke de urene åndene å si at de visste at han var Guds Sønn. Se <ref osisRef=\"Acts.16.17-Acts.16.18\">Apg 16,17–18</ref>. 2. At menn med stor anseelse skal være bedragere. Det er upassende når en foraktelig mann drister seg til å tale som filosof eller statsmann, og ingen bryr seg om hva han sier, fordi de er forutinntatt mot ham på grunn av hans rykte. Da er det enda mer upassende når en fyrste, en mann av ære, utnytter sitt gode navn og den tilliten han blir vist, til å lyve og forstille seg og uten samvittighetskvaler bryte sitt ord. Løgn kler ingen, men aller minst en fyrste. Så fordervet er den moderne statskunsten, som antyder at fyrster ikke bør gjøre seg til slaver av sine ord lenger enn det tjener deres egne interesser, og at <i>Qui nescit dissimulare nescit regnare – den som ikke kan forstille seg, kan ikke regjere.</i>"
@@ -128,11 +270,26 @@
    "section": 7,
    "start": 0,
    "end": 2,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
    "versions": [],
-   "reviews": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "Gjengivelsen er trofast og idiomatisk. Begge leddene i utlegningen (den som har penger i hånden, og den som har penger for øye) er med, og alle premisser, konklusjoner og det kursiverte skriftsitatet er bevart. Merkingen er intakt, og det er ingen tillegg eller utelatelser.",
+     "score": 10,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<sup>8</sup> En gave <i>er som</i> en edelsten i øynene på den som har den; hvor den enn vender seg, har den fremgang.",
     "Hensikten med denne iakttakelsen er å vise: 1. At de som har penger i hånden, tror de kan utrette hva som helst med dem. Rike menn verdsetter litt penger som om det var en <i>edelsten</i>, og de holder seg selv høyt på grunn av dem, som om pengene ikke bare ga dem pryd, men også makt, og som om alle var forpliktet til å lystre deres minste vink, selv rettferdigheten. Hvor de enn vender denne funklende diamanten, venter de at den skal blende øynene på alle og få dem til å gjøre nøyaktig det de vil, i håp om å få den. Den dypeste pungen vinner saken. Betal godt, så får du det du vil. 2. At de som har penger for øye og har festet hjertet ved dem, gjør hva som helst for dem: <i>En bestikkelse er som en edelsten i øynene på den som tar imot den;</i> den har stor makt over ham, og han kommer helt sikkert til å gå den veien den leder ham, hit og dit, selv om det strider mot retten og han kommer i strid med seg selv."
@@ -145,11 +302,26 @@
    "section": 8,
    "start": 0,
    "end": 2,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
    "versions": [],
-   "reviews": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "Gjengivelsen er trofast og idiomatisk. Begge punktene, de tre siterte formaningene og sluttsetningen om amnesti er med i samme rekkefølge og med samme vekt. Kildens gjentatte ledd («nor to take notice … their safety») er beholdt, og merkingen (<sup>, <i>) stemmer. Ingen feil funnet.",
+     "score": 10,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<sup>9</sup> Den som dekker over en overtredelse, søker kjærlighet; men den som gjentar en sak, skiller <i>nære</i> venner.",
     "Merk: 1. Skal freden bevares mellom slektninger og naboer, må vi ta alt i beste mening. Vi skal ikke fortelle andre hva som er sagt eller gjort mot dem når det slett ikke er nødvendig for deres sikkerhet, ikke feste oss ved det som er sagt eller gjort mot dem når det slett ikke er nødvendig for deres sikkerhet, og heller ikke feste oss ved det som er sagt eller gjort mot oss selv. Vi skal unnskylde begge deler og tolke dem på beste måte. «Det var en forglemmelse; se derfor gjennom fingrene med det. Det ble gjort av glemsomhet; glem det derfor. Kanskje regnet det deg for ingenting; regn da du det for ingenting.» 2. Den som river opp i gamle feil, river ut kjærligheten. Ingenting bidrar mer til å skille venner og sette dem opp mot hverandre enn å <i>gjenta saker</i> som det har vært strid om. For de taper som regel ingenting på å bli gjentatt; tvert imot blir sakene selv forstørret, og lidenskapene omkring dem vekkes til live igjen og hisses opp. Den beste veien til fred er et amnesti, en glemselsakt."
@@ -162,11 +334,26 @@
    "section": 9,
    "start": 0,
    "end": 2,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
    "versions": [],
-   "reviews": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "Gjengivelsen er trofast og idiomatisk. Begge punktene, begrunnelsen om samvittigheten og eksemplene med David og farao er med, med samme innhold og vekt. Merkingen (<sup>, <i>) er bevart. Ingen feil funnet.",
+     "score": 10,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<sup>10</sup> En irettesettelse trenger dypere inn i en vis mann enn hundre slag i en dåre.",
     "Merk: 1. For den vise er ett ord nok. En mild irettesettelse trenger ikke bare inn i hodet på en vis mann, men inn i hjertet, slik at den virker sterkt på ham. For får samvittigheten bare et vink, kan en trygt overlate til den å føre saken videre og forfølge den. 2. For en dåre er ikke engang slag nok til at han innser feilene sine, så han kan angre dem og være mer varsom i fremtiden. Den som er tåpelig og egenrådig, har svært sjelden nytte av strenghet. David blir myk ved ordene <i>Du er mannen</i>, men farao forblir hard under alle Egypts plager."
@@ -179,14 +366,69 @@
    "section": 10,
    "start": 0,
    "end": 2,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 2,
    "attempts": 0,
-   "versions": [],
-   "reviews": [],
+   "versions": [
+    {
+     "text": [
+      "<sup>11</sup> En ond <i>mann</i> søker bare opprør; derfor skal et grusomt sendebud bli sendt mot ham.",
+      "Her ser vi en ond manns synd og straff. 1. Hans synd. Den er virkelig en ond mann som griper enhver anledning til å gjøre opprør mot Gud og mot den øvrigheten Gud har satt over ham, og til å si imot og krangle med dem han har omkring seg. <i>Quærit jurgia – han yppar til trette;</i> slik gjengir noen det. Det finnes dem som drives av en motsigelsens ånd. De sier imot bare for å si imot, og de fortsetter gjenstridig på sine onde veier, uansett hva som blir gjort for å holde dem tilbake og stanse dem. <i>En opprørsk mann søker ugagn</i> (slik leser noen det); han passer på enhver mulighet til å forstyrre den offentlige fred. 2. Hans straff. Fordi han ikke lar seg vinne tilbake med milde og lempelige midler, <i>skal et grusomt sendebud bli sendt mot ham</i>, en eller annen fryktelig dom, som et sendebud fra Gud. Engler, Guds sendebud, skal bli brukt som tjenere for hans rettferdighet mot ham, <ref osisRef=\"Ps.78.49\">Sal 78,49</ref>. Satan, dødens engel, skal bli sluppet løs på ham, og Satans <i>sendebud</i> med. Fyrsten hans skal sende en rettsbetjent for å arrestere ham, en bøddel for å gjøre ende på ham. Den som <i>stamper mot brodden</i>, <i>har sverdet i vente</i>."
+     ],
+     "explanation": "Kilden har «seeks all occasions», som utlegger versets «seeketh». Mannen oppsøker aktivt anledninger til opprør; «griper» sier bare at han benytter dem som byr seg, og koblingen til versets «søker» går tapt. | «yppar» er nynorsk presensform; på bokmål heter det «ypper».",
+     "model": "claude-fable-5-2"
+    }
+   ],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": "Alle ledd i resonnementet er med: synden (opprør mot Gud og øvrigheten, kranglevorenhet, de to alternative lesemåtene) og straffen (dommen som Guds sendebud, englene med Sal 78,49, Satan og hans sendebud, fyrstens rettsbetjent og bøddel, sluttsetningen om brodden og sverdet). Én nyanse er svekket: «seeks all occasions» er blitt «griper enhver anledning», slik at den aktive oppsøkingen som utlegningen av «søker» hviler på, blir til å benytte anledninger som byr seg."
+     },
+     "issues": [
+      {
+       "paragraph": 2,
+       "quote": "griper enhver anledning",
+       "replacement": "søker enhver anledning",
+       "type": "meaning",
+       "severity": "major",
+       "explanation": "Kilden har «seeks all occasions», som utlegger versets «seeketh». Mannen oppsøker aktivt anledninger til opprør; «griper» sier bare at han benytter dem som byr seg, og koblingen til versets «søker» går tapt."
+      },
+      {
+       "paragraph": 2,
+       "quote": "han yppar til trette",
+       "replacement": "han ypper til trette",
+       "type": "language",
+       "severity": "minor",
+       "explanation": "«yppar» er nynorsk presensform; på bokmål heter det «ypper»."
+      }
+     ],
+     "summary": "Trofast og velflytende gjengivelse med riktig merking, henvisning og latinsk sitat. To ting bør rettes: «griper» for «seeks» svekker utlegningen av versets «søker», og «yppar» er en nynorsk form i bokmålstekst.",
+     "score": 8,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    },
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "Gjengivelsen er trofast og fullstendig. Begge leddene (synd og straff), de alternative lesemåtene, Sal 78,49 og de avsluttende bibelske vendingene er bevart med riktig merking og naturlig norsk. Ingen feil funnet.",
+     "score": 10,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<sup>11</sup> En ond <i>mann</i> søker bare opprør; derfor skal et grusomt sendebud bli sendt mot ham.",
-    "Her ser vi en ond manns synd og straff. 1. Hans synd. Den er virkelig en ond mann som griper enhver anledning til å gjøre opprør mot Gud og mot den øvrigheten Gud har satt over ham, og til å si imot og krangle med dem han har omkring seg. <i>Quærit jurgia – han yppar til trette;</i> slik gjengir noen det. Det finnes dem som drives av en motsigelsens ånd. De sier imot bare for å si imot, og de fortsetter gjenstridig på sine onde veier, uansett hva som blir gjort for å holde dem tilbake og stanse dem. <i>En opprørsk mann søker ugagn</i> (slik leser noen det); han passer på enhver mulighet til å forstyrre den offentlige fred. 2. Hans straff. Fordi han ikke lar seg vinne tilbake med milde og lempelige midler, <i>skal et grusomt sendebud bli sendt mot ham</i>, en eller annen fryktelig dom, som et sendebud fra Gud. Engler, Guds sendebud, skal bli brukt som tjenere for hans rettferdighet mot ham, <ref osisRef=\"Ps.78.49\">Sal 78,49</ref>. Satan, dødens engel, skal bli sluppet løs på ham, og Satans <i>sendebud</i> med. Fyrsten hans skal sende en rettsbetjent for å arrestere ham, en bøddel for å gjøre ende på ham. Den som <i>stamper mot brodden</i>, <i>har sverdet i vente</i>."
+    "Her ser vi en ond manns synd og straff. 1. Hans synd. Den er virkelig en ond mann som søker enhver anledning til å gjøre opprør mot Gud og mot den øvrigheten Gud har satt over ham, og til å si imot og krangle med dem han har omkring seg. <i>Quærit jurgia – han ypper til trette;</i> slik gjengir noen det. Det finnes dem som drives av en motsigelsens ånd. De sier imot bare for å si imot, og de fortsetter gjenstridig på sine onde veier, uansett hva som blir gjort for å holde dem tilbake og stanse dem. <i>En opprørsk mann søker ugagn</i> (slik leser noen det); han passer på enhver mulighet til å forstyrre den offentlige fred. 2. Hans straff. Fordi han ikke lar seg vinne tilbake med milde og lempelige midler, <i>skal et grusomt sendebud bli sendt mot ham</i>, en eller annen fryktelig dom, som et sendebud fra Gud. Engler, Guds sendebud, skal bli brukt som tjenere for hans rettferdighet mot ham, <ref osisRef=\"Ps.78.49\">Sal 78,49</ref>. Satan, dødens engel, skal bli sluppet løs på ham, og Satans <i>sendebud</i> med. Fyrsten hans skal sende en rettsbetjent for å arrestere ham, en bøddel for å gjøre ende på ham. Den som <i>stamper mot brodden</i>, <i>har sverdet i vente</i>."
    ],
    "translator": "claude-fable-5-2",
    "model": "claude-fable-5-2"
@@ -196,14 +438,48 @@
    "section": 11,
    "start": 0,
    "end": 3,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
-   "versions": [],
-   "reviews": [],
+   "versions": [
+    {
+     "text": [
+      "<h>Vektige ord.</h>",
+      "<sup>12</sup> La en bjørn som er frarøvet ungene sine, møte en mann, heller enn en dåre i hans dårskap.",
+      "Merk: 1. En hissig mann er en dyrisk mann. Til andre tider kan han nok ha en viss visdom, men møter du ham når sinnet er ute av kontroll, er han en <i>dåre i sin dårskap</i>. De er dårer som lar vreden hvile i sitt bryst og rase i sitt ansikt. Han har lagt av seg det menneskelige og er blitt som en bjørn, en rasende bjørn, <i>en bjørn som er frarøvet ungene sine</i>. Han er like glad i å få tilfredsstilt lystene og lidenskapene sine som bjørnen er i ungene sine (som riktignok er stygge, men er hennes egne). Han jager like ivrig etter dem som hun leter etter ungene når de er borte, og han er like full av harme om noen kommer i veien for ham i jakten. 2. Han er en farlig mann. Han går løs på enhver som står i veien for ham, selv om det er en uskyldig, selv om det er hans venn, slik en bjørn som er frarøvet ungene, kaster seg over den første mannen hun møter, som om han var røveren. <i>Ira furor brevis est – Vreden er et kortvarig vanvidd.</i> Det er lettere å stanse, slippe unna eller verge seg mot en rasende bjørn enn mot en mann i ustyrlig sinne. La oss derfor holde vakt over våre egne lidenskaper (så de ikke tar overhånd og gjør skade) og på den måten ta vare på vår egen ære. Og la oss holde oss unna rasende menneskers selskap og komme oss av veien når raseriet er over dem, og på den måten ta vare på vår egen sikkerhet. <i>Currenti cede furori – Gi vreden rom.</i>"
+     ],
+     "explanation": "Dårskapen er dårens egen, så norsk krever refleksivt «sin»; «hans» kan leses som om det viser til mannen. Kommentaren i avsnitt 3 siterer dessuten ordene som «dåre i sin dårskap».",
+     "model": "claude-fable-5-2"
+    }
+   ],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [
+      {
+       "paragraph": 2,
+       "quote": "i hans dårskap",
+       "replacement": "i sin dårskap",
+       "type": "grammar",
+       "severity": "minor",
+       "explanation": "Dårskapen er dårens egen, så norsk krever refleksivt «sin»; «hans» kan leses som om det viser til mannen. Kommentaren i avsnitt 3 siterer dessuten ordene som «dåre i sin dårskap»."
+      }
+     ],
+     "summary": "Trofast og naturlig gjengivelse. Begge punktene, begge de latinske sitatene og den doble formaningen (ære og sikkerhet) er med, og merkingen er intakt. Eneste funn er et pronomen i verssitatet.",
+     "score": 9,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<h>Vektige ord.</h>",
-    "<sup>12</sup> La en bjørn som er frarøvet ungene sine, møte en mann, heller enn en dåre i hans dårskap.",
+    "<sup>12</sup> La en bjørn som er frarøvet ungene sine, møte en mann, heller enn en dåre i sin dårskap.",
     "Merk: 1. En hissig mann er en dyrisk mann. Til andre tider kan han nok ha en viss visdom, men møter du ham når sinnet er ute av kontroll, er han en <i>dåre i sin dårskap</i>. De er dårer som lar vreden hvile i sitt bryst og rase i sitt ansikt. Han har lagt av seg det menneskelige og er blitt som en bjørn, en rasende bjørn, <i>en bjørn som er frarøvet ungene sine</i>. Han er like glad i å få tilfredsstilt lystene og lidenskapene sine som bjørnen er i ungene sine (som riktignok er stygge, men er hennes egne). Han jager like ivrig etter dem som hun leter etter ungene når de er borte, og han er like full av harme om noen kommer i veien for ham i jakten. 2. Han er en farlig mann. Han går løs på enhver som står i veien for ham, selv om det er en uskyldig, selv om det er hans venn, slik en bjørn som er frarøvet ungene, kaster seg over den første mannen hun møter, som om han var røveren. <i>Ira furor brevis est – Vreden er et kortvarig vanvidd.</i> Det er lettere å stanse, slippe unna eller verge seg mot en rasende bjørn enn mot en mann i ustyrlig sinne. La oss derfor holde vakt over våre egne lidenskaper (så de ikke tar overhånd og gjør skade) og på den måten ta vare på vår egen ære. Og la oss holde oss unna rasende menneskers selskap og komme oss av veien når raseriet er over dem, og på den måten ta vare på vår egen sikkerhet. <i>Currenti cede furori – Gi vreden rom.</i>"
    ],
    "translator": "claude-fable-5-2",
@@ -214,11 +490,26 @@
    "section": 12,
    "start": 0,
    "end": 2,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
    "versions": [],
-   "reviews": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "Gjengivelsen er trofast og idiomatisk. Begge hovedpunktene (utakknemlighet mot venner, forbannelse over familien) er med, likeså beleggene: Sal 109,4, sverdet over Davids hus og Kristi blod over jødene og deres barn. Merking og osisRef stemmer med kilden. Ingen feil funnet.",
+     "score": 10,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<sup>13</sup> Den som lønner godt med ondt, fra hans hus skal det onde ikke vike.",
     "Her skildres et ondsinnet menneske som volder skade. 1. Han er utakknemlig mot vennene sine. Ofte er han så urimelig og så ufølsom for den godheten han blir vist, at han gjengjelder <i>godt med ondt.</i> David møtte slike som ble hans motstandere til gjengjeld for hans kjærlighet, <ref osisRef=\"Ps.109.4\">Sal 109,4</ref>. Å gjengjelde ondt med ondt er dyrisk, men å gjengjelde godt med ondt er djevelsk. Det er et ondskapsfullt menneske som hevner en velgjerning fordi han har bestemt seg for ikke å gjengjelde den. 2. Dermed er han også hard mot sin egen familie, for han fører en forbannelse over den. Denne forbrytelsen er så avskyelig at den skal straffes ikke bare på ham selv, men også på etterkommerne hans, som han på denne måten samler opp vrede for. <i>Sverdet skal ikke vike fra</i> Davids <i>hus</i>, fordi han lønnet Uria med ondt for hans gode tjenester. Jødene steinet Kristus for hans gode gjerninger; derfor er hans blod over dem og over deres barn."
@@ -231,11 +522,26 @@
    "section": 13,
    "start": 0,
    "end": 2,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
    "versions": [],
-   "reviews": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "Gjengivelsen er trofast og naturlig. Begge ledd i resonnementet (faren ved stridens begynnelse og advarselen som utledes av den) er med i sin helhet, det latinske sitatet og all merking står som i kilden, og bibelteksten ligger nær King James-ordlyden. Ingen feil funnet.",
+     "score": 10,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<sup>14</sup> Begynnelsen på strid <i>er som</i> når en slipper ut vann; la derfor trettingen fare før en gir seg i kast med den.",
     "Her har vi: 1. Faren som ligger i <i>begynnelsen på strid.</i> Ett hissig ord, én gretten bemerkning, ett sint krav, én ondskapsfull motsigelse avler et nytt, det igjen et tredje, og så videre, til det går som når en demning blir gjennomskåret: Når vannet først har fått en liten åpning, utvider det selv bruddet og river med seg alt som står i veien, og da lar det seg verken stanse eller tvinge tilbake. 2. En god advarsel som utledes av dette: Vokt deg for den første gnisten av trette, og slokk den så snart den viser seg. Frykt for å bryte isen, for er den først brutt, brister den videre. <i>La den derfor fare,</i> ikke først når du ser det verste av den, for da kan det være for sent, men når du ser det første av den. <i>Obsta principiis – stå imot den straks den først viser seg.</i> La den fare til og med <i>før en gir seg i kast med den;</i> la den fare, om det var mulig, før du begynner."
@@ -248,11 +554,26 @@
    "section": 14,
    "start": 0,
    "end": 2,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
    "versions": [],
-   "reviews": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "Gjengivelsen er trofast og idiomatisk. Begge leddene i resonnementet (offentlige rettsaktører og privatpersoner), begrunnelsen om øvrighetens formål, henvisningen til Rom 13,3–4 og det latinske uttrykket er bevart med riktig merking. Ingen feil funnet.",
+     "score": 10,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<sup>15</sup> Den som rettferdiggjør den ugudelige, og den som fordømmer den rettferdige, begge <i>er</i> de en vederstyggelighet for Herren.",
     "Dette viser hvor stor en krenkelse det er mot Gud 1. når de som er betrodd å forvalte den offentlige rettspleien – dommere, jurymedlemmer, vitner, anklagere, advokater – enten frikjenner de skyldige eller fordømmer dem som ikke er skyldige, eller på minste måte medvirker til noen av delene. Da forfeiles selve formålet med øvrigheten, som er å beskytte de gode og straffe de onde, <ref osisRef=\"Rom.13.3-Rom.13.4\">Rom 13,3–4</ref>. Det vekker Guds harme like mye å <i>rettferdiggjøre den ugudelige,</i> selv om det skjer av medlidenhet og <i>in favorem vitæ – for å spare liv,</i> som å <i>fordømme den rettferdige.</i> 2. Når privatpersoner taler syndens og synderes sak, besmykker og unnskylder ondskap eller argumenterer mot dyd og gudsfrykt, og slik <i>forvrenger Herrens rette veier</i> og visker ut de evige skillene mellom godt og ondt."
@@ -265,11 +586,26 @@
    "section": 15,
    "start": 0,
    "end": 2,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
    "versions": [],
-   "reviews": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "Gjengivelsen er trofast mot kilden i begge avsnitt: begge hovedpunktene, alle delpremissene, sitatene og merkingen er bevart, og språket er naturlig bokmål. Ingen feil funnet.",
+     "score": 10,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<sup>16</sup> Hvorfor <i>er det</i> en kjøpesum i dårens hånd til å skaffe seg visdom, når <i>han</i> ikke <i>har</i> hjerte <i>for det?</i>",
     "To ting omtales her med forundring: 1. Guds store godhet mot det uforstandige mennesket. Han har lagt <i>en kjøpesum i hånden hans til å skaffe seg visdom,</i> til å skaffe seg den kunnskap og nåde som gjør ham skikket for begge verdener. Vi har fornuftige sjeler, nådemidlene, Åndens strev med oss og adgang til Gud i bønn; vi har tid og anledning. Den som har en god formue (slik forstår noen det), har dermed fordeler når det gjelder å skaffe seg visdom, for han kan kjøpe seg undervisning. Gode foreldre, slektninger, prester og venner er hjelpemidler til å få visdom. Det er <i>en kjøpesum,</i> altså noe av verdi, et talent. Det er <i>en kjøpesum i hånden,</i> noe vi har i eie; <i>ordet er deg nær.</i> Det er en kjøpesum til å skaffe seg noe for; den er til vår egen fordel; den er til å skaffe seg visdom, nettopp det vi som dårer trenger aller mest. Vi har grunn til å undre oss over at Gud på denne måten tar hensyn til vår nød og betror oss slike fordeler, enda han forutså at vi ikke ville gjøre rett bruk av dem. 2. Menneskets store ondskap, at det forsømmer både Guds velvilje og sitt eget beste, noe som er høyst urimelig og uforklarlig: <i>Han har ikke hjerte for det,</i> verken for visdommen som kan vinnes, eller for kjøpesummen som den kan vinnes ved å bruke. <i>Han har ikke hjerte,</i> verken evne, vilje eller mot til å utnytte fordelene sine. Han har festet hjertet ved andre ting, og derfor har han ikke hjerte for sin plikt eller for sjelens store anliggender. Hvorfor skulle en kjøpesum kastes bort og gå tapt på en som fortjener den så lite?"
@@ -282,11 +618,26 @@
    "section": 16,
    "start": 0,
    "end": 3,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
    "versions": [],
-   "reviews": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "Gjengivelsen er trofast og idiomatisk. Begge hovedpunktene, alle premisser og konklusjoner, skrifthenvisningene (Joh 13,1; Rom 8,35), hentydningen til Ester og den alternative tolkningen til slutt er med, med samme innhold og vekt. Merkingen og osisRef-verdiene er intakte. Ingen feil funnet.",
+     "score": 10,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<h>Sant vennskap.</h>",
     "<sup>17</sup> En venn elsker til alle tider, og en bror er født for motgang.",
@@ -300,11 +651,26 @@
    "section": 17,
    "start": 0,
    "end": 2,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
    "versions": [],
-   "reviews": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "Gjengivelsen er trofast og godt skrevet. Alle premisser, konklusjoner og henvisningen til v. 17 er bevart, merkingen er intakt, og språket er naturlig bokmål. Ingen feil å rette.",
+     "score": 9,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<sup>18</sup> Et menneske uten forstand gir håndslag <i>og</i> går i borgen i sin venns nærvær.",
     "Salomo har riktignok rost vennskap i motgang (<ref osisRef=\"Prov.17.17\">v. 17</ref>). Likevel må ingen, under påskudd av å være raus mot vennene sine, være urettferdig mot sin egen familie og gjøre den urett. Den ene delen av vår plikt må kunne forenes med den andre. Merk: 1. Det er klokt å holde seg unna gjeld så langt det lar seg gjøre, og særlig å frykte det å gå i borgen for andre. Det kan være god grunn til at en mann gir sitt ord for vennen sin mens vennen er borte, inntil han selv kommer og forplikter seg. Men å gå <i>i borgen i sin venns nærvær</i>, når vennen selv er på stedet, forutsetter at hans eget ord ikke blir godtatt, fordi han regnes som insolvent eller uærlig. Og hvem kan da trygt gi sitt ord for ham? 2. De som er <i>uten forstand</i>, er det som vanligvis går i denne snaren, til skade for familiene sine. Derfor bør de ikke betros for mye når det gjelder deres egne saker, men stå under andres ledelse."
@@ -317,11 +683,26 @@
    "section": 18,
    "start": 0,
    "end": 2,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
    "versions": [],
-   "reviews": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "Gjengivelsen er trofast og idiomatisk. Begge punktene i resonnementet (kranglevornhet fører til skyld, ærgjerrighet til undergang) er med, med alle begrunnelser, kursiverte sitater og bildet av porten. Ingenting er lagt til eller utelatt, og merkingen er bevart.",
+     "score": 10,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<sup>19</sup> Den som elsker strid, elsker overtredelse, <i>og</i> den som gjør sin port høy, søker ødeleggelse.",
     "Merk: 1. De kranglevorne pådrar seg mye skyld. <i>Den som elsker strid</i> – som i sine verdslige gjøremål gjerne går til rettssak, som i religionen elsker stridsspørsmål, og som i vanlig omgang med folk liker å si imot og ryke uklar med dem, som aldri har det bra uten når han står midt i ilden – <i>han elsker overtredelse</i>. For mye synd følger med den synden, og veien går nedoverbakke. Han gir seg ut for å forsvare sannheten og sin egen ære og rett, men i virkeligheten elsker han synden, som Gud hater. 2. De ærgjerrige og de som streber oppover, utsetter seg for mye trøbbel, av det slaget som ofte ender med deres undergang. <i>Den som gjør sin port høy</i>, som bygger et staselig hus, eller i det minste en fin fasade, for å rage over naboene og overstråle dem, han søker sin egen ødeleggelse og gjør seg stor umak med å ruinere seg selv. Han gjør porten så stor at hus og eiendom går ut gjennom den."
@@ -334,11 +715,26 @@
    "section": 19,
    "start": 0,
    "end": 3,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
    "versions": [],
-   "reviews": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "Gjengivelsen er trofast og fullstendig: begge punktene i resonnementet, alle leddene og kursiveringene av versets ord er bevart, og språket er naturlig moderne bokmål. Ingen feil funnet.",
+     "score": 10,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<h>Dårskap og ondskap.</h>",
     "<sup>20</sup> Den som har et vrangt hjerte, finner ikke noe godt, og den som har en forvrengt tunge, faller i ulykke.",
@@ -352,11 +748,26 @@
    "section": 20,
    "start": 0,
    "end": 2,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
    "versions": [],
-   "reviews": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "Gjengivelsen er trofast og idiomatisk. Begge punktene, eksempelet med Absalom, hentydningen til Adam og sluttkonklusjonen står med samme innhold og vekt som i kilden. Merkingen er intakt. «Legg merke til to ting» for «See here» er en ubetydelig innramming og ikke regnet som feil.",
+     "score": 10,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<sup>21</sup> Den som avler en dåre, <i>gjør det</i> til sin egen sorg, og faren til en dåre har ingen glede.",
     "Her sies det med stor kraft noe mange kloke og gode menn kjenner svært godt på kroppen: hvor tungt og plagsomt det er å ha et uforstandig og ondt barn. Legg merke til to ting. 1. Hvor usikre alle våre jordiske gleder er. Ofte blir vi ikke bare skuffet over dem; nettopp det vi ventet oss mest tilfredsstillelse av, viser seg å bli det tyngste korset. Det var <i>glede da et guttebarn ble født til verden</i>, og likevel vil hans egen far, hvis han blir lastefull, ønske at han aldri var født. Navnet Absalom betyr <i>hans fars fred</i>, men han ble farens største plage. At barn kan bli til sorg for foreldrene, bør dempe både ønsket om å få barn og foreldrenes glede over dem. Men når det går slik, bør den plagede faren slutte å knurre, for er sønnen en dåre, er det en dåre han selv har avlet. Derfor må han gjøre det beste ut av ham og ta det opp som sitt kors, og det desto mer fordi Adam får en sønn i sitt eget bilde. 2. Hvor uklokt det er av oss å la én eneste plage (og plagen med et vrangt barn like gjerne som noen annen) drukne sansen for tusen velgjerninger: <i>Faren til en dåre</i> tar dette så tungt at han <i>ikke har glede</i> av noe annet. Det kan han takke seg selv for; det finnes gleder nok til å oppveie selv den sorgen."
@@ -369,11 +780,26 @@
    "section": 21,
    "start": 0,
    "end": 2,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
    "versions": [],
-   "reviews": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "Gjengivelsen er trofast og idiomatisk. Begge punktene i resonnementet er med i sin helhet: det glade hjertet som medisin med avgrensningen mot kjødelig munterhet, de to lesemåtene og forbeholdet om sparsom bruk, og deretter den knuste ånden som tærer på kroppen. Salomo-sitatet, det latinske uttrykket og all merking er bevart. Ingen feil funnet.",
+     "score": 10,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<sup>22</sup> Et glad hjerte gjør godt <i>som</i> en medisin, men en knust ånd tørker ut knoklene.",
     "Merk: 1. Det er sunt å være glad. Herren er for legemet og har sørget for det, ikke bare med mat, men også med medisin. Her har han fortalt oss at den beste medisinen er <i>et glad hjerte</i> – ikke et hjerte som er hengitt til tom, kjødelig og sanselig munterhet. Om den munterheten sa Salomo selv: Den er ikke medisin, men galskap; den er ikke mat, men gift; <i>hva gagner den?</i> Han mener derimot et hjerte som gleder seg i Gud og tjener ham med glede, og som så tar imot den trøsten ytre goder gir, særlig den som ligger i hyggelig samvær. Det er en stor barmhjertighet at Gud gir oss lov til å være glade og grunn til å være glade, særlig hvis han ved sin nåde også gir oss hjerter til å være glade. Dette <i>gjør godt for en medisin</i> (slik leser noen det); det får legemidlene til å virke bedre. Eller <i>det gjør godt som en medisin</i> for kroppen, så den får det godt og blir skikket til arbeid. Men hvis munterhet er en medisin (forstå det om atspredelse og rekreasjon), må den brukes sparsomt, bare når det er behov for den, og ikke gjøres til mat. Den må brukes slik en bruker medisin, <i>sub regimine – som en foreskrevet kur,</i> og etter regel. 2. Sinnets sorger bidrar ofte svært mye til at kroppen blir sykelig: <i>En knust ånd,</i> tynget ned av lidelsenes byrde, og særlig en samvittighet som er såret av bevisstheten om skyld og frykten for vrede, <i>tørker ut knoklene,</i> tærer bort den grunnleggende livsvæsken, suger ut selve margen og gjør kroppen til et rent skjelett. Derfor bør vi våke og be mot alle tungsindige sinnsstemninger, for de fører oss ut i vanskeligheter så vel som i fristelse."
@@ -386,11 +812,26 @@
    "section": 22,
    "start": 0,
    "end": 2,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
    "versions": [],
-   "reviews": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "Gjengivelsen er trofast og fullstendig. Begge punktene (hvor ond og hvor mektig bestikkelsen er), den alternative lesemåten og begrunnelsene er bevart med samme vekt. Merkingen er intakt, og språket er naturlig bokmål.",
+     "score": 10,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<sup>23</sup> En ugudelig <i>mann</i> tar en gave ut av barmen for å forvrenge rettens veier.",
     "Se her: 1. Hvor ond en ting bestikkelse er. Det er <i>en ugudelig mann</i> som vil <i>ta en gave</i> som skal binde ham til å avgi falskt vitnesbyrd, en falsk kjennelse eller en falsk dom. Når han gjør det, skammer han seg over det, for han tar den, i all den hemmelighet som tenkes kan, <i>ut av barmen</i>, der han vet at den ligger klar til ham. Den blir omhyggelig skjult, og så listig at han, om han kunne, ville gjemme den for sin egen samvittighet. <i>En gave tas ut av barmen på en ugudelig mann</i> (slik leser noen det); for den som gir bestikkelser, er en dårlig mann, like så vel som den som tar imot dem. 2. Hvor mektig en ting den er. Den har en slik kraft at den <i>forvrenger rettens veier.</i> Rettens gang blir ikke bare hindret, men vendt til urett, og de største overgrep begås under skinn av å gjøre rett."
@@ -403,11 +844,26 @@
    "section": 23,
    "start": 0,
    "end": 2,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
    "versions": [],
-   "reviews": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "Gjengivelsen er trofast mot kilden: begge punktene i Henrys merknad er med, alle ledd og bilder (kart og kompass, skriveren og forskriften, øynene ved jordens ender) er bevart, og merkingen stemmer. Språket er naturlig og godt bokmål. Ingen feil funnet.",
+     "score": 10,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<sup>24</sup> Visdommen <i>er</i> foran den som har forstand, men dårens øyne <i>er</i> ved jordens ender.",
     "Merk: 1. Den skal regnes som en forstandig mann som ikke bare har visdom, men også har den for hånden når han trenger den. Han legger <i>visdommen foran seg</i>, som kartet og kompasset han styrer etter, og har alltid blikket festet på den, slik den som skriver, har blikket på forskriften sin. Da har han den <i>foran seg</i>; han behøver ikke lete etter den, den er alltid for hånden. 2. Den som er svimmel i hodet og har en flakkende, omstreifende fantasi, blir aldri skikket til noe solid arbeid. Han er en dåre og duger ikke til noe, han som har <i>øynene ved jordens ender</i>, her og der og overalt, hvor som helst unntatt der de burde være, og som ikke kan feste tankene ved én sak eller forfølge ett eneste mål med noe som ligner stødighet. Når sinnet hans skulle vært rettet mot studiene og arbeidet, er det fylt av tusen ting som er fremmede og uvedkommende."
@@ -420,11 +876,26 @@
    "section": 24,
    "start": 0,
    "end": 2,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
    "versions": [],
-   "reviews": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "Gjengivelsen er trofast og naturlig. Begge punktene er med: at barna vekker vrede hos faren og sorg og bitterhet hos moren, at foreldrene derfor bør trøste hverandre, og at Salomo gjentar bemerkningen trolig fordi det gjaldt ham selv. Merkingen er bevart, og språket er godt bokmål.",
+     "score": 10,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<sup>25</sup> En uforstandig sønn <i>er</i> en sorg for sin far og bitterhet for henne som fødte ham.",
     "Legg merke til: 1. Ugudelige barn er en plage for begge foreldrene. Hos faren vekker de <i>vrede</i> (det er det ordet betyr), fordi de forakter hans myndighet. Hos moren vekker de sorg og <i>bitterhet</i>, fordi de misbruker hennes ømhet. Siden foreldrene lider sammen, bør de derfor trøste hverandre, så de holder ut under byrden, og gjøre sitt beste for å gjøre den så lett som de kan: moren ved å mildne farens vrede, faren ved å lindre morens sorg. 2. Salomo gjentar denne bemerkningen ofte, trolig fordi det var slik det var for ham selv. Uansett er det noe som ofte hender."
@@ -437,13 +908,46 @@
    "section": 25,
    "start": 0,
    "end": 2,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
-   "versions": [],
-   "reviews": [],
+   "versions": [
+    {
+     "text": [
+      "<sup>26</sup> Å straffe den rettferdige er heller ikke godt, <i>og heller ikke</i> å slå fyrster for rettvishets skyld.",
+      "I de stridighetene som oppstår mellom øvrighet og undersåtter, og slike stridigheter oppstår ofte, gjelder dette: 1. Øvrigheten må passe på at den aldri <i>straffer den rettferdige</i>, og at den ikke i noe tilfelle er <i>til skrekk for gode gjerninger</i>. Det er å misbruke makten og svikte den store tilliten som er vist den. Det er <i>ikke godt</i>, det vil si at det er en svært ond ting, og det vil ende ille, uansett hva de måtte ha til hensikt med det. Når fyrster blir tyranner og forfølgere, sitter de verken behagelig eller trygt på sine troner. 2. Undersåttene må passe på at de ikke klandrer styresmakten for at den gjør sin plikt. Det er nemlig ugudelig <i>å slå fyrster for rettvishets skyld</i>, enten en rammer dem ved å sverte styret deres eller ved hemmelige anslag mot dem. Slik lastet de ti stammene som gjorde opprør, Salomo for at han påla nødvendige skatter. Noen leser det slik: <i>Heller ikke å slå de edelsinnede for rettvishets skyld.</i> Øvrigheten må passe på at ingen under den må lide for å gjøre det gode. Heller ikke må foreldre <i>egge sine barn til vrede</i> med urettferdige irettesettelser."
+     ],
+     "explanation": "Kilden har <i>is</i> i kursiv (ord som King James-oversetterne har føyd til). Kursiveringen er falt bort på «er», mens den er beholdt på «og heller ikke».",
+     "model": "claude-fable-5-2"
+    }
+   ],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [
+      {
+       "paragraph": 1,
+       "quote": "er heller ikke godt",
+       "replacement": "<i>er</i> heller ikke godt",
+       "type": "markup",
+       "severity": "minor",
+       "explanation": "Kilden har <i>is</i> i kursiv (ord som King James-oversetterne har føyd til). Kursiveringen er falt bort på «er», mens den er beholdt på «og heller ikke»."
+      }
+     ],
+     "summary": "Trofast og idiomatisk gjengivelse. Begge formaningene (til øvrighet og til undersåtter), begrunnelsene, eksemplet med de ti stammene og Salomo, den alternative lesemåten og anvendelsen på foreldre er med, med samme vekt som i kilden. Eneste funn er at kursiveringen av «er» mangler i bibelverset.",
+     "score": 9,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
-    "<sup>26</sup> Å straffe den rettferdige er heller ikke godt, <i>og heller ikke</i> å slå fyrster for rettvishets skyld.",
+    "<sup>26</sup> Å straffe den rettferdige <i>er</i> heller ikke godt, <i>og heller ikke</i> å slå fyrster for rettvishets skyld.",
     "I de stridighetene som oppstår mellom øvrighet og undersåtter, og slike stridigheter oppstår ofte, gjelder dette: 1. Øvrigheten må passe på at den aldri <i>straffer den rettferdige</i>, og at den ikke i noe tilfelle er <i>til skrekk for gode gjerninger</i>. Det er å misbruke makten og svikte den store tilliten som er vist den. Det er <i>ikke godt</i>, det vil si at det er en svært ond ting, og det vil ende ille, uansett hva de måtte ha til hensikt med det. Når fyrster blir tyranner og forfølgere, sitter de verken behagelig eller trygt på sine troner. 2. Undersåttene må passe på at de ikke klandrer styresmakten for at den gjør sin plikt. Det er nemlig ugudelig <i>å slå fyrster for rettvishets skyld</i>, enten en rammer dem ved å sverte styret deres eller ved hemmelige anslag mot dem. Slik lastet de ti stammene som gjorde opprør, Salomo for at han påla nødvendige skatter. Noen leser det slik: <i>Heller ikke å slå de edelsinnede for rettvishets skyld.</i> Øvrigheten må passe på at ingen under den må lide for å gjøre det gode. Heller ikke må foreldre <i>egge sine barn til vrede</i> med urettferdige irettesettelser."
    ],
    "translator": "claude-fable-5-2",
@@ -454,11 +958,26 @@
    "section": 26,
    "start": 0,
    "end": 2,
-   "status": "draft",
-   "rounds": 0,
+   "status": "checked",
+   "rounds": 1,
    "attempts": 0,
    "versions": [],
-   "reviews": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "Gjengivelsen er trofast og idiomatisk. Begge måtene å vise visdom på (sinnelaget og styringen av tungen), underpunktene (1.) og (2.), de alternative lesemåtene («dyrebar ånd», «kjølig ånd»), det latinske impetus og sluttpoenget om at Gud kjenner dårens hjerte, er bevart med samme innhold og vekt. Merkingen og versnumrene står som i kilden, og ingenting er lagt til eller utelatt.",
+     "score": 10,
+     "model": "claude-fable-5-2",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
    "text": [
     "<sup>27</sup> Den som har kunnskap, sparer på ordene, <i>og</i> en forstandig mann har en fremragende ånd. <sup>28</sup> Selv en dåre regnes for vis når han tier, <i>og</i> den som lukker leppene, <i>blir holdt for</i> en forstandig mann.",
     "En mann kan vise at han er vis på to måter: 1. Ved et godt sinnelag, ved sinnets mildhet og ro: <i>En forstandig mann har en fremragende ånd,</i> en <i>dyrebar ånd</i> (slik lyder ordet). Han er en som passer godt på sin ånd, at den er slik den skal være, og holder den dermed i jevn likevekt, så han har ro i seg selv og er behagelig for andre. En nådefylt ånd er en dyrebar ånd; den gjør en mann elskverdig og <i>mer fremragende enn sin neste.</i> Han har en <i>kjølig ånd</i> (slik leser noen det), ikke opphetet av lidenskap og ikke brakt i opprør eller uorden av <i>impetus</i> fra noen fordervet tilbøyelighet, men jevn og stø. Et kjølig hode sammen med et varmt hjerte er en beundringsverdig sammensetning. 2. Ved å styre tungen sin godt. (1.) En vis mann er en mann <i>av få ord,</i> fordi han er redd for å si noe galt: <i>Den som har kunnskap,</i> og som vil gjøre godt med den, passer på å snakke til saken når han først snakker, og han sier lite for å få tid til å tenke seg om. Han <i>sparer på ordene,</i> for det er bedre å spare dem enn å bruke dem dårlig. (2.) Dette regnes gjerne som et så sikkert tegn på visdom at en dåre kan få ord på seg for å være vis, hvis han bare har vett nok til å holde munn, til å høre og se og si lite. Tier en dåre, vil velvillige mennesker tro at han er vis, fordi ingenting tyder på det motsatte, og fordi man vil anta at han merker seg det andre sier, og samler erfaring, og at han rådfører seg med seg selv om hva han skal si, så han kan snakke treffende. Se hvor lett det er å vinne menneskers gode mening og å føre dem bak lyset. Men når en <i>dåre tier,</i> kjenner Gud hjertet hans og dårskapen som er bundet fast der; for ham er tanker ord, og derfor kan han ikke ta feil i sin dom over mennesker."
