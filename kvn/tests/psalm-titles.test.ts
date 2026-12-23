@@ -76,3 +76,11 @@ describe('Bibelselskapet: title as its own verse, as in osnb', () => {
     it(`${target} Ps 60`, () => expectPsalm(target, 60, shifted(1, 14, 0)));
   }
 });
+
+describe('dnb30: the last verses follow osmain like the own editions (#183)', () => {
+  // CrossWire's module has one verse less: it joins the last two osnb verses.
+  for (const last of [[18, 50], [42, 11], [64, 10], [68, 35], [81, 16], [140, 13]] as const) {
+    it(`Ps ${last[0]}: every verse lands on the osnb verse with its number`, () =>
+      expectPsalm('dnb30', last[0], shifted(1, last[1], 0)));
+  }
+});
