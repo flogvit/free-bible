@@ -21,7 +21,7 @@ const MATT_1 = [
     'abraham', 'isak', 'jakob-israel', 'juda', 'tamar-juda', 'peres', 'serah',
     'hesron', 'ram-hesrons-sonn', 'amminadab', 'nahsjon', 'salmon', 'rahab',
     'boas', 'rut', 'obed', 'isai', 'david', 'uria', 'salomo', 'rehabeam', 'abia',
-    'asa', 'josafat', 'joram-juda', 'asarja', 'jotam-ussias-sonn', 'akas',
+    'asa', 'josjafat', 'joram-juda', 'asarja', 'jotam-ussias-sonn', 'akas',
     'hiskia', 'manasse-juda', 'amon', 'josjia', 'jojakin', 'sjealtiel',
     'serubabel', 'abiud', 'eljakim-abiuds-sonn', 'asor-eljakims-sonn',
     'sadok-asors-sonn', 'akim', 'eliud', 'eleasar-jesu-forfader', 'matthan',
