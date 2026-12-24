@@ -70,17 +70,41 @@ function leadingHeading(text: string): string | null {
 const SENTENCE_BREAK =
   /(?<=[.!?»])\s+(?=[\p{Lu}«])|(?<=[。！？][\s」』）)]*)(?=[^\s」』）)])|(?<=[.!?؟۔][\u200e\u200f]?)\s+(?=[\u200e\u200f]*[\p{Script=Arabic}\p{Script=Hebrew}\p{Script=Syriac}])/gu;
 
-function splitBySentences(text: string, part: number, totalParts: number): string {
+/** Where every piece of the text starts, and where the last one ends. */
+function breaksOf(text: string, at: RegExp): number[] {
   const breaks: number[] = [0];
-  let m: RegExpExecArray | null;
-  SENTENCE_BREAK.lastIndex = 0;
-  while ((m = SENTENCE_BREAK.exec(text)) !== null) {
-    const at = m.index + m[0].length;
-    if (at > breaks[breaks.length - 1]!) breaks.push(at);
-    if (m[0].length === 0) SENTENCE_BREAK.lastIndex++;
+  for (const m of text.matchAll(at)) {
+    const start = m.index + m[0].length;
+    if (start > breaks[breaks.length - 1]!) breaks.push(start);
   }
   if (breaks[breaks.length - 1]! < text.length) breaks.push(text.length);
+  return breaks;
+}
 
+/**
+ * Where a verse of ONE sentence may be divided: at a colon before a new sentence,
+ * or else at a semicolon, as in the 1930 Norwegian Bible. A colon before a small
+ * letter is no sign: the KJV has one in the middle of most verses.
+ */
+const CLAUSE_BREAKS = [/(?<=:)\s+(?=[\p{Lu}«“‘"¿¡])|(?<=：)\s*/gu, /(?<=[;؛])\s+|(?<=；)\s*/gu];
+
+/**
+ * A part of a verse as a lectionary names it: Mic 5:4a is «Og dette skal være
+ * fred:» (#185). As `sliceVersePart`, but a verse of one sentence is also divided
+ * at its colon or semicolon, when that gives exactly the parts asked for: with
+ * more, which is which is a guess. Not for the import, where the parts of verse 1
+ * in a psalm are the title and the text, and a semicolon says nothing about that.
+ */
+export function sliceReadingPart(text: string, part: number, totalParts: number): string {
+  if (part > 0 && part <= totalParts && breaksOf(text, SENTENCE_BREAK).length === 2) {
+    const breaks = CLAUSE_BREAKS.map((at) => breaksOf(text, at)).find((b) => b.length === totalParts + 1);
+    if (breaks) return text.slice(breaks[part - 1], breaks[part]).trim();
+  }
+  return sliceVersePart(text, part, totalParts);
+}
+
+function splitBySentences(text: string, part: number, totalParts: number): string {
+  const breaks = breaksOf(text, SENTENCE_BREAK);
   const segments = breaks.length - 1;
   if (segments <= 1 && totalParts > 1) {
     return part === 1 ? text : '';

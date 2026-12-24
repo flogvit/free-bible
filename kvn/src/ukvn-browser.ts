@@ -4,4 +4,4 @@ export type { UkvnMappingFile, UkvnEntry, MappingMeta } from './ukvn-types.js';
 export { UkvnMapper } from './ukvn-mapper.js';
 export { CrossMapper } from './ukvn-cross-mapper.js';
 export type { CrossMapResult } from './ukvn-cross-mapper.js';
-export { sliceVersePart } from './ukvn-text-slicer.js';
+export { sliceReadingPart, sliceVersePart } from './ukvn-text-slicer.js';
