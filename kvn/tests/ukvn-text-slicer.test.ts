@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'bun:test';
-import { sliceVersePart } from '../src/ukvn-text-slicer.js';
+import { sliceReadingPart, sliceVersePart } from '../src/ukvn-text-slicer.js';
 
 describe('sliceVersePart', () => {
   it('returns full text for part=0', () => {
@@ -86,5 +86,23 @@ describe('sliceVersePart', () => {
   it('returns empty string if part exceeds total parts', () => {
     const text = 'Hello world.';
     expect(sliceVersePart(text, 5, 2)).toBe('');
+  });
+});
+
+describe('sliceReadingPart (#185)', () => {
+  const micah = 'Og dette skal være fred: Når Assyria kommer inn i vårt land, skal vi reise opp syv hyrder.';
+  it('cuts a verse of one sentence at its colon (Mic 5:4a)', () => {
+    expect(sliceReadingPart(micah, 1, 2)).toBe('Og dette skal være fred:');
+    expect(sliceReadingPart(micah, 2, 2)).toBe('Når Assyria kommer inn i vårt land, skal vi reise opp syv hyrder.');
+  });
+  it('cuts at a semicolon when there is no such colon (1 Mos 28:19a, 1930)', () =>
+    expect(sliceReadingPart('Og han kalte dette sted Betel; før hette byen Luz.', 1, 2)).toBe('Og han kalte dette sted Betel;'));
+  it('leaves a verse whole when the clauses are more than the parts', () => {
+    const kjv = 'For the commandment is a lamp; and the law is light; and reproofs are the way of life:';
+    expect(sliceReadingPart(kjv, 1, 2)).toBe(kjv);
+  });
+  it('sentences go before the colon, and the import does not cut at one', () => {
+    expect(sliceReadingPart('Han sa: Kom. De gikk.', 1, 2)).toBe('Han sa: Kom.');
+    expect(sliceVersePart(micah, 1, 2)).toBe(micah);
   });
 });
