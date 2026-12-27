@@ -225,13 +225,20 @@
     "bookId": 13,
     "chapterId": 16,
     "verseId": 38,
-    "text": "Obed-Edom og hans brødre var sekstiåtte i tallet.",
+    "text": "Obed-Edom og hans brødre var sekstiåtte i tallet. Obed-Edom, sønn av Jedutun, og Hosa var portvakter.",
     "versions": [
       {
         "text": "Obed-Edom og hans brødre var sekstioåtte i tallet. Obed-Edom, sønn av Jedutun, og Hosa var portvakter.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "'Sekstioåtte' er feil stavemåte på norsk bokmål. Korrekt form er 'sekstiåtte'."
+      },
+      {
+        "text": "Obed-Edom og hans brødre var sekstiåtte i tallet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

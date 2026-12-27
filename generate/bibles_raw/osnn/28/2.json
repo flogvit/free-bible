@@ -27,7 +27,7 @@
     "bookId": 28,
     "chapterId": 2,
     "verseId": 4,
-    "text": "Lat henne fjerna horedomen frå andletet sitt og uttruskapen frå mellom brysta sine.",
+    "text": "Gå i rette med mor dykkar, gå i rette med henne! For ho er ikkje kona mi, og eg er ikkje mannen hennar. Lat henne fjerna horedomen frå andletet sitt og uttruskapen frå mellom brysta sine.",
     "versions": [
       {
         "text": "Gå i rette med mor dykkar, gå i rette med henne! For ho er ikkje kona mi, og eg er ikkje mannen hennar. Lat henne fjerna horedomen frå andletet sitt og ekteskapsbrotets teikn frå bringa si.",
@@ -38,6 +38,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "Teksten brukar to ulike hebraiske ord: זְנוּנֶ֙יהָ֙ (zenuneha, 'horedomen') og וְנַאֲפוּפֶ֖יהָ (na'afufeha, 'ekteskapsbrota/uttruskapen'). Å bruka 'horedomen' for begge orda viskar ut skilnaden mellom dei to hebraiske termane. 'Uttruskapen' er eit naturleg nynorsk ord som skil seg frå 'horedomen' og er meir presist enn den tidlegare versjonen 'ekteskapsbrotets teikn'."
+      },
+      {
+        "text": "Lat henne fjerna horedomen frå andletet sitt og uttruskapen frå mellom brysta sine.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

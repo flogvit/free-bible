@@ -165,13 +165,20 @@
     "bookId": 37,
     "chapterId": 2,
     "verseId": 22,
-    "text": "Eg skal velta vognene og dei som køyrer dei. Hestane og ryttarane skal styrtast, den eine for sverdet til den andre.",
+    "text": "Eg skal velta kongetronane og øydeleggja makta til folkeslaga sine kongerike. Eg skal velta vognene og dei som køyrer dei. Hestane og ryttarane skal styrtast, den eine for sverdet til den andre.",
     "versions": [
       {
         "text": "Eg skal velta kongetronane og øydeleggja makta til folkeslaga sine kongerike. Eg skal velta vognene og dei som køyrer dei. Hestane og ryttarane skal falla, kvar for sverdet til bror sin.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "וְיָרְד֤וּ betyr 'skal gå ned / styrtast' heller enn 'falla'. Dessutan er אִ֖ישׁ בְּחֶ֥רֶב אָחִֽיו 'den eine for sverdet til den andre' (dvs. kvar mann ved broren sitt sverd) – det tyder kaos og innbyrdes strid, ikkje at bror sin drep dei. 'Kvar for sverdet til bror sin' kan misleiande antyde faktiske brødre."
+      },
+      {
+        "text": "Eg skal velta vognene og dei som køyrer dei. Hestane og ryttarane skal styrtast, den eine for sverdet til den andre.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

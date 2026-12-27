@@ -33,7 +33,7 @@
     "bookId": 11,
     "chapterId": 1,
     "verseId": 6,
-    "text": "Han var også svært vakker av utseende, og hun fødte ham etter Absalom.",
+    "text": "Hans far hadde aldri irettesatt ham og spurt: «Hvorfor gjør du dette?» Han var også svært vakker av utseende, og hun fødte ham etter Absalom.",
     "versions": [
       {
         "text": "Hans far hadde aldri irettesatt ham og spurt: «Hvorfor gjør du dette?» Han var også svært vakker av utseende, og hans mor hadde født ham etter Absalom.",
@@ -50,6 +50,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "This verse has 2+ revisions and the current version is the result of intentional changes. The current version is acceptable. Skipping."
+      },
+      {
+        "text": "Han var også svært vakker av utseende, og hun fødte ham etter Absalom.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

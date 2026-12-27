@@ -3,13 +3,20 @@
     "bookId": 2,
     "chapterId": 15,
     "verseId": 1,
-    "text": "Då song Moses og Israels born denne songen for Herren og sa:",
+    "text": "Då song Moses og Israels born denne songen for Herren og sa: Eg vil syngja for Herren, for han har synt seg herleg og stor. Hest og ryttar kasta han i havet.",
     "versions": [
       {
         "text": "Då song Moses og Israels born denne songen for Herren, og dei sa: Eg vil syngja for Herren, for han har synt seg herleg og stor. Hest og ryttar kasta han i havet.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Hebraisk וַיֹּאמְרוּ לֵאמֹר er ein standard innleiingsformel som berre introduserer den direkte talen. 'Og dei sa' med komma og 'og' føre er litt tungt; 'og sa:' er meir naturleg og nærare originalen der dette berre er ei innleiing til songen."
+      },
+      {
+        "text": "Då song Moses og Israels born denne songen for Herren og sa:",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

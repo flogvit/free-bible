@@ -109,13 +109,20 @@
     "bookId": 26,
     "chapterId": 16,
     "verseId": 15,
-    "text": "Du øste ut din utukt over enhver som kom forbi – det ble hans.",
+    "text": "Men du stolte på din skjønnhet og drev hor på ditt navn. Du øste ut din utukt over enhver som kom forbi – det ble hans.",
     "versions": [
       {
         "text": "Men du stolte på din skjønnhet og drev hor på ditt navn. Du øste ut din utukt over enhver som kom forbi – han fikk som han ville.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske 'לוֹ־יֶהִי' betyr mer direkte 'det ble hans' eller 'det tilfalt ham', altså at utukten ble gitt til ham. 'Han fikk som han ville' er litt fritt gjengitt og endrer nyansen noe."
+      },
+      {
+        "text": "Du øste ut din utukt over enhver som kom forbi – det ble hans.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ],
     "source": "tanach"

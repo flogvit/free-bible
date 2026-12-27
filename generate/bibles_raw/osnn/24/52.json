@@ -29,13 +29,20 @@
     "bookId": 24,
     "chapterId": 52,
     "verseId": 4,
-    "text": "Dei slo leir mot byen og bygde ein beleiringsvoll rundt han.",
+    "text": "I det niande året han var konge, i den tiande månaden, på den tiande dagen i månaden, kom Nebukadnesar, kongen i Babel, med heile hæren sin mot Jerusalem. Dei slo leir mot byen og bygde ein beleiringsvoll rundt han.",
     "versions": [
       {
         "text": "I det niande året han var konge, i den tiande månaden, på den tiande dagen i månaden, kom Nebukadnesar, kongen i Babel, med heile hæren sin mot Jerusalem. Dei slo leir mot byen og bygde ein beleiringswall rundt han.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "'beleiringswall' er feilstava. Det rette nynorske ordet er 'beleiringsvoll' (med v og éin l). 'Wall' er ikkje norsk."
+      },
+      {
+        "text": "Dei slo leir mot byen og bygde ein beleiringsvoll rundt han.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

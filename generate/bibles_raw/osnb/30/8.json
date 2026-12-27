@@ -77,7 +77,7 @@
     "bookId": 30,
     "chapterId": 8,
     "verseId": 8,
-    "text": "Hele landet skal heve seg som Nilen, kastes opp og synke ned igjen som Egypts Nil.",
+    "text": "Skal ikke jorden skjelve på grunn av dette, og alle som bor i den sørge? Hele landet skal heve seg som Nilen, kastes opp og synke ned igjen som Egypts Nil.",
     "versions": [
       {
         "text": "Skal ikke jorden skjelve på grunn av dette, og alle som bor i den sørge? Hele landet skal stige som Nilen, løftes opp og synke igjen som elven i Egypt.",
@@ -88,6 +88,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske 'כִּיאוֹר מִצְרָיִם' betyr bokstavelig 'som Egypts Nil/elv'. 'Elven i Egypt' er akseptabelt, men 'Egypts Nil' er mer presist, da 'יְאוֹר' (ye'or) er det spesifikke ordet for Nilen. Merk at dette er en mindre detalj."
+      },
+      {
+        "text": "Hele landet skal heve seg som Nilen, kastes opp og synke ned igjen som Egypts Nil.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

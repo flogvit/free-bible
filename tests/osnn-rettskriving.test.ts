@@ -61,3 +61,20 @@ test('osnn har ingen kjente feilstavinger', () => {
 
     expect(funn).toEqual([]);
 });
+
+/** Bokmål forms that Nynorsk does not have. Only the verse itself is read: `versions` keeps
+ *  what stood there before. `ham` is also a son of Noah, a town, and the skin a locust sheds. */
+const BOKMAAL = /(?<!\p{L})(?:[Hh]onom|jordens|dets|hører|ropte|tatt|ennå|sannelig|natten|elven|sengen|jeg|ikke|hun|henne[sn]|noe|noen|hva|hvem|hvor|hvis|hver|mye|dere|deres|være|ble|gjøre|øyne)(?!\p{L})/u;
+const HAM = /(?<!\p{L})[Hh]am(?!\p{L})/u;
+const HAM_IS_ANOTHER_WORD = /(?:Sem, Ham|i Ham|[Hh]am og Jafet|skiftar ham|byter ham|Hams?,)/;
+
+test('osnn has no Bokmål words: the pronoun is always «han»', () => {
+    const found: string[] = [];
+    for (const file of kapittelfiler()) {
+        for (const v of JSON.parse(readFileSync(join(OSNN, file), 'utf8'))) {
+            const bad = v.text.match(BOKMAAL)?.[0] ?? (HAM_IS_ANOTHER_WORD.test(v.text) ? null : v.text.match(HAM)?.[0]);
+            if (bad) found.push(`${file}:${v.verseId} «${bad}»`);
+        }
+    }
+    expect(found).toEqual([]);
+});

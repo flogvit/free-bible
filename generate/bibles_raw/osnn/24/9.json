@@ -9,7 +9,7 @@
     "bookId": 24,
     "chapterId": 9,
     "verseId": 2,
-    "text": "Dei spenner tunga si som bogen sin til løgn",
+    "text": "Dei spenner tunga si som bogen sin til løgn, og ikkje med sanning har dei fått makt i landet. For frå vondt til verre går dei, og meg kjenner dei ikkje, seier Herren.",
     "versions": [
       {
         "text": "Dei spenner tunga si som ein boge med løgn, og ikkje med sanning har dei fått makt i landet. For frå vondt til verre går dei, og meg kjenner dei ikkje, seier Herren.",
@@ -20,6 +20,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Den hebraiske teksten har 'קַשְׁתָּם שֶׁקֶר' der 'שֶׁקֶר' (løgn) fungerer som eit adverbialt tillegg som beskriv føremålet – altså 'til løgn' snarare enn 'med løgn'. 'Med løgn' kan lesast som instrumentalt, men konteksten tilseier at løgna er det bogen/tunga siktar mot."
+      },
+      {
+        "text": "Dei spenner tunga si som bogen sin til løgn",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },
@@ -51,13 +58,20 @@
     "bookId": 24,
     "chapterId": 9,
     "verseId": 7,
-    "text": "Med munnen talar ein fred til grannen sin, men i sitt indre legg han bakhold for han.",
+    "text": "Tunga deira er ein kvessa pil, ho talar svik. Med munnen talar ein fred til grannen sin, men i sitt indre legg han bakhold for han.",
     "versions": [
       {
         "text": "Tunga deira er ein kvessa pil, ho talar svik. Med munnen talar ein fred til grannen sin, men i sitt indre legg han baktale for han.",
         "type": "error",
         "severity": "major",
         "explanation": "Det hebraiske ordet 'אָרְבּוֹ' tyder 'bakhold' (frå ארב), ikkje 'baktale'. Verset skildrar at ein person talar venleg men i det skjulte planlegg å skada den andre – altså eit bakhold/felle."
+      },
+      {
+        "text": "Med munnen talar ein fred til grannen sin, men i sitt indre legg han bakhold for han.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

@@ -75,13 +75,20 @@
     "bookId": 3,
     "chapterId": 6,
     "verseId": 10,
-    "text": "Jeg har gitt dem det som deres del av mine ildofre.",
+    "text": "Det skal ikke bakes med surdeig. Jeg har gitt dem det som deres del av mine ildofre. Det er høyhellig, som syndofferet og skyldofferet.",
     "versions": [
       {
         "text": "Det skal ikke bakes med surdeig. Jeg har gitt dem det som deres del av mine ildoffer. Det er høyhellig, som syndofferet og skyldofferet.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "'Mine ildoffer' bør være flertall 'mine ildofre' (מֵאִשָּׁי er flertall med possessivt suffiks). På norsk bokmål er flertallsformen 'ildofre' mer korrekt."
+      },
+      {
+        "text": "Jeg har gitt dem det som deres del av mine ildofre.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

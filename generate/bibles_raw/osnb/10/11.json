@@ -123,13 +123,20 @@
     "bookId": 10,
     "chapterId": 11,
     "verseId": 13,
-    "text": "David innbød ham, og Uria spiste og drakk hos ham, og David gjorde ham drukken.",
+    "text": "David innbød ham, og Uria spiste og drakk hos ham, og David gjorde ham drukken. Om kvelden gikk Uria ut og la seg på sitt leie blant sin herres tjenere. Han gikk ikke ned til huset sitt.",
     "versions": [
       {
         "text": "David innbød ham, og han spiste og drakk hos ham, og David gjorde ham drukken. Om kvelden gikk Uria ut og la seg på sitt leie blant sin herres tjenere. Han gikk ikke ned til huset sitt.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'Han spiste og drakk' er tvetydig – det kan leses som om David spiste og drakk. Hebraisk er tydelig på at det er Uria som spiser og drikker foran David (לְפָנָיו). Å skrive 'Uria' gjør det klart."
+      },
+      {
+        "text": "David innbød ham, og Uria spiste og drakk hos ham, og David gjorde ham drukken.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

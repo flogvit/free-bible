@@ -33,13 +33,20 @@
     "bookId": 14,
     "chapterId": 27,
     "verseId": 5,
-    "text": "Det året gav ammonittane han hundre talentar sølv, ti tusen kor kveite og ti tusen kor bygg. Det same betalte ammonittane han også det andre og tredje året.",
+    "text": "Han førte krig mot kongen over ammonittane og sigra over dei. Det året gav ammonittane han hundre talentar sølv, ti tusen kor kveite og ti tusen kor bygg. Det same betalte ammonittane han også det andre og tredje året.",
     "versions": [
       {
         "text": "Han førte krig mot kongen over ammonittane og sigra over dei. Same året gav ammonittane han hundre talentar sølv, ti tusen kor kveite og ti tusen kor bygg. Det same betalte ammonittane til han også det andre og tredje året.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'Same året' kan misforståast som at det refererer til eit tidlegare nemnt år, men hebraisk בַּשָּׁנָה הַהִיא ('det året') viser til det året han sigra over dei. 'Det året' er meir presist. I tillegg er 'betalte ammonittane til han' litt tungt; 'betalte ammonittane han' er meir idiomatisk nynorsk."
+      },
+      {
+        "text": "Det året gav ammonittane han hundre talentar sølv, ti tusen kor kveite og ti tusen kor bygg. Det same betalte ammonittane han også det andre og tredje året.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

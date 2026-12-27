@@ -71,13 +71,20 @@
     "bookId": 24,
     "chapterId": 25,
     "verseId": 9,
-    "text": "se, jeg sender bud og henter alle slektene fra nord, sier Herren, og Nebukadnesar, kongen av Babylon, min tjener.",
+    "text": "se, jeg sender bud og henter alle slektene fra nord, sier Herren, og Nebukadnesar, kongen av Babylon, min tjener. Jeg fører dem mot dette landet og mot dets innbyggere og mot alle disse folkene rundt omkring. Jeg skal vie dem til ødeleggelse og gjøre dem til en skrekk og til spott og til evige ruiner.",
     "versions": [
       {
         "text": "se, så sender jeg bud og henter alle folkene fra nord, sier Herren, og til Nebukadnesar, kongen av Babylon, min tjener. Jeg fører dem mot dette landet og mot dets innbyggere og mot alle disse folkene rundt omkring. Jeg skal vie dem til ødeleggelse og gjøre dem til en skrekk og til spott og til evige ruiner.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Hebraisk מִשְׁפְּחוֹת betyr 'slekter/ætter', ikke 'folkene'. Dessuten er 'og til Nebukadnesar' en merkelig konstruksjon – det hebraiske וְאֶל her fungerer som 'og (sender bud) til', men i konteksten er Nebukadnesar et objekt i oppregningen, altså 'og Nebukadnesar'. Frasen 'så sender jeg' er unødvendig dobbel – 'jeg sender' er tilstrekkelig."
+      },
+      {
+        "text": "se, jeg sender bud og henter alle slektene fra nord, sier Herren, og Nebukadnesar, kongen av Babylon, min tjener.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ],
     "source": "tanach"

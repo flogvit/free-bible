@@ -125,13 +125,20 @@
     "bookId": 26,
     "chapterId": 25,
     "verseId": 13,
-    "text": "Jeg gjør det til ødemark fra Teman, og til Dedan skal de falle for sverd.",
+    "text": "derfor sier Herren Gud: Jeg rekker ut min hånd mot Edom og utrydder mennesker og dyr fra det. Jeg gjør det til ødemark fra Teman, og til Dedan skal de falle for sverd.",
     "versions": [
       {
         "text": "derfor sier Herren Gud: Jeg rekker ut min hånd mot Edom og utrydder mennesker og dyr fra det. Jeg gjør det til ødemark fra Teman til Dedan; de skal falle for sverd.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "The Hebrew וּדְדָנֶה בַּחֶרֶב יִפֹּלוּ means 'and to/toward Dedan they shall fall by the sword.' The current translation 'fra Teman til Dedan' makes it sound like the whole area from Teman to Dedan becomes wasteland, but the Hebrew structure is: 'I will make it desolate from Teman, and toward Dedan they shall fall by the sword.' Dedan is linked to the falling by sword, not to the desolation."
+      },
+      {
+        "text": "Jeg gjør det til ødemark fra Teman, og til Dedan skal de falle for sverd.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ],
     "source": "tanach"

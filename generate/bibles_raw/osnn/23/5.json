@@ -39,7 +39,7 @@
     "bookId": 23,
     "chapterId": 5,
     "verseId": 6,
-    "text": "Eg vil påby skyene at dei ikkje skal lata regn falla på han.",
+    "text": "Eg vil leggja han aude. Han skal ikkje skjerast eller hakkast, og torn og tistel skal veksa opp. Eg vil påby skyene at dei ikkje skal lata regn falla på han.",
     "versions": [
       {
         "text": "Eg vil leggja han aude. Han skal ikkje skjerast eller hakkast, og torn og tistel skal veksa opp. Eg vil bya skyene å ikkje lata regn falla på han.",
@@ -50,6 +50,13 @@
         "type": "grammar",
         "severity": "major",
         "explanation": "'Bya' er ikkje eit standard nynorsk ord i denne tydinga. Det korrekte verbet er 'påby' eller 'befala'. 'Bya' kan forståast som 'by' (tilby), noko som gir feil meining. 'Påby' formidlar den rette tydinga av צוה (å befala/påleggja)."
+      },
+      {
+        "text": "Eg vil påby skyene at dei ikkje skal lata regn falla på han.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },
@@ -57,13 +64,20 @@
     "bookId": 23,
     "chapterId": 5,
     "verseId": 7,
-    "text": "Han venta rett, men sjå, det vart blodsutgyting! Han venta rettferd, men sjå, det vart skrik!",
+    "text": "For vingarden til Herren over hærskarane er Israels hus, og Juda-mennene er hagen han hadde si glede i. Han venta rett, men sjå, det vart blodsutgyting! Han venta rettferd, men sjå, det vart skrik!",
     "versions": [
       {
         "text": "For vingarden til Herren over hærskarane er Israels hus, og Juda-mennene er hagen han hadde si glede i. Han venta rettferd, men sjå, det vart blodsutgyting! Han venta rett, men sjå, det vart skrik!",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske har eit ordspel: מִשְׁפָּט (mishpat = rett/dom) vs. מִשְׂפָּח (mispach = blodsutgyting), og צְדָקָה (tsedaqah = rettferd) vs. צְעָקָה (tse'aqah = skrik). I den noverande omsetjinga er rekkjefølgja snudd: mishpat (rett/dom) kjem først i hebraisk, men er omsett med 'rettferd', og tsedaqah (rettferd) med 'rett'. Å bytta rekkjefølgja gjer omsetjinga meir trufast mot originalen."
+      },
+      {
+        "text": "Han venta rett, men sjå, det vart blodsutgyting! Han venta rettferd, men sjå, det vart skrik!",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

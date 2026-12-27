@@ -257,13 +257,20 @@
     "bookId": 11,
     "chapterId": 2,
     "verseId": 30,
-    "text": "Benaja brakte kongen tilbake dette svaret og sa: «Slik talte Joab, og slik svarte han meg.»",
+    "text": "Benaja kom til Herrens telt og sa til ham: «Så sier kongen: Kom ut!» Men han svarte: «Nei, her vil jeg dø.» Benaja brakte kongen tilbake dette svaret og sa: «Slik talte Joab, og slik svarte han meg.»",
     "versions": [
       {
         "text": "Benaja kom til Herrens telt og sa til ham: «Så sier kongen: Kom ut!» Men han svarte: «Nei, her vil jeg dø.» Benaja kom tilbake til kongen med svar og sa: «Slik talte Joab, og slik svarte han meg.»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske וַיָּשֶׁב ... אֶת־הַמֶּלֶךְ דָּבָר betyr bokstavelig 'han brakte kongen tilbake et ord/svar'. 'Kom tilbake til kongen med svar' er akseptabelt, men 'brakte kongen tilbake dette svaret' er mer presist og naturlig."
+      },
+      {
+        "text": "Benaja brakte kongen tilbake dette svaret og sa: «Slik talte Joab, og slik svarte han meg.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

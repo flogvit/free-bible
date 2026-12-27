@@ -125,13 +125,20 @@
     "bookId": 1,
     "chapterId": 47,
     "verseId": 15,
-    "text": "«Gi oss brød! Hvorfor skal vi dø framfor deg? For sølvet er brukt opp.»",
+    "text": "Da sølvet tok slutt i Egypt og i Kanaan, kom alle egypterne til Josef og sa: «Gi oss brød! Hvorfor skal vi dø framfor deg? For sølvet er brukt opp.»",
     "versions": [
       {
         "text": "Da sølvet tok slutt i Egypt og i Kanaan, kom alle egypterne til Josef og sa: «Gi oss brød! Hvorfor skal vi dø foran øynene dine? For sølvet er brukt opp.»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske נֶגְדֶּךָ betyr 'foran deg' / 'framfor deg', ikke spesifikt 'foran øynene dine' (som ville vært לְעֵינֶיךָ, slik vi ser i vers 19). Å bruke 'framfor deg' er mer nøyaktig og skiller uttrykket fra vers 19."
+      },
+      {
+        "text": "«Gi oss brød! Hvorfor skal vi dø framfor deg? For sølvet er brukt opp.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ],
     "source": "tanach"

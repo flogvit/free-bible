@@ -27,13 +27,20 @@
     "bookId": 5,
     "chapterId": 15,
     "verseId": 4,
-    "text": "Det skal likevel ikkje finnast nokon fattig mellom dykk",
+    "text": "Det skal likevel ikkje finnast nokon fattig mellom dykk, for Herren skal sanneleg velsigna deg i det landet som Herren din Gud gjev deg til arv og eige.",
     "versions": [
       {
         "text": "Det skal ikkje finnast nokon fattig mellom dykk, for Herren skal sanneleg velsigna deg i det landet som Herren din Gud gjev deg til arv og eige.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske אֶפֶס כִּי har ein adversativ/restriktiv nyanse ('likevel', 'men'). Ordet אֶפֶס markerer ein kontrast eller presisering i forhold til det føregåande. Å leggja til 'likevel' gjer samanhengen med den føregåande teksten tydelegare."
+      },
+      {
+        "text": "Det skal likevel ikkje finnast nokon fattig mellom dykk",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

@@ -281,13 +281,20 @@
     "bookId": 9,
     "chapterId": 2,
     "verseId": 33,
-    "text": "Alle som veks fram i huset ditt, skal døy som menn.",
+    "text": "Den einaste av dine eg ikkje skal rydda ut frå altaret mitt, skal få auga sine til å svinna og sjela si til å tærast bort. Alle som veks fram i huset ditt, skal døy som menn.",
     "versions": [
       {
         "text": "Den einaste av dine eg ikkje skal rydda ut frå altaret mitt, skal få auga sine til å svinna og sjela si til å tærast bort. Alle som veks fram i huset ditt, skal døy i si beste alder.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske יָמוּתוּ אֲנָשִׁים tyder bokstavleg 'skal døy som menn', dvs. i vaksen alder men ikkje som gamle. 'I si beste alder' er ei rimeleg tolking, men 'som menn' er nærare originalen og meir nøytralt."
+      },
+      {
+        "text": "Alle som veks fram i huset ditt, skal døy som menn.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

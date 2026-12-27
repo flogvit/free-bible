@@ -260,13 +260,20 @@
     "bookId": 7,
     "chapterId": 11,
     "verseId": 34,
-    "text": "Hun var hans eneste barn; foruten henne hadde han verken sønn eller datter.",
+    "text": "Da Jefta kom hjem til Mispa, til sitt hus, se, da kom hans datter ut for å møte ham med tamburiner og dans. Hun var hans eneste barn; foruten henne hadde han verken sønn eller datter.",
     "versions": [
       {
         "text": "Da Jefta kom hjem til Mispa, til sitt hus, se, da kom hans datter ut for å møte ham med tamburiner og dans. Hun var hans eneste barn; han hadde ingen andre barn, verken sønn eller datter.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Gjentagelsen 'eneste barn' etterfulgt av 'ingen andre barn' er noe redundant. Det hebraiske אֵין־לוֹ מִמֶּנּוּ בֵּן אוֹ־בַת betyr bokstavelig 'han hadde ikke av seg sønn eller datter (foruten henne)'. En litt strammere formulering unngår redundans."
+      },
+      {
+        "text": "Hun var hans eneste barn; foruten henne hadde han verken sønn eller datter.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ],
     "source": "tanach"

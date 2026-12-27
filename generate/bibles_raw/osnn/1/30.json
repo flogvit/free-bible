@@ -105,13 +105,20 @@
     "bookId": 1,
     "chapterId": 30,
     "verseId": 15,
-    "text": "Rakel sa: «Difor kan han liggja hos deg i natt til gjengjeld for kjærleiksepla til son din.»",
+    "text": "Ho svara: «Er det ikkje nok at du har teke mannen min? Vil du ta kjærleiksepla til son min òg?» Rakel sa: «Difor kan han liggja hos deg i natt til gjengjeld for kjærleiksepla til son din.»",
     "versions": [
       {
         "text": "Ho svara: «Er det ikkje nok at du har teke mannen min? Vil du ta kjærleiksepla til son min òg?» Rakel sa: «Vel, han kan liggja hos deg i natt som betaling for kjærleiksepla til son din.»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'לָכֵן' tyder 'difor/derfor', ikkje 'vel'. 'Vel' er for uformelt og manglar den logiske koplinga i originalen. 'Til gjengjeld' er meir presist enn 'som betaling'."
+      },
+      {
+        "text": "Rakel sa: «Difor kan han liggja hos deg i natt til gjengjeld for kjærleiksepla til son din.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

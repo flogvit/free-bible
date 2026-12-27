@@ -9,13 +9,20 @@
     "bookId": 10,
     "chapterId": 16,
     "verseId": 2,
-    "text": "Kongen sa til Siba: «Kva skal du med dette?»",
+    "text": "Kongen sa til Siba: «Kva skal du med dette?» Siba svara: «Esla er til kongens hus å ri på, brødet og sommarfruktene er til gutane å eta, og vinen er til dei som blir utmatta i øydemarka, så dei kan drikka.»",
     "versions": [
       {
         "text": "Kongen spurde Siba: «Kva vil du med dette?» Siba svara: «Esla er til kongens hus å ri på, brødet og sommarfruktene er til gutane å eta, og vinen er til dei som blir utmatta i øydemarka, så dei kan drikka.»",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Det hebraiske 'mah-elleh lak' tyder bokstavleg 'kva er dette for deg / kva skal dette vera?' – altså eit spørsmål om kva tinga er til, ikkje kva Siba vil. 'Kva vil du med dette' legg til ein intensjon som ikkje er i originalen."
+      },
+      {
+        "text": "Kongen sa til Siba: «Kva skal du med dette?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },
@@ -61,7 +68,7 @@
     "bookId": 10,
     "chapterId": 16,
     "verseId": 7,
-    "text": "Sjimi ropte og forbanna: «Bort, bort med deg, du blodsmann og du niding!»",
+    "text": "Sjimi ropa og forbanna: «Bort, bort med deg, du blodsmann og du niding!»",
     "versions": [
       {
         "text": "Sjimi ropte og forbanna: «Bort, bort med deg, din blodsmann og ditt nidingsverk!",

@@ -143,13 +143,20 @@
     "bookId": 26,
     "chapterId": 38,
     "verseId": 22,
-    "text": "Styrtregn og haglsteinar, eld og svovel lèt eg regna over han og troppane hans og dei mange folka som er med han.",
+    "text": "Eg held dom over han med pest og blod. Styrtregn og haglsteinar, eld og svovel lèt eg regna over han og troppane hans og dei mange folka som er med han.",
     "versions": [
       {
         "text": "Eg held dom over han med pest og blod. Eld og svovel og styrtregn og haglsteinar lèt eg regna over han og troppane hans og dei mange folka som er med han.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Rekkjefølgja i den hebraiske teksten er: styrtregn, haglsteinar, eld og svovel. Den noverande omsetjinga har endra rekkjefølgja. Det er betre å følgja den originale rekkjefølgja."
+      },
+      {
+        "text": "Styrtregn og haglsteinar, eld og svovel lèt eg regna over han og troppane hans og dei mange folka som er med han.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

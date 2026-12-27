@@ -93,13 +93,20 @@
     "bookId": 9,
     "chapterId": 6,
     "verseId": 12,
-    "text": "Kyrne gjekk rett fram på vegen mot Bet-Sjemesj. Dei følgde same vegen heile tida, rautande medan dei gjekk, og bøygde ikkje av til høgre eller venstre.",
+    "text": "Kyrne gjekk rett fram på vegen mot Bet-Sjemesj. Dei følgde same vegen heile tida, rautande medan dei gjekk, og bøygde ikkje av til høgre eller venstre. Filisterfyrstane følgde etter dei heilt til grensa mot Bet-Sjemesj.",
     "versions": [
       {
         "text": "Kyrne gjekk beint fram på vegen mot Bet-Sjemesj. Dei heldt same vegen heile tida, rautande medan dei gjekk, og bøygde ikkje av til høgre eller venstre. Filisterfyrstane følgde etter dei heilt til grensa mot Bet-Sjemesj.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'Beint fram' er ikkje feil, men 'rett fram' er meir naturleg nynorsk i denne samanhengen. 'Heldt same vegen' kan bli 'følgde same vegen' for betre flyt. Dette er ein mindre stilistisk forbetringsforslag."
+      },
+      {
+        "text": "Kyrne gjekk rett fram på vegen mot Bet-Sjemesj. Dei følgde same vegen heile tida, rautande medan dei gjekk, og bøygde ikkje av til høgre eller venstre.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },
@@ -151,7 +158,7 @@
     "bookId": 9,
     "chapterId": 6,
     "verseId": 19,
-    "text": "Han slo ned sytti mann av folket, og folket sørgde fordi Herren hadde slege dei med eit stort slag.",
+    "text": "Men Herren slo ned nokre av mennene i Bet-Sjemesj fordi dei hadde sett inn i Herrens ark. Han slo ned sytti mann av folket, og folket sørgde fordi Herren hadde slege dei med eit stort slag.",
     "versions": [
       {
         "text": "Men Herren slo ned nokre av mennene i Bet-Sjemesj fordi dei hadde sett inn i Herrens ark. Han slo ned sytti mann, og folket sørgde fordi Herren hadde slege dei med eit stort slag.",
@@ -162,6 +169,13 @@
         "type": "theological",
         "severity": "minor",
         "explanation": "Verset har allereie ei revisjonshistorie og endringa er godt grunngitt. Talet 'חֲמִשִּׁים אֶלֶף אִישׁ' (femti tusen mann) er utelate, noko som er eit legitimt val gitt den tekstkritiske usikkerheita. Ingen endring nødvendig."
+      },
+      {
+        "text": "Han slo ned sytti mann av folket, og folket sørgde fordi Herren hadde slege dei med eit stort slag.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

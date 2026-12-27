@@ -113,7 +113,7 @@
     "bookId": 14,
     "chapterId": 9,
     "verseId": 18,
-    "text": "Trona hadde seks trinn og ein fotskammel av gull som var festa til trona.",
+    "text": "Trona hadde seks trinn og ein fotskammel av gull som var festa til trona. Det var armlene på begge sider av setet, og to løver stod attmed armlena.",
     "versions": [
       {
         "text": "Trona hadde seks trinn og ein oppgang av gull som var festa til trona. Det var armlene på begge sider av setet, og to løver stod attmed armlena.",
@@ -124,6 +124,13 @@
         "type": "error",
         "severity": "minor",
         "explanation": "'Fotskammel' er hankjønn på nynorsk (ein skammel), så det bør vera 'ein fotskammel', ikkje 'eit fotskammel'. Sidan dette er ein grammatikkfeil i gjeldande versjon (som ikkje var der i tidlegare versjon), er det ein ny feil som bør rettast."
+      },
+      {
+        "text": "Trona hadde seks trinn og ein fotskammel av gull som var festa til trona.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

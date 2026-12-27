@@ -75,7 +75,7 @@
     "bookId": 11,
     "chapterId": 13,
     "verseId": 11,
-    "text": "I Betel budde det ein gammal profet. Sønene hans kom og fortalde honom alt det gudsmannen hadde gjort den dagen i Betel, og dei orda han hadde sagt til kongen. Dei fortalde det til far sin.",
+    "text": "I Betel budde det ein gammal profet. Sønene hans kom og fortalde han alt det gudsmannen hadde gjort den dagen i Betel, og dei orda han hadde sagt til kongen. Dei fortalde det til far sin.",
     "versions": [
       {
         "text": "I Betel budde det ein gammal profet. Sønene hans kom og fortalde han alt det gudsmannen hadde gjort den dagen i Betel, og dei orda han hadde sagt til kongen. Dei fortalde det til far sin.",
@@ -117,13 +117,20 @@
     "bookId": 11,
     "chapterId": 13,
     "verseId": 16,
-    "text": "Eg kan ikkje venda om med deg eller gå heim med deg.",
+    "text": "Men han svara: «Eg kan ikkje venda om med deg eller gå heim med deg. Eg kan ikkje eta brød eller drikka vatn med deg på denne staden.",
     "versions": [
       {
         "text": "Men han svara: «Eg kan ikkje venda om og gå med deg, og eg kan ikkje gå inn med deg. Eg kan ikkje eta brød eller drikka vatn med deg på denne staden.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Den hebraiske teksten har to infinitivar ('å venda tilbake med deg og å koma inn med deg') under éin nekting. Den noverande omsetjinga gjentek 'eg kan ikkje' og brukar 'gå inn med deg' som ikkje heilt dekkjer tydinga. Det hebraiske 'lavo ittakh' tyder å gå med deg (heim), ikkje berre 'gå inn'."
+      },
+      {
+        "text": "Eg kan ikkje venda om med deg eller gå heim med deg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },
