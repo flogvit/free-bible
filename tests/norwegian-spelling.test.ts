@@ -594,3 +594,42 @@ for (const [bible, words, names] of [
         expect(found).toEqual([]);
     });
 }
+
+/** Quotation marks that do not pair up within a chapter: a speech without an end, or an end without a start. */
+function unpaired(chapter: Array<{ref: string; text: string}>): string[] {
+    const open: string[] = [];
+    const found: string[] = [];
+    for (const {ref, text} of chapter) {
+        for (const [mark] of text.matchAll(/[«»]/g)) {
+            if (mark === '«') open.push(ref);
+            else if (!open.pop()) found.push(`${ref} has » without «`);
+        }
+    }
+    return [...found, ...open.map(ref => `${ref} has « without »`)];
+}
+
+test('the quotation check sees a speech closed too early and one never closed', () => {
+    const v = (...texts: string[]) => texts.map((text, i) => ({ref: `1:1:${i + 1}`, text}));
+    expect(unpaired(v('Han sa: «Kom.»', 'Gå.»'))).toEqual(['1:1:2 has » without «']);
+    expect(unpaired(v('Han sa: «Kom.', 'Så gikk de.'))).toEqual(['1:1:1 has « without »']);
+    expect(unpaired(v('Han sa: «Kom.', 'Si: «Gå!»»'))).toEqual([]);
+});
+
+for (const bible of ['osnb', 'osnn']) {
+    test(`${bible}: every speech has a start and an end within its chapter`, () => {
+        const chapters = new Map<string, Array<{ref: string; text: string; n: number}>>();
+        for (const v of verses(bible)) {
+            const [book, chapter, verse] = v.ref.split(':');
+            const key = `${book}:${chapter}`;
+            if (!chapters.has(key)) chapters.set(key, []);
+            chapters.get(key)!.push({...v, n: Number(verse)});
+        }
+        const found = [...chapters.values()].flatMap(c => unpaired(c.sort((a, b) => a.n - b.n)));
+        expect(found).toEqual([]);
+    });
+
+    test(`${bible}: no letters from other alphabets`, () => {
+        const found = verses(bible).filter(v => /[^\p{Script=Latin}\p{Script=Common}\p{Script=Inherited}]/u.test(v.text));
+        expect(found.map(v => v.ref)).toEqual([]);
+    });
+}
