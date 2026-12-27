@@ -54,3 +54,17 @@ test('en har de samme referansene som nb', () => {
         .filter(f => read('nb', f) !== read('en', f));
     expect(differ).toEqual([]);
 });
+
+test('a person has their own life, and is there once', () => {
+    const read = (id: string) => JSON.parse(fs.readFileSync(path.join(PERSONS, 'nb', `${id}.json`), 'utf-8'));
+    expect(read('vaisata').family.father).toBe('haman');
+    expect(read('birsja').title).toContain('Gomorra');
+    expect(read('palti').family.father).toBe('lajisj');
+    expect(read('tubal-kain').family.mother).toBe('silla');
+    expect(read('saul').family.spouse).toBe('ahinoam-sauls-kone');
+    expect(read('isai').family.children).toContain('abigail-davids-soster');
+    for (const id of ['josjia', 'hamutal']) expect(read(id).family.children).toContain('joakas-josias-sonn');
+    expect(personsIn('nb', 42, 2)).toContain('simeon-i-tempelet');
+    const ids = fs.readdirSync(path.join(PERSONS, 'nb'));
+    expect(ids.filter((f) => ['akinoam.json', 'merodsatisfied-baladan.json'].includes(f))).toEqual([]);
+});
