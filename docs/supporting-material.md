@@ -104,6 +104,31 @@ The order is not free. What has to come first:
 
 Every directory in `CONTENT_DIRS`, in that order — see `translate.ts`.
 
+### What a reader types — `search_words`
+
+The search on bible.flogvit.com finds what people call things, not only what the text
+says. This is written by hand; no script makes it.
+
+| file | what it is |
+|---|---|
+| `generate/search_words/passages.json` | the passages people know by a name: an id, the place (Hebrew numbering, as `osnb`), and the slug of the story about it when there is one |
+| `generate/search_words/<lang>.json` | `names`: what each of those passages is called, the usual name first; `same`: words that mean the same; `endings`: what a word can end with; `common`: words that say nothing about what is looked for |
+
+It is for FINDING, never for translating: `same` puts «fortapt» and «bortkommen»
+together because a reader mixes them, not because a translation should.
+
+**To add a name:** write it in every language file where people use it. Capital letters
+and commas do not matter to the search. **A new passage** also gets a line in
+`passages.json` and a name in all eight files.
+
+**To add words to `same`:** only words that can stand for each other wherever they are
+used. A word that also means something else fills the answer with verses about that:
+«får» is a sheep and also «gets», so it is not with «sau». An irregular form
+(«bortkomne») is written out; a regular ending is not needed.
+
+`bun test tests/search-words.test.ts` checks that every place and story exists and that
+the languages have the same passages. The site gets it with the ordinary import.
+
 ### Has content, but no generator
 
 Five directories have files on disk without any script that produces them:
