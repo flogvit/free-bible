@@ -633,3 +633,17 @@ for (const bible of ['osnb', 'osnn']) {
         expect(found.map(v => v.ref)).toEqual([]);
     });
 }
+
+test('references, persons and commentary in Norwegian: no word mixes two alphabets', () => {
+    const mixed = /[A-Za-zæøå][\p{Script=Cyrillic}\p{Script=Greek}\p{Script=Han}]|[\p{Script=Cyrillic}\p{Script=Greek}\p{Script=Han}][A-Za-zæøå]/u;
+    const root = resolve(RAW, '..');
+    const found: string[] = [];
+    for (const dir of ['references/nb', 'persons/nb', 'commentary/mhc/nb']) {
+        for (const file of new Bun.Glob('**/*.json').scanSync(join(root, dir))) {
+            // Escapes such as \n would otherwise read as a letter before the next word.
+            const text = readFileSync(join(root, dir, file), 'utf8').replace(/\\["\\/bfnrt]/g, ' ');
+            if (mixed.test(text)) found.push(`${dir}/${file}`);
+        }
+    }
+    expect(found).toEqual([]);
+}, 60_000);
