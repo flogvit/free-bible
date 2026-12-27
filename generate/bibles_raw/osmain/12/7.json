@@ -10,13 +10,20 @@
     "bookId": 12,
     "chapterId": 7,
     "verseId": 2,
-    "text": "Da svarte adjutanten som kongen støttet seg på, og sa til gudsmannen:",
+    "text": "Da svarte adjutanten som kongen støttet seg på, og sa til gudsmannen: «Selv om Herren åpnet sluser i himmelen, kunne noe slikt skje?» Han svarte: «Du skal selv se det med egne øyne, men du skal ikke få spise av det.»",
     "versions": [
       {
         "text": "Da svarte adjutanten som kongen støttet seg på, gudsmannen og sa: «Selv om Herren åpnet sluser i himmelen, kunne noe slikt skje?» Han svarte: «Du skal selv se det med egne øyne, men du skal ikke få spise av det.»",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Den norske setningen er grammatisk uklar. 'Gudsmannen' ser ut som et ekstra subjekt eller objekt som henger løst. Det hebraiske אֶת־אִ֣ישׁ הָאֱלֹהִים viser at adjutanten svarte gudsmannen (akkusativobjekt). En klarere formulering er 'sa til gudsmannen'."
+      },
+      {
+        "text": "Da svarte adjutanten som kongen støttet seg på, og sa til gudsmannen:",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ],
     "source": "tanach"

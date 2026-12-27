@@ -149,13 +149,20 @@
     "bookId": 7,
     "chapterId": 2,
     "verseId": 19,
-    "text": "Men når domaren døydde, vende dei om att og bar seg endå verre åt enn fedrane sine.",
+    "text": "Men når domaren døydde, vende dei om att og bar seg endå verre åt enn fedrane sine. Dei følgde andre gudar, tente dei og tilbad dei. Dei gav ikkje opp gjerningane sine og den harde vegen sin.",
     "versions": [
       {
         "text": "Men når domaren døydde, vende dei attende og bar seg verre åt enn fedrane sine. Dei følgde andre gudar, tente dei og tilbad dei. Dei gav ikkje opp gjerningane sine og den harde vegen sin.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Det hebraiske וְהִשְׁחִיתוּ מֵאֲבוֹתָם betyr bokstaveleg 'handla meir forderveleg enn fedrane sine'. Tillegget av 'endå' framfor 'verre' gjev betre att den komparative forsterkinga i det hebraiske verbet hifil השחית."
+      },
+      {
+        "text": "Men når domaren døydde, vende dei om att og bar seg endå verre åt enn fedrane sine.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

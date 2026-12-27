@@ -85,7 +85,7 @@
     "bookId": 10,
     "chapterId": 12,
     "verseId": 11,
-    "text": "Jeg vil ta dine koner for øynene dine og gi dem til din neste, og han skal ligge med dine koner i denne solens lys.",
+    "text": "Så sier Herren: Se, jeg lar ulykke reise seg mot deg fra ditt eget hus. Jeg vil ta dine koner for øynene dine og gi dem til din neste, og han skal ligge med dine koner i denne solens lys.",
     "versions": [
       {
         "text": "Så sier Herren: Se, jeg lar ulykke reise seg mot deg fra ditt eget hus. Jeg vil ta dine koner for øynene dine og gi dem til din neste, og han skal ligge med dine koner i full offentlighet.",
@@ -96,6 +96,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "לְרֵעֶיךָ betyr 'din nabo/neste' som er korrekt oversatt. Men frasen 'for denne solens øyne' er litt klossete norsk. Likevel ble dette bevisst valgt i versjonshistorikken, så dette er bare en liten notis."
+      },
+      {
+        "text": "Jeg vil ta dine koner for øynene dine og gi dem til din neste, og han skal ligge med dine koner i denne solens lys.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

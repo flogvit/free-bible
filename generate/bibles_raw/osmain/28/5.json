@@ -73,13 +73,20 @@
     "bookId": 28,
     "chapterId": 5,
     "verseId": 9,
-    "text": "Blant Israels stammer kunngjør jeg det som er sikkert.",
+    "text": "Efraim skal bli til ødemark på straffens dag. Blant Israels stammer kunngjør jeg det som er sikkert.",
     "versions": [
       {
         "text": "Efraim skal bli til ødemark på straffens dag. Blant Israels stammer har jeg kunngjort det som er visst.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'Det som er visst' er litt uvanlig norsk. 'Det som er sikkert' er mer naturlig bokmål og gjengir נֶאֱמָנָה (pålitelig, sikkert) bedre."
+      },
+      {
+        "text": "Blant Israels stammer kunngjør jeg det som er sikkert.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ],
     "source": "tanach"

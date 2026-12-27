@@ -65,13 +65,20 @@
     "bookId": 24,
     "chapterId": 21,
     "verseId": 9,
-    "text": "Men den som går ut og gjev seg over til kaldearane som kringsett dykk, skal leva, og livet hans skal vera hans krigsbytte.",
+    "text": "Den som blir verande i denne byen, skal døy av sverd, hungersnaud og pest. Men den som går ut og gjev seg over til kaldearane som kringsett dykk, skal leva, og livet hans skal vera hans krigsbytte.",
     "versions": [
       {
         "text": "Den som blir verande i denne byen, skal døy av sverd, hungersnaud og pest. Men den som går ut og gjev seg over til kaldearane som kringsett dykk, skal leva og berga livet sitt.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Uttrykket וְהָיְתָה־לּוֹ נַפְשׁוֹ לְשָׁלָל er eit fast uttrykk i Jeremia som betyr 'livet hans skal vera hans krigsbytte'. 'Berga livet sitt' er ei forenkling som mister den biletlege krafta i originalteksten."
+      },
+      {
+        "text": "Men den som går ut og gjev seg over til kaldearane som kringsett dykk, skal leva, og livet hans skal vera hans krigsbytte.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

@@ -57,7 +57,7 @@
     "bookId": 2,
     "chapterId": 7,
     "verseId": 9,
-    "text": "«Når farao seier til dykk: 'Vis eit under!'",
+    "text": "«Når farao seier til dykk: 'Vis eit under!' – då skal du seia til Aron: 'Ta staven din og kast han framfor farao, så skal han verta til ein drage.'»",
     "versions": [
       {
         "text": "«Når farao seier til dykk: 'Gjer eit under!' – då skal du seia til Aron: 'Ta staven din og kast han framfor farao, så skal han verta til ein slange.'»",
@@ -68,6 +68,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske תְּנוּ לָכֶם מוֹפֵת tyder bokstavleg 'gjev eit teikn/under for dykk sjølve', altså 'vis eit under'. 'Gjer eit under' er ikkje feil, men 'vis eit under' er meir presist. Sidan dette verset allereie har éi tidlegare endring (slange→drage), bør ein vera varsam, men denne justeringa gjeld ein annan del av verset."
+      },
+      {
+        "text": "«Når farao seier til dykk: 'Vis eit under!'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

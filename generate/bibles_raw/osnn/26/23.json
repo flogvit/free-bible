@@ -21,13 +21,20 @@
     "bookId": 26,
     "chapterId": 23,
     "verseId": 4,
-    "text": "Namna deira var: Samaria er Ohola, og Jerusalem er Oholiba.",
+    "text": "Namna deira var Ohola, den eldste, og Oholiba, syster hennar. Dei vart mine og fødde søner og døtrer. Namna deira var: Samaria er Ohola, og Jerusalem er Oholiba.",
     "versions": [
       {
         "text": "Namna deira var Ohola, den eldste, og Oholiba, syster hennar. Dei vart mine og fødde søner og døtrer. Namna deira tyder: Ohola er Samaria, og Oholiba er Jerusalem.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Den hebraiske teksten seier 'Samaria er Ohola, og Jerusalem er Oholiba' – det er byane som vert identifiserte med namna, ikkje omvendt. Dessutan legg den noverande omsetjinga til ordet 'tyder' som ikkje finst i originalen. Rekkjefølgja bør spegla originalen."
+      },
+      {
+        "text": "Namna deira var: Samaria er Ohola, og Jerusalem er Oholiba.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

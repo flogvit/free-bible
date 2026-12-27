@@ -91,13 +91,20 @@
     "bookId": 23,
     "chapterId": 29,
     "verseId": 10,
-    "text": "Han har attlukka augo dykkar – profetane, og han har tildekt hovuda dykkar – sjåarane.",
+    "text": "For Herren har aust over dykk ei ånd av djup søvn. Han har attlukka augo dykkar – profetane, og han har tildekt hovuda dykkar – sjåarane.",
     "versions": [
       {
         "text": "For Herren har aust over dykk ei ånd av djup søvn. Han har attlete augo dykkar – profetane, og han har tildekt hovuda dykkar – sjåarane.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Det hebraiske וַיְעַצֵּם tyder 'lukka att' (frå עצם = å lukka). Ordet 'attlete' kan oppfattast som det motsette ('opna/løfta opp'). 'Attlukka' er meir eintydig på nynorsk for tydinga 'lukka saman/til'."
+      },
+      {
+        "text": "Han har attlukka augo dykkar – profetane, og han har tildekt hovuda dykkar – sjåarane.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

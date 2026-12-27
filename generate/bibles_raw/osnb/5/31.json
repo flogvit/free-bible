@@ -93,13 +93,20 @@
     "bookId": 5,
     "chapterId": 31,
     "verseId": 14,
-    "text": "Herren sa til Moses: «Se, dine dager nærmer seg sin ende. Kall på Josva og still dere fram i telthelligdommen, så skal jeg gi ham mitt oppdrag.»",
+    "text": "Herren sa til Moses: «Se, dine dager nærmer seg sin ende. Kall på Josva og still dere fram i telthelligdommen, så skal jeg gi ham mitt oppdrag.» Så gikk Moses og Josva og stilte seg fram i telthelligdommen.",
     "versions": [
       {
         "text": "Herren sa til Moses: «Se, dagen for din død nærmer seg. Kall på Josva og still dere fram i telthelligdommen, så skal jeg gi ham mitt oppdrag.» Så gikk Moses og Josva og stilte seg fram i telthelligdommen.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "The Hebrew הֵן קָרְבוּ יָמֶיךָ לָמוּת says 'your days to die are drawing near' (plural 'days'), not 'the day of your death is approaching'. The current translation changes the nuance from 'your remaining days are few' to a specific death-day."
+      },
+      {
+        "text": "Herren sa til Moses: «Se, dine dager nærmer seg sin ende. Kall på Josva og still dere fram i telthelligdommen, så skal jeg gi ham mitt oppdrag.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

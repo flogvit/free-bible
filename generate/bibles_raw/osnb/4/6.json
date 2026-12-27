@@ -75,13 +75,20 @@
     "bookId": 4,
     "chapterId": 6,
     "verseId": 13,
-    "text": "Den dagen hans innvielsestid er fullført, skal han komme til inngangen av møteteltet.",
+    "text": "Dette er loven for nasireeren: Den dagen hans innvielsestid er fullført, skal han komme til inngangen av møteteltet.",
     "versions": [
       {
         "text": "Dette er loven for nasireeren: Den dagen hans innvielsestid er fullført, skal han føres til inngangen av møteteltet.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske יָבִיא אֹתוֹ kan bety 'han skal bringe seg selv' (eller 'han skal bringe ham'), men den passive formen 'skal han føres' er unødvendig passiv. Subjektet handler aktivt i konteksten."
+      },
+      {
+        "text": "Den dagen hans innvielsestid er fullført, skal han komme til inngangen av møteteltet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

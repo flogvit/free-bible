@@ -120,13 +120,20 @@
     "bookId": 38,
     "chapterId": 14,
     "verseId": 12,
-    "text": "Kjøttet skal råtne på kroppen mens de ennå står på føttene, øynene skal råtne i sine huler, og tungen skal råtne i munnen deres.",
+    "text": "Og dette er den plagen Herren skal slå alle folkene med som har kjempet mot Jerusalem: Kjøttet skal råtne på kroppen mens de ennå står på føttene, øynene skal råtne i sine huler, og tungen skal råtne i munnen deres.",
     "versions": [
       {
         "text": "Og dette er den plagen Herren skal slå alle folkene med som har kjempet mot Jerusalem: Kjøttet deres skal råtne mens de ennå står på føttene, øynene skal råtne i sine huler, og tungen skal råtne i munnen deres.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Hebraisk veksler mellom entall (בְּשָׂרוֹ 'hans kjøtt') og flertall. Nåværende oversettelse er akseptabel med flertallsform, men 'kjøttet deres skal råtne' kan misforstås. Det hebraiske uttrykker at kjøttet skal råtne på dem (på den enkelte) mens de står. 'Kjøttet skal råtne på kroppen' tydeliggjør dette bedre."
+      },
+      {
+        "text": "Kjøttet skal råtne på kroppen mens de ennå står på føttene, øynene skal råtne i sine huler, og tungen skal råtne i munnen deres.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ],
     "source": "tanach"

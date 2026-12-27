@@ -107,13 +107,20 @@
     "bookId": 6,
     "chapterId": 7,
     "verseId": 13,
-    "text": "Reis deg og la folket hellige seg. Si: «Hellige dere til i morgen!»",
+    "text": "Reis deg og la folket hellige seg. Si: «Hellige dere til i morgen!» For så sier Herren, Israels Gud: Det er bannlyst gods midt iblant deg, Israel. Du kan ikke stå deg mot dine fiender før dere har fjernet det bannlyste fra deres midte.",
     "versions": [
       {
         "text": "Reis deg og la folket hellige seg. Si: Hellige dere til i morgen! For så sier Herren, Israels Gud: Det er bannlyst gods midt iblant deg, Israel. Du kan ikke stå deg mot dine fiender før dere har fjernet det bannlyste fra deres midte.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Direkte tale bør markeres med anførselstegn for konsistens med resten av oversettelsen."
+      },
+      {
+        "text": "Reis deg og la folket hellige seg. Si: «Hellige dere til i morgen!»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

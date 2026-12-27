@@ -17,7 +17,7 @@ const OWN = ['osnb', 'osnn', 'osen', 'oses'];
 
 /** A note written into verse text, in any of the forms that were found. */
 export const INLINE_NOTE =
-  /\[\s*\*?\s*(?:Footnote|Fotnote|Nota|Note)\s*:|\[\*|\[\^[\w-]+\]|<fn>|(?:^|\n\n)\s*\*\S|\*[ \t]+\*\S/i;
+  /\[\s*\*?\s*(?:Footnote|Fotnote|Nota|Note)\s*:|\[\*|\[\^|<\/?(?:fn|f|note)>|\[fn\b|\^|\\[nu]|\bFootnote:|(?:^|\n\n)\s*\*\S|\*[ \t]+\*\S/i;
 
 describe("own translations: no notes in the verse text", () => {
   for (const ed of OWN) {
@@ -38,6 +38,20 @@ describe("own translations: no notes in the verse text", () => {
     }, 60_000);
   }
 
+  it('no English word slipped into the Norwegian text', () => {
+    const found: string[] = [];
+    for (const ed of ['osnb', 'osnn']) {
+      for (const b of readdirSync(join(rawDir, ed)).filter((b) => /^\d+$/.test(b))) {
+        for (const f of readdirSync(join(rawDir, ed, b)).filter((f) => f.endsWith('.json'))) {
+          for (const v of JSON.parse(readFileSync(join(rawDir, ed, b, f), 'utf8'))) {
+            if (/satisf/i.test(v.text)) found.push(`${ed} ${b}:${f.replace('.json', '')}:${v.verseId}`);
+          }
+        }
+      }
+    }
+    expect(found).toEqual([]);
+  }, 60_000);
+
   it('the pattern knows every form that was found', () => {
     for (const s of [
       'death,* I fear [*Footnote: Or "the darkest valley"]',
@@ -50,6 +64,15 @@ describe("own translations: no notes in the verse text", () => {
       'Cabul, a name\n\n*Cabul sounds like',
       "armor?*  *Or 'within his double bridle'",
       'it?"* [*Or "What advantage"]',
+      'honor.<note>Or "than the angels"</note>',
+      'faces.<f>Hebrew: back.</f>',
+      'Lord.[fn: The Hebrew word]',
+      'he had pitched his tent.[fn]',
+      'Helkath-hazzurim.^[The name means "field of flints."]',
+      'the third.[^ The Hebrew text]',
+      'when we call.^f',
+      'sheminith.\\u1d43 A psalm',
+      'cannot be counted.\n\nFootnote: Literally',
     ]) {
       expect(INLINE_NOTE.test(s), s).toBe(true);
     }

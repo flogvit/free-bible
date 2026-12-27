@@ -191,13 +191,20 @@
     "bookId": 6,
     "chapterId": 6,
     "verseId": 25,
-    "text": "Men Rahab, skjøkja, og heile farshuset hennar og alle som høyrde henne til, lét Josva leva.",
+    "text": "Men Rahab, skjøkja, og heile farshuset hennar og alle som høyrde henne til, lét Josva leva. Ho har budd midt i Israel til denne dag, fordi ho gøymde bodbærarane som Josva sende for å speida ut Jeriko.",
     "versions": [
       {
         "text": "Men Rahab, skjøkja, og heile hennar fars hus og alle som høyrde henne til, lét Josva leva. Ho har budd midt i Israel til denne dag, fordi ho gøymde bodbærarane som Josva sende for å speida ut Jeriko.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "'Heile hennar fars hus' er tungt og unaturleg nynorsk. 'Heile farshuset hennar' er meir idiomatisk og lettlese, samstundes som det dekkjer det hebraiske בֵּית אָבִיהָ."
+      },
+      {
+        "text": "Men Rahab, skjøkja, og heile farshuset hennar og alle som høyrde henne til, lét Josva leva.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

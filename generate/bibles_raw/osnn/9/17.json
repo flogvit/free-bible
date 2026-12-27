@@ -291,13 +291,20 @@
     "bookId": 9,
     "chapterId": 17,
     "verseId": 39,
-    "text": "David spente sverdet utanpå krigsdrakta og prøvde å gå, for han hadde ikkje prøvd det før.",
+    "text": "David spente sverdet utanpå krigsdrakta og prøvde å gå, for han hadde ikkje prøvd det før. David sa til Saul: «Eg kan ikkje gå med dette, for eg har ikkje prøvd det.» Så tok David det av seg.",
     "versions": [
       {
         "text": "David spente sverdet utanpå kappa og prøvde å gå, for han hadde ikkje prøvd det før. David sa til Saul: «Eg kan ikkje gå med dette, for eg har ikkje prøvd det.» Så tok David det av seg.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske 'מַדָּיו' refererer til kleda/krigsdrakta (same ord som i vers 38 der Saul kledde David i si drakt). 'Kappa' er upresis; 'krigsdrakta' knyter betre an til konteksten."
+      },
+      {
+        "text": "David spente sverdet utanpå krigsdrakta og prøvde å gå, for han hadde ikkje prøvd det før.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

@@ -59,13 +59,20 @@
     "bookId": 26,
     "chapterId": 19,
     "verseId": 9,
-    "text": "De førte ham dit i festninger, for at hans røst ikke mer skulle høres på Israels fjell.",
+    "text": "De satte ham i bur med kroker og førte ham til kongen av Babel. De førte ham dit i festninger, for at hans røst ikke mer skulle høres på Israels fjell.",
     "versions": [
       {
         "text": "De satte ham i bur med kroker og førte ham til kongen av Babel. De førte ham bort i fangenskap, for at hans røst ikke mer skulle høres på Israels fjell.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske 'בַּמְּצֹדוֹת' betyr 'i festninger/borger', ikke generelt 'i fangenskap'. Babel hadde festninger der fanger ble holdt. 'Festninger' er mer presist enn 'fangenskap'."
+      },
+      {
+        "text": "De førte ham dit i festninger, for at hans røst ikke mer skulle høres på Israels fjell.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

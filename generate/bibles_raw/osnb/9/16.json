@@ -121,13 +121,20 @@
     "bookId": 9,
     "chapterId": 16,
     "verseId": 16,
-    "text": "La vår herre si det, så skal dine tjenere som står foran deg, søke etter en mann som kan spille på harpe.",
+    "text": "«La vår herre si det, så skal dine tjenere som står foran deg, søke etter en mann som kan spille på harpe. Når den onde ånden fra Gud kommer over deg, kan han spille, og det vil bli bedre med deg.»",
     "versions": [
       {
         "text": "La vår herre befale sine tjenere som står foran deg, å søke etter en mann som kan spille på harpe. Når den onde ånden fra Gud kommer over deg, kan han spille, og det vil bli bedre med deg.»",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Den hebraiske teksten sier 'la vår herre si (det), (og) dine tjenere som er foran deg, skal søke'. Teksten har עֲבָדֶיךָ (dine tjenere) som subjekt for 'søke', ikke 'sine tjenere'. Dessuten er verbet יֹאמַר 'si/befale' og deretter יְבַקְשׁוּ 'de skal søke' – strukturen er 'si det, og tjenerne dine skal søke', ikke 'befale sine tjenere å søke'."
+      },
+      {
+        "text": "La vår herre si det, så skal dine tjenere som står foran deg, søke etter en mann som kan spille på harpe.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

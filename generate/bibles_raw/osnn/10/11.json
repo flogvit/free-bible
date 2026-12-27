@@ -53,13 +53,20 @@
     "bookId": 10,
     "chapterId": 11,
     "verseId": 8,
-    "text": "Uria gjekk ut frå kongspalasset, og det følgde ei gåve frå kongen etter han.",
+    "text": "Så sa David til Uria: «Gå heim til huset ditt og vask føtene dine.» Uria gjekk ut frå kongspalasset, og det følgde ei gåve frå kongen etter han.",
     "versions": [
       {
         "text": "Så sa David til Uria: «Gå heim til huset ditt og vask føtene dine.» Uria gjekk ut frå kongspalasset, og ei gåve frå kongen vart send etter han.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske וַתֵּצֵא אַחֲרָיו מַשְׂאַת הַמֶּלֶךְ seier bokstavleg at gåva 'gjekk ut etter han', dvs. følgde etter han. 'Vart send' er ei tolking som ikkje finst i teksten. 'Det følgde ei gåve etter han' er nærare originalen."
+      },
+      {
+        "text": "Uria gjekk ut frå kongspalasset, og det følgde ei gåve frå kongen etter han.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

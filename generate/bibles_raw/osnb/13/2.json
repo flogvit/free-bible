@@ -15,13 +15,20 @@
     "bookId": 13,
     "chapterId": 2,
     "verseId": 3,
-    "text": "Judas sønner var Er, Onan og Sjela. Disse tre fikk han med Sjuas datter, kanaaneerkvinnen.",
+    "text": "Judas sønner var Er, Onan og Sjela. Disse tre fikk han med Sjuas datter, kanaaneerkvinnen. Men Er, Judas førstefødte, var ond i Herrens øyne, og han lot ham dø.",
     "versions": [
       {
         "text": "Judas sønner var Er, Onan og Sjela. Disse tre fikk han med Sjuas datter, kanaaneerkvinnnen. Men Er, Judas førstefødte, var ond i Herrens øyne, og han lot ham dø.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Det er en stavefeil: 'kanaaneerkvinnnen' har tre n-er, det skal være 'kanaaneerkvinnen' med to n-er."
+      },
+      {
+        "text": "Judas sønner var Er, Onan og Sjela. Disse tre fikk han med Sjuas datter, kanaaneerkvinnen.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

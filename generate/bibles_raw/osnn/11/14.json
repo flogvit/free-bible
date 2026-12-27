@@ -33,13 +33,20 @@
     "bookId": 11,
     "chapterId": 14,
     "verseId": 6,
-    "text": "Kom inn, kona til Jeroboam! Kvifor gjev du deg ut for å vera ei anna? Eg er send til deg med ein hard bodskap.",
+    "text": "Då Ahia høyrde lyden av stega hennar i døra, sa han: «Kom inn, kona til Jeroboam! Kvifor gjev du deg ut for å vera ei anna? Eg er send til deg med ein hard bodskap.",
     "versions": [
       {
         "text": "Då Ahia høyrde lyden av stega hennar i døra, sa han: «Kom inn, kona til Jeroboam! Kvifor gjev du deg ut for å vera ei anna? Eg er send til deg med eit hardt bodskap.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "'Bodskap' er hankjønn på nynorsk, så det skal vera 'ein hard bodskap', ikkje 'eit hardt bodskap'."
+      },
+      {
+        "text": "Kom inn, kona til Jeroboam! Kvifor gjev du deg ut for å vera ei anna? Eg er send til deg med ein hard bodskap.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

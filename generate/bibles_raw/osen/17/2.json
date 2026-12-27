@@ -162,13 +162,20 @@
     "bookId": 17,
     "chapterId": 2,
     "verseId": 23,
-    "text": "The matter was investigated and confirmed, and the two men were hanged on a pole.",
+    "text": "The matter was investigated and confirmed, and the two men were hanged on a pole. And it was recorded in the book of the chronicles in the king's presence.",
     "versions": [
       {
         "text": "The matter was investigated and confirmed, and the two men were hanged on a gallows. And it was recorded in the book of the chronicles in the king's presence.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "The Hebrew term simply means \"tree/wood,\" and the Persian practice was likely impalement or exposure on a pole rather than hanging on a modern-style gallows. A brief footnote helps the reader without changing the familiar rendering."
+      },
+      {
+        "text": "The matter was investigated and confirmed, and the two men were hanged on a pole.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ],
     "footnotes": [

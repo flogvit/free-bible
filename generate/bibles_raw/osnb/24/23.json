@@ -69,13 +69,20 @@
     "bookId": 24,
     "chapterId": 23,
     "verseId": 12,
-    "text": "For jeg vil bringe ulykke over dem i straffens år, sier Herren.",
+    "text": "Derfor skal deres vei bli som glatte stier i mørket. De skal bli støtt ned og falle der. For jeg vil bringe ulykke over dem i straffens år, sier Herren.",
     "versions": [
       {
         "text": "Derfor skal deres vei bli som glatte stier i mørket. De skal bli støtt ned og falle der. For jeg vil bringe ulykke over dem i deres straffens år, sier Herren.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "'Deres straffens år' er grammatisk klønete på norsk. 'Straffens år' er tilstrekkelig og naturlig, og שְׁנַת פְּקֻדָּתָם betyr 'året for deres straff/hjemsøkelse' – possessivet ligger allerede implisitt i konteksten."
+      },
+      {
+        "text": "For jeg vil bringe ulykke over dem i straffens år, sier Herren.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

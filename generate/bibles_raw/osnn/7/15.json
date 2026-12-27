@@ -57,13 +57,20 @@
     "bookId": 7,
     "chapterId": 15,
     "verseId": 8,
-    "text": "Han slo dei sund, legg over lår, med eit veldig slag.",
+    "text": "Han slo dei sund, legg over lår, med eit veldig slag. Så gjekk han ned og busette seg i fjellkløfta ved Etam.",
     "versions": [
       {
         "text": "Han slo dei sund, legg og lår, med eit veldig slag. Så gjekk han ned og busette seg i fjellkløfta ved Etam.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Det hebraiske uttrykket 'shoq al-yarekh' tyder bokstavleg 'legg over lår' (dvs. totalt, grundig), ikkje 'legg og lår'. Preposisjonen 'al' (על) tyder 'over/på', ikkje 'og'. Dette er eit idiomatisk uttrykk som bør attgjevast med 'legg over lår'."
+      },
+      {
+        "text": "Han slo dei sund, legg over lår, med eit veldig slag.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

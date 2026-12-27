@@ -73,13 +73,20 @@
     "bookId": 10,
     "chapterId": 17,
     "verseId": 9,
-    "text": "Sjå, no har han nok gøymt seg i ei av gropene eller ein annan stad.",
+    "text": "Sjå, no har han nok gøymt seg i ei av gropene eller ein annan stad. Om nokre av våre fell i det første åtaket, vil folk høyra om det og seia: 'Det er blitt eit nederlag for dei som følgjer Absalom.'",
     "versions": [
       {
         "text": "Sjå, no har han nok gøymt seg i ei hole eller ein annan stad. Om nokre av våre fell i det første åtaket, vil folk høyra om det og seia: 'Det er blitt eit nederlag for dei som følgjer Absalom.'",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske 'הַפְּחָתִים' tyder 'groper/grøfter', ikkje 'hole' (som ville vore 'מְעָרָה'). 'Groper' er meir presist."
+      },
+      {
+        "text": "Sjå, no har han nok gøymt seg i ei av gropene eller ein annan stad.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

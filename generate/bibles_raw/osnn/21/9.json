@@ -53,13 +53,20 @@
     "bookId": 21,
     "chapterId": 9,
     "verseId": 6,
-    "text": "Dei har aldri meir nokon del i alt det som skjer under sola.",
+    "text": "Både kjærleiken deira og hatet deira og misunninga deira er alt borte. Dei har aldri meir nokon del i alt det som skjer under sola.",
     "versions": [
       {
         "text": "Både kjærleiken deira og hatet deira og misunninga deira er alt borte. Dei har ikkje lenger nokon del i det som hender under sola, til evig tid.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Uttrykket לְעוֹלָם modifiserer 'ikkje lenger nokon del', ikkje tida. 'Aldri meir' gjev ei meir naturleg attgjeving. 'Alt det som skjer' er nærare כְּכֹל אֲשֶׁר נַעֲשָׂה. Den noverande plasseringa 'til evig tid' på slutten kan verka kunstig."
+      },
+      {
+        "text": "Dei har aldri meir nokon del i alt det som skjer under sola.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

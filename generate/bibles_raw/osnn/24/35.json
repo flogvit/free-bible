@@ -57,13 +57,20 @@
     "bookId": 24,
     "chapterId": 35,
     "verseId": 8,
-    "text": "Vi har lydt Jonadab, son til Rekab, stamfaren vår, i alt han baud oss.",
+    "text": "Vi har lydt Jonadab, son til Rekab, stamfaren vår, i alt han baud oss. Vi drikk aldri vin, korkje vi sjølve, konene våre, sønene våre eller døtrene våre.",
     "versions": [
       {
         "text": "Vi har lydt Jonadab, son til Rekab, vår stamfar, i alt han baud oss. Vi drikk aldri vin, korkje vi sjølve, konene våre, sønene våre eller døtrene våre.",
         "type": "error",
         "severity": "major",
         "explanation": "I vers 6 vart 'vår stamfar' endra til 'stamfaren vår' nettopp for konsistens med vers 8, 10 og 18. Men vers 8 har framleis 'vår stamfar' i staden for 'stamfaren vår'. For å vera konsekvent bør dette rettast."
+      },
+      {
+        "text": "Vi har lydt Jonadab, son til Rekab, stamfaren vår, i alt han baud oss.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

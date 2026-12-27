@@ -471,7 +471,7 @@
     "bookId": 5,
     "chapterId": 28,
     "verseId": 68,
-    "text": "Herren skal føra deg tilbake til Egypt på skip, den vegen eg sa til deg at du aldri meir skulle sjå.",
+    "text": "Herren skal føra deg tilbake til Egypt på skip, den vegen eg sa til deg at du aldri meir skulle sjå. Der skal de selja dykk sjølve til fiendane dykkar som slavar og slavekvinner, men ingen vil kjøpa dykk.",
     "versions": [
       {
         "text": "Herren skal føra deg tilbake til Egypt på skip, den vegen eg sa du aldri meir skulle sjå. Der skal de by dykk fram til sal for fiendane dykkar som slavar og slavekvinner, men ingen vil kjøpa dykk.",
@@ -482,6 +482,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske 'אָמַרְתִּי לְךָ' tyder 'eg sa til deg'. Uttrykket 'til deg' (לְךָ) er med i originalteksten og bør takast med for fullstendig attgiving."
+      },
+      {
+        "text": "Herren skal føra deg tilbake til Egypt på skip, den vegen eg sa til deg at du aldri meir skulle sjå.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

@@ -256,13 +256,20 @@
     "bookId": 43,
     "chapterId": 7,
     "verseId": 35,
-    "text": "Vil han kanskje gå til dei spreidde mellom grekarane, og undervisa grekarane?",
+    "text": "Då sa jødane seg imellom: «Kvar vil han gå, sidan vi ikkje skal finna han? Vil han kanskje gå til dei spreidde mellom grekarane, og undervisa grekarane?»",
     "versions": [
       {
         "text": "Då sa jødane seg imellom: «Kvar vil han gå, sidan vi ikkje skal finna han? Vil han kanskje gå til jødane som er spreidde mellom grekarane, og undervisa grekarane?",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske τὴν διασπορὰν τῶν Ἑλλήνων ('diasporaen blant grekarane') nemner ikkje eksplisitt 'jødane'. Det refererer til dei (jødane) som er spreidde, men å leggja til 'jødane' er tolkande tillegg. 'Dei spreidde mellom grekarane' er meir teksttru og framleis forståeleg."
+      },
+      {
+        "text": "Vil han kanskje gå til dei spreidde mellom grekarane, og undervisa grekarane?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

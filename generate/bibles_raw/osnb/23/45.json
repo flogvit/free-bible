@@ -115,13 +115,20 @@
     "bookId": 23,
     "chapterId": 45,
     "verseId": 13,
-    "text": "Han skal bygge min by og sette mine fanger fri, ikke for betaling og ikke for bestikkelse, sier Herren, hærskarenes Gud.",
+    "text": "Jeg har vakt ham opp i rettferdighet, og alle hans veier vil jeg gjøre jevne. Han skal bygge min by og sette mine fanger fri, ikke for betaling og ikke for bestikkelse, sier Herren, hærskarenes Gud.",
     "versions": [
       {
         "text": "Jeg har vakt ham opp i rettferdighet, og alle hans veier vil jeg gjøre jevne. Han skal bygge min by og sende mine bortførte hjem, ikke for betaling og ikke for bestikkelse, sier Herren, hærskarenes Gud.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "גָלוּתִי betyr 'mine bortførte/fanger' og יְשַׁלֵּחַ betyr 'slippe fri/sende bort'. 'Sette mine fanger fri' er en mer nøyaktig og naturlig gjengivelse enn 'sende mine bortførte hjem'. Teksten sier ikke eksplisitt 'hjem'."
+      },
+      {
+        "text": "Han skal bygge min by og sette mine fanger fri, ikke for betaling og ikke for bestikkelse, sier Herren, hærskarenes Gud.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ]
   },

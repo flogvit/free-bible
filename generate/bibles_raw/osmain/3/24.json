@@ -111,13 +111,20 @@
     "bookId": 3,
     "chapterId": 24,
     "verseId": 11,
-    "text": "Den israelittiske kvinnens sønn spottet Navnet og forbannet.",
+    "text": "Den israelittiske kvinnens sønn spottet Navnet og forbannet. Da førte de ham til Moses. Hans mor het Sjelomit, datter av Dibri, fra Dans stamme.",
     "versions": [
       {
         "text": "Den israelittiske kvinnens sønn spottet Navnet og forbannet det. Da førte de ham til Moses. Hans mor het Sjelomit, datter av Dibri, fra Dans stamme.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske verbet 'ויקלל' står uten objekt i grunnteksten. Å legge til 'det' er en tolkning. Det kan beholdes for klarhetens skyld, men strengt sett har originalen bare 'og forbannet' uten eksplisitt objekt."
+      },
+      {
+        "text": "Den israelittiske kvinnens sønn spottet Navnet og forbannet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
       }
     ],
     "source": "tanach"
