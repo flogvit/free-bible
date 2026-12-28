@@ -1509,7 +1509,7 @@ interface JudgeVerdict {
     otherDefensible: boolean;
 }
 
-const JUDGE_SCHEMA = {
+export const JUDGE_SCHEMA = {
     type: 'object',
     properties: {
         verdicts: {
@@ -1532,7 +1532,7 @@ const JUDGE_SCHEMA = {
     additionalProperties: false,
 };
 
-function getJudgePrompt(language: string, style: string, body: string): string {
+export function getJudgePrompt(language: string, style: string, body: string): string {
     const styleDescription = style === 'oral'
         ? 'optimized for oral reading with natural rhythm and flow'
         : 'modern and easy to read while being theologically correct';
@@ -1617,7 +1617,7 @@ export async function retranslateVerdicts(language: string, style: string, bookI
  * How badly the «» in a chapter fail to pair up: once for every closing mark with nothing
  * open, plus whatever is still open at the end. 0 for a chapter where every quote closes.
  */
-function quoteTrouble(verses: Verse[]): number {
+export function quoteTrouble(verses: Verse[]): number {
     let depth = 0;
     let trouble = 0;
     for (const v of verses) {

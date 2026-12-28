@@ -1,0 +1,655 @@
+{
+ "method": "pair",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "changes": [
+  {
+   "t": "osnn",
+   "b": 10,
+   "c": 11,
+   "v": 16,
+   "before": "Medan Joab beleira byen, plasserte han Uria på den staden der han meinte at det trongst tapre krigarar.",
+   "after": "Medan Joab beleira byen, plasserte han Uria på den staden der han visste at det var tapre krigarar.",
+   "reason": "Grunnteksten seier at Joab visste at det stod tapre krigarar der, ikkje at han meinte det trongst slike."
+  },
+  {
+   "t": "osnn",
+   "b": 10,
+   "c": 11,
+   "v": 23,
+   "before": "Bodbringaren sa til David: «Mennene fekk overtaket på oss og kom ut mot oss på marka, men dei dreiv oss tilbake til byporten.",
+   "after": "Bodbringaren sa til David: «Mennene fekk overtaket på oss og kom ut mot oss på marka, men vi dreiv dei tilbake heilt til byporten.",
+   "reason": "Subjekt og objekt er bytte om: Det var Davids menn som dreiv fienden tilbake til porten."
+  },
+  {
+   "t": "osnn",
+   "b": 10,
+   "c": 11,
+   "v": 24,
+   "before": "Då skaut bogeskytrarane på tenarane dine frå muren, og nokre av kongens tenarar døydde. Også tenaren din, hetitten Uria, er død.»",
+   "after": "Då skaut bogeskyttarane på tenarane dine frå muren, og nokre av kongens tenarar døydde. Også tenaren din, hetitten Uria, er død.»",
+   "reason": "Feilstaving: Ordet heiter «bogeskyttar», i bunden form fleirtal «bogeskyttarane»."
+  },
+  {
+   "t": "osnb",
+   "b": 20,
+   "c": 16,
+   "v": 29,
+   "before": "En voldelig mann lokker sin neste og følger ham inn på en vei som ikke er god.",
+   "after": "En voldelig mann lokker sin neste og fører ham inn på en vei som ikke er god.",
+   "reason": "Hebraisk «holikho» betyr at han leder nesten av sted, ikke at han følger ham."
+  },
+  {
+   "t": "osnb",
+   "b": 20,
+   "c": 16,
+   "v": 31,
+   "before": "Grått hår er en ærekrone; den finnest på rettferdighetens vei.",
+   "after": "Grått hår er en ærekrone; den finnes på rettferdighetens vei.",
+   "reason": "«Finnest» er ikke en bokmålsform; det heter «finnes»."
+  },
+  {
+   "t": "osnb",
+   "b": 9,
+   "c": 26,
+   "v": 1,
+   "before": "Sifittene kom til Saul i Gibea og sa: «David holder seg skjult på Hakila-høyden, som ligger mot ødemarken.»",
+   "after": "Sifittene kom til Saul i Gibea og sa: «Holder ikke David seg skjult på Hakila-høyden, som ligger mot ødemarken?»",
+   "reason": "Grunnteksten har et spørsmål (הֲלוֹא), men oversettelsen har gjort det til en påstand."
+  },
+  {
+   "t": "osnb",
+   "b": 9,
+   "c": 26,
+   "v": 12,
+   "before": "David tok spydet og vannkrukken ved Sauls hode, og han gikk sin vei. Ingen så det, ingen visste om det, og ingen våknet, for de sov alle sammen. En dyp søvn fra Herren hadde falt over dem.",
+   "after": "David tok spydet og vannkrukken ved Sauls hode, og de gikk sin vei. Ingen så det, ingen visste om det, og ingen våknet, for de sov alle sammen. En dyp søvn fra Herren hadde falt over dem.",
+   "reason": "Verbet וַיֵּלְכוּ er flertall: både David og Abisjai gikk."
+  },
+  {
+   "t": "osnb",
+   "b": 9,
+   "c": 26,
+   "v": 19,
+   "before": "Må min herre kongen nå høre på sin tjeners ord: Hvis det er Herren som har egget deg opp mot meg, la ham da motta duften av et grønn-offer! Men hvis det er mennesker, så være de forbannet for Herrens ansikt! For de har drevet meg bort i dag, så jeg ikke får del i Herrens arv. De sier: Gå og tjen andre guder!",
+   "after": "Må min herre kongen nå høre på sin tjeners ord: Hvis det er Herren som har egget deg opp mot meg, la ham da motta duften av et grødeoffer! Men hvis det er mennesker, så være de forbannet for Herrens ansikt! For de har drevet meg bort i dag, så jeg ikke får del i Herrens arv. De sier: Gå og tjen andre guder!",
+   "reason": "«Grønn-offer» er ikke et norsk ord; offeret heter «grødeoffer»."
+  },
+  {
+   "t": "osnb",
+   "b": 9,
+   "c": 26,
+   "v": 23,
+   "before": "Herren vil lønne enhver for hans rettferdighet og troskap. I dag ga Herren deg i min hånd, men jeg kunne ikke legge hånd på Herrens salvede.",
+   "after": "Herren vil lønne enhver for hans rettferdighet og troskap. I dag ga Herren deg i min hånd, men jeg ville ikke legge hånd på Herrens salvede.",
+   "reason": "Verbet אָבִיתִי betyr «ville», ikke «kunne»; David valgte å la være."
+  },
+  {
+   "t": "osnb",
+   "b": 9,
+   "c": 26,
+   "v": 24,
+   "before": "Og se, så dyrebart som ditt liv var for meg, så dyrebart skal mitt liv være i Herrens øyne, og han skal fri meg fra all nød.»",
+   "after": "Og se, så dyrebart som ditt liv var for meg i dag, så dyrebart skal mitt liv være i Herrens øyne, og han skal fri meg fra all nød.»",
+   "reason": "Tidsuttrykket «i dag» (הַיּוֹם הַזֶּה) er utelatt."
+  },
+  {
+   "t": "osnn",
+   "b": 9,
+   "c": 26,
+   "v": 19,
+   "before": "Høyr no, herre konge, på orda til tenaren din: Om det er Herren som har eggja deg opp mot meg, lat han ta imot ei grødeoffergåve. Men om det er menneske, så ver dei forbanna for Herrens åsyn, for dei har drive meg bort i dag så eg ikkje får del i Herrens arv, og dei seier: 'Gå og ten andre gudar!'",
+   "after": "Høyr no, herre konge, på orda til tenaren din: Om det er Herren som har eggja deg opp mot meg, lat han ta imot ei grødeoffergåve. Men om det er menneske, så vere dei forbanna for Herrens åsyn, for dei har drive meg bort i dag så eg ikkje får del i Herrens arv, og dei seier: 'Gå og ten andre gudar!'",
+   "reason": "Ønskjeforma (konjunktiv) er «vere», medan «ver» er imperativ og ikkje kan stå til «dei»."
+  },
+  {
+   "t": "osnn",
+   "b": 19,
+   "c": 73,
+   "v": 4,
+   "before": "For dei har ingen plager fram til sin død, kroppen deira er frisk og sterkt.",
+   "after": "For dei har ingen plager fram til sin død, kroppen deira er frisk og sterk.",
+   "reason": "«Kroppen» er hankjønn, så adjektivet skal være «sterk», ikke intetkjønnsformen «sterkt»."
+  },
+  {
+   "t": "osnn",
+   "b": 19,
+   "c": 73,
+   "v": 10,
+   "before": "Difor vender folket deira seg hit, og dei drikk vatn i fulle drag.",
+   "after": "Difor vender folket hans seg hit, og dei drikk vatn i fulle drag.",
+   "reason": "Grunnteksten har entall «hans folk» (עַמּוֹ), ikke «deira»."
+  },
+  {
+   "t": "osnn",
+   "b": 19,
+   "c": 73,
+   "v": 13,
+   "before": "Har eg då halde hjartet mitt reint til inga nytte og vaska hendene mine i uskuld?",
+   "after": "Til inga nytte har eg då halde hjartet mitt reint og vaska hendene mine i uskuld.",
+   "reason": "Grunnteksten er et utsagn (אַךְ־רִיק), men er her gjort om til et spørsmål."
+  },
+  {
+   "t": "osnn",
+   "b": 19,
+   "c": 73,
+   "v": 14,
+   "before": "Eg har vore plaga, og kvar morgon har eg vorte refsa.",
+   "after": "Eg har vore plaga heile dagen, og kvar morgon har eg vorte refsa.",
+   "reason": "«Hele dagen» (כָּל־הַיּוֹם) er utelatt."
+  },
+  {
+   "t": "osnn",
+   "b": 19,
+   "c": 73,
+   "v": 15,
+   "before": "Hadde eg sagt: «Eg vil tala slik,» då hadde ætta av borna dine svike meg.",
+   "after": "Hadde eg sagt: «Eg vil tala slik», då hadde eg svike ætta av borna dine.",
+   "reason": "Kommaet skal stå etter det avsluttende anførselstegnet på norsk. | Subjekt og objekt er byttet om: Det er taleren som ville ha sveket slekten av Guds barn."
+  },
+  {
+   "t": "osnn",
+   "b": 19,
+   "c": 73,
+   "v": 20,
+   "before": "Som ein draum når ein vaknar, slik foraktar du, Herre, biletet av dei når du reiser deg i byen.",
+   "after": "Som ein draum når ein vaknar, slik foraktar du, Herre, biletet av dei når du vaknar.",
+   "reason": "בָּעִיר betyr her «når du våkner», parallelt med drømmebildet, ikke «i byen»."
+  },
+  {
+   "t": "osnn",
+   "b": 4,
+   "c": 11,
+   "v": 4,
+   "before": "Blandingsfolket som var mellom dei, fekk sterkt begjær, og israelittane tok òg til å gråta og sa: «Kven kan gje oss kjøt å eta?»",
+   "after": "Blandingsfolket som var mellom dei, fekk sterkt begjær, og israelittane tok òg til å gråta og sa: «Kven kan gje oss kjøt å eta?",
+   "reason": "Sitatet held fram i vers 5 og 6 og skal ikkje lukkast her."
+  },
+  {
+   "t": "osnn",
+   "b": 4,
+   "c": 11,
+   "v": 6,
+   "before": "Men no er sjela vår uttørka. Det finst ingenting, vi ser berre manna.",
+   "after": "Men no er sjela vår uttørka. Det finst ingenting, vi ser berre manna.»",
+   "reason": "Talen til folket sluttar her, men sluttteiknet for sitatet manglar."
+  },
+  {
+   "t": "osnn",
+   "b": 4,
+   "c": 11,
+   "v": 11,
+   "before": "Moses sa til Herren: «Kvifor har du handla så vondt mot tenaren din? Kvifor har eg ikkje funne nåde for augo dine, sidan du legg børa med heile dette folket på meg?»",
+   "after": "Moses sa til Herren: «Kvifor har du handla så vondt mot tenaren din? Kvifor har eg ikkje funne nåde for augo dine, sidan du legg børa med heile dette folket på meg?",
+   "reason": "Talen til Moses held fram til og med vers 15 og skal ikkje lukkast her."
+  },
+  {
+   "t": "osnn",
+   "b": 4,
+   "c": 11,
+   "v": 12,
+   "before": "Var det eg som vart med barn med heile dette folket? Var det eg som fødde det? For du seier til meg: Ber det ved barmen din, slik ei fostermor ber eit diebarn, til det landet du lova fedrane deira med eid.",
+   "after": "Var det eg som vart med barn med heile dette folket? Var det eg som fødde det? For du seier til meg: Ber det ved barmen din, slik ein fosterfar ber eit diebarn, til det landet du lova fedrane deira med eid.",
+   "reason": "Grunnteksten har hankjønn (הָאֹמֵן), altså fosterfar, ikkje fostermor."
+  },
+  {
+   "t": "osnn",
+   "b": 4,
+   "c": 11,
+   "v": 15,
+   "before": "Om du vil fara slik med meg, så drep meg heller med ein gong, om eg har funne nåde for augo dine. Lat meg sleppa å sjå mi eiga ulukke!",
+   "after": "Om du vil fara slik med meg, så drep meg heller med ein gong, om eg har funne nåde for augo dine. Lat meg sleppa å sjå mi eiga ulukke!»",
+   "reason": "Talen til Moses sluttar her, men hermeteiknet som lukkar sitatet, manglar."
+  },
+  {
+   "t": "osnn",
+   "b": 4,
+   "c": 11,
+   "v": 25,
+   "before": "Då kom Herren ned i skya og tala til han. Han tok av Anden som var over Moses, og la på dei sytti eldste i leiren. Då Anden kvilte over dei, profeterte dei, men dei gjorde det ikkje att.",
+   "after": "Då kom Herren ned i skya og tala til han. Han tok av Anden som var over Moses, og la på dei sytti eldste. Då Anden kvilte over dei, profeterte dei, men dei gjorde det ikkje att.",
+   "reason": "«i leiren» er lagt til og står ikkje i grunnteksten; dei eldste stod rundt teltet."
+  },
+  {
+   "t": "osnn",
+   "b": 4,
+   "c": 11,
+   "v": 31,
+   "before": "Då fór ein vind ut frå Herren og dreiv vaktlar inn frå havet. Han let dei falla ned over leiren, eit dagsreise på kvar side, rundt heile leiren, og dei låg to alner høgt over marka.",
+   "after": "Då fór ein vind ut frå Herren og dreiv vaktlar inn frå havet. Han let dei falla ned over leiren, ei dagsreise på kvar side, rundt heile leiren, og dei låg to alner høgt over marka.",
+   "reason": "«Dagsreise» er hokjønn og skal ha artikkelen «ei»."
+  },
+  {
+   "t": "osnn",
+   "b": 4,
+   "c": 11,
+   "v": 32,
+   "before": "Folket stod opp og samla vaktlar heile den dagen og heile neste dag. Den som samla minst, samla ti homer. Dei breidde dei utover for seg sjølve rundt heile leiren.",
+   "after": "Folket stod opp og samla vaktlar heile den dagen, heile natta og heile neste dag. Den som samla minst, samla ti homer. Dei breidde dei utover for seg sjølve rundt heile leiren.",
+   "reason": "«Heile natta» (וְכָל־הַלַּיְלָה) er utelate."
+  },
+  {
+   "t": "osnn",
+   "b": 4,
+   "c": 11,
+   "v": 33,
+   "before": "Men medan kjøtet enno var mellom tennene deira, etter at det var tygt ferdig, flamma vreiden til Herren opp mot folket, og Herren slo folket med ei svært stor plage.",
+   "after": "Men medan kjøtet enno var mellom tennene deira, før det var tygt ferdig, flamma vreiden til Herren opp mot folket, og Herren slo folket med ei svært stor plage.",
+   "reason": "Grunnteksten har «før» (טֶרֶם), ikkje «etter at»."
+  },
+  {
+   "t": "osnb",
+   "b": 26,
+   "c": 1,
+   "v": 2,
+   "before": "På den femte dagen i måneden – det var det femte året etter at kong Jojakim ble bortført –",
+   "after": "På den femte dagen i måneden – det var det femte året etter at kong Jojakin ble bortført –",
+   "reason": "Feil konge: grunnteksten har Jojakin (יויכין), ikke faren Jojakim."
+  },
+  {
+   "t": "osnb",
+   "b": 26,
+   "c": 1,
+   "v": 13,
+   "before": "Livsvesenene så ut som brennende ildkull. Ilden beveget seg mellom vesenene. Ilden lyste sterkt, og fra ilden gikk det ut lyn.",
+   "after": "Livsvesenene så ut som brennende ildkull, som fakler. Ilden beveget seg mellom vesenene. Ilden lyste sterkt, og fra ilden gikk det ut lyn.",
+   "reason": "Sammenligningen med fakler (כמראה הלפדים) er utelatt."
+  },
+  {
+   "t": "osnb",
+   "b": 26,
+   "c": 1,
+   "v": 19,
+   "before": "Når livsvesenene gikk, gikk hjulene foran dem. Og når livsvesenene hevet seg fra jorden, hevet også hjulene seg.",
+   "after": "Når livsvesenene gikk, gikk hjulene ved siden av dem. Og når livsvesenene hevet seg fra jorden, hevet også hjulene seg.",
+   "reason": "אצלם betyr «ved siden av dem», ikke «foran dem»."
+  },
+  {
+   "t": "osnb",
+   "b": 26,
+   "c": 1,
+   "v": 23,
+   "before": "Under hvelvingen var vingene deres utstrakte mot hverandre, og de var rett. Hvert vesen hadde to vinger som dekket kroppen på den ene siden, og to som dekket den på den andre.",
+   "after": "Under hvelvingen var vingene deres utstrakte mot hverandre, og de var rette. Hvert vesen hadde to vinger som dekket kroppen på den ene siden, og to som dekket den på den andre.",
+   "reason": "Adjektivet skal stå i flertall etter «de» (vingene)."
+  },
+  {
+   "t": "osnb",
+   "b": 26,
+   "c": 1,
+   "v": 25,
+   "before": "Det lød en røst fra hvelvingen over hodene deres. Når de stanset, senket de vingene.",
+   "after": "Det lød en røst fra et sted over hvelvingen som var over hodene deres. Når de stanset, senket de vingene.",
+   "reason": "Røsten kom fra oversiden av hvelvingen (מעל לרקיע), ikke fra selve hvelvingen."
+  },
+  {
+   "t": "osnb",
+   "b": 26,
+   "c": 1,
+   "v": 28,
+   "before": "Som regnbuen i skyene på en regnværsdag, slik så stråleglansen ut rundt omkring. Dette var synet av Herrens herlighet. Da jeg så det, falt jeg ned på mitt ansikt og hørte en røst som talte.",
+   "after": "Som regnbuen i skyene på en regnværsdag, slik så stråleglansen ut rundt omkring. Dette var synet av det som lignet Herrens herlighet. Da jeg så det, falt jeg ned på mitt ansikt og hørte en røst som talte.",
+   "reason": "Ordet דמות («likhet, bilde») er utelatt."
+  },
+  {
+   "t": "osnn",
+   "b": 26,
+   "c": 1,
+   "v": 10,
+   "before": "Andleta deira såg slik ut: Alle fire hadde eit menneskeandlet framme, eit løveandlet på høgre sida, eit okseandlet på venstre sida og eit ørneandlet bak.",
+   "after": "Andleta deira såg slik ut: Alle fire hadde eit menneskeandlet, eit løveandlet på høgre sida, eit okseandlet på venstre sida og eit ørneandlet.",
+   "reason": "«framme» er lagt til og står ikke i grunnteksten. | «bak» er lagt til og står ikke i grunnteksten."
+  },
+  {
+   "t": "osnn",
+   "b": 26,
+   "c": 1,
+   "v": 22,
+   "before": "Over hovuda til skapningane var det noko som likna ein kvelving, skinande som fryktinngytande krystall, utbreidd over hovuda deira.",
+   "after": "Over hovuda til skapningane var det noko som likna ei kvelving, skinande som fryktinngytande krystall, utbreidd over hovuda deira.",
+   "reason": "«Kvelving» er hunkjønn i nynorsk."
+  },
+  {
+   "t": "osnn",
+   "b": 26,
+   "c": 1,
+   "v": 25,
+   "before": "Det kom ein lyd frå kvelvinga over hovuda deira. Når dei stansa, let dei vengene siga ned.",
+   "after": "Det kom ein lyd frå ein stad over kvelvinga som var over hovuda deira. Når dei stansa, let dei vengene siga ned.",
+   "reason": "Lyden kom fra oversiden av hvelvingen (מעל לרקיע), ikke fra selve hvelvingen."
+  },
+  {
+   "t": "osnn",
+   "b": 26,
+   "c": 1,
+   "v": 27,
+   "before": "Eg såg noko som likna skinande metall, som eld omslutta av glans rundt omkring, frå det som såg ut som hoftene og oppover. Og frå det som såg ut som hoftene og nedover, såg eg noko som likna eld med ein stråleglans rundt omkring.",
+   "after": "Eg såg noko som likna skinande metall, omslutta av noko som såg ut som eld rundt omkring, frå det som såg ut som hoftene og oppover. Og frå det som såg ut som hoftene og nedover, såg eg noko som likna eld med ein stråleglans rundt omkring.",
+   "reason": "I grunnteksten er det ild som omslutter det skinnende metallet; glansen nevnes først til slutt i verset."
+  },
+  {
+   "t": "osnb",
+   "b": 18,
+   "c": 28,
+   "v": 4,
+   "before": "De bryter en sjakt langt fra folk. De henger i tau og svinger, langt fra mennesker.",
+   "after": "De bryter en sjakt langt fra folk, glemt av foten som går. De henger i tau og svinger, langt fra mennesker.",
+   "reason": "Leddet «glemt av foten» (הַנִּשְׁכָּחִים מִנִּי־רָגֶל) er utelatt."
+  },
+  {
+   "t": "osnb",
+   "b": 18,
+   "c": 28,
+   "v": 11,
+   "before": "Det demmer opp elvenes strømmer, og det som er skjult bringer det fram i lyset.",
+   "after": "Det demmer opp elvenes strømmer, og det som er skjult, bringer det fram i lyset.",
+   "reason": "Det mangler komma etter den innskutte leddsetningen «som er skjult»."
+  },
+  {
+   "t": "osnb",
+   "b": 18,
+   "c": 28,
+   "v": 13,
+   "before": "Ingen menneske kjenner dens verdi, den finnes ikke i de levendes land.",
+   "after": "Intet menneske kjenner dens verdi, den finnes ikke i de levendes land.",
+   "reason": "«Menneske» er intetkjønn, så «ingen» samsvarer ikke med entallsformen."
+  },
+  {
+   "t": "osnb",
+   "b": 18,
+   "c": 28,
+   "v": 17,
+   "before": "Gull og sølv kan ikke måle seg med den, den byttes ikke mot kar av fint gull.",
+   "after": "Gull og glass kan ikke måle seg med den, den byttes ikke mot kar av fint gull.",
+   "reason": "Grunnteksten har «glass» (זְכוֹכִית), ikke «sølv»."
+  },
+  {
+   "t": "osnb",
+   "b": 18,
+   "c": 28,
+   "v": 20,
+   "before": "Men visdommen – hvor finnes den? Og hvor er forstandens bolig?",
+   "after": "Men visdommen – hvor kommer den fra? Og hvor er forstandens bolig?",
+   "reason": "Grunnteksten har «kommer» (תָּבוֹא), ikke «finnes» som i vers 12."
+  },
+  {
+   "t": "osnn",
+   "b": 18,
+   "c": 28,
+   "v": 4,
+   "before": "Dei bryt ein sjakt langt frå der folk bur, gløymde av foten som går. Dei heng og svingar langt frå menneske.",
+   "after": "Dei bryt ei sjakt langt frå der folk bur, gløymde av foten som går. Dei heng og svingar langt frå menneske.",
+   "reason": "«Sjakt» er hokjønn på nynorsk."
+  },
+  {
+   "t": "osnn",
+   "b": 18,
+   "c": 28,
+   "v": 11,
+   "before": "Han bind elvane så dei ikkje gret, og det som er løynt, fører han fram i lyset.",
+   "after": "Han bind elvane så dei ikkje græt, og det som er løynt, fører han fram i lyset.",
+   "reason": "Presens av «gråta» er «græt»; «gret» er preteritum."
+  },
+  {
+   "t": "osnn",
+   "b": 18,
+   "c": 28,
+   "v": 12,
+   "before": "Men visdomen – kvar skal ein finna henne? Og kvar er staden for forstand?",
+   "after": "Men visdomen – kvar skal ein finna han? Og kvar er staden for forstand?",
+   "reason": "«Visdomen» er hankjønn og skal vises til med «han»."
+  },
+  {
+   "t": "osnn",
+   "b": 18,
+   "c": 28,
+   "v": 13,
+   "before": "Mennesket kjenner ikkje verdien hennar, ho finst ikkje i dei levande sitt land.",
+   "after": "Mennesket kjenner ikkje verdien hans, han finst ikkje i dei levande sitt land.",
+   "reason": "Viser til «visdomen», som er hankjønn. | Viser til «visdomen», som er hankjønn."
+  },
+  {
+   "t": "osnn",
+   "b": 18,
+   "c": 28,
+   "v": 14,
+   "before": "Djupet seier: «Ho er ikkje i meg.» Havet seier: «Ho er ikkje hos meg.»",
+   "after": "Djupet seier: «Han er ikkje i meg.» Havet seier: «Han er ikkje hos meg.»",
+   "reason": "Viser til «visdomen», som er hankjønn. | Viser til «visdomen», som er hankjønn."
+  },
+  {
+   "t": "osnn",
+   "b": 18,
+   "c": 28,
+   "v": 15,
+   "before": "Ein kan ikkje gje reint gull for henne, og sølv kan ikkje vegast opp som pris for henne.",
+   "after": "Ein kan ikkje gje reint gull for han, og sølv kan ikkje vegast opp som pris for han.",
+   "reason": "Viser til «visdomen», som er hankjønn. | Viser til «visdomen», som er hankjønn."
+  },
+  {
+   "t": "osnn",
+   "b": 18,
+   "c": 28,
+   "v": 16,
+   "before": "Ho kan ikkje betalast med gull frå Ofir, ikkje med dyrebar onyks eller safir.",
+   "after": "Han kan ikkje betalast med gull frå Ofir, ikkje med dyrebar onyks eller safir.",
+   "reason": "Viser til «visdomen», som er hankjønn."
+  },
+  {
+   "t": "osnn",
+   "b": 18,
+   "c": 28,
+   "v": 17,
+   "before": "Gull og glas kan ikkje mæla seg med henne, og ein kan ikkje byta henne mot kar av fint gull.",
+   "after": "Gull og glas kan ikkje mæla seg med han, og ein kan ikkje byta han mot kar av fint gull.",
+   "reason": "Viser til «visdomen», som er hankjønn. | Viser til «visdomen», som er hankjønn."
+  },
+  {
+   "t": "osnn",
+   "b": 18,
+   "c": 28,
+   "v": 19,
+   "before": "Topas frå Kusj kan ikkje mæla seg med henne, ho kan ikkje betalast med reint gull.",
+   "after": "Topas frå Kusj kan ikkje mæla seg med han, han kan ikkje betalast med reint gull.",
+   "reason": "Viser til «visdomen», som er hankjønn. | Viser til «visdomen», som er hankjønn."
+  },
+  {
+   "t": "osnn",
+   "b": 18,
+   "c": 28,
+   "v": 20,
+   "before": "Men visdomen – kvar kjem ho frå? Og kvar er staden for forstand?",
+   "after": "Men visdomen – kvar kjem han frå? Og kvar er staden for forstand?",
+   "reason": "«Visdomen» er hankjønn og skal vises til med «han»."
+  },
+  {
+   "t": "osnn",
+   "b": 18,
+   "c": 28,
+   "v": 21,
+   "before": "Ho er løynd for augo til alle levande, gøymd for fuglane under himmelen.",
+   "after": "Han er løynd for augo til alle levande, gøymd for fuglane under himmelen.",
+   "reason": "Viser til «visdomen», som er hankjønn."
+  },
+  {
+   "t": "osnn",
+   "b": 18,
+   "c": 28,
+   "v": 22,
+   "before": "Avgrunnen og døden seier: «Med øyro våre har vi høyrt eit rykte om henne.»",
+   "after": "Avgrunnen og døden seier: «Med øyro våre har vi høyrt eit rykte om han.»",
+   "reason": "Viser til «visdomen», som er hankjønn."
+  },
+  {
+   "t": "osnn",
+   "b": 18,
+   "c": 28,
+   "v": 23,
+   "before": "Gud forstår vegen til henne, han kjenner staden hennar.",
+   "after": "Gud forstår vegen til han, han kjenner staden hans.",
+   "reason": "Viser til «visdomen», som er hankjønn. | Viser til «visdomen», som er hankjønn."
+  },
+  {
+   "t": "osnn",
+   "b": 18,
+   "c": 28,
+   "v": 26,
+   "before": "då han sette ei lov for regnet og ein veg for toreljomet,",
+   "after": "då han sette ei lov for regnet og ein veg for toreljomen,",
+   "reason": "«Ljom» er hankjønn, så bestemt form er «toreljomen»."
+  },
+  {
+   "t": "osnn",
+   "b": 18,
+   "c": 28,
+   "v": 27,
+   "before": "då såg han visdomen og kunngjorde henne, han grunnfeste henne og granska henne ut.",
+   "after": "då såg han visdomen og kunngjorde han, han grunnfeste han og granska han ut.",
+   "reason": "«Visdomen» er hankjønn og skal vises til med «han». | «Visdomen» er hankjønn og skal vises til med «han». | «Visdomen» er hankjønn og skal vises til med «han»."
+  },
+  {
+   "t": "osnn",
+   "b": 28,
+   "c": 11,
+   "v": 2,
+   "before": "Dei kalla på dei, men dei gjekk bort frå dei. Dei ofra til Baal-gudane og brende røykjelse for utskorne bileter.",
+   "after": "Dei kalla på dei, men dei gjekk bort frå dei. Dei ofra til Baal-gudane og brende røykjelse for utskorne bilete.",
+   "reason": "«Bilete» er inkjekjønn og heter «bilete» i ubestemt form flertall, ikke «bileter»."
+  },
+  {
+   "t": "osnn",
+   "b": 28,
+   "c": 11,
+   "v": 3,
+   "before": "Det var eg som lærte Efraim å gå og tok han opp på armane mine, men dei forstod ikkje at eg leidde dei.",
+   "after": "Det var eg som lærte Efraim å gå og tok han opp på armane mine, men dei forstod ikkje at eg lækte dei.",
+   "reason": "Grunnteksten har «rafa», som betyr å helbrede, ikke å lede."
+  },
+  {
+   "t": "osnn",
+   "b": 28,
+   "c": 11,
+   "v": 4,
+   "before": "Med menneskelege band drog eg dei. Eg var for dei som ein som lyfter åket frå kjakane deira, og eg bøygde meg ned til han og gav han mat.",
+   "after": "Med menneskelege band drog eg dei, med kjærleikens tau. Eg var for dei som ein som lyfter åket frå kjakane deira, og eg bøygde meg ned til han og gav han mat.",
+   "reason": "Leddet «med kjærlighetens tau» i grunnteksten er utelatt."
+  },
+  {
+   "t": "osnn",
+   "b": 28,
+   "c": 11,
+   "v": 7,
+   "before": "Folket mitt held fast ved fråfallet frå meg. Dei ropar til Den Høgste, men ingen reiser seg opp.",
+   "after": "Folket mitt held fast ved fråfallet frå meg. Dei ropar til Den Høgste, men ingen av dei opphøgjer han.",
+   "reason": "Verbet i grunnteksten er transitivt og betyr å opphøye noen, ikke å reise seg opp."
+  },
+  {
+   "t": "osnn",
+   "b": 28,
+   "c": 11,
+   "v": 10,
+   "before": "Dei skal følgja Herren. Han skal brøla som ei løve. Ja, han skal brøla, og borna skal koma skjelvande frå aust.",
+   "after": "Dei skal følgja Herren. Han skal brøla som ei løve. Ja, han skal brøla, og borna skal koma skjelvande frå vest.",
+   "reason": "Grunnteksten har «fra havet», altså fra vest, ikke fra øst."
+  },
+  {
+   "t": "osnb",
+   "b": 28,
+   "c": 11,
+   "v": 9,
+   "before": "Jeg vil ikke fullbyrde min brennende vrede, jeg vil ikke igjen ødelegge Efraim. For jeg er Gud og ikke et menneske, Den Hellige midt iblant dere, og jeg vil ikke komme inn i byen for å ødelegge.",
+   "after": "Jeg vil ikke fullbyrde min brennende vrede, jeg vil ikke igjen ødelegge Efraim. For jeg er Gud og ikke et menneske, Den Hellige midt iblant dere, og jeg vil ikke komme inn i byen.",
+   "reason": "«For å ødelegge» er lagt til og står ikke i grunnteksten i dette leddet."
+  },
+  {
+   "t": "osnb",
+   "b": 2,
+   "c": 21,
+   "v": 8,
+   "before": "Dersom hun mishager sin herre, som har bestemt henne for sønnen sin, skal han la henne løskjøpes. Han har ikke rett til å selge henne til et fremmed folk, siden han har sviktet henne.",
+   "after": "Dersom hun mishager sin herre, som har bestemt henne for seg selv, skal han la henne løskjøpes. Han har ikke rett til å selge henne til et fremmed folk, siden han har sviktet henne.",
+   "reason": "Grunnteksten (qere) sier at herren har bestemt henne for seg selv; sønnen kommer først i vers 9."
+  },
+  {
+   "t": "osnb",
+   "b": 2,
+   "c": 21,
+   "v": 29,
+   "before": "Men dersom oksen har stanget før, og eieren ikke har passet på den, og den dreper en mann eller kvinne, da skal oksen steines og eieren skal også dø.",
+   "after": "Men dersom oksen har stanget før, og eieren er blitt advart, men ikke har passet på den, og den dreper en mann eller kvinne, da skal oksen steines, og eieren skal også dø.",
+   "reason": "Leddet om at eieren er blitt advart, mangler. | Det mangler komma mellom to helsetninger bundet sammen med «og»."
+  },
+  {
+   "t": "osnb",
+   "b": 2,
+   "c": 21,
+   "v": 36,
+   "before": "Men var det kjent at oksen har stanget før, og eieren ikke passet på den, skal han betale full erstatning, okse for okse, og den døde skal tilhøra ham.",
+   "after": "Men var det kjent at oksen har stanget før, og eieren ikke passet på den, skal han betale full erstatning, okse for okse, og den døde skal tilhøre ham.",
+   "reason": "«Tilhøra» er nynorsk infinitiv; bokmål har «tilhøre»."
+  },
+  {
+   "t": "osnn",
+   "b": 2,
+   "c": 21,
+   "v": 19,
+   "before": "Om han reiser seg att og går ute med staven sin, då skal den som slo vera skuldfri. Han skal berre betala for tida han miste og sørgja for at han vert fullt lækt.",
+   "after": "om han reiser seg att og går ute med staven sin, då skal den som slo, vera skuldfri. Han skal berre betala for tida han miste og sørgja for at han vert fullt lækt.",
+   "reason": "Verset held fram setninga frå vers 18 etter tankestrek og skal ha liten førebokstav. | Det manglar komma etter den innskotne leddsetninga."
+  },
+  {
+   "t": "osnn",
+   "b": 2,
+   "c": 21,
+   "v": 26,
+   "before": "Når ein mann slår auga ut på trælen sin eller trælkvinna si og øydelegg det, skal han la dei gå fri som vederlag for auga.",
+   "after": "Når ein mann slår auget ut på trælen sin eller trælkvinna si og øydelegg det, skal han la dei gå fri som vederlag for auget.",
+   "reason": "«Auge» er inkjekjønn og heiter «auget» i bunden form eintal; «auga» er fleirtal, men grunnteksten har eintal. | Bunden form eintal av «auge» er «auget», ikkje «auga»."
+  },
+  {
+   "t": "osnn",
+   "b": 2,
+   "c": 21,
+   "v": 30,
+   "before": "Om det vert pålagt han ei løysesum, skal han gje alt det som vert kravd av han som løysepeng for livet sitt.",
+   "after": "Om det vert pålagt han ein løysesum, skal han gje alt det som vert kravt av han som løysepeng for livet sitt.",
+   "reason": "«Sum» er hankjønn, så artikkelen skal vera «ein». | Partisippet skal stå i inkjekjønn, «kravt», i samsvar med «alt det som»."
+  },
+  {
+   "t": "osnn",
+   "b": 23,
+   "c": 53,
+   "v": 2,
+   "before": "Han voks opp som ein spire framfor han, som ei rot or ei turr jord. Han hadde ingen skapnad eller herlegdom, ikkje noko utsjånad som fekk oss til å ønskja han.",
+   "after": "Han voks opp som ein spire framfor han, som ei rot or ei turr jord. Han hadde ingen skapnad eller herlegdom, ikkje nokon utsjånad som fekk oss til å ønskja han.",
+   "reason": "«Utsjånad» er hankjønn og krever «nokon», ikke «noko»."
+  },
+  {
+   "t": "osnn",
+   "b": 23,
+   "c": 53,
+   "v": 4,
+   "before": "Sanneleg, det var våre sjukdomar han bar, og våre synder tok han på seg. Men vi rekna han som ramma, slegen av Gud og plaga.",
+   "after": "Sanneleg, det var våre sjukdomar han bar, og våre smerter tok han på seg. Men vi rekna han som ramma, slegen av Gud og plaga.",
+   "reason": "Grunnteksten har «smerter» (מַכְאֹבֵינוּ), ikke «synder»."
+  },
+  {
+   "t": "osnn",
+   "b": 23,
+   "c": 53,
+   "v": 7,
+   "before": "Han vart mishandla og opna ikkje munnen sin. Som eit lam som blir ført til slakting, og som ein sau som teier framfor dei som klipper henne, slik opna han ikkje munnen sin.",
+   "after": "Han vart mishandla, og han audmjuka seg og opna ikkje munnen sin. Som eit lam som blir ført til slakting, og som ein sau som teier framfor dei som klipper henne, slik opna han ikkje munnen sin.",
+   "reason": "Leddet «og han ydmyket seg» (וְהוּא נַעֲנֶה) er utelatt."
+  },
+  {
+   "t": "osnn",
+   "b": 23,
+   "c": 53,
+   "v": 12,
+   "before": "Difor vil eg gje han del med dei mange, og med dei mektige skal eg dela byte, fordi han tømde si sjel til døden og vart rekna blant brotsmenner. Men han bar synda til mange og gjekk i forbøn for brotsmenner.",
+   "after": "Difor vil eg gje han del med dei mange, og med dei mektige skal han dela byte, fordi han tømde si sjel til døden og vart rekna blant brotsmenner. Men han bar synda til mange og gjekk i forbøn for brotsmenner.",
+   "reason": "Verbet יְחַלֵּק står i tredje person: det er tjeneren som deler byttet, ikke «eg»."
+  }
+ ]
+}
