@@ -36,9 +36,12 @@ export const bibleModel: string = process.env.ANTHROPIC_MODEL || "claude-opus-5-
 // Model for commentary.ts — old commentaries rendered into today's language. The trial in
 // generate/eval/reference-works/ (2026-09-20) chose Fable over Opus 5, which misread
 // Odland's «meget mer» (= snarere) and changed an Ewald § reference; 5.2 is the same line
-// at a lower price. A newer model goes here, and `commentary.ts --again` lets it make a
-// second pass over what an older one wrote.
-export const commentaryModel: string = "claude-fable-5-2";
+// at a lower price. Books 1-23 are Fable 5.2's. 2026-12-28: Opus 5.6, at half the price, from
+// Jeremiah on: on eight units where Fable had erred, a blind reader (itself Opus) found 1 critical
+// and 3 major errors in its first drafts, 6 and 4 in Fable's; outside the known errors they
+// were about even. A newer model goes here, and `commentary.ts --again` lets it make a second
+// pass over what an older one wrote.
+export const commentaryModel: string = "claude-opus-5-6";
 
 // List price in dollars per million tokens, [input, output]. Thinking is billed as output.
 // Cost lines in the logs are computed from this, so a model missing here reports no cost
@@ -46,6 +49,7 @@ export const commentaryModel: string = "claude-fable-5-2";
 export const anthropicPrices: Record<string, [number, number]> = {
     'claude-opus-5': [5, 25],
     'claude-opus-5-5': [4, 20],
+    'claude-opus-5-6': [4, 20],
     'claude-fable-5-1': [10, 50],
     'claude-fable-5-2': [8, 40],
     'claude-sonnet-5': [2, 10],
@@ -56,6 +60,7 @@ export const anthropicPrices: Record<string, [number, number]> = {
 export const anthropicCacheReads: Record<string, number> = {
     'claude-fable-5-2': 0.20,
     'claude-opus-5-5': 0.20,
+    'claude-opus-5-6': 0.20,
     'claude-fable-5-1': 0.25,
 };
 
