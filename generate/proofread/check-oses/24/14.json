@@ -1,0 +1,76 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:43:44.651Z",
+ "signature": "50163145fa7171a0",
+ "findings": {
+  "es": [
+   {
+    "verseId": 13,
+    "quote": "No veréis espada ni pasaréis hambre, porque yo os daré paz",
+    "replacement": "No verán espada ni pasarán hambre, porque yo les daré paz",
+    "type": "grammar",
+    "reason": "Usa formas de vosotros (veréis, pasaréis, os) en lugar de ustedes, que es lo propio del español de Latinoamérica."
+   },
+   {
+    "verseId": 14,
+    "quote": "eso es lo que os profetizan",
+    "replacement": "eso es lo que les profetizan",
+    "type": "grammar",
+    "reason": "El pronombre «os» corresponde a vosotros; con ustedes debe ser «les»."
+   },
+   {
+    "verseId": 19,
+    "quote": "Sión",
+    "replacement": "Sion",
+    "type": "grammar",
+    "reason": "Según la ortografía académica vigente (2010), «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde."
+   },
+   {
+    "verseId": 13,
+    "quote": "No veréis espada ni pasaréis hambre, porque yo os daré paz",
+    "replacement": "No verán espada ni pasarán hambre, porque yo les daré paz",
+    "type": "grammar",
+    "reason": "Usa formas de vosotros («veréis», «pasaréis», «os») en lugar de las de ustedes.",
+    "text": "es"
+   },
+   {
+    "verseId": 14,
+    "quote": "eso es lo que os profetizan",
+    "replacement": "eso es lo que les profetizan",
+    "type": "grammar",
+    "reason": "Usa el pronombre «os», propio de vosotros, en lugar de «les», que corresponde a ustedes.",
+    "text": "es"
+   },
+   {
+    "verseId": 19,
+    "quote": "Sión",
+    "replacement": "Sion",
+    "type": "grammar",
+    "reason": "Según la Ortografía académica de 2010, «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 19,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "¿Has rechazado del todo a Judá? ¿Tanto aborrece tu alma a Sion? ¿Por qué nos has herido sin remedio? Esperábamos la paz, y no llegó el bien; esperábamos el tiempo de la sanación, y solo hubo terror.",
+   "type": "grammar",
+   "reason": "«Sión» llevaba una tilde que no corresponde: según la Ortografía académica de 2010, «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 13: «No veréis espada ni pasaréis hambre, porque yo os daré paz» → «No verán espada ni pasarán hambre, porque yo les daré paz»: Usa formas de vosotros (veréis, pasaréis, os) en lugar de ustedes, que es lo propio del español de Latinoamérica.",
+  "es 13: «No veréis espada ni pasaréis hambre, porque yo os daré paz» → «No verán espada ni pasarán hambre, porque yo les daré paz»: Usa formas de vosotros («veréis», «pasaréis», «os») en lugar de las de ustedes.",
+  "es 14: «eso es lo que os profetizan» → «eso es lo que les profetizan»: El pronombre «os» corresponde a vosotros; con ustedes debe ser «les».",
+  "es 14: «eso es lo que os profetizan» → «eso es lo que les profetizan»: Usa el pronombre «os», propio de vosotros, en lugar de «les», que corresponde a ustedes."
+ ],
+ "appliedAt": "2026-12-28T17:43:44.651Z",
+ "appliedSignature": "4aef73a7575d15fc"
+}

@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:56:24.636Z",
+ "signature": "3005b1ffbbf16192",
+ "findings": {
+  "es": [
+   {
+    "verseId": 5,
+    "quote": "(Hablo en términos humanos.)",
+    "replacement": "(Hablo en términos humanos).",
+    "type": "grammar",
+    "reason": "En español el punto se escribe siempre detrás del paréntesis de cierre, no delante.",
+    "text": "es"
+   },
+   {
+    "verseId": 20,
+    "quote": "pues la ley solo lleva al conocimiento del pecado",
+    "replacement": "pues por medio de la ley viene el conocimiento del pecado",
+    "type": "error",
+    "reason": "El «solo» restrictivo no está en el original, que dice simplemente que por la ley viene el conocimiento del pecado.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 5,
+   "confirmed": [
+    1
+   ],
+   "verse": "Pero si nuestra injusticia hace resaltar la justicia de Dios, ¿qué diremos? ¿Que Dios es injusto al descargar su ira? (Hablo en términos humanos).",
+   "type": "grammar",
+   "reason": "En «(Hablo en términos humanos.)» el punto estaba dentro del paréntesis. En español el punto se escribe siempre detrás del paréntesis de cierre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 20,
+   "confirmed": [
+    2
+   ],
+   "verse": "Porque por las obras de la ley nadie será justificado delante de él; pues por medio de la ley viene el conocimiento del pecado.",
+   "type": "error",
+   "reason": "La frase «la ley solo lleva al conocimiento del pecado» añadía un «solo» que no está en el original. El texto griego dice simplemente que por medio de la ley viene el conocimiento del pecado.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:56:24.637Z",
+ "appliedSignature": "8840d2fba561bb7e"
+}

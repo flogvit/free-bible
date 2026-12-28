@@ -1,0 +1,134 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:20:32.266Z",
+ "signature": "c2430f6d4e2e5918",
+ "findings": {
+  "es": [
+   {
+    "verseId": 19,
+    "quote": "ante el Señor.»",
+    "replacement": "ante el Señor».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 26,
+    "quote": "culpable.»",
+    "replacement": "culpable».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 2,
+    "quote": "no se dio cuenta",
+    "replacement": "no se da cuenta",
+    "type": "grammar",
+    "reason": "Falta de concordancia temporal: el pretérito rompe la serie en presente («toca… queda… es»).",
+    "text": "es"
+   },
+   {
+    "verseId": 3,
+    "quote": "no se dio cuenta",
+    "replacement": "no se da cuenta",
+    "type": "grammar",
+    "reason": "Falta de concordancia temporal: el pretérito rompe la serie en presente («toca… advierte… es»).",
+    "text": "es"
+   },
+   {
+    "verseId": 4,
+    "quote": "no se dio cuenta",
+    "replacement": "no se da cuenta",
+    "type": "grammar",
+    "reason": "Falta de concordancia temporal: el pretérito rompe la serie en presente («jura… advierte… es»).",
+    "text": "es"
+   },
+   {
+    "verseId": 19,
+    "quote": "Señor.»",
+    "replacement": "Señor».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 26,
+    "quote": "perdonado",
+    "replacement": "perdonada",
+    "type": "grammar",
+    "reason": "El participio debe concordar en femenino con el sujeto «cualquiera de las faltas».",
+    "text": "es"
+   },
+   {
+    "verseId": 26,
+    "quote": "culpable.»",
+    "replacement": "culpable».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 2,
+   "confirmed": [
+    1
+   ],
+   "verse": "O si alguien toca cualquier cosa impura: el cadáver de un animal salvaje impuro, o el cadáver de un animal doméstico impuro, o el cadáver de un reptil impuro, y no se da cuenta, queda impuro y es culpable.",
+   "type": "grammar",
+   "reason": "El pretérito «no se dio cuenta» rompía sin motivo la serie de verbos en presente («toca», «queda», «es»). Ahora dice «no se da cuenta».",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 3,
+   "confirmed": [
+    2
+   ],
+   "verse": "O si toca alguna impureza humana, cualquier impureza que contamine, y no se da cuenta, pero después lo advierte, es culpable.",
+   "type": "grammar",
+   "reason": "El pretérito «no se dio cuenta» rompía sin motivo la serie de verbos en presente («toca», «advierte», «es»). Ahora dice «no se da cuenta».",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 4,
+   "confirmed": [
+    3
+   ],
+   "verse": "O si alguien jura a la ligera, con sus labios, hacer el mal o el bien, en cualquiera de las cosas que la gente jura sin pensar, y no se da cuenta, pero después lo advierte, es culpable en cualquiera de estos casos.",
+   "type": "grammar",
+   "reason": "El pretérito «no se dio cuenta» rompía sin motivo la serie de verbos en presente («jura», «advierte», «es»). Ahora dice «no se da cuenta».",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 19,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Es un sacrificio de reparación, pues ciertamente se hizo culpable ante el Señor».",
+   "type": "grammar",
+   "reason": "En «ante el Señor.»» el punto estaba dentro de las comillas. En español el punto se escribe después de las comillas de cierre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 26,
+   "confirmed": [
+    6,
+    7,
+    8
+   ],
+   "verse": "El sacerdote hará expiación por él ante el Señor, y le será perdonada cualquiera de las faltas que haya cometido y que lo hicieron culpable».",
+   "type": "grammar",
+   "reason": "El participio «perdonado» no concordaba con «cualquiera de las faltas», que es femenino. Además, en «culpable.»» el punto debía ir después de las comillas de cierre.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:20:32.267Z",
+ "appliedSignature": "29b016ab08989519"
+}

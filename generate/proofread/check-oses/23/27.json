@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:41:26.113Z",
+ "signature": "500884e06a30a1ae",
+ "findings": {
+  "es": [
+   {
+    "verseId": 9,
+    "quote": "haga pedazos las piedras",
+    "replacement": "haga pedazos todas las piedras",
+    "type": "error",
+    "reason": "Se omite «todas»: el hebreo dice «todas las piedras del altar» (כָּל־אַבְנֵי מִזְבֵּחַ)."
+   },
+   {
+    "verseId": 2,
+    "quote": "¡cántenle!»",
+    "replacement": "¡cántenle!».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque la cita termine en signo de exclamación.",
+    "text": "es"
+   },
+   {
+    "verseId": 9,
+    "quote": "haga pedazos las piedras",
+    "replacement": "haga pedazos todas las piedras",
+    "type": "error",
+    "reason": "Se omite «todas» (כָּל־אַבְנֵי מִזְבֵּחַ, «todas las piedras del altar»).",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 2,
+   "confirmed": [
+    1
+   ],
+   "verse": "En aquel día se dirá: «Viña deliciosa, ¡cántenle!».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final tras las comillas de cierre en «¡cántenle!»; la ortografía lo exige aunque la cita termine con signo de exclamación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 9,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Así, pues, quedará expiada la culpa de Jacob, y este será todo el fruto de la remoción de su pecado: cuando haga pedazos todas las piedras de sus altares, como se deshace la piedra caliza, y no vuelvan a levantarse los postes sagrados ni los altares de incienso.",
+   "type": "error",
+   "reason": "La redacción anterior, «haga pedazos las piedras de sus altares», omitía la palabra «todas». El hebreo dice «todas las piedras del altar».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:41:26.114Z",
+ "appliedSignature": "4b41a86ad61430c0"
+}

@@ -21,13 +21,20 @@
     "bookId": 5,
     "chapterId": 11,
     "verseId": 4,
-    "text": "lo que hizo con el ejército de Egipto, con sus caballos y sus carros, cuando hizo que las aguas del mar Rojo los cubrieran mientras los perseguían, y el Señor los destruyó, y así ha quedado hasta el día de hoy;",
+    "text": "lo que hizo con el ejército de Egipto, con sus caballos y sus carros, cuando hizo que las aguas del mar Rojo los cubrieran mientras los perseguían a ustedes, y el Señor los destruyó, y así ha quedado hasta el día de hoy;",
     "versions": [
       {
         "text": "lo que hizo con el ejército de Egipto, con sus caballos y sus carros, cuando hizo que las aguas del mar Rojo los cubrieran mientras los perseguían, y el SEÑOR los destruyó para siempre;",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "El hebreo dice literalmente «hasta el día de hoy» (עַד הַיּוֹם הַזֶּה), una fórmula que subraya que los efectos de aquel juicio perduran hasta el momento en que se habla. «Para siempre» capta el sentido general, pero pierde el matiz temporal característico de la expresión.",
+        "alternative": true
+      },
+      {
+        "text": "lo que hizo con el ejército de Egipto, con sus caballos y sus carros, cuando hizo que las aguas del mar Rojo los cubrieran mientras los perseguían, y el Señor los destruyó, y así ha quedado hasta el día de hoy;",
+        "type": "error",
+        "severity": "major",
+        "explanation": "El original dice que los egipcios iban «detrás de ustedes». En «los cubrieran mientras los perseguían», el segundo «los» parecía referirse a los propios egipcios y no a Israel.",
         "alternative": true
       }
     ]
@@ -102,7 +109,16 @@
     "bookId": 5,
     "chapterId": 11,
     "verseId": 16,
-    "text": "Cuídense de que su corazón no se deje seducir, y se aparten para servir a otros dioses y postrarse ante ellos."
+    "text": "Cuídense de que su corazón no se deje seducir y de que no se aparten para servir a otros dioses y postrarse ante ellos.",
+    "versions": [
+      {
+        "text": "Cuídense de que su corazón no se deje seducir, y se aparten para servir a otros dioses y postrarse ante ellos.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "La advertencia del original abarca también el apartarse. En «no se deje seducir, y se aparten para servir a otros dioses» faltaba la negación, y la frase podía entenderse como una orden de apartarse.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 5,

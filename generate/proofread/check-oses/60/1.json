@@ -1,0 +1,51 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:59:28.030Z",
+ "signature": "4e0b8c47394fc0af",
+ "findings": {
+  "es": [
+   {
+    "verseId": 12,
+    "quote": "no era para sí mismos",
+    "replacement": "no era para ellos mismos",
+    "type": "grammar",
+    "reason": "El reflexivo «sí mismos» no concuerda con el sujeto de la oración, «ese mensaje»; para referirse a los profetas corresponde «ellos mismos»."
+   },
+   {
+    "verseId": 2,
+    "quote": "el designio anticipado",
+    "replacement": "el conocimiento previo",
+    "type": "error",
+    "reason": "El griego πρόγνωσιν significa conocimiento previo, no designio o plan; el mismo verbo se traduce «conocido de antemano» en el versículo 20.",
+    "text": "es"
+   },
+   {
+    "verseId": 12,
+    "quote": "ese mensaje no era para sí mismos, sino para ustedes",
+    "replacement": "con ese mensaje no se servían a sí mismos, sino a ustedes",
+    "type": "error",
+    "reason": "Se omite el verbo διηκόνουν («servían»), cuyo sujeto son los profetas, y el reflexivo «sí mismos» queda sin concordar con el sujeto «ese mensaje».",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 12,
+   "confirmed": [
+    2
+   ],
+   "verse": "A ellos les fue revelado que ese mensaje no era para ellos mismos, sino para ustedes; y ahora se lo han anunciado quienes les predicaron el evangelio por el Espíritu Santo enviado del cielo. Son cosas que hasta los ángeles anhelan contemplar.",
+   "type": "grammar",
+   "reason": "En «ese mensaje no era para sí mismos», el reflexivo «sí mismos» no concordaba con el sujeto «ese mensaje». Como se refiere a los profetas, lo correcto es «ellos mismos».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 2: «el designio anticipado» → «el conocimiento previo»: El griego πρόγνωσιν significa conocimiento previo, no designio o plan; el mismo verbo se traduce «conocido de antemano» en el versículo 20.",
+  "es 12: «ese mensaje no era para sí mismos, sino para ustedes» → «con ese mensaje no se servían a sí mismos, sino a ustedes»: Se omite el verbo διηκόνουν («servían»), cuyo sujeto son los profetas, y el reflexivo «sí mismos» queda sin concordar con el sujeto «ese mensaje»."
+ ],
+ "appliedAt": "2026-12-28T17:59:28.031Z",
+ "appliedSignature": "242c430e33c0d71e"
+}

@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:24:12.266Z",
+ "signature": "462ebfa2d5dd82a1",
+ "findings": {
+  "es": [
+   {
+    "verseId": 3,
+    "quote": "los hombres que llegaron a tu casa",
+    "replacement": "los hombres que vinieron a ti y entraron en tu casa",
+    "type": "error",
+    "reason": "Falta «que vinieron a ti» (הַבָּאִים אֵלַיִךְ), que el original dice además de «que entraron en tu casa» y que Rajab retoma en el versículo 4."
+   },
+   {
+    "verseId": 23,
+    "quote": "los dos hombres bajaron del monte",
+    "replacement": "los dos hombres emprendieron el regreso, bajaron del monte",
+    "type": "error",
+    "reason": "Falta el verbo «volvieron» (וַיָּשֻׁבוּ), con el que el original abre la serie de acciones."
+   },
+   {
+    "verseId": 3,
+    "quote": "que llegaron a tu casa",
+    "replacement": "que vinieron a ti y entraron en tu casa",
+    "type": "error",
+    "reason": "Falta «que vinieron a ti» (הַבָּאִים אֵלַיִךְ): el original tiene dos cláusulas y la traducción solo conserva la segunda.",
+    "text": "es"
+   },
+   {
+    "verseId": 23,
+    "quote": "los dos hombres bajaron del monte",
+    "replacement": "los dos hombres emprendieron el regreso, bajaron del monte",
+    "type": "error",
+    "reason": "Se omite el verbo «volvieron» (וַיָּשֻׁבוּ), con el que empieza el versículo en el original.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 3,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Entonces el rey de Jericó mandó decir a Rajab: «Entrega a los hombres que vinieron a ti y entraron en tu casa, porque han venido a explorar todo el país».",
+   "type": "error",
+   "reason": "La redacción anterior, «que llegaron a tu casa», reunía en una sola las dos expresiones del original y omitía «que vinieron a ti», palabras que Rajab retoma en el versículo 4.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 23,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Entonces los dos hombres emprendieron el regreso, bajaron del monte, cruzaron el río y llegaron ante Josué, hijo de Nun, y le contaron todo lo que les había sucedido.",
+   "type": "error",
+   "reason": "La redacción anterior, «los dos hombres bajaron del monte», omitía el primer verbo del versículo en el original, que dice que los hombres volvieron.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:24:12.268Z",
+ "appliedSignature": "66e95c065df902e6"
+}

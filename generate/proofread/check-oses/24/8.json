@@ -1,0 +1,69 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:43:28.184Z",
+ "signature": "60a96821598aa415",
+ "findings": {
+  "es": [
+   {
+    "verseId": 13,
+    "quote": "Lo que les di, ya ha pasado",
+    "replacement": "Lo que les di ya ha pasado",
+    "type": "grammar",
+    "reason": "No se escribe coma entre el sujeto («Lo que les di») y el verbo."
+   },
+   {
+    "verseId": 19,
+    "quote": "Sión",
+    "replacement": "Sion",
+    "type": "grammar",
+    "reason": "Según la Ortografía académica de 2010, «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde."
+   },
+   {
+    "verseId": 13,
+    "quote": "Lo que les di, ya ha pasado.",
+    "replacement": "Lo que les di se les quitará.",
+    "type": "error",
+    "reason": "El original (יַעַבְרוּם) anuncia que lo dado pasará de ellos; el texto lo da como ya ocurrido, omite «de ellos» y separa con coma el sujeto del verbo.",
+    "text": "es"
+   },
+   {
+    "verseId": 19,
+    "quote": "Sión",
+    "replacement": "Sion",
+    "type": "grammar",
+    "reason": "Según la Ortografía vigente (2010), «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 13,
+   "confirmed": [
+    1
+   ],
+   "verse": "Los barreré por completo —declara el Señor—. No queda uva en la vid ni higos en la higuera; hasta las hojas se han marchitado. Lo que les di ya ha pasado.",
+   "type": "grammar",
+   "reason": "En «Lo que les di, ya ha pasado» sobraba la coma, pues no se escribe coma entre el sujeto («Lo que les di») y el verbo.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 19,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Escuchen el clamor de mi pueblo desde una tierra lejana: «¿No está el Señor en Sion? ¿No está allí su Rey?». ¿Por qué me han provocado con sus ídolos, con esos dioses extraños que son nada?",
+   "type": "grammar",
+   "reason": "«Sión» llevaba una tilde que no corresponde: según la Ortografía académica de 2010, «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 13: «Lo que les di, ya ha pasado.» → «Lo que les di se les quitará.»: El original (יַעַבְרוּם) anuncia que lo dado pasará de ellos; el texto lo da como ya ocurrido, omite «de ellos» y separa con coma el sujeto del verbo."
+ ],
+ "appliedAt": "2026-12-28T17:43:28.185Z",
+ "appliedSignature": "5da9e926a56bf8f9"
+}

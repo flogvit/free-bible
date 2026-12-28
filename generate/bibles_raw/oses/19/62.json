@@ -30,13 +30,20 @@
     "bookId": 19,
     "chapterId": 62,
     "verseId": 4,
-    "text": "¿Hasta cuándo se lanzarán todos contra un hombre para matarlo, como si fuera un muro inclinado, una tapia a punto de desplomarse?",
+    "text": "¿Hasta cuándo se lanzarán todos ustedes contra un hombre para matarlo, como si fuera un muro inclinado, una tapia a punto de desplomarse?",
     "versions": [
       {
         "text": "¿Hasta cuándo se lanzarán todos contra un hombre para derribarlo, como si fuera un muro inclinado, una tapia a punto de desplomarse?",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "La raíz רצח significa 'asesinar, dar muerte', más fuerte que 'derribar'. Además, 'derribarlo' se solapa con 'desplomarse' al final del versículo y debilita la imagen.",
+        "alternative": true
+      },
+      {
+        "text": "¿Hasta cuándo se lanzarán todos contra un hombre para matarlo, como si fuera un muro inclinado, una tapia a punto de desplomarse?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "El salmista habla aquí directamente a los agresores, en segunda persona del plural. «Se lanzarán todos», sin «ustedes», se entendía como si hablara de ellos y no a ellos.",
         "alternative": true
       }
     ]
@@ -96,7 +103,16 @@
     "bookId": 19,
     "chapterId": 62,
     "verseId": 10,
-    "text": "Los hijos de Adán son solo un soplo; los poderosos, apenas una ilusión. Puestos en la balanza, pesan menos que el aire; todos juntos no son nada."
+    "text": "Los hijos de Adán son solo un soplo; los poderosos, apenas una ilusión. Puestos en la balanza, todos juntos pesan menos que el aire.",
+    "versions": [
+      {
+        "text": "Los hijos de Adán son solo un soplo; los poderosos, apenas una ilusión. Puestos en la balanza, pesan menos que el aire; todos juntos no son nada.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Las palabras «no son nada» añadían una afirmación que no está en el original. En hebreo, «todos juntos» pertenece a la frase que dice que pesan menos que un soplo.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 19,

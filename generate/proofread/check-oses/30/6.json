@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:49:21.079Z",
+ "signature": "7a268bb4868bb65c",
+ "findings": {
+  "es": [
+   {
+    "verseId": 7,
+    "quote": "Por eso irán al destierro",
+    "replacement": "Por eso ahora irán al destierro",
+    "type": "error",
+    "reason": "Falta «ahora» (עַתָּה), que en el original marca la inminencia del castigo."
+   },
+   {
+    "verseId": 7,
+    "quote": "Por eso irán",
+    "replacement": "Por eso, ahora irán",
+    "type": "error",
+    "reason": "Falta «ahora» (hebreo עַתָּה), que marca la inminencia del castigo.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 7,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Por eso ahora irán al destierro a la cabeza de los deportados, y se acabará la fiesta de los que se recuestan.",
+   "type": "error",
+   "reason": "En «Por eso irán al destierro» faltaba la palabra «ahora», que está en el texto hebreo y anuncia que el castigo es inminente.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:49:21.080Z",
+ "appliedSignature": "b8fc9631d964d9ae"
+}

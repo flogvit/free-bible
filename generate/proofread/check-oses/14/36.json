@@ -1,0 +1,78 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:33:07.769Z",
+ "signature": "2f7f0839cb97d677",
+ "findings": {
+  "es": [
+   {
+    "verseId": 23,
+    "quote": "vosotros",
+    "replacement": "ustedes",
+    "type": "grammar",
+    "reason": "El texto usa el español de América, donde el plural es «ustedes» y no «vosotros»."
+   },
+   {
+    "verseId": 23,
+    "quote": "suba.»",
+    "replacement": "suba».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 8,
+    "quote": "contra él, están",
+    "replacement": "contra él están",
+    "type": "grammar",
+    "reason": "No se escribe coma entre el sujeto, aunque sea una enumeración, y el verbo.",
+    "text": "es"
+   },
+   {
+    "verseId": 23,
+    "quote": "de entre vosotros",
+    "replacement": "de entre ustedes",
+    "type": "grammar",
+    "reason": "«Vosotros» no corresponde al español de América; debe usarse «ustedes».",
+    "text": "es"
+   },
+   {
+    "verseId": 23,
+    "quote": "suba.»",
+    "replacement": "suba».",
+    "type": "grammar",
+    "reason": "En español el punto se escribe después de las comillas de cierre.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 8,
+   "confirmed": [
+    1
+   ],
+   "verse": "El resto de los hechos de Joacim, las abominaciones que cometió y todo lo que se halló contra él están escritos en el libro de los reyes de Israel y de Judá. Y reinó en su lugar su hijo Joaquín.",
+   "type": "grammar",
+   "reason": "En «contra él, están escritos» la coma separaba el sujeto del verbo. No se escribe coma entre ambos, aunque el sujeto sea una enumeración.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 23,
+   "confirmed": [
+    3,
+    5
+   ],
+   "verse": "«Así dice Ciro, rey de Persia: El Señor, Dios del cielo, me ha entregado todos los reinos de la tierra y me ha encargado edificarle una casa en Jerusalén, que está en Judá. Todo aquel de entre vosotros que pertenezca a su pueblo, que el Señor su Dios esté con él, y suba».",
+   "type": "grammar",
+   "reason": "En «suba.»» el punto estaba antes de las comillas de cierre. En español el punto se escribe siempre después de ellas.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 23: «vosotros» → «ustedes»: El texto usa el español de América, donde el plural es «ustedes» y no «vosotros».",
+  "es 23: «de entre vosotros» → «de entre ustedes»: «Vosotros» no corresponde al español de América; debe usarse «ustedes»."
+ ],
+ "appliedAt": "2026-12-28T17:33:07.770Z",
+ "appliedSignature": "bb1facff758671e1"
+}

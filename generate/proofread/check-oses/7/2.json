@@ -1,0 +1,122 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:25:12.948Z",
+ "signature": "6c4a93ca38897119",
+ "findings": {
+  "es": [
+   {
+    "verseId": 1,
+    "quote": "Yo os hice subir de Egipto y os traje a la tierra que había prometido bajo juramento a vuestros padres, y dije: “Nunca quebrantaré mi pacto con vosotros;",
+    "replacement": "Yo los hice subir de Egipto y los traje a la tierra que había prometido bajo juramento a sus padres, y dije: “Nunca quebrantaré mi pacto con ustedes;",
+    "type": "grammar",
+    "reason": "Usa «os», «vuestros» y «vosotros» en lugar de las formas de ustedes propias del español de América."
+   },
+   {
+    "verseId": 2,
+    "quote": "y vosotros no haréis pacto con los habitantes de esta tierra, sino que derribaréis sus altares.” Pero no habéis escuchado mi voz. ¿Qué es esto que habéis hecho?",
+    "replacement": "y ustedes no harán pacto con los habitantes de esta tierra, sino que derribarán sus altares”. Pero no han escuchado mi voz. ¿Qué es esto que han hecho?",
+    "type": "grammar",
+    "reason": "Usa «vosotros» y sus formas verbales en lugar de ustedes, y el punto debe ir después de las comillas de cierre."
+   },
+   {
+    "verseId": 3,
+    "quote": "os digo: no los expulsaré de delante de vosotros; serán para vosotros adversarios, y sus dioses os serán una trampa.»",
+    "replacement": "les digo: no los expulsaré de delante de ustedes; serán para ustedes adversarios, y sus dioses les serán una trampa».",
+    "type": "grammar",
+    "reason": "Usa «os» y «vosotros» en lugar de las formas de ustedes, y el punto debe ir después de las comillas de cierre."
+   },
+   {
+    "verseId": 21,
+    "quote": "murió.»",
+    "replacement": "murió».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 1,
+    "quote": "Yo os hice subir de Egipto y os traje a la tierra que había prometido bajo juramento a vuestros padres, y dije: “Nunca quebrantaré mi pacto con vosotros;",
+    "replacement": "Yo los hice subir de Egipto y los traje a la tierra que había prometido bajo juramento a sus padres, y dije: “Nunca quebrantaré mi pacto con ustedes;",
+    "type": "grammar",
+    "reason": "Usa las formas de vosotros (os, vuestros, vosotros) en lugar de ustedes, propio del español de América.",
+    "text": "es"
+   },
+   {
+    "verseId": 2,
+    "quote": "y vosotros no haréis pacto con los habitantes de esta tierra, sino que derribaréis sus altares.” Pero no habéis escuchado mi voz. ¿Qué es esto que habéis hecho?",
+    "replacement": "y ustedes no harán pacto con los habitantes de esta tierra, sino que derribarán sus altares”. Pero no han escuchado mi voz. ¿Qué es esto que han hecho?",
+    "type": "grammar",
+    "reason": "Usa vosotros y sus formas verbales en lugar de ustedes, y el punto debe ir después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 3,
+    "quote": "Por eso ahora os digo: no los expulsaré de delante de vosotros; serán para vosotros adversarios, y sus dioses os serán una trampa.»",
+    "replacement": "Por eso ahora les digo: no los expulsaré de delante de ustedes; serán para ustedes adversarios, y sus dioses les serán una trampa».",
+    "type": "grammar",
+    "reason": "Usa las formas de vosotros (os, vosotros) en lugar de ustedes, y el punto debe ir después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 15,
+    "quote": "como el Señor lo había dicho y jurado",
+    "replacement": "como el Señor lo había dicho y como se lo había jurado",
+    "type": "error",
+    "reason": "Falta el complemento «a ellos» (לָהֶם) del original: el Señor se lo había jurado a ellos.",
+    "text": "es"
+   },
+   {
+    "verseId": 21,
+    "quote": "cuando murió.»",
+    "replacement": "cuando murió».",
+    "type": "grammar",
+    "reason": "En español el punto debe ir después de las comillas de cierre.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 2,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "y vosotros no haréis pacto con los habitantes de esta tierra, sino que derribaréis sus altares”. Pero no habéis escuchado mi voz. ¿Qué es esto que habéis hecho?",
+   "type": "grammar",
+   "reason": "En «sus altares.”» el punto estaba dentro de las comillas; en español va siempre después de las comillas de cierre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 3,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Por eso ahora os digo: no los expulsaré de delante de vosotros; serán para vosotros adversarios, y sus dioses os serán una trampa».",
+   "type": "grammar",
+   "reason": "En «una trampa.»» el punto estaba dentro de las comillas; en español va siempre después de las comillas de cierre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 21,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "tampoco yo volveré a expulsar de delante de ellos a ninguna de las naciones que Josué dejó cuando murió».",
+   "type": "grammar",
+   "reason": "En «cuando murió.»» el punto estaba dentro de las comillas; en español va siempre después de las comillas de cierre.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 1: «Yo os hice subir de Egipto y os traje a la tierra que había prometido bajo juramento a vuestros padres, y dije: “Nunca quebrantaré mi pacto con vosotros;» → «Yo los hice subir de Egipto y los traje a la tierra que había prometido bajo juramento a sus padres, y dije: “Nunca quebrantaré mi pacto con ustedes;»: Usa «os», «vuestros» y «vosotros» en lugar de las formas de ustedes propias del español de América.",
+  "es 1: «Yo os hice subir de Egipto y os traje a la tierra que había prometido bajo juramento a vuestros padres, y dije: “Nunca quebrantaré mi pacto con vosotros;» → «Yo los hice subir de Egipto y los traje a la tierra que había prometido bajo juramento a sus padres, y dije: “Nunca quebrantaré mi pacto con ustedes;»: Usa las formas de vosotros (os, vuestros, vosotros) en lugar de ustedes, propio del español de América.",
+  "es 15: «como el Señor lo había dicho y jurado» → «como el Señor lo había dicho y como se lo había jurado»: Falta el complemento «a ellos» (לָהֶם) del original: el Señor se lo había jurado a ellos."
+ ],
+ "appliedAt": "2026-12-28T17:25:12.950Z",
+ "appliedSignature": "65bffff9dd39436b"
+}

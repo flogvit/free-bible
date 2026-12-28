@@ -1,0 +1,267 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:25:29.291Z",
+ "signature": "47bd3989fc3f48f5",
+ "findings": {
+  "es": [
+   {
+    "verseId": 6,
+    "quote": "Zabulón.”",
+    "replacement": "Zabulón.",
+    "type": "error",
+    "reason": "La cita de las palabras del Señor se cierra antes de tiempo: continúa en el versículo 7, donde es el Señor, y no Débora, quien dice «Yo atraeré»."
+   },
+   {
+    "verseId": 7,
+    "quote": "tus manos.»",
+    "replacement": "tus manos”».",
+    "type": "error",
+    "reason": "Las palabras del Señor terminan aquí, por lo que deben cerrarse aquí las comillas internas, y el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 8,
+    "quote": "no iré.»",
+    "replacement": "no iré».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 9,
+    "quote": "mujer.»",
+    "replacement": "mujer».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 14,
+    "quote": "delante de ti?»",
+    "replacement": "delante de ti?».",
+    "type": "grammar",
+    "reason": "Falta el punto después de las comillas de cierre, necesario aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 18,
+    "quote": "miedo.»",
+    "replacement": "miedo».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 19,
+    "quote": "sed.»",
+    "replacement": "sed».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 20,
+    "quote": "que no.»",
+    "replacement": "que no».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 22,
+    "quote": "buscas.»",
+    "replacement": "buscas».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 6,
+    "quote": "«El Señor, Dios de Israel, te ordena: “Ve",
+    "replacement": "«¿No es esto lo que te ha ordenado el Señor, Dios de Israel? “Ve",
+    "type": "error",
+    "reason": "El original es una pregunta retórica en pasado («¿No ha ordenado el Señor…?») y la traducción la convierte en una afirmación en presente.",
+    "text": "es"
+   },
+   {
+    "verseId": 6,
+    "quote": "Zabulón.”",
+    "replacement": "Zabulón.",
+    "type": "grammar",
+    "reason": "Las palabras del Señor continúan en el versículo 7, de modo que la cita interior no debe cerrarse aquí.",
+    "text": "es"
+   },
+   {
+    "verseId": 7,
+    "quote": "manos.»",
+    "replacement": "manos”».",
+    "type": "grammar",
+    "reason": "Aquí termina la cita interior abierta en el versículo 6, que debe cerrarse con ”, y el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 8,
+    "quote": "no iré.»",
+    "replacement": "no iré».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 9,
+    "quote": "mujer.»",
+    "replacement": "mujer».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 14,
+    "quote": "delante de ti?»",
+    "replacement": "delante de ti?».",
+    "type": "grammar",
+    "reason": "Falta el punto después de las comillas de cierre, necesario aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 18,
+    "quote": "miedo.»",
+    "replacement": "miedo».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 19,
+    "quote": "sed.»",
+    "replacement": "sed».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 20,
+    "quote": "que no.»",
+    "replacement": "que no».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 22,
+    "quote": "buscas.»",
+    "replacement": "buscas».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 6,
+   "confirmed": [
+    1,
+    3
+   ],
+   "verse": "Débora mandó llamar a Barac, hijo de Abinóam, de Cedes de Neftalí, y le dijo: «El Señor, Dios de Israel, te ordena: “Ve y reúne en el monte Tabor a diez mil hombres de las tribus de Neftalí y de Zabulón.",
+   "type": "error",
+   "reason": "La cita de las palabras del Señor se cerraba antes de tiempo, en «Zabulón.”», y así parecía que era Débora quien decía «Yo atraeré» en el versículo 7. Es el Señor quien sigue hablando.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 7,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Yo atraeré hacia ti, al arroyo Quisón, a Sísara, jefe del ejército de Jabín, con sus carros y sus tropas, y lo entregaré en tus manos”».",
+   "type": "error",
+   "reason": "Las palabras del Señor, que comienzan en el versículo 6, terminan aquí, pero en «tus manos.»» faltaba cerrar la cita interior. Además, el punto va después de las comillas de cierre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 8,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Barac le respondió: «Si tú vienes conmigo, iré; pero si no vienes conmigo, no iré».",
+   "type": "grammar",
+   "reason": "En «no iré.»» el punto estaba dentro de las comillas; en español va después de las comillas de cierre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 9,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Ella dijo: «Está bien, iré contigo. Pero, por el camino que tomas, la gloria no será tuya, porque el Señor entregará a Sísara en manos de una mujer». Débora se levantó y fue con Barac a Cedes.",
+   "type": "grammar",
+   "reason": "En «una mujer.»» el punto estaba dentro de las comillas; en español va después de las comillas de cierre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 14,
+   "confirmed": [
+    10,
+    11
+   ],
+   "verse": "Entonces Débora dijo a Barac: «¡Levántate! Hoy es el día en que el Señor entrega a Sísara en tus manos. ¿No va el Señor delante de ti?». Barac bajó del monte Tabor con diez mil hombres detrás de él.",
+   "type": "grammar",
+   "reason": "Después de «delante de ti?»» faltaba el punto, que es necesario tras las comillas de cierre aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 18,
+   "confirmed": [
+    12,
+    13
+   ],
+   "verse": "Jael salió al encuentro de Sísara y le dijo: «Ven, señor mío, entra aquí conmigo; no tengas miedo». Él entró en su tienda, y ella lo cubrió con una manta.",
+   "type": "grammar",
+   "reason": "En «no tengas miedo.»» el punto estaba dentro de las comillas; en español va después de las comillas de cierre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 19,
+   "confirmed": [
+    14,
+    15
+   ],
+   "verse": "Él le pidió: «Dame, por favor, un poco de agua, que tengo sed». Ella abrió un odre de leche, le dio a beber y volvió a cubrirlo.",
+   "type": "grammar",
+   "reason": "En «que tengo sed.»» el punto estaba dentro de las comillas; en español va después de las comillas de cierre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 20,
+   "confirmed": [
+    16,
+    17
+   ],
+   "verse": "Luego él le dijo: «Quédate a la entrada de la tienda, y si alguien viene y te pregunta si hay alguien aquí, responde que no».",
+   "type": "grammar",
+   "reason": "En «responde que no.»» el punto estaba dentro de las comillas; en español va después de las comillas de cierre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 22,
+   "confirmed": [
+    18,
+    19
+   ],
+   "verse": "Cuando llegó Barac, que venía persiguiendo a Sísara, Jael salió a su encuentro y le dijo: «Ven, te mostraré al hombre que buscas». Él entró con ella, y allí estaba Sísara, tendido, muerto, con la estaca en la sien.",
+   "type": "grammar",
+   "reason": "En «que buscas.»» el punto estaba dentro de las comillas; en español va después de las comillas de cierre.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 6: ««El Señor, Dios de Israel, te ordena: “Ve» → ««¿No es esto lo que te ha ordenado el Señor, Dios de Israel? “Ve»: El original es una pregunta retórica en pasado («¿No ha ordenado el Señor…?») y la traducción la convierte en una afirmación en presente."
+ ],
+ "appliedAt": "2026-12-28T17:25:29.292Z",
+ "appliedSignature": "687cab09aa5c72d9"
+}

@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:36:07.997Z",
+ "signature": "b5d3010541e7170f",
+ "findings": {
+  "es": [
+   {
+    "verseId": 1,
+    "quote": "«No hay Dios.»",
+    "replacement": "«No hay Dios».",
+    "type": "grammar",
+    "reason": "En español el punto se escribe después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 7,
+    "quote": "Sión",
+    "replacement": "Sion",
+    "type": "grammar",
+    "reason": "Según la Ortografía académica vigente (2010), «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde."
+   },
+   {
+    "verseId": 1,
+    "quote": "«No hay Dios.»",
+    "replacement": "«No hay Dios».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes.",
+    "text": "es"
+   },
+   {
+    "verseId": 7,
+    "quote": "Sión",
+    "replacement": "Sion",
+    "type": "grammar",
+    "reason": "Según la Ortografía vigente (2010), «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 1,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Al director del coro. De David.\n\nDice el necio en su corazón: «No hay Dios».\nSe han corrompido, cometen actos abominables;\nno hay quien haga el bien.",
+   "type": "grammar",
+   "reason": "En «No hay Dios.» el punto estaba dentro de las comillas. En español el punto se escribe siempre después de las comillas de cierre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 7,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "¡Que venga desde Sion la salvación de Israel!\nCuando el Señor restaure a su pueblo,\nse alegrará Jacob, se gozará Israel.",
+   "type": "grammar",
+   "reason": "«Sión» llevaba una tilde que no corresponde. Según la Ortografía académica de 2010, «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:36:08.001Z",
+ "appliedSignature": "2a315f57d33dd149"
+}

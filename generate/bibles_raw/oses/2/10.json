@@ -39,13 +39,31 @@
     "bookId": 2,
     "chapterId": 10,
     "verseId": 7,
-    "text": "Entonces los funcionarios dijeron al faraón: «¿Hasta cuándo va a ser este hombre una trampa para nosotros? Deja ir a esa gente para que sirva al Señor su Dios. ¿Todavía no te das cuenta de que Egipto está arruinado?»"
+    "text": "Entonces los funcionarios dijeron al faraón: «¿Hasta cuándo va a ser este hombre una trampa para nosotros? Deja ir a esa gente para que sirva al Señor su Dios. ¿Todavía no te das cuenta de que Egipto está arruinado?».",
+    "versions": [
+      {
+        "text": "Entonces los funcionarios dijeron al faraón: «¿Hasta cuándo va a ser este hombre una trampa para nosotros? Deja ir a esa gente para que sirva al Señor su Dios. ¿Todavía no te das cuenta de que Egipto está arruinado?»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Faltaba el punto final después de las comillas de cierre en «arruinado?»». La ortografía española lo exige aunque la cita termine en signo de interrogación.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 2,
     "chapterId": 10,
     "verseId": 8,
-    "text": "Hicieron volver a Moisés y a Aarón ante el faraón, y él les dijo: «Vayan y sirvan al Señor su Dios. Pero ¿quiénes son los que van a ir?»"
+    "text": "Hicieron volver a Moisés y a Aarón ante el faraón, y él les dijo: «Vayan y sirvan al Señor su Dios. Pero ¿quiénes son los que van a ir?».",
+    "versions": [
+      {
+        "text": "Hicieron volver a Moisés y a Aarón ante el faraón, y él les dijo: «Vayan y sirvan al Señor su Dios. Pero ¿quiénes son los que van a ir?»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Faltaba el punto final después de las comillas de cierre en «van a ir?»». La ortografía española lo exige aunque la cita termine en signo de interrogación.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 2,
@@ -138,13 +156,20 @@
     "bookId": 2,
     "chapterId": 10,
     "verseId": 17,
-    "text": "Ahora, pues, perdonen mi pecado solo esta vez y rueguen al Señor su Dios que aparte de mí esta plaga mortal».",
+    "text": "Ahora, pues, perdonen mi pecado solo esta vez y rueguen al Señor su Dios que aparte de mí al menos esta plaga mortal».",
     "versions": [
       {
         "text": "Perdonen mi pecado solo esta vez y rueguen al Señor su Dios que aparte de mí esta mortandad».",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Se omite la partícula inicial וְעַתָּה («y ahora»), que marca la transición del reconocimiento de la culpa a la petición; restituirla mejora el ritmo oral. Además «esta plaga mortal» comunica con más claridad הַמָּוֶת הַזֶּה («esta muerte») que el término abstracto «mortandad».",
+        "alternative": true
+      },
+      {
+        "text": "Ahora, pues, perdonen mi pecado solo esta vez y rueguen al Señor su Dios que aparte de mí esta plaga mortal».",
+        "type": "error",
+        "severity": "major",
+        "explanation": "La frase «que aparte de mí esta plaga mortal» omitía la palabra hebrea «raq» («solo», «al menos»), con la que el faraón limita su ruego a esta plaga.",
         "alternative": true
       }
     ]

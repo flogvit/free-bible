@@ -1,0 +1,59 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:31:44.163Z",
+ "signature": "f46249e75160abd9",
+ "findings": {
+  "es": [
+   {
+    "verseId": 3,
+    "quote": "destruirlo?»",
+    "replacement": "destruirlo?».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 11,
+    "quote": "y los formaron frente a los amonitas",
+    "replacement": "y se formaron frente a los amonitas",
+    "type": "error",
+    "reason": "En el original son los propios soldados quienes se forman; «los formaron» introduce un sujeto plural inexistente y convierte a la tropa en objeto."
+   },
+   {
+    "verseId": 11,
+    "quote": "y los formaron frente a los amonitas",
+    "replacement": "y ellos se formaron frente a los amonitas",
+    "type": "error",
+    "reason": "En el original es la propia tropa la que se forma frente a los amonitas; «los formaron» introduce un sujeto plural sin referente y convierte a la tropa en objeto.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 3,
+   "confirmed": [
+    1
+   ],
+   "verse": "los jefes amonitas le dijeron a Hanún: «¿Crees de veras que David quiere honrar a tu padre al enviarte quienes te consuelen? ¿No será más bien que sus servidores han venido para explorar el país, para espiarlo y destruirlo?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final tras las comillas de cierre en «destruirlo?»; la ortografía lo exige aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 11,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "el resto de la tropa lo puso al mando de su hermano Abisay, y ellos se formaron frente a los amonitas.",
+   "type": "error",
+   "reason": "En el original es la propia tropa la que se forma frente a los amonitas. «Los formaron» la convertía en objeto e introducía un sujeto plural que no se sabe quién es.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:31:44.166Z",
+ "appliedSignature": "2ce93681eb4f3180"
+}

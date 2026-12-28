@@ -1,0 +1,95 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:56:50.802Z",
+ "signature": "e1c242499ae36659",
+ "findings": {
+  "es": [
+   {
+    "verseId": 11,
+    "quote": "para despertar en ellos celos",
+    "replacement": "para despertar celos en Israel",
+    "type": "error",
+    "reason": "El pronombre «ellos» remite a los gentiles, el antecedente más cercano, pero αὐτούς se refiere a los israelitas."
+   },
+   {
+    "verseId": 27,
+    "quote": "ellos: que quitaré sus pecados",
+    "replacement": "ellos cuando quite sus pecados",
+    "type": "error",
+    "reason": "El original tiene una oración temporal (ὅταν ἀφέλωμαι, «cuando quite»), que la traducción convierte en el contenido del pacto."
+   },
+   {
+    "verseId": 31,
+    "quote": "también ellos alcancen misericordia",
+    "replacement": "también ellos alcancen ahora misericordia",
+    "type": "error",
+    "reason": "Falta el segundo «ahora» (νῦν) del original, que acompaña a ἐλεηθῶσιν."
+   },
+   {
+    "verseId": 11,
+    "quote": "para despertar en ellos celos",
+    "replacement": "para despertar los celos de Israel",
+    "type": "error",
+    "reason": "El pronombre «ellos» remite a los gentiles, el antecedente más cercano, cuando el original (αὐτούς) se refiere a los israelitas.",
+    "text": "es"
+   },
+   {
+    "verseId": 22,
+    "quote": "y bondad contigo",
+    "replacement": "y bondad de Dios contigo",
+    "type": "error",
+    "reason": "Falta «de Dios», que el original dice expresamente (χρηστότης θεοῦ).",
+    "text": "es"
+   },
+   {
+    "verseId": 27,
+    "quote": "con ellos: que quitaré sus pecados",
+    "replacement": "con ellos, cuando yo quite sus pecados",
+    "type": "error",
+    "reason": "El original tiene una oración temporal (ὅταν ἀφέλωμαι, «cuando yo quite»), no una declaración del contenido del pacto.",
+    "text": "es"
+   },
+   {
+    "verseId": 31,
+    "quote": "también ellos alcancen misericordia",
+    "replacement": "también ellos alcancen ahora misericordia",
+    "type": "error",
+    "reason": "Se omite el segundo «ahora» (νῦν) del original, que acompaña a «alcancen misericordia».",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 11,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Pregunto entonces: ¿Tropezaron para caer definitivamente? De ninguna manera. Al contrario, por su transgresión llegó la salvación a los gentiles, para despertar celos en Israel.",
+   "type": "error",
+   "reason": "En «para despertar en ellos celos», la palabra «ellos» parecía referirse a los gentiles, recién mencionados. El original habla de los israelitas: son ellos quienes han de sentir celos.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 27,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Y este será mi pacto con ellos, cuando yo quite sus pecados».",
+   "type": "error",
+   "reason": "«Que quitaré sus pecados» presentaba el perdón como el contenido del pacto. El original dice cuándo se cumplirá: «cuando yo quite sus pecados».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 22: «y bondad contigo» → «y bondad de Dios contigo»: Falta «de Dios», que el original dice expresamente (χρηστότης θεοῦ).",
+  "es 31: «también ellos alcancen misericordia» → «también ellos alcancen ahora misericordia»: Falta el segundo «ahora» (νῦν) del original, que acompaña a ἐλεηθῶσιν.",
+  "es 31: «también ellos alcancen misericordia» → «también ellos alcancen ahora misericordia»: Se omite el segundo «ahora» (νῦν) del original, que acompaña a «alcancen misericordia»."
+ ],
+ "appliedAt": "2026-12-28T17:56:50.803Z",
+ "appliedSignature": "4adc6c6e42752d38"
+}

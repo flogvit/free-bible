@@ -1,0 +1,51 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:41:12.822Z",
+ "signature": "d973cf46de682259",
+ "findings": {
+  "es": [
+   {
+    "verseId": 4,
+    "quote": "azota el muro,",
+    "replacement": "azota el muro.",
+    "type": "grammar",
+    "reason": "El versículo termina en coma, pero el siguiente empieza con mayúscula y es una oración independiente; corresponde un punto."
+   },
+   {
+    "verseId": 4,
+    "quote": "que azota el muro,",
+    "replacement": "que azota el muro.",
+    "type": "grammar",
+    "reason": "El versículo termina en coma, pero el siguiente empieza una oración nueva con mayúscula («Como»); corresponde punto.",
+    "text": "es"
+   },
+   {
+    "verseId": 9,
+    "quote": "y él nos salvó",
+    "replacement": "y él nos salvará",
+    "type": "error",
+    "reason": "El hebreo וְיוֹשִׁיעֵנוּ es un imperfecto con waw simple (futuro o finalidad), no un pasado narrativo.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 4,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Porque tú has sido refugio para el débil, refugio para el pobre en su angustia, amparo contra la tormenta, sombra contra el calor; pues el soplo de los violentos es como tormenta que azota el muro.",
+   "type": "grammar",
+   "reason": "El versículo terminaba con coma en «azota el muro,», aunque el siguiente empieza una oración nueva con mayúscula («Como el calor…»). Corresponde un punto.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 9: «y él nos salvó» → «y él nos salvará»: El hebreo וְיוֹשִׁיעֵנוּ es un imperfecto con waw simple (futuro o finalidad), no un pasado narrativo."
+ ],
+ "appliedAt": "2026-12-28T17:41:12.823Z",
+ "appliedSignature": "68a193bb60fc8cf0"
+}

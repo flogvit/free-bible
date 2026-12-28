@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:19:22.924Z",
+ "signature": "e131e5251a110d0c",
+ "findings": {
+  "es": [
+   {
+    "verseId": 7,
+    "quote": "contra nosotros?»",
+    "replacement": "contra nosotros?».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 7,
+    "quote": "contra nosotros?»",
+    "replacement": "contra nosotros?».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque las preceda un signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 22,
+    "quote": "Los jefes de la comunidad",
+    "replacement": "Todos los jefes de la comunidad",
+    "type": "error",
+    "reason": "Se omite «todos» (hebreo כָּל־נְשִׂיאֵי הָעֵדָה, «todos los jefes de la comunidad»).",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 7,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "y mañana por la mañana verán la gloria del Señor, porque ha oído las murmuraciones que ustedes han hecho contra el Señor. ¿Y quiénes somos nosotros para que murmuren contra nosotros?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final después de las comillas de cierre en «contra nosotros?»; es obligatorio aunque la cita termine con signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 22,
+   "confirmed": [
+    3
+   ],
+   "verse": "El sexto día recogieron el doble: dos gómeres por persona. Todos los jefes de la comunidad fueron a decírselo a Moisés,",
+   "type": "error",
+   "reason": "El texto decía solo «Los jefes de la comunidad» y omitía la palabra «todos», que está en el hebreo: fueron todos los jefes quienes acudieron a Moisés.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:19:22.926Z",
+ "appliedSignature": "b23a67b7daa35838"
+}

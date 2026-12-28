@@ -9,13 +9,20 @@
     "bookId": 23,
     "chapterId": 27,
     "verseId": 2,
-    "text": "En aquel día se dirá: «Viña deliciosa, ¡cántenle!»",
+    "text": "En aquel día se dirá: «Viña deliciosa, ¡cántenle!».",
     "versions": [
       {
         "text": "En aquel día se cantará: «Viña deliciosa, cántenle!»",
         "type": "grammar",
         "severity": "major",
         "explanation": "Falta el signo de apertura de exclamación, obligatorio en español («¡cántenle!»). Además, «se cantará… cántenle» resulta redundante; «se dirá» introduce mejor la cita y conserva el imperativo del hebreo (ʿannû-lāh, «cántenle»).",
+        "alternative": false
+      },
+      {
+        "text": "En aquel día se dirá: «Viña deliciosa, ¡cántenle!»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Faltaba el punto final tras las comillas de cierre en «¡cántenle!»; la ortografía lo exige aunque la cita termine con signo de exclamación.",
         "alternative": false
       }
     ],
@@ -91,7 +98,16 @@
     "bookId": 23,
     "chapterId": 27,
     "verseId": 9,
-    "text": "Así, pues, quedará expiada la culpa de Jacob, y este será todo el fruto de la remoción de su pecado: cuando haga pedazos las piedras de sus altares, como se deshace la piedra caliza, y no vuelvan a levantarse los postes sagrados ni los altares de incienso."
+    "text": "Así, pues, quedará expiada la culpa de Jacob, y este será todo el fruto de la remoción de su pecado: cuando haga pedazos todas las piedras de sus altares, como se deshace la piedra caliza, y no vuelvan a levantarse los postes sagrados ni los altares de incienso.",
+    "versions": [
+      {
+        "text": "Así, pues, quedará expiada la culpa de Jacob, y este será todo el fruto de la remoción de su pecado: cuando haga pedazos las piedras de sus altares, como se deshace la piedra caliza, y no vuelvan a levantarse los postes sagrados ni los altares de incienso.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "La redacción anterior, «haga pedazos las piedras de sus altares», omitía la palabra «todas». El hebreo dice «todas las piedras del altar».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 23,

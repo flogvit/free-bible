@@ -1,0 +1,62 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:56:40.243Z",
+ "signature": "d1bcc01ca97cf43b",
+ "findings": {
+  "es": [
+   {
+    "verseId": 2,
+    "quote": "Por él hemos obtenido",
+    "replacement": "Por él también hemos obtenido",
+    "type": "error",
+    "reason": "Falta «también», que traduce el καί del original (διʼ οὗ καί).",
+    "text": "es"
+   },
+   {
+    "verseId": 8,
+    "quote": "siendo aún pecadores",
+    "replacement": "cuando aún éramos pecadores",
+    "type": "grammar",
+    "reason": "El gerundio sin sujeto expreso queda sin concordar con el sujeto de la oración, «Cristo»; el original dice expresamente «nosotros» (ὄντων ἡμῶν).",
+    "text": "es"
+   },
+   {
+    "verseId": 14,
+    "quote": "no pecaron de la misma manera que Adán",
+    "replacement": "no pecaron con una transgresión semejante a la de Adán",
+    "type": "error",
+    "reason": "Se omite «transgresión» (τῆς παραβάσεως), término clave que distingue el pecado de Adán del de los demás.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 8,
+   "confirmed": [
+    2
+   ],
+   "verse": "Pero Dios demuestra su amor por nosotros en que, cuando aún éramos pecadores, Cristo murió por nosotros.",
+   "type": "grammar",
+   "reason": "En «siendo aún pecadores, Cristo murió», el gerundio no tenía sujeto expreso y quedaba referido gramaticalmente a «Cristo». Los pecadores somos nosotros, como dice expresamente el original.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 14,
+   "confirmed": [
+    3
+   ],
+   "verse": "Sin embargo, la muerte reinó desde Adán hasta Moisés, incluso sobre los que no pecaron con una transgresión semejante a la de Adán, quien es figura del que había de venir.",
+   "type": "error",
+   "reason": "«No pecaron de la misma manera que Adán» omitía la palabra «transgresión», que está en el original. Con ella Pablo distingue el pecado de Adán, que quebrantó un mandato, del pecado de los demás.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [
+  "es 2: «Por él hemos obtenido» → «Por él también hemos obtenido»: Falta «también», que traduce el καί del original (διʼ οὗ καί)."
+ ],
+ "appliedAt": "2026-12-28T17:56:40.244Z",
+ "appliedSignature": "88f5af0f31ea133e"
+}

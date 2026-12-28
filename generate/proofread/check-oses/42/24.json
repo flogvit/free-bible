@@ -1,0 +1,40 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:54:15.380Z",
+ "signature": "088518d6a7198997",
+ "findings": {
+  "es": [
+   {
+    "verseId": 36,
+    "quote": "en medio de ellos y les dijo: «La paz sea con ustedes».",
+    "replacement": "en medio de ellos.",
+    "type": "error",
+    "reason": "Se añade el saludo «y les dijo: La paz sea con ustedes», que no figura en el texto original dado."
+   },
+   {
+    "verseId": 36,
+    "quote": "en medio de ellos y les dijo: «La paz sea con ustedes».",
+    "replacement": "en medio de ellos.",
+    "type": "error",
+    "reason": "Se añade el saludo «La paz sea con ustedes», que no figura en el texto original dado.",
+    "text": "es"
+   },
+   {
+    "verseId": 32,
+    "quote": "¿No ardía nuestro corazón mientras",
+    "replacement": "¿No ardía nuestro corazón dentro de nosotros mientras",
+    "type": "error",
+    "reason": "Falta la traducción de «ἐν ἡμῖν» (dentro de nosotros), presente en el original.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [],
+ "refused": [
+  "es 32: «¿No ardía nuestro corazón mientras» → «¿No ardía nuestro corazón dentro de nosotros mientras»: Falta la traducción de «ἐν ἡμῖν» (dentro de nosotros), presente en el original.",
+  "es 36: «en medio de ellos y les dijo: «La paz sea con ustedes».» → «en medio de ellos.»: Se añade el saludo «y les dijo: La paz sea con ustedes», que no figura en el texto original dado.",
+  "es 36: «en medio de ellos y les dijo: «La paz sea con ustedes».» → «en medio de ellos.»: Se añade el saludo «La paz sea con ustedes», que no figura en el texto original dado."
+ ],
+ "appliedAt": "2026-12-28T17:54:15.381Z",
+ "appliedSignature": "088518d6a7198997"
+}

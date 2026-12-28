@@ -1,0 +1,79 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:30:58.995Z",
+ "signature": "ffe73bd097d27466",
+ "findings": {
+  "es": [
+   {
+    "verseId": 27,
+    "quote": "con ustedes?»",
+    "replacement": "con ustedes?».",
+    "type": "grammar",
+    "reason": "Falta el punto final de la oración, que en español va después de las comillas de cierre aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 11,
+    "quote": "en Habor —junto al río Gozán—",
+    "replacement": "junto al Habor, río de Gozán,",
+    "type": "error",
+    "reason": "En el original el Habor es el río y Gozán la región («Habor, río de Gozán»); la traducción convierte a Gozán en el río.",
+    "text": "es"
+   },
+   {
+    "verseId": 26,
+    "quote": "al alcance del pueblo",
+    "replacement": "a oídos del pueblo",
+    "type": "error",
+    "reason": "Falta «oídos» (בְּאָזְנֵי): «al alcance del pueblo» no expresa que el pueblo esté oyendo.",
+    "text": "es"
+   },
+   {
+    "verseId": 27,
+    "quote": "con ustedes?»",
+    "replacement": "con ustedes?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 11,
+   "confirmed": [
+    1
+   ],
+   "verse": "El rey de Asiria deportó a Israel a Asiria y los estableció en Halah y junto al Habor, río de Gozán, y en las ciudades de Media;",
+   "type": "error",
+   "reason": "El texto anterior decía «en Habor —junto al río Gozán—», como si Gozán fuera el río. En el original, el río es el Habor, y Gozán es la región por la que pasa.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 26,
+   "confirmed": [
+    2
+   ],
+   "verse": "Entonces Eliaquim hijo de Hilquías, Sebna y Joa dijeron al Rabsaces: «Habla, por favor, a tus siervos en arameo, pues lo entendemos; no nos hables en hebreo, a oídos del pueblo que está sobre la muralla».",
+   "type": "error",
+   "reason": "El original dice «a oídos del pueblo». La expresión anterior, «al alcance del pueblo», no decía que el pueblo estuviera oyendo, que es justamente lo que temen los enviados.",
+   "oldDefensible": true
+  },
+  {
+   "text": "es",
+   "verseId": 27,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Pero el Rabsaces respondió: «¿Acaso mi señor me envió a decir estas palabras solo a tu señor y a ti? ¿No es también a los hombres que están sentados sobre la muralla, condenados a comer sus propios excrementos y a beber sus propios orines con ustedes?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final después de las comillas de cierre en «con ustedes?»: en español es obligatorio aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:30:58.996Z",
+ "appliedSignature": "b6b6347934eadd36"
+}

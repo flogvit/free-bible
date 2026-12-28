@@ -1,0 +1,40 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:26:17.208Z",
+ "signature": "3650e1f9e3db292d",
+ "findings": {
+  "es": [
+   {
+    "verseId": 15,
+    "quote": "ella regresó a la ciudad",
+    "replacement": "luego él regresó a la ciudad",
+    "type": "error",
+    "reason": "El verbo hebreo וַיָּבֹא es masculino: quien entra en la ciudad es Booz, no Rut."
+   },
+   {
+    "verseId": 15,
+    "quote": "y ella regresó a la ciudad",
+    "replacement": "y luego él entró en la ciudad",
+    "type": "error",
+    "reason": "El verbo hebreo וַיָּבֹא es masculino: quien va a la ciudad es Booz, no Rut.",
+    "text": "es"
+   },
+   {
+    "verseId": 17,
+    "quote": "y me dijo:",
+    "replacement": "porque me dijo:",
+    "type": "error",
+    "reason": "El hebreo כִּי introduce la causa del regalo («porque me dijo»), y la traducción la convierte en una simple adición con «y».",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [],
+ "refused": [
+  "es 15: «ella regresó a la ciudad» → «luego él regresó a la ciudad»: El verbo hebreo וַיָּבֹא es masculino: quien entra en la ciudad es Booz, no Rut.",
+  "es 15: «y ella regresó a la ciudad» → «y luego él entró en la ciudad»: El verbo hebreo וַיָּבֹא es masculino: quien va a la ciudad es Booz, no Rut.",
+  "es 17: «y me dijo:» → «porque me dijo:»: El hebreo כִּי introduce la causa del regalo («porque me dijo»), y la traducción la convierte en una simple adición con «y»."
+ ],
+ "appliedAt": "2026-12-28T17:26:17.209Z",
+ "appliedSignature": "3650e1f9e3db292d"
+}

@@ -1,0 +1,70 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:33:07.733Z",
+ "signature": "49518809575b0ca6",
+ "findings": {
+  "es": [
+   {
+    "verseId": 19,
+    "quote": "las imágenes de Astarté",
+    "replacement": "las imágenes de Asera",
+    "type": "error",
+    "reason": "El hebreo dice «haasherim» (Asera), como en el versículo 3; Astarté es otra diosa."
+   },
+   {
+    "verseId": 14,
+    "quote": "reconstruyó el muro exterior",
+    "replacement": "construyó un muro exterior",
+    "type": "error",
+    "reason": "El hebreo dice que «construyó un muro exterior» (indefinido), no que reconstruyera uno ya existente.",
+    "text": "es"
+   },
+   {
+    "verseId": 14,
+    "quote": "rodeó el Ofel y lo levantó a gran altura",
+    "replacement": "rodeó con él el Ofel y levantó el muro a gran altura",
+    "type": "error",
+    "reason": "El pronombre «lo» remite al Ofel, pero en el original el sufijo femenino se refiere al muro, que es lo que Manasés levantó a gran altura.",
+    "text": "es"
+   },
+   {
+    "verseId": 19,
+    "quote": "imágenes de Astarté",
+    "replacement": "imágenes de Asera",
+    "type": "error",
+    "reason": "El original dice «aserim», de Asera (como en el versículo 3); Astarté es otra diosa.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 14,
+   "confirmed": [
+    2
+   ],
+   "verse": "Después de esto reconstruyó el muro exterior de la Ciudad de David, al occidente de Guijón, en el valle, hasta la entrada de la puerta del Pescado; rodeó el Ofel y levantó el muro a gran altura. También puso jefes militares en todas las ciudades fortificadas de Judá.",
+   "type": "error",
+   "reason": "En «rodeó el Ofel y lo levantó a gran altura», el pronombre «lo» parecía referirse al Ofel. En hebreo, lo que Manasés levantó a gran altura es el muro.",
+   "oldDefensible": true
+  },
+  {
+   "text": "es",
+   "verseId": 19,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Su oración y cómo Dios se conmovió por ella, todo su pecado y su infidelidad, y los lugares donde edificó santuarios en los cerros y erigió las imágenes de Asera y los ídolos antes de humillarse, están escritos en las crónicas de los videntes.",
+   "type": "error",
+   "reason": "Decía «las imágenes de Astarté», pero el hebreo habla de las imágenes de Asera, como en el versículo 3. Astarté es otra diosa.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 14: «reconstruyó el muro exterior» → «construyó un muro exterior»: El hebreo dice que «construyó un muro exterior» (indefinido), no que reconstruyera uno ya existente."
+ ],
+ "appliedAt": "2026-12-28T17:33:07.734Z",
+ "appliedSignature": "8b5d3c8a9b44dd90"
+}

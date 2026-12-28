@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:33:24.417Z",
+ "signature": "edd2d589b35fa889",
+ "findings": {
+  "es": [
+   {
+    "verseId": 4,
+    "quote": "una hilera de madera",
+    "replacement": "una hilera de madera nueva",
+    "type": "error",
+    "reason": "Falta el adjetivo «nueva»: el original dice «madera nueva» (אָע חֲדַת)."
+   },
+   {
+    "verseId": 4,
+    "quote": "una hilera de madera",
+    "replacement": "una hilera de madera nueva",
+    "type": "error",
+    "reason": "Falta el adjetivo «nueva» (חֲדַת), que el original aplica a la madera.",
+    "text": "es"
+   },
+   {
+    "verseId": 11,
+    "quote": "quede reducida a escombros",
+    "replacement": "quede reducida a escombros por esto",
+    "type": "error",
+    "reason": "Falta «por esto» (עַל־דְּנָה), que da el motivo del castigo.",
+    "text": "es"
+   },
+   {
+    "verseId": 21,
+    "quote": "todos los que se habían separado de la impureza de los pueblos de la tierra para buscar",
+    "replacement": "todos los que se les habían unido, tras separarse de la impureza de los pueblos de la tierra, para buscar",
+    "type": "error",
+    "reason": "Falta «a ellos» (אֲלֵהֶם): el original dice que esas personas se separaron de la impureza y se unieron a los israelitas.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 21,
+   "confirmed": [
+    4
+   ],
+   "verse": "Y la comieron los hijos de Israel que habían regresado del destierro, junto con todos los que se les habían unido, tras separarse de la impureza de los pueblos de la tierra, para buscar al Señor, Dios de Israel.",
+   "type": "error",
+   "reason": "La redacción anterior, «todos los que se habían separado de la impureza», omitía las palabras «a ellos» del original. El hebreo dice que esas personas, al separarse de la impureza, se unieron a los israelitas.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 4: «una hilera de madera» → «una hilera de madera nueva»: Falta el adjetivo «nueva»: el original dice «madera nueva» (אָע חֲדַת).",
+  "es 4: «una hilera de madera» → «una hilera de madera nueva»: Falta el adjetivo «nueva» (חֲדַת), que el original aplica a la madera.",
+  "es 11: «quede reducida a escombros» → «quede reducida a escombros por esto»: Falta «por esto» (עַל־דְּנָה), que da el motivo del castigo."
+ ],
+ "appliedAt": "2026-12-28T17:33:24.418Z",
+ "appliedSignature": "95cd1fcd4a86f9cc"
+}

@@ -1,0 +1,87 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:51:17.492Z",
+ "signature": "471df3541d4acaf5",
+ "findings": {
+  "es": [
+   {
+    "verseId": 9,
+    "quote": "de decir:",
+    "replacement": "de decir en su interior:",
+    "type": "error",
+    "reason": "Falta «en su interior» (ἐν ἑαυτοῖς): el original habla de lo que se dicen a sí mismos."
+   },
+   {
+    "verseId": 14,
+    "quote": "a mí?»",
+    "replacement": "a mí?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 9,
+    "quote": "no se hagan la ilusión de decir:",
+    "replacement": "no se hagan la ilusión de decir para sus adentros:",
+    "type": "error",
+    "reason": "Falta la traducción de ἐν ἑαυτοῖς («en su interior, a sí mismos»).",
+    "text": "es"
+   },
+   {
+    "verseId": 14,
+    "quote": "¿y tú vienes a mí?»",
+    "replacement": "¿y tú vienes a mí?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 15,
+    "quote": "porque conviene que cumplamos",
+    "replacement": "porque así conviene que cumplamos",
+    "type": "error",
+    "reason": "Falta la traducción de οὕτως («así»), que indica de qué modo se cumple toda justicia.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 9,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "y no se hagan la ilusión de decir en su interior: “Tenemos por padre a Abraham”; porque les digo que Dios puede levantar hijos de Abraham incluso de estas piedras.",
+   "type": "error",
+   "reason": "«No se hagan la ilusión de decir» omitía las palabras griegas ἐν ἑαυτοῖς, «en su interior». Juan habla de lo que se dicen a sí mismos.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 14,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Pero Juan trataba de impedírselo, diciendo: «Yo soy el que necesita ser bautizado por ti, ¿y tú vienes a mí?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final después de las comillas en «¿y tú vienes a mí?». La ortografía lo exige aunque la cita termine con un signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 15,
+   "confirmed": [
+    5
+   ],
+   "verse": "Jesús le respondió: «Déjalo así por ahora, porque así conviene que cumplamos toda justicia». Entonces Juan lo dejó.",
+   "type": "error",
+   "reason": "«Porque conviene que cumplamos» omitía la palabra griega οὕτως, «así». Jesús dice que es de este modo, con su bautismo, como conviene cumplir toda justicia.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:51:17.494Z",
+ "appliedSignature": "47d6e4f1f394b1d5"
+}

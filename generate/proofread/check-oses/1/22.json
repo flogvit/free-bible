@@ -1,0 +1,42 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:17:31.547Z",
+ "signature": "3e738c9589374768",
+ "findings": {
+  "es": [
+   {
+    "verseId": 6,
+    "quote": "él llevaba en la mano",
+    "replacement": "Abraham llevaba en la mano",
+    "type": "error",
+    "reason": "El pronombre «él», justo después de «su hijo Isaac», apunta a Isaac, pero en el original es Abraham quien toma en su mano el fuego y el cuchillo."
+   },
+   {
+    "verseId": 6,
+    "quote": "él llevaba en la mano",
+    "replacement": "Abraham mismo llevaba en la mano",
+    "type": "error",
+    "reason": "El pronombre «él» remite a Isaac, el último nombrado, pero en el original es Abraham quien toma en su mano el fuego y el cuchillo.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 6,
+   "confirmed": [
+    1
+   ],
+   "verse": "Abraham tomó la leña del holocausto y la puso sobre su hijo Isaac; Abraham llevaba en la mano el fuego y el cuchillo. Y los dos siguieron caminando juntos.",
+   "type": "error",
+   "reason": "En «la puso sobre su hijo Isaac; él llevaba en la mano», el pronombre «él» se entendía fácilmente como Isaac. En el original es Abraham quien toma en su mano el fuego y el cuchillo.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [
+  "es 6: «él llevaba en la mano» → «Abraham mismo llevaba en la mano»: El pronombre «él» remite a Isaac, el último nombrado, pero en el original es Abraham quien toma en su mano el fuego y el cuchillo."
+ ],
+ "appliedAt": "2026-12-28T17:17:31.548Z",
+ "appliedSignature": "b6d82eaf74aebe60"
+}

@@ -1,0 +1,105 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:51:09.957Z",
+ "signature": "5aafe2bea763d121",
+ "findings": {
+  "es": [
+   {
+    "verseId": 2,
+    "quote": "amado?» ¿No",
+    "replacement": "amado?». ¿No",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 6,
+    "quote": "despreciado tu nombre?»",
+    "replacement": "despreciado tu nombre?».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 7,
+    "quote": "profanado?» En que",
+    "replacement": "profanado?». En que",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 8,
+    "quote": "¿acaso lo aceptará con agrado?",
+    "replacement": "¿acaso te aceptará con agrado?",
+    "type": "error",
+    "reason": "El hebreo הֲיִרְצְךָ lleva sufijo de segunda persona: el gobernador te aceptará a ti, no al animal.",
+    "text": "es"
+   },
+   {
+    "verseId": 2,
+    "quote": "nos has amado?»",
+    "replacement": "nos has amado?».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 6,
+    "quote": "tu nombre?»",
+    "replacement": "tu nombre?».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 7,
+    "quote": "te hemos profanado?»",
+    "replacement": "te hemos profanado?».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "«Yo los he amado», dice el Señor. Pero ustedes preguntan: «¿En qué nos has amado?». ¿No era Esaú hermano de Jacob?, declara el Señor. Sin embargo, amé a Jacob",
+   "type": "grammar",
+   "reason": "Faltaba el punto tras las comillas de cierre en «¿En qué nos has amado?». La ortografía lo exige al final de la oración, aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 6,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "El hijo honra a su padre, y el siervo a su señor. Pues si yo soy padre, ¿dónde está la honra que me deben? Y si soy señor, ¿dónde está el respeto hacia mí?, dice el Señor de los ejércitos a ustedes, sacerdotes que desprecian mi nombre. Y ustedes preguntan: «¿En qué hemos despreciado tu nombre?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final tras las comillas de cierre en «¿En qué hemos despreciado tu nombre?». La ortografía lo exige aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 7,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Al presentar sobre mi altar alimentos impuros. Y todavía preguntan: «¿En qué te hemos profanado?». En que dicen: «La mesa del Señor no merece respeto».",
+   "type": "grammar",
+   "reason": "Faltaba el punto tras las comillas de cierre en «¿En qué te hemos profanado?». La ortografía lo exige al final de la oración, aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 8: «¿acaso lo aceptará con agrado?» → «¿acaso te aceptará con agrado?»: El hebreo הֲיִרְצְךָ lleva sufijo de segunda persona: el gobernador te aceptará a ti, no al animal."
+ ],
+ "appliedAt": "2026-12-28T17:51:09.958Z",
+ "appliedSignature": "eaf78e08af7412ed"
+}

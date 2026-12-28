@@ -1,0 +1,50 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:23:20.486Z",
+ "signature": "02f97a99f5b112ae",
+ "findings": {
+  "es": [
+   {
+    "verseId": 15,
+    "quote": "Sin falta pondrás",
+    "replacement": "sin falta pondrás",
+    "type": "grammar",
+    "reason": "El versículo 14 termina en coma y la oración continúa aquí, así que no corresponde mayúscula inicial."
+   },
+   {
+    "verseId": 16,
+    "quote": "os ha dicho: «Nunca volveréis",
+    "replacement": "les ha dicho: «Nunca volverán",
+    "type": "grammar",
+    "reason": "«Os» y «volveréis» son formas de vosotros; el español de Latinoamérica exige las formas de ustedes."
+   },
+   {
+    "verseId": 16,
+    "quote": "el Señor os ha dicho: «Nunca volveréis por ese camino»",
+    "replacement": "el Señor les ha dicho: «Nunca volverán por ese camino»",
+    "type": "grammar",
+    "reason": "Usa «os» y «volveréis», formas de vosotros, en lugar de las formas de ustedes que exige el español de América.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 15,
+   "confirmed": [
+    1
+   ],
+   "verse": "sin falta pondrás sobre ti al rey que el Señor tu Dios elija. De entre tus hermanos pondrás rey sobre ti; no podrás poner sobre ti a un extranjero que no sea hermano tuyo.",
+   "type": "grammar",
+   "reason": "El versículo 14 termina en coma y la oración continúa en este versículo, por lo que «Sin falta pondrás» no debía empezar con mayúscula.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 16: «os ha dicho: «Nunca volveréis» → «les ha dicho: «Nunca volverán»: «Os» y «volveréis» son formas de vosotros; el español de Latinoamérica exige las formas de ustedes.",
+  "es 16: «el Señor os ha dicho: «Nunca volveréis por ese camino»» → «el Señor les ha dicho: «Nunca volverán por ese camino»»: Usa «os» y «volveréis», formas de vosotros, en lugar de las formas de ustedes que exige el español de América."
+ ],
+ "appliedAt": "2026-12-28T17:23:20.487Z",
+ "appliedSignature": "7fbdd0a638aea979"
+}

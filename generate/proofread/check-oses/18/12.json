@@ -1,0 +1,50 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:34:53.087Z",
+ "signature": "4425108374a6b33f",
+ "findings": {
+  "es": [
+   {
+    "verseId": 10,
+    "quote": "todo ser",
+    "replacement": "todo ser viviente",
+    "type": "error",
+    "reason": "Falta «viviente»: el hebreo dice כָּל־חָי, «todo viviente», y no simplemente «todo ser»."
+   },
+   {
+    "verseId": 24,
+    "quote": "los pueblos",
+    "replacement": "los pueblos de la tierra",
+    "type": "error",
+    "reason": "Se omite «de la tierra» (הָאָרֶץ), que está en el original: «los jefes del pueblo de la tierra»."
+   },
+   {
+    "verseId": 10,
+    "quote": "todo ser y",
+    "replacement": "todo ser viviente y",
+    "type": "error",
+    "reason": "Falta «viviente»: el hebreo dice כָּל־חָי, «todo viviente», y «todo ser» solo omite esa idea.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 24,
+   "confirmed": [
+    3
+   ],
+   "verse": "Quita el juicio a los jefes de los pueblos de la tierra y los hace vagar por un desierto sin caminos.",
+   "type": "error",
+   "reason": "La redacción anterior, «los jefes de los pueblos», omitía «de la tierra», palabras que están en el texto hebreo.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 10: «todo ser» → «todo ser viviente»: Falta «viviente»: el hebreo dice כָּל־חָי, «todo viviente», y no simplemente «todo ser».",
+  "es 10: «todo ser y» → «todo ser viviente y»: Falta «viviente»: el hebreo dice כָּל־חָי, «todo viviente», y «todo ser» solo omite esa idea."
+ ],
+ "appliedAt": "2026-12-28T17:34:53.088Z",
+ "appliedSignature": "ed2ddcd7450eb3a4"
+}

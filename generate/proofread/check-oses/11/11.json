@@ -1,0 +1,114 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:29:27.649Z",
+ "signature": "993b5e159f99073b",
+ "findings": {
+  "es": [
+   {
+    "verseId": 1,
+    "quote": "sidonias y hititas",
+    "replacement": "sidonias e hititas",
+    "type": "grammar",
+    "reason": "La conjunción «y» se convierte en «e» ante una palabra que empieza por el sonido /i/, como «hititas»."
+   },
+   {
+    "verseId": 20,
+    "quote": "crió",
+    "replacement": "crio",
+    "type": "grammar",
+    "reason": "Según la ortografía académica vigente, «crio» es monosílabo y se escribe sin tilde."
+   },
+   {
+    "verseId": 43,
+    "quote": "Salomón murió y fue sepultado",
+    "replacement": "Salomón durmió con sus antepasados y fue sepultado",
+    "type": "error",
+    "reason": "Se omite «con sus antepasados» (עִם־אֲבֹתָיו), expresión que el versículo 21 sí conserva."
+   },
+   {
+    "verseId": 1,
+    "quote": "sidonias y hititas",
+    "replacement": "sidonias e hititas",
+    "type": "grammar",
+    "reason": "La conjunción «y» se convierte en «e» ante una palabra que empieza por el sonido /i/, como «hititas».",
+    "text": "es"
+   },
+   {
+    "verseId": 20,
+    "quote": "crió",
+    "replacement": "crio",
+    "type": "grammar",
+    "reason": "Según la ortografía académica vigente (2010), «crio» es monosílabo a efectos ortográficos y se escribe sin tilde.",
+    "text": "es"
+   },
+   {
+    "verseId": 39,
+    "quote": "Humillaré así a la descendencia de David",
+    "replacement": "Por esto humillaré a la descendencia de David",
+    "type": "error",
+    "reason": "El original dice «a causa de esto» (לְמַעַן זֹאת), que expresa el motivo, mientras que «así» solo expresa el modo.",
+    "text": "es"
+   },
+   {
+    "verseId": 43,
+    "quote": "Luego Salomón murió y fue sepultado",
+    "replacement": "Luego Salomón durmió con sus antepasados y fue sepultado",
+    "type": "error",
+    "reason": "Falta «con sus antepasados» (עִם־אֲבֹתָיו), que está en el original y que sí se tradujo en el versículo 21.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 1,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "El rey Salomón amó a muchas mujeres extranjeras: además de la hija del faraón, tomó moabitas, amonitas, edomitas, sidonias e hititas,",
+   "type": "grammar",
+   "reason": "Decía «sidonias y hititas». Ante una palabra que empieza por el sonido /i/, como «hititas», la conjunción «y» se convierte en «e».",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 20,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "La hermana de Tahpenés le dio un hijo, Genubat, a quien Tahpenés destetó y crio en el palacio del faraón; así Genubat vivió en la casa del faraón entre los hijos del faraón.",
+   "type": "grammar",
+   "reason": "Decía «crió», con tilde. Según la ortografía académica vigente, «crio» es monosílabo y se escribe sin tilde.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 39,
+   "confirmed": [
+    5
+   ],
+   "verse": "Por esto humillaré a la descendencia de David, pero no para siempre”».",
+   "type": "error",
+   "reason": "Decía «Humillaré así», que expresa el modo. El original dice «a causa de esto» y expresa el motivo de la humillación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 43,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Luego Salomón durmió con sus antepasados y fue sepultado en la ciudad de David, su padre; y su hijo Roboán reinó en su lugar.",
+   "type": "error",
+   "reason": "Decía solo «Salomón murió» y omitía «con sus antepasados», que está en el original. La misma expresión ya se conservaba en el versículo 21.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:29:27.650Z",
+ "appliedSignature": "b9faeb87bb3d9e1a"
+}

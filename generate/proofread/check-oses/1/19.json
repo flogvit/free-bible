@@ -1,0 +1,79 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:17:33.445Z",
+ "signature": "2ea504bf4d7dc202",
+ "findings": {
+  "es": [
+   {
+    "verseId": 9,
+    "quote": "contigo lo pasaremos peor que con ellos",
+    "replacement": "ahora te trataremos a ti peor que a ellos",
+    "type": "error",
+    "reason": "«Lo pasaremos peor» significa que los hablantes sufrirán más, pero el hebreo (נָרַע לְךָ מֵהֶם) es una amenaza: le harán a Lot más daño que a ellos; además falta «ahora» (עַתָּה)."
+   },
+   {
+    "verseId": 6,
+    "quote": "Lot salió a la entrada",
+    "replacement": "Lot salió hacia ellos a la entrada",
+    "type": "error",
+    "reason": "Falta «hacia ellos» (hebreo אֲלֵהֶם), que indica a quiénes salió Lot.",
+    "text": "es"
+   },
+   {
+    "verseId": 9,
+    "quote": "contigo lo pasaremos peor que con ellos",
+    "replacement": "a ti te trataremos peor que a ellos",
+    "type": "error",
+    "reason": "«Lo pasaremos peor» significa que serían los hablantes quienes sufrirían, pero el original dice que le harán a Lot más daño que a ellos.",
+    "text": "es"
+   },
+   {
+    "verseId": 24,
+    "quote": "venía del Señor",
+    "replacement": "venían del Señor",
+    "type": "grammar",
+    "reason": "El sujeto tácito es «azufre y fuego», plural, y el verbo debe concordar en plural.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 6,
+   "confirmed": [
+    1
+   ],
+   "verse": "Lot salió hacia ellos, a la entrada, y cerró la puerta tras de sí.",
+   "type": "error",
+   "reason": "«Lot salió a la entrada» omitía «hacia ellos», que el hebreo dice expresamente: Lot salió al encuentro de los hombres que rodeaban la casa.",
+   "oldDefensible": true
+  },
+  {
+   "text": "es",
+   "verseId": 9,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Ellos respondieron: —¡Quítate de ahí! —Y añadieron—: Este vino como extranjero, ¿y ahora quiere hacer de juez? Pues ahora te trataremos a ti peor que a ellos. Y empujaban con fuerza a Lot, y se acercaron para derribar la puerta.",
+   "type": "error",
+   "reason": "«Contigo lo pasaremos peor que con ellos» daba a entender que serían los propios hombres quienes sufrirían. El hebreo es una amenaza: ahora le harán a Lot más daño que a sus huéspedes.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 24,
+   "confirmed": [
+    4
+   ],
+   "verse": "Entonces el Señor hizo llover azufre y fuego sobre Sodoma y Gomorra; venían del Señor, desde el cielo.",
+   "type": "grammar",
+   "reason": "«Venía del Señor» estaba en singular, pero se refiere a «azufre y fuego», que pide el verbo en plural: «venían».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:17:33.447Z",
+ "appliedSignature": "a1c8bfb0beee15b7"
+}

@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:28:05.398Z",
+ "signature": "1969f7f0ea5065fd",
+ "findings": {
+  "es": [
+   {
+    "verseId": 1,
+    "quote": "Jonatán?»",
+    "replacement": "Jonatán?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 9,
+    "quote": "a su casa",
+    "replacement": "a toda su casa",
+    "type": "error",
+    "reason": "Se omite «toda»: el hebreo dice «y a toda su casa» (וּלְכָל־בֵּיתוֹ)."
+   },
+   {
+    "verseId": 1,
+    "quote": "Jonatán?»",
+    "replacement": "Jonatán?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 9,
+    "quote": "a su casa",
+    "replacement": "a toda su casa",
+    "type": "error",
+    "reason": "Se omite «toda»: el original dice וּלְכָל־בֵּיתוֹ, «y a toda su casa».",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 1,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "David preguntó: «¿Queda todavía alguien de la casa de Saúl, para que yo le muestre bondad por amor a Jonatán?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final después de las comillas de cierre en «Jonatán?»; es obligatorio aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 9,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Entonces el rey llamó a Sibá, el criado de Saúl, y le dijo: «Todo lo que pertenecía a Saúl y a toda su casa se lo he dado al nieto de tu señor.",
+   "type": "error",
+   "reason": "La redacción anterior, «a su casa», omitía la palabra «toda»; el hebreo dice «y a toda su casa».",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:28:05.399Z",
+ "appliedSignature": "5d210f9401a6b725"
+}

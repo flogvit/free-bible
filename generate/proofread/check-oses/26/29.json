@@ -1,0 +1,132 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:47:22.464Z",
+ "signature": "4994b98fd2c8db40",
+ "findings": {
+  "es": [
+   {
+    "verseId": 3,
+    "quote": "me hice.”",
+    "replacement": "me hice”.",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 9,
+    "quote": "lo hice.”",
+    "replacement": "lo hice”.",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 16,
+    "quote": "Señor Dios.»",
+    "replacement": "Señor Dios».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 21,
+    "quote": "el Señor.»",
+    "replacement": "el Señor».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 3,
+    "quote": "yo mismo me hice.”",
+    "replacement": "yo mismo me hice”.",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 9,
+    "quote": "porque dijiste:",
+    "replacement": "porque él dijo:",
+    "type": "error",
+    "reason": "El original tiene la tercera persona (אָמַר, «él dijo», el faraón), no la segunda.",
+    "text": "es"
+   },
+   {
+    "verseId": 9,
+    "quote": "yo lo hice.”",
+    "replacement": "yo lo hice”.",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 16,
+    "quote": "el Señor Dios.»",
+    "replacement": "el Señor Dios».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 21,
+    "quote": "yo soy el Señor.»",
+    "replacement": "yo soy el Señor».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 3,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Habla y di: Así dice el Señor Dios: Aquí estoy contra ti, faraón, rey de Egipto, gran dragón echado en medio de sus canales, que dices: “Mío es el Nilo; yo mismo me hice”.",
+   "type": "grammar",
+   "reason": "En «yo mismo me hice.”» el punto estaba dentro de las comillas. En español el punto se escribe siempre después de las comillas de cierre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 9,
+   "confirmed": [
+    3,
+    5
+   ],
+   "verse": "La tierra de Egipto quedará desolada y en ruinas, y sabrán que yo soy el Señor, porque dijiste: “Mío es el Nilo; yo lo hice”.",
+   "type": "grammar",
+   "reason": "En «yo lo hice.”» el punto estaba dentro de las comillas. En español el punto se escribe siempre después de las comillas de cierre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 16,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Y ya no será para la casa de Israel motivo de confianza, sino recuerdo de su culpa por haber acudido a él. Y sabrán que yo soy el Señor Dios».",
+   "type": "grammar",
+   "reason": "En «yo soy el Señor Dios.» el punto estaba antes de las comillas que cierran el discurso. En español el punto se escribe siempre después de las comillas de cierre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 21,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "En aquel día haré brotar poder para la casa de Israel, y a ti te abriré la boca en medio de ellos. Y sabrán que yo soy el Señor».",
+   "type": "grammar",
+   "reason": "En «yo soy el Señor.» el punto estaba antes de las comillas que cierran el discurso. En español el punto se escribe siempre después de las comillas de cierre.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 9: «porque dijiste:» → «porque él dijo:»: El original tiene la tercera persona (אָמַר, «él dijo», el faraón), no la segunda."
+ ],
+ "appliedAt": "2026-12-28T17:47:22.465Z",
+ "appliedSignature": "cbd2354975fb93bb"
+}

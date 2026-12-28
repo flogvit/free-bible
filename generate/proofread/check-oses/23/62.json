@@ -1,0 +1,105 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:42:53.805Z",
+ "signature": "45346c4b7676df34",
+ "findings": {
+  "es": [
+   {
+    "verseId": 1,
+    "quote": "Sión",
+    "replacement": "Sion",
+    "type": "grammar",
+    "reason": "Según la Ortografía vigente (2010), «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde."
+   },
+   {
+    "verseId": 4,
+    "quote": "ni a tu tierra dirán",
+    "replacement": "ni a tu tierra le dirán",
+    "type": "grammar",
+    "reason": "Falta el pronombre átono «le», obligatorio cuando el complemento indirecto se antepone al verbo."
+   },
+   {
+    "verseId": 11,
+    "quote": "Sión",
+    "replacement": "Sion",
+    "type": "grammar",
+    "reason": "Según la Ortografía vigente (2010), «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde."
+   },
+   {
+    "verseId": 1,
+    "quote": "Sión",
+    "replacement": "Sion",
+    "type": "grammar",
+    "reason": "Según la Ortografía vigente (2010), «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde.",
+    "text": "es"
+   },
+   {
+    "verseId": 4,
+    "quote": "ni a tu tierra dirán",
+    "replacement": "ni a tu tierra le dirán",
+    "type": "grammar",
+    "reason": "El complemento indirecto antepuesto al verbo exige el pronombre átono «le».",
+    "text": "es"
+   },
+   {
+    "verseId": 11,
+    "quote": "Sión",
+    "replacement": "Sion",
+    "type": "grammar",
+    "reason": "Según la Ortografía vigente (2010), «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde.",
+    "text": "es"
+   },
+   {
+    "verseId": 11,
+    "quote": "tu salvación viene; su recompensa",
+    "replacement": "tu Salvador viene; mira, su recompensa",
+    "type": "error",
+    "reason": "Los masculinos «lo» y «él» quedan sin antecedente tras el femenino «salvación», cuando se refieren al que viene a salvar, y además falta el segundo «mira» (הִנֵּה) del original.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 1,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Por amor a Sion no callaré, y por amor a Jerusalén no descansaré, hasta que su justicia surja como el resplandor del alba y su salvación arda como una antorcha.",
+   "type": "grammar",
+   "reason": "Se había escrito «Sión» con tilde. Según la Ortografía de 2010, «Sion» se considera monosílabo y se escribe sin ella.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 4,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Ya no te llamarán «Abandonada», ni a tu tierra le dirán «Desolada»; sino que te llamarán «Mi deleite está en ella», y a tu tierra, «Desposada»; porque el Señor se deleita en ti, y tu tierra tendrá esposo.",
+   "type": "grammar",
+   "reason": "En «ni a tu tierra dirán» faltaba el pronombre «le», necesario cuando el complemento indirecto va delante del verbo.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 11,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Miren: el Señor lo ha proclamado hasta los confines de la tierra. Digan a la hija de Sion: «Mira, tu salvación viene; su recompensa lo acompaña, y su paga va delante de él».",
+   "type": "grammar",
+   "reason": "Se había escrito «Sión» con tilde. Según la Ortografía de 2010, «Sion» se considera monosílabo y se escribe sin ella.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 11: «tu salvación viene; su recompensa» → «tu Salvador viene; mira, su recompensa»: Los masculinos «lo» y «él» quedan sin antecedente tras el femenino «salvación», cuando se refieren al que viene a salvar, y además falta el segundo «mira» (הִנֵּה) del original."
+ ],
+ "appliedAt": "2026-12-28T17:42:53.824Z",
+ "appliedSignature": "0615062e4ddcfd8b"
+}

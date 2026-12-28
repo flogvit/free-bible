@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:37:06.717Z",
+ "signature": "1a3f6f2749ef1c85",
+ "findings": {
+  "es": [
+   {
+    "verseId": 20,
+    "quote": "Sión",
+    "replacement": "Sion",
+    "type": "grammar",
+    "reason": "Según la Ortografía académica de 2010, «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde."
+   },
+   {
+    "verseId": 7,
+    "quote": "en maldad fui engendrado",
+    "replacement": "en maldad nací",
+    "type": "error",
+    "reason": "El hebreo חוֹלָלְתִּי significa «fui dado a luz, nací», no «fui engendrado»; la concepción se menciona solo en la segunda mitad del versículo.",
+    "text": "es"
+   },
+   {
+    "verseId": 20,
+    "quote": "Sión",
+    "replacement": "Sion",
+    "type": "grammar",
+    "reason": "Según la Ortografía de 2010, «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 7,
+   "confirmed": [
+    1
+   ],
+   "verse": "Mira, en maldad nací, y en pecado me concibió mi madre.",
+   "type": "error",
+   "reason": "«Fui engendrado» hablaba de la concepción, pero el verbo hebreo de la primera mitad significa «fui dado a luz, nací». La concepción se menciona solo en la segunda mitad del versículo.",
+   "oldDefensible": true
+  },
+  {
+   "text": "es",
+   "verseId": 20,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Haz bien a Sion conforme a tu buena voluntad; reconstruye los muros de Jerusalén.",
+   "type": "grammar",
+   "reason": "«Sión» llevaba una tilde que no corresponde: según la Ortografía académica de 2010, «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:37:06.718Z",
+ "appliedSignature": "3ea5f030dd284aef"
+}

@@ -1,0 +1,79 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:18:09.074Z",
+ "signature": "74c845c4d0c95efc",
+ "findings": {
+  "es": [
+   {
+    "verseId": 30,
+    "quote": "mis dioses?»",
+    "replacement": "mis dioses?».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 18,
+    "quote": "que había acumulado en Padán Aram",
+    "replacement": "que había acumulado, el ganado de su propiedad que había adquirido en Padán Aram",
+    "type": "error",
+    "reason": "Falta la frase del original «el ganado de su propiedad que había adquirido» (מִקְנֵה קִנְיָנוֹ אֲשֶׁר רָכַשׁ).",
+    "text": "es"
+   },
+   {
+    "verseId": 30,
+    "quote": "dioses?»",
+    "replacement": "dioses?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 32,
+    "quote": "Registra delante de nuestros parientes y llévate",
+    "replacement": "Registra delante de nuestros parientes lo que tengo conmigo y llévate",
+    "type": "error",
+    "reason": "Se omite el complemento del original «lo que tengo conmigo» (מָה עִמָּדִי), y el verbo «registra» queda sin objeto.",
+    "text": "es"
+   },
+   {
+    "verseId": 35,
+    "quote": "delante de usted",
+    "replacement": "delante de ti",
+    "type": "grammar",
+    "reason": "El texto usa «tú» para una sola persona, y aquí aparece «usted».",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 30,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Y ahora, si te fuiste porque añorabas la casa de tu padre, ¿por qué me robaste mis dioses?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final después de las comillas de cierre en «¿por qué me robaste mis dioses?». La ortografía lo exige aunque la cita termine con signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 32,
+   "confirmed": [
+    4
+   ],
+   "verse": "Pero aquel en cuyo poder encuentres tus dioses, morirá. Registra delante de nuestros parientes lo que tengo conmigo y llévate lo que sea tuyo». Jacob no sabía que Raquel los había robado.",
+   "type": "error",
+   "reason": "En «Registra delante de nuestros parientes y llévate lo que sea tuyo» faltaban las palabras del original «lo que tengo conmigo», y no se decía qué debía registrar Labán.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 18: «que había acumulado en Padán Aram» → «que había acumulado, el ganado de su propiedad que había adquirido en Padán Aram»: Falta la frase del original «el ganado de su propiedad que había adquirido» (מִקְנֵה קִנְיָנוֹ אֲשֶׁר רָכַשׁ).",
+  "es 35: «delante de usted» → «delante de ti»: El texto usa «tú» para una sola persona, y aquí aparece «usted»."
+ ],
+ "appliedAt": "2026-12-28T17:18:09.075Z",
+ "appliedSignature": "3e7bc459823442fd"
+}

@@ -45,7 +45,16 @@
     "bookId": 27,
     "chapterId": 3,
     "verseId": 8,
-    "text": "En ese momento se acercaron algunos caldeos y acusaron a los judíos."
+    "text": "Por eso, en ese momento se acercaron algunos caldeos y acusaron a los judíos.",
+    "versions": [
+      {
+        "text": "En ese momento se acercaron algunos caldeos y acusaron a los judíos.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "El texto decía solo «En ese momento» y omitía la expresión «por eso», que el original pone al comienzo del versículo y que enlaza la acusación con lo que se acaba de narrar.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 27,
@@ -87,7 +96,16 @@
     "bookId": 27,
     "chapterId": 3,
     "verseId": 15,
-    "text": "Ahora bien, si están dispuestos a postrarse y adorar la estatua que he hecho en cuanto oigan el sonido del cuerno, la flauta, la cítara, la lira, el arpa, la zampoña y toda clase de instrumentos musicales, muy bien; pero si no la adoran, en ese mismo instante serán arrojados dentro de un horno de fuego ardiente. ¿Y qué dios podrá librarlos de mis manos?»"
+    "text": "Ahora bien, si están dispuestos a postrarse y adorar la estatua que he hecho en cuanto oigan el sonido del cuerno, la flauta, la cítara, la lira, el arpa, la zampoña y toda clase de instrumentos musicales, muy bien; pero si no la adoran, en ese mismo instante serán arrojados dentro de un horno de fuego ardiente. ¿Y qué dios podrá librarlos de mis manos?».",
+    "versions": [
+      {
+        "text": "Ahora bien, si están dispuestos a postrarse y adorar la estatua que he hecho en cuanto oigan el sonido del cuerno, la flauta, la cítara, la lira, el arpa, la zampoña y toda clase de instrumentos musicales, muy bien; pero si no la adoran, en ese mismo instante serán arrojados dentro de un horno de fuego ardiente. ¿Y qué dios podrá librarlos de mis manos?»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Faltaba el punto final después de las comillas de cierre en «mis manos?»». La ortografía española lo exige aunque la cita termine en signo de interrogación.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 27,
@@ -138,7 +156,7 @@
     "bookId": 27,
     "chapterId": 3,
     "verseId": 22,
-    "text": "Como la orden del rey era terminante y el horno estaba excesivamente caliente, la llamarada del fuego mató a los hombres que habían subido con Sadrac, Mesac y Abed-Negó al horno.",
+    "text": "Como la orden del rey era terminante y el horno estaba excesivamente caliente, la llamarada del fuego mató a los hombres que habían subido a Sadrac, Mesac y Abed-Negó al horno.",
     "versions": [
       {
         "text": "Como la orden del rey era terminante y el horno estaba excesivamente caliente, la llamarada del fuego mató a los hombres que llevaron arriba a Sadrac, Mesac y Abed-Negó.",
@@ -146,6 +164,13 @@
         "severity": "minor",
         "explanation": "«llevaron arriba a» es un calco poco natural en español. El verbo arameo indica que los soldados subieron con ellos hasta la boca del horno; la formulación propuesta fluye mejor en lectura oral.",
         "alternative": true
+      },
+      {
+        "text": "Como la orden del rey era terminante y el horno estaba excesivamente caliente, la llamarada del fuego mató a los hombres que habían subido con Sadrac, Mesac y Abed-Negó al horno.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Habían subido con Sadrac» daba a entender que los hombres solo subieron en compañía de los tres. El original dice que fueron ellos quienes los subieron al horno.",
+        "alternative": false
       }
     ]
   },

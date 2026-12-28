@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:56:38.344Z",
+ "signature": "de9db070f11746fc",
+ "findings": {
+  "es": [
+   {
+    "verseId": 26,
+    "quote": "Vosotros no sois mi pueblo",
+    "replacement": "Ustedes no son mi pueblo",
+    "type": "grammar",
+    "reason": "«Vosotros sois» no corresponde al español de Latinoamérica, que usa «ustedes son»."
+   },
+   {
+    "verseId": 33,
+    "quote": "Mirad",
+    "replacement": "Miren",
+    "type": "grammar",
+    "reason": "El imperativo «mirad» es de vosotros; en el español de Latinoamérica corresponde «miren»."
+   },
+   {
+    "verseId": 26,
+    "quote": "Vosotros no sois mi pueblo",
+    "replacement": "Ustedes no son mi pueblo",
+    "type": "grammar",
+    "reason": "Usa «vosotros sois», forma ajena al español de América, que exige «ustedes son».",
+    "text": "es"
+   },
+   {
+    "verseId": 33,
+    "quote": "Mirad",
+    "replacement": "Miren",
+    "type": "grammar",
+    "reason": "Imperativo de vosotros; en español de América corresponde la forma de ustedes.",
+    "text": "es"
+   },
+   {
+    "verseId": 33,
+    "quote": "Sión",
+    "replacement": "Sion",
+    "type": "grammar",
+    "reason": "Según la Ortografía académica vigente (2010), «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 33,
+   "confirmed": [
+    5
+   ],
+   "verse": "como está escrito: «Mirad, pongo en Sion una piedra de tropiezo y una roca de escándalo; y el que crea en él no será avergonzado».",
+   "type": "grammar",
+   "reason": "Se había escrito «Sión» con tilde. Según la Ortografía académica de 2010, «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 26: «Vosotros no sois mi pueblo» → «Ustedes no son mi pueblo»: «Vosotros sois» no corresponde al español de Latinoamérica, que usa «ustedes son».",
+  "es 26: «Vosotros no sois mi pueblo» → «Ustedes no son mi pueblo»: Usa «vosotros sois», forma ajena al español de América, que exige «ustedes son».",
+  "es 33: «Mirad» → «Miren»: El imperativo «mirad» es de vosotros; en el español de Latinoamérica corresponde «miren».",
+  "es 33: «Mirad» → «Miren»: Imperativo de vosotros; en español de América corresponde la forma de ustedes."
+ ],
+ "appliedAt": "2026-12-28T17:56:38.346Z",
+ "appliedSignature": "59596f1c8fa34f0c"
+}

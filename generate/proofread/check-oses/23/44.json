@@ -1,0 +1,114 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:42:16.723Z",
+ "signature": "e7e2f96a233616b7",
+ "findings": {
+  "es": [
+   {
+    "verseId": 17,
+    "quote": "mi dios!»",
+    "replacement": "mi dios!».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque dentro haya un signo de exclamación."
+   },
+   {
+    "verseId": 19,
+    "quote": "tronco de madera?»",
+    "replacement": "tronco de madera?».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque dentro haya un signo de interrogación."
+   },
+   {
+    "verseId": 20,
+    "quote": "mano derecha?»",
+    "replacement": "mano derecha?».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque dentro haya un signo de interrogación."
+   },
+   {
+    "verseId": 7,
+    "quote": "Que anuncien lo que viene",
+    "replacement": "Que les anuncien lo que viene",
+    "type": "error",
+    "reason": "Falta el complemento «les» (לָמוֹ, «a ellos») que está en el original.",
+    "text": "es"
+   },
+   {
+    "verseId": 9,
+    "quote": "Los que fabrican ídolos no son nada",
+    "replacement": "Todos los que fabrican ídolos no son nada",
+    "type": "error",
+    "reason": "Se omite «todos» (כֻּלָּם), que está en el original.",
+    "text": "es"
+   },
+   {
+    "verseId": 17,
+    "quote": "mi dios!»",
+    "replacement": "mi dios!».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque dentro haya un signo de exclamación.",
+    "text": "es"
+   },
+   {
+    "verseId": 19,
+    "quote": "tronco de madera?»",
+    "replacement": "tronco de madera?».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque dentro haya un signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 20,
+    "quote": "mano derecha?»",
+    "replacement": "mano derecha?».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque dentro haya un signo de interrogación.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 17,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Y con lo que sobra se hace un dios, su ídolo; se inclina ante él, lo adora, le reza y le dice: «¡Sálvame, porque tú eres mi dios!».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final tras las comillas de cierre en «mi dios!». La ortografía lo exige aunque la cita termine con un signo de exclamación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 19,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Ninguno recapacita, ninguno tiene conocimiento ni juicio para decir: «La mitad la quemé en el fuego, sobre sus brasas cocí pan y asé carne, y comí. ¿Y con lo que sobra voy a hacer algo abominable? ¿Voy a inclinarme ante un tronco de madera?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final tras las comillas de cierre en «un tronco de madera?». La ortografía lo exige aunque la cita termine con un signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 20,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Se alimenta de cenizas; su corazón engañado lo extravía. No puede salvar su vida ni decir: «¿No es una mentira lo que tengo en mi mano derecha?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final tras las comillas de cierre en «mi mano derecha?». La ortografía lo exige aunque la cita termine con un signo de interrogación.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 7: «Que anuncien lo que viene» → «Que les anuncien lo que viene»: Falta el complemento «les» (לָמוֹ, «a ellos») que está en el original.",
+  "es 9: «Los que fabrican ídolos no son nada» → «Todos los que fabrican ídolos no son nada»: Se omite «todos» (כֻּלָּם), que está en el original."
+ ],
+ "appliedAt": "2026-12-28T17:42:16.725Z",
+ "appliedSignature": "e11dcf71ec7d39d5"
+}

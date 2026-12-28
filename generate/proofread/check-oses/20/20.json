@@ -1,0 +1,59 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:39:34.938Z",
+ "signature": "42965104d90f8952",
+ "findings": {
+  "es": [
+   {
+    "verseId": 2,
+    "quote": "quien lo provoca, atenta",
+    "replacement": "quien lo provoca atenta",
+    "type": "grammar",
+    "reason": "La norma ortográfica no admite coma entre el sujeto («quien lo provoca») y su verbo («atenta»)."
+   },
+   {
+    "verseId": 21,
+    "quote": "con prisa",
+    "replacement": "con prisa al principio",
+    "type": "error",
+    "reason": "Falta «al principio» (בָּרִאשֹׁנָה), que en el original se contrapone a «al final»."
+   },
+   {
+    "verseId": 21,
+    "quote": "adquirida con prisa",
+    "replacement": "adquirida con prisa al principio",
+    "type": "error",
+    "reason": "Falta «al principio» (בָּרִאשֹׁנָה), que en el original se contrapone a «al final».",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 2,
+   "confirmed": [
+    1
+   ],
+   "verse": "El furor del rey es como el rugido del león: quien lo provoca atenta contra su propia vida.",
+   "type": "grammar",
+   "reason": "En «quien lo provoca, atenta» sobraba la coma: la norma ortográfica no admite coma entre el sujeto y su verbo.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 21,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Herencia adquirida con prisa al principio no será bendecida al final.",
+   "type": "error",
+   "reason": "La versión anterior, «adquirida con prisa», omitía «al principio», que está en el hebreo y se contrapone a «al final».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:39:34.939Z",
+ "appliedSignature": "7e2e0bd8dbe3cfd1"
+}

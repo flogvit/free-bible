@@ -1,0 +1,69 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:40:01.886Z",
+ "signature": "1c3aa87573a1ca60",
+ "findings": {
+  "es": [
+   {
+    "verseId": 13,
+    "quote": "cuando engendra un hijo",
+    "replacement": "cuando su dueño engendra un hijo",
+    "type": "error",
+    "reason": "El sujeto tácito remite gramaticalmente a «esa riqueza», cuando quien engendra al hijo es el dueño."
+   },
+   {
+    "verseId": 19,
+    "quote": "en la brevedad de sus días",
+    "replacement": "en los días de su vida",
+    "type": "error",
+    "reason": "El original dice «los días de su vida»; «la brevedad» es un añadido que no está en el hebreo, y falta «vida»."
+   },
+   {
+    "verseId": 17,
+    "quote": "del fruto del trabajo con que",
+    "replacement": "del fruto de todo el trabajo con que",
+    "type": "error",
+    "reason": "Falta «todo»: el original dice «en todo su trabajo» (בְּכָל־עֲמָלוֹ).",
+    "text": "es"
+   },
+   {
+    "verseId": 19,
+    "quote": "la brevedad de sus días",
+    "replacement": "los días de su vida",
+    "type": "error",
+    "reason": "El original dice «los días de su vida» (יְמֵי חַיָּיו); la idea de «brevedad» es un añadido y se omite «vida».",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 17,
+   "confirmed": [
+    2
+   ],
+   "verse": "Esto es lo que he visto: que lo bueno y agradable es comer y beber y disfrutar del fruto de todo el trabajo con que uno se fatiga bajo el sol, durante los contados días de vida que Dios le ha dado, porque esa es su parte.",
+   "type": "error",
+   "reason": "«Del fruto del trabajo» omitía la palabra «todo». El hebreo dice «en todo su trabajo».",
+   "oldDefensible": true
+  },
+  {
+   "text": "es",
+   "verseId": 19,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Pues no se pondrá a pensar demasiado en los días de su vida, porque Dios lo mantiene ocupado con la alegría de su corazón.",
+   "type": "error",
+   "reason": "«La brevedad de sus días» añadía la idea de brevedad, que no está en el hebreo. El original dice solamente «los días de su vida».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 13: «cuando engendra un hijo» → «cuando su dueño engendra un hijo»: El sujeto tácito remite gramaticalmente a «esa riqueza», cuando quien engendra al hijo es el dueño."
+ ],
+ "appliedAt": "2026-12-28T17:40:01.887Z",
+ "appliedSignature": "e2576833fca42771"
+}

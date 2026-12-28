@@ -1,0 +1,59 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:59:38.166Z",
+ "signature": "3639a9b25873d121",
+ "findings": {
+  "es": [
+   {
+    "verseId": 12,
+    "quote": "nacidos por instinto para ser capturados",
+    "replacement": "guiados por el instinto y nacidos para ser capturados",
+    "type": "error",
+    "reason": "«Nacidos por instinto» dice que el nacimiento se debe al instinto; el griego (γεγεννημένα φυσικά) habla de seres de naturaleza instintiva, nacidos para ser capturados."
+   },
+   {
+    "verseId": 20,
+    "quote": "de nuestro Señor y Salvador",
+    "replacement": "del Señor y Salvador",
+    "type": "error",
+    "reason": "Se añade «nuestro», que no está en el texto griego dado (τοῦ κυρίου καὶ σωτῆρος)."
+   },
+   {
+    "verseId": 12,
+    "quote": "nacidos por instinto para ser capturados",
+    "replacement": "nacidos por naturaleza para ser capturados",
+    "type": "error",
+    "reason": "«φυσικά» indica aquí que por naturaleza nacen para ser capturados; «nacidos por instinto» cambia el sentido, pues nadie nace por instinto.",
+    "text": "es"
+   },
+   {
+    "verseId": 20,
+    "quote": "de nuestro Señor y Salvador",
+    "replacement": "del Señor y Salvador",
+    "type": "error",
+    "reason": "El original dado dice «τοῦ κυρίου καὶ σωτῆρος», sin «ἡμῶν»; «nuestro» es un añadido.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 12,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Pero estos, como animales irracionales, guiados por el instinto y nacidos para ser capturados y destruidos, insultan lo que ignoran; y en su corrupción también ellos serán destruidos,",
+   "type": "error",
+   "reason": "«Nacidos por instinto» daba a entender que el instinto es la causa del nacimiento. El griego habla de animales que por naturaleza siguen su instinto y que nacen para ser capturados y destruidos.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 20: «de nuestro Señor y Salvador» → «del Señor y Salvador»: Se añade «nuestro», que no está en el texto griego dado (τοῦ κυρίου καὶ σωτῆρος).",
+  "es 20: «de nuestro Señor y Salvador» → «del Señor y Salvador»: El original dado dice «τοῦ κυρίου καὶ σωτῆρος», sin «ἡμῶν»; «nuestro» es un añadido."
+ ],
+ "appliedAt": "2026-12-28T17:59:38.171Z",
+ "appliedSignature": "66957c9915ddba1a"
+}

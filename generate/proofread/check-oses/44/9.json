@@ -1,0 +1,140 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:55:41.813Z",
+ "signature": "743b702a383069cc",
+ "findings": {
+  "es": [
+   {
+    "verseId": 17,
+    "quote": "en el camino",
+    "replacement": "en el camino por el que venías",
+    "type": "error",
+    "reason": "Falta la oración de relativo «ᾗ ἤρχου» («por el que venías») del original."
+   },
+   {
+    "verseId": 4,
+    "quote": "persigues?»",
+    "replacement": "persigues?».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 5,
+    "quote": "Señor?» Y",
+    "replacement": "Señor?». Y",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 10,
+    "quote": "«¡Ananías!» Él",
+    "replacement": "«¡Ananías!». Él",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de exclamación."
+   },
+   {
+    "verseId": 21,
+    "quote": "sacerdotes?»",
+    "replacement": "sacerdotes?».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 4,
+    "quote": "persigues?»",
+    "replacement": "persigues?».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 5,
+    "quote": "Señor?»",
+    "replacement": "Señor?».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre antes de la nueva oración que empieza con «Y él».",
+    "text": "es"
+   },
+   {
+    "verseId": 10,
+    "quote": "«¡Ananías!»",
+    "replacement": "«¡Ananías!».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de exclamación.",
+    "text": "es"
+   },
+   {
+    "verseId": 21,
+    "quote": "sacerdotes?»",
+    "replacement": "sacerdotes?».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 4,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Cayó al suelo y oyó una voz que le decía: «Saulo, Saulo, ¿por qué me persigues?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final tras las comillas de cierre en «¿por qué me persigues?». Es obligatorio aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 5,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Él preguntó: «¿Quién eres, Señor?». Y él le dijo: «Yo soy Jesús, a quien tú persigues.",
+   "type": "grammar",
+   "reason": "Faltaba el punto tras las comillas de cierre en «¿Quién eres, Señor?», antes de la nueva oración que empieza con «Y él». Es obligatorio aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 10,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Había en Damasco un discípulo llamado Ananías, a quien el Señor dijo en una visión: «¡Ananías!». Él respondió: «Aquí estoy, Señor».",
+   "type": "grammar",
+   "reason": "Faltaba el punto tras las comillas de cierre en «¡Ananías!», antes de «Él respondió». Es obligatorio aunque la cita termine en signo de exclamación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 17,
+   "confirmed": [
+    7
+   ],
+   "verse": "Ananías fue y entró en la casa. Le impuso las manos y dijo: «Hermano Saulo, el Señor Jesús, que se te apareció en el camino por el que venías, me ha enviado para que recobres la vista y seas lleno del Espíritu Santo».",
+   "type": "error",
+   "reason": "La redacción anterior decía solo «en el camino» y omitía las palabras del original griego «por el que venías».",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 21,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Todos los que lo oían quedaban desconcertados y decían: «¿No es este el que en Jerusalén hacía estragos entre los que invocan ese nombre? ¿Y no vino aquí para llevarlos presos ante los sumos sacerdotes?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final tras las comillas de cierre en «ante los sumos sacerdotes?». Es obligatorio aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:55:41.814Z",
+ "appliedSignature": "7864345127a42867"
+}

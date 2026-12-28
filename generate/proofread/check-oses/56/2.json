@@ -1,0 +1,42 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:58:47.644Z",
+ "signature": "7138ff53c2db148f",
+ "findings": {
+  "es": [
+   {
+    "verseId": 9,
+    "quote": "agradarlos",
+    "replacement": "agradarles",
+    "type": "grammar",
+    "reason": "«Agradar» es intransitivo y rige complemento indirecto, por lo que el pronombre correcto es «les», no «los» (loísmo)."
+   },
+   {
+    "verseId": 3,
+    "quote": "ni esclavas del vino",
+    "replacement": "ni esclavas de mucho vino",
+    "type": "error",
+    "reason": "Falta «mucho»: el original dice οἴνῳ πολλῷ, «mucho vino», no simplemente «vino».",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 9,
+   "confirmed": [
+    2
+   ],
+   "verse": "Que los esclavos se sometan en todo a sus amos, que procuren agradarles y no los contradigan,",
+   "type": "grammar",
+   "reason": "Decía «agradarlos», pero «agradar» es un verbo intransitivo y pide complemento indirecto; lo correcto es «agradarles».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 3: «ni esclavas del vino» → «ni esclavas de mucho vino»: Falta «mucho»: el original dice οἴνῳ πολλῷ, «mucho vino», no simplemente «vino»."
+ ],
+ "appliedAt": "2026-12-28T17:58:47.645Z",
+ "appliedSignature": "ef65ae197da1037c"
+}

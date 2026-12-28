@@ -3,7 +3,16 @@
     "bookId": 12,
     "chapterId": 8,
     "verseId": 1,
-    "text": "Eliseo le había dicho a la mujer cuyo hijo él había devuelto a la vida: «Levántate y vete con tu familia; establécete donde puedas, porque el Señor ha llamado al hambre, y esta vendrá sobre el país durante siete años»."
+    "text": "Eliseo le había dicho a la mujer a cuyo hijo él había devuelto a la vida: «Levántate y vete con tu familia; establécete donde puedas, porque el Señor ha llamado al hambre, y esta vendrá sobre el país durante siete años».",
+    "versions": [
+      {
+        "text": "Eliseo le había dicho a la mujer cuyo hijo él había devuelto a la vida: «Levántate y vete con tu familia; establécete donde puedas, porque el Señor ha llamado al hambre, y esta vendrá sobre el país durante siete años».",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "En «la mujer cuyo hijo él había devuelto a la vida» faltaba la preposición «a» ante el complemento directo de persona. Lo correcto es «a cuyo hijo», como en el versículo 5.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 12,
@@ -96,13 +105,20 @@
     "bookId": 12,
     "chapterId": 8,
     "verseId": 13,
-    "text": "Hazael dijo: «¿Y qué es tu siervo, un perro, para hacer semejante cosa?». Eliseo respondió: «El Señor me ha mostrado que serás rey de Siria».",
+    "text": "Hazael dijo: «¿Y qué es tu siervo, un perro, para hacer algo tan grande como esto?». Eliseo respondió: «El Señor me ha mostrado que serás rey de Siria».",
     "versions": [
       {
         "text": "Hazael dijo: «¿Y qué es tu siervo, un perro, para hacer semejante atrocidad?». Eliseo respondió: «El SEÑOR me ha mostrado que serás rey de Siria».",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "El hebreo dice «esta gran cosa»; «atrocidad» añade una valoración moral que el texto no expresa, aunque el contexto la sugiera. «Semejante cosa» mantiene la sobriedad del original y fluye bien en la lectura oral.",
+        "alternative": true
+      },
+      {
+        "text": "Hazael dijo: «¿Y qué es tu siervo, un perro, para hacer semejante cosa?». Eliseo respondió: «El Señor me ha mostrado que serás rey de Siria».",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Semejante cosa» no recogía el adjetivo «grande» del hebreo, que habla de «esta cosa tan grande». Hazael contrasta su pequeñez con la magnitud del hecho.",
         "alternative": true
       }
     ]

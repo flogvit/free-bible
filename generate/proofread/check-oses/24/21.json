@@ -1,0 +1,95 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:44:03.201Z",
+ "signature": "f86749150a16c8b6",
+ "findings": {
+  "es": [
+   {
+    "verseId": 2,
+    "quote": "se retire de nosotros.»",
+    "replacement": "se retire de nosotros».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 13,
+    "quote": "en nuestras moradas?”",
+    "replacement": "en nuestras moradas?”.",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 14,
+    "quote": "todo lo que la rodea.",
+    "replacement": "todo lo que la rodea».",
+    "type": "grammar",
+    "reason": "Faltan las comillas de cierre del discurso de Jeremías abierto con « en el versículo 3."
+   },
+   {
+    "verseId": 2,
+    "quote": "se retire de nosotros.»",
+    "replacement": "se retire de nosotros».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 13,
+    "quote": "en nuestras moradas?”",
+    "replacement": "en nuestras moradas?”.",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 14,
+    "quote": "todo lo que la rodea.",
+    "replacement": "todo lo que la rodea».",
+    "type": "grammar",
+    "reason": "Faltan las comillas de cierre del discurso abierto con « en el versículo 3, que termina aquí.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "«Consulta, por favor, al Señor en favor nuestro, porque Nabucodonosor, rey de Babilonia, nos hace la guerra. Quizá el Señor obre con nosotros conforme a todas sus maravillas, y así el enemigo se retire de nosotros».",
+   "type": "grammar",
+   "reason": "En «se retire de nosotros.»» el punto estaba dentro de las comillas. En español el punto se escribe después de las comillas de cierre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 13,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Aquí estoy contra ti, ciudad asentada en el valle, roca de la llanura —declara el Señor—, contra ustedes que dicen: “¿Quién podrá bajar contra nosotros? ¿Quién entrará en nuestras moradas?”.",
+   "type": "grammar",
+   "reason": "Después de «en nuestras moradas?”» faltaba el punto final. Es obligatorio tras las comillas de cierre, aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 14,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Yo los castigaré conforme al fruto de sus obras —declara el Señor—; prenderé fuego a su bosque, y devorará todo lo que la rodea».",
+   "type": "grammar",
+   "reason": "Después de «todo lo que la rodea» faltaban las comillas de cierre. La respuesta de Jeremías se abre en el versículo 3 y termina aquí.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:44:03.202Z",
+ "appliedSignature": "3e9e40aa0938d14b"
+}

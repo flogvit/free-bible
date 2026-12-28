@@ -1,0 +1,97 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:23:00.636Z",
+ "signature": "e37e043c1cdfdb43",
+ "findings": {
+  "es": [
+   {
+    "verseId": 21,
+    "quote": "lo golpea con la mano y muere",
+    "replacement": "lo golpea con la mano y el otro muere",
+    "type": "error",
+    "reason": "El sujeto tácito de «muere» remite gramaticalmente al que golpea, cuando quien muere es el golpeado."
+   },
+   {
+    "verseId": 23,
+    "quote": "sin que fuera su enemigo",
+    "replacement": "sin que el agresor fuera su enemigo",
+    "type": "error",
+    "reason": "Tras «este murió», el sujeto tácito de «fuera» y «buscara» remite a la víctima, cuando en el original es el homicida quien no era enemigo ni buscaba el daño."
+   },
+   {
+    "verseId": 13,
+    "quote": "ciudades de refugio",
+    "replacement": "ciudades de refugio para ustedes",
+    "type": "error",
+    "reason": "Falta «para ustedes» (לָכֶם), que está en el original.",
+    "text": "es"
+   },
+   {
+    "verseId": 21,
+    "quote": "con la mano y muere",
+    "replacement": "con la mano y el otro muere",
+    "type": "error",
+    "reason": "El sujeto tácito de «muere» apunta al agresor, cuando quien muere es el golpeado.",
+    "text": "es"
+   },
+   {
+    "verseId": 33,
+    "quote": "no hay expiación posible",
+    "replacement": "no hay para la tierra expiación posible",
+    "type": "error",
+    "reason": "Se omite «para la tierra» (וְלָאָרֶץ): es la tierra la que no puede recibir expiación.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 13,
+   "confirmed": [
+    1
+   ],
+   "verse": "De las ciudades que entreguen, seis serán ciudades de refugio para ustedes.",
+   "type": "error",
+   "reason": "La redacción anterior, «seis serán ciudades de refugio», omitía «para ustedes», que está en el texto hebreo.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 21,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "o si por enemistad lo golpea con la mano y el otro muere, el agresor será condenado a muerte, porque es un asesino. El vengador de la sangre matará al asesino cuando lo encuentre.",
+   "type": "error",
+   "reason": "En «lo golpea con la mano y muere» parecía que moría el que golpea. Quien muere es el golpeado, y por eso ahora se lee «y el otro muere».",
+   "oldDefensible": true
+  },
+  {
+   "text": "es",
+   "verseId": 23,
+   "confirmed": [
+    4
+   ],
+   "verse": "o si sin verlo dejó caer sobre él una piedra capaz de causar la muerte, y este murió, sin que aquel fuera su enemigo ni buscara hacerle daño,",
+   "type": "error",
+   "reason": "En «este murió, sin que fuera su enemigo ni buscara hacerle daño» parecía que se hablaba de la víctima. En el hebreo es el que dejó caer la piedra quien no era enemigo ni buscaba el daño.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 33,
+   "confirmed": [
+    5
+   ],
+   "verse": "No profanen la tierra donde viven, porque la sangre profana la tierra; y para la tierra no hay expiación posible por la sangre derramada en ella, sino con la sangre del que la derramó.",
+   "type": "error",
+   "reason": "La redacción anterior, «no hay expiación posible», omitía «para la tierra». El hebreo dice que es la tierra la que necesita expiación por la sangre derramada en ella.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:23:00.637Z",
+ "appliedSignature": "d5b6560401be53c5"
+}

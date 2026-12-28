@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:50:31.472Z",
+ "signature": "0e53357c0543512a",
+ "findings": {
+  "es": [
+   {
+    "verseId": 2,
+    "quote": "fuego?»",
+    "replacement": "fuego?».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 2,
+    "quote": "fuego?»",
+    "replacement": "fuego?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 10,
+    "quote": "cada uno invitará",
+    "replacement": "cada uno de ustedes invitará",
+    "type": "error",
+    "reason": "El original usa la segunda persona del plural (תִּקְרְאוּ, «ustedes invitarán») y la traducción la convierte en una tercera persona sin destinatario.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Y el Señor dijo a Satanás: «Que el Señor te reprenda, Satanás; que te reprenda el Señor, que ha elegido a Jerusalén. ¿No es este un tizón arrebatado del fuego?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final tras las comillas de cierre en «fuego?»; la norma ortográfica lo exige aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 10,
+   "confirmed": [
+    3
+   ],
+   "verse": "En aquel día —oráculo del Señor de los ejércitos— cada uno de ustedes invitará a su prójimo bajo su vid y bajo su higuera».",
+   "type": "error",
+   "reason": "El hebreo se dirige a los oyentes en segunda persona del plural («ustedes invitarán»). La redacción anterior, «cada uno invitará», no dejaba ver que la promesa se les hace a ellos.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:50:31.473Z",
+ "appliedSignature": "43525b366345103b"
+}

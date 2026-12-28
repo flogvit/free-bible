@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:46:47.397Z",
+ "signature": "d99c04ec1cf1696a",
+ "findings": {
+  "es": [
+   {
+    "verseId": 12,
+    "quote": "Diles: Mira, el rey",
+    "replacement": "Diles: Miren, el rey",
+    "type": "grammar",
+    "reason": "El imperativo se dirige a la casa rebelde, tratada en plural («¿No entienden…?», «Diles»), por lo que debe ir en plural: «Miren»."
+   },
+   {
+    "verseId": 12,
+    "quote": "Mira, el rey",
+    "replacement": "Miren, el rey",
+    "type": "grammar",
+    "reason": "El discurso se dirige a varias personas («¿No entienden…? Diles:»), de modo que el imperativo debe ir en plural y no en singular.",
+    "text": "es"
+   },
+   {
+    "verseId": 22,
+    "quote": "tomaré de la copa más alta del cedro y la pondré aparte",
+    "replacement": "tomaré un retoño de la copa más alta del cedro y lo plantaré",
+    "type": "error",
+    "reason": "El pronombre «la» remite a la copa entera y no a lo que se toma de ella, y «aparte» no está en el original, donde el verbo significa aquí poner o plantar.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 12,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "«Di ahora a esa casa rebelde: ¿No entienden lo que esto significa? Diles: Miren, el rey de Babilonia vino a Jerusalén, se llevó a su rey y a sus príncipes y los condujo consigo a Babilonia.",
+   "type": "grammar",
+   "reason": "El imperativo «Mira» estaba en singular, aunque se dirige a varias personas («¿No entienden…?», «Diles»). Debe ir en plural: «Miren».",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 22,
+   "confirmed": [
+    3
+   ],
+   "verse": "Así dice el Señor Dios: Yo mismo tomaré un retoño de la copa más alta del cedro y lo plantaré; de la punta de sus renuevos arrancaré un brote tierno, y yo mismo lo plantaré en un monte alto y elevado.",
+   "type": "error",
+   "reason": "En «la pondré aparte», el pronombre «la» remitía a la copa entera y no a lo que se toma de ella. Además, «aparte» no está en el original, donde el verbo significa aquí poner o plantar.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:46:47.399Z",
+ "appliedSignature": "27b5bd70c2fbdbff"
+}

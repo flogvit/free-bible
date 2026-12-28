@@ -1,0 +1,43 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:51:00.941Z",
+ "signature": "21aa4f1485129f03",
+ "findings": {
+  "es": [
+   {
+    "verseId": 5,
+    "quote": "y con él todos los santos",
+    "replacement": "y contigo todos los santos",
+    "type": "error",
+    "reason": "El hebreo dice «contigo» (עִמָּךְ), no «con él»; la tercera persona sigue a las versiones antiguas y no al original dado.",
+    "text": "es"
+   },
+   {
+    "verseId": 16,
+    "quote": "todos los sobrevivientes de las naciones",
+    "replacement": "todos los sobrevivientes de todas las naciones",
+    "type": "error",
+    "reason": "Falta «todas»: el hebreo dice «de todas las naciones» (מִכָּל־הַגּוֹיִם).",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 16,
+   "confirmed": [
+    2
+   ],
+   "verse": "Y sucederá que todos los sobrevivientes de todas las naciones que vinieron contra Jerusalén subirán año tras año a adorar al Rey, el Señor de los ejércitos, y a celebrar la fiesta de las Cabañas.",
+   "type": "error",
+   "reason": "La versión anterior decía «de las naciones» y omitía una palabra del original. El hebreo dice «de todas las naciones».",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [
+  "es 5: «y con él todos los santos» → «y contigo todos los santos»: El hebreo dice «contigo» (עִמָּךְ), no «con él»; la tercera persona sigue a las versiones antiguas y no al original dado."
+ ],
+ "appliedAt": "2026-12-28T17:51:00.942Z",
+ "appliedSignature": "b8b21bec804f0572"
+}

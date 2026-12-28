@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:46:09.256Z",
+ "signature": "aa83c8997bfb8fec",
+ "findings": {
+  "es": [
+   {
+    "verseId": 10,
+    "quote": "este mal.”",
+    "replacement": "este mal”.",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 14,
+    "quote": "yo soy el Señor.”»",
+    "replacement": "yo soy el Señor”».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 10,
+    "quote": "este mal.”",
+    "replacement": "este mal”.",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes.",
+    "text": "es"
+   },
+   {
+    "verseId": 14,
+    "quote": "el Señor.”»",
+    "replacement": "el Señor”».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 10,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Y sabrán que yo soy el Señor: no en vano dije que les haría este mal”.",
+   "type": "grammar",
+   "reason": "En «este mal.”» el punto estaba antes de las comillas de cierre. En español el punto se escribe siempre después de ellas.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 14,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Extenderé mi mano contra ellos y convertiré la tierra en desolación y ruina, desde el desierto hasta Diblá, dondequiera que habiten. Y sabrán que yo soy el Señor”».",
+   "type": "grammar",
+   "reason": "En «el Señor.”»» el punto estaba antes de las comillas de cierre. En español el punto se escribe siempre después de ellas, también cuando se cierran dos seguidas.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:46:09.258Z",
+ "appliedSignature": "9a47921c07db6468"
+}

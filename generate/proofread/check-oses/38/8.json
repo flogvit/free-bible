@@ -1,0 +1,78 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:50:52.332Z",
+ "signature": "3946a172eff14eef",
+ "findings": {
+  "es": [
+   {
+    "verseId": 13,
+    "quote": "manos!»",
+    "replacement": "manos!».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque la cita termine en signo de exclamación."
+   },
+   {
+    "verseId": 21,
+    "quote": "Ejércitos!” Y",
+    "replacement": "Ejércitos!”. Y",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre antes de la nueva oración, obligatorio aunque la cita termine en signo de exclamación."
+   },
+   {
+    "verseId": 9,
+    "quote": "profetas, desde el día en que",
+    "replacement": "profetas que estaban presentes el día en que",
+    "type": "error",
+    "reason": "El original dice que los profetas estaban allí el día en que se pusieron los cimientos (אֲשֶׁר בְּיוֹם), no que se escuchen las palabras «desde» ese día.",
+    "text": "es"
+   },
+   {
+    "verseId": 13,
+    "quote": "manos!»",
+    "replacement": "manos!».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque el texto citado termine en signo de exclamación.",
+    "text": "es"
+   },
+   {
+    "verseId": 21,
+    "quote": "Ejércitos!” Y",
+    "replacement": "Ejércitos!”. Y",
+    "type": "grammar",
+    "reason": "Falta el punto después de las comillas de cierre, obligatorio aunque el texto citado termine en signo de exclamación.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 13,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Y así como fueron maldición entre las naciones, casa de Judá y casa de Israel, así los salvaré, y serán bendición. No teman: ¡cobren fuerza sus manos!».",
+   "type": "grammar",
+   "reason": "En «¡cobren fuerza sus manos!»» faltaba el punto final tras las comillas de cierre. Es obligatorio aunque la cita termine en signo de exclamación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 21,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Los habitantes de una ciudad irán a otra y dirán: “¡Vamos ya a suplicar el favor del Señor y a buscar al Señor de los Ejércitos!”. Y responderán: “Yo también voy”.",
+   "type": "grammar",
+   "reason": "En «Ejércitos!” Y responderán» faltaba el punto tras las comillas de cierre. Es obligatorio para cerrar la oración aunque la cita termine en signo de exclamación.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 9: «profetas, desde el día en que» → «profetas que estaban presentes el día en que»: El original dice que los profetas estaban allí el día en que se pusieron los cimientos (אֲשֶׁר בְּיוֹם), no que se escuchen las palabras «desde» ese día."
+ ],
+ "appliedAt": "2026-12-28T17:50:52.333Z",
+ "appliedSignature": "7557d93b2c0b1201"
+}

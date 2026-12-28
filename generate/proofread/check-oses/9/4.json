@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:26:25.205Z",
+ "signature": "614a63ed61026546",
+ "findings": {
+  "es": [
+   {
+    "verseId": 18,
+    "quote": "Al mencionar el arca de Dios",
+    "replacement": "Cuando el mensajero mencionó el arca de Dios",
+    "type": "error",
+    "reason": "El infinitivo sin sujeto expreso hace entender que fue Elí quien mencionó el arca, cuando en el original la menciona el mensajero."
+   },
+   {
+    "verseId": 18,
+    "quote": "Al mencionar el arca de Dios, Elí cayó",
+    "replacement": "Cuando el mensajero mencionó el arca de Dios, Elí cayó",
+    "type": "error",
+    "reason": "El infinitivo sin sujeto propio hace entender que fue Elí quien mencionó el arca, cuando en el original la menciona el mensajero.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 18,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Cuando el mensajero mencionó el arca de Dios, Elí cayó de espaldas de la silla, junto a la puerta; se desnucó y murió, pues era un hombre viejo y pesado. Había juzgado a Israel durante cuarenta años.",
+   "type": "error",
+   "reason": "«Al mencionar el arca de Dios, Elí cayó» daba a entender que fue Elí quien mencionó el arca. En el original la menciona el mensajero, y Elí cae al oírlo.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:26:25.206Z",
+ "appliedSignature": "622a7531ffd00242"
+}

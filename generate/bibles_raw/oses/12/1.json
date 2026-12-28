@@ -15,7 +15,16 @@
     "bookId": 12,
     "chapterId": 1,
     "verseId": 3,
-    "text": "Pero el ángel del Señor dijo a Elías el tisbita: «Levántate, sube al encuentro de los mensajeros del rey de Samaria y diles: “¿Acaso no hay Dios en Israel, para que vayan a consultar a Baal-zebub, dios de Ecrón?”"
+    "text": "Pero el ángel del Señor dijo a Elías el tisbita: «Levántate, sube al encuentro de los mensajeros del rey de Samaria y diles: “¿Acaso no hay Dios en Israel, para que vayan a consultar a Baal-zebub, dios de Ecrón?”.",
+    "versions": [
+      {
+        "text": "Pero el ángel del Señor dijo a Elías el tisbita: «Levántate, sube al encuentro de los mensajeros del rey de Samaria y diles: “¿Acaso no hay Dios en Israel, para que vayan a consultar a Baal-zebub, dios de Ecrón?”",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Faltaba el punto tras las comillas de cierre en «dios de Ecrón?”». La ortografía española lo exige aunque la cita termine en signo de interrogación.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 12,
@@ -27,7 +36,16 @@
     "bookId": 12,
     "chapterId": 1,
     "verseId": 5,
-    "text": "Los mensajeros regresaron al rey, y él les preguntó: «¿Por qué han vuelto?»"
+    "text": "Los mensajeros regresaron al rey, y él les preguntó: «¿Por qué han vuelto?».",
+    "versions": [
+      {
+        "text": "Los mensajeros regresaron al rey, y él les preguntó: «¿Por qué han vuelto?»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Faltaba el punto tras las comillas de cierre en «¿Por qué han vuelto?». La ortografía española lo exige aunque la cita termine en signo de interrogación.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 12,
@@ -39,7 +57,16 @@
     "bookId": 12,
     "chapterId": 1,
     "verseId": 7,
-    "text": "Él les preguntó: «¿Cómo era el hombre que les salió al encuentro y les habló de esa manera?»"
+    "text": "Él les preguntó: «¿Cómo era el hombre que les salió al encuentro y les habló de esa manera?».",
+    "versions": [
+      {
+        "text": "Él les preguntó: «¿Cómo era el hombre que les salió al encuentro y les habló de esa manera?»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Faltaba el punto tras las comillas de cierre en «les habló de esa manera?». La ortografía española lo exige aunque la cita termine en signo de interrogación.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 12,
@@ -93,7 +120,16 @@
     "bookId": 12,
     "chapterId": 1,
     "verseId": 16,
-    "text": "y le dijo: «Así dice el Señor: “Por cuanto enviaste mensajeros a consultar a Baal-zebub, dios de Ecrón, como si no hubiera Dios en Israel a quien consultar, no bajarás del lecho en que te has acostado, porque ciertamente morirás”»."
+    "text": "y le dijo: «Así dice el Señor: “Por cuanto enviaste mensajeros a consultar a Baal-zebub, dios de Ecrón, como si no hubiera Dios en Israel para consultar su palabra, no bajarás del lecho en que te has acostado, porque ciertamente morirás”».",
+    "versions": [
+      {
+        "text": "y le dijo: «Así dice el Señor: “Por cuanto enviaste mensajeros a consultar a Baal-zebub, dios de Ecrón, como si no hubiera Dios en Israel a quien consultar, no bajarás del lecho en que te has acostado, porque ciertamente morirás”».",
+        "type": "error",
+        "severity": "major",
+        "explanation": "La expresión «a quien consultar» omitía «su palabra». El original habla aquí de consultar la palabra de Dios, a diferencia de los versículos 3 y 6.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 12,
@@ -105,13 +141,20 @@
     "bookId": 12,
     "chapterId": 1,
     "verseId": 18,
-    "text": "Los demás hechos de Ocozías, y todo lo que hizo, ¿no están escritos en el libro de las crónicas de los reyes de Israel?",
+    "text": "Los demás hechos de Ocozías, y lo que hizo, ¿no están escritos en el libro de las crónicas de los reyes de Israel?",
     "versions": [
       {
         "text": "Los demás hechos de Ocozías están escritos en el libro de las crónicas de los reyes de Israel.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "El hebreo emplea la fórmula interrogativa retórica (הֲלוֹא־הֵמָּה כְתוּבִים) característica del cierre de los reinados, y además incluye la cláusula אֲשֶׁר עָשָׂה («lo que hizo»), omitida en la versión actual. La pregunta retórica también funciona bien en lectura oral. La forma afirmativa es comprensible, pero aplana el estilo del original.",
+        "alternative": false
+      },
+      {
+        "text": "Los demás hechos de Ocozías, y todo lo que hizo, ¿no están escritos en el libro de las crónicas de los reyes de Israel?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "La expresión «y todo lo que hizo» añadía «todo», que no está en el original. El hebreo dice solo «que hizo».",
         "alternative": false
       }
     ]

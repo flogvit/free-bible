@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:41:11.198Z",
+ "signature": "153c82cccdddbdb0",
+ "findings": {
+  "es": [
+   {
+    "verseId": 2,
+    "quote": "te colmaban",
+    "replacement": "los colmaban",
+    "type": "grammar",
+    "reason": "El pronombre «te» no concuerda con el destinatario plural «ustedes, mercaderes de Sidón»."
+   },
+   {
+    "verseId": 7,
+    "quote": "la ciudad alegre",
+    "replacement": "la ciudad alegre de ustedes",
+    "type": "error",
+    "reason": "Falta el «de ustedes» del original (לָכֶם), que dirige la pregunta a los oyentes."
+   },
+   {
+    "verseId": 2,
+    "quote": "te colmaban de riquezas",
+    "replacement": "los colmaban de riquezas",
+    "type": "grammar",
+    "reason": "El verso se dirige a «ustedes» (habitantes, mercaderes), y el pronombre singular «te» no concuerda ni tiene referente en la frase.",
+    "text": "es"
+   },
+   {
+    "verseId": 7,
+    "quote": "la ciudad alegre,",
+    "replacement": "la ciudad alegre de ustedes,",
+    "type": "error",
+    "reason": "Falta traducir לָכֶם («de ustedes»), que indica que la ciudad alegre pertenece a los interpelados.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Enmudezcan, habitantes de la costa, ustedes, mercaderes de Sidón, cuyos enviados cruzaban el mar y los colmaban de riquezas.",
+   "type": "grammar",
+   "reason": "El versículo se dirige en plural a «ustedes, mercaderes de Sidón», pero decía «te colmaban», con un pronombre singular que no concordaba. Lo correcto es «los colmaban».",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 7,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "¿Es esta la ciudad alegre de ustedes, la de origen tan antiguo, cuyos pies la llevaban a establecerse en tierras lejanas?",
+   "type": "error",
+   "reason": "«La ciudad alegre» omitía una palabra del hebreo, «de ustedes», con la que el profeta dirige la pregunta a sus oyentes.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:41:11.198Z",
+ "appliedSignature": "c2f322f410d82d5e"
+}

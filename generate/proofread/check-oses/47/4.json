@@ -1,0 +1,110 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:57:32.227Z",
+ "signature": "633924428c2e6c42",
+ "findings": {
+  "es": [
+   {
+    "verseId": 4,
+    "quote": "cuyas mentes el dios de este mundo ha cegado",
+    "replacement": "en quienes el dios de este mundo ha cegado la mente de los incrédulos",
+    "type": "error",
+    "reason": "Falta «de los incrédulos» (τῶν ἀπίστων), que está en el original."
+   },
+   {
+    "verseId": 5,
+    "quote": "siervos vuestros",
+    "replacement": "siervos de ustedes",
+    "type": "grammar",
+    "reason": "«Vuestros» corresponde a vosotros; el texto latinoamericano exige ustedes."
+   },
+   {
+    "verseId": 12,
+    "quote": "en vosotros",
+    "replacement": "en ustedes",
+    "type": "grammar",
+    "reason": "«Vosotros» no se usa en el español latinoamericano; debe ser «ustedes»."
+   },
+   {
+    "verseId": 14,
+    "quote": "con vosotros",
+    "replacement": "con ustedes",
+    "type": "grammar",
+    "reason": "«Vosotros» no se usa en el español latinoamericano; debe ser «ustedes»."
+   },
+   {
+    "verseId": 15,
+    "quote": "por vosotros",
+    "replacement": "por ustedes",
+    "type": "grammar",
+    "reason": "«Vosotros» no se usa en el español latinoamericano; debe ser «ustedes»."
+   },
+   {
+    "verseId": 4,
+    "quote": "cuyas mentes el dios",
+    "replacement": "los incrédulos, cuyas mentes el dios",
+    "type": "error",
+    "reason": "Falta «los incrédulos», que traduce τῶν ἀπίστων del original.",
+    "text": "es"
+   },
+   {
+    "verseId": 5,
+    "quote": "siervos vuestros",
+    "replacement": "siervos de ustedes",
+    "type": "grammar",
+    "reason": "«Vuestros» corresponde a vosotros; el texto debe usar ustedes.",
+    "text": "es"
+   },
+   {
+    "verseId": 12,
+    "quote": "en vosotros",
+    "replacement": "en ustedes",
+    "type": "grammar",
+    "reason": "«Vosotros» no se usa en el español de América; debe ser «ustedes».",
+    "text": "es"
+   },
+   {
+    "verseId": 14,
+    "quote": "con vosotros",
+    "replacement": "con ustedes",
+    "type": "grammar",
+    "reason": "«Vosotros» no se usa en el español de América; debe ser «ustedes».",
+    "text": "es"
+   },
+   {
+    "verseId": 15,
+    "quote": "por vosotros",
+    "replacement": "por ustedes",
+    "type": "grammar",
+    "reason": "«Vosotros» no se usa en el español de América; debe ser «ustedes».",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 4,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "los incrédulos, cuyas mentes el dios de este mundo ha cegado, para que no vean el resplandor del evangelio de la gloria de Cristo, que es la imagen de Dios.",
+   "type": "error",
+   "reason": "El texto anterior decía solo «cuyas mentes el dios de este mundo ha cegado» y omitía «los incrédulos», que el original griego nombra expresamente (τῶν ἀπίστων).",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 5: «siervos vuestros» → «siervos de ustedes»: «Vuestros» corresponde a vosotros; el texto latinoamericano exige ustedes.",
+  "es 5: «siervos vuestros» → «siervos de ustedes»: «Vuestros» corresponde a vosotros; el texto debe usar ustedes.",
+  "es 12: «en vosotros» → «en ustedes»: «Vosotros» no se usa en el español latinoamericano; debe ser «ustedes».",
+  "es 12: «en vosotros» → «en ustedes»: «Vosotros» no se usa en el español de América; debe ser «ustedes».",
+  "es 14: «con vosotros» → «con ustedes»: «Vosotros» no se usa en el español latinoamericano; debe ser «ustedes».",
+  "es 14: «con vosotros» → «con ustedes»: «Vosotros» no se usa en el español de América; debe ser «ustedes».",
+  "es 15: «por vosotros» → «por ustedes»: «Vosotros» no se usa en el español latinoamericano; debe ser «ustedes».",
+  "es 15: «por vosotros» → «por ustedes»: «Vosotros» no se usa en el español de América; debe ser «ustedes»."
+ ],
+ "appliedAt": "2026-12-28T17:57:32.228Z",
+ "appliedSignature": "49df27a58fa53fef"
+}

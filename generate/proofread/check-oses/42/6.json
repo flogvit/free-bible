@@ -1,0 +1,77 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:53:27.937Z",
+ "signature": "cc674070f5e4774a",
+ "findings": {
+  "es": [
+   {
+    "verseId": 38,
+    "quote": "a ustedes.»",
+    "replacement": "a ustedes».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 49,
+    "quote": "tremenda.»",
+    "replacement": "tremenda».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 38,
+    "quote": "se les medirá a ustedes.»",
+    "replacement": "se les medirá a ustedes».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 49,
+    "quote": "el que escucha y no pone en práctica",
+    "replacement": "el que escucha mis palabras y no las pone en práctica",
+    "type": "grammar",
+    "reason": "«Poner en práctica» es transitivo y aquí falta su complemento directo, por lo que la frase queda incompleta.",
+    "text": "es"
+   },
+   {
+    "verseId": 49,
+    "quote": "fue tremenda.»",
+    "replacement": "fue tremenda».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 38,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Den, y se les dará: una medida buena, apretada, sacudida y desbordante se les echará en el regazo. Porque con la medida con que midan, se les medirá a ustedes».",
+   "type": "grammar",
+   "reason": "En «se les medirá a ustedes.»» el punto estaba antes de las comillas de cierre. En español el punto se escribe siempre después de ellas.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 49,
+   "confirmed": [
+    3,
+    4,
+    5
+   ],
+   "verse": "Pero el que escucha mis palabras y no las pone en práctica se parece a un hombre que construyó su casa sobre la tierra, sin cimiento. El río la golpeó y enseguida se derrumbó, y la ruina de aquella casa fue tremenda».",
+   "type": "grammar",
+   "reason": "En «el que escucha y no pone en práctica» faltaba el complemento que exige «poner en práctica»; se retoma «mis palabras» del versículo 47. Además, en «fue tremenda.»» el punto debe ir después de las comillas de cierre.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:53:27.938Z",
+ "appliedSignature": "e77c3bcad581039a"
+}

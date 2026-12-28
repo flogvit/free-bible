@@ -1,0 +1,158 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:44:07.669Z",
+ "signature": "9abc4e8c244505d2",
+ "findings": {
+  "es": [
+   {
+    "verseId": 2,
+    "quote": "palabras.»",
+    "replacement": "palabras».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 12,
+    "quote": "«Es inútil. Seguiremos nuestros propios planes; cada uno hará según la terquedad de su corazón malvado.»",
+    "replacement": "“Es inútil. Seguiremos nuestros propios planes; cada uno hará según la terquedad de su corazón malvado”.",
+    "type": "grammar",
+    "reason": "La cita está dentro del discurso abierto con « en el versículo 6, por lo que lleva comillas “…”, y el punto va después del cierre."
+   },
+   {
+    "verseId": 17,
+    "quote": "ruina.»",
+    "replacement": "ruina».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 18,
+    "quote": "herámoslo",
+    "replacement": "hirámoslo",
+    "type": "grammar",
+    "reason": "La forma «herámoslo» no existe; el subjuntivo de «herir» en primera persona del plural es «hiramos»."
+   },
+   {
+    "verseId": 18,
+    "quote": "palabras.»",
+    "replacement": "palabras».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 2,
+    "quote": "palabras.»",
+    "replacement": "palabras».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 8,
+    "quote": "si esa nación se vuelve de su maldad, contra la cual he hablado, entonces",
+    "replacement": "si esa nación contra la cual he hablado se vuelve de su maldad, entonces",
+    "type": "error",
+    "reason": "En el original «contra la cual he hablado» se refiere a la nación (עָלָיו, masculino), no a la maldad.",
+    "text": "es"
+   },
+   {
+    "verseId": 12,
+    "quote": "«Es inútil. Seguiremos nuestros propios planes; cada uno hará según la terquedad de su corazón malvado.»",
+    "replacement": "“Es inútil. Seguiremos nuestros propios planes; cada uno hará según la terquedad de su corazón malvado”.",
+    "type": "grammar",
+    "reason": "La cita está dentro del discurso abierto con « en el versículo 6 y cerrado en el 17, por lo que lleva comillas “…”, con el punto después del cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 17,
+    "quote": "ruina.»",
+    "replacement": "ruina».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 18,
+    "quote": "herámoslo",
+    "replacement": "hirámoslo",
+    "type": "grammar",
+    "reason": "La primera persona del plural del subjuntivo de «herir» es «hiramos», no «heramos».",
+    "text": "es"
+   },
+   {
+    "verseId": 18,
+    "quote": "palabras.»",
+    "replacement": "palabras».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "«Levántate y baja a la casa del alfarero; allí te haré oír mis palabras».",
+   "type": "grammar",
+   "reason": "En «palabras.»» el punto estaba dentro de las comillas; en español va después de las comillas de cierre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 8,
+   "confirmed": [
+    3
+   ],
+   "verse": "pero si esa nación contra la cual he hablado se vuelve de su maldad, entonces me arrepiento del mal que había pensado hacerle.",
+   "type": "error",
+   "reason": "En «se vuelve de su maldad, contra la cual he hablado», las últimas palabras parecían referirse a la maldad. En el hebreo se refieren a la nación contra la que Dios ha hablado.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 12,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Pero ellos dicen: “Es inútil. Seguiremos nuestros propios planes; cada uno hará según la terquedad de su corazón malvado”.",
+   "type": "grammar",
+   "reason": "Las palabras del pueblo, de «Es inútil» a «corazón malvado», están dentro del discurso del Señor, que va del versículo 6 al 17; por eso llevan comillas inglesas (“ ”) y no angulares. Además, el punto va después de las comillas de cierre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 17,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Como viento del oriente los dispersaré delante del enemigo. Les daré la espalda y no el rostro en el día de su ruina».",
+   "type": "grammar",
+   "reason": "En «ruina.»» el punto estaba dentro de las comillas; en español va después de las comillas de cierre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 18,
+   "confirmed": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "verse": "Ellos dijeron: «Vengan, tramemos un plan contra Jeremías. Porque no faltará la ley al sacerdote, ni el consejo al sabio, ni la palabra al profeta. Vengan, hirámoslo con la lengua y no hagamos caso a ninguna de sus palabras».",
+   "type": "grammar",
+   "reason": "La forma «herámoslo» no existe: el subjuntivo de «herir» es «hiramos», y por eso se escribe «hirámoslo». Además, en «palabras.»» el punto debe ir después de las comillas de cierre.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:44:07.671Z",
+ "appliedSignature": "f0e92b51fdf35405"
+}

@@ -1,0 +1,173 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:52:02.593Z",
+ "signature": "de0b7555ec378db1",
+ "findings": {
+  "es": [
+   {
+    "verseId": 18,
+    "quote": "desde aquel momento quedó sano",
+    "replacement": "desde aquel momento el muchacho quedó sano",
+    "type": "error",
+    "reason": "Falta el sujeto explícito del original (ὁ παῖς); tal como está, la frase coordinada hace que «quedó sano» se refiera a Jesús o al demonio."
+   },
+   {
+    "verseId": 25,
+    "quote": "al entrar en la casa, Jesús",
+    "replacement": "cuando Pedro entró en la casa, Jesús",
+    "type": "error",
+    "reason": "En el original quien entra en la casa es Pedro (ἐλθόντα… αὐτόν), pero «al entrar» sin sujeto propio remite a Jesús."
+   },
+   {
+    "verseId": 5,
+    "quote": "¡Escúchenlo!»",
+    "replacement": "¡Escúchenlo!».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de exclamación.",
+    "text": "es"
+   },
+   {
+    "verseId": 10,
+    "quote": "primero?»",
+    "replacement": "primero?».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 19,
+    "quote": "expulsarlo?»",
+    "replacement": "expulsarlo?».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 20,
+    "quote": "si tuvieran fe como un grano de mostaza, le dirían a este monte: “Trasládate de aquí para allá”, y se trasladaría; nada les sería imposible».",
+    "replacement": "si tienen fe como un grano de mostaza, le dirán a este monte: “Trasládate de aquí para allá”, y se trasladará; nada les será imposible.",
+    "type": "error",
+    "reason": "El original expresa una condición abierta con promesa en futuro (ἐὰν ἔχητε… ἐρεῖτε… μεταβήσεται… ἀδυνατήσει), no una hipótesis irreal; además, el discurso de Jesús sigue en el versículo 21 y no debe cerrarse aquí.",
+    "text": "es"
+   },
+   {
+    "verseId": 21,
+    "quote": "«Pero",
+    "replacement": "Pero",
+    "type": "grammar",
+    "reason": "Sobran las comillas de apertura, pues continúa el mismo discurso de Jesús iniciado en el versículo 20.",
+    "text": "es"
+   },
+   {
+    "verseId": 24,
+    "quote": "impuesto?»",
+    "replacement": "impuesto?».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 25,
+    "quote": "Y al entrar en la casa, Jesús",
+    "replacement": "Y cuando Pedro entró en la casa, Jesús",
+    "type": "error",
+    "reason": "Sin sujeto expreso parece que quien entra es Jesús, pero en el original (ἐλθόντα… αὐτόν) quien entra es Pedro.",
+    "text": "es"
+   },
+   {
+    "verseId": 25,
+    "quote": "extraños?»",
+    "replacement": "extraños?».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 5,
+   "confirmed": [
+    1
+   ],
+   "verse": "Todavía estaba hablando cuando una nube luminosa los cubrió, y desde la nube se oyó una voz que decía: «Este es mi Hijo amado, en quien me complazco. ¡Escúchenlo!».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final tras las comillas de cierre en «¡Escúchenlo!»; es obligatorio aunque la cita termine en signo de exclamación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 10,
+   "confirmed": [
+    2
+   ],
+   "verse": "Los discípulos le preguntaron: «¿Por qué dicen entonces los escribas que Elías debe venir primero?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final tras las comillas de cierre en «debe venir primero?»; es obligatorio aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 19,
+   "confirmed": [
+    4
+   ],
+   "verse": "Entonces los discípulos se acercaron a Jesús en privado y le preguntaron: «¿Por qué nosotros no pudimos expulsarlo?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final tras las comillas de cierre en «no pudimos expulsarlo?»; es obligatorio aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 20,
+   "confirmed": [
+    5
+   ],
+   "verse": "Él les dijo: «Por la poca fe de ustedes. Porque les aseguro que si tienen fe como un grano de mostaza, le dirán a este monte: “Trasládate de aquí para allá”, y se trasladará; nada les será imposible.",
+   "type": "error",
+   "reason": "«Si tuvieran fe… le dirían… se trasladaría… nada les sería imposible» presentaba como hipótesis irreal lo que en el original es una condición abierta con promesa en futuro. Además, las comillas se cerraban aquí, aunque Jesús sigue hablando en el versículo 21.",
+   "oldDefensible": true
+  },
+  {
+   "text": "es",
+   "verseId": 21,
+   "confirmed": [
+    6
+   ],
+   "verse": "Pero esta clase de demonios no sale sino con oración y ayuno».",
+   "type": "grammar",
+   "reason": "Sobraban las comillas de apertura ante «Pero esta clase de demonios», pues continúa el mismo discurso de Jesús iniciado en el versículo 20.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 24,
+   "confirmed": [
+    7
+   ],
+   "verse": "Cuando llegaron a Cafarnaúm, los que cobraban el impuesto del templo se acercaron a Pedro y le dijeron: «¿Su maestro no paga el impuesto?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final tras las comillas de cierre en «no paga el impuesto?»; es obligatorio aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 25,
+   "confirmed": [
+    8,
+    9,
+    10
+   ],
+   "verse": "«Sí», respondió él. Y cuando Pedro entró en la casa, Jesús se le adelantó y le dijo: «¿Qué te parece, Simón? Los reyes de la tierra, ¿de quiénes cobran tributos o impuestos: de sus hijos o de los extraños?».",
+   "type": "error",
+   "reason": "«Al entrar en la casa, Jesús se le adelantó» daba a entender que quien entraba era Jesús, pero en el original es Pedro. También faltaba el punto final tras las comillas de cierre en «de los extraños?».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 18: «desde aquel momento quedó sano» → «desde aquel momento el muchacho quedó sano»: Falta el sujeto explícito del original (ὁ παῖς); tal como está, la frase coordinada hace que «quedó sano» se refiera a Jesús o al demonio."
+ ],
+ "appliedAt": "2026-12-28T17:52:02.595Z",
+ "appliedSignature": "05e09ea4c26dbe6a"
+}

@@ -24,7 +24,16 @@
     "bookId": 18,
     "chapterId": 20,
     "verseId": 3,
-    "text": "He escuchado una reprensión que me insulta, pero mi espíritu me da con qué responder."
+    "text": "He escuchado una reprensión que me insulta, pero el espíritu de mi entendimiento me da con qué responder.",
+    "versions": [
+      {
+        "text": "He escuchado una reprensión que me insulta, pero mi espíritu me da con qué responder.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "La frase «mi espíritu me da con qué responder» omitía «mi entendimiento», que el original nombra como la fuente de la respuesta.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -174,7 +183,16 @@
     "bookId": 18,
     "chapterId": 20,
     "verseId": 25,
-    "text": "Se la sacarán de la espalda: la punta reluciente saldrá de su hígado, y el terror lo invadirá."
+    "text": "Le sacarán la flecha de la espalda: la punta reluciente saldrá de su hígado, y el terror lo invadirá.",
+    "versions": [
+      {
+        "text": "Se la sacarán de la espalda: la punta reluciente saldrá de su hígado, y el terror lo invadirá.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "En «Se la sacarán de la espalda», el pronombre «la» no remitía a nada mencionado antes, pues lo último nombrado es «el arco de bronce». Se dice ahora expresamente que se trata de la flecha.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -207,7 +225,7 @@
     "bookId": 18,
     "chapterId": 20,
     "verseId": 29,
-    "text": "Esta es la porción que Dios asigna al hombre malvado, la herencia que Dios ha decretado para él.»",
+    "text": "Esta es la porción que Dios asigna al hombre malvado, la herencia que Dios ha decretado para él».",
     "versions": [
       {
         "text": "Esta es la porción que Dios asigna al malvado, la herencia que el Todopoderoso le ha decretado.»",
@@ -215,6 +233,13 @@
         "severity": "minor",
         "explanation": "«אֵל» significa simplemente «Dios»; «el Todopoderoso» corresponde normalmente a «Shaddai», que no aparece aquí. El paralelismo hebreo repite deliberadamente el nombre divino.",
         "alternative": true
+      },
+      {
+        "text": "Esta es la porción que Dios asigna al hombre malvado, la herencia que Dios ha decretado para él.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "En «para él.»» el punto estaba antes de las comillas de cierre; en español se escribe siempre después de ellas.",
+        "alternative": false
       }
     ]
   }

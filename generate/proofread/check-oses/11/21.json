@@ -1,0 +1,97 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:29:54.752Z",
+ "signature": "86632b15f9496177",
+ "findings": {
+  "es": [
+   {
+    "verseId": 3,
+    "quote": "padres!»",
+    "replacement": "padres!».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque la cita termine en signo de exclamación."
+   },
+   {
+    "verseId": 5,
+    "quote": "nada?»",
+    "replacement": "nada?».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 3,
+    "quote": "padres!»",
+    "replacement": "padres!».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de exclamación.",
+    "text": "es"
+   },
+   {
+    "verseId": 5,
+    "quote": "nada?»",
+    "replacement": "nada?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 7,
+    "quote": "el que reina sobre Israel",
+    "replacement": "el que ahora reina sobre Israel",
+    "type": "error",
+    "reason": "Se omite «ahora» (עַתָּה), que está en el original.",
+    "text": "es"
+   },
+   {
+    "verseId": 27,
+    "quote": "se vistió de saco",
+    "replacement": "se vistió de saco sobre su cuerpo",
+    "type": "error",
+    "reason": "Se omite «sobre su cuerpo» (עַל־בְּשָׂרוֹ): el original dice que se puso el saco directamente sobre la carne.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 3,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Pero Nabot le respondió a Acab: «¡Que el Señor me libre de entregarte la herencia de mis padres!».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final tras las comillas de cierre en «padres!»; es obligatorio aunque la cita termine en signo de exclamación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 5,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Entonces vino a él Jezabel, su mujer, y le preguntó: «¿Por qué estás tan abatido y no comes nada?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final tras las comillas de cierre en «nada?»; es obligatorio aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 27,
+   "confirmed": [
+    6
+   ],
+   "verse": "Cuando Acab oyó estas palabras, rasgó sus vestiduras, se puso saco sobre su carne, ayunó, durmió con el saco puesto y andaba cabizbajo.",
+   "type": "error",
+   "reason": "«Se vistió de saco» omitía un detalle del original: Acab se puso el saco «sobre su carne», es decir, directamente sobre el cuerpo.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [
+  "es 7: «el que reina sobre Israel» → «el que ahora reina sobre Israel»: Se omite «ahora» (עַתָּה), que está en el original."
+ ],
+ "appliedAt": "2026-12-28T17:29:54.753Z",
+ "appliedSignature": "2871b09ce4ec9cd8"
+}

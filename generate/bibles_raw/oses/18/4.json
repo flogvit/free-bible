@@ -132,13 +132,20 @@
     "bookId": 18,
     "chapterId": 4,
     "verseId": 16,
-    "text": "Algo se detuvo, pero no reconocí su aspecto; una figura estaba ante mis ojos. Hubo un silencio, y luego una voz que decía:",
+    "text": "Algo se detuvo, pero no reconocí su aspecto; una figura estaba ante mis ojos. Hubo un silencio, y luego oí una voz que decía:",
     "versions": [
       {
         "text": "Algo se detuvo, pero no reconocí su aspecto; una figura estaba ante mis ojos. Hubo silencio, y entonces oí una voz:",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "El hebreo אֶשְׁמָע («oigo/oía») se refiere tanto al silencio como a la voz; la formulación propuesta fluye mejor en lectura oral y enlaza con el discurso citado que sigue.",
+        "alternative": true
+      },
+      {
+        "text": "Algo se detuvo, pero no reconocí su aspecto; una figura estaba ante mis ojos. Hubo un silencio, y luego una voz que decía:",
+        "type": "error",
+        "severity": "major",
+        "explanation": "En «y luego una voz que decía» faltaba el verbo «oí», que el original expresa en primera persona.",
         "alternative": true
       }
     ]
@@ -147,7 +154,16 @@
     "bookId": 18,
     "chapterId": 4,
     "verseId": 17,
-    "text": "«¿Puede el mortal ser justo ante Dios? ¿Puede el hombre ser puro ante su Creador?"
+    "text": "“¿Puede el mortal ser justo ante Dios? ¿Puede el hombre ser puro ante su Creador?",
+    "versions": [
+      {
+        "text": "«¿Puede el mortal ser justo ante Dios? ¿Puede el hombre ser puro ante su Creador?",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Las palabras de la voz, «¿Puede el mortal…», son una cita dentro del discurso de Elifaz, ya abierto con comillas angulares en el versículo 2. Por eso deben abrirse con comillas inglesas.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -192,7 +208,7 @@
     "bookId": 18,
     "chapterId": 4,
     "verseId": 21,
-    "text": "¿No se les arranca la cuerda de su tienda? Mueren, y no con sabiduría.",
+    "text": "¿No se les arranca la cuerda de su tienda? Mueren, y no con sabiduría”.",
     "versions": [
       {
         "text": "¿No se arranca la cuerda de su tienda? Mueren sin haber alcanzado sabiduría.»",
@@ -200,6 +216,13 @@
         "severity": "minor",
         "explanation": "El sufijo בָּם («en ellos, de ellos») debe reflejarse; además וְלֹא בְחָכְמָה es «y no con sabiduría», expresión más literal y sonora que «sin haber alcanzado sabiduría».",
         "alternative": true
+      },
+      {
+        "text": "¿No se les arranca la cuerda de su tienda? Mueren, y no con sabiduría.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Tras «no con sabiduría» faltaba la comilla que cierra las palabras de la voz, abiertas en el versículo 17.",
+        "alternative": false
       }
     ]
   }

@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:52:40.161Z",
+ "signature": "6cadc4c5e0809bda",
+ "findings": {
+  "es": [
+   {
+    "verseId": 15,
+    "quote": "Al ver a Jesús, toda la gente",
+    "replacement": "En cuanto vio a Jesús, toda la gente",
+    "type": "error",
+    "reason": "Falta la idea de inmediatez de «εὐθύς» (enseguida, en cuanto), que está en el original."
+   },
+   {
+    "verseId": 15,
+    "quote": "Al ver a Jesús",
+    "replacement": "En cuanto vio a Jesús",
+    "type": "error",
+    "reason": "Falta la palabra εὐθύς («enseguida») del original, que indica que la reacción de la gente fue inmediata.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 15,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "En cuanto vio a Jesús, toda la gente quedó asombrada y corrió a saludarlo.",
+   "type": "error",
+   "reason": "«Al ver a Jesús» no recogía la palabra griega «εὐθύς» («enseguida»), que subraya que la gente reaccionó de inmediato. «En cuanto vio a Jesús» lo expresa con claridad.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:52:40.162Z",
+ "appliedSignature": "a3fddb52dd81d32b"
+}

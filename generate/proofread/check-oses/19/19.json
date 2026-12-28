@@ -1,0 +1,51 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:36:17.727Z",
+ "signature": "fc51f1e01e15ea44",
+ "findings": {
+  "es": [
+   {
+    "verseId": 6,
+    "quote": "Y él sale",
+    "replacement": "y él sale",
+    "type": "grammar",
+    "reason": "El versículo anterior termina en coma y la oración continúa, por lo que la conjunción debe ir en minúscula."
+   },
+   {
+    "verseId": 11,
+    "quote": "más que el oro más fino",
+    "replacement": "más que mucho oro fino",
+    "type": "error",
+    "reason": "Se omite «mucho» (רָב): el original habla de gran cantidad de oro fino, no del oro de mayor calidad.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 6,
+   "confirmed": [
+    1
+   ],
+   "verse": "y él sale como un novio de su cámara nupcial, y se alegra como un valiente al recorrer su camino.",
+   "type": "grammar",
+   "reason": "El versículo anterior termina en coma y la oración continúa aquí, por lo que «Y él sale» no debía llevar mayúscula inicial.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 11,
+   "confirmed": [
+    2
+   ],
+   "verse": "Son más deseables que el oro, más que mucho oro fino; más dulces que la miel, más que la miel que destila del panal.",
+   "type": "error",
+   "reason": "«Más que el oro más fino» omitía la palabra hebrea que significa «mucho». El original habla de gran cantidad de oro fino, no del oro de mayor calidad.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:36:17.728Z",
+ "appliedSignature": "0d8c59013e5c8253"
+}

@@ -117,13 +117,20 @@
     "bookId": 28,
     "chapterId": 4,
     "verseId": 15,
-    "text": "Si tú, Israel, te prostituyes, ¡que Judá no se haga culpable! No vayan a Guilgal, no suban a Bet Avén, ni juren: «¡Vive el Señor!»",
+    "text": "Si tú, Israel, te prostituyes, ¡que Judá no se haga culpable! No vayan a Guilgal, no suban a Bet Avén, ni juren: «¡Vive el Señor!».",
     "versions": [
       {
         "text": "Si tú, Israel, te prostituyes, ¡que Judá no se haga culpable! No vayan a Guilgal, no suban a Bet Avén, ni jures: «¡Vive el SEÑOR!»",
         "type": "grammar",
         "severity": "major",
         "explanation": "Inconsistencia de número: el hebreo תִּשָּׁבְעוּ es plural, igual que los dos mandatos anteriores («no vayan», «no suban»). «Ni jures» rompe la concordancia dentro de la misma serie.",
+        "alternative": false
+      },
+      {
+        "text": "Si tú, Israel, te prostituyes, ¡que Judá no se haga culpable! No vayan a Guilgal, no suban a Bet Avén, ni juren: «¡Vive el Señor!»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Faltaba el punto final tras las comillas de cierre en «¡Vive el Señor!». La ortografía lo exige aunque la cita termine en signo de exclamación.",
         "alternative": false
       }
     ],
@@ -147,7 +154,16 @@
     "bookId": 28,
     "chapterId": 4,
     "verseId": 18,
-    "text": "Su bebida los ha degradado; se entregan sin freno a la prostitución; sus jefes aman la deshonra."
+    "text": "Se les acabó la bebida; se entregan sin freno a la prostitución; sus jefes aman la deshonra.",
+    "versions": [
+      {
+        "text": "Su bebida los ha degradado; se entregan sin freno a la prostitución; sus jefes aman la deshonra.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "El texto decía «Su bebida los ha degradado», pero en hebreo el verbo no tiene complemento: es la bebida la que se va o se acaba. No se dice que la bebida degrade al pueblo.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 28,

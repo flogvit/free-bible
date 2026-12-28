@@ -1,0 +1,105 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:24:29.937Z",
+ "signature": "96848ebf95132ba1",
+ "findings": {
+  "es": [
+   {
+    "verseId": 2,
+    "quote": "por detrás.»",
+    "replacement": "por detrás».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 8,
+    "quote": "ordenado.»",
+    "replacement": "ordenado».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 18,
+    "quote": "entregaré.»",
+    "replacement": "entregaré».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 2,
+    "quote": "por detrás.»",
+    "replacement": "por detrás».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 6,
+    "quote": "\"Huyen de nosotros como la primera vez\"",
+    "replacement": "“Huyen de nosotros como la primera vez”",
+    "type": "grammar",
+    "reason": "Dentro de las comillas angulares la cita interior lleva comillas inglesas (“…”), no comillas rectas.",
+    "text": "es"
+   },
+   {
+    "verseId": 8,
+    "quote": "ordenado.»",
+    "replacement": "ordenado».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 18,
+    "quote": "entregaré.»",
+    "replacement": "entregaré».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Harás con Hai y con su rey lo que hiciste con Jericó y con su rey; pero el botín y el ganado podrán quedar para ustedes. Tiende una emboscada a la ciudad, por detrás».",
+   "type": "grammar",
+   "reason": "En «por detrás.»» el punto estaba antes de las comillas de cierre. En español el punto se escribe siempre después de ellas.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 8,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Cuando la hayan tomado, le pondrán fuego. Actúen conforme a la palabra del Señor. Miren que se lo he ordenado».",
+   "type": "grammar",
+   "reason": "En «ordenado.»» el punto estaba antes de las comillas de cierre. En español el punto se escribe siempre después de ellas.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 18,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Entonces el Señor dijo a Josué: «Extiende hacia Hai la jabalina que tienes en la mano, porque en tus manos la entregaré». Y Josué extendió hacia la ciudad la jabalina que tenía en la mano.",
+   "type": "grammar",
+   "reason": "En «entregaré.»» el punto estaba antes de las comillas de cierre. En español el punto se escribe siempre después de ellas.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 6: «\"Huyen de nosotros como la primera vez\"» → «“Huyen de nosotros como la primera vez”»: Dentro de las comillas angulares la cita interior lleva comillas inglesas (“…”), no comillas rectas."
+ ],
+ "appliedAt": "2026-12-28T17:24:29.938Z",
+ "appliedSignature": "c69c802f78faf413"
+}

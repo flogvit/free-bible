@@ -1,0 +1,61 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:28:45.957Z",
+ "signature": "d7f683d489d2903b",
+ "findings": {
+  "es": [
+   {
+    "verseId": 13,
+    "quote": "en hacer volver al rey?",
+    "replacement": "en hacer volver al rey?”",
+    "type": "grammar",
+    "reason": "Falta la comilla de cierre ” del mensaje a los ancianos de Judá, abierto con “ en el versículo 12, antes de que en el 14 se abra otra cita."
+   },
+   {
+    "verseId": 38,
+    "quote": "regrese y muera en su ciudad",
+    "replacement": "regrese, y que yo muera en mi ciudad",
+    "type": "error",
+    "reason": "El original pasa a la primera persona («y muera yo en mi ciudad»); con «su ciudad» seguido de «mi padre» y «mi madre», la referencia queda incoherente y parece hablar de dos personas distintas.",
+    "text": "es"
+   },
+   {
+    "verseId": 43,
+    "quote": "Los hombres de Judá respondieron",
+    "replacement": "Todos los hombres de Judá respondieron",
+    "type": "error",
+    "reason": "Falta «todos», que está en el original (כָּל־אִישׁ יְהוּדָה).",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 13,
+   "confirmed": [
+    1
+   ],
+   "verse": "Ustedes son mis hermanos, hueso mío y carne mía. ¿Por qué, pues, han de ser los últimos en hacer volver al rey?”",
+   "type": "grammar",
+   "reason": "Faltaba la comilla de cierre después de «en hacer volver al rey?». El mensaje a los ancianos de Judá, abierto en el versículo 12, termina aquí, antes de que empiece el mensaje a Amasá.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 43,
+   "confirmed": [
+    3
+   ],
+   "verse": "Todos los hombres de Judá respondieron a los de Israel: «Porque el rey es pariente cercano nuestro. ¿Por qué se enojan por esto? ¿Acaso hemos comido a costa del rey, o nos ha hecho algún regalo?»",
+   "type": "error",
+   "reason": "El texto decía «Los hombres de Judá respondieron» y omitía «todos», palabra que está en el original hebreo.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 38: «regrese y muera en su ciudad» → «regrese, y que yo muera en mi ciudad»: El original pasa a la primera persona («y muera yo en mi ciudad»); con «su ciudad» seguido de «mi padre» y «mi madre», la referencia queda incoherente y parece hablar de dos personas distintas."
+ ],
+ "appliedAt": "2026-12-28T17:28:45.961Z",
+ "appliedSignature": "52e14b584d83219c"
+}

@@ -1,0 +1,135 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:21:10.596Z",
+ "signature": "5fbbc3291e7a16c5",
+ "findings": {
+  "es": [
+   {
+    "verseId": 6,
+    "quote": "Y a quien recurra",
+    "replacement": "Y si alguien recurre",
+    "type": "grammar",
+    "reason": "El complemento con «a» no concuerda con el régimen del verbo principal («me volveré contra él») y deja la oración mal construida."
+   },
+   {
+    "verseId": 27,
+    "quote": "ellos.»",
+    "replacement": "ellos».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 6,
+    "quote": "Y a quien recurra",
+    "replacement": "Y si alguien recurre",
+    "type": "grammar",
+    "reason": "El complemento «a quien» queda sin verbo que lo rija, pues la oración sigue con «me volveré contra él».",
+    "text": "es"
+   },
+   {
+    "verseId": 12,
+    "quote": "El que se acueste",
+    "replacement": "Si un hombre se acuesta",
+    "type": "grammar",
+    "reason": "El sujeto singular «El que se acueste» queda sin verbo y no concuerda con «ambos morirán».",
+    "text": "es"
+   },
+   {
+    "verseId": 17,
+    "quote": "descubra su desnudez",
+    "replacement": "vea su desnudez",
+    "type": "error",
+    "reason": "El original dice «ver» (רָאָה) la desnudez, él la de ella y ella la de él; «descubrir» (גִּלָּה) solo aparece después.",
+    "text": "es"
+   },
+   {
+    "verseId": 18,
+    "quote": "El que se acueste con una mujer durante su menstruación y descubra su desnudez, poniendo al descubierto su flujo, y ella deje al descubierto",
+    "replacement": "Si un hombre se acuesta con una mujer durante su menstruación y descubre su desnudez, poniendo al descubierto su flujo, y ella deja al descubierto",
+    "type": "grammar",
+    "reason": "El sujeto singular «El que se acueste» queda sin verbo y no concuerda con «ambos serán eliminados».",
+    "text": "es"
+   },
+   {
+    "verseId": 22,
+    "quote": "para habitar en ella",
+    "replacement": "para que habiten en ella",
+    "type": "grammar",
+    "reason": "El infinitivo toma como sujeto a «yo» (el Señor), pero quienes habitarán la tierra son los israelitas.",
+    "text": "es"
+   },
+   {
+    "verseId": 27,
+    "quote": "ellos.»",
+    "replacement": "ellos».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 6,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Y si alguien recurre a los espíritus de los muertos o a los adivinos, prostituyéndose tras ellos, yo me volveré contra él y lo eliminaré de su pueblo.",
+   "type": "grammar",
+   "reason": "El complemento «a quien recurra» no concordaba con el verbo que sigue, «me volveré contra él», y la oración quedaba mal construida.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 12,
+   "confirmed": [
+    3
+   ],
+   "verse": "»Si un hombre se acuesta con su nuera, ambos morirán. Han cometido una perversión: su sangre caerá sobre ellos.",
+   "type": "grammar",
+   "reason": "El sujeto singular «El que se acueste con su nuera» quedaba sin verbo, pues la oración seguía con «ambos morirán».",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 17,
+   "confirmed": [
+    4
+   ],
+   "verse": "»El que tome a su hermana, hija de su padre o hija de su madre, y vea su desnudez, y ella la de él, comete una vergüenza. Ambos serán eliminados a la vista de su pueblo: él ha descubierto la desnudez de su hermana y cargará con su culpa.",
+   "type": "error",
+   "reason": "Decía «descubra su desnudez», pero el hebreo dice aquí «ver»: él ve la desnudez de ella y ella la de él. El verbo «descubrir» solo aparece al final del versículo.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 18,
+   "confirmed": [
+    5
+   ],
+   "verse": "»Si un hombre se acuesta con una mujer durante su menstruación y descubre su desnudez, poniendo al descubierto su flujo, y ella deja al descubierto el flujo de su sangre, ambos serán eliminados de su pueblo.",
+   "type": "grammar",
+   "reason": "El sujeto singular «El que se acueste» quedaba sin verbo, pues la oración seguía con «ambos serán eliminados».",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 27,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "»El hombre o la mujer que invoque a los espíritus de los muertos o practique la adivinación morirán sin remedio. A pedradas los matarán: su sangre caerá sobre ellos».",
+   "type": "grammar",
+   "reason": "El punto estaba antes de las comillas de cierre («ellos.»); en español debe ir después de ellas.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 22: «para habitar en ella» → «para que habiten en ella»: El infinitivo toma como sujeto a «yo» (el Señor), pero quienes habitarán la tierra son los israelitas."
+ ],
+ "appliedAt": "2026-12-28T17:21:10.597Z",
+ "appliedSignature": "a44c7f0b70d174e8"
+}

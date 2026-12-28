@@ -1,0 +1,107 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:42:02.189Z",
+ "signature": "2c1c7b101b47774b",
+ "findings": {
+  "es": [
+   {
+    "verseId": 22,
+    "quote": "Señor?»",
+    "replacement": "Señor?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 12,
+    "quote": "De día y de noche me acabas",
+    "replacement": "Del día a la noche me acabas",
+    "type": "error",
+    "reason": "El hebreo dice «desde el día hasta la noche» (en el plazo de un solo día), no «de día y de noche» (continuamente).",
+    "text": "es"
+   },
+   {
+    "verseId": 13,
+    "quote": "De día y de noche me acabas",
+    "replacement": "Del día a la noche me acabas",
+    "type": "error",
+    "reason": "El hebreo dice «desde el día hasta la noche» (en el plazo de un solo día), no «de día y de noche» (continuamente).",
+    "text": "es"
+   },
+   {
+    "verseId": 16,
+    "quote": "en ellas está",
+    "replacement": "en todas ellas está",
+    "type": "error",
+    "reason": "Falta «todas», que corresponde al hebreo וּלְכָל («y en todas ellas»).",
+    "text": "es"
+   },
+   {
+    "verseId": 17,
+    "quote": "mi amargura se ha vuelto en paz",
+    "replacement": "mi gran amargura se ha convertido en paz",
+    "type": "error",
+    "reason": "Se omite la intensificación del hebreo מַר־לִי מָר (amargura repetida), y «volverse en» no es la construcción actual, que es «convertirse en».",
+    "text": "es"
+   },
+   {
+    "verseId": 17,
+    "quote": "tú has librado mi vida",
+    "replacement": "tú, con amor, has librado mi vida",
+    "type": "error",
+    "reason": "Se omite la idea de amor que expresa el verbo hebreo חָשַׁקְתָּ («amaste, te apegaste con amor»).",
+    "text": "es"
+   },
+   {
+    "verseId": 22,
+    "quote": "Señor?»",
+    "replacement": "Señor?».",
+    "type": "grammar",
+    "reason": "Falta el punto final, obligatorio en español tras las comillas de cierre aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 16,
+   "confirmed": [
+    3
+   ],
+   "verse": "Señor, por tus obras viven los hombres; en todas ellas está la vida de mi espíritu. Devuélveme la salud y hazme vivir.",
+   "type": "error",
+   "reason": "La versión anterior decía «en ellas está» y omitía la palabra «todas», que sí figura en el texto hebreo.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 17,
+   "confirmed": [
+    4
+   ],
+   "verse": "Mira, mi gran amargura se ha vuelto en paz; tú has librado mi vida del hoyo de la destrucción, porque has echado tras tus espaldas todos mis pecados.",
+   "type": "error",
+   "reason": "La versión anterior decía solo «mi amargura», pero el hebreo repite la palabra «amargo» para expresar una amargura muy grande.",
+   "oldDefensible": true
+  },
+  {
+   "text": "es",
+   "verseId": 22,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Y Ezequías había preguntado: «¿Cuál es la señal de que subiré a la casa del Señor?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final después de las comillas de cierre en «Señor?»; es obligatorio aunque la cita termine con signo de interrogación.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 12: «De día y de noche me acabas» → «Del día a la noche me acabas»: El hebreo dice «desde el día hasta la noche» (en el plazo de un solo día), no «de día y de noche» (continuamente).",
+  "es 13: «De día y de noche me acabas» → «Del día a la noche me acabas»: El hebreo dice «desde el día hasta la noche» (en el plazo de un solo día), no «de día y de noche» (continuamente).",
+  "es 17: «tú has librado mi vida» → «tú, con amor, has librado mi vida»: Se omite la idea de amor que expresa el verbo hebreo חָשַׁקְתָּ («amaste, te apegaste con amor»)."
+ ],
+ "appliedAt": "2026-12-28T17:42:02.190Z",
+ "appliedSignature": "2bb4cbba460c6bfd"
+}

@@ -1,0 +1,150 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:30:12.191Z",
+ "signature": "989d72556838deea",
+ "findings": {
+  "es": [
+   {
+    "verseId": 3,
+    "quote": "Ecrón?”",
+    "replacement": "Ecrón?”.",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 5,
+    "quote": "vuelto?»",
+    "replacement": "vuelto?».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 7,
+    "quote": "manera?»",
+    "replacement": "manera?».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 16,
+    "quote": "Ecrón, como si no hubiera Dios en Israel a quien consultar, no bajarás",
+    "replacement": "Ecrón —¿acaso no hay Dios en Israel para consultar su palabra?—, por eso no bajarás",
+    "type": "error",
+    "reason": "La pregunta del original se ha convertido en afirmación y se omite «su palabra» (בִּדְבָרוֹ)."
+   },
+   {
+    "verseId": 18,
+    "quote": "Ocozías, y todo lo que hizo,",
+    "replacement": "Ocozías, lo que hizo,",
+    "type": "error",
+    "reason": "Se añade «y todo», que no está en el original, donde solo se lee «que hizo» (אֲשֶׁר עָשָׂה)."
+   },
+   {
+    "verseId": 3,
+    "quote": "dios de Ecrón?”",
+    "replacement": "dios de Ecrón?”.",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 5,
+    "quote": "han vuelto?»",
+    "replacement": "han vuelto?».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 7,
+    "quote": "de esa manera?»",
+    "replacement": "de esa manera?».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 16,
+    "quote": "a quien consultar",
+    "replacement": "para consultar su palabra",
+    "type": "error",
+    "reason": "Se omite «su palabra» (בִּדְבָרוֹ): el original habla de consultar la palabra de Dios.",
+    "text": "es"
+   },
+   {
+    "verseId": 18,
+    "quote": "y todo lo que hizo",
+    "replacement": "y lo que hizo",
+    "type": "error",
+    "reason": "Se añade «todo», que no está en el original (solo אֲשֶׁר עָשָׂה, sin כֹּל).",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 3,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Pero el ángel del Señor dijo a Elías el tisbita: «Levántate, sube al encuentro de los mensajeros del rey de Samaria y diles: “¿Acaso no hay Dios en Israel, para que vayan a consultar a Baal-zebub, dios de Ecrón?”.",
+   "type": "grammar",
+   "reason": "Faltaba el punto tras las comillas de cierre en «dios de Ecrón?”». La ortografía española lo exige aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 5,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Los mensajeros regresaron al rey, y él les preguntó: «¿Por qué han vuelto?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto tras las comillas de cierre en «¿Por qué han vuelto?». La ortografía española lo exige aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 7,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Él les preguntó: «¿Cómo era el hombre que les salió al encuentro y les habló de esa manera?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto tras las comillas de cierre en «les habló de esa manera?». La ortografía española lo exige aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 16,
+   "confirmed": [
+    8
+   ],
+   "verse": "y le dijo: «Así dice el Señor: “Por cuanto enviaste mensajeros a consultar a Baal-zebub, dios de Ecrón, como si no hubiera Dios en Israel para consultar su palabra, no bajarás del lecho en que te has acostado, porque ciertamente morirás”».",
+   "type": "error",
+   "reason": "La expresión «a quien consultar» omitía «su palabra». El original habla aquí de consultar la palabra de Dios, a diferencia de los versículos 3 y 6.",
+   "oldDefensible": true
+  },
+  {
+   "text": "es",
+   "verseId": 18,
+   "confirmed": [
+    10
+   ],
+   "verse": "Los demás hechos de Ocozías, y lo que hizo, ¿no están escritos en el libro de las crónicas de los reyes de Israel?",
+   "type": "error",
+   "reason": "La expresión «y todo lo que hizo» añadía «todo», que no está en el original. El hebreo dice solo «que hizo».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 16: «Ecrón, como si no hubiera Dios en Israel a quien consultar, no bajarás» → «Ecrón —¿acaso no hay Dios en Israel para consultar su palabra?—, por eso no bajarás»: La pregunta del original se ha convertido en afirmación y se omite «su palabra» (בִּדְבָרוֹ).",
+  "es 18: «Ocozías, y todo lo que hizo,» → «Ocozías, lo que hizo,»: Se añade «y todo», que no está en el original, donde solo se lee «que hizo» (אֲשֶׁר עָשָׂה)."
+ ],
+ "appliedAt": "2026-12-28T17:30:12.194Z",
+ "appliedSignature": "a49a7d49473bf921"
+}

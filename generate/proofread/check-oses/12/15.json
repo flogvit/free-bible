@@ -1,0 +1,39 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:30:34.445Z",
+ "signature": "a861e9ee8f4548a8",
+ "findings": {
+  "es": [
+   {
+    "verseId": 6,
+    "quote": "están escritos en el libro de las crónicas de los reyes de Judá.",
+    "replacement": "¿no están escritos en el libro de las crónicas de los reyes de Judá?",
+    "type": "error",
+    "reason": "El original es una pregunta retórica (הֲלֹא־הֵם) y la traducción la convierte en afirmación, a diferencia del versículo 36."
+   },
+   {
+    "verseId": 21,
+    "quote": "están escritos en el libro de las crónicas de los reyes de Israel.",
+    "replacement": "¿no están escritos en el libro de las crónicas de los reyes de Israel?",
+    "type": "error",
+    "reason": "El original es una pregunta retórica (הֲלוֹא־הֵם) y la traducción la convierte en afirmación, a diferencia del versículo 36."
+   },
+   {
+    "verseId": 36,
+    "quote": "todo lo que hizo",
+    "replacement": "lo que hizo",
+    "type": "error",
+    "reason": "Se añade «todo», que no está en el original: aquí el hebreo dice solo «lo que hizo», sin el «todo» de los versículos 6, 21, 26 y 31.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [],
+ "refused": [
+  "es 6: «están escritos en el libro de las crónicas de los reyes de Judá.» → «¿no están escritos en el libro de las crónicas de los reyes de Judá?»: El original es una pregunta retórica (הֲלֹא־הֵם) y la traducción la convierte en afirmación, a diferencia del versículo 36.",
+  "es 21: «están escritos en el libro de las crónicas de los reyes de Israel.» → «¿no están escritos en el libro de las crónicas de los reyes de Israel?»: El original es una pregunta retórica (הֲלוֹא־הֵם) y la traducción la convierte en afirmación, a diferencia del versículo 36.",
+  "es 36: «todo lo que hizo» → «lo que hizo»: Se añade «todo», que no está en el original: aquí el hebreo dice solo «lo que hizo», sin el «todo» de los versículos 6, 21, 26 y 31."
+ ],
+ "appliedAt": "2026-12-28T17:30:34.446Z",
+ "appliedSignature": "a861e9ee8f4548a8"
+}

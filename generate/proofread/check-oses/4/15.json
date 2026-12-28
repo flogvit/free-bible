@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:21:38.817Z",
+ "signature": "870084a0d6c4d3b7",
+ "findings": {
+  "es": [
+   {
+    "verseId": 24,
+    "quote": "sin intención por toda la comunidad, entonces",
+    "replacement": "sin intención y sin que la comunidad se diera cuenta, entonces",
+    "type": "error",
+    "reason": "El hebreo dice «lejos de los ojos de la comunidad», es decir, sin que ella lo supiera; la traducción omite esto y convierte a toda la comunidad en autora de la falta."
+   },
+   {
+    "verseId": 24,
+    "quote": "si la falta fue cometida sin intención por toda la comunidad",
+    "replacement": "si la falta fue cometida sin intención y sin que la comunidad se diera cuenta",
+    "type": "error",
+    "reason": "Falta «מֵעֵינֵי הָעֵדָה» (lejos de los ojos de la comunidad): el original dice que la falta pasó inadvertida para la comunidad, no que fue cometida «por toda la comunidad».",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 24,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "si la falta fue cometida sin intención y sin que la comunidad se diera cuenta, entonces toda la comunidad ofrecerá un novillo como holocausto de aroma agradable al Señor, con su ofrenda de cereal y su libación, según lo prescrito, y un chivo como sacrificio por el pecado.",
+   "type": "error",
+   "reason": "El texto decía que la falta fue cometida «por toda la comunidad», pero el hebreo dice «lejos de los ojos de la comunidad», es decir, sin que ella se diera cuenta.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:21:38.818Z",
+ "appliedSignature": "8ee8b9695eae1b13"
+}

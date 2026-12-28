@@ -69,13 +69,20 @@
     "bookId": 4,
     "chapterId": 18,
     "verseId": 12,
-    "text": "Lo mejor del aceite, lo mejor del vino nuevo y del grano, las primicias que ofrezcan al Señor, te las doy a ti.",
+    "text": "Todo lo mejor del aceite, todo lo mejor del vino nuevo y del grano, las primicias que ofrezcan al Señor, te las doy a ti.",
     "versions": [
       {
         "text": "Lo mejor del aceite, lo mejor del vino nuevo y del trigo, las primicias que ofrezcan al Señor, te las doy a ti.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "El hebreo דָּגָן (dagán) designa el grano o cereal en general, no específicamente el trigo. «Grano» conserva la amplitud del término y armoniza con «grano de la era» en el v. 27.",
+        "alternative": true
+      },
+      {
+        "text": "Lo mejor del aceite, lo mejor del vino nuevo y del grano, las primicias que ofrezcan al Señor, te las doy a ti.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Lo mejor del aceite, lo mejor del vino nuevo» omitía la palabra «todo», que el original hebreo dice dos veces: todo lo mejor se entrega a Aarón.",
         "alternative": true
       }
     ]
@@ -189,7 +196,16 @@
     "bookId": 4,
     "chapterId": 18,
     "verseId": 29,
-    "text": "De todos los dones que reciban apartarán la ofrenda del Señor: de lo mejor de todo, la parte consagrada."
+    "text": "De todos los dones que reciban apartarán toda la ofrenda del Señor: de lo mejor de todo, la parte consagrada.",
+    "versions": [
+      {
+        "text": "De todos los dones que reciban apartarán la ofrenda del Señor: de lo mejor de todo, la parte consagrada.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Apartarán la ofrenda del Señor» omitía la palabra «toda», que está en el original hebreo: los levitas deben apartar la ofrenda entera.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 4,

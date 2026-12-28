@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:41:05.310Z",
+ "signature": "712aa45bee202c6f",
+ "findings": {
+  "es": [
+   {
+    "verseId": 32,
+    "quote": "Sión",
+    "replacement": "Sion",
+    "type": "grammar",
+    "reason": "Según la Ortografía de la RAE (2010), «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde."
+   },
+   {
+    "verseId": 13,
+    "quote": "en las alturas del norte",
+    "replacement": "en lo más remoto del norte",
+    "type": "error",
+    "reason": "El hebreo «yarketé tsafón» significa el extremo o lo más remoto del norte, no sus alturas.",
+    "text": "es"
+   },
+   {
+    "verseId": 32,
+    "quote": "los mensajeros de las naciones",
+    "replacement": "los mensajeros de la nación",
+    "type": "error",
+    "reason": "El original tiene el singular «goy» (la nación, es decir, Filistea), no el plural «naciones».",
+    "text": "es"
+   },
+   {
+    "verseId": 32,
+    "quote": "Sión",
+    "replacement": "Sion",
+    "type": "grammar",
+    "reason": "Según la ortografía académica vigente (2010), «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 32,
+   "confirmed": [
+    2,
+    4
+   ],
+   "verse": "¿Y qué se responderá a los mensajeros de las naciones? Que el Señor ha fundado Sion, y en ella hallan refugio los pobres de su pueblo.",
+   "type": "grammar",
+   "reason": "«Sión» llevaba una tilde que ya no corresponde. Según la Ortografía académica de 2010, «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 13: «en las alturas del norte» → «en lo más remoto del norte»: El hebreo «yarketé tsafón» significa el extremo o lo más remoto del norte, no sus alturas.",
+  "es 32: «los mensajeros de las naciones» → «los mensajeros de la nación»: El original tiene el singular «goy» (la nación, es decir, Filistea), no el plural «naciones»."
+ ],
+ "appliedAt": "2026-12-28T17:41:05.312Z",
+ "appliedSignature": "7034122894be10a9"
+}

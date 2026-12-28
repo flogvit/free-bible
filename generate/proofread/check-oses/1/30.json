@@ -1,0 +1,122 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:18:09.117Z",
+ "signature": "ba91e15a8d6ef559",
+ "findings": {
+  "es": [
+   {
+    "verseId": 2,
+    "quote": "vientre?»",
+    "replacement": "vientre?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 30,
+    "quote": "casa?»",
+    "replacement": "casa?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 33,
+    "quote": "todo animal que no sea",
+    "replacement": "todo animal en mi poder que no sea",
+    "type": "error",
+    "reason": "Se omite «conmigo» (אִתִּי): solo se consideran robados los animales que se hallen en poder de Jacob."
+   },
+   {
+    "verseId": 33,
+    "quote": "robado.",
+    "replacement": "robado».",
+    "type": "grammar",
+    "reason": "Faltan las comillas de cierre del discurso de Jacob abierto en el versículo 31."
+   },
+   {
+    "verseId": 2,
+    "quote": "vientre?»",
+    "replacement": "vientre?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 30,
+    "quote": "casa?»",
+    "replacement": "casa?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 33,
+    "quote": "será tenido por robado",
+    "replacement": "si está en mi poder, será tenido por robado",
+    "type": "error",
+    "reason": "Se omite «conmigo» (אִתִּי): solo se considera robado el animal que esté en poder de Jacob, no todo animal sin manchas.",
+    "text": "es"
+   },
+   {
+    "verseId": 37,
+    "quote": "de castaño",
+    "replacement": "de plátano oriental",
+    "type": "error",
+    "reason": "El hebreo עֶרְמוֹן designa el plátano oriental (Platanus orientalis), no el castaño.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Jacob se enojó con Raquel y le respondió: «¿Acaso soy yo Dios, que te ha negado el fruto del vientre?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final tras las comillas de cierre en «vientre?»; la ortografía lo exige aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 30,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Poco tenías antes de mi llegada, y se ha multiplicado enormemente; el Señor te ha bendecido con mi presencia. Ahora, ¿cuándo voy a trabajar también por mi propia casa?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final tras las comillas de cierre en «casa?»; la ortografía lo exige aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 33,
+   "confirmed": [
+    5,
+    6,
+    7
+   ],
+   "verse": "Así mi honradez quedará probada en el futuro: cuando vengas a revisar mi salario, todo animal en mi poder que no sea moteado ni manchado entre las cabras, ni oscuro entre los corderos, será tenido por robado».",
+   "type": "error",
+   "reason": "«Todo animal que no sea moteado» omitía la palabra hebrea que significa «conmigo»: solo se tiene por robado el animal que esté en poder de Jacob. Además, faltaban tras «robado» las comillas que cierran el discurso iniciado en el versículo 31.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 37,
+   "confirmed": [
+    8
+   ],
+   "verse": "Entonces Jacob tomó varas verdes de álamo, de almendro y de plátano, y les hizo unas hendiduras, descubriendo el blanco de las varas.",
+   "type": "error",
+   "reason": "Decía «de castaño», pero la palabra hebrea designa el plátano, el árbol de sombra de Oriente, como ya lo entendieron las antiguas versiones griega y latina.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:18:09.121Z",
+ "appliedSignature": "752a453e82f9c1ca"
+}

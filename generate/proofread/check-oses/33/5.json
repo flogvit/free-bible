@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:49:58.405Z",
+ "signature": "7cdf4070eaadf80f",
+ "findings": {
+  "es": [
+   {
+    "verseId": 11,
+    "quote": "entre ustedes",
+    "replacement": "en medio de ti",
+    "type": "error",
+    "reason": "El hebreo «לָךְ» es singular y se dirige al mismo «tú» de «tu mano»; el paso a «ustedes» cambia el destinatario dentro de la misma oración."
+   },
+   {
+    "verseId": 11,
+    "quote": "entre ustedes",
+    "replacement": "en medio de ti",
+    "type": "error",
+    "reason": "El original tiene segunda persona del singular (לָךְ), igual que «tu mano» en el mismo verso; «ustedes» cambia indebidamente el destinatario a plural.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 11,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Arrancaré de tu mano las hechicerías, y no volverá a haber adivinos en medio de ti.",
+   "type": "error",
+   "reason": "Decía «entre ustedes», en plural, pero el hebreo sigue hablando en singular al mismo «tú» de «tu mano». El cambio daba a entender que se hablaba a otros destinatarios dentro de la misma frase.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:49:58.406Z",
+ "appliedSignature": "6713492dffd75ca8"
+}

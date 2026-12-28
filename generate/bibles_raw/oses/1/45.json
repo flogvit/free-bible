@@ -120,13 +120,20 @@
     "bookId": 1,
     "chapterId": 45,
     "verseId": 19,
-    "text": "Y tú tienes esta orden: “Lleven de Egipto carretas para sus niños y sus mujeres, y traigan también a su padre.",
+    "text": "Y tú tienes esta orden: “Lleven de Egipto carretas para sus niños y sus mujeres, y traigan también a su padre y vengan.",
     "versions": [
       {
         "text": "Y tú, ordénales esto: “Lleven de Egipto carretas para sus niños y sus mujeres, y traigan también a su padre.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "El hebreo צֻוֵּיתָה es pasivo: «a ti se te manda». El texto presenta a José como quien recibe la orden del faraón, no como quien la da; la versión actual invierte la dirección de la autoridad, aunque el resultado práctico sea semejante.",
+        "alternative": true
+      },
+      {
+        "text": "Y tú tienes esta orden: “Lleven de Egipto carretas para sus niños y sus mujeres, y traigan también a su padre.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "La frase «traigan también a su padre» dejaba sin traducir el último verbo del hebreo, «y vengan», con el que el faraón invita a toda la familia a venir.",
         "alternative": true
       }
     ]
@@ -153,7 +160,16 @@
     "bookId": 1,
     "chapterId": 45,
     "verseId": 23,
-    "text": "A su padre le envió diez asnos cargados con lo mejor de Egipto y diez asnas cargadas de grano, pan y alimentos para el camino."
+    "text": "A su padre le envió diez asnos cargados con lo mejor de Egipto y diez asnas cargadas de grano, pan y alimentos para el viaje de su padre.",
+    "versions": [
+      {
+        "text": "A su padre le envió diez asnos cargados con lo mejor de Egipto y diez asnas cargadas de grano, pan y alimentos para el camino.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "La expresión «para el camino» omitía las palabras «para su padre» del hebreo. Los alimentos estaban destinados al viaje del padre a Egipto.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,

@@ -1,0 +1,122 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:46:13.061Z",
+ "signature": "e40898417acaa9c3",
+ "findings": {
+  "es": [
+   {
+    "verseId": 4,
+    "quote": "Israel.»",
+    "replacement": "Israel».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 6,
+    "quote": "estatutos.»",
+    "replacement": "estatutos».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 16,
+    "quote": "para destruirlos",
+    "replacement": "para destruirlos a ustedes",
+    "type": "error",
+    "reason": "El hebreo dice «para destruirlos a ustedes» (segunda persona plural), pero tras «contra ellos» el pronombre «los» remite a «ellos»."
+   },
+   {
+    "verseId": 17,
+    "quote": "he hablado.»",
+    "replacement": "he hablado».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 4,
+    "quote": "Israel.»",
+    "replacement": "Israel».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 6,
+    "quote": "no anduvieron en mis estatutos.»",
+    "replacement": "no anduvieron en mis estatutos».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 16,
+    "quote": "para destruirlos",
+    "replacement": "para destruirlos a ustedes",
+    "type": "error",
+    "reason": "El hebreo dice «para destruirlos a ustedes» (לְשַׁחֶתְכֶם, segunda persona), pero tras «contra ellos» el pronombre «los» remite a la tercera persona.",
+    "text": "es"
+   },
+   {
+    "verseId": 17,
+    "quote": "he hablado.»",
+    "replacement": "he hablado».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 4,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Y de estos toma aún algunos y échalos en medio del fuego, y quémalos allí. De allí saldrá fuego contra toda la casa de Israel».",
+   "type": "grammar",
+   "reason": "En «Israel.»» el punto estaba antes de las comillas de cierre. En español el punto se escribe siempre después de ellas.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 6,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Pero ella se rebeló contra mis decretos con más maldad que las naciones, y contra mis estatutos más que los países que la rodean; porque rechazaron mis decretos y no anduvieron en mis estatutos».",
+   "type": "grammar",
+   "reason": "En «estatutos.»» el punto estaba antes de las comillas de cierre. En español el punto se escribe siempre después de ellas.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 16,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Cuando lance contra ellos las flechas mortíferas del hambre, que serán para destrucción y que enviaré para destruirlos a ustedes, aumentaré el hambre sobre ustedes y les quebraré el sustento del pan.",
+   "type": "error",
+   "reason": "El hebreo dice «para destruirlos a ustedes», en segunda persona. Tras «contra ellos», la expresión «para destruirlos» se entendía como referida a «ellos».",
+   "oldDefensible": true
+  },
+  {
+   "text": "es",
+   "verseId": 17,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Enviaré contra ustedes hambre y fieras salvajes que te dejarán sin hijos; peste y sangre pasarán por ti, y traeré sobre ti la espada. Yo, el Señor, he hablado».",
+   "type": "grammar",
+   "reason": "En «he hablado.»» el punto estaba antes de las comillas de cierre. En español el punto se escribe siempre después de ellas.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:46:13.062Z",
+ "appliedSignature": "0dbc2294c1728fe5"
+}
