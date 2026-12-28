@@ -59,6 +59,12 @@ That question deserves a real answer rather than reassurance, and it is in
 translated, what the proofreading does and does not catch, what is known to be
 weak, and how to check any single verse against the source yourself.
 
+## The drawings
+
+[`graphics/`](graphics/README.md) has every drawing on bible.flogvit.com as an SVG of
+its own: a cover for each book, a picture for almost every chapter, and nearly two
+thousand people. Use them for whatever you like.
+
 ## Want to help?
 
 [**STATUS.md**](STATUS.md) lists what exists and what is missing — measured, not
@@ -125,8 +131,16 @@ is listed in [docs/skript.md](docs/skript.md), generated from the source.
 
 ## Licence
 
-Code: MIT. Translations made here: CC BY 4.0. Harvested translations: see each
-`license.json`.
+Code: MIT.
+
+**Everything made here is CC BY 4.0**, and is original work of this project: the
+four Bible translations, Matthew Henry's commentary in bokmål, the texts around the
+Bible (summaries, context, words, cross references, people, stories, themes,
+prophecies, numbers, the timeline) and [the drawings](graphics/README.md).
+
+**Not made here:** the Hebrew and Greek texts, the harvested translations (see each
+`license.json`), Matthew Henry's own text (public domain), the places on the maps
+(OpenBible.info, CC BY 4.0), and the choice of readings for the church year.
 
 Copyright (c) 2023-2026 Vegard Hanssen · Vegard.Hanssen@menneske.no
 

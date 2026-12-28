@@ -1,0 +1,38 @@
+# The drawings
+
+Every drawing on [bible.flogvit.com](https://bible.flogvit.com), one SVG each.
+They are original work, made in this project with AI models as the tool, and not
+copied from anybody. You may use them, change them and sell what you make with
+them, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit:
+«free-bible, https://github.com/flogvit/free-bible».
+
+| folder | what | name of the file |
+|---|---|---|
+| `covers/` | one for each of the 66 books | `01-genesis.svg` |
+| `chapters/` | one for each chapter that has its own | `01-genesis/002.svg` |
+| `people/` | the people of the Bible | the id in `generate/persons/` |
+| `things/` | the single things the chapters are put together from | `anchor.svg` |
+| `figures/` | figures that explain a text, in eight languages | `camp/en.svg` |
+| `sky/` | the town under the sky, for each light and time of the church year | `sky-star-night.svg` |
+| `tribes/` | the signs of the twelve tribes | `asjer.svg` |
+| `icons/` | the line icons, in the colour of the text around them | `map.svg` |
+
+`index.json` lists them all, with the title and, where there is one, the verse the
+drawing is made from.
+
+The coasts in `figures/journeys/` and `figures/city/` are from Natural Earth
+(public domain), and the places on them from
+[OpenBible.info](https://www.openbible.info/geo/) (CC BY 4.0).
+
+The name FLOGVIT and the icon of the app are not here and not part of the licence.
+
+## Do not edit the files here
+
+They are written by the site, where the drawings live. To change one, change it
+there and run, in the repository of the site:
+
+```
+bun scripts/export-graphics.ts --out <free-bible>/graphics
+```
+
+Then commit what changed here. A test over there is red until that is done.
