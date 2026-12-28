@@ -9,13 +9,20 @@
     "bookId": 28,
     "chapterId": 5,
     "verseId": 2,
-    "text": "Dei opprørske har søkkt djupt ned i slakting, men eg skal tukta dei alle.",
+    "text": "Dei opprørske har sokke djupt ned i slakting, men eg skal tukta dei alle.",
     "versions": [
       {
         "text": "Dei fråfalne har gått djupt ned i slakting, men eg skal tukta dei alle.",
         "type": "error",
         "severity": "major",
         "explanation": "Det hebraiske שֵׂטִים (setim) tyder 'dei som vender seg bort/opprørarar', ikkje direkte 'fråfalne'. 'Oprørske' eller 'avvikarar' er meir presist. Dessutan er הֶעְמִיקוּ ('dei har gjort djupt') betre attgjeve med 'søkkt djupt ned' enn 'gått djupt ned'. Men dette er ein mindre nyanse."
+      },
+      {
+        "text": "Dei opprørske har søkkt djupt ned i slakting, men eg skal tukta dei alle.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«har søkkt» høyrer til det transitive verbet (å senka noko), men her er det ikkje noko objekt. Det intransitive verbet «søkka» heiter «har sokke».",
+        "alternative": false
       }
     ]
   },
@@ -139,12 +146,30 @@
     "bookId": 28,
     "chapterId": 5,
     "verseId": 14,
-    "text": "For eg er som ei løve for Efraim og som ein ungløve for Judas hus. Eg, ja eg, skal riva i stykke og gå bort. Eg skal føra bort, og ingen kan berga."
+    "text": "For eg er som ei løve for Efraim og som ei ungløve for Judas hus. Eg, ja eg, skal riva i stykke og gå bort. Eg skal føra bort, og ingen kan berga.",
+    "versions": [
+      {
+        "text": "For eg er som ei løve for Efraim og som ein ungløve for Judas hus. Eg, ja eg, skal riva i stykke og gå bort. Eg skal føra bort, og ingen kan berga.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Verset hadde både «ei løve» og «ein ungløve». «Løve» er hokjønn, så det skal heita «ei ungløve».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 28,
     "chapterId": 5,
     "verseId": 15,
-    "text": "Eg vil gå bort og venda attende til staden min, til dei vedkjenner skulda si og søkjer mitt andlet. I nauda si skal dei leita etter meg."
+    "text": "Eg vil gå bort og venda attende til staden min, til dei vedkjenner seg skulda si og søkjer mitt andlet. I nauda si skal dei leita etter meg.",
+    "versions": [
+      {
+        "text": "Eg vil gå bort og venda attende til staden min, til dei vedkjenner skulda si og søkjer mitt andlet. I nauda si skal dei leita etter meg.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «vedkjenner skulda si» mangla «seg». Verbet er refleksivt: «vedkjenna seg» noko.",
+        "alternative": false
+      }
+    ]
   }
 ]

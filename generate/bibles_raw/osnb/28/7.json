@@ -21,13 +21,20 @@
     "bookId": 28,
     "chapterId": 7,
     "verseId": 4,
-    "text": "Alle er de ekteskapsbrytere, lik en ovn som bakeren har fyrt opp. Han slutter å røre fra deigen er eltet til den er hevet.",
+    "text": "Alle er de ekteskapsbrytere, lik en ovn som bakeren har fyrt opp. Han slutter å fyre fra deigen er eltet til den er hevet.",
     "versions": [
       {
         "text": "Alle er de horkarer, lik en ovn som bakeren har fyrt opp. Han slutter å røre fra deigen er eltet til den er hevet.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Ordet מְנָאֲפִים betyr 'ekteskapsbrytere' (brukt både bokstavelig og billedlig om åndelig utroskap). 'Horkarer' er et eldre og grovere ord. 'Ekteskapsbrytere' er mer presist og passer bedre i moderne norsk bokmål."
+      },
+      {
+        "text": "Alle er de ekteskapsbrytere, lik en ovn som bakeren har fyrt opp. Han slutter å røre fra deigen er eltet til den er hevet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Slutter å røre» ble forstått som å røre i deigen. Grunnteksten sikter til ilden i ovnen, som bakeren lar være å fyre opp under mens deigen hever.",
+        "alternative": false
       }
     ]
   },

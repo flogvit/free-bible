@@ -1,0 +1,185 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:09:09.600Z",
+ "signature": "2237f00afbc7c934",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "skjelv",
+    "replacement": "skalv",
+    "type": "grammar",
+    "reason": "Preteritum av «skjelva» er «skalv»; «skjelv» er presens og passar ikkje til «tala»."
+   },
+   {
+    "verseId": 3,
+    "quote": "doggen",
+    "replacement": "dogga",
+    "type": "grammar",
+    "reason": "«Dogg» er hokjønn i nynorsk, så bunden form er «dogga»."
+   },
+   {
+    "verseId": 3,
+    "quote": "storm fyk bort",
+    "replacement": "storm føykjer bort",
+    "type": "grammar",
+    "reason": "«Fyka» er intransitivt; med objekt (agnene) må det vera «føykja», presens «føykjer»."
+   },
+   {
+    "verseId": 6,
+    "quote": "hovmodige",
+    "replacement": "hovmodig",
+    "type": "grammar",
+    "reason": "Adjektivet skal stå i eintal inkjekjønn etter «hjartet»: «hovmodig»."
+   },
+   {
+    "verseId": 8,
+    "quote": "ei bjørn",
+    "replacement": "ein bjørn",
+    "type": "grammar",
+    "reason": "«Bjørn» er hankjønn: «ein bjørn»."
+   },
+   {
+    "verseId": 10,
+    "quote": "Lat meg vera kongen din! Kven elles kan frelsa deg i alle byane dine?",
+    "replacement": "Kvar er no kongen din, så han kan frelsa deg i alle byane dine?",
+    "type": "error",
+    "reason": "Grunnteksten spør kvar kongen er no, så han kan frelsa; spørsmålet er gjort om til ei oppmoding, og «kven elles» er lagt til."
+   },
+   {
+    "verseId": 14,
+    "quote": "løynt",
+    "replacement": "løynd",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvara med hokjønnsordet «medkjensle»: «løynd»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "skjelv folk",
+    "replacement": "skalv folk",
+    "type": "grammar",
+    "reason": "Preteritum av «skjelva» er «skalv»; «skjelv» er presens og passer ikke etter «Då Efraim tala»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "doggen",
+    "replacement": "dogga",
+    "type": "grammar",
+    "reason": "«Dogg» er hunkjønn på nynorsk, så bestemt form er «dogga»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "storm fyk bort",
+    "replacement": "storm føykjer bort",
+    "type": "grammar",
+    "reason": "«Fyk» er intransitivt; når stormen driver agnene bort, må det transitive «føykjer» brukes."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "hovmodige",
+    "replacement": "hovmodig",
+    "type": "grammar",
+    "reason": "Adjektivet skal stå i entall intetkjønn etter «hjartet», altså «hovmodig»."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "ei bjørn",
+    "replacement": "ein bjørn",
+    "type": "grammar",
+    "reason": "«Bjørn» er hankjønn på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "Lat meg vera kongen din! Kven elles kan frelsa deg i alle byane dine?",
+    "replacement": "Kvar er kongen din no, så han kan frelsa deg i alle byane dine?",
+    "type": "error",
+    "reason": "Grunnteksten spør hvor kongen er nå, så han kan frelse; spørsmålet er gjort om til en oppfordring, og «kven elles» er lagt til."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "livmorsopninga",
+    "replacement": "livmoropninga",
+    "type": "grammar",
+    "reason": "Sammensetninger med «livmor» har ikke binde-s, jf. «livmorhals»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Då Efraim tala, skalv folk i frykt. Han var opphøgd i Israel. Men han gjorde seg skuldig ved Baal-dyrkinga og døydde.",
+   "type": "grammar",
+   "reason": "«skjelv» er ikkje preteritum av «skjelva» og passar ikkje til «tala». Rett form er «skalv».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "verse": "Difor skal dei bli som morgonsky, som dogga som tidleg kverv bort, som agner som storm føykjer bort frå treskjevollen, som røyk frå ljoren.",
+   "type": "grammar",
+   "reason": "«Dogg» er hokjønn, så «doggen» skal vera «dogga». «fyk» kan ikkje ta objekt; når stormen driv agnene bort, heiter det «føykjer».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Då dei fekk beite, vart dei mette. Då dei vart mette, vart hjartet deira hovmodig. Difor gløymde dei meg.",
+   "type": "grammar",
+   "reason": "«hovmodige» er fleirtal, men «hjartet» er eintal inkjekjønn. Rett form er «hovmodig».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Eg vil møta dei som ein bjørn som har mist ungane sine, og riva opp brystet deira. Der vil eg eta dei som ei løve, villdyr skal riva dei sund.",
+   "type": "grammar",
+   "reason": "«Bjørn» er hankjønn, så «ei bjørn» skal vera «ein bjørn».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    14
+   ],
+   "verse": "Eg skal fria dei ut frå dødsriket si makt, eg skal løysa dei frå døden! Kvar er plagene dine, du død? Kvar er øydelegginga di, du dødsrike? Medkjensle er løynd for augo mine.",
+   "type": "grammar",
+   "reason": "«løynt» er inkjekjønn, men «medkjensle» er hokjønn. Partisippet skal samsvara med substantivet: «løynd».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 10: «Lat meg vera kongen din! Kven elles kan frelsa deg i alle byane dine?» → «Kvar er no kongen din, så han kan frelsa deg i alle byane dine?»: Grunnteksten spør kvar kongen er no, så han kan frelsa; spørsmålet er gjort om til ei oppmoding, og «kven elles» er lagt til.",
+  "nn 10: «Lat meg vera kongen din! Kven elles kan frelsa deg i alle byane dine?» → «Kvar er kongen din no, så han kan frelsa deg i alle byane dine?»: Grunnteksten spør hvor kongen er nå, så han kan frelse; spørsmålet er gjort om til en oppfordring, og «kven elles» er lagt til.",
+  "nn 13: «livmorsopninga» → «livmoropninga»: Sammensetninger med «livmor» har ikke binde-s, jf. «livmorhals»."
+ ],
+ "appliedAt": "2026-12-28T14:09:55.581Z",
+ "appliedSignature": "b24bbddf542947be"
+}

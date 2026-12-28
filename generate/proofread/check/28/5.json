@@ -1,0 +1,88 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:07:52.525Z",
+ "signature": "32891253b177b21f",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 14,
+    "quote": "ein ungløve",
+    "replacement": "ei ungløve",
+    "type": "grammar",
+    "reason": "«Løve» er hokjønn på nynorsk, og same verset har «ei løve», så artikkelen må vera «ei»."
+   },
+   {
+    "verseId": 15,
+    "quote": "vedkjenner skulda si",
+    "replacement": "vedkjenner seg skulda si",
+    "type": "grammar",
+    "reason": "Verbet er refleksivt på nynorsk: det heiter «vedkjenna seg» noko, og «seg» manglar."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "har søkkt djupt",
+    "replacement": "har sokke djupt",
+    "type": "grammar",
+    "reason": "Det intransitive verbet «søkka» er sterkt (søkk, sokk, sokke); «søkkt» høyrer til det transitive verbet."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "ein ungløve",
+    "replacement": "ei ungløve",
+    "type": "grammar",
+    "reason": "«Løve» er hokjønn på nynorsk, slik «ei løve» i same verset viser, så artikkelen må vere «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "vedkjenner skulda si",
+    "replacement": "vedkjenner seg skulda si",
+    "type": "grammar",
+    "reason": "Verbet er refleksivt, «vedkjenna seg», og «seg» manglar."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    1
+   ],
+   "verse": "Dei opprørske har sokke djupt ned i slakting, men eg skal tukta dei alle.",
+   "type": "grammar",
+   "reason": "«har søkkt» høyrer til det transitive verbet (å senka noko), men her er det ikkje noko objekt. Det intransitive verbet «søkka» heiter «har sokke».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "For eg er som ei løve for Efraim og som ei ungløve for Judas hus. Eg, ja eg, skal riva i stykke og gå bort. Eg skal føra bort, og ingen kan berga.",
+   "type": "grammar",
+   "reason": "Verset hadde både «ei løve» og «ein ungløve». «Løve» er hokjønn, så det skal heita «ei ungløve».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Eg vil gå bort og venda attende til staden min, til dei vedkjenner seg skulda si og søkjer mitt andlet. I nauda si skal dei leita etter meg.",
+   "type": "grammar",
+   "reason": "I «vedkjenner skulda si» mangla «seg». Verbet er refleksivt: «vedkjenna seg» noko.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:09:55.574Z",
+ "appliedSignature": "bb2b180a38c812f2"
+}

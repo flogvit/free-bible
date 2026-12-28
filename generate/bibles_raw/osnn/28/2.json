@@ -120,7 +120,7 @@
     "bookId": 28,
     "chapterId": 2,
     "verseId": 14,
-    "text": "Eg vil øydeleggja vintreet hennar og fikentreet hennar, dei ho sa: «Dei er løna mi som elskarane mine har gjeve meg.» Eg vil gjera dei til villmark, og villdyra skal eta dei.",
+    "text": "Eg vil øydeleggja vintreet hennar og fikentreet hennar, dei ho sa om: «Dei er løna mi som elskarane mine har gjeve meg.» Eg vil gjera dei til villmark, og villdyra skal eta dei.",
     "versions": [
       {
         "text": "Eg vil øydeleggja vintreet hennar og fikentreet hennar, som ho sa: «Dette er løna mi som elskarane mine har gjeve meg.» Eg vil gjera dei til villmark, og dyra på marka skal eta dei.",
@@ -131,6 +131,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske אֶתְנָ֥ה הֵ֙מָּה֙ לִ֔י tyder 'dei er løna mi' (med hemma som refererer til vintreet og fikentreet). 'Dette er løna mi' er litt upresist; 'dei' viser tydelegare attende til vintreet og fikentreet."
+      },
+      {
+        "text": "Eg vil øydeleggja vintreet hennar og fikentreet hennar, dei ho sa: «Dei er løna mi som elskarane mine har gjeve meg.» Eg vil gjera dei til villmark, og villdyra skal eta dei.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «dei ho sa:» mangla preposisjonen «om». Ho talar om vintreet og fikentreet, så det må heita «dei ho sa om».",
+        "alternative": false
       }
     ]
   },
@@ -200,13 +207,20 @@
     "bookId": 28,
     "chapterId": 2,
     "verseId": 23,
-    "text": "Den dagen skal det skje, seier Herren, at eg vil svara. Eg vil svara himmelen, og dei skal svara jorda.",
+    "text": "Den dagen skal det skje, seier Herren, at eg vil svara. Eg vil svara himmelen, og han skal svara jorda.",
     "versions": [
       {
         "text": "Den dagen skal det skje, seier Herren, at eg vil svara. Eg vil svara himmelen, og han skal svara jorda.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "שָּׁמָ֑יִם (shamayim) er fleirtalsform på hebraisk. 'Han' (eintal) bør vera 'dei' (fleirtal) for å matcha den hebraiske forma וְהֵ֖ם (wehem, 'og dei'). Dessutan er 'himmelen' grammatisk fleirtal i den hebraiske teksten."
+      },
+      {
+        "text": "Den dagen skal det skje, seier Herren, at eg vil svara. Eg vil svara himmelen, og dei skal svara jorda.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«dei» i «og dei skal svara jorda» viste til «himmelen», som er hankjønn eintal på norsk. Pronomenet må difor vera «han».",
+        "alternative": false
       }
     ]
   },

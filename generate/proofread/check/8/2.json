@@ -1,0 +1,228 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:06:57.877Z",
+ "signature": "511fdc44997bbc70",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "Kven er denne unge kvinna?",
+    "replacement": "Kven høyrer denne unge kvinna til?",
+    "type": "error",
+    "reason": "Grunnteksten (לְמִי) spør kven ho høyrer til, ikkje kven ho er."
+   },
+   {
+    "verseId": 13,
+    "quote": "tenestekvinne di",
+    "replacement": "tenestekvinna di",
+    "type": "grammar",
+    "reason": "Substantivet må stå i bunden form framfor etterstilt eigedomsord: tenestekvinna di."
+   },
+   {
+    "verseId": 16,
+    "quote": "bundtane",
+    "replacement": "buntane",
+    "type": "grammar",
+    "reason": "Ordet heiter «bunt» i gjeldande nynorsk; «bundt» er ei forelda skriveform."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "Kven er denne unge kvinna?",
+    "replacement": "Kven høyrer denne unge kvinna til?",
+    "type": "error",
+    "reason": "Grunnteksten spør kven kvinna høyrer til (לְמִי), ikkje kven ho er."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "ei moabittisk kvinne",
+    "replacement": "ei ung moabittisk kvinne",
+    "type": "error",
+    "reason": "Grunnteksten har נַעֲרָה, «ung kvinne»; «ung» er utelate."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "Moab-landet.»",
+    "replacement": "Moab-landet.",
+    "type": "grammar",
+    "reason": "Hermeteiknet blir lukka for tidleg; tenaren held fram med å tala i vers 7."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "kornnekane",
+    "replacement": "kornneka",
+    "type": "grammar",
+    "reason": "«Nek» er inkjekjønn på nynorsk, så bunden form fleirtal er «neka»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "kvilt i huset.",
+    "replacement": "kvilt i huset.»",
+    "type": "grammar",
+    "reason": "Sluttteiknet for talen til tenaren manglar; talen sluttar her."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "røre deg",
+    "replacement": "røra deg",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv (drikka, finna, liggja), og e-infinitiv kan ikkje blandast inn i same teksten."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "fått høyre",
+    "replacement": "fått høyra",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv (drikka, finna, liggja), og e-infinitiv kan ikkje blandast inn i same teksten."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "frå før.»",
+    "replacement": "frå før.",
+    "type": "grammar",
+    "reason": "Hermeteiknet blir lukka for tidleg; Boas held fram med å tala i vers 12."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "«Måtte Herren",
+    "replacement": "Måtte Herren",
+    "type": "grammar",
+    "reason": "Hermeteiknet blir opna på nytt midt i den same talen, som byrja i vers 11."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "tenestekvinne di",
+    "replacement": "tenestekvinna di",
+    "type": "grammar",
+    "reason": "Substantivet skal ha bunden form når eigedomsordet står etter."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "kornnekane",
+    "replacement": "kornneka",
+    "type": "grammar",
+    "reason": "«Nek» er inkjekjønn på nynorsk, så bunden form fleirtal er «neka»."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "bundtane",
+    "replacement": "buntane",
+    "type": "grammar",
+    "reason": "Ordet skal skrivast «bunt» utan d i dagens rettskriving."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Boas spurde tenaren sin som hadde tilsyn med dei som hausta: «Kven høyrer denne unge kvinna til?»",
+   "type": "error",
+   "reason": "«Kven er denne unge kvinna?» spør kven ho er, men grunnteksten (לְמִי) spør kven ho høyrer til.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Tenaren som hadde tilsyn med dei som hausta, svara: «Det er ei ung moabittisk kvinne som kom tilbake med Noomi frå Moab-landet.",
+   "type": "error",
+   "reason": "«ei moabittisk kvinne» utelét at ho er ung, som ligg i grunnteksten (נַעֲרָה). Hermeteiknet etter «Moab-landet.» lukka dessutan talen for tidleg, for tenaren held fram i vers 7.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Ho sa: 'Lat meg få sanka og samla aks mellom kornneka etter dei som haustar.' Ho kom og har stått her frå tidleg om morgonen til no. Ho har knapt kvilt i huset.»",
+   "type": "grammar",
+   "reason": "«Nek» er inkjekjønn, så «kornnekane» skal vera «kornneka». Etter «kvilt i huset.» mangla hermeteiknet som avsluttar talen til tenaren.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    9
+   ],
+   "verse": "Boas svara henne: «Eg har fått høyre alt du har gjort for svigermor di etter at mannen din døydde, korleis du forlét far din og mor di og landet du vart fødd i, og kom til eit folk du ikkje kjende frå før.",
+   "type": "grammar",
+   "reason": "Hermeteiknet etter «frå før.» lukka talen for tidleg, for Boas held fram med å tala i vers 12.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    10
+   ],
+   "verse": "Måtte Herren løna deg for det du har gjort! Måtte du få full løn frå Herren, Israels Gud, du som har søkt tilflukt under vengene hans.»",
+   "type": "grammar",
+   "reason": "Hermeteiknet framfor «Måtte Herren» opna talen på nytt, endå det er den same talen som byrja i vers 11.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    11,
+    12
+   ],
+   "verse": "Ho sa: «Måtte eg finna velvilje hos deg, herre! For du har trøysta meg og tala venleg til tenestekvinna di, endå eg ikkje er som ei av tenestejentene dine.»",
+   "type": "grammar",
+   "reason": "«tenestekvinne di» hadde ubunden form. Substantivet skal stå i bunden form når eigedomsordet kjem etter: «tenestekvinna di».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    13
+   ],
+   "verse": "Då ho reiste seg for å sanka, gav Boas tenarane sine denne ordren: «Lat henne sanka mellom kornneka òg, og gjer henne ikkje skam.",
+   "type": "grammar",
+   "reason": "«Nek» er inkjekjønn, så bunden form fleirtal er «kornneka», ikkje «kornnekane».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    14,
+    15
+   ],
+   "verse": "Ja, de skal til og med dra ut nokre strå frå buntane og la dei liggja att så ho kan sanka dei, og de skal ikkje skjenna på henne.»",
+   "type": "grammar",
+   "reason": "«bundtane» var feil skrivemåte. Ordet heiter «bunt» på nynorsk, i bunden form fleirtal «buntane».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 9: «røre deg» → «røra deg»: Teksten bruker a-infinitiv (drikka, finna, liggja), og e-infinitiv kan ikkje blandast inn i same teksten.",
+  "nn 11: «fått høyre» → «fått høyra»: Teksten bruker a-infinitiv (drikka, finna, liggja), og e-infinitiv kan ikkje blandast inn i same teksten."
+ ],
+ "appliedAt": "2026-12-28T14:09:49.648Z",
+ "appliedSignature": "8e592d0d7029d710"
+}

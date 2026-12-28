@@ -27,13 +27,20 @@
     "bookId": 8,
     "chapterId": 2,
     "verseId": 5,
-    "text": "Boas spurde tenaren sin som hadde tilsyn med dei som hausta: «Kven er denne unge kvinna?»",
+    "text": "Boas spurde tenaren sin som hadde tilsyn med dei som hausta: «Kven høyrer denne unge kvinna til?»",
     "versions": [
       {
         "text": "Boas spurde tenaren sin som hadde tilsyn med dei som hausta: «Kven høyrer denne unge kvinna til?»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske 'לְמִי הַנַּעֲרָה הַזֹּאת' tyder 'kven tilhøyrer denne unge kvinna?' i tydinga 'kven er ho / kva familie høyrer ho til?' Formuleringa 'Kven høyrer denne unge kvinna til?' kan verke som ho er ein eigedom. 'Kven er denne unge kvinna?' er meir naturleg og dekkjer meininga godt."
+      },
+      {
+        "text": "Boas spurde tenaren sin som hadde tilsyn med dei som hausta: «Kven er denne unge kvinna?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Kven er denne unge kvinna?» spør kven ho er, men grunnteksten (לְמִי) spør kven ho høyrer til.",
+        "alternative": false
       }
     ]
   },
@@ -41,17 +48,33 @@
     "bookId": 8,
     "chapterId": 2,
     "verseId": 6,
-    "text": "Tenaren som hadde tilsyn med dei som hausta, svara: «Det er ei moabittisk kvinne som kom tilbake med Noomi frå Moab-landet.»"
+    "text": "Tenaren som hadde tilsyn med dei som hausta, svara: «Det er ei ung moabittisk kvinne som kom tilbake med Noomi frå Moab-landet.",
+    "versions": [
+      {
+        "text": "Tenaren som hadde tilsyn med dei som hausta, svara: «Det er ei moabittisk kvinne som kom tilbake med Noomi frå Moab-landet.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«ei moabittisk kvinne» utelét at ho er ung, som ligg i grunnteksten (נַעֲרָה). Hermeteiknet etter «Moab-landet.» lukka dessutan talen for tidleg, for tenaren held fram i vers 7.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 8,
     "chapterId": 2,
     "verseId": 7,
-    "text": "Ho sa: 'Lat meg få sanka og samla aks mellom kornnekane etter dei som haustar.' Ho kom og har stått her frå tidleg om morgonen til no. Ho har knapt kvilt i huset.",
+    "text": "Ho sa: 'Lat meg få sanka og samla aks mellom kornneka etter dei som haustar.' Ho kom og har stått her frå tidleg om morgonen til no. Ho har knapt kvilt i huset.»",
     "versions": [
       {
         "text": "Ho sa: 'Lat meg få sanka og samla aks mellom kornnekane etter dei som haustar.' Ho kom og har stått her frå tidleg om morgonen til no. Ho har knapt sete inne.",
         "explanation": "Det hebraiske 'שִׁבְתָּהּ הַבַּיִת מְעָט' tyder 'hennar sitjing/kviling i huset [har vore] lite'. 'Sete inne' er litt uklart; 'kvilt i huset' gjev betre meining og er meir presist."
+      },
+      {
+        "text": "Ho sa: 'Lat meg få sanka og samla aks mellom kornnekane etter dei som haustar.' Ho kom og har stått her frå tidleg om morgonen til no. Ho har knapt kvilt i huset.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Nek» er inkjekjønn, så «kornnekane» skal vera «kornneka». Etter «kvilt i huset.» mangla hermeteiknet som avsluttar talen til tenaren.",
+        "alternative": false
       }
     ]
   },
@@ -85,13 +108,22 @@
     "bookId": 8,
     "chapterId": 2,
     "verseId": 11,
-    "text": "Boas svara henne: «Eg har fått høyre alt du har gjort for svigermor di etter at mannen din døydde, korleis du forlét far din og mor di og landet du vart fødd i, og kom til eit folk du ikkje kjende frå før.»"
+    "text": "Boas svara henne: «Eg har fått høyre alt du har gjort for svigermor di etter at mannen din døydde, korleis du forlét far din og mor di og landet du vart fødd i, og kom til eit folk du ikkje kjende frå før.",
+    "versions": [
+      {
+        "text": "Boas svara henne: «Eg har fått høyre alt du har gjort for svigermor di etter at mannen din døydde, korleis du forlét far din og mor di og landet du vart fødd i, og kom til eit folk du ikkje kjende frå før.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Hermeteiknet etter «frå før.» lukka talen for tidleg, for Boas held fram med å tala i vers 12.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 8,
     "chapterId": 2,
     "verseId": 12,
-    "text": "«Måtte Herren løna deg for det du har gjort! Måtte du få full løn frå Herren, Israels Gud, du som har søkt tilflukt under vengene hans.»",
+    "text": "Måtte Herren løna deg for det du har gjort! Måtte du få full løn frå Herren, Israels Gud, du som har søkt tilflukt under vengene hans.»",
     "versions": [
       {
         "text": "Måtte Herren løna deg for det du har gjort! Måtte du få full løn frå Herren, Israels Gud, han som du har søkt tilflukt hos, under vengene hans.",
@@ -106,6 +138,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "Vers 12 er ei direkte utsegn frå Boas (held fram frå v. 11), men manglar hermeteikn. Dei andre replikkane i kapitlet har hermeteikn, så dette bør også ha det for konsistens."
+      },
+      {
+        "text": "«Måtte Herren løna deg for det du har gjort! Måtte du få full løn frå Herren, Israels Gud, du som har søkt tilflukt under vengene hans.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Hermeteiknet framfor «Måtte Herren» opna talen på nytt, endå det er den same talen som byrja i vers 11.",
+        "alternative": false
       }
     ]
   },
@@ -113,7 +152,16 @@
     "bookId": 8,
     "chapterId": 2,
     "verseId": 13,
-    "text": "Ho sa: «Måtte eg finna velvilje hos deg, herre! For du har trøysta meg og tala venleg til tenestekvinne di, endå eg ikkje er som ei av tenestejentene dine.»"
+    "text": "Ho sa: «Måtte eg finna velvilje hos deg, herre! For du har trøysta meg og tala venleg til tenestekvinna di, endå eg ikkje er som ei av tenestejentene dine.»",
+    "versions": [
+      {
+        "text": "Ho sa: «Måtte eg finna velvilje hos deg, herre! For du har trøysta meg og tala venleg til tenestekvinne di, endå eg ikkje er som ei av tenestejentene dine.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«tenestekvinne di» hadde ubunden form. Substantivet skal stå i bunden form når eigedomsordet kjem etter: «tenestekvinna di».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 8,
@@ -125,13 +173,20 @@
     "bookId": 8,
     "chapterId": 2,
     "verseId": 15,
-    "text": "Då ho reiste seg for å sanka, gav Boas tenarane sine denne ordren: «Lat henne sanka mellom kornnekane òg, og gjer henne ikkje skam.",
+    "text": "Då ho reiste seg for å sanka, gav Boas tenarane sine denne ordren: «Lat henne sanka mellom kornneka òg, og gjer henne ikkje skam.",
     "versions": [
       {
         "text": "Då ho reiste seg for å sanka, gav Boas tenarane sine denne ordren: «Lat henne sanka mellom kornnekane òg, og gjer henne ikkje skam.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Hermeteiknet er ikkje lukka. Det manglar eit avsluttande hermeteikn etter 'skam'."
+      },
+      {
+        "text": "Då ho reiste seg for å sanka, gav Boas tenarane sine denne ordren: «Lat henne sanka mellom kornnekane òg, og gjer henne ikkje skam.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Nek» er inkjekjønn, så bunden form fleirtal er «kornneka», ikkje «kornnekane».",
+        "alternative": false
       }
     ]
   },
@@ -139,7 +194,16 @@
     "bookId": 8,
     "chapterId": 2,
     "verseId": 16,
-    "text": "Ja, de skal til og med dra ut nokre strå frå bundtane og la dei liggja att så ho kan sanka dei, og de skal ikkje skjenna på henne.»"
+    "text": "Ja, de skal til og med dra ut nokre strå frå buntane og la dei liggja att så ho kan sanka dei, og de skal ikkje skjenna på henne.»",
+    "versions": [
+      {
+        "text": "Ja, de skal til og med dra ut nokre strå frå bundtane og la dei liggja att så ho kan sanka dei, og de skal ikkje skjenna på henne.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«bundtane» var feil skrivemåte. Ordet heiter «bunt» på nynorsk, i bunden form fleirtal «buntane».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 8,
