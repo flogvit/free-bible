@@ -1,0 +1,124 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:32:54.493Z",
+ "signature": "1911185b6c003d02",
+ "findings": {
+  "es": [
+   {
+    "verseId": 9,
+    "quote": "salvarás.”",
+    "replacement": "salvarás”.",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 17,
+    "quote": "ustedes.”»",
+    "replacement": "ustedes”».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 21,
+    "quote": "eterna!»",
+    "replacement": "eterna!».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de exclamación."
+   },
+   {
+    "verseId": 9,
+    "quote": "nos salvarás.”",
+    "replacement": "nos salvarás”.",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 15,
+    "quote": "y dijo:",
+    "replacement": "y este dijo:",
+    "type": "error",
+    "reason": "Sin sujeto expreso, «dijo» remite al Espíritu del Señor (sujeto del v. 14), pero quien habla es Jahaziel.",
+    "text": "es"
+   },
+   {
+    "verseId": 16,
+    "quote": "Van a subir",
+    "replacement": "Ellos van a subir",
+    "type": "error",
+    "reason": "Sin sujeto expreso, «van a subir» se entiende como «ustedes», pero en el original son los enemigos quienes suben.",
+    "text": "es"
+   },
+   {
+    "verseId": 17,
+    "quote": "estará con ustedes.”»",
+    "replacement": "estará con ustedes”».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 21,
+    "quote": "es eterna!»",
+    "replacement": "es eterna!».",
+    "type": "grammar",
+    "reason": "Falta el punto final, obligatorio tras las comillas de cierre aunque la cita termine en signo de exclamación.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 9,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "“Si nos sobreviene alguna calamidad —espada de castigo, peste o hambre—, nos presentaremos delante de esta casa y delante de ti, porque tu nombre está en esta casa, y clamaremos a ti en nuestra angustia; y tú nos escucharás y nos salvarás”.",
+   "type": "grammar",
+   "reason": "En «nos salvarás.”» el punto estaba dentro de las comillas. En español el punto se escribe después de las comillas de cierre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 16,
+   "confirmed": [
+    4
+   ],
+   "verse": "Mañana bajen contra ellos. Ellos van a subir por la cuesta de Sis, y los encontrarán al final del valle, frente al desierto de Jeruel.",
+   "type": "error",
+   "reason": "«Van a subir», sin sujeto y después de «bajen», se entendía como «ustedes van a subir». En el original son los enemigos quienes suben por la cuesta.",
+   "oldDefensible": true
+  },
+  {
+   "text": "es",
+   "verseId": 17,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "No tendrán que pelear en esta ocasión: tomen posiciones, manténganse firmes y vean la salvación que el Señor obrará a favor de ustedes. Judá y Jerusalén, no teman ni se acobarden. Mañana salgan a enfrentarlos, que el Señor estará con ustedes”».",
+   "type": "grammar",
+   "reason": "En «estará con ustedes.”»» el punto estaba dentro de las comillas. En español el punto se escribe después de las comillas de cierre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 21,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Después de consultar con el pueblo, designó cantores que alabaran al Señor en la hermosura de la santidad, marchando al frente del ejército y diciendo: «¡Den gracias al Señor, porque su misericordia es eterna!».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final después de «es eterna!»». Es obligatorio tras las comillas de cierre, aunque la cita termine en signo de exclamación.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 15: «y dijo:» → «y este dijo:»: Sin sujeto expreso, «dijo» remite al Espíritu del Señor (sujeto del v. 14), pero quien habla es Jahaziel."
+ ],
+ "appliedAt": "2026-12-28T17:32:54.495Z",
+ "appliedSignature": "59cd66aa1ea8b44a"
+}

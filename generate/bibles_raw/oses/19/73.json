@@ -69,13 +69,20 @@
     "bookId": 19,
     "chapterId": 73,
     "verseId": 10,
-    "text": "Por eso el pueblo se vuelve hacia ellos y bebe hasta saciarse de sus aguas abundantes.",
+    "text": "Por eso su pueblo se vuelve hacia ellos y bebe hasta saciarse de sus aguas abundantes.",
     "versions": [
       {
         "text": "Por eso el pueblo se vuelve hacia ellos y bebe de sus palabras hasta saciarse.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "El texto habla de «aguas de copa llena que son apuradas»; «de sus palabras» introduce un elemento interpretativo que no está en el hebreo. Conviene conservar la imagen del agua, aunque el versículo sea oscuro.",
+        "alternative": true
+      },
+      {
+        "text": "Por eso el pueblo se vuelve hacia ellos y bebe hasta saciarse de sus aguas abundantes.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "La traducción anterior decía «el pueblo» y omitía el posesivo del hebreo, que dice «su pueblo».",
         "alternative": true
       }
     ]
@@ -84,7 +91,16 @@
     "bookId": 19,
     "chapterId": 73,
     "verseId": 11,
-    "text": "Y dicen: «¿Cómo va a saberlo Dios? ¿Acaso el Altísimo se da cuenta?»"
+    "text": "Y dicen: «¿Cómo va a saberlo Dios? ¿Acaso el Altísimo se da cuenta?».",
+    "versions": [
+      {
+        "text": "Y dicen: «¿Cómo va a saberlo Dios? ¿Acaso el Altísimo se da cuenta?»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Faltaba el punto final después de las comillas de cierre en «se da cuenta?»; es obligatorio aunque la cita termine en signo de interrogación.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 19,

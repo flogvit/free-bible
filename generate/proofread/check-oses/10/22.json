@@ -1,0 +1,51 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:28:44.996Z",
+ "signature": "6b3d71e508301425",
+ "findings": {
+  "es": [
+   {
+    "verseId": 51,
+    "quote": "siempre.»",
+    "replacement": "siempre».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 11,
+    "quote": "se remontó sobre las alas del viento",
+    "replacement": "apareció sobre las alas del viento",
+    "type": "error",
+    "reason": "El original dice aquí וַיֵּרָא, «se dejó ver, apareció»; «se remontó» corresponde a la lectura del Salmo 18:11, no a la de este texto.",
+    "text": "es"
+   },
+   {
+    "verseId": 51,
+    "quote": "para siempre.»",
+    "replacement": "para siempre».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 51,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Él da grandes victorias a su rey y muestra su amor fiel a su ungido: a David y a su descendencia para siempre».",
+   "type": "grammar",
+   "reason": "En «para siempre.»» el punto estaba antes de las comillas de cierre. En español el punto se escribe siempre después de ellas.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 11: «se remontó sobre las alas del viento» → «apareció sobre las alas del viento»: El original dice aquí וַיֵּרָא, «se dejó ver, apareció»; «se remontó» corresponde a la lectura del Salmo 18:11, no a la de este texto."
+ ],
+ "appliedAt": "2026-12-28T17:28:44.997Z",
+ "appliedSignature": "ea91394cf1a004c2"
+}

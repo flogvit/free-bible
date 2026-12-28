@@ -1,0 +1,105 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:54:26.615Z",
+ "signature": "edbba83f1c4348f1",
+ "findings": {
+  "es": [
+   {
+    "verseId": 4,
+    "quote": "y nacer?»",
+    "replacement": "y nacer?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 9,
+    "quote": "ser esto?»",
+    "replacement": "ser esto?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 36,
+    "quote": "permanece sobre él.",
+    "replacement": "permanece sobre él».",
+    "type": "grammar",
+    "reason": "Faltan las comillas de cierre del discurso de Juan, abierto con « en el versículo 27 y nunca cerrado."
+   },
+   {
+    "verseId": 4,
+    "quote": "nacer?»",
+    "replacement": "nacer?».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 9,
+    "quote": "esto?»",
+    "replacement": "esto?».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 20,
+    "quote": "Todo el que hace",
+    "replacement": "Porque todo el que hace",
+    "type": "error",
+    "reason": "Se omite la conjunción causal γάρ del original, que presenta este versículo como explicación del anterior.",
+    "text": "es"
+   },
+   {
+    "verseId": 36,
+    "quote": "permanece sobre él.",
+    "replacement": "permanece sobre él».",
+    "type": "grammar",
+    "reason": "Faltan las comillas de cierre del discurso de Juan, abierto con « en el versículo 27 y nunca cerrado.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 4,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Nicodemo le dijo: «¿Cómo puede alguien nacer siendo ya viejo? ¿Acaso puede entrar por segunda vez en el vientre de su madre y nacer?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final después de las comillas de cierre en «y nacer?»; la ortografía lo exige aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 9,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Nicodemo le preguntó: «¿Cómo puede ser esto?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final después de las comillas de cierre en «¿Cómo puede ser esto?»; la ortografía lo exige aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 36,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "El que cree en el Hijo tiene vida eterna; pero el que desobedece al Hijo no verá la vida, sino que la ira de Dios permanece sobre él».",
+   "type": "grammar",
+   "reason": "Faltaban las comillas de cierre tras «permanece sobre él»: las palabras de Juan se abren en el versículo 27 y no se cerraban en ningún lugar.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 20: «Todo el que hace» → «Porque todo el que hace»: Se omite la conjunción causal γάρ del original, que presenta este versículo como explicación del anterior."
+ ],
+ "appliedAt": "2026-12-28T17:54:26.617Z",
+ "appliedSignature": "22c41e46283bf8ca"
+}

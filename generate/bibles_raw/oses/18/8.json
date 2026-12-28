@@ -132,13 +132,20 @@
     "bookId": 18,
     "chapterId": 8,
     "verseId": 18,
-    "text": "Pero si es arrancado de su lugar, ese lugar lo negará: “¡Nunca te vi!”",
+    "text": "Pero si es arrancado de su lugar, ese lugar lo negará: “¡Nunca te vi!”.",
     "versions": [
       {
         "text": "Pero si es arrancado de su lugar, ese lugar lo negará: '¡Nunca te vi!'",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Dentro de un discurso ya marcado con comillas angulares («»), la cita interior debe ir con comillas altas dobles (“ ”), no con apóstrofos simples, según el uso ortográfico español.",
+        "alternative": false
+      },
+      {
+        "text": "Pero si es arrancado de su lugar, ese lugar lo negará: “¡Nunca te vi!”",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Faltaba el punto final de la oración después de las comillas de cierre en «¡Nunca te vi!”». El signo de exclamación dentro de la cita no sustituye a ese punto.",
         "alternative": false
       }
     ],
@@ -168,6 +175,15 @@
     "bookId": 18,
     "chapterId": 8,
     "verseId": 22,
-    "text": "Los que te odian se vestirán de vergüenza, y la tienda de los impíos dejará de existir.»"
+    "text": "Los que te odian se vestirán de vergüenza, y la tienda de los impíos dejará de existir».",
+    "versions": [
+      {
+        "text": "Los que te odian se vestirán de vergüenza, y la tienda de los impíos dejará de existir.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "En «dejará de existir.»» el punto estaba antes de las comillas de cierre. En español el punto se escribe siempre después de ellas.",
+        "alternative": false
+      }
+    ]
   }
 ]

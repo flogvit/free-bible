@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:38:41.277Z",
+ "signature": "8a4f6f04dbf87162",
+ "findings": {
+  "es": [
+   {
+    "verseId": 2,
+    "quote": "por ellos!»",
+    "replacement": "por ellos!».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre; el signo de exclamación interior no lo sustituye."
+   },
+   {
+    "verseId": 5,
+    "quote": "lágrimas, cosecharán",
+    "replacement": "lágrimas cosecharán",
+    "type": "grammar",
+    "reason": "No debe escribirse coma entre el sujeto («Los que siembran con lágrimas») y el verbo."
+   },
+   {
+    "verseId": 2,
+    "quote": "por ellos!»",
+    "replacement": "por ellos!».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque la cita termine en signo de exclamación.",
+    "text": "es"
+   },
+   {
+    "verseId": 5,
+    "quote": "lágrimas, cosecharán",
+    "replacement": "lágrimas cosecharán",
+    "type": "grammar",
+    "reason": "No se escribe coma entre el sujeto («Los que siembran con lágrimas») y el verbo.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Entonces nuestra boca se llenó de risa, y nuestra lengua de cantos de júbilo. Entonces decían entre las naciones: «¡Grandes cosas ha hecho el Señor por ellos!».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final tras las comillas de cierre en «por ellos!»; es obligatorio aunque la cita termine con signo de exclamación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 5,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Los que siembran con lágrimas cosecharán con cantos de júbilo.",
+   "type": "grammar",
+   "reason": "En «lágrimas, cosecharán» sobraba la coma: no debe separarse con coma el sujeto, «Los que siembran con lágrimas», de su verbo.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:38:41.280Z",
+ "appliedSignature": "fbd75314a67d5992"
+}

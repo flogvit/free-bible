@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:44:19.412Z",
+ "signature": "35695cba8ef487d5",
+ "findings": {
+  "es": [
+   {
+    "verseId": 3,
+    "quote": "envíalos",
+    "replacement": "envíalas",
+    "type": "grammar",
+    "reason": "El pronombre se refiere a «correas y barras» (v. 2), femenino plural, y debe concordar: «envíalas», como «póntelas»."
+   },
+   {
+    "verseId": 22,
+    "quote": "«Serán llevados a Babilonia y allí quedarán hasta el día en que yo vuelva a ocuparme de ellos —declara el Señor—; entonces los haré subir y los devolveré a este lugar».",
+    "replacement": "“Serán llevados a Babilonia y allí quedarán hasta el día en que yo vuelva a ocuparme de ellos —declara el Señor—; entonces los haré subir y los devolveré a este lugar”».",
+    "type": "grammar",
+    "reason": "La cita está dentro del discurso abierto con « en el v. 16, que nunca se cierra; la cita interna lleva “…” y después falta el cierre » del discurso."
+   },
+   {
+    "verseId": 22,
+    "quote": "«Serán llevados",
+    "replacement": "“Serán llevados",
+    "type": "grammar",
+    "reason": "El discurso abierto con « en el versículo 16 sigue abierto, de modo que esta cita interior debe abrirse con “ y no con otra «.",
+    "text": "es"
+   },
+   {
+    "verseId": 22,
+    "quote": "a este lugar».",
+    "replacement": "a este lugar”».",
+    "type": "grammar",
+    "reason": "Falta un cierre: aquí terminan tanto la cita interior como el discurso abierto con « en el versículo 16, que nunca se cierra.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 3,
+   "confirmed": [
+    1
+   ],
+   "verse": "Luego envíalas al rey de Edom, al rey de Moab, al rey de los amonitas, al rey de Tiro y al rey de Sidón, por medio de los emisarios que han venido a Jerusalén ante Sedequías, rey de Judá.",
+   "type": "grammar",
+   "reason": "El pronombre de «envíalos» no concordaba con «correas y barras de yugo» (v. 2), que es femenino plural. Lo correcto es «envíalas», igual que «póntelas» en el versículo anterior.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 22,
+   "confirmed": [
+    2,
+    3,
+    4
+   ],
+   "verse": "“Serán llevados a Babilonia y allí quedarán hasta el día en que yo vuelva a ocuparme de ellos —declara el Señor—; entonces los haré subir y los devolveré a este lugar”».",
+   "type": "grammar",
+   "reason": "El discurso abierto con « en el versículo 16 no se cerraba nunca, y la cita interior «Serán llevados… a este lugar» llevaba las mismas comillas que el discurso. Ahora la cita interior va entre “ ” y el discurso se cierra con ».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:44:19.413Z",
+ "appliedSignature": "3381a0e18cf2fcb7"
+}

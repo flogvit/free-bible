@@ -1,0 +1,50 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:39:56.518Z",
+ "signature": "57ec2866299dd7c4",
+ "findings": {
+  "es": [
+   {
+    "verseId": 17,
+    "quote": "para cada obra.»",
+    "replacement": "para cada obra».",
+    "type": "grammar",
+    "reason": "En español el punto se escribe después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 17,
+    "quote": "cada obra",
+    "replacement": "cada obra allí",
+    "type": "error",
+    "reason": "Falta la palabra final del original שָׁם («allí»), que el texto español omite.",
+    "text": "es"
+   },
+   {
+    "verseId": 17,
+    "quote": ".»",
+    "replacement": "».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 17,
+   "confirmed": [
+    1,
+    2,
+    3
+   ],
+   "verse": "Me dije entonces: «Al justo y al malvado los juzgará Dios, porque allí hay un tiempo para cada asunto y para cada obra».",
+   "type": "error",
+   "reason": "En «porque hay un tiempo para cada asunto y para cada obra» faltaba la palabra «allí», con la que termina el versículo en hebreo (שָׁם). Además, en «obra.»» el punto estaba antes de las comillas de cierre, y en español va después.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:39:56.520Z",
+ "appliedSignature": "f04853b849f34358"
+}

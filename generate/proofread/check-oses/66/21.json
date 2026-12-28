@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T18:00:34.352Z",
+ "signature": "9d682a4c4d7c5eec",
+ "findings": {
+  "es": [
+   {
+    "verseId": 25,
+    "quote": "y allí no habrá noche",
+    "replacement": "pues allí no habrá noche",
+    "type": "error",
+    "reason": "El griego γάρ expresa la causa (las puertas no se cierran porque no habrá noche), y la traducción la convierte en una simple adición con «y»."
+   },
+   {
+    "verseId": 25,
+    "quote": "de día, y allí no habrá noche",
+    "replacement": "de día, porque allí no habrá noche",
+    "type": "error",
+    "reason": "El original dice «γάρ» (porque): la ausencia de noche es la causa de que las puertas no se cierren, y la traducción la convierte en una simple adición con «y».",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 25,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Sus puertas nunca se cerrarán de día, pues allí no habrá noche.",
+   "type": "error",
+   "reason": "La redacción anterior, «y allí no habrá noche», presentaba la ausencia de noche como un simple añadido. El original dice «pues» (γάρ): las puertas nunca se cierran porque allí no habrá noche.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T18:00:34.353Z",
+ "appliedSignature": "edd39eff24a77070"
+}

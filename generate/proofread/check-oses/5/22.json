@@ -1,0 +1,84 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:23:29.926Z",
+ "signature": "b4e0615a0de7101c",
+ "findings": {
+  "es": [
+   {
+    "verseId": 17,
+    "quote": "virginidad.”",
+    "replacement": "virginidad”.",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 17,
+    "quote": "hija.»",
+    "replacement": "hija».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 24,
+    "quote": "sacaréis",
+    "replacement": "sacarán",
+    "type": "grammar",
+    "reason": "Forma verbal de vosotros; en el español de Latinoamérica corresponde la de ustedes."
+   },
+   {
+    "verseId": 24,
+    "quote": "apedrearéis",
+    "replacement": "apedrearán",
+    "type": "grammar",
+    "reason": "Forma verbal de vosotros; en el español de Latinoamérica corresponde la de ustedes."
+   },
+   {
+    "verseId": 17,
+    "quote": "pruebas de virginidad.”",
+    "replacement": "pruebas de virginidad”.",
+    "type": "grammar",
+    "reason": "En español el punto se coloca después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 17,
+    "quote": "de mi hija.»",
+    "replacement": "de mi hija».",
+    "type": "grammar",
+    "reason": "En español el punto se coloca después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 24,
+    "quote": "sacaréis a los dos a la puerta de aquella ciudad y los apedrearéis",
+    "replacement": "sacarán a los dos a la puerta de aquella ciudad y los apedrearán",
+    "type": "grammar",
+    "reason": "Las formas verbales de vosotros no corresponden al español de Latinoamérica; debe usarse la forma de ustedes.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 17,
+   "confirmed": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "verse": "Ahora la acusa de cosas vergonzosas, diciendo: “No encontré en tu hija pruebas de virginidad”. Pues bien, aquí están las pruebas de la virginidad de mi hija». Y extenderán la sábana ante los ancianos de la ciudad.",
+   "type": "grammar",
+   "reason": "En español el punto se escribe siempre después de las comillas de cierre. En «pruebas de virginidad.”» y en «de mi hija.»» estaba colocado antes.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 24: «sacaréis» → «sacarán»: Forma verbal de vosotros; en el español de Latinoamérica corresponde la de ustedes.",
+  "es 24: «apedrearéis» → «apedrearán»: Forma verbal de vosotros; en el español de Latinoamérica corresponde la de ustedes.",
+  "es 24: «sacaréis a los dos a la puerta de aquella ciudad y los apedrearéis» → «sacarán a los dos a la puerta de aquella ciudad y los apedrearán»: Las formas verbales de vosotros no corresponden al español de Latinoamérica; debe usarse la forma de ustedes."
+ ],
+ "appliedAt": "2026-12-28T17:23:29.927Z",
+ "appliedSignature": "93b3b4bfc90c54f0"
+}

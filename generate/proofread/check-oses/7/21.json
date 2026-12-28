@@ -1,0 +1,132 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:26:13.507Z",
+ "signature": "7ecda613ba05ccb3",
+ "findings": {
+  "es": [
+   {
+    "verseId": 3,
+    "quote": "tribus?»",
+    "replacement": "tribus?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre; el signo de interrogación interior no lo sustituye."
+   },
+   {
+    "verseId": 7,
+    "quote": "esposas?»",
+    "replacement": "esposas?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre; el signo de interrogación interior no lo sustituye."
+   },
+   {
+    "verseId": 19,
+    "quote": "Leboná.)",
+    "replacement": "Leboná).",
+    "type": "grammar",
+    "reason": "En español el punto se coloca después del paréntesis de cierre, no antes."
+   },
+   {
+    "verseId": 22,
+    "quote": "culpa”.",
+    "replacement": "culpa”».",
+    "type": "grammar",
+    "reason": "Falta la comilla de cierre » del discurso abierto con « en el versículo 20."
+   },
+   {
+    "verseId": 3,
+    "quote": "tribus?»",
+    "replacement": "tribus?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 7,
+    "quote": "esposas?»",
+    "replacement": "esposas?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 19,
+    "quote": "Leboná.)",
+    "replacement": "Leboná).",
+    "type": "grammar",
+    "reason": "En español el punto se coloca siempre detrás del paréntesis de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 21,
+    "quote": "rapte una mujer",
+    "replacement": "rapte a una mujer",
+    "type": "grammar",
+    "reason": "Falta la preposición «a» ante el complemento directo de persona del verbo «raptar».",
+    "text": "es"
+   },
+   {
+    "verseId": 22,
+    "quote": "no tienen culpa”.",
+    "replacement": "no tienen culpa”».",
+    "type": "grammar",
+    "reason": "Faltan las comillas de cierre » del discurso abierto con « en el versículo 20.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 3,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Y decían: «¿Por qué, Señor, Dios de Israel, ha sucedido esto en Israel, que hoy le falte a Israel una de sus tribus?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final después de las comillas de cierre en «tribus?»». El signo de interrogación dentro de la cita no lo sustituye.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 7,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "¿Qué haremos para conseguir mujeres a los que quedaron, si hemos jurado por el Señor no darles a nuestras hijas por esposas?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final después de las comillas de cierre en «esposas?»». El signo de interrogación dentro de la cita no lo sustituye.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 19,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Entonces dijeron: «Miren, cada año se celebra la fiesta del Señor en Siló». (Siló está al norte de Betel, al oriente del camino que sube de Betel a Siquén, y al sur de Leboná).",
+   "type": "grammar",
+   "reason": "En «Leboná.)» el punto estaba antes del paréntesis de cierre. En español se escribe siempre detrás.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 22,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Y si sus padres o sus hermanos vienen a reclamarnos, les diremos: “Concédannoslas como un favor, pues no conseguimos mujer para cada uno en la guerra; y ustedes no se las dieron, así que no tienen culpa”».",
+   "type": "grammar",
+   "reason": "Después de «no tienen culpa”» faltaban las comillas que cierran el discurso de los ancianos, abierto en el versículo 20 con «Vayan y escóndanse».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 21: «rapte una mujer» → «rapte a una mujer»: Falta la preposición «a» ante el complemento directo de persona del verbo «raptar»."
+ ],
+ "appliedAt": "2026-12-28T17:26:13.508Z",
+ "appliedSignature": "7938a4d2e349831c"
+}

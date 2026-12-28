@@ -1,0 +1,113 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:17:26.939Z",
+ "signature": "9d036b40270d8e4a",
+ "findings": {
+  "es": [
+   {
+    "verseId": 17,
+    "quote": "se rió",
+    "replacement": "se rio",
+    "type": "grammar",
+    "reason": "Según la ortografía académica vigente (2010), «rio» es monosílabo a efectos ortográficos y se escribe sin tilde."
+   },
+   {
+    "verseId": 22,
+    "quote": "se retiró de la presencia de Abraham",
+    "replacement": "subió de la presencia de Abraham",
+    "type": "error",
+    "reason": "El hebreo וַיַּעַל dice que Dios «subió»; «se retiró» pierde la idea de ascenso."
+   },
+   {
+    "verseId": 24,
+    "quote": "fue circuncidado",
+    "replacement": "fue circuncidado en la carne del prepucio",
+    "type": "error",
+    "reason": "Falta «la carne de su prepucio» (בְּשַׂר עָרְלָתוֹ), presente en el original."
+   },
+   {
+    "verseId": 25,
+    "quote": "fue circuncidado",
+    "replacement": "fue circuncidado en la carne del prepucio",
+    "type": "error",
+    "reason": "Falta «la carne de su prepucio» (אֵת בְּשַׂר עָרְלָתוֹ), presente en el original."
+   },
+   {
+    "verseId": 17,
+    "quote": "se rió",
+    "replacement": "se rio",
+    "type": "grammar",
+    "reason": "Según la ortografía vigente (RAE/ASALE 2010), «rio» es monosílabo a efectos ortográficos y se escribe sin tilde.",
+    "text": "es"
+   },
+   {
+    "verseId": 22,
+    "quote": "Dios se retiró de la presencia de Abraham",
+    "replacement": "Dios subió de la presencia de Abraham",
+    "type": "error",
+    "reason": "El hebreo וַיַּעַל dice que Dios «subió»; «se retiró» pierde la idea de ascenso.",
+    "text": "es"
+   },
+   {
+    "verseId": 24,
+    "quote": "circuncidado,",
+    "replacement": "circuncidado en la carne del prepucio,",
+    "type": "error",
+    "reason": "Falta la expresión del original בְּשַׂר עָרְלָתוֹ, «en la carne de su prepucio».",
+    "text": "es"
+   },
+   {
+    "verseId": 25,
+    "quote": "circuncidado.",
+    "replacement": "circuncidado en la carne del prepucio.",
+    "type": "error",
+    "reason": "Falta la expresión del original אֵת בְּשַׂר עָרְלָתוֹ, «en la carne de su prepucio».",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 17,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Entonces Abraham cayó rostro en tierra y se rio, diciendo para sí: «¿A un hombre de cien años le va a nacer un hijo? ¿Y Sara va a dar a luz a los noventa?».",
+   "type": "grammar",
+   "reason": "Decía «se rió», con tilde. Según la ortografía académica vigente, «rio» se considera monosílabo y se escribe sin tilde.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 24,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Abraham tenía noventa y nueve años cuando fue circuncidado en la carne del prepucio,",
+   "type": "error",
+   "reason": "Decía solo «fue circuncidado» y omitía las palabras del original «la carne de su prepucio», que el mismo capítulo sí recoge en los versículos 11, 14 y 23.",
+   "oldDefensible": true
+  },
+  {
+   "text": "es",
+   "verseId": 25,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "y su hijo Ismael tenía trece años cuando fue circuncidado en la carne del prepucio.",
+   "type": "error",
+   "reason": "Decía solo «fue circuncidado» y omitía las palabras del original «la carne de su prepucio», que el mismo capítulo sí recoge en los versículos 11, 14 y 23.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [
+  "es 22: «se retiró de la presencia de Abraham» → «subió de la presencia de Abraham»: El hebreo וַיַּעַל dice que Dios «subió»; «se retiró» pierde la idea de ascenso.",
+  "es 22: «Dios se retiró de la presencia de Abraham» → «Dios subió de la presencia de Abraham»: El hebreo וַיַּעַל dice que Dios «subió»; «se retiró» pierde la idea de ascenso."
+ ],
+ "appliedAt": "2026-12-28T17:17:26.940Z",
+ "appliedSignature": "b4650284c4a5107b"
+}

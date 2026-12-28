@@ -1,0 +1,31 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:36:20.542Z",
+ "signature": "aef864498c19c1f9",
+ "findings": {
+  "es": [
+   {
+    "verseId": 27,
+    "quote": "¡Que viva su corazón para siempre!",
+    "replacement": "¡Que viva el corazón de ustedes para siempre!",
+    "type": "error",
+    "reason": "El hebreo dice «vuestro corazón» (לְבַבְכֶם, segunda persona del plural), pero «su» remite aquí a «los que lo buscan» y se entiende como tercera persona."
+   },
+   {
+    "verseId": 26,
+    "quote": "los que te temen",
+    "replacement": "los que lo temen",
+    "type": "error",
+    "reason": "El original dice «los que lo temen» (יְרֵאָיו, sufijo de tercera persona), no «los que te temen».",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [],
+ "refused": [
+  "es 26: «los que te temen» → «los que lo temen»: El original dice «los que lo temen» (יְרֵאָיו, sufijo de tercera persona), no «los que te temen».",
+  "es 27: «¡Que viva su corazón para siempre!» → «¡Que viva el corazón de ustedes para siempre!»: El hebreo dice «vuestro corazón» (לְבַבְכֶם, segunda persona del plural), pero «su» remite aquí a «los que lo buscan» y se entiende como tercera persona."
+ ],
+ "appliedAt": "2026-12-28T17:36:20.548Z",
+ "appliedSignature": "aef864498c19c1f9"
+}

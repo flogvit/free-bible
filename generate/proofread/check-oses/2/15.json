@@ -1,0 +1,149 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:19:22.095Z",
+ "signature": "5ef95cf41e7f81bf",
+ "findings": {
+  "es": [
+   {
+    "verseId": 9,
+    "quote": "mi mano.”",
+    "replacement": "mi mano”.",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 18,
+    "quote": "para siempre!»",
+    "replacement": "para siempre!».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque la cita termine en signo de exclamación."
+   },
+   {
+    "verseId": 21,
+    "quote": "arrojó al mar.»",
+    "replacement": "arrojó al mar».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 24,
+    "quote": "a beber?»",
+    "replacement": "a beber?».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 26,
+    "quote": "te sana.»",
+    "replacement": "te sana».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 9,
+    "quote": "mi mano.”",
+    "replacement": "mi mano”.",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 18,
+    "quote": "para siempre!»",
+    "replacement": "para siempre!».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, necesario aunque el texto citado termine en signo de exclamación.",
+    "text": "es"
+   },
+   {
+    "verseId": 21,
+    "quote": "al mar.»",
+    "replacement": "al mar».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 24,
+    "quote": "beber?»",
+    "replacement": "beber?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, necesario aunque el texto citado termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 26,
+    "quote": "te sana.»",
+    "replacement": "te sana».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 9,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "El enemigo decía:\n“Los perseguiré, los alcanzaré,\nrepartiré el botín, me saciaré de ellos;\ndesenvainaré mi espada,\nlos destruirá mi mano”.",
+   "type": "grammar",
+   "reason": "En «mi mano.”» el punto estaba dentro de las comillas. En español el punto se escribe siempre después de las comillas de cierre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 18,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "¡El Señor reinará por siempre y para siempre!».",
+   "type": "grammar",
+   "reason": "Tras «para siempre!» faltaba el punto final. Se escribe después de las comillas de cierre aunque la cita termine en signo de exclamación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 21,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Y Miriam les respondía cantando:\n«Canten al Señor, que se ha cubierto de gloria:\nal caballo y al jinete los arrojó al mar».",
+   "type": "grammar",
+   "reason": "En «los arrojó al mar.» el punto estaba dentro de las comillas. En español el punto se escribe siempre después de las comillas de cierre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 24,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "El pueblo se quejó contra Moisés, diciendo: «¿Qué vamos a beber?».",
+   "type": "grammar",
+   "reason": "Tras «¿Qué vamos a beber?» faltaba el punto final. Se escribe después de las comillas de cierre aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 26,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Les dijo: «Si escuchas atentamente la voz del Señor tu Dios y haces lo que es recto ante sus ojos, si prestas oído a sus mandamientos y guardas todos sus preceptos, no traeré sobre ti ninguna de las enfermedades que envié sobre Egipto; porque yo soy el Señor, el que te sana».",
+   "type": "grammar",
+   "reason": "En «el que te sana.» el punto estaba dentro de las comillas. En español el punto se escribe siempre después de las comillas de cierre.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:19:22.096Z",
+ "appliedSignature": "472620b6c5ee5637"
+}

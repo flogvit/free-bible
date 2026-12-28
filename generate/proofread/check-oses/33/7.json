@@ -1,0 +1,32 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:50:03.681Z",
+ "signature": "5a5a529887056c64",
+ "findings": {
+  "es": [
+   {
+    "verseId": 15,
+    "quote": "te haré ver maravillas",
+    "replacement": "les haré ver maravillas",
+    "type": "error",
+    "reason": "El original dice «le haré ver» (אַרְאֶנּוּ, tercera persona, referido al pueblo), no «te haré ver».",
+    "text": "es"
+   },
+   {
+    "verseId": 19,
+    "quote": "y arrojará al fondo",
+    "replacement": "y arrojarás al fondo",
+    "type": "error",
+    "reason": "El verbo hebreo וְתַשְׁלִיךְ está en segunda persona: el profeta pasa a dirigirse a Dios («arrojarás»), no sigue hablando de él.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [],
+ "refused": [
+  "es 15: «te haré ver maravillas» → «les haré ver maravillas»: El original dice «le haré ver» (אַרְאֶנּוּ, tercera persona, referido al pueblo), no «te haré ver».",
+  "es 19: «y arrojará al fondo» → «y arrojarás al fondo»: El verbo hebreo וְתַשְׁלִיךְ está en segunda persona: el profeta pasa a dirigirse a Dios («arrojarás»), no sigue hablando de él."
+ ],
+ "appliedAt": "2026-12-28T17:50:03.682Z",
+ "appliedSignature": "5a5a529887056c64"
+}

@@ -1,0 +1,122 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:35:22.094Z",
+ "signature": "f1fd2ece5ed508dd",
+ "findings": {
+  "es": [
+   {
+    "verseId": 3,
+    "quote": "mi espíritu me da con qué responder",
+    "replacement": "mi espíritu, desde mi entendimiento, me da con qué responder",
+    "type": "error",
+    "reason": "Falta «mi entendimiento» (מִבִּינָתִי), de donde procede la respuesta según el original."
+   },
+   {
+    "verseId": 7,
+    "quote": "'¿Dónde está?'",
+    "replacement": "“¿Dónde está?”",
+    "type": "grammar",
+    "reason": "La cita dentro de «…» debe ir entre comillas inglesas “…”, no entre comillas simples rectas."
+   },
+   {
+    "verseId": 25,
+    "quote": "Se la sacarán de la espalda:",
+    "replacement": "Se arrancará la flecha y le saldrá por la espalda;",
+    "type": "error",
+    "reason": "El pronombre «la» no tiene antecedente (solo precede «el arco»), se introduce un sujeto plural ajeno al original y se pierde el verbo «sale»."
+   },
+   {
+    "verseId": 29,
+    "quote": "para él.»",
+    "replacement": "para él».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 3,
+    "quote": "mi espíritu me da con qué responder",
+    "replacement": "el espíritu de mi entendimiento me da con qué responder",
+    "type": "error",
+    "reason": "Falta «mi entendimiento» (מִבִּינָתִי), que está en el original.",
+    "text": "es"
+   },
+   {
+    "verseId": 7,
+    "quote": "'¿Dónde está?'",
+    "replacement": "“¿Dónde está?”",
+    "type": "grammar",
+    "reason": "Dentro de «…» la cita interior lleva comillas inglesas “…”, no comillas simples.",
+    "text": "es"
+   },
+   {
+    "verseId": 25,
+    "quote": "Se la sacarán de la espalda",
+    "replacement": "Le sacarán la flecha de la espalda",
+    "type": "error",
+    "reason": "El pronombre «la» no tiene antecedente: lo último mencionado es «el arco de bronce», masculino, y no se entiende qué se saca.",
+    "text": "es"
+   },
+   {
+    "verseId": 28,
+    "quote": "en el día de su ira",
+    "replacement": "en el día de la ira de Dios",
+    "type": "error",
+    "reason": "«Su ira» remite al malvado, igual que «su casa», cuando se trata de la ira de Dios.",
+    "text": "es"
+   },
+   {
+    "verseId": 29,
+    "quote": "para él.»",
+    "replacement": "para él».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 3,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "He escuchado una reprensión que me insulta, pero el espíritu de mi entendimiento me da con qué responder.",
+   "type": "error",
+   "reason": "La frase «mi espíritu me da con qué responder» omitía «mi entendimiento», que el original nombra como la fuente de la respuesta.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 25,
+   "confirmed": [
+    6
+   ],
+   "verse": "Le sacarán la flecha de la espalda: la punta reluciente saldrá de su hígado, y el terror lo invadirá.",
+   "type": "error",
+   "reason": "En «Se la sacarán de la espalda», el pronombre «la» no remitía a nada mencionado antes, pues lo último nombrado es «el arco de bronce». Se dice ahora expresamente que se trata de la flecha.",
+   "oldDefensible": true
+  },
+  {
+   "text": "es",
+   "verseId": 29,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Esta es la porción que Dios asigna al hombre malvado, la herencia que Dios ha decretado para él».",
+   "type": "grammar",
+   "reason": "En «para él.»» el punto estaba antes de las comillas de cierre; en español se escribe siempre después de ellas.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 7: «'¿Dónde está?'» → «“¿Dónde está?”»: La cita dentro de «…» debe ir entre comillas inglesas “…”, no entre comillas simples rectas.",
+  "es 7: «'¿Dónde está?'» → «“¿Dónde está?”»: Dentro de «…» la cita interior lleva comillas inglesas “…”, no comillas simples.",
+  "es 25: «Se la sacarán de la espalda:» → «Se arrancará la flecha y le saldrá por la espalda;»: El pronombre «la» no tiene antecedente (solo precede «el arco»), se introduce un sujeto plural ajeno al original y se pierde el verbo «sale».",
+  "es 28: «en el día de su ira» → «en el día de la ira de Dios»: «Su ira» remite al malvado, igual que «su casa», cuando se trata de la ira de Dios."
+ ],
+ "appliedAt": "2026-12-28T17:35:22.095Z",
+ "appliedSignature": "86c20d12cfd66b6d"
+}

@@ -1,0 +1,50 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:53:01.166Z",
+ "signature": "c9e4766b44eb6e56",
+ "findings": {
+  "es": [
+   {
+    "verseId": 2,
+    "quote": "Se le acercaron unos fariseos y, para ponerlo a prueba, le preguntaron",
+    "replacement": "Algunos, para ponerlo a prueba, le preguntaron",
+    "type": "error",
+    "reason": "Se añade «se le acercaron unos fariseos», que no está en el texto griego dado, donde el sujeto de «le preguntaban» queda sin nombrar."
+   },
+   {
+    "verseId": 42,
+    "quote": "grandes entre ellos",
+    "replacement": "grandes entre ellas",
+    "type": "grammar",
+    "reason": "El pronombre se refiere a «las naciones» (οἱ μεγάλοι αὐτῶν) y debe ir en femenino; «ellos» remite por error a los gobernantes."
+   },
+   {
+    "verseId": 42,
+    "quote": "entre ellos",
+    "replacement": "entre ellas",
+    "type": "error",
+    "reason": "El pronombre αὐτῶν se refiere a las naciones (los grandes de ellas), pero «ellos» remite a los gobernantes y no concuerda con «las dominan» ni con «sobre ellas».",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 42,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Entonces Jesús los llamó y les dijo: «Ustedes saben que los que se consideran gobernantes de las naciones las dominan, y los que son grandes entre ellas ejercen su poder sobre ellas.",
+   "type": "error",
+   "reason": "Decía «grandes entre ellos», como si se tratara de los grandes entre los gobernantes. El original habla de los grandes de las naciones, y por eso corresponde «entre ellas», igual que «las dominan» y «sobre ellas».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 2: «Se le acercaron unos fariseos y, para ponerlo a prueba, le preguntaron» → «Algunos, para ponerlo a prueba, le preguntaron»: Se añade «se le acercaron unos fariseos», que no está en el texto griego dado, donde el sujeto de «le preguntaban» queda sin nombrar."
+ ],
+ "appliedAt": "2026-12-28T17:53:01.167Z",
+ "appliedSignature": "9d15ebe69fe4aa48"
+}

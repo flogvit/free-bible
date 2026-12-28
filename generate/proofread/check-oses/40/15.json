@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:51:41.331Z",
+ "signature": "52ce61bdf823bd2b",
+ "findings": {
+  "es": [
+   {
+    "verseId": 16,
+    "quote": "¿Todavía ustedes no entienden?",
+    "replacement": "¿Todavía ustedes tampoco entienden?",
+    "type": "error",
+    "reason": "Se omite el «también» de «καὶ ὑμεῖς»: Jesús pregunta si también los discípulos, como los demás, siguen sin entender."
+   },
+   {
+    "verseId": 16,
+    "quote": "¿Todavía ustedes no entienden?",
+    "replacement": "¿Tampoco ustedes entienden todavía?",
+    "type": "error",
+    "reason": "Falta el «también» de καὶ ὑμεῖς: Jesús pregunta si también ellos, como los demás, siguen sin entender.",
+    "text": "es"
+   },
+   {
+    "verseId": 22,
+    "quote": "está atormentada por un demonio",
+    "replacement": "está terriblemente atormentada por un demonio",
+    "type": "error",
+    "reason": "Se omite el adverbio κακῶς («gravemente, terriblemente»), que indica la gravedad del tormento.",
+    "text": "es"
+   },
+   {
+    "verseId": 34,
+    "quote": "unos pocos pescados",
+    "replacement": "unos pocos pescaditos",
+    "type": "error",
+    "reason": "Se pierde el diminutivo de ἰχθύδια («peces pequeños»), que subraya lo escaso de la comida.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 16,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Jesús respondió: «¿Tampoco ustedes entienden todavía?",
+   "type": "error",
+   "reason": "«¿Todavía ustedes no entienden?» omitía el «también» del original (καὶ ὑμεῖς). Jesús pregunta si también los discípulos, igual que los demás, siguen sin entender.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 22: «está atormentada por un demonio» → «está terriblemente atormentada por un demonio»: Se omite el adverbio κακῶς («gravemente, terriblemente»), que indica la gravedad del tormento.",
+  "es 34: «unos pocos pescados» → «unos pocos pescaditos»: Se pierde el diminutivo de ἰχθύδια («peces pequeños»), que subraya lo escaso de la comida."
+ ],
+ "appliedAt": "2026-12-28T17:51:41.333Z",
+ "appliedSignature": "be94bf188a11c575"
+}

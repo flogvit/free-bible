@@ -1,0 +1,59 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:56:39.473Z",
+ "signature": "e5de1dab98f01f77",
+ "findings": {
+  "es": [
+   {
+    "verseId": 26,
+    "quote": "no sabemos orar como conviene",
+    "replacement": "no sabemos qué pedir en oración como conviene",
+    "type": "error",
+    "reason": "Se omite el «qué» (τί) del original: no sabemos qué debemos pedir, no solo cómo orar."
+   },
+   {
+    "verseId": 34,
+    "quote": "Cristo Jesús es el que murió",
+    "replacement": "Cristo es el que murió",
+    "type": "error",
+    "reason": "Se añade «Jesús», que no está en el texto original dado, donde solo se lee Χριστός."
+   },
+   {
+    "verseId": 26,
+    "quote": "no sabemos orar como conviene",
+    "replacement": "no sabemos qué pedir en oración como conviene",
+    "type": "error",
+    "reason": "Falta el «qué» (τί) del original: no sabemos qué debemos pedir, no solo cómo orar.",
+    "text": "es"
+   },
+   {
+    "verseId": 34,
+    "quote": "Cristo Jesús es el que murió",
+    "replacement": "Cristo es el que murió",
+    "type": "error",
+    "reason": "Se añade «Jesús», que no está en el texto original dado (Χριστὸς ὁ ἀποθανών).",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 26,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Del mismo modo, el Espíritu viene en ayuda de nuestra debilidad, porque no sabemos qué hemos de pedir en oración como conviene; pero el Espíritu mismo intercede por nosotros con gemidos inexpresables.",
+   "type": "error",
+   "reason": "«No sabemos orar como conviene» omitía el «qué» del original (τί): no solo ignoramos cómo orar, sino qué hemos de pedir.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [
+  "es 34: «Cristo Jesús es el que murió» → «Cristo es el que murió»: Se añade «Jesús», que no está en el texto original dado, donde solo se lee Χριστός.",
+  "es 34: «Cristo Jesús es el que murió» → «Cristo es el que murió»: Se añade «Jesús», que no está en el texto original dado (Χριστὸς ὁ ἀποθανών)."
+ ],
+ "appliedAt": "2026-12-28T17:56:39.474Z",
+ "appliedSignature": "448a1d56fb075adf"
+}

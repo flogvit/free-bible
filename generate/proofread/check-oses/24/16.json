@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:43:44.404Z",
+ "signature": "09c17887576754db",
+ "findings": {
+  "es": [
+   {
+    "verseId": 2,
+    "quote": "lugar.»",
+    "replacement": "lugar».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 10,
+    "quote": "Dios?»",
+    "replacement": "Dios?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, necesario aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 2,
+    "quote": "lugar.»",
+    "replacement": "lugar».",
+    "type": "grammar",
+    "reason": "En español el punto se escribe después de las comillas de cierre, no antes.",
+    "text": "es"
+   },
+   {
+    "verseId": 10,
+    "quote": "Dios?»",
+    "replacement": "Dios?».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "«No tomes esposa, ni tengas hijos ni hijas en este lugar».",
+   "type": "grammar",
+   "reason": "El punto estaba dentro de las comillas: «lugar.»». En español el punto se escribe después de las comillas de cierre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 10,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Y cuando anuncies a este pueblo todas estas palabras, te dirán: «¿Por qué ha decretado el Señor contra nosotros toda esta gran desgracia? ¿Cuál es nuestra culpa y cuál nuestro pecado, con que hemos pecado contra el Señor, nuestro Dios?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final después de «nuestro Dios?». En español se escribe tras las comillas de cierre, aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:43:44.405Z",
+ "appliedSignature": "26d040bf76e0f72c"
+}

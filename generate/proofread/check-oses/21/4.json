@@ -1,0 +1,43 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:40:00.792Z",
+ "signature": "a07e59b9fc923279",
+ "findings": {
+  "es": [
+   {
+    "verseId": 8,
+    "quote": "bien?» También",
+    "replacement": "bien?». También",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 16,
+    "quote": "todos aquellos que estuvieron delante de ellos",
+    "replacement": "todos aquellos a cuyo frente él estuvo",
+    "type": "error",
+    "reason": "El verbo hebreo es singular (הָיָה): es el joven rey quien estuvo al frente de la multitud, no la multitud delante de unos «ellos» sin antecedente.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 8,
+   "confirmed": [
+    1
+   ],
+   "verse": "hay quien está solo, sin nadie a su lado; no tiene hijo ni hermano, y sin embargo su trabajo no tiene fin, ni sus ojos se hartan de riquezas. «¿Para quién trabajo yo, privando a mi alma de todo bien?». También esto es vanidad y un penoso afán.",
+   "type": "grammar",
+   "reason": "En «bien?» También» faltaba el punto tras las comillas de cierre. La ortografía española lo exige aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 16: «todos aquellos que estuvieron delante de ellos» → «todos aquellos a cuyo frente él estuvo»: El verbo hebreo es singular (הָיָה): es el joven rey quien estuvo al frente de la multitud, no la multitud delante de unos «ellos» sin antecedente."
+ ],
+ "appliedAt": "2026-12-28T17:40:00.792Z",
+ "appliedSignature": "ebd32168c10e0f3d"
+}

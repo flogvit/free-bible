@@ -1,0 +1,121 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:20:01.138Z",
+ "signature": "69ad43481da05d6c",
+ "findings": {
+  "es": [
+   {
+    "verseId": 11,
+    "quote": "mandado.»",
+    "replacement": "mandado».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 13,
+    "quote": "entre mí y ustedes",
+    "replacement": "entre ustedes y yo",
+    "type": "grammar",
+    "reason": "Con «entre» y términos coordinados, la norma actual pide el pronombre «yo»; «entre mí y…» es un uso arcaico."
+   },
+   {
+    "verseId": 15,
+    "quote": "sábado morirá",
+    "replacement": "sábado morirá sin remedio",
+    "type": "error",
+    "reason": "Falta el énfasis de «מוֹת יוּמָת», que en el versículo 14 sí se traduce como «morirá sin remedio»."
+   },
+   {
+    "verseId": 17,
+    "quote": "entre mí y los hijos de Israel",
+    "replacement": "entre los hijos de Israel y yo",
+    "type": "grammar",
+    "reason": "Con «entre» y términos coordinados, la norma actual pide el pronombre «yo»; «entre mí y…» es un uso arcaico."
+   },
+   {
+    "verseId": 17,
+    "quote": "aliento.”»",
+    "replacement": "aliento”».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 11,
+    "quote": "mandado.»",
+    "replacement": "mandado».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 13,
+    "quote": "entre mí y ustedes",
+    "replacement": "entre ustedes y yo",
+    "type": "grammar",
+    "reason": "Con «entre» y dos términos coordinados se usa el pronombre sujeto «yo», no la forma arcaica «mí».",
+    "text": "es"
+   },
+   {
+    "verseId": 17,
+    "quote": "entre mí y los hijos de Israel",
+    "replacement": "entre los hijos de Israel y yo",
+    "type": "grammar",
+    "reason": "Con «entre» y dos términos coordinados se usa el pronombre sujeto «yo», no la forma arcaica «mí».",
+    "text": "es"
+   },
+   {
+    "verseId": 17,
+    "quote": "aliento.”»",
+    "replacement": "aliento”».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 11,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "el aceite de la unción y el incienso aromático para el santuario. Todo lo harán conforme a lo que te he mandado».",
+   "type": "grammar",
+   "reason": "El punto estaba dentro de las comillas de cierre: «mandado.»». En español el punto va después de ellas.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 13,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "«Habla tú a los hijos de Israel y diles: “Sobre todo, guarden mis sábados, porque es una señal entre ustedes y yo por todas sus generaciones, para que sepan que yo soy el Señor, el que los santifica.",
+   "type": "grammar",
+   "reason": "Decía «entre mí y ustedes». Cuando «entre» une dos términos con «y», la norma actual pide el pronombre «yo», no «mí».",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 17,
+   "confirmed": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "verse": "Es una señal perpetua entre los hijos de Israel y yo, porque en seis días el Señor hizo los cielos y la tierra, y en el séptimo día reposó y recobró aliento”».",
+   "type": "grammar",
+   "reason": "Decía «entre mí y los hijos de Israel», pero cuando «entre» une dos términos con «y», la norma actual pide «yo», no «mí». Además, el punto de «aliento.» estaba antes de las comillas de cierre y debe ir después.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 15: «sábado morirá» → «sábado morirá sin remedio»: Falta el énfasis de «מוֹת יוּמָת», que en el versículo 14 sí se traduce como «morirá sin remedio»."
+ ],
+ "appliedAt": "2026-12-28T17:20:01.140Z",
+ "appliedSignature": "31cc17eb7672cfa2"
+}

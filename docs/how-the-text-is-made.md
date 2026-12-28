@@ -62,10 +62,10 @@ Measured across the four translations, today:
 
 | | verses | footnotes | verses with revision history |
 |---|---|---|---|
-| `osnb` | 31,167 | 4,321 | 8,732 |
-| `osnn` | 31,167 | 98 | 8,444 |
-| `osen` | 31,167 | 1,033 | 4,287 |
-| `oses` | 31,167 | 0 | 4,097 |
+| `osnb` | 31,167 | 4,321 | 9,281 |
+| `osnn` | 31,167 | 98 | 9,906 |
+| `osen` | 31,167 | 1,033 | 4,583 |
+| `oses` | 31,167 | 0 | 5,740 |
 
 Read that table as a map of where the work is uneven rather than as statistics:
 
@@ -74,9 +74,9 @@ none at all. A missing footnote does not make the verse wrong, but where `osnb`
 tells you a Hebrew word is ambiguous, the nynorsk and Spanish texts pass over it
 in silence.
 
-**`oses` has not been fully proofread.** 831 of 1,189 chapters have been through
-it, at an average score of 8.86. The remaining 358 chapters have been translated
-and not reviewed.
+**All four texts have been checked against the source, chapter by chapter**, with
+`generate/check-text.ts` in December 2026 (#205, #208). What was found, confirmed
+and refused is in `generate/proofread/check/`, `check-osen/` and `check-oses/`.
 
 **A specific failure mode has occurred and is now guarded against.** In one
 review mode the model would return only the phrase it had been focusing on, and

@@ -1,0 +1,122 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:47:17.204Z",
+ "signature": "12e8b3601906dde4",
+ "findings": {
+  "es": [
+   {
+    "verseId": 2,
+    "quote": "ruinas.”",
+    "replacement": "ruinas”.",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 11,
+    "quote": "tus columnas sagradas",
+    "replacement": "tus poderosas columnas sagradas",
+    "type": "error",
+    "reason": "Falta la palabra hebrea עֻזֵּךְ («de tu fuerza»), que califica a las columnas."
+   },
+   {
+    "verseId": 17,
+    "quote": "allí!”",
+    "replacement": "allí!”.",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre; el signo de exclamación interior no lo sustituye."
+   },
+   {
+    "verseId": 21,
+    "quote": "declara el Señor Dios.",
+    "replacement": "declara el Señor Dios».",
+    "type": "grammar",
+    "reason": "Falta la comilla de cierre » del discurso abierto con « en el versículo 2."
+   },
+   {
+    "verseId": 2,
+    "quote": "ella está en ruinas.”",
+    "replacement": "ella está en ruinas”.",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes.",
+    "text": "es"
+   },
+   {
+    "verseId": 11,
+    "quote": "tus columnas sagradas",
+    "replacement": "tus poderosas columnas sagradas",
+    "type": "error",
+    "reason": "Se omite la palabra hebrea עֻזֵּךְ («tu fuerza, tu poder»), que califica a las columnas.",
+    "text": "es"
+   },
+   {
+    "verseId": 17,
+    "quote": "vivían allí!”",
+    "replacement": "vivían allí!”.",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de exclamación.",
+    "text": "es"
+   },
+   {
+    "verseId": 21,
+    "quote": "declara el Señor Dios.",
+    "replacement": "declara el Señor Dios».",
+    "type": "grammar",
+    "reason": "Falta la comilla de cierre » del discurso abierto con « en el versículo 2, que termina aquí.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "«Hijo de hombre, por cuanto Tiro ha dicho contra Jerusalén: “¡Ajá! Se han quebrado las puertas de los pueblos; ahora todo pasa hacia mí; yo me llenaré, ella está en ruinas”.",
+   "type": "grammar",
+   "reason": "En «ruinas.”» el punto estaba antes de las comillas de cierre. En español va después de ellas.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 11,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Con los cascos de sus caballos pisoteará todas tus calles; pasará a espada a tu pueblo, y tus poderosas columnas sagradas caerán por tierra.",
+   "type": "error",
+   "reason": "«Tus columnas sagradas» omitía una palabra del original hebreo, que habla de las columnas «de tu fuerza».",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 17,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Entonarán por ti un lamento y te dirán: “¡Cómo has perecido, ciudad poblada de gente de mar, ciudad celebrada, que fuiste poderosa en el mar, tú y tus habitantes, los que sembraban su terror en todos los que vivían allí!”.",
+   "type": "grammar",
+   "reason": "Tras «vivían allí!”» faltaba el punto final. Es necesario después de las comillas de cierre, aunque la cita termine con signo de exclamación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 21,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Te convertiré en objeto de espanto y dejarás de existir; te buscarán y jamás te encontrarán, declara el Señor Dios».",
+   "type": "grammar",
+   "reason": "Después de «declara el Señor Dios» faltaba la comilla de cierre del discurso que se abre en el versículo 2 y termina aquí.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:47:17.205Z",
+ "appliedSignature": "079e57339f1475d2"
+}

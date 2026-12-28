@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:20:57.618Z",
+ "signature": "99e7f7dc8af05a78",
+ "findings": {
+  "es": [
+   {
+    "verseId": 37,
+    "quote": "Señor.»",
+    "replacement": "Señor».",
+    "type": "grammar",
+    "reason": "En español el punto se escribe después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 29,
+    "quote": "no se prostituya y se llene de perversión",
+    "replacement": "no se prostituya ni se llene de perversión",
+    "type": "error",
+    "reason": "La negación debe abarcar también el segundo verbo; con «y se llene» la frase puede entenderse como que la tierra ha de llenarse de perversión.",
+    "text": "es"
+   },
+   {
+    "verseId": 37,
+    "quote": "Yo soy el Señor.»",
+    "replacement": "Yo soy el Señor».",
+    "type": "grammar",
+    "reason": "En español el punto se escribe después de las comillas de cierre, no antes.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 29,
+   "confirmed": [
+    1
+   ],
+   "verse": "No deshonres a tu hija entregándola a la prostitución, para que la tierra no se prostituya ni se llene de perversión.",
+   "type": "error",
+   "reason": "En «no se prostituya y se llene de perversión», la negación no alcanzaba con claridad al segundo verbo, y podía entenderse que la tierra debía llenarse de perversión. El original presenta ambas cosas como males que hay que evitar.",
+   "oldDefensible": true
+  },
+  {
+   "text": "es",
+   "verseId": 37,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Guarden todos mis estatutos y todas mis normas, y cúmplanlos. Yo soy el Señor».",
+   "type": "grammar",
+   "reason": "En «Yo soy el Señor.»» el punto estaba antes de las comillas de cierre. En español el punto se escribe siempre después de ellas.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:20:57.619Z",
+ "appliedSignature": "373934bd93290299"
+}

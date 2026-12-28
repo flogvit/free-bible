@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:51:59.855Z",
+ "signature": "4101a84567caab8e",
+ "findings": {
+  "es": [
+   {
+    "verseId": 39,
+    "quote": "Señor!\"»",
+    "replacement": "Señor!\"».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque la cita termine en signo de exclamación."
+   },
+   {
+    "verseId": 23,
+    "quote": "del anís",
+    "replacement": "del eneldo",
+    "type": "error",
+    "reason": "El griego ἄνηθον designa el eneldo, no el anís, que es otra planta.",
+    "text": "es"
+   },
+   {
+    "verseId": 39,
+    "quote": "Señor!\"»",
+    "replacement": "Señor!\"».",
+    "type": "grammar",
+    "reason": "Falta el punto final, que en español es obligatorio tras las comillas de cierre, aunque el texto citado termine en signo de exclamación.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 23,
+   "confirmed": [
+    1
+   ],
+   "verse": "»¡Ay de ustedes, escribas y fariseos hipócritas!, que pagan el diezmo de la menta, del eneldo y del comino, pero han descuidado lo más importante de la ley: la justicia, la misericordia y la fidelidad. Esto es lo que debían practicar, sin dejar de lado lo demás.",
+   "type": "error",
+   "reason": "Decía «del anís», pero la palabra griega ἄνηθον designa el eneldo, que es otra planta.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 39,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Porque les digo que desde ahora no me volverán a ver, hasta que digan: \"¡Bendito el que viene en el nombre del Señor!\"».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final después de las comillas de cierre en «Señor!\"»; es obligatorio aunque la cita termine en signo de exclamación.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:51:59.856Z",
+ "appliedSignature": "e5eee67054983a02"
+}

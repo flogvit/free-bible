@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:37:59.779Z",
+ "signature": "78d452b556a08fed",
+ "findings": {
+  "es": [
+   {
+    "verseId": 7,
+    "quote": "avergonzados los que adoran imágenes",
+    "replacement": "avergonzados todos los que adoran imágenes",
+    "type": "error",
+    "reason": "Falta «todos», que traduce כָּל en «todos los que sirven a imágenes»."
+   },
+   {
+    "verseId": 8,
+    "quote": "Sión",
+    "replacement": "Sion",
+    "type": "grammar",
+    "reason": "Según la Ortografía de 2010, «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde."
+   },
+   {
+    "verseId": 7,
+    "quote": "Queden avergonzados los que adoran imágenes",
+    "replacement": "Queden avergonzados todos los que adoran imágenes",
+    "type": "error",
+    "reason": "Falta «todos», que está en el original (כָּל־עֹבְדֵי פֶסֶל).",
+    "text": "es"
+   },
+   {
+    "verseId": 8,
+    "quote": "Sión",
+    "replacement": "Sion",
+    "type": "grammar",
+    "reason": "Según la Ortografía de 2010, «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 7,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Queden avergonzados todos los que adoran imágenes, los que se jactan de sus ídolos. ¡Póstrense ante él todos los dioses!",
+   "type": "error",
+   "reason": "En «Queden avergonzados los que adoran imágenes» faltaba la palabra «todos», que está en el texto hebreo: «todos los que adoran imágenes».",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 8,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Sion lo oye y se alegra; las hijas de Judá se regocijan por tus juicios, Señor.",
+   "type": "grammar",
+   "reason": "«Sión» llevaba una tilde que no corresponde: según la Ortografía académica de 2010, «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:37:59.786Z",
+ "appliedSignature": "1bd279adef1698e9"
+}

@@ -1,0 +1,122 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:54:30.939Z",
+ "signature": "01bac39d516337c8",
+ "findings": {
+  "es": [
+   {
+    "verseId": 3,
+    "quote": "paralíticos, esperando que se moviera el agua.",
+    "replacement": "paralíticos.",
+    "type": "error",
+    "reason": "La cláusula «esperando que se moviera el agua» es un añadido que no está en el texto original dado."
+   },
+   {
+    "verseId": 6,
+    "quote": "sano?»",
+    "replacement": "sano?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 12,
+    "quote": "anda”?»",
+    "replacement": "anda”?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 47,
+    "quote": "palabras?»",
+    "replacement": "palabras?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 3,
+    "quote": "paralíticos, esperando que se moviera el agua.",
+    "replacement": "paralíticos.",
+    "type": "error",
+    "reason": "La cláusula «esperando que se moviera el agua» no está en el texto original dado y es un añadido.",
+    "text": "es"
+   },
+   {
+    "verseId": 6,
+    "quote": "sano?»",
+    "replacement": "sano?».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 12,
+    "quote": "anda”?»",
+    "replacement": "anda”?».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 19,
+    "quote": "eso mismo hace también el Hijo",
+    "replacement": "eso mismo hace también el Hijo de igual manera",
+    "type": "error",
+    "reason": "Se omite el adverbio ὁμοίως («de igual manera») del original.",
+    "text": "es"
+   },
+   {
+    "verseId": 47,
+    "quote": "palabras?»",
+    "replacement": "palabras?».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 6,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Cuando Jesús lo vio tendido y supo que llevaba tanto tiempo así, le dijo: «¿Quieres quedar sano?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final después de las comillas de cierre en «¿Quieres quedar sano?». La norma ortográfica lo exige aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 12,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Entonces le preguntaron: «¿Quién es el hombre que te dijo: “Tómala y anda”?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final después de las comillas de cierre en «¿Quién es el hombre que te dijo: “Tómala y anda”?». La norma ortográfica lo exige aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 47,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Pero si no creen en lo que él escribió, ¿cómo van a creer en mis palabras?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final después de las comillas que cierran el discurso en «¿cómo van a creer en mis palabras?». La norma ortográfica lo exige aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 3: «paralíticos, esperando que se moviera el agua.» → «paralíticos.»: La cláusula «esperando que se moviera el agua» es un añadido que no está en el texto original dado.",
+  "es 3: «paralíticos, esperando que se moviera el agua.» → «paralíticos.»: La cláusula «esperando que se moviera el agua» no está en el texto original dado y es un añadido.",
+  "es 19: «eso mismo hace también el Hijo» → «eso mismo hace también el Hijo de igual manera»: Se omite el adverbio ὁμοίως («de igual manera») del original."
+ ],
+ "appliedAt": "2026-12-28T17:54:30.940Z",
+ "appliedSignature": "15b6245cf6559569"
+}

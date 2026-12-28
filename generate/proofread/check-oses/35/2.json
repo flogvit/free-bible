@@ -1,0 +1,78 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:50:26.053Z",
+ "signature": "fafe2d9534abb7cf",
+ "findings": {
+  "es": [
+   {
+    "verseId": 5,
+    "quote": "todos los pueblos.",
+    "replacement": "todos los pueblos».",
+    "type": "grammar",
+    "reason": "Faltan las comillas de cierre del discurso del Señor que se abre con « en el versículo 2 y nunca se cierra; el versículo 6 ya usa «…» como cita de primer nivel."
+   },
+   {
+    "verseId": 6,
+    "quote": "prendas robadas?»",
+    "replacement": "prendas robadas?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio en español aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 4,
+    "quote": "vivirá.",
+    "replacement": "vivirá».",
+    "type": "grammar",
+    "reason": "Las comillas « que abren la respuesta del Señor en el versículo 2 no se cierran nunca; el discurso debe cerrarse aquí, antes de que el texto vuelva a usar «…» como comillas de primer nivel en el versículo 6.",
+    "text": "es"
+   },
+   {
+    "verseId": 6,
+    "quote": "robadas",
+    "replacement": "empeñadas",
+    "type": "error",
+    "reason": "El hebreo עַבְטִיט designa prendas tomadas en garantía de una deuda, no cosas robadas; «prendas robadas» se entiende como ropa hurtada.",
+    "text": "es"
+   },
+   {
+    "verseId": 6,
+    "quote": "?»",
+    "replacement": "?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 5,
+   "confirmed": [
+    2
+   ],
+   "verse": "Ciertamente el vino es traicionero; el hombre arrogante no descansa. Ensancha su garganta como el sepulcro, y como la muerte, nunca se sacia: reúne para sí todas las naciones y acumula para sí todos los pueblos».",
+   "type": "grammar",
+   "reason": "La respuesta del Señor, abierta con «Escribe la visión» en el versículo 2, no se cerraba nunca. Faltaban las comillas de cierre después de «todos los pueblos», donde termina la descripción del orgulloso y antes de la nueva cita del versículo 6.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 6,
+   "confirmed": [
+    3,
+    4,
+    5
+   ],
+   "verse": "¿Acaso no compondrán todos ellos un refrán contra él, una sátira llena de enigmas? Dirán: «¡Ay del que amontona lo que no es suyo! ¿Hasta cuándo se cargará de prendas empeñadas?».",
+   "type": "error",
+   "reason": "El hebreo habla de prendas tomadas en garantía de una deuda, no de cosas hurtadas, y «prendas robadas» se entendía como ropa robada. Además, faltaba el punto final después de las comillas de cierre.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 4: «vivirá.» → «vivirá».»: Las comillas « que abren la respuesta del Señor en el versículo 2 no se cierran nunca; el discurso debe cerrarse aquí, antes de que el texto vuelva a usar «…» como comillas de primer nivel en el versículo 6."
+ ],
+ "appliedAt": "2026-12-28T17:50:26.054Z",
+ "appliedSignature": "e176a30bd6730ad7"
+}

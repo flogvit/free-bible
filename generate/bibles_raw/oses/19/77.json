@@ -90,7 +90,7 @@
     "bookId": 19,
     "chapterId": 77,
     "verseId": 14,
-    "text": "Oh Dios, santo es tu camino. ¿Qué dios es tan grande como el Dios verdadero?",
+    "text": "Oh Dios, santo es tu camino. ¿Qué dios es tan grande como Dios?",
     "versions": [
       {
         "text": "Oh Dios, santo es tu camino. ¿Qué dios hay tan grande como nuestro Dios?",
@@ -98,6 +98,13 @@
         "severity": "minor",
         "explanation": "El hebreo dice simplemente «כֵּאלֹהִים» («como Dios»), sin el posesivo «nuestro», que añade contenido no presente en el texto. La alternativa mantiene el contraste entre los dioses y el Dios único sin agregar un pronombre ausente.",
         "alternative": true
+      },
+      {
+        "text": "Oh Dios, santo es tu camino. ¿Qué dios es tan grande como el Dios verdadero?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "El texto anterior decía «como el Dios verdadero», pero el hebreo dice solo «como Dios». La palabra «verdadero» era un añadido que no está en el original.",
+        "alternative": false
       }
     ]
   },

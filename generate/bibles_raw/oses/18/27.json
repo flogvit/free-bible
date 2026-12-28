@@ -87,7 +87,16 @@
     "bookId": 18,
     "chapterId": 27,
     "verseId": 12,
-    "text": "Ustedes mismos lo han visto todo; ¿por qué, entonces, hablan tantas vaciedades?"
+    "text": "Todos ustedes lo han visto; ¿por qué, entonces, hablan tantas vaciedades?",
+    "versions": [
+      {
+        "text": "Ustedes mismos lo han visto todo; ¿por qué, entonces, hablan tantas vaciedades?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Decía «Ustedes mismos lo han visto todo», pero en el hebreo «todos» se refiere a los oyentes, no a lo que han visto: «todos ustedes».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -153,7 +162,7 @@
     "bookId": 18,
     "chapterId": 27,
     "verseId": 23,
-    "text": "Se baten palmas contra él y desde su lugar se le silba.»",
+    "text": "Se baten palmas contra él y desde su lugar se le silba».",
     "versions": [
       {
         "text": "Los hombres aplauden contra él y le silban desde su lugar.",
@@ -168,6 +177,13 @@
         "severity": "minor",
         "explanation": "En lectura en voz alta «Baten palmas contra él» puede oírse como un imperativo dirigido al auditorio («¡batan/baten palmas!»), lo cual no corresponde al hebreo, donde el verbo es impersonal (tercera persona singular con sentido general: «se aplaude», «la gente aplaude»). La construcción impersonal con «se» conserva la ausencia de sujeto explícito —tal como se decidió en la revisión anterior— y elimina la ambigüedad para el oyente, manteniendo el cierre de comillas.",
         "alternative": true
+      },
+      {
+        "text": "Se baten palmas contra él y desde su lugar se le silba.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "El punto estaba antes de las comillas de cierre («silba.»); en español se escribe siempre después de ellas.",
+        "alternative": false
       }
     ]
   }

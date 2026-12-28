@@ -1,0 +1,87 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:20:43.140Z",
+ "signature": "a31130b96f9d3492",
+ "findings": {
+  "es": [
+   {
+    "verseId": 26,
+    "quote": "durante los días de su flujo",
+    "replacement": "durante todos los días de su flujo",
+    "type": "error",
+    "reason": "Falta «todos»: el original dice «todos los días de su flujo» (כָּל־יְמֵי זוֹבָהּ)."
+   },
+   {
+    "verseId": 33,
+    "quote": "impura.»",
+    "replacement": "impura».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 11,
+    "quote": "con agua, lavará",
+    "replacement": "con agua lavará",
+    "type": "grammar",
+    "reason": "No se escribe coma entre el sujeto y el verbo, aunque el sujeto sea largo.",
+    "text": "es"
+   },
+   {
+    "verseId": 26,
+    "quote": "durante los días de su flujo",
+    "replacement": "durante todos los días de su flujo",
+    "type": "error",
+    "reason": "Falta «todos», que está en el original (כָּל־יְמֵי זוֹבָהּ).",
+    "text": "es"
+   },
+   {
+    "verseId": 33,
+    "quote": "impura.»",
+    "replacement": "impura».",
+    "type": "grammar",
+    "reason": "En español el punto se escribe después de las comillas de cierre.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 11,
+   "confirmed": [
+    1
+   ],
+   "verse": "Todo aquel a quien toque el que tiene flujo sin haberse enjuagado las manos con agua lavará su ropa, se bañará con agua y quedará impuro hasta el atardecer.",
+   "type": "grammar",
+   "reason": "En «con agua, lavará» había una coma entre el sujeto y el verbo. En español no se separan con coma, aunque el sujeto sea largo.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 26,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Toda cama en que se acueste durante todos los días de su flujo será para ella como la cama de su menstruación, y todo mueble sobre el que se siente quedará impuro, como en la impureza de su menstruación.",
+   "type": "error",
+   "reason": "En «durante los días de su flujo» faltaba la palabra «todos». El original dice expresamente «todos los días de su flujo».",
+   "oldDefensible": true
+  },
+  {
+   "text": "es",
+   "verseId": 33,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "para la mujer en su menstruación, para todo el que tenga flujo, sea hombre o mujer, y para el hombre que se acueste con una mujer impura».",
+   "type": "grammar",
+   "reason": "En «impura.»» el punto estaba antes de las comillas de cierre. En español se escribe después de ellas.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:20:43.141Z",
+ "appliedSignature": "177da506e09cb138"
+}

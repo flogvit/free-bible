@@ -9,7 +9,16 @@
     "bookId": 42,
     "chapterId": 19,
     "verseId": 2,
-    "text": "Había allí un hombre llamado Zaqueo, jefe de recaudadores de impuestos y muy rico."
+    "text": "Había allí un hombre llamado Zaqueo, jefe de recaudadores de impuestos y rico.",
+    "versions": [
+      {
+        "text": "Había allí un hombre llamado Zaqueo, jefe de recaudadores de impuestos y muy rico.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Decía «muy rico», pero el original dice solo «rico»; la palabra «muy» era un añadido.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -108,7 +117,7 @@
     "bookId": 42,
     "chapterId": 19,
     "verseId": 17,
-    "text": "Él le respondió: «¡Muy bien, buen siervo! Ya que fuiste fiel en lo poco, recibe autoridad sobre diez ciudades».",
+    "text": "Él le respondió: “¡Muy bien, buen siervo! Ya que fuiste fiel en lo poco, recibe autoridad sobre diez ciudades”.",
     "versions": [
       {
         "text": "Él le respondió: “¡Muy bien, buen siervo! Porque fuiste fiel en lo poco, tendrás autoridad sobre diez ciudades”.",
@@ -116,6 +125,13 @@
         "severity": "minor",
         "explanation": "El griego usa un imperativo (ἴσθι… ἔχων), es decir, la concesión efectiva de autoridad en ese momento, no solo una promesa futura.",
         "alternative": true
+      },
+      {
+        "text": "Él le respondió: «¡Muy bien, buen siervo! Ya que fuiste fiel en lo poco, recibe autoridad sobre diez ciudades».",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Las palabras «¡Muy bien, buen siervo! […] diez ciudades» son una cita dentro de la parábola, que sigue abierta desde el versículo 12. Por eso llevan comillas “ ” y no « ».",
+        "alternative": false
       }
     ]
   },
@@ -129,13 +145,20 @@
     "bookId": 42,
     "chapterId": 19,
     "verseId": 19,
-    "text": "A este también le dijo: «Y tú, gobierna sobre cinco ciudades».",
+    "text": "A este también le dijo: “Y tú, gobierna sobre cinco ciudades”.",
     "versions": [
       {
         "text": "A este le dijo: “Tú gobierna cinco ciudades”.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Se pierden los dos «καί» del griego («también a este» y «tú también»), que marcan el paralelismo con la recompensa anterior; además «gobernar sobre» refleja mejor ἐπάνω.",
+        "alternative": false
+      },
+      {
+        "text": "A este también le dijo: «Y tú, gobierna sobre cinco ciudades».",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Las palabras «Y tú, gobierna sobre cinco ciudades» son una cita dentro de la parábola, que sigue abierta desde el versículo 12. Por eso llevan comillas “ ” y no « ».",
         "alternative": false
       }
     ]
@@ -180,13 +203,31 @@
     "bookId": 42,
     "chapterId": 19,
     "verseId": 26,
-    "text": "«Les digo: a todo el que tiene se le dará, pero al que no tiene se le quitará incluso lo que tiene."
+    "text": "“Les digo: a todo el que tiene se le dará, pero al que no tiene se le quitará incluso lo que tiene.",
+    "versions": [
+      {
+        "text": "«Les digo: a todo el que tiene se le dará, pero al que no tiene se le quitará incluso lo que tiene.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "La respuesta del rey, que empieza con «Les digo», es una cita dentro de la parábola, todavía abierta. Debe abrirse con “ y no con «.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
     "chapterId": 19,
     "verseId": 27,
-    "text": "En cuanto a esos enemigos míos, que no quisieron que yo reinara sobre ellos, tráiganlos aquí y degüéllenlos delante de mí»."
+    "text": "En cuanto a esos enemigos míos, que no quisieron que yo reinara sobre ellos, tráiganlos aquí y degüéllenlos delante de mí”».",
+    "versions": [
+      {
+        "text": "En cuanto a esos enemigos míos, que no quisieron que yo reinara sobre ellos, tráiganlos aquí y degüéllenlos delante de mí».",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Tras «delante de mí» faltaba la comilla ” que cierra las palabras del rey, antes de la » que cierra la parábola de Jesús.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,

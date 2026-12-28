@@ -1,0 +1,86 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:44:53.109Z",
+ "signature": "5590981291e6f488",
+ "findings": {
+  "es": [
+   {
+    "verseId": 10,
+    "quote": "“Está desolado, sin gente y sin animales”",
+    "replacement": "«Está desolado, sin gente y sin animales»",
+    "type": "grammar",
+    "reason": "Las comillas “…” solo corresponden dentro de «…»; aquí la cita es de primer nivel y lleva «…», como en los versículos 11, 16 y 24."
+   },
+   {
+    "verseId": 25,
+    "quote": "Si no he establecido mi pacto con el día y con la noche, ni he fijado",
+    "replacement": "Si no hubiera establecido mi pacto con el día y con la noche, ni hubiera fijado",
+    "type": "grammar",
+    "reason": "La condición es irreal y su consecuencia va en condicional («rechazaría», v. 26), por lo que la prótasis exige el pluscuamperfecto de subjuntivo."
+   },
+   {
+    "verseId": 26,
+    "quote": "gobiernen",
+    "replacement": "gobernaran",
+    "type": "grammar",
+    "reason": "Falla la concordancia de tiempos: tras el condicional «no tomaría» corresponde el imperfecto de subjuntivo."
+   },
+   {
+    "verseId": 10,
+    "quote": "“Está desolado, sin gente y sin animales”",
+    "replacement": "«Está desolado, sin gente y sin animales»",
+    "type": "grammar",
+    "reason": "Las comillas inglesas solo corresponden dentro de «…»; aquí la cita no está dentro de otras comillas y debe llevar las angulares, como en los versículos 11, 16 y 24.",
+    "text": "es"
+   },
+   {
+    "verseId": 25,
+    "quote": "Si no he establecido mi pacto con el día y con la noche, ni he fijado",
+    "replacement": "Si no hubiera establecido mi pacto con el día y con la noche, ni hubiera fijado",
+    "type": "grammar",
+    "reason": "La condición es irreal y su consecuencia está en condicional («rechazaría», v. 26), por lo que la prótasis exige el pluscuamperfecto de subjuntivo y no el indicativo.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 10,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Así dice el Señor: En este lugar del cual ustedes dicen: «Está desolado, sin gente y sin animales», en las ciudades de Judá y en las calles de Jerusalén, que están devastadas, sin gente, sin habitantes y sin animales, se oirá otra vez",
+   "type": "grammar",
+   "reason": "La cita “Está desolado, sin gente y sin animales” llevaba comillas inglesas, reservadas en este texto para una cita dentro de otra. Es una cita de primer nivel y lleva comillas angulares, como la del versículo 11, que pertenece a la misma oración.",
+   "oldDefensible": true
+  },
+  {
+   "text": "es",
+   "verseId": 25,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Así dice el Señor: Si no hubiera establecido mi pacto con el día y con la noche, ni hubiera fijado las leyes del cielo y de la tierra,",
+   "type": "grammar",
+   "reason": "«Si no he establecido… ni he fijado» no concuerda con «entonces sí rechazaría» del versículo 26. La condición es irreal y pide el subjuntivo: «Si no hubiera establecido… ni hubiera fijado».",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 26,
+   "confirmed": [
+    5
+   ],
+   "verse": "entonces sí rechazaría la descendencia de Jacob y de David, mi siervo, y no tomaría de su linaje a quienes gobernaran sobre la descendencia de Abraham, Isaac y Jacob. Pero yo haré volver a sus cautivos y tendré compasión de ellos.",
+   "type": "grammar",
+   "reason": "El presente «gobiernen» no concordaba con el condicional «no tomaría». En esta hipótesis irreal corresponde el imperfecto de subjuntivo, «gobernaran».",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:44:53.112Z",
+ "appliedSignature": "a70223df903802d9"
+}

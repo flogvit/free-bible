@@ -1,0 +1,95 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:17:00.070Z",
+ "signature": "21bbef804285a1a7",
+ "findings": {
+  "es": [
+   {
+    "verseId": 3,
+    "quote": "la faz de la tierra",
+    "replacement": "la faz de toda la tierra",
+    "type": "error",
+    "reason": "Falta «toda»: el original dice «sobre la faz de toda la tierra» (כָל־הָאָרֶץ)."
+   },
+   {
+    "verseId": 4,
+    "quote": "he hecho.»",
+    "replacement": "he hecho».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 19,
+    "quote": "bajo el cielo",
+    "replacement": "bajo todo el cielo",
+    "type": "error",
+    "reason": "Falta «todo»: el original dice «debajo de todo el cielo» (תַּחַת כָּל־הַשָּׁמָיִם)."
+   },
+   {
+    "verseId": 3,
+    "quote": "sobre la faz de la tierra",
+    "replacement": "sobre la faz de toda la tierra",
+    "type": "error",
+    "reason": "Falta «toda»: el original dice «sobre la faz de toda la tierra» (כָּל־הָאָרֶץ).",
+    "text": "es"
+   },
+   {
+    "verseId": 4,
+    "quote": "hecho.»",
+    "replacement": "hecho».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 19,
+    "quote": "bajo el cielo",
+    "replacement": "bajo todo el cielo",
+    "type": "error",
+    "reason": "Falta «todo»: el original dice «bajo todo el cielo» (תַּחַת כָּל־הַשָּׁמָיִם).",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 3,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "También de las aves del cielo, siete parejas, macho y hembra, para conservar viva la especie sobre la faz de toda la tierra.",
+   "type": "error",
+   "reason": "En «sobre la faz de la tierra» faltaba la palabra «toda». El original hebreo dice «sobre la faz de toda la tierra».",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 4,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Porque dentro de siete días haré llover sobre la tierra cuarenta días y cuarenta noches, y borraré de la faz del suelo todo cuanto he hecho».",
+   "type": "grammar",
+   "reason": "En «he hecho.»» el punto estaba dentro de las comillas. En español el punto se escribe después de las comillas de cierre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 19,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Las aguas siguieron subiendo cada vez más sobre la tierra, hasta cubrir todas las montañas altas que hay bajo todo el cielo.",
+   "type": "error",
+   "reason": "En «bajo el cielo» faltaba la palabra «todo». El original hebreo dice «bajo todo el cielo».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:17:00.087Z",
+ "appliedSignature": "5a9385cc13dba6ab"
+}

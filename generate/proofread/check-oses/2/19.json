@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:19:22.562Z",
+ "signature": "f10c1c1dd3738fe8",
+ "findings": {
+  "es": [
+   {
+    "verseId": 6,
+    "quote": "santa.”",
+    "replacement": "santa”.",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 13,
+    "quote": "vida.”",
+    "replacement": "vida”.",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 6,
+    "quote": "santa.”",
+    "replacement": "santa”.",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes.",
+    "text": "es"
+   },
+   {
+    "verseId": 13,
+    "quote": "vida.”",
+    "replacement": "vida”.",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 6,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Ustedes serán para mí un reino de sacerdotes y una nación santa”. Estas son las palabras que dirás a los hijos de Israel».",
+   "type": "grammar",
+   "reason": "En «santa.”» el punto estaba antes de las comillas de cierre. En español el punto se escribe después de ellas: «santa”.».",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 13,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Nadie lo tocará con la mano: será apedreado o asaeteado; sea animal o persona, no quedará con vida”. Cuando suene largamente el cuerno, ellos podrán subir al monte».",
+   "type": "grammar",
+   "reason": "En «vida.”» el punto estaba antes de las comillas de cierre. En español el punto se escribe después de ellas: «vida”.».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:19:22.564Z",
+ "appliedSignature": "2d0871426afa2f79"
+}

@@ -1,0 +1,119 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:47:13.087Z",
+ "signature": "e6f594ec19990558",
+ "findings": {
+  "es": [
+   {
+    "verseId": 19,
+    "quote": "haciendo?»",
+    "replacement": "haciendo?».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 21,
+    "quote": "orgullo de vuestra fuerza, deleite de vuestros ojos y anhelo de vuestra alma; y vuestros hijos y vuestras hijas, los que dejasteis atrás",
+    "replacement": "orgullo de su fuerza, deleite de sus ojos y anhelo de su alma; y sus hijos y sus hijas, los que ustedes dejaron atrás",
+    "type": "grammar",
+    "reason": "Usa vuestro y dejasteis, formas de vosotros, en lugar de las de ustedes."
+   },
+   {
+    "verseId": 22,
+    "quote": "vosotros haréis lo mismo que yo he hecho: no os cubriréis la barba ni comeréis",
+    "replacement": "ustedes harán lo mismo que yo he hecho: no se cubrirán la barba ni comerán",
+    "type": "grammar",
+    "reason": "Usa vosotros, os y sus formas verbales en lugar de las de ustedes."
+   },
+   {
+    "verseId": 23,
+    "quote": "Llevaréis el turbante en la cabeza y las sandalias en los pies; no os lamentaréis ni lloraréis, sino que os consumiréis por vuestras culpas y gemiréis",
+    "replacement": "Llevarán el turbante en la cabeza y las sandalias en los pies; no se lamentarán ni llorarán, sino que se consumirán por sus culpas y gemirán",
+    "type": "grammar",
+    "reason": "Usa os, vuestras y formas verbales de vosotros en lugar de las de ustedes."
+   },
+   {
+    "verseId": 24,
+    "quote": "vosotros una señal: haréis todo lo que él ha hecho. Cuando esto suceda, sabréis",
+    "replacement": "ustedes una señal: harán todo lo que él ha hecho. Cuando esto suceda, sabrán",
+    "type": "grammar",
+    "reason": "Usa vosotros y sus formas verbales en lugar de las de ustedes."
+   },
+   {
+    "verseId": 6,
+    "quote": "sin echar suertes sobre ellos",
+    "replacement": "sin echar suertes sobre ella",
+    "type": "error",
+    "reason": "El pronombre hebreo (עָלֶיהָ) es femenino singular y remite a la olla o ciudad; «ellos» no tiene antecedente plural en el versículo.",
+    "text": "es"
+   },
+   {
+    "verseId": 19,
+    "quote": "haciendo?»",
+    "replacement": "haciendo?».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque delante haya un signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 21,
+    "quote": "orgullo de vuestra fuerza, deleite de vuestros ojos y anhelo de vuestra alma; y vuestros hijos y vuestras hijas, los que dejasteis atrás, caerán a espada.",
+    "replacement": "orgullo de su fuerza, deleite de sus ojos y anhelo de su alma; y sus hijos y sus hijas, los que ustedes dejaron atrás, caerán a espada.",
+    "type": "grammar",
+    "reason": "Usa «vuestro» y «dejasteis», formas de vosotros, en lugar de las formas de ustedes.",
+    "text": "es"
+   },
+   {
+    "verseId": 22,
+    "quote": "Y vosotros haréis lo mismo que yo he hecho: no os cubriréis la barba ni comeréis el pan del duelo.",
+    "replacement": "Y ustedes harán lo mismo que yo he hecho: no se cubrirán la barba ni comerán el pan del duelo.",
+    "type": "grammar",
+    "reason": "Usa «vosotros», «os» y sus formas verbales en lugar de las formas de ustedes.",
+    "text": "es"
+   },
+   {
+    "verseId": 23,
+    "quote": "Llevaréis el turbante en la cabeza y las sandalias en los pies; no os lamentaréis ni lloraréis, sino que os consumiréis por vuestras culpas y gemiréis unos con otros.",
+    "replacement": "Llevarán el turbante en la cabeza y las sandalias en los pies; no se lamentarán ni llorarán, sino que se consumirán por sus culpas y gemirán unos con otros.",
+    "type": "grammar",
+    "reason": "Usa «os», «vuestras» y formas verbales de vosotros en lugar de las formas de ustedes.",
+    "text": "es"
+   },
+   {
+    "verseId": 24,
+    "quote": "Ezequiel será para vosotros una señal: haréis todo lo que él ha hecho. Cuando esto suceda, sabréis que",
+    "replacement": "Ezequiel será para ustedes una señal: harán todo lo que él ha hecho. Cuando esto suceda, sabrán que",
+    "type": "grammar",
+    "reason": "Usa «vosotros», «haréis» y «sabréis» en lugar de las formas de ustedes.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 19,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Entonces el pueblo me dijo: «¿No nos vas a explicar qué significa para nosotros lo que estás haciendo?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final tras las comillas de cierre en «haciendo?»». La norma ortográfica lo exige aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 6: «sin echar suertes sobre ellos» → «sin echar suertes sobre ella»: El pronombre hebreo (עָלֶיהָ) es femenino singular y remite a la olla o ciudad; «ellos» no tiene antecedente plural en el versículo.",
+  "es 21: «orgullo de vuestra fuerza, deleite de vuestros ojos y anhelo de vuestra alma; y vuestros hijos y vuestras hijas, los que dejasteis atrás» → «orgullo de su fuerza, deleite de sus ojos y anhelo de su alma; y sus hijos y sus hijas, los que ustedes dejaron atrás»: Usa vuestro y dejasteis, formas de vosotros, en lugar de las de ustedes.",
+  "es 21: «orgullo de vuestra fuerza, deleite de vuestros ojos y anhelo de vuestra alma; y vuestros hijos y vuestras hijas, los que dejasteis atrás, caerán a espada.» → «orgullo de su fuerza, deleite de sus ojos y anhelo de su alma; y sus hijos y sus hijas, los que ustedes dejaron atrás, caerán a espada.»: Usa «vuestro» y «dejasteis», formas de vosotros, en lugar de las formas de ustedes.",
+  "es 22: «vosotros haréis lo mismo que yo he hecho: no os cubriréis la barba ni comeréis» → «ustedes harán lo mismo que yo he hecho: no se cubrirán la barba ni comerán»: Usa vosotros, os y sus formas verbales en lugar de las de ustedes.",
+  "es 22: «Y vosotros haréis lo mismo que yo he hecho: no os cubriréis la barba ni comeréis el pan del duelo.» → «Y ustedes harán lo mismo que yo he hecho: no se cubrirán la barba ni comerán el pan del duelo.»: Usa «vosotros», «os» y sus formas verbales en lugar de las formas de ustedes.",
+  "es 23: «Llevaréis el turbante en la cabeza y las sandalias en los pies; no os lamentaréis ni lloraréis, sino que os consumiréis por vuestras culpas y gemiréis» → «Llevarán el turbante en la cabeza y las sandalias en los pies; no se lamentarán ni llorarán, sino que se consumirán por sus culpas y gemirán»: Usa os, vuestras y formas verbales de vosotros en lugar de las de ustedes.",
+  "es 23: «Llevaréis el turbante en la cabeza y las sandalias en los pies; no os lamentaréis ni lloraréis, sino que os consumiréis por vuestras culpas y gemiréis unos con otros.» → «Llevarán el turbante en la cabeza y las sandalias en los pies; no se lamentarán ni llorarán, sino que se consumirán por sus culpas y gemirán unos con otros.»: Usa «os», «vuestras» y formas verbales de vosotros en lugar de las formas de ustedes.",
+  "es 24: «vosotros una señal: haréis todo lo que él ha hecho. Cuando esto suceda, sabréis» → «ustedes una señal: harán todo lo que él ha hecho. Cuando esto suceda, sabrán»: Usa vosotros y sus formas verbales en lugar de las de ustedes.",
+  "es 24: «Ezequiel será para vosotros una señal: haréis todo lo que él ha hecho. Cuando esto suceda, sabréis que» → «Ezequiel será para ustedes una señal: harán todo lo que él ha hecho. Cuando esto suceda, sabrán que»: Usa «vosotros», «haréis» y «sabréis» en lugar de las formas de ustedes."
+ ],
+ "appliedAt": "2026-12-28T17:47:13.088Z",
+ "appliedSignature": "692dc6cddad77d77"
+}

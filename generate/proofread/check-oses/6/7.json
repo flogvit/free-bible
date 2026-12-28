@@ -1,0 +1,104 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:24:31.901Z",
+ "signature": "5d909ac9126841c3",
+ "findings": {
+  "es": [
+   {
+    "verseId": 9,
+    "quote": "nombre?»",
+    "replacement": "nombre?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 13,
+    "quote": "Hay entre ti, Israel, algo",
+    "replacement": "Hay en medio de ti, Israel, algo",
+    "type": "grammar",
+    "reason": "«Entre» exige un término plural o colectivo y no puede construirse con el singular «ti»; lo correcto es «en medio de ti»."
+   },
+   {
+    "verseId": 13,
+    "quote": "ustedes.”",
+    "replacement": "ustedes”.",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 7,
+    "quote": "Señor DIOS",
+    "replacement": "Señor Dios",
+    "type": "grammar",
+    "reason": "El nombre divino no se escribe en mayúsculas sostenidas; lo correcto es «Dios».",
+    "text": "es"
+   },
+   {
+    "verseId": 9,
+    "quote": "nombre?»",
+    "replacement": "nombre?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 13,
+    "quote": "Hay entre ti, Israel,",
+    "replacement": "Hay en medio de ti, Israel,",
+    "type": "grammar",
+    "reason": "«Entre» no puede regir un pronombre singular como «ti» con este sentido; debe decirse «en medio de ti».",
+    "text": "es"
+   },
+   {
+    "verseId": 13,
+    "quote": "de en medio de ustedes.”",
+    "replacement": "de en medio de ustedes”.",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 25,
+    "quote": "los cubrieron de piedras",
+    "replacement": "los apedrearon",
+    "type": "error",
+    "reason": "El hebreo «wayyisqelu otam ba'avanim» significa que los apedrearon, no que los cubrieron de piedras; el montón de piedras aparece recién en el versículo 26.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 9,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Cuando lo sepan los cananeos y todos los habitantes del país, nos rodearán y borrarán nuestro nombre de la tierra. ¿Y qué harás entonces por tu gran nombre?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final después de las comillas de cierre en «nombre?»; en español es obligatorio aunque la cita termine con signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 13,
+   "confirmed": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "verse": "Levántate, consagra al pueblo y diles: “Purifíquense para mañana, porque así dice el Señor, el Dios de Israel: Hay en medio de ti, Israel, algo consagrado al exterminio; no podrás resistir a tus enemigos hasta que lo quiten de en medio de ustedes”.",
+   "type": "grammar",
+   "reason": "«Hay entre ti» es incorrecto, porque «entre» no se construye así con el singular «ti»; se dice «en medio de ti». Además, en «ustedes.” el punto debe ir después de las comillas de cierre.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 7: «Señor DIOS» → «Señor Dios»: El nombre divino no se escribe en mayúsculas sostenidas; lo correcto es «Dios».",
+  "es 25: «los cubrieron de piedras» → «los apedrearon»: El hebreo «wayyisqelu otam ba'avanim» significa que los apedrearon, no que los cubrieron de piedras; el montón de piedras aparece recién en el versículo 26."
+ ],
+ "appliedAt": "2026-12-28T17:24:31.903Z",
+ "appliedSignature": "8913a4b11129a966"
+}

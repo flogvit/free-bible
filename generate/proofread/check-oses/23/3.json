@@ -1,0 +1,77 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:40:34.085Z",
+ "signature": "0c5788c4bb4de0dc",
+ "findings": {
+  "es": [
+   {
+    "verseId": 12,
+    "quote": "Pueblo mío, muchachos lo oprimen",
+    "replacement": "A mi pueblo lo oprimen muchachos",
+    "type": "grammar",
+    "reason": "El vocativo «Pueblo mío» no concuerda con el pronombre de tercera persona «lo», que así parece referirse a otro; el original habla aquí del pueblo en tercera persona."
+   },
+   {
+    "verseId": 16,
+    "quote": "Sión",
+    "replacement": "Sion",
+    "type": "grammar",
+    "reason": "Según la ortografía académica vigente, «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde."
+   },
+   {
+    "verseId": 17,
+    "quote": "Sión",
+    "replacement": "Sion",
+    "type": "grammar",
+    "reason": "Según la ortografía académica vigente, «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde."
+   },
+   {
+    "verseId": 12,
+    "quote": "Pueblo mío, muchachos lo oprimen y mujeres lo gobiernan.",
+    "replacement": "A mi pueblo lo oprimen muchachos, y mujeres lo gobiernan.",
+    "type": "error",
+    "reason": "«Pueblo mío» se lee como vocativo y no concuerda con «lo», que parece referirse a un tercero; en el original se habla aquí del pueblo en tercera persona.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 12,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "A mi pueblo lo oprimen muchachos, y mujeres lo gobiernan. Pueblo mío, los que te guían te extravían y borran el rumbo de tus caminos.",
+   "type": "error",
+   "reason": "«Pueblo mío, muchachos lo oprimen» se leía como una invocación al pueblo, de modo que «lo» parecía referirse a otro. En el original, esta primera frase habla del pueblo en tercera persona.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 16,
+   "confirmed": [
+    3
+   ],
+   "verse": "El Señor dice: «Porque las hijas de Sion son arrogantes y caminan con el cuello estirado, lanzando miradas seductoras, avanzando con pasitos cortos y haciendo tintinear las ajorcas de sus pies,",
+   "type": "grammar",
+   "reason": "«Sión» llevaba una tilde que no le corresponde: según la ortografía académica vigente, es monosílabo a efectos ortográficos y se escribe «Sion».",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 17,
+   "confirmed": [
+    4
+   ],
+   "verse": "el Señor cubrirá de llagas la cabeza de las hijas de Sion y descubrirá su desnudez».",
+   "type": "grammar",
+   "reason": "«Sión» llevaba una tilde que no le corresponde: según la ortografía académica vigente, es monosílabo a efectos ortográficos y se escribe «Sion».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:40:34.086Z",
+ "appliedSignature": "0768eae14c4be79e"
+}

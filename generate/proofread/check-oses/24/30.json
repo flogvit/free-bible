@@ -1,0 +1,86 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:44:38.080Z",
+ "signature": "d5585717b6a4cca6",
+ "findings": {
+  "es": [
+   {
+    "verseId": 9,
+    "quote": "Servirán al Señor",
+    "replacement": "Israel y Judá servirán al Señor",
+    "type": "error",
+    "reason": "El sujeto tácito remite a «los extranjeros» del versículo 8, cuando quien servirá al Señor es el pueblo de Israel y Judá."
+   },
+   {
+    "verseId": 11,
+    "quote": "impune.",
+    "replacement": "impune».",
+    "type": "grammar",
+    "reason": "Falta la comilla de cierre del discurso abierto con « en el versículo 5, antes de que se abra otro en el versículo 12."
+   },
+   {
+    "verseId": 17,
+    "quote": "«la desechada», «Sion, la que nadie busca».",
+    "replacement": "“la desechada”, “Sion, la que nadie busca”».",
+    "type": "grammar",
+    "reason": "Las citas dentro de «…» deben llevar comillas “…”, y falta el cierre » del discurso abierto en el versículo 12."
+   },
+   {
+    "verseId": 11,
+    "quote": "del todo impune.",
+    "replacement": "del todo impune».",
+    "type": "grammar",
+    "reason": "Falta la comilla de cierre del discurso abierto con « en el versículo 5, pues el versículo 12 abre una cita nueva.",
+    "text": "es"
+   },
+   {
+    "verseId": 17,
+    "quote": "«la desechada», «Sion, la que nadie busca».",
+    "replacement": "“la desechada”, “Sion, la que nadie busca”».",
+    "type": "grammar",
+    "reason": "Las citas internas dentro de «…» llevan “…”, y falta la comilla de cierre del discurso abierto en el versículo 12.",
+    "text": "es"
+   },
+   {
+    "verseId": 24,
+    "quote": "lo comprenderán",
+    "replacement": "ustedes lo comprenderán",
+    "type": "error",
+    "reason": "El hebreo tiene segunda persona del plural; sin «ustedes», el sujeto parece ser «los impíos» del versículo 23.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 11,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Porque yo estoy contigo —declara el Señor— para salvarte. Acabaré con todas las naciones entre las que te dispersé, pero contigo no acabaré; te corregiré con justicia, mas no te dejaré del todo impune».",
+   "type": "grammar",
+   "reason": "Tras «del todo impune» faltaba la comilla de cierre del discurso que se abre en el versículo 5; en el versículo 12 comienza otro.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 17,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Porque yo te restauraré la salud y sanaré tus heridas —declara el Señor—, pues te llamaron “la desechada”, “Sion, la que nadie busca”».",
+   "type": "grammar",
+   "reason": "Las expresiones «la desechada» y «Sion, la que nadie busca» están dentro de otra cita y deben llevar comillas inglesas (“ ”). Faltaba además la comilla de cierre del discurso que se abre en el versículo 12.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 9: «Servirán al Señor» → «Israel y Judá servirán al Señor»: El sujeto tácito remite a «los extranjeros» del versículo 8, cuando quien servirá al Señor es el pueblo de Israel y Judá.",
+  "es 24: «lo comprenderán» → «ustedes lo comprenderán»: El hebreo tiene segunda persona del plural; sin «ustedes», el sujeto parece ser «los impíos» del versículo 23."
+ ],
+ "appliedAt": "2026-12-28T17:44:38.082Z",
+ "appliedSignature": "d677f1afb59d3481"
+}

@@ -1,0 +1,50 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:59:47.826Z",
+ "signature": "e4fe9f8084a47eaf",
+ "findings": {
+  "es": [
+   {
+    "verseId": 9,
+    "quote": "Dios; y este es",
+    "replacement": "Dios, porque este es",
+    "type": "error",
+    "reason": "El original introduce la razón con ὅτι («porque»), y la traducción la convierte en una simple adición con «y»."
+   },
+   {
+    "verseId": 18,
+    "quote": "pecando; el que nació",
+    "replacement": "pecando, sino que el que nació",
+    "type": "error",
+    "reason": "Falta la conjunción adversativa ἀλλά («sino que»), que contrapone el no pecar con ser guardado por el que nació de Dios."
+   },
+   {
+    "verseId": 9,
+    "quote": "Dios; y este es",
+    "replacement": "Dios, porque este es",
+    "type": "error",
+    "reason": "El original dice ὅτι («porque»): la frase da la razón de que el testimonio de Dios sea mayor, y «y» borra esa relación causal.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 9,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Si aceptamos el testimonio de los hombres, mayor es el testimonio de Dios, porque este es el testimonio de Dios: que ha dado testimonio acerca de su Hijo.",
+   "type": "error",
+   "reason": "El texto decía «y este es el testimonio de Dios», como si fuera una simple añadidura. El original dice «porque» (ὅτι): da la razón de que el testimonio de Dios sea mayor.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 18: «pecando; el que nació» → «pecando, sino que el que nació»: Falta la conjunción adversativa ἀλλά («sino que»), que contrapone el no pecar con ser guardado por el que nació de Dios."
+ ],
+ "appliedAt": "2026-12-28T17:59:47.827Z",
+ "appliedSignature": "1ba56f2ffa06483f"
+}

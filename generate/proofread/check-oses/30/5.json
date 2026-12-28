@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:49:34.538Z",
+ "signature": "0d6db5575b324ec0",
+ "findings": {
+  "es": [
+   {
+    "verseId": 3,
+    "quote": "con mil, quedará con cien; y la que salía con cien, quedará con diez,",
+    "replacement": "con mil quedará con cien; y la que salía con cien quedará con diez,",
+    "type": "grammar",
+    "reason": "La norma ortográfica no admite coma entre el sujeto y el verbo («La ciudad que salía con mil quedará…»).",
+    "text": "es"
+   },
+   {
+    "verseId": 11,
+    "quote": "aunque construyan casas de piedra labrada, no vivirán en ellas; aunque planten viñas hermosas,",
+    "replacement": "aunque han construido casas de piedra labrada, no vivirán en ellas; aunque han plantado viñas hermosas,",
+    "type": "error",
+    "reason": "El original usa el perfecto (בניתם, נטעתם): las casas ya están construidas y las viñas plantadas, pero el subjuntivo presente lo vuelve hipotético o futuro.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 3,
+   "confirmed": [
+    1
+   ],
+   "verse": "Porque así dice el Señor Dios: La ciudad que salía con mil quedará con cien; y la que salía con cien quedará con diez, en la casa de Israel.",
+   "type": "grammar",
+   "reason": "En «La ciudad que salía con mil, quedará» y «la que salía con cien, quedará», la coma separaba el sujeto de su verbo, lo que la norma ortográfica no admite.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 11,
+   "confirmed": [
+    2
+   ],
+   "verse": "Por eso, porque oprimen al pobre y le arrancan tributos de grano: aunque han construido casas de piedra labrada, no vivirán en ellas; aunque han plantado viñas hermosas, no beberán su vino.",
+   "type": "error",
+   "reason": "«Aunque construyan» y «aunque planten» presentaban como posible o futuro lo que el hebreo da por hecho: las casas ya están construidas y las viñas ya están plantadas.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:49:34.540Z",
+ "appliedSignature": "a09446ee9292be81"
+}

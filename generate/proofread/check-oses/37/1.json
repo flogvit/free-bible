@@ -1,0 +1,114 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:50:32.266Z",
+ "signature": "e3152189f2edd8f3",
+ "findings": {
+  "es": [
+   {
+    "verseId": 2,
+    "quote": "Señor”.»",
+    "replacement": "Señor”».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes de la última."
+   },
+   {
+    "verseId": 11,
+    "quote": "manos.»",
+    "replacement": "manos».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 13,
+    "quote": "Señor.»",
+    "replacement": "Señor».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 2,
+    "quote": "Señor”.»",
+    "replacement": "Señor”».",
+    "type": "grammar",
+    "reason": "En español el punto va después de la última comilla de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 4,
+    "quote": "en casas revestidas",
+    "replacement": "en sus casas revestidas",
+    "type": "error",
+    "reason": "Falta el posesivo del original (בְּבָתֵּיכֶם, «sus casas»), que marca el contraste con la casa del Señor.",
+    "text": "es"
+   },
+   {
+    "verseId": 6,
+    "quote": "no llegan a saciarse",
+    "replacement": "no llegan a embriagarse",
+    "type": "error",
+    "reason": "El original dice לְשָׁכְרָה, «embriagarse», y no repite la idea de saciarse de la frase anterior.",
+    "text": "es"
+   },
+   {
+    "verseId": 11,
+    "quote": "manos.»",
+    "replacement": "manos».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 13,
+    "quote": "declara el Señor.»",
+    "replacement": "declara el Señor».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "«Así dice el Señor de los ejércitos: Este pueblo dice: “Todavía no es tiempo, no es tiempo de reedificar la casa del Señor”».",
+   "type": "grammar",
+   "reason": "En «Señor”.»» el punto estaba antes de las últimas comillas de cierre. En español el punto va siempre después de ellas.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 11,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Yo llamé a la sequía sobre la tierra y los montes, sobre el trigo, el vino nuevo y el aceite, sobre todo lo que produce el suelo, sobre los hombres y los animales, y sobre todo el trabajo de sus manos».",
+   "type": "grammar",
+   "reason": "En «manos.»» el punto estaba antes de las comillas de cierre. En español el punto va siempre después de ellas.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 13,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Y Hageo, mensajero del Señor, transmitió al pueblo este mensaje del Señor: «Yo estoy con ustedes, declara el Señor».",
+   "type": "grammar",
+   "reason": "En «declara el Señor.»» el punto estaba antes de las comillas de cierre. En español el punto va siempre después de ellas.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 4: «en casas revestidas» → «en sus casas revestidas»: Falta el posesivo del original (בְּבָתֵּיכֶם, «sus casas»), que marca el contraste con la casa del Señor.",
+  "es 6: «no llegan a saciarse» → «no llegan a embriagarse»: El original dice לְשָׁכְרָה, «embriagarse», y no repite la idea de saciarse de la frase anterior."
+ ],
+ "appliedAt": "2026-12-28T17:50:32.269Z",
+ "appliedSignature": "bad5013929499943"
+}

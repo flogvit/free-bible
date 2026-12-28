@@ -165,7 +165,7 @@
     "bookId": 45,
     "chapterId": 15,
     "verseId": 25,
-    "text": "Ahora bien, voy a Jerusalén para servir a los santos.",
+    "text": "Pero ahora voy a Jerusalén para servir a los santos.",
     "versions": [
       {
         "text": "Por ahora voy a Jerusalén para servir a los santos.",
@@ -173,6 +173,13 @@
         "severity": "minor",
         "explanation": "«Por ahora» sugiere provisionalidad («por el momento»), matiz que el griego νυνὶ δέ no tiene: marca el contraste temporal con los planes futuros («en este momento voy»). «Ahora bien» o «Pero ahora» transmite la transición sin el matiz equivocado.",
         "alternative": true
+      },
+      {
+        "text": "Ahora bien, voy a Jerusalén para servir a los santos.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Ahora bien» es solo un conector y no expresa el tiempo. El original dice «pero ahora»: Pablo contrapone su viaje inmediato a Jerusalén con el viaje posterior a España.",
+        "alternative": false
       }
     ]
   },
@@ -208,7 +215,16 @@
     "bookId": 45,
     "chapterId": 15,
     "verseId": 28,
-    "text": "Así que, una vez cumplida esta tarea y entregado formalmente este fruto, pasaré por donde ustedes rumbo a España."
+    "text": "Así que, una vez cumplida esta tarea y entregado formalmente a ellos este fruto, pasaré por donde ustedes rumbo a España.",
+    "versions": [
+      {
+        "text": "Así que, una vez cumplida esta tarea y entregado formalmente este fruto, pasaré por donde ustedes rumbo a España.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "En «entregado formalmente este fruto» faltaba el destinatario. El original dice «a ellos», es decir, a los santos de Jerusalén.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 45,

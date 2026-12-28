@@ -1,0 +1,96 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:34:20.736Z",
+ "signature": "abe369045f5822fb",
+ "findings": {
+  "es": [
+   {
+    "verseId": 9,
+    "quote": "Mar Rojo",
+    "replacement": "mar Rojo",
+    "type": "grammar",
+    "reason": "Según la ortografía académica, el sustantivo genérico «mar» se escribe con minúscula ante el nombre propio, igual que «monte Sinaí» en el versículo 13."
+   },
+   {
+    "verseId": 37,
+    "quote": "gran angustia.",
+    "replacement": "gran angustia».",
+    "type": "grammar",
+    "reason": "Falta la comilla de cierre de la oración abierta con « en el versículo 5; solo sobraría si el discurso continuara en el capítulo siguiente."
+   },
+   {
+    "verseId": 9,
+    "quote": "Mar Rojo",
+    "replacement": "mar Rojo",
+    "type": "grammar",
+    "reason": "Según la ortografía oficial, el sustantivo genérico «mar» se escribe con minúscula ante el nombre propio, como «monte Sinaí» en el versículo 13.",
+    "text": "es"
+   },
+   {
+    "verseId": 17,
+    "quote": "se propusieron volver a su esclavitud",
+    "replacement": "nombraron un jefe para volver a su esclavitud",
+    "type": "error",
+    "reason": "Se omite el jefe o caudillo que nombraron (וַיִּתְּנוּ־רֹאשׁ) para regresar a la esclavitud.",
+    "text": "es"
+   },
+   {
+    "verseId": 23,
+    "quote": "Multiplicaste sus hijos",
+    "replacement": "Multiplicaste a sus hijos",
+    "type": "grammar",
+    "reason": "Falta la preposición «a» ante el complemento directo de persona determinado.",
+    "text": "es"
+   },
+   {
+    "verseId": 26,
+    "quote": "cometieron así una terrible blasfemia",
+    "replacement": "cometieron grandes blasfemias",
+    "type": "error",
+    "reason": "El original está en plural (נֶאָצוֹת גְּדוֹלֹת), igual que en el versículo 18, y no habla de una sola blasfemia.",
+    "text": "es"
+   },
+   {
+    "verseId": 37,
+    "quote": "gran angustia.",
+    "replacement": "gran angustia».",
+    "type": "grammar",
+    "reason": "Falta la comilla de cierre del discurso abierto con « en el versículo 5, que termina aquí.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 9,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "»Viste la aflicción de nuestros padres en Egipto y escuchaste su clamor junto al mar Rojo.",
+   "type": "grammar",
+   "reason": "En «Mar Rojo», el sustantivo genérico «mar» llevaba mayúscula. La norma académica pide minúscula ante el nombre propio: «mar Rojo», igual que «monte Sinaí» en el versículo 13.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 37,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Su abundante cosecha va a los reyes que, por causa de nuestros pecados, has puesto sobre nosotros. Ellos dominan nuestros cuerpos y nuestro ganado como les place, y nosotros estamos en gran angustia».",
+   "type": "grammar",
+   "reason": "Faltaba la comilla de cierre después de «gran angustia». La oración que se abre con « en el versículo 5 termina aquí y no se cerraba en ningún lugar del capítulo.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 17: «se propusieron volver a su esclavitud» → «nombraron un jefe para volver a su esclavitud»: Se omite el jefe o caudillo que nombraron (וַיִּתְּנוּ־רֹאשׁ) para regresar a la esclavitud.",
+  "es 23: «Multiplicaste sus hijos» → «Multiplicaste a sus hijos»: Falta la preposición «a» ante el complemento directo de persona determinado.",
+  "es 26: «cometieron así una terrible blasfemia» → «cometieron grandes blasfemias»: El original está en plural (נֶאָצוֹת גְּדוֹלֹת), igual que en el versículo 18, y no habla de una sola blasfemia."
+ ],
+ "appliedAt": "2026-12-28T17:34:20.737Z",
+ "appliedSignature": "db6628d2a6bc8d5c"
+}

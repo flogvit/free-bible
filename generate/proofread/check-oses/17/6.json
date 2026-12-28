@@ -1,0 +1,166 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:34:22.188Z",
+ "signature": "e04b3adbbbe9b7cb",
+ "findings": {
+  "es": [
+   {
+    "verseId": 3,
+    "quote": "por esto?»",
+    "replacement": "por esto?».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre: el signo de interrogación interior no cierra la oración principal."
+   },
+   {
+    "verseId": 4,
+    "quote": "en el patio?»",
+    "replacement": "en el patio?».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre: el signo de interrogación interior no cierra la oración principal."
+   },
+   {
+    "verseId": 6,
+    "quote": "desea honrar?»",
+    "replacement": "desea honrar?».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre: el signo de interrogación interior no cierra la oración principal."
+   },
+   {
+    "verseId": 6,
+    "quote": "más que a mí?»",
+    "replacement": "más que a mí?».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre."
+   },
+   {
+    "verseId": 9,
+    "quote": "desea honrar!”»",
+    "replacement": "desea honrar!”».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre."
+   },
+   {
+    "verseId": 11,
+    "quote": "desea honrar!»",
+    "replacement": "desea honrar!».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre."
+   },
+   {
+    "verseId": 3,
+    "quote": "por esto?»",
+    "replacement": "por esto?».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio al final del enunciado aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 4,
+    "quote": "en el patio?»",
+    "replacement": "en el patio?».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio al final del enunciado aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 6,
+    "quote": "desea honrar?»",
+    "replacement": "desea honrar?».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio al final del enunciado aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 6,
+    "quote": "más que a mí?»",
+    "replacement": "más que a mí?».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio al final del enunciado aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 9,
+    "quote": "desea honrar!”»",
+    "replacement": "desea honrar!”».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio al final del enunciado aunque la cita termine en signo de exclamación.",
+    "text": "es"
+   },
+   {
+    "verseId": 11,
+    "quote": "desea honrar!»",
+    "replacement": "desea honrar!».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio al final del enunciado aunque la cita termine en signo de exclamación.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 3,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "El rey preguntó: «¿Qué honor o distinción se le concedió a Mardoqueo por esto?». Los servidores del rey respondieron: «No se hizo nada por él».",
+   "type": "grammar",
+   "reason": "Faltaba el punto tras las comillas en «por esto?»: el signo de interrogación de la cita no cierra la oración principal.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 4,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Entonces el rey dijo: «¿Quién está en el patio?». Ahora bien, Amán acababa de entrar en el patio exterior del palacio real para pedirle al rey que colgara a Mardoqueo en la horca que le tenía preparada.",
+   "type": "grammar",
+   "reason": "Faltaba el punto tras las comillas en «en el patio?»: el signo de interrogación de la cita no cierra la oración principal.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 6,
+   "confirmed": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "verse": "Cuando Amán entró, el rey le preguntó: «¿Qué debe hacerse por el hombre a quien el rey desea honrar?». Y Amán pensó para sus adentros: «¿A quién querrá honrar el rey más que a mí?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto tras las comillas en «desea honrar?» y en «más que a mí?»: el signo de interrogación de la cita no cierra la oración principal.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 9,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Que la vestidura y el caballo se entreguen a uno de los nobles más ilustres del rey, y que vistan al hombre a quien el rey desea honrar; que lo paseen a caballo por la plaza de la ciudad y vayan proclamando delante de él: “¡Así se hace con el hombre a quien el rey desea honrar!”».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final tras las comillas de cierre en «desea honrar!”»: el signo de exclamación de la cita no cierra la oración principal.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 11,
+   "confirmed": [
+    11,
+    12
+   ],
+   "verse": "Amán tomó la vestidura y el caballo, vistió a Mardoqueo y lo paseó a caballo por la plaza de la ciudad, proclamando delante de él: «¡Así se hace con el hombre a quien el rey desea honrar!».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final tras las comillas de cierre en «desea honrar!»: el signo de exclamación de la cita no cierra la oración principal.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:34:22.189Z",
+ "appliedSignature": "d9c688436ed95a4b"
+}

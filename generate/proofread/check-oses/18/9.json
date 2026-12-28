@@ -1,0 +1,76 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:34:47.088Z",
+ "signature": "99b0ce1e8becbf9c",
+ "findings": {
+  "es": [
+   {
+    "verseId": 12,
+    "quote": "“¿Qué haces?”",
+    "replacement": "“¿Qué haces?”?",
+    "type": "grammar",
+    "reason": "Falta el signo de cierre de la pregunta exterior «¿Quién le dirá…?»: se abren dos interrogaciones y solo se cierra una."
+   },
+   {
+    "verseId": 33,
+    "quote": "sobre los dos,",
+    "replacement": "sobre los dos.",
+    "type": "error",
+    "reason": "La coma enlaza el versículo 34 con «un árbitro», como si este fuera el sujeto de «aparte», cuando en hebreo empieza ahí una petición nueva referida a Dios."
+   },
+   {
+    "verseId": 34,
+    "quote": "que aparte de mí su vara",
+    "replacement": "Que Dios aparte de mí su vara",
+    "type": "error",
+    "reason": "El sujeto tácito apunta al árbitro y la vara parece ser suya, pero en el original es Dios quien debe apartar su propia vara."
+   },
+   {
+    "verseId": 12,
+    "quote": "“¿Qué haces?”",
+    "replacement": "“¿Qué haces?”?",
+    "type": "grammar",
+    "reason": "Falta el signo de cierre de la pregunta exterior que se abre en «¿Quién le dirá».",
+    "text": "es"
+   },
+   {
+    "verseId": 33,
+    "quote": "sobre los dos,",
+    "replacement": "sobre los dos.",
+    "type": "error",
+    "reason": "La coma enlaza el versículo 34 como relativo de «árbitro», pero en el original empieza allí un deseo nuevo cuyo sujeto es Dios.",
+    "text": "es"
+   },
+   {
+    "verseId": 34,
+    "quote": "que aparte de mí su vara",
+    "replacement": "Que Dios aparte de mí su vara",
+    "type": "error",
+    "reason": "El sujeto tácito remite al árbitro, como si la vara y el terror fueran suyos; en el original es Dios quien debe apartar su propia vara.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 12,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Si arrebata algo, ¿quién se lo impedirá? ¿Quién le dirá: “¿Qué haces?”?",
+   "type": "grammar",
+   "reason": "En «¿Quién le dirá: “¿Qué haces?”» se abrían dos preguntas y solo se cerraba una. Se ha añadido el signo de cierre de la pregunta exterior.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 33: «sobre los dos,» → «sobre los dos.»: La coma enlaza el versículo 34 con «un árbitro», como si este fuera el sujeto de «aparte», cuando en hebreo empieza ahí una petición nueva referida a Dios.",
+  "es 33: «sobre los dos,» → «sobre los dos.»: La coma enlaza el versículo 34 como relativo de «árbitro», pero en el original empieza allí un deseo nuevo cuyo sujeto es Dios.",
+  "es 34: «que aparte de mí su vara» → «Que Dios aparte de mí su vara»: El sujeto tácito apunta al árbitro y la vara parece ser suya, pero en el original es Dios quien debe apartar su propia vara.",
+  "es 34: «que aparte de mí su vara» → «Que Dios aparte de mí su vara»: El sujeto tácito remite al árbitro, como si la vara y el terror fueran suyos; en el original es Dios quien debe apartar su propia vara."
+ ],
+ "appliedAt": "2026-12-28T17:34:47.093Z",
+ "appliedSignature": "2329068cb8923f4c"
+}

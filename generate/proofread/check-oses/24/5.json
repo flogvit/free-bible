@@ -1,0 +1,86 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:43:23.510Z",
+ "signature": "b279e81856652b37",
+ "findings": {
+  "es": [
+   {
+    "verseId": 13,
+    "quote": "anuncian!»",
+    "replacement": "anuncian!».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque el texto citado termine en signo de exclamación."
+   },
+   {
+    "verseId": 14,
+    "quote": "Por haber hablado así",
+    "replacement": "Por haber hablado ustedes así",
+    "type": "error",
+    "reason": "Sin sujeto expreso, el infinitivo se entiende referido a «yo» (Dios), pero el hebreo dice que son ustedes quienes han hablado así."
+   },
+   {
+    "verseId": 14,
+    "quote": "devore.",
+    "replacement": "devore».",
+    "type": "grammar",
+    "reason": "Las comillas abiertas en «Por haber hablado así» no se cierran nunca."
+   },
+   {
+    "verseId": 13,
+    "quote": "anuncian!»",
+    "replacement": "anuncian!».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de exclamación.",
+    "text": "es"
+   },
+   {
+    "verseId": 14,
+    "quote": "Por haber hablado así",
+    "replacement": "Por haber hablado ustedes así",
+    "type": "error",
+    "reason": "El original dice «ustedes han hablado» (plural); sin sujeto expreso, la frase se entiende como si quien habló así fuera el «yo» de Dios.",
+    "text": "es"
+   },
+   {
+    "verseId": 18,
+    "quote": "del todo.",
+    "replacement": "del todo».",
+    "type": "grammar",
+    "reason": "Las comillas del discurso del Señor abiertas en el versículo 14 no se cierran nunca; deben cerrarse aquí, antes de las nuevas comillas del versículo 19.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 13,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Los profetas son viento, y en ellos no hay palabra alguna. ¡Que les pase a ellos lo que anuncian!».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final después de las comillas de cierre en «anuncian!». El punto es obligatorio aunque la cita termine en signo de exclamación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 14,
+   "confirmed": [
+    3,
+    4,
+    5
+   ],
+   "verse": "Por eso, así dice el Señor, Dios de los ejércitos: «Por haber hablado ustedes así, yo pongo mis palabras en tu boca como fuego, y este pueblo será la leña que el fuego devore».",
+   "type": "error",
+   "reason": "En «Por haber hablado así, yo pongo» parecía que era Dios quien había hablado así, pero el hebreo dice «ustedes han hablado». Además, las comillas abiertas en este versículo no se cerraban nunca.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 18: «del todo.» → «del todo».»: Las comillas del discurso del Señor abiertas en el versículo 14 no se cierran nunca; deben cerrarse aquí, antes de las nuevas comillas del versículo 19."
+ ],
+ "appliedAt": "2026-12-28T17:43:23.511Z",
+ "appliedSignature": "193a25ab45d62ac9"
+}

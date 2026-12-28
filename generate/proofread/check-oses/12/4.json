@@ -1,0 +1,71 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:30:14.855Z",
+ "signature": "162e665bc0f1dbcc",
+ "findings": {
+  "es": [
+   {
+    "verseId": 13,
+    "quote": "ejército?\"",
+    "replacement": "ejército?\".",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 13,
+    "quote": "Yo vivo tranquila entre los míos",
+    "replacement": "Yo vivo entre los míos",
+    "type": "error",
+    "reason": "«Tranquila» es un añadido: el hebreo solo dice «yo habito en medio de mi pueblo».",
+    "text": "es"
+   },
+   {
+    "verseId": 26,
+    "quote": "—Corre ahora",
+    "replacement": "Corre ahora",
+    "type": "grammar",
+    "reason": "Eliseo sigue hablando desde el versículo 25, y la raya de apertura indica por error un cambio de interlocutor.",
+    "text": "es"
+   },
+   {
+    "verseId": 26,
+    "quote": "el niño?\"",
+    "replacement": "el niño?\".",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 13,
+   "confirmed": [
+    1
+   ],
+   "verse": "Eliseo le dijo a Guejazí: —Dile: \"Te has tomado por nosotros todas estas molestias; ¿qué puedo hacer por ti? ¿Quieres que hable en tu favor al rey o al jefe del ejército?\". Ella respondió: —Yo vivo tranquila entre los míos.",
+   "type": "grammar",
+   "reason": "Faltaba el punto tras las comillas de cierre en «ejército?\"». La ortografía lo exige aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 26,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Corre ahora a su encuentro y pregúntale: \"¿Estás bien tú? ¿Está bien tu marido? ¿Está bien el niño?\". Ella respondió: —Todo está bien.",
+   "type": "grammar",
+   "reason": "La raya de «—Corre ahora» indicaba por error un cambio de interlocutor, aunque Eliseo sigue hablando desde el versículo 25. Además, faltaba el punto tras las comillas de cierre en «el niño?\"».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 13: «Yo vivo tranquila entre los míos» → «Yo vivo entre los míos»: «Tranquila» es un añadido: el hebreo solo dice «yo habito en medio de mi pueblo»."
+ ],
+ "appliedAt": "2026-12-28T17:30:14.856Z",
+ "appliedSignature": "7c51f59429a9024a"
+}

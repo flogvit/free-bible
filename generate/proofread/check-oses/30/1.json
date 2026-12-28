@@ -1,0 +1,42 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:49:13.182Z",
+ "signature": "28165cdbb2d372aa",
+ "findings": {
+  "es": [
+   {
+    "verseId": 2,
+    "quote": "Sión",
+    "replacement": "Sion",
+    "type": "grammar",
+    "reason": "Según la ortografía académica vigente (2010), «Sion» es monosílabo a efectos ortográficos y se escribe sin tilde."
+   },
+   {
+    "verseId": 11,
+    "quote": "su ira desgarró sin tregua y mantuvo su furor para siempre",
+    "replacement": "su ira desgarró sin tregua, y él mantuvo su furor para siempre",
+    "type": "error",
+    "reason": "El sujeto tácito de «mantuvo» pasa a ser «su ira», cuando en el original es Edom quien guarda su furor para siempre.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 2,
+   "confirmed": [
+    1
+   ],
+   "verse": "Dijo: «El Señor rugirá desde Sion, desde Jerusalén hará oír su voz; los pastizales de los pastores se marchitarán y la cumbre del Carmelo se secará».",
+   "type": "grammar",
+   "reason": "«Sión» llevaba una tilde que no corresponde: según la ortografía académica vigente, «Sion» se considera monosílabo y se escribe sin tilde.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 11: «su ira desgarró sin tregua y mantuvo su furor para siempre» → «su ira desgarró sin tregua, y él mantuvo su furor para siempre»: El sujeto tácito de «mantuvo» pasa a ser «su ira», cuando en el original es Edom quien guarda su furor para siempre."
+ ],
+ "appliedAt": "2026-12-28T17:49:13.189Z",
+ "appliedSignature": "4bd6f52ef8ca1f8a"
+}

@@ -1,0 +1,168 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:50:35.685Z",
+ "signature": "fa068f8d9a37c8c1",
+ "findings": {
+  "es": [
+   {
+    "verseId": 6,
+    "quote": "consultaron.»",
+    "replacement": "consultaron».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 11,
+    "quote": "aniquilada la gente",
+    "replacement": "aniquilada toda la gente",
+    "type": "error",
+    "reason": "Falta «toda»: el hebreo dice «todo el pueblo» (כָּל־עַם)."
+   },
+   {
+    "verseId": 12,
+    "quote": "mal.”",
+    "replacement": "mal”.",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 13,
+    "quote": "vino.»",
+    "replacement": "vino».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 18,
+    "quote": "Señor.»",
+    "replacement": "Señor».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 4,
+    "quote": "sus ministros",
+    "replacement": "los sacerdotes",
+    "type": "error",
+    "reason": "El hebreo dice «hakkohanim», los sacerdotes; «sus ministros» cambia el sentido y añade un posesivo que no está en el original.",
+    "text": "es"
+   },
+   {
+    "verseId": 6,
+    "quote": "consultaron.»",
+    "replacement": "consultaron».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 11,
+    "quote": "aniquilada la gente de los mercaderes",
+    "replacement": "aniquilada toda la gente de los mercaderes",
+    "type": "error",
+    "reason": "Falta «toda»: el hebreo dice «kol-am», todo el pueblo de mercaderes.",
+    "text": "es"
+   },
+   {
+    "verseId": 12,
+    "quote": "mal.”",
+    "replacement": "mal”.",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 13,
+    "quote": "vino.»",
+    "replacement": "vino».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 18,
+    "quote": "Señor.»",
+    "replacement": "Señor».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 4,
+   "confirmed": [
+    1
+   ],
+   "verse": "Extenderé mi mano contra Judá y contra todos los habitantes de Jerusalén. Borraré de este lugar todo rastro de Baal, y el nombre de sus ministros idólatras junto con los sacerdotes;",
+   "type": "error",
+   "reason": "El hebreo nombra al final a «los sacerdotes», pero «sus ministros» los presentaba como simples ayudantes de los sacerdotes idólatras. Para no repetir «sacerdotes», el primer grupo se llama ahora «ministros idólatras».",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 6,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "a los que se han apartado del Señor, y a los que no buscaron al Señor ni lo consultaron».",
+   "type": "grammar",
+   "reason": "En español el punto se escribe después de las comillas de cierre; en «consultaron.»» estaba delante de ellas.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 11,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Giman, habitantes del Barrio del Mortero, porque ha sido aniquilada toda la gente de los mercaderes; han sido exterminados todos los que pesaban la plata.",
+   "type": "error",
+   "reason": "En «aniquilada la gente de los mercaderes» faltaba «toda»: el hebreo dice «todo el pueblo».",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 12,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "En aquel tiempo registraré Jerusalén con lámparas y castigaré a los hombres apoltronados como vino en su sedimento, a los que se dicen en su corazón: “El Señor no hará ni bien ni mal”.",
+   "type": "grammar",
+   "reason": "En español el punto se escribe después de las comillas de cierre; en «mal.”» estaba delante de ellas.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 13,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Sus riquezas quedarán saqueadas y sus casas en ruinas. Construirán casas, pero no las habitarán; plantarán viñas, pero no beberán su vino».",
+   "type": "grammar",
+   "reason": "En español el punto se escribe después de las comillas de cierre; en «vino.»» estaba delante de ellas.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 18,
+   "confirmed": [
+    10,
+    11
+   ],
+   "verse": "Ni su plata ni su oro podrán salvarlos en el día de la ira del Señor». En el fuego de su celo será consumida toda la tierra, pues acabará de golpe con todos los habitantes del país.",
+   "type": "grammar",
+   "reason": "En español el punto se escribe después de las comillas de cierre; en «Señor.»» estaba delante de ellas.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:50:35.686Z",
+ "appliedSignature": "d30b2b41b5f60445"
+}

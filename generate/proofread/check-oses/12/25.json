@@ -1,0 +1,43 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:31:03.286Z",
+ "signature": "c1585c9472be6eb6",
+ "findings": {
+  "es": [
+   {
+    "verseId": 16,
+    "quote": "el mar y las bases",
+    "replacement": "el único mar y las bases",
+    "type": "error",
+    "reason": "Falta el numeral «uno» del original (הַיָּם הָאֶחָד), que contrasta con las dos columnas.",
+    "text": "es"
+   },
+   {
+    "verseId": 17,
+    "quote": "Cada columna medía",
+    "replacement": "La primera columna medía",
+    "type": "error",
+    "reason": "El original habla de una sola columna (הָעַמּוּד הָאֶחָד) y luego de la segunda; «cada» ya incluye a ambas y contradice la frase final.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 17,
+   "confirmed": [
+    2
+   ],
+   "verse": "La primera columna medía dieciocho codos de altura, y encima tenía un capitel de bronce de tres codos de alto, rodeado de una red con granadas, todo de bronce. Lo mismo ocurría con la segunda columna y su red.",
+   "type": "error",
+   "reason": "El original describe primero una sola columna y después dice que la segunda era igual. «Cada columna» ya abarcaba las dos y no concordaba con la frase final sobre «la segunda columna».",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [
+  "es 16: «el mar y las bases» → «el único mar y las bases»: Falta el numeral «uno» del original (הַיָּם הָאֶחָד), que contrasta con las dos columnas."
+ ],
+ "appliedAt": "2026-12-28T17:31:03.287Z",
+ "appliedSignature": "a10d66b5e1badbfd"
+}

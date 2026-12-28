@@ -1,0 +1,86 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:15:50.843Z",
+ "signature": "9118de403cc5c405",
+ "findings": {
+  "es": [
+   {
+    "verseId": 15,
+    "quote": "«¡Vive el Señor!»",
+    "replacement": "«¡Vive el Señor!».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de exclamación."
+   },
+   {
+    "verseId": 18,
+    "quote": "Su bebida los ha degradado",
+    "replacement": "Se les acabó la bebida",
+    "type": "error",
+    "reason": "El verbo hebreo סָר es intransitivo y significa que la bebida se ha ido o acabado; no dice que la bebida los haya degradado."
+   },
+   {
+    "verseId": 19,
+    "quote": "El viento la envolverá",
+    "replacement": "El viento los envolverá",
+    "type": "error",
+    "reason": "El pronombre «la» carece de referente correcto en español y parece remitir a «la deshonra» del versículo anterior, cuando se trata del pueblo."
+   },
+   {
+    "verseId": 15,
+    "quote": "«¡Vive el Señor!»",
+    "replacement": "«¡Vive el Señor!».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de exclamación.",
+    "text": "es"
+   },
+   {
+    "verseId": 18,
+    "quote": "Su bebida los ha degradado",
+    "replacement": "Su bebida se ha agriado",
+    "type": "error",
+    "reason": "En el original la bebida es la que se echa a perder o se acaba (סָר סָבְאָם); no dice que la bebida degrade a las personas.",
+    "text": "es"
+   },
+   {
+    "verseId": 19,
+    "quote": "la envolverá",
+    "replacement": "los envolverá",
+    "type": "error",
+    "reason": "El pronombre «la» no tiene antecedente femenino adecuado y parece remitir a «la deshonra» del versículo anterior, cuando se refiere al pueblo.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 15,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Si tú, Israel, te prostituyes, ¡que Judá no se haga culpable! No vayan a Guilgal, no suban a Bet Avén, ni juren: «¡Vive el Señor!».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final tras las comillas de cierre en «¡Vive el Señor!». La ortografía lo exige aunque la cita termine en signo de exclamación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 18,
+   "confirmed": [
+    3
+   ],
+   "verse": "Se les acabó la bebida; se entregan sin freno a la prostitución; sus jefes aman la deshonra.",
+   "type": "error",
+   "reason": "El texto decía «Su bebida los ha degradado», pero en hebreo el verbo no tiene complemento: es la bebida la que se va o se acaba. No se dice que la bebida degrade al pueblo.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 18: «Su bebida los ha degradado» → «Su bebida se ha agriado»: En el original la bebida es la que se echa a perder o se acaba (סָר סָבְאָם); no dice que la bebida degrade a las personas.",
+  "es 19: «El viento la envolverá» → «El viento los envolverá»: El pronombre «la» carece de referente correcto en español y parece remitir a «la deshonra» del versículo anterior, cuando se trata del pueblo.",
+  "es 19: «la envolverá» → «los envolverá»: El pronombre «la» no tiene antecedente femenino adecuado y parece remitir a «la deshonra» del versículo anterior, cuando se refiere al pueblo."
+ ],
+ "appliedAt": "2026-12-28T17:48:30.729Z",
+ "appliedSignature": "53a1ef9380c2b2df"
+}

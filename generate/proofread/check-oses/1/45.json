@@ -1,0 +1,62 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:18:35.622Z",
+ "signature": "951c541d877e775e",
+ "findings": {
+  "es": [
+   {
+    "verseId": 19,
+    "quote": "“Lleven de Egipto",
+    "replacement": "“Hagan esto: lleven de Egipto",
+    "type": "error",
+    "reason": "Falta la cláusula «hagan esto» (זֹאת עֲשׂוּ) del original.",
+    "text": "es"
+   },
+   {
+    "verseId": 19,
+    "quote": "traigan también a su padre",
+    "replacement": "traigan también a su padre y vengan",
+    "type": "error",
+    "reason": "Falta el último verbo del original, «y vengan» (וּבָאתֶם).",
+    "text": "es"
+   },
+   {
+    "verseId": 23,
+    "quote": "para el camino",
+    "replacement": "para el viaje de su padre",
+    "type": "error",
+    "reason": "Se omite «para su padre» (לְאָבִיו): los alimentos eran para el viaje del padre, no para el de los hermanos.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 19,
+   "confirmed": [
+    2
+   ],
+   "verse": "Y tú tienes esta orden: “Lleven de Egipto carretas para sus niños y sus mujeres, y traigan también a su padre y vengan.",
+   "type": "error",
+   "reason": "La frase «traigan también a su padre» dejaba sin traducir el último verbo del hebreo, «y vengan», con el que el faraón invita a toda la familia a venir.",
+   "oldDefensible": true
+  },
+  {
+   "text": "es",
+   "verseId": 23,
+   "confirmed": [
+    3
+   ],
+   "verse": "A su padre le envió diez asnos cargados con lo mejor de Egipto y diez asnas cargadas de grano, pan y alimentos para el viaje de su padre.",
+   "type": "error",
+   "reason": "La expresión «para el camino» omitía las palabras «para su padre» del hebreo. Los alimentos estaban destinados al viaje del padre a Egipto.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 19: «“Lleven de Egipto» → «“Hagan esto: lleven de Egipto»: Falta la cláusula «hagan esto» (זֹאת עֲשׂוּ) del original."
+ ],
+ "appliedAt": "2026-12-28T17:18:35.623Z",
+ "appliedSignature": "ab55a98fb8e00cdb"
+}

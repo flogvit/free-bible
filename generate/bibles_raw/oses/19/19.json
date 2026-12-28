@@ -33,7 +33,7 @@
     "bookId": 19,
     "chapterId": 19,
     "verseId": 6,
-    "text": "Y él sale como un novio de su cámara nupcial, y se alegra como un valiente al recorrer su camino.",
+    "text": "y él sale como un novio de su cámara nupcial, y se alegra como un valiente al recorrer su camino.",
     "versions": [
       {
         "text": "y él sale como un novio de su alcoba, y se alegra como un valiente al recorrer su camino.",
@@ -41,6 +41,13 @@
         "severity": "minor",
         "explanation": "חֻפָּה designa el dosel o la cámara nupcial, no simplemente un dormitorio; «cámara nupcial» conserva la imagen de la boda. También conviene iniciar el versículo con mayúscula, ya que forma una unidad propia en la lectura.",
         "alternative": true
+      },
+      {
+        "text": "Y él sale como un novio de su cámara nupcial, y se alegra como un valiente al recorrer su camino.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "El versículo anterior termina en coma y la oración continúa aquí, por lo que «Y él sale» no debía llevar mayúscula inicial.",
+        "alternative": false
       }
     ]
   },
@@ -72,13 +79,20 @@
     "bookId": 19,
     "chapterId": 19,
     "verseId": 11,
-    "text": "Son más deseables que el oro, más que el oro más fino; más dulces que la miel, más que la miel que destila del panal.",
+    "text": "Son más deseables que el oro, más que mucho oro fino; más dulces que la miel, más que la miel que destila del panal.",
     "versions": [
       {
         "text": "Son más deseables que el oro, más que mucho oro fino; más dulces que la miel que destila del panal.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "«más que mucho oro fino» resulta pesado para la lectura oral. Además, el hebreo distingue dos términos («miel» y «lo que destila del panal»), y la versión actual los fusiona en uno solo, perdiendo el paralelismo doble del versículo.",
+        "alternative": false
+      },
+      {
+        "text": "Son más deseables que el oro, más que el oro más fino; más dulces que la miel, más que la miel que destila del panal.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Más que el oro más fino» omitía la palabra hebrea que significa «mucho». El original habla de gran cantidad de oro fino, no del oro de mayor calidad.",
         "alternative": false
       }
     ]

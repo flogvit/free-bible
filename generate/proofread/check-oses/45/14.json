@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:57:00.431Z",
+ "signature": "924bfe31c76e15dd",
+ "findings": {
+  "es": [
+   {
+    "verseId": 21,
+    "quote": "tu hermano",
+    "replacement": "tu hermano, lo escandalice o lo debilite",
+    "type": "error",
+    "reason": "Falta la traducción de «ἢ σκανδαλίζεται ἢ ἀσθενεῖ» (o se escandaliza o se debilita), presente en el original."
+   },
+   {
+    "verseId": 14,
+    "quote": "Yo sé, y estoy convencido en el Señor Jesús, de que",
+    "replacement": "Yo sé y estoy convencido en el Señor Jesús de que",
+    "type": "grammar",
+    "reason": "Las comas convierten «y estoy convencido…» en un inciso y dejan la construcción incorrecta «Yo sé de que» (dequeísmo).",
+    "text": "es"
+   },
+   {
+    "verseId": 15,
+    "quote": "sufre daño",
+    "replacement": "se entristece",
+    "type": "error",
+    "reason": "El griego λυπεῖται significa «se entristece, se aflige», no «sufre daño».",
+    "text": "es"
+   },
+   {
+    "verseId": 21,
+    "quote": "haga tropezar a tu hermano",
+    "replacement": "haga tropezar, caer o debilitarse a tu hermano",
+    "type": "error",
+    "reason": "Faltan los dos últimos verbos del original, ἢ σκανδαλίζεται ἢ ἀσθενεῖ («o cae o se debilita»).",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 14,
+   "confirmed": [
+    1
+   ],
+   "verse": "Yo sé, y estoy convencido de ello en el Señor Jesús, que nada es impuro en sí mismo; pero si alguien considera que algo es impuro, para él lo es.",
+   "type": "grammar",
+   "reason": "Con «y estoy convencido en el Señor Jesús» entre comas, la frase principal quedaba como «Yo sé de que», construcción incorrecta (dequeísmo). El verbo «saber» pide aquí «que», no «de que».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 15: «sufre daño» → «se entristece»: El griego λυπεῖται significa «se entristece, se aflige», no «sufre daño».",
+  "es 21: «tu hermano» → «tu hermano, lo escandalice o lo debilite»: Falta la traducción de «ἢ σκανδαλίζεται ἢ ἀσθενεῖ» (o se escandaliza o se debilita), presente en el original.",
+  "es 21: «haga tropezar a tu hermano» → «haga tropezar, caer o debilitarse a tu hermano»: Faltan los dos últimos verbos del original, ἢ σκανδαλίζεται ἢ ἀσθενεῖ («o cae o se debilita»)."
+ ],
+ "appliedAt": "2026-12-28T17:57:00.431Z",
+ "appliedSignature": "8de02ec999d2406e"
+}

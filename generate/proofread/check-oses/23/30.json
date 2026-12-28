@@ -1,0 +1,33 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:41:35.361Z",
+ "signature": "dac953d42520014a",
+ "findings": {
+  "es": [
+   {
+    "verseId": 3,
+    "quote": "será su vergüenza, y el amparo de la sombra de Egipto, su humillación",
+    "replacement": "será para ustedes vergüenza, y el amparo de la sombra de Egipto, humillación",
+    "type": "error",
+    "reason": "El original dice «para ustedes» (לָכֶם), pero «su», tras la tercera persona del versículo 2 y junto a «faraón», se entiende como «de ellos» o «de él» y se pierde el paso a la segunda persona.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 3,
+   "confirmed": [
+    1
+   ],
+   "verse": "Pero la fuerza del faraón será para ustedes vergüenza, y el amparo de la sombra de Egipto, humillación.",
+   "type": "error",
+   "reason": "El original se dirige directamente al pueblo: «para ustedes». Con «su vergüenza» y «su humillación», después de la tercera persona del versículo 2, se entendía «de ellos» o «del faraón».",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:41:35.362Z",
+ "appliedSignature": "c0400dd81dcf2b69"
+}

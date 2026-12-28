@@ -1,0 +1,69 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:51:29.858Z",
+ "signature": "815a231787d0ea77",
+ "findings": {
+  "es": [
+   {
+    "verseId": 5,
+    "quote": "que les encanta",
+    "replacement": "a quienes les encanta",
+    "type": "grammar",
+    "reason": "Falta la preposición «a» ante el relativo, que es complemento indirecto de «encanta»."
+   },
+   {
+    "verseId": 5,
+    "quote": "que les encanta orar",
+    "replacement": "a quienes les encanta orar",
+    "type": "grammar",
+    "reason": "El relativo es complemento indirecto de «encantar» y exige la preposición «a»: «a quienes les encanta».",
+    "text": "es"
+   },
+   {
+    "verseId": 8,
+    "quote": "su Padre sabe lo que necesitan",
+    "replacement": "el Padre de ustedes sabe lo que ustedes necesitan",
+    "type": "error",
+    "reason": "Tras «ellos», «su Padre» y «necesitan» apuntan a los paganos, pero el original dice «el Padre de ustedes» (ὁ πατὴρ ὑμῶν).",
+    "text": "es"
+   },
+   {
+    "verseId": 26,
+    "quote": "su Padre celestial las alimenta",
+    "replacement": "el Padre celestial de ustedes las alimenta",
+    "type": "error",
+    "reason": "«Su» remite a las aves, sujeto de la oración anterior, pero el original dice «el Padre de ustedes» (ὁ πατὴρ ὑμῶν).",
+    "text": "es"
+   },
+   {
+    "verseId": 32,
+    "quote": "su Padre celestial sabe",
+    "replacement": "el Padre celestial de ustedes sabe",
+    "type": "error",
+    "reason": "«Su» remite a los paganos, sujeto de la oración anterior, pero el original dice «el Padre de ustedes» (ὁ πατὴρ ὑμῶν).",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 5,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Y cuando oren, no sean como los hipócritas, a quienes les encanta orar de pie en las sinagogas y en las esquinas de las plazas para que la gente los vea. Les aseguro que ya tienen su recompensa.",
+   "type": "grammar",
+   "reason": "En «que les encanta orar» faltaba la preposición «a» ante el relativo, que es complemento indirecto de «encantar». Lo correcto es «a quienes les encanta orar».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 8: «su Padre sabe lo que necesitan» → «el Padre de ustedes sabe lo que ustedes necesitan»: Tras «ellos», «su Padre» y «necesitan» apuntan a los paganos, pero el original dice «el Padre de ustedes» (ὁ πατὴρ ὑμῶν).",
+  "es 26: «su Padre celestial las alimenta» → «el Padre celestial de ustedes las alimenta»: «Su» remite a las aves, sujeto de la oración anterior, pero el original dice «el Padre de ustedes» (ὁ πατὴρ ὑμῶν).",
+  "es 32: «su Padre celestial sabe» → «el Padre celestial de ustedes sabe»: «Su» remite a los paganos, sujeto de la oración anterior, pero el original dice «el Padre de ustedes» (ὁ πατὴρ ὑμῶν)."
+ ],
+ "appliedAt": "2026-12-28T17:51:29.859Z",
+ "appliedSignature": "f8388458f76a6946"
+}

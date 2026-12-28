@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:27:31.148Z",
+ "signature": "73ebc62b2dc82224",
+ "findings": {
+  "es": [
+   {
+    "verseId": 5,
+    "quote": "real?»",
+    "replacement": "real?».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 5,
+    "quote": "real?»",
+    "replacement": "real?».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio según la norma académica aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 8,
+    "quote": "desde Sur hasta Egipto",
+    "replacement": "hacia Sur y hasta Egipto",
+    "type": "error",
+    "reason": "El hebreo «bo'aja shura» significa «en dirección a Sur», no «desde Sur»: Sur es el punto hacia el que se extiende la región, no su punto de partida.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 5,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "David le dijo a Aquis: «Si de veras cuento con tu favor, dame un lugar en alguna de las ciudades del campo para que me establezca allí. ¿Por qué ha de vivir tu siervo contigo en la ciudad real?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final después de las comillas de cierre en «la ciudad real?»». La norma académica lo exige aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 8,
+   "confirmed": [
+    3
+   ],
+   "verse": "David y sus hombres solían salir a hacer incursiones contra los gesuritas, los gizritas y los amalecitas, pueblos que desde tiempos antiguos habitaban la región que se extiende hacia Sur y hasta Egipto.",
+   "type": "error",
+   "reason": "El texto decía «desde Sur hasta Egipto», como si la región comenzara en Sur. El hebreo dice que se extiende en dirección a Sur y hasta la tierra de Egipto.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:27:31.149Z",
+ "appliedSignature": "bbf8e2ff140472f9"
+}

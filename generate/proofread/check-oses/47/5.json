@@ -1,0 +1,111 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:57:36.802Z",
+ "signature": "ef8d5d13bc33856f",
+ "findings": {
+  "es": [
+   {
+    "verseId": 11,
+    "quote": "vuestras conciencias",
+    "replacement": "las conciencias de ustedes",
+    "type": "grammar",
+    "reason": "El posesivo «vuestras» corresponde a vosotros; el español de Latinoamérica exige la forma de ustedes."
+   },
+   {
+    "verseId": 12,
+    "quote": "a vosotros, sino daros ocasión de sentiros orgullosos de nosotros, y así podréis responder",
+    "replacement": "a ustedes, sino darles ocasión de sentirse orgullosos de nosotros, y así podrán responder",
+    "type": "grammar",
+    "reason": "«Vosotros», «daros», «sentiros» y «podréis» son formas de vosotros; deben ir en ustedes."
+   },
+   {
+    "verseId": 13,
+    "quote": "vosotros",
+    "replacement": "ustedes",
+    "type": "grammar",
+    "reason": "Se usa «vosotros» en lugar de «ustedes», que es la forma del español de Latinoamérica."
+   },
+   {
+    "verseId": 20,
+    "quote": "os rogamos: dejaos reconciliar",
+    "replacement": "les rogamos: déjense reconciliar",
+    "type": "grammar",
+    "reason": "«Os» y el imperativo «dejaos» son formas de vosotros; deben ir en ustedes."
+   },
+   {
+    "verseId": 2,
+    "quote": "aquella morada celestial",
+    "replacement": "nuestra morada celestial",
+    "type": "error",
+    "reason": "Se omite el posesivo ἡμῶν («nuestra») del original.",
+    "text": "es"
+   },
+   {
+    "verseId": 11,
+    "quote": "ante vuestras conciencias",
+    "replacement": "ante las conciencias de ustedes",
+    "type": "grammar",
+    "reason": "«Vuestras» es forma de vosotros; el texto latinoamericano exige ustedes.",
+    "text": "es"
+   },
+   {
+    "verseId": 12,
+    "quote": "a vosotros, sino daros ocasión de sentiros orgullosos",
+    "replacement": "a ustedes, sino darles ocasión de sentirse orgullosos",
+    "type": "grammar",
+    "reason": "«Vosotros», «daros» y «sentiros» son formas de vosotros; corresponde ustedes.",
+    "text": "es"
+   },
+   {
+    "verseId": 12,
+    "quote": "podréis",
+    "replacement": "podrán",
+    "type": "grammar",
+    "reason": "«Podréis» es forma verbal de vosotros; corresponde ustedes.",
+    "text": "es"
+   },
+   {
+    "verseId": 13,
+    "quote": "por vosotros",
+    "replacement": "por ustedes",
+    "type": "grammar",
+    "reason": "«Vosotros» no se usa en el español latinoamericano; corresponde ustedes.",
+    "text": "es"
+   },
+   {
+    "verseId": 20,
+    "quote": "os rogamos: dejaos reconciliar",
+    "replacement": "les rogamos: déjense reconciliar",
+    "type": "grammar",
+    "reason": "«Os» y «dejaos» son formas de vosotros; corresponde ustedes.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 2,
+   "confirmed": [
+    1
+   ],
+   "verse": "Y en verdad, mientras tanto, gemimos anhelando ser revestidos de nuestra morada celestial,",
+   "type": "error",
+   "reason": "La expresión «aquella morada celestial» omitía el posesivo del original griego, que dice «nuestra» morada.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [
+  "es 11: «vuestras conciencias» → «las conciencias de ustedes»: El posesivo «vuestras» corresponde a vosotros; el español de Latinoamérica exige la forma de ustedes.",
+  "es 11: «ante vuestras conciencias» → «ante las conciencias de ustedes»: «Vuestras» es forma de vosotros; el texto latinoamericano exige ustedes.",
+  "es 12: «a vosotros, sino daros ocasión de sentiros orgullosos de nosotros, y así podréis responder» → «a ustedes, sino darles ocasión de sentirse orgullosos de nosotros, y así podrán responder»: «Vosotros», «daros», «sentiros» y «podréis» son formas de vosotros; deben ir en ustedes.",
+  "es 12: «a vosotros, sino daros ocasión de sentiros orgullosos» → «a ustedes, sino darles ocasión de sentirse orgullosos»: «Vosotros», «daros» y «sentiros» son formas de vosotros; corresponde ustedes.",
+  "es 12: «podréis» → «podrán»: «Podréis» es forma verbal de vosotros; corresponde ustedes.",
+  "es 13: «vosotros» → «ustedes»: Se usa «vosotros» en lugar de «ustedes», que es la forma del español de Latinoamérica.",
+  "es 13: «por vosotros» → «por ustedes»: «Vosotros» no se usa en el español latinoamericano; corresponde ustedes.",
+  "es 20: «os rogamos: dejaos reconciliar» → «les rogamos: déjense reconciliar»: «Os» y el imperativo «dejaos» son formas de vosotros; deben ir en ustedes.",
+  "es 20: «os rogamos: dejaos reconciliar» → «les rogamos: déjense reconciliar»: «Os» y «dejaos» son formas de vosotros; corresponde ustedes."
+ ],
+ "appliedAt": "2026-12-28T17:57:36.803Z",
+ "appliedSignature": "6df42467cc023afe"
+}

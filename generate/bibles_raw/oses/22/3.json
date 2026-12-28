@@ -15,19 +15,35 @@
     "bookId": 22,
     "chapterId": 3,
     "verseId": 3,
-    "text": "Me hallaron los guardias que rondan la ciudad: «¿Han visto al que ama mi alma?»"
+    "text": "Me hallaron los guardias que rondan la ciudad: «¿Han visto al que ama mi alma?».",
+    "versions": [
+      {
+        "text": "Me hallaron los guardias que rondan la ciudad: «¿Han visto al que ama mi alma?»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Faltaba el punto final después de las comillas de cierre en «¿Han visto al que ama mi alma?». La ortografía lo exige aunque la cita termine en signo de interrogación.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 22,
     "chapterId": 3,
     "verseId": 4,
-    "text": "Apenas los había pasado, cuando encontré al que ama mi alma. Lo sujeté y no lo solté hasta llevarlo a la casa de mi madre, a la alcoba de la que me dio a luz.",
+    "text": "Apenas los había pasado, cuando encontré al que ama mi alma. Lo sujeté y no lo solté hasta llevarlo a la casa de mi madre, a la alcoba de la que me concibió.",
     "versions": [
       {
         "text": "Apenas los había pasado, cuando encontré al que ama mi alma. Lo así y no lo solté hasta llevarlo a la casa de mi madre, a la alcoba de la que me dio a luz.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "«Lo así» (de asir) es correcto, pero en lectura en voz alta se confunde con el adverbio «así», rompiendo el ritmo y la comprensión. «Lo sujeté» conserva el sentido de agarrar con firmeza sin ambigüedad oral.",
+        "alternative": true
+      },
+      {
+        "text": "Apenas los había pasado, cuando encontré al que ama mi alma. Lo sujeté y no lo solté hasta llevarlo a la casa de mi madre, a la alcoba de la que me dio a luz.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Decía «la que me dio a luz», pero la palabra hebrea habla de concebir, no de dar a luz: «la que me concibió».",
         "alternative": true
       }
     ]

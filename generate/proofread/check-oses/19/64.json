@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:37:10.918Z",
+ "signature": "73e72b2e8346fe27",
+ "findings": {
+  "es": [
+   {
+    "verseId": 6,
+    "quote": "verá?»",
+    "replacement": "verá?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 7,
+    "quote": "perfecta!»",
+    "replacement": "perfecta!».",
+    "type": "grammar",
+    "reason": "Falta el punto después de las comillas de cierre, obligatorio aunque la cita termine en signo de exclamación, pues sigue otra oración."
+   },
+   {
+    "verseId": 6,
+    "quote": "verá?»",
+    "replacement": "verá?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 7,
+    "quote": "perfecta!»",
+    "replacement": "perfecta!».",
+    "type": "grammar",
+    "reason": "Falta el punto después de las comillas de cierre, obligatorio aunque la cita termine en signo de exclamación, pues a continuación empieza otra oración.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 6,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Se afirman en sus planes perversos, calculan cómo esconder sus trampas y dicen: «¿Quién las verá?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final tras las comillas de cierre en «¿Quién las verá?». La norma ortográfica lo exige aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 7,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Traman injusticias: «¡Tenemos lista una trama perfecta!». Insondables son la mente y el corazón del hombre.",
+   "type": "grammar",
+   "reason": "Faltaba el punto tras las comillas de cierre en «¡Tenemos lista una trama perfecta!». La norma ortográfica lo exige aunque la cita termine en signo de exclamación, y aquí empieza después otra oración.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:37:10.919Z",
+ "appliedSignature": "0fb0b9d7677f969a"
+}

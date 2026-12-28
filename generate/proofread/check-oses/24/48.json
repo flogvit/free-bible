@@ -1,0 +1,211 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:45:45.400Z",
+ "signature": "3230a85400672a6d",
+ "findings": {
+  "es": [
+   {
+    "verseId": 2,
+    "quote": "naciones!” También",
+    "replacement": "naciones!”. También",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de exclamación."
+   },
+   {
+    "verseId": 14,
+    "quote": "«Somos valientes, hombres aptos para la guerra»",
+    "replacement": "“Somos valientes, hombres aptos para la guerra”",
+    "type": "grammar",
+    "reason": "La cita está dentro del discurso abierto con « en el versículo 1 y debe llevar comillas inglesas."
+   },
+   {
+    "verseId": 17,
+    "quote": "«¡Cómo se ha quebrado el cetro poderoso, el bastón glorioso!»",
+    "replacement": "“¡Cómo se ha quebrado el cetro poderoso, el bastón glorioso!”.",
+    "type": "grammar",
+    "reason": "La cita interior debe llevar comillas inglesas dentro de «…», y falta el punto tras el cierre."
+   },
+   {
+    "verseId": 19,
+    "quote": "«¿Qué ha sucedido?»",
+    "replacement": "“¿Qué ha sucedido?”.",
+    "type": "grammar",
+    "reason": "La cita interior debe llevar comillas inglesas dentro de «…», y falta el punto tras el cierre."
+   },
+   {
+    "verseId": 24,
+    "quote": "todas las ciudades de Moab",
+    "replacement": "todas las ciudades de la tierra de Moab",
+    "type": "error",
+    "reason": "Se omite la palabra «tierra» (אֶרֶץ) del original."
+   },
+   {
+    "verseId": 39,
+    "quote": "avergonzado",
+    "replacement": "avergonzada",
+    "type": "grammar",
+    "reason": "Falta de concordancia: en el mismo versículo Moab va en femenino («destrozada»)."
+   },
+   {
+    "verseId": 39,
+    "quote": "vecinos.",
+    "replacement": "vecinos».",
+    "type": "grammar",
+    "reason": "Falta cerrar las comillas abiertas en el versículo 1 antes de que se abra un nuevo discurso con « en el versículo 40."
+   },
+   {
+    "verseId": 47,
+    "quote": "dice el Señor.»",
+    "replacement": "dice el Señor».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 2,
+    "quote": "naciones!” También",
+    "replacement": "naciones!”. También",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre; el signo de exclamación interior no lo sustituye.",
+    "text": "es"
+   },
+   {
+    "verseId": 14,
+    "quote": "«Somos valientes, hombres aptos para la guerra»",
+    "replacement": "“Somos valientes, hombres aptos para la guerra”",
+    "type": "grammar",
+    "reason": "Es una cita dentro del discurso abierto con « en el versículo 1, por lo que lleva comillas “…”.",
+    "text": "es"
+   },
+   {
+    "verseId": 17,
+    "quote": "«¡Cómo se ha quebrado el cetro poderoso, el bastón glorioso!»",
+    "replacement": "“¡Cómo se ha quebrado el cetro poderoso, el bastón glorioso!”.",
+    "type": "grammar",
+    "reason": "La cita dentro del discurso abierto con « lleva comillas “…”, y falta el punto tras el cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 19,
+    "quote": "«¿Qué ha sucedido?»",
+    "replacement": "“¿Qué ha sucedido?”.",
+    "type": "grammar",
+    "reason": "La cita dentro del discurso abierto con « lleva comillas “…”, y falta el punto tras el cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 24,
+    "quote": "las ciudades de Moab",
+    "replacement": "las ciudades de la tierra de Moab",
+    "type": "error",
+    "reason": "Se omite «tierra» (אֶרֶץ), que está en el original: «las ciudades de la tierra de Moab».",
+    "text": "es"
+   },
+   {
+    "verseId": 39,
+    "quote": "avergonzado!",
+    "replacement": "avergonzada!",
+    "type": "grammar",
+    "reason": "Falta de concordancia: en el mismo versículo Moab es femenino («destrozada») y luego masculino («avergonzado»).",
+    "text": "es"
+   },
+   {
+    "verseId": 40,
+    "quote": "«Miren",
+    "replacement": "Miren",
+    "type": "grammar",
+    "reason": "Se abren de nuevo las comillas « cuando el discurso abierto en el versículo 1 sigue abierto, y solo hay un cierre, en el versículo 47.",
+    "text": "es"
+   },
+   {
+    "verseId": 47,
+    "quote": "dice el Señor.»",
+    "replacement": "dice el Señor».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Ya no queda gloria para Moab. En Hesbón tramaron su ruina: “¡Vengan, borrémosla de entre las naciones!”. También tú, Madmén, serás silenciada; la espada te perseguirá.",
+   "type": "grammar",
+   "reason": "Faltaba el punto tras las comillas de cierre en «naciones!” También». El signo de exclamación dentro de la cita no sustituye al punto.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 14,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "¿Cómo pueden decir: “Somos valientes, hombres aptos para la guerra”?",
+   "type": "grammar",
+   "reason": "La cita «Somos valientes, hombres aptos para la guerra» está dentro del discurso abierto en el versículo 1. Por eso lleva comillas inglesas (“ ”) y no angulares.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 17,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Compadézcanse de él todos sus vecinos, y todos los que conocen su nombre. Digan: “¡Cómo se ha quebrado el cetro poderoso, el bastón glorioso!”.",
+   "type": "grammar",
+   "reason": "La cita «¡Cómo se ha quebrado el cetro poderoso, el bastón glorioso!» está dentro de otro discurso y debe llevar comillas inglesas (“ ”). Además, faltaba el punto tras las comillas de cierre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 19,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Ponte junto al camino y vigila, habitante de Aroer; pregunta al que huye y a la que escapa: “¿Qué ha sucedido?”.",
+   "type": "grammar",
+   "reason": "La pregunta «¿Qué ha sucedido?» está dentro de otro discurso y debe llevar comillas inglesas (“ ”). Además, faltaba el punto tras las comillas de cierre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 39,
+   "confirmed": [
+    11,
+    12,
+    13
+   ],
+   "verse": "¡Cómo ha quedado destrozada! ¡Giman! ¡Cómo ha vuelto Moab la espalda, avergonzada! Moab se ha vuelto objeto de burla y de espanto para todos sus vecinos».",
+   "type": "grammar",
+   "reason": "«Avergonzado» no concordaba con «destrozada», referido también a Moab en el mismo versículo. Tras «vecinos» faltaba cerrar las comillas abiertas en el versículo 1, pues en el versículo 40 comienza un nuevo discurso.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 47,
+   "confirmed": [
+    15,
+    16
+   ],
+   "verse": "Pero al final de los días restauraré la suerte de Moab, dice el Señor». Hasta aquí el juicio sobre Moab.",
+   "type": "grammar",
+   "reason": "En «dice el Señor.»» el punto estaba antes de las comillas de cierre. En español se escribe después de ellas.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 24: «todas las ciudades de Moab» → «todas las ciudades de la tierra de Moab»: Se omite la palabra «tierra» (אֶרֶץ) del original.",
+  "es 24: «las ciudades de Moab» → «las ciudades de la tierra de Moab»: Se omite «tierra» (אֶרֶץ), que está en el original: «las ciudades de la tierra de Moab».",
+  "es 40: ««Miren» → «Miren»: Se abren de nuevo las comillas « cuando el discurso abierto en el versículo 1 sigue abierto, y solo hay un cierre, en el versículo 47."
+ ],
+ "appliedAt": "2026-12-28T17:45:45.401Z",
+ "appliedSignature": "625ac5cf790449f5"
+}

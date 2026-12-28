@@ -1,21 +1,21 @@
 #!/usr/bin/env bun
 /**
- * Check osnb, osnn and osen against the source on the owner's Claude subscription, not the API (#205).
+ * Check osnb, osnn, osen and oses against the source on the owner's Claude subscription, not the API (#205).
  *
  * Every question is a fresh `claude -p` without tools, settings or history. Per chapter:
  *   1. three readings: bokmål alone, nynorsk alone, and the two side by side
  *   2. one ruling on every finding, with the forms looked up in Norsk Ordbank, which also writes the
  *      corrected verse
- *   (osen: alone, and beside the checked osnb; no word bank)
+ *   (osen and oses: alone, and beside the checked osnb; no word bank)
  *   3. the confirmed corrections go into the text; the old reading goes to `versions`
- * The findings, the rulings and the refused findings are kept in proofread/check/<book>/<chapter>.json (check-osen/ for osen), so
+ * The findings, the rulings and the refused findings are kept in proofread/check/<book>/<chapter>.json (check-osen/, check-oses/), so
  * a chapter is never checked twice for the same text. Chosen from the trial in eval/proofread/trial.ts.
  *
  *   bun generate/check-text.ts --book 1-39 --max-week 75
  *   bun generate/check-text.ts --book 8 --dry-run       # rulings only, nothing written into the text
  *   bun generate/check-text.ts --book 8                 # writes the rulings already made
  *
- * Runbook: docs/running-jobs.md → «Checking osnb, osnn and osen on the subscription».
+ * Runbook: docs/running-jobs.md → «Checking osnb, osnn, osen and oses on the subscription».
  */
 import fs from 'fs';
 import os from 'os';
@@ -29,17 +29,18 @@ import {NOTES, compactPrompt, pairPrompt, witnessPrompt, finding, askClaude, usa
 const GEN = import.meta.dir;
 const RAW = path.join(GEN, 'bibles_raw');
 const ORDBANK = process.env.ORDBANK_DIR ?? path.join(os.homedir(), '.cache', 'flogvit-ordbank');
-export const TEXTS = {nb: 'osnb', nn: 'osnn', en: 'osen'} as const;
+export const TEXTS = {nb: 'osnb', nn: 'osnn', en: 'osen', es: 'oses'} as const;
 export type Lang = keyof typeof TEXTS;
-/** What --text checks: the two Norwegian texts against each other, or the English beside the checked osnb. */
+/** What --text checks: the two Norwegian texts against each other, or the English or Spanish beside the checked osnb. */
 const RUNS: Record<string, {langs: Lang[]; dir: string}> = {
     norwegian: {langs: ['nb', 'nn'], dir: 'check'},
     osen: {langs: ['en'], dir: 'check-osen'},
+    oses: {langs: ['es'], dir: 'check-oses'},
 };
 export interface TextVerse {verseId: number; text: string; versions?: any[]}
 export interface Finding {verseId: number; quote: string; replacement: string; type: 'error' | 'grammar'; reason: string}
 export interface Ruling {text: Lang; verseId: number; confirmed: number[]; verse: string; type: 'error' | 'grammar'; reason: string; oldDefensible: boolean}
-const LANGUAGE: Record<Lang, string> = {nb: 'Norwegian bokmål', nn: 'Norwegian nynorsk', en: 'American English'};
+const LANGUAGE: Record<Lang, string> = {nb: 'Norwegian bokmål', nn: 'Norwegian nynorsk', en: 'American English', es: 'Spanish'};
 interface Record_ {model: string; at: string; signature: string; findings: Partial<Record<Lang, Finding[]>>; rulings: Ruling[]; refused: string[]; appliedAt?: string; appliedSignature?: string}
 
 const read = (t: string, b: number, c: number): TextVerse[] => JSON.parse(fs.readFileSync(path.join(RAW, t, `${b}`, `${c}.json`), 'utf8'));
@@ -65,18 +66,18 @@ export function wordFacts(lang: 'nb' | 'nn', before: string, after: string): str
 }
 
 const RULING_SCHEMA = {type: 'object', properties: {rulings: {type: 'array', items: {type: 'object', properties: {
-    text: {type: 'string', enum: ['nb', 'nn', 'en']}, verseId: {type: 'integer'}, confirmed: {type: 'array', items: {type: 'integer'}}, verse: {type: 'string'},
+    text: {type: 'string', enum: ['nb', 'nn', 'en', 'es']}, verseId: {type: 'integer'}, confirmed: {type: 'array', items: {type: 'integer'}}, verse: {type: 'string'},
     type: {type: 'string', enum: ['error', 'grammar']}, reason: {type: 'string'}, oldDefensible: {type: 'boolean'},
 }, required: ['text', 'verseId', 'confirmed', 'verse', 'type', 'reason', 'oldDefensible'], additionalProperties: false}}}, required: ['rulings'], additionalProperties: false};
 
-const rulingPrompt = (norwegian: boolean, b: number, c: number, body: string, chapter: string) => `Proofreaders have reported errors in ${norwegian ? 'two Norwegian Bible translations, bokmål (nb) and nynorsk (nn)' : 'an American English Bible translation (en)'}. About one report in four is wrong. You decide which are right. What you confirm is written straight into the published text, so confirm a report only when you are sure of it.
+const rulingPrompt = (lang: Lang, b: number, c: number, body: string, chapter: string) => `Proofreaders have reported errors in ${lang === 'nb' ? 'two Norwegian Bible translations, bokmål (nb) and nynorsk (nn)' : `a Bible translation in ${LANGUAGE[lang]} (${lang})`}. About one report in four is wrong. You decide which are right. What you confirm is written straight into the published text, so confirm a report only when you are sure of it.
 
 Rules:
 - Meaning ("error"): confirm only when the current wording says something else than the original, leaves out something the original says, or adds something it does not say. A free, natural rendering is intended and is not an error. Where the original can be read in more than one way and the current wording follows one of them, refuse. Where the current text follows a well-known variant or emendation (Septuagint, Qumran, qere), refuse.
-${norwegian ? `- Language ("grammar"): the word bank lines are from Norsk Ordbank and decide which forms exist and which gender a noun has. A form that is in the word bank with the right gender and inflection is allowed, also when another form is more common: refuse the report. "Not in the word bank" proves nothing for names and compounds. A noun that has two genders may use either, but not both in the same verse.` : `- Language ("grammar"): confirm only what a standard American dictionary or grammar calls wrong, not what is merely old-fashioned or less common.`} Quotation marks: read the whole chapter, and confirm what makes each speech open and close exactly once.
+${lang === 'nb' ? `- Language ("grammar"): the word bank lines are from Norsk Ordbank and decide which forms exist and which gender a noun has. A form that is in the word bank with the right gender and inflection is allowed, also when another form is more common: refuse the report. "Not in the word bank" proves nothing for names and compounds. A noun that has two genders may use either, but not both in the same verse.` : `- Language ("grammar"): confirm only what a standard ${lang === 'es' ? 'Spanish' : 'American'} dictionary or grammar calls wrong, not what is merely old-fashioned or less common.`} Quotation marks: read the whole chapter, and confirm what makes each speech open and close exactly once.
 - Style and taste: refuse.
 
-For every verse where you confirm at least one report, return one ruling: "confirmed" lists the numbers of the reports you confirm in that verse; "verse" is the ENTIRE verse with those corrections and nothing else changed, letter for letter, including any footnote marks such as [^1]; make sure the sentence is good ${norwegian ? 'Norwegian' : 'English'} after the correction, and mend the proposed wording if it is not. The text is read aloud in church and at home: choose plain, dignified words, never a clinical or clumsy one. "type" is error if any confirmed report is about meaning, else grammar. "reason" is one or two short sentences in the language of that translation that say what was wrong in the old wording and quote the words; readers see it. "oldDefensible" is true only if the old wording was still a possible rendering. Leave out verses where every report is refused.
+For every verse where you confirm at least one report, return one ruling: "confirmed" lists the numbers of the reports you confirm in that verse; "verse" is the ENTIRE verse with those corrections and nothing else changed, letter for letter, including any footnote marks such as [^1]; make sure the sentence is good ${lang === 'nb' ? 'Norwegian' : LANGUAGE[lang]} after the correction, and mend the proposed wording if it is not. The text is read aloud in church and at home: choose plain, dignified words, never a clinical or clumsy one. "type" is error if any confirmed report is about meaning, else grammar. "reason" is one or two short sentences in the language of that translation that say what was wrong in the old wording and quote the words; readers see it. "oldDefensible" is true only if the old wording was still a possible rendering. Leave out verses where every report is refused.
 
 Book ID: ${b}, Chapter: ${c}
 
@@ -121,7 +122,7 @@ async function check(langs: Lang[], b: number, c: number, model: string, effort:
     const alone = async (l: Lang) => (await askClaude(compactPrompt(LANGUAGE[l], NOTES[TEXTS[l]], b, c, src, of(l)), finding({}, []), model, effort)).findings as Finding[];
     const beside = async (): Promise<(Finding & {text: Lang})[]> => norwegian
         ? (await askClaude(pairPrompt(b, c, src, of('nb'), of('nn')), finding({text: {type: 'string', enum: ['nb', 'nn']}}, ['text']), model, effort)).findings
-        : (await askClaude(witnessPrompt(LANGUAGE.en, NOTES.osen, b, c, src, of('en'), read('osnb', b, c)), finding({}, []), model, effort)).findings.map((f: Finding) => ({...f, text: 'en'}));
+        : (await askClaude(witnessPrompt(LANGUAGE[langs[0]], NOTES[TEXTS[langs[0]]], b, c, src, of(langs[0]), read('osnb', b, c)), finding({}, []), model, effort)).findings.map((f: Finding) => ({...f, text: langs[0]}));
     const [together, ...single] = await Promise.all([beside(), ...langs.map(alone)]);
     const findings = Object.fromEntries(langs.map((l, i) => [l, [...single[i], ...together.filter(f => f.text === l)]])) as Partial<Record<Lang, Finding[]>>;
     let n = 0; const numbered = new Map<number, string>();
@@ -131,13 +132,13 @@ async function check(langs: Lang[], b: number, c: number, model: string, effort:
             const v = of(lang).find(x => +x.verseId === id); if (!v) return [];
             const reports = mine.filter(f => +f.verseId === id).map(f => {
                 numbered.set(++n, `${lang} ${id}: «${f.quote}» → «${f.replacement}»: ${f.reason}`);
-                return `  ${n}. [${f.type}] «${f.quote}» → «${f.replacement}». ${f.reason}${lang === 'en' ? '' : `\n     Word bank: ${wordFacts(lang, f.quote, f.replacement)}`}`;
+                return `  ${n}. [${f.type}] «${f.quote}» → «${f.replacement}». ${f.reason}${lang === 'en' || lang === 'es' ? '' : `\n     Word bank: ${wordFacts(lang, f.quote, f.replacement)}`}`;
             });
             return [`${lang} verse ${id}\n  ORIGINAL: ${src.find(x => +x.verseId === id)?.text ?? ''}\n  NOW: ${v.text}\n${reports.join('\n')}`];
         });
     }).join('\n\n');
     const chapter = langs.map(l => `${l}:\n${of(l).map(v => `${v.verseId}: ${v.text.split('\n\n[^')[0]}`).join('\n')}`).join('\n\n');
-    const rulings: Ruling[] = n ? (await askClaude(rulingPrompt(norwegian, b, c, body, chapter), RULING_SCHEMA, model, effort)).rulings : [];
+    const rulings: Ruling[] = n ? (await askClaude(rulingPrompt(langs[0], b, c, body, chapter), RULING_SCHEMA, model, effort)).rulings : [];
     const ok = new Set(rulings.flatMap(r => r.confirmed));
     return {model, at: new Date().toISOString(), signature: signature(...langs.map(of)), findings, rulings, refused: [...numbered].filter(([k]) => !ok.has(k)).map(([, v]) => v)};
 }
@@ -165,7 +166,7 @@ function write(langs: Lang[], b: number, c: number, rec: Record_): string {
 }
 
 const SPEC: Record<string, FlagSpec> = {
-    text: {kind: 'string', default: 'norwegian', help: 'norwegian (osnb and osnn together) or osen'},
+    text: {kind: 'string', default: 'norwegian', help: 'norwegian (osnb and osnn together), osen or oses'},
     book: {kind: 'string', help: 'book or range, 1-66'},
     chapter: {kind: 'number', help: 'one chapter only'},
     parallel: {kind: 'number', default: 4, help: 'chapters at the same time (three calls each)'},
@@ -177,7 +178,7 @@ const SPEC: Record<string, FlagSpec> = {
 };
 if (import.meta.main) {
     const {flags} = parseArgs(process.argv.slice(2), SPEC);
-    if (flags.help || !flags.book) { console.log(formatHelp('generate/check-text.ts', 'Check osnb and osnn, or osen, against the source on the Claude subscription.', SPEC)); process.exit(flags.help ? 0 : 1); }
+    if (flags.help || !flags.book) { console.log(formatHelp('generate/check-text.ts', 'Check osnb and osnn, osen or oses, against the source on the Claude subscription.', SPEC)); process.exit(flags.help ? 0 : 1); }
     const run = RUNS[String(flags.text)];
     if (!run) { console.error(`--text must be ${Object.keys(RUNS).join(' or ')}`); process.exit(1); }
     if (run.langs.includes('nb')) loadWordBank();

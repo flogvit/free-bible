@@ -1,0 +1,59 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:33:04.748Z",
+ "signature": "97f0b45778b98938",
+ "findings": {
+  "es": [
+   {
+    "verseId": 1,
+    "quote": "los israelitas allí presentes",
+    "replacement": "todos los israelitas allí presentes",
+    "type": "error",
+    "reason": "Falta «todos»: el hebreo dice «todo Israel» (כָּל־יִשְׂרָאֵל) también en la primera mención."
+   },
+   {
+    "verseId": 16,
+    "quote": "además de los varones",
+    "replacement": "además de a los varones",
+    "type": "grammar",
+    "reason": "Falta la preposición «a» del complemento indirecto de «repartían», que la aposición «es decir, a todos los que entraban» exige."
+   },
+   {
+    "verseId": 1,
+    "quote": "los israelitas allí presentes salieron",
+    "replacement": "todos los israelitas allí presentes salieron",
+    "type": "error",
+    "reason": "Falta «todos»: el original dice «todo Israel» (כָּל־יִשְׂרָאֵל), los que estaban presentes.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 1,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Cuando todo esto terminó, todos los israelitas allí presentes salieron a las ciudades de Judá y destrozaron las piedras sagradas, cortaron las imágenes de Asera y derribaron los santuarios de los cerros y los altares en todo Judá y Benjamín, y también en Efraín y Manasés, hasta acabar con ellos. Luego todos los israelitas regresaron a sus ciudades, cada uno a su propiedad.",
+   "type": "error",
+   "reason": "«Los israelitas allí presentes» omitía la palabra «todos». El hebreo dice «todo Israel», los que se hallaban presentes.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 16,
+   "confirmed": [
+    3
+   ],
+   "verse": "además de a los varones inscritos en los registros genealógicos, de tres años en adelante, es decir, a todos los que entraban en la casa del Señor para el servicio diario, según sus funciones y sus turnos.",
+   "type": "grammar",
+   "reason": "En «además de los varones» faltaba la preposición «a» que pide el verbo «repartían». Sin ella, la frase no concordaba con la aclaración «es decir, a todos los que entraban».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:33:04.749Z",
+ "appliedSignature": "d3bf1fc9dcf15224"
+}

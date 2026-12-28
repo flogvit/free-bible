@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:26:33.951Z",
+ "signature": "d838bb8fdd1dd29b",
+ "findings": {
+  "es": [
+   {
+    "verseId": 16,
+    "quote": "dámela ahora mismo",
+    "replacement": "dame la carne ahora mismo",
+    "type": "error",
+    "reason": "El pronombre «la» remite a «la grasa», último femenino mencionado, cuando el criado exige la carne.",
+    "text": "es"
+   },
+   {
+    "verseId": 22,
+    "quote": "con los israelitas",
+    "replacement": "con todos los israelitas",
+    "type": "error",
+    "reason": "Falta «todo» del original (לְכָל־יִשְׂרָאֵל, «a todo Israel»).",
+    "text": "es"
+   },
+   {
+    "verseId": 32,
+    "quote": "Mirarás con angustia todo el bien que haré a Israel",
+    "replacement": "Verás angustia en mi morada, a pesar de todo el bien que haré a Israel",
+    "type": "error",
+    "reason": "Se omite «morada» (מָעוֹן) y la angustia, que es lo que Elí verá, se convierte en su modo de mirar.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 22,
+   "confirmed": [
+    2
+   ],
+   "verse": "Elí era ya muy anciano. Se enteraba de todo lo que sus hijos hacían con todos los israelitas, y de que se acostaban con las mujeres que servían a la entrada de la tienda del encuentro.",
+   "type": "error",
+   "reason": "La redacción anterior, «con los israelitas», omitía la palabra «todo» del hebreo, que dice «a todo Israel». Ahora se lee «con todos los israelitas».",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [
+  "es 16: «dámela ahora mismo» → «dame la carne ahora mismo»: El pronombre «la» remite a «la grasa», último femenino mencionado, cuando el criado exige la carne.",
+  "es 32: «Mirarás con angustia todo el bien que haré a Israel» → «Verás angustia en mi morada, a pesar de todo el bien que haré a Israel»: Se omite «morada» (מָעוֹן) y la angustia, que es lo que Elí verá, se convierte en su modo de mirar."
+ ],
+ "appliedAt": "2026-12-28T17:26:33.952Z",
+ "appliedSignature": "efa2038b13c4a785"
+}

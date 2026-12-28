@@ -1,0 +1,56 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:31:26.399Z",
+ "signature": "4ac9c5bc812afd2f",
+ "findings": {
+  "es": [
+   {
+    "verseId": 18,
+    "quote": "Si venís a mí en paz",
+    "replacement": "Si vienen a mí en paz",
+    "type": "grammar",
+    "reason": "Forma verbal de vosotros; en el español de Latinoamérica corresponde ustedes («vienen»)."
+   },
+   {
+    "verseId": 18,
+    "quote": "al vuestro",
+    "replacement": "al de ustedes",
+    "type": "grammar",
+    "reason": "Posesivo de vosotros; en el español de Latinoamérica corresponde «de ustedes»."
+   },
+   {
+    "verseId": 18,
+    "quote": "si venís a traicionarme",
+    "replacement": "si vienen a traicionarme",
+    "type": "grammar",
+    "reason": "Forma verbal de vosotros; en el español de Latinoamérica corresponde ustedes («vienen»)."
+   },
+   {
+    "verseId": 18,
+    "quote": "Si venís a mí en paz, para ayudarme, mi corazón se unirá al vuestro; pero si venís a traicionarme",
+    "replacement": "Si vienen a mí en paz, para ayudarme, mi corazón se unirá al de ustedes; pero si vienen a traicionarme",
+    "type": "grammar",
+    "reason": "Usa formas de vosotros («venís», «vuestro») en lugar de las de ustedes, propias del español de América.",
+    "text": "es"
+   },
+   {
+    "verseId": 20,
+    "quote": "no ayudó a los filisteos",
+    "replacement": "no ayudaron a los filisteos",
+    "type": "error",
+    "reason": "El verbo hebreo está en plural («no los ayudaron»): el sujeto son David y los suyos, no solo David.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [],
+ "refused": [
+  "es 18: «Si venís a mí en paz» → «Si vienen a mí en paz»: Forma verbal de vosotros; en el español de Latinoamérica corresponde ustedes («vienen»).",
+  "es 18: «al vuestro» → «al de ustedes»: Posesivo de vosotros; en el español de Latinoamérica corresponde «de ustedes».",
+  "es 18: «si venís a traicionarme» → «si vienen a traicionarme»: Forma verbal de vosotros; en el español de Latinoamérica corresponde ustedes («vienen»).",
+  "es 18: «Si venís a mí en paz, para ayudarme, mi corazón se unirá al vuestro; pero si venís a traicionarme» → «Si vienen a mí en paz, para ayudarme, mi corazón se unirá al de ustedes; pero si vienen a traicionarme»: Usa formas de vosotros («venís», «vuestro») en lugar de las de ustedes, propias del español de América.",
+  "es 20: «no ayudó a los filisteos» → «no ayudaron a los filisteos»: El verbo hebreo está en plural («no los ayudaron»): el sujeto son David y los suyos, no solo David."
+ ],
+ "appliedAt": "2026-12-28T17:31:26.400Z",
+ "appliedSignature": "4ac9c5bc812afd2f"
+}

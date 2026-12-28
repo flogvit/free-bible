@@ -1,0 +1,132 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:28:34.416Z",
+ "signature": "5433dded5c957aee",
+ "findings": {
+  "es": [
+   {
+    "verseId": 4,
+    "quote": "contar?» Amnón",
+    "replacement": "contar?». Amnón",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 15,
+    "quote": "vete!»",
+    "replacement": "vete!».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de exclamación."
+   },
+   {
+    "verseId": 26,
+    "quote": "contigo?»",
+    "replacement": "contigo?».",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 27,
+    "quote": "todos sus hijos",
+    "replacement": "todos sus demás hijos",
+    "type": "error",
+    "reason": "«Sus hijos» tras «Amnón» se entiende como los hijos de Amnón, pero el original dice que son los hijos del rey."
+   },
+   {
+    "verseId": 4,
+    "quote": "¿No me lo vas a contar?» Amnón",
+    "replacement": "¿No me lo vas a contar?». Amnón",
+    "type": "grammar",
+    "reason": "Falta el punto tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 15,
+    "quote": "«¡Levántate y vete!»",
+    "replacement": "«¡Levántate y vete!».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque la cita termine en signo de exclamación.",
+    "text": "es"
+   },
+   {
+    "verseId": 21,
+    "quote": "se enfureció",
+    "replacement": "se enfureció mucho",
+    "type": "error",
+    "reason": "Se omite el intensificador «mucho» (מְאֹד) del original.",
+    "text": "es"
+   },
+   {
+    "verseId": 26,
+    "quote": "¿Para qué ha de ir contigo?»",
+    "replacement": "¿Para qué ha de ir contigo?».",
+    "type": "grammar",
+    "reason": "Falta el punto final tras las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 27,
+    "quote": "el rey dejó ir con él a Amnón y a todos sus hijos",
+    "replacement": "David dejó ir con él a Amnón y a todos los hijos del rey",
+    "type": "error",
+    "reason": "El posesivo «sus» parece referirse a los hijos de Amnón, mientras que el original dice «todos los hijos del rey».",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 4,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Este le dijo: «¿Por qué estás cada mañana tan decaído, hijo del rey? ¿No me lo vas a contar?». Amnón le respondió: «Estoy enamorado de Tamar, la hermana de mi hermano Absalón».",
+   "type": "grammar",
+   "reason": "Faltaba el punto tras las comillas de cierre en «¿No me lo vas a contar?». La norma lo exige aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 15,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Después Amnón sintió por ella un odio profundo: la odió más de lo que antes la había amado. Y le dijo: «¡Levántate y vete!».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final tras las comillas de cierre en «¡Levántate y vete!». La norma lo exige aunque la cita termine en signo de exclamación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 26,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Entonces Absalón dijo: «Si no, permite al menos que venga con nosotros mi hermano Amnón». El rey le preguntó: «¿Para qué ha de ir contigo?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final tras las comillas de cierre en «¿Para qué ha de ir contigo?». La norma lo exige aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 27,
+   "confirmed": [
+    8
+   ],
+   "verse": "Pero Absalón tanto insistió que el rey dejó ir con él a Amnón y a todos sus demás hijos.",
+   "type": "error",
+   "reason": "«A Amnón y a todos sus hijos» se entendía fácilmente como los hijos de Amnón. El original habla de todos los hijos del rey.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [
+  "es 21: «se enfureció» → «se enfureció mucho»: Se omite el intensificador «mucho» (מְאֹד) del original.",
+  "es 27: «el rey dejó ir con él a Amnón y a todos sus hijos» → «David dejó ir con él a Amnón y a todos los hijos del rey»: El posesivo «sus» parece referirse a los hijos de Amnón, mientras que el original dice «todos los hijos del rey»."
+ ],
+ "appliedAt": "2026-12-28T17:28:34.418Z",
+ "appliedSignature": "53b52d0c27208e3a"
+}

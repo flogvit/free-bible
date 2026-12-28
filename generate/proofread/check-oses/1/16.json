@@ -1,0 +1,51 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:17:20.884Z",
+ "signature": "ab98d92b8fab856d",
+ "findings": {
+  "es": [
+   {
+    "verseId": 3,
+    "quote": "después de que Abram llevaba",
+    "replacement": "cuando Abram llevaba ya",
+    "type": "grammar",
+    "reason": "«Después de que» exige un hecho concluido y no admite el imperfecto durativo «llevaba»; lo correcto es «cuando Abram llevaba ya diez años»."
+   },
+   {
+    "verseId": 3,
+    "quote": "después de que Abram llevaba",
+    "replacement": "cuando Abram llevaba",
+    "type": "grammar",
+    "reason": "«Después de que» no admite el imperfecto durativo «llevaba»; con «llevaba diez años viviendo» corresponde «cuando».",
+    "text": "es"
+   },
+   {
+    "verseId": 13,
+    "quote": "he visto aquí al que me ve, y sigo con vida?",
+    "replacement": "he visto también aquí al que me ve?",
+    "type": "error",
+    "reason": "«Y sigo con vida» no está en el original hebreo, sino que procede de una enmienda conjetural, y falta «también» (הֲגַם).",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 3,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Así, cuando Abram llevaba ya diez años viviendo en la tierra de Canaán, Saray, su esposa, tomó a Agar, la egipcia, su esclava, y se la entregó a Abram, su marido, por mujer.",
+   "type": "grammar",
+   "reason": "«Después de que Abram llevaba diez años viviendo» combinaba mal «después de que», que pide un hecho ya concluido, con el imperfecto durativo «llevaba». Lo correcto es «cuando Abram llevaba ya diez años viviendo».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 13: «he visto aquí al que me ve, y sigo con vida?» → «he visto también aquí al que me ve?»: «Y sigo con vida» no está en el original hebreo, sino que procede de una enmienda conjetural, y falta «también» (הֲגַם)."
+ ],
+ "appliedAt": "2026-12-28T17:17:20.885Z",
+ "appliedSignature": "fde53a9de267674e"
+}

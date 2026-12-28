@@ -1,0 +1,94 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:46:17.205Z",
+ "signature": "e9c295363f857786",
+ "findings": {
+  "es": [
+   {
+    "verseId": 4,
+    "quote": "Señor.»",
+    "replacement": "Señor».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 14,
+    "quote": "Toquen la trompeta, prepárenlo todo: nadie sale a la batalla",
+    "replacement": "Han tocado la trompeta y lo han preparado todo, pero nadie sale a la batalla",
+    "type": "error",
+    "reason": "El hebreo narra un hecho cumplido (perfecto תָּקְעוּ, «han tocado»), no da una orden."
+   },
+   {
+    "verseId": 27,
+    "quote": "las manos del pueblo temblarán",
+    "replacement": "las manos del pueblo del país temblarán",
+    "type": "error",
+    "reason": "Se omite «del país» (הָאָרֶץ) en la expresión «pueblo del país»."
+   },
+   {
+    "verseId": 27,
+    "quote": "Señor.»",
+    "replacement": "Señor».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre."
+   },
+   {
+    "verseId": 4,
+    "quote": "Señor.»",
+    "replacement": "Señor».",
+    "type": "grammar",
+    "reason": "En español el punto se escribe después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 14,
+    "quote": "Toquen la trompeta, prepárenlo todo: nadie sale",
+    "replacement": "Han tocado la trompeta y lo han preparado todo, pero nadie sale",
+    "type": "error",
+    "reason": "El hebreo תָּקְעוּ es un perfecto en tercera persona del plural («han tocado»), no un imperativo: se narra un hecho, no se da una orden.",
+    "text": "es"
+   },
+   {
+    "verseId": 27,
+    "quote": "Señor.»",
+    "replacement": "Señor».",
+    "type": "grammar",
+    "reason": "En español el punto se escribe después de las comillas de cierre.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 4,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Mi ojo no tendrá compasión de ti, ni te perdonaré; haré recaer sobre ti tu propia conducta, y tus abominaciones quedarán en medio de ti. Así sabrán que yo soy el Señor».",
+   "type": "grammar",
+   "reason": "En «yo soy el Señor.» el punto estaba antes de las comillas de cierre. En español el punto se escribe siempre después de ellas.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 27,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "El rey hará duelo, el príncipe se vestirá de desolación y las manos del pueblo temblarán. Los trataré conforme a su conducta y los juzgaré según sus propios juicios; y sabrán que yo soy el Señor».",
+   "type": "grammar",
+   "reason": "En «yo soy el Señor.» el punto estaba antes de las comillas de cierre. En español el punto se escribe siempre después de ellas.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 14: «Toquen la trompeta, prepárenlo todo: nadie sale a la batalla» → «Han tocado la trompeta y lo han preparado todo, pero nadie sale a la batalla»: El hebreo narra un hecho cumplido (perfecto תָּקְעוּ, «han tocado»), no da una orden.",
+  "es 14: «Toquen la trompeta, prepárenlo todo: nadie sale» → «Han tocado la trompeta y lo han preparado todo, pero nadie sale»: El hebreo תָּקְעוּ es un perfecto en tercera persona del plural («han tocado»), no un imperativo: se narra un hecho, no se da una orden.",
+  "es 27: «las manos del pueblo temblarán» → «las manos del pueblo del país temblarán»: Se omite «del país» (הָאָרֶץ) en la expresión «pueblo del país»."
+ ],
+ "appliedAt": "2026-12-28T17:46:17.207Z",
+ "appliedSignature": "a563b7114d96954b"
+}

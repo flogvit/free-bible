@@ -174,7 +174,7 @@
     "bookId": 2,
     "chapterId": 25,
     "verseId": 22,
-    "text": "Allí me encontraré contigo, y desde encima del propiciatorio, entre los dos querubines que están sobre el arca del testimonio, te hablaré y te daré todo lo que yo te mande para los israelitas.",
+    "text": "Allí me encontraré contigo, y desde encima del propiciatorio, entre los dos querubines que están sobre el arca del testimonio, te hablaré de todo lo que yo te mande para los israelitas.",
     "versions": [
       {
         "text": "Allí me encontraré contigo, y desde encima del propiciatorio, entre los dos querubines que están sobre el arca del testimonio, te hablaré y te daré todos mis mandatos para los israelitas.",
@@ -182,6 +182,13 @@
         "severity": "minor",
         "explanation": "«Todos mis mandatos» convierte en sustantivo lo que el hebreo expresa con verbo (אֲצַוֶּה, «yo te mandaré»); la forma verbal es más fiel y fluye mejor al leerse en voz alta.",
         "alternative": true
+      },
+      {
+        "text": "Allí me encontraré contigo, y desde encima del propiciatorio, entre los dos querubines que están sobre el arca del testimonio, te hablaré y te daré todo lo que yo te mande para los israelitas.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "El texto decía «te hablaré y te daré todo lo que yo te mande», pero el original no dice «te daré». Dios promete hablar con Moisés de todo lo que le mandará para los israelitas.",
+        "alternative": false
       }
     ]
   },
@@ -289,13 +296,20 @@
     "bookId": 2,
     "chapterId": 25,
     "verseId": 37,
-    "text": "Le harás siete lámparas, y se colocarán en alto para que alumbren el espacio delante de ella.",
+    "text": "Le harás siete lámparas, y se colocarán en alto para que alumbren el espacio delante de él.",
     "versions": [
       {
         "text": "Le harás siete lámparas, y las colocarás de modo que alumbren hacia el frente.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "El hebreo dice literalmente «se levantarán sus lámparas» (colocarlas en su lugar y encenderlas) y que iluminen el espacio frente al candelabro; la versión actual pierde el matiz de «levantar/encender».",
+        "alternative": false
+      },
+      {
+        "text": "Le harás siete lámparas, y se colocarán en alto para que alumbren el espacio delante de ella.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "El texto decía «delante de ella», pero el pronombre se refiere al candelabro, que es masculino. Lo correcto es «delante de él».",
         "alternative": false
       }
     ]
@@ -316,7 +330,7 @@
     "bookId": 2,
     "chapterId": 25,
     "verseId": 40,
-    "text": "Mira y hazlo todo conforme al modelo que se te ha mostrado en el monte.»",
+    "text": "Mira y hazlo todo conforme al modelo que se te ha mostrado en el monte».",
     "versions": [
       {
         "text": "Cuida de hacerlo todo conforme al modelo que te he mostrado en el monte.»",
@@ -324,6 +338,13 @@
         "severity": "minor",
         "explanation": "El hebreo une dos imperativos («mira y haz») y usa una forma pasiva («que se te muestra/ha sido mostrado»), no primera persona. La corrección conserva el doble imperativo característico del versículo.",
         "alternative": true
+      },
+      {
+        "text": "Mira y hazlo todo conforme al modelo que se te ha mostrado en el monte.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "El texto cerraba con «monte.», con el punto antes de las comillas de cierre. En español el punto se escribe después de ellas.",
+        "alternative": false
       }
     ],
     "checked": {

@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:56:54.819Z",
+ "signature": "fb54e420fae64f78",
+ "findings": {
+  "es": [
+   {
+    "verseId": 28,
+    "quote": "entregado formalmente este fruto",
+    "replacement": "entregado formalmente a ellos este fruto",
+    "type": "error",
+    "reason": "Falta el destinatario «a ellos» (αὐτοῖς), de modo que no se dice a quién se entrega el fruto."
+   },
+   {
+    "verseId": 25,
+    "quote": "Ahora bien, voy",
+    "replacement": "Pero ahora voy",
+    "type": "error",
+    "reason": "«Ahora bien» es solo un conector y pierde el sentido temporal de νυνὶ δέ («pero ahora»), que contrasta el viaje actual a Jerusalén con el futuro viaje a España.",
+    "text": "es"
+   },
+   {
+    "verseId": 28,
+    "quote": "entregado formalmente este fruto",
+    "replacement": "entregado formalmente a ellos este fruto",
+    "type": "error",
+    "reason": "Falta el destinatario αὐτοῖς («a ellos»), es decir, los santos de Jerusalén que reciben el fruto.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 25,
+   "confirmed": [
+    1
+   ],
+   "verse": "Pero ahora voy a Jerusalén para servir a los santos.",
+   "type": "error",
+   "reason": "«Ahora bien» es solo un conector y no expresa el tiempo. El original dice «pero ahora»: Pablo contrapone su viaje inmediato a Jerusalén con el viaje posterior a España.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 28,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Así que, una vez cumplida esta tarea y entregado formalmente a ellos este fruto, pasaré por donde ustedes rumbo a España.",
+   "type": "error",
+   "reason": "En «entregado formalmente este fruto» faltaba el destinatario. El original dice «a ellos», es decir, a los santos de Jerusalén.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:56:54.820Z",
+ "appliedSignature": "a490ef60b41245a6"
+}

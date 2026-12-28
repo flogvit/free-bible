@@ -1,0 +1,95 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:48:31.054Z",
+ "signature": "01487246495d504c",
+ "findings": {
+  "es": [
+   {
+    "verseId": 8,
+    "quote": "En ese momento se acercaron",
+    "replacement": "Por eso, en ese momento se acercaron",
+    "type": "error",
+    "reason": "Falta el conector causal «por eso» (כָּל־קֳבֵל דְּנָה), que el original pone antes de «en ese momento»."
+   },
+   {
+    "verseId": 15,
+    "quote": "manos?»",
+    "replacement": "manos?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 22,
+    "quote": "habían subido con Sadrac, Mesac y Abed-Negó al horno",
+    "replacement": "habían subido a Sadrac, Mesac y Abed-Negó al horno",
+    "type": "error",
+    "reason": "El verbo original es causativo: los hombres subieron a los tres (los llevaron arriba), no subieron junto con ellos."
+   },
+   {
+    "verseId": 8,
+    "quote": "En ese momento",
+    "replacement": "Por eso, en ese momento",
+    "type": "error",
+    "reason": "Falta el conector causal del original (כָּל־קֳבֵל דְּנָה, «por eso»), que sí se traduce en el versículo 7.",
+    "text": "es"
+   },
+   {
+    "verseId": 15,
+    "quote": "mis manos?»",
+    "replacement": "mis manos?».",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio en español aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 22,
+    "quote": "habían subido con Sadrac",
+    "replacement": "habían subido a Sadrac",
+    "type": "error",
+    "reason": "El original dice que los hombres subieron (llevaron) a Sadrac, Mesac y Abed-Negó, no que subieron en compañía de ellos.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 8,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Por eso, en ese momento se acercaron algunos caldeos y acusaron a los judíos.",
+   "type": "error",
+   "reason": "El texto decía solo «En ese momento» y omitía la expresión «por eso», que el original pone al comienzo del versículo y que enlaza la acusación con lo que se acaba de narrar.",
+   "oldDefensible": true
+  },
+  {
+   "text": "es",
+   "verseId": 15,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Ahora bien, si están dispuestos a postrarse y adorar la estatua que he hecho en cuanto oigan el sonido del cuerno, la flauta, la cítara, la lira, el arpa, la zampoña y toda clase de instrumentos musicales, muy bien; pero si no la adoran, en ese mismo instante serán arrojados dentro de un horno de fuego ardiente. ¿Y qué dios podrá librarlos de mis manos?».",
+   "type": "grammar",
+   "reason": "Faltaba el punto final después de las comillas de cierre en «mis manos?»». La ortografía española lo exige aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 22,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Como la orden del rey era terminante y el horno estaba excesivamente caliente, la llamarada del fuego mató a los hombres que habían subido a Sadrac, Mesac y Abed-Negó al horno.",
+   "type": "error",
+   "reason": "«Habían subido con Sadrac» daba a entender que los hombres solo subieron en compañía de los tres. El original dice que fueron ellos quienes los subieron al horno.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T17:48:31.056Z",
+ "appliedSignature": "34bb46fece96ad80"
+}

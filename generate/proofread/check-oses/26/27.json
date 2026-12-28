@@ -1,0 +1,124 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:47:20.003Z",
+ "signature": "b071ab0b444bea04",
+ "findings": {
+  "es": [
+   {
+    "verseId": 3,
+    "quote": "hermosura.”",
+    "replacement": "hermosura”.",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 32,
+    "quote": "mar?”",
+    "replacement": "mar?”.",
+    "type": "grammar",
+    "reason": "Falta el punto final después de las comillas de cierre, obligatorio aunque la cita termine en signo de interrogación."
+   },
+   {
+    "verseId": 36,
+    "quote": "jamás.»",
+    "replacement": "jamás».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre, no antes."
+   },
+   {
+    "verseId": 3,
+    "quote": "hermosura.”",
+    "replacement": "hermosura”.",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   },
+   {
+    "verseId": 21,
+    "quote": "cabritos",
+    "replacement": "machos cabríos",
+    "type": "error",
+    "reason": "El hebreo «attudim» designa machos cabríos adultos, no crías de cabra.",
+    "text": "es"
+   },
+   {
+    "verseId": 27,
+    "quote": "todos tus hombres de guerra",
+    "replacement": "todos tus hombres de guerra que están en ti",
+    "type": "error",
+    "reason": "Falta la cláusula del original «asher-bakh» (que están en ti), referida a los hombres de guerra.",
+    "text": "es"
+   },
+   {
+    "verseId": 32,
+    "quote": "mar?”",
+    "replacement": "mar?”.",
+    "type": "grammar",
+    "reason": "Falta el punto que cierra la oración después de las comillas, obligatorio aunque la cita termine en signo de interrogación.",
+    "text": "es"
+   },
+   {
+    "verseId": 36,
+    "quote": "jamás.»",
+    "replacement": "jamás».",
+    "type": "grammar",
+    "reason": "En español el punto va después de las comillas de cierre.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 3,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Di a Tiro, la que está asentada a las puertas del mar, la que comercia con los pueblos y llega hasta muchas costas: Así dice el Señor Dios: Tú, Tiro, has dicho: “Soy de perfecta hermosura”.",
+   "type": "grammar",
+   "reason": "En «hermosura.”» el punto estaba antes de las comillas de cierre. En español se escribe siempre detrás de ellas.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 21,
+   "confirmed": [
+    3
+   ],
+   "verse": "Arabia y todos los príncipes de Cedar eran tus clientes: negociaban contigo con corderos, carneros y machos cabríos.",
+   "type": "error",
+   "reason": "«Cabritos» son las crías de la cabra, pero la palabra hebrea designa a los machos adultos, es decir, machos cabríos.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 32,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "En su duelo entonarán por ti un canto fúnebre y se lamentarán así: “¿Quién como Tiro, destruida en medio del mar?”.",
+   "type": "grammar",
+   "reason": "Faltaba el punto final después de «mar?”». Es obligatorio tras las comillas de cierre, aunque la cita termine en signo de interrogación.",
+   "oldDefensible": false
+  },
+  {
+   "text": "es",
+   "verseId": 36,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Los mercaderes de los pueblos silbaron contra ti. Te has vuelto un horror, y ya no existirás jamás».",
+   "type": "grammar",
+   "reason": "En «jamás.»» el punto estaba antes de las comillas de cierre. En español se escribe siempre detrás de ellas.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 27: «todos tus hombres de guerra» → «todos tus hombres de guerra que están en ti»: Falta la cláusula del original «asher-bakh» (que están en ti), referida a los hombres de guerra."
+ ],
+ "appliedAt": "2026-12-28T17:47:20.004Z",
+ "appliedSignature": "09009f35b232d01e"
+}

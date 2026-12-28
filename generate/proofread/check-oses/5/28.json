@@ -1,0 +1,59 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:23:48.553Z",
+ "signature": "a9950f87f051882e",
+ "findings": {
+  "es": [
+   {
+    "verseId": 5,
+    "quote": "Benditos serán",
+    "replacement": "Benditas serán",
+    "type": "grammar",
+    "reason": "Falta de concordancia de género: «canasta» y «artesa» son femeninas, como en «Malditas serán» del versículo 17."
+   },
+   {
+    "verseId": 52,
+    "quote": "te da.",
+    "replacement": "te ha dado.",
+    "type": "error",
+    "reason": "El verbo hebreo נָתַן está en perfecto («ha dado»), no en presente."
+   },
+   {
+    "verseId": 5,
+    "quote": "Benditos serán",
+    "replacement": "Benditas serán",
+    "type": "grammar",
+    "reason": "«Canasta» y «artesa» son femeninas, por lo que el participio debe ir en femenino plural (como «Malditas» en el v. 17).",
+    "text": "es"
+   },
+   {
+    "verseId": 52,
+    "quote": "el Señor tu Dios te da",
+    "replacement": "el Señor tu Dios te ha dado",
+    "type": "error",
+    "reason": "El original usa el perfecto נָתַן («ha dado»), no el participio de presente; el tiempo verbal está cambiado.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 5,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Benditas serán tu canasta y tu artesa.",
+   "type": "grammar",
+   "reason": "«Benditos serán» no concordaba en género con «canasta» y «artesa», que son femeninas. Lo correcto es «Benditas serán», como «Malditas serán» en el versículo 17.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 52: «te da.» → «te ha dado.»: El verbo hebreo נָתַן está en perfecto («ha dado»), no en presente.",
+  "es 52: «el Señor tu Dios te da» → «el Señor tu Dios te ha dado»: El original usa el perfecto נָתַן («ha dado»), no el participio de presente; el tiempo verbal está cambiado."
+ ],
+ "appliedAt": "2026-12-28T17:23:48.555Z",
+ "appliedSignature": "10f909d92a03229a"
+}

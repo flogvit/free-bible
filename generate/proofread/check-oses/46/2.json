@@ -1,0 +1,77 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T17:57:09.043Z",
+ "signature": "3e3f82d62113aae3",
+ "findings": {
+  "es": [
+   {
+    "verseId": 6,
+    "quote": "pero no la sabiduría",
+    "replacement": "pero no de la sabiduría",
+    "type": "grammar",
+    "reason": "Falta la preposición «de» que exige «hablamos de», en paralelo con «hablamos de sabiduría»."
+   },
+   {
+    "verseId": 16,
+    "quote": "Pues nosotros",
+    "replacement": "Pero nosotros",
+    "type": "error",
+    "reason": "El griego «δέ» marca aquí contraste con la pregunta anterior, no causa: «Pues» cambia la relación lógica."
+   },
+   {
+    "verseId": 6,
+    "quote": "pero no la sabiduría de este mundo",
+    "replacement": "pero no de la sabiduría de este mundo",
+    "type": "grammar",
+    "reason": "Falta la preposición «de» que exige «hablamos de» en el segundo miembro de la coordinación.",
+    "text": "es"
+   },
+   {
+    "verseId": 11,
+    "quote": "¿quién conoce lo íntimo",
+    "replacement": "¿quién entre los hombres conoce lo íntimo",
+    "type": "error",
+    "reason": "Se omite ἀνθρώπων («de entre los hombres»), que limita la pregunta a los seres humanos.",
+    "text": "es"
+   },
+   {
+    "verseId": 11,
+    "quote": "el espíritu que está en ella",
+    "replacement": "el espíritu de esa persona, que está en ella",
+    "type": "error",
+    "reason": "Se omite τοῦ ἀνθρώπου («del hombre»), con lo que se pierde el paralelo con «el Espíritu de Dios».",
+    "text": "es"
+   },
+   {
+    "verseId": 16,
+    "quote": "Pues nosotros",
+    "replacement": "Pero nosotros",
+    "type": "error",
+    "reason": "El δέ del original es adversativo («pero nosotros»); «Pues» lo convierte en causa o consecuencia.",
+    "text": "es"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "es",
+   "verseId": 6,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Sin embargo, hablamos de sabiduría entre los que han madurado; pero no de la sabiduría de este mundo ni de los gobernantes de este mundo, que están destinados a desaparecer.",
+   "type": "grammar",
+   "reason": "En «pero no la sabiduría de este mundo» faltaba la preposición «de» que pide el verbo: «hablamos de sabiduría…, pero no de la sabiduría de este mundo».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "es 11: «¿quién conoce lo íntimo» → «¿quién entre los hombres conoce lo íntimo»: Se omite ἀνθρώπων («de entre los hombres»), que limita la pregunta a los seres humanos.",
+  "es 11: «el espíritu que está en ella» → «el espíritu de esa persona, que está en ella»: Se omite τοῦ ἀνθρώπου («del hombre»), con lo que se pierde el paralelo con «el Espíritu de Dios».",
+  "es 16: «Pues nosotros» → «Pero nosotros»: El griego «δέ» marca aquí contraste con la pregunta anterior, no causa: «Pues» cambia la relación lógica.",
+  "es 16: «Pues nosotros» → «Pero nosotros»: El δέ del original es adversativo («pero nosotros»); «Pues» lo convierte en causa o consecuencia."
+ ],
+ "appliedAt": "2026-12-28T17:57:09.046Z",
+ "appliedSignature": "a03f39ee602ff6eb"
+}
