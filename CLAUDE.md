@@ -121,6 +121,11 @@ Measured with Claude Opus 5 ($5/$25 per MTok), per verse and for the whole bible
 Re-translating a verse is ~1/16 the cost of proofreading it. Batch API (untried) would
 halve any of these.
 
+**osnb and osnn are checked with `generate/check-text.ts`**, on the owner's Claude subscription and
+not the API (#205): three readings per chapter, then one ruling with Norsk Ordbank at hand, which
+also corrects grammar. Findings and refusals are kept in `proofread/check/`. How to run it:
+`docs/running-jobs.md`.
+
 **When a new model arrives**, run `bun generate/eval/proofread/run.ts --model <id>`. It runs
 both proofread modes through the production code above over eight frozen chapters with 30
 known errors (13 real, 17 planted) and prints the new model next to every model tested
