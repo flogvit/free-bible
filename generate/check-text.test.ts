@@ -33,3 +33,9 @@ test('a footnote mark is never lost', () => {
     expect(applyRulings(vs, [ruling(1, 'Lyset skein klart.')]).applied).toBe(0);
     expect(vs[0].text).toBe('Lyset[^1] skein.');
 });
+
+test('straight quotation marks: a speech left open is not written', () => {
+    const vs = verses('She said, "I will come."', 'Wait for me there.');
+    expect(applyRulings(vs, [{...ruling(1, 'She said, "I will come.'), text: 'en'}]).applied).toBe(0);
+    expect(applyRulings(vs, [{...ruling(1, 'She said, "I will come.'), text: 'en'}, {...ruling(2, 'Wait for me there."'), text: 'en'}]).applied).toBe(2);
+});

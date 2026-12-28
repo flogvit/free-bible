@@ -40,13 +40,13 @@ export const finding = (extra: object, req: string[]) => ({type: 'object', prope
     ...extra, verseId: {type: 'integer'}, quote: {type: 'string'}, replacement: {type: 'string'}, type: {type: 'string', enum: ['error', 'grammar']}, reason: {type: 'string'},
 }, required: [...req, 'verseId', 'quote', 'replacement', 'type', 'reason'], additionalProperties: false}}}, required: ['findings'], additionalProperties: false});
 
-export const CHECK = (std: string) => `Check every verse against the original, one by one:
+export const CHECK = (std: string, reasonIn = 'Norwegian') => `Check every verse against the original, one by one:
 1. Meaning: nothing omitted, nothing added, nothing changed. Watch negations, numbers, names, gender, who does what to whom, tense, whole clauses that are missing, and questions turned into statements.
-2. Language: every word is spelt and inflected by the current official written standard of ${std}. An archaic pronoun case, a word or form that belongs to the other Norwegian standard, a wrong gender or agreement, a misspelling: each is an error, also where the sentence is easy to understand.
+2. Language: every word is spelt and inflected by the current official written standard of ${std}. An archaic pronoun case, a word or form that belongs to another written standard, a wrong gender or agreement, a misspelling: each is an error, also where the sentence is easy to understand.
 
 Report errors only. A faithful and correct verse is left alone even if you would have worded it differently; free, natural wording is intended.
 
-For each error: "quote" is the exact passage as it stands in the translation, character for character and just long enough to occur once in the verse; "replacement" is what it should say (for a missing clause: quote the word before it and repeat that word with the clause added); "type" is error for meaning, grammar for language; "reason" names the error in one short sentence in Norwegian.`;
+For each error: "quote" is the exact passage as it stands in the translation, character for character and just long enough to occur once in the verse; "replacement" is what it should say (for a missing clause: quote the word before it and repeat that word with the clause added); "type" is error for meaning, grammar for language; "reason" names the error in one short sentence in ${reasonIn}.`;
 export const NOTES: Record<string, string> = {
     osnn: `
 
@@ -59,10 +59,23 @@ Official nynorsk today, where errors are common:
     osnb: `
 
 Official bokmål today, where errors are common: words written apart that are one word, or the other way round; the gender of the noun in article, possessive and adjective; words and forms from nynorsk; misspelt or invented words; quotation marks that open or close in the wrong verse.`,
+    osen: `
+
+This text is in American English (honor, toward, plow), with straight quotation marks: "…" for a speech, '…' for a speech inside it. The divine name is «the LORD», and Lord stands for Adonai and Kyrios. Where errors are common: a speech over several verses that closes and opens again in the middle, or never closes; agreement and tense; a word from the original left out because the sentence reads well without it; a pronoun that points to the wrong person. Spelling a name in another accepted way is not an error unless the same person or place is spelt in two ways.`,
 };
+/** One text beside a translation already checked: the other one is a witness, not a standard. */
+export const witnessPrompt = (language: string, notes: string, b: number, c: number, src: V[], cur: V[], witness: V[]) => `You are proofreading a Bible translation into ${language}, made for reading aloud. Beside it stands a Norwegian translation made separately from the same original.
+
+${CHECK(language, language)}${notes}
+
+Compare the two: where they say different things, find out from the original which one is wrong. The Norwegian is only a witness, it can be the one that is wrong, and where they agree they can both be wrong. Report errors in the ${language} text only.
+
+Book ID: ${b}, Chapter: ${c}
+
+${src.map(o => `${o.verseId}\nORIGINAL: ${o.text}\n${language}: ${cur.find(v => +v.verseId === +o.verseId)?.text.split('\n\n[^')[0] ?? ''}\nNorwegian: ${witness.find(v => +v.verseId === +o.verseId)?.text.split('\n\n[^')[0] ?? ''}`).join('\n\n')}`;
 export const compactPrompt = (language: string, notes: string, b: number, c: number, src: V[], cur: V[]) => `You are proofreading a Bible translation into ${language}, made for reading aloud.
 
-${CHECK(language)}${notes}
+${CHECK(language, language.startsWith('Norwegian') ? 'Norwegian' : language)}${notes}
 
 Book ID: ${b}, Chapter: ${c}
 
