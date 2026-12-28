@@ -85,11 +85,18 @@
     "bookId": 66,
     "chapterId": 22,
     "verseId": 11,
-    "text": "La den som gjør urett, fortsatt gjøre urett. La den som er uren, fortsatt være uren. La den som er rettferdig, fortsatt øve rettferdighet. Og la den som er hellig, fortsatt bli helliggjort.",
+    "text": "«La den som gjør urett, fortsatt gjøre urett. La den som er uren, fortsatt være uren. La den som er rettferdig, fortsatt øve rettferdighet. Og la den som er hellig, fortsatt bli helliggjort.»",
     "versions": [
       {
         "text": "Den som gjør urett, la ham fortsatt gjøre urett. Den som er uren, la ham fortsatt være uren. Den som er rettferdig, la ham fortsatt gjøre rettferdighet. Og den som er hellig, la ham fortsatt bli helliggjort.",
         "explanation": "Den greske teksten bruker imperativ (oppfordringsform) konsekvent. Ved å flytte 'la' til begynnelsen av hver setning, får man bedre rytme og tydeligere parallellisme for muntlig lesning. 'Øve rettferdighet' er også mer idiomatisk norsk enn 'gjøre rettferdighet'."
+      },
+      {
+        "text": "La den som gjør urett, fortsatt gjøre urett. La den som er uren, fortsatt være uren. La den som er rettferdig, fortsatt øve rettferdighet. Og la den som er hellig, fortsatt bli helliggjort.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Engelens tale fra vers 10 fortsetter i dette verset, men anførselstegnene manglet både foran «La den som gjør urett» og etter «fortsatt bli helliggjort».",
+        "alternative": false
       }
     ]
   },
@@ -175,13 +182,20 @@
     "bookId": 66,
     "chapterId": 22,
     "verseId": 19,
-    "text": "Og dersom noen tar bort noe fra ordene i denne profetiske boken, skal Gud ta bort hans del fra livets tre og fra den hellige byen, slik det er skrevet i denne boken.",
+    "text": "Og dersom noen tar bort noe fra ordene i denne profetiske boken, skal Gud ta bort hans del fra livets tre og fra den hellige byen, som det er skrevet om i denne boken.",
     "versions": [
       {
         "text": "Og om noen tar bort noe fra ordene i denne profetiske boken, skal Gud ta bort hans del fra livets tre og fra den hellige byen, som det er skrevet om i denne boken.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "For konsistens med vers 18 som bruker 'dersom' (ikke 'om'). Dessuten betyr τῶν γεγραμμένων 'de som er skrevet' – relativsetningen modifiserer livets tre og den hellige byen som ting beskrevet i boken, ikke 'skrevet om'. 'Slik det er skrevet' er mer presist enn 'som det er skrevet om'."
+      },
+      {
+        "text": "Og dersom noen tar bort noe fra ordene i denne profetiske boken, skal Gud ta bort hans del fra livets tre og fra den hellige byen, slik det er skrevet i denne boken.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«slik det er skrevet i denne boken» kunne forstås som at selve straffen er forutsagt i boken. I grunnteksten er det livets tre og den hellige byen det er skrevet om.",
+        "alternative": false
       }
     ]
   },

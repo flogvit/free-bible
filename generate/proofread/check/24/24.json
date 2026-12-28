@@ -1,0 +1,143 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:31:17.116Z",
+ "signature": "389b7835af05c842",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "Dei gode fikene",
+    "replacement": "Dei gode fikenane",
+    "type": "grammar",
+    "reason": "«Fiken» er hankjønn og heiter «fikenane» i bunden form fleirtal på nynorsk, ikkje «fikene»."
+   },
+   {
+    "verseId": 5,
+    "quote": "desse gode fikene",
+    "replacement": "desse gode fikenane",
+    "type": "grammar",
+    "reason": "Feil bøying: bunden form fleirtal av «fiken» er «fikenane» på nynorsk."
+   },
+   {
+    "verseId": 8,
+    "quote": "dei dårlege fikene",
+    "replacement": "dei dårlege fikenane",
+    "type": "grammar",
+    "reason": "Feil bøying: bunden form fleirtal av «fiken» er «fikenane» på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "svært gode fiken",
+    "replacement": "svært gode fikenar",
+    "type": "grammar",
+    "reason": "«Fiken» er hankjønn på nynorsk og heter «fikenar» i ubestemt flertall."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "tidlege fiken",
+    "replacement": "tidlege fikenar",
+    "type": "grammar",
+    "reason": "«Fiken» er hankjønn på nynorsk og heter «fikenar» i ubestemt flertall."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "svært dårlege fiken",
+    "replacement": "svært dårlege fikenar",
+    "type": "grammar",
+    "reason": "«Fiken» er hankjønn på nynorsk og heter «fikenar» i ubestemt flertall."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "Dei gode fikene",
+    "replacement": "Dei gode fikenane",
+    "type": "grammar",
+    "reason": "Bestemt flertall av «fiken» er «fikenane» på nynorsk; «fikene» er en feil form."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "desse gode fikene",
+    "replacement": "desse gode fikenane",
+    "type": "grammar",
+    "reason": "Bestemt flertall av «fiken» er «fikenane» på nynorsk; «fikene» er en feil form."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "dei dårlege fikene",
+    "replacement": "dei dårlege fikenane",
+    "type": "grammar",
+    "reason": "Bestemt flertall av «fiken» er «fikenane» på nynorsk; «fikene» er en feil form."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "dei som er att i Jerusalem, både dei som blir verande i dette landet og dei som bur i Egypt",
+    "replacement": "dei som er att frå Jerusalem og blir verande i dette landet, og med dei som bur i Egypt",
+    "type": "error",
+    "reason": "«Både … og» gjør de som bor i Egypt til en del av dem som er igjen i Jerusalem, mens grunnteksten nevner dem som en egen gruppe."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2,
+    3
+   ],
+   "verse": "Den eine korga hadde svært gode fikenar, som tidlege fikenar. Den andre korga hadde svært dårlege fikenar, så dårlege at dei ikkje kunne etast.",
+   "type": "grammar",
+   "reason": "«Fiken» er hankjønn og heiter «fikenar» i ubunden form fleirtal. Den gamle teksten hadde eintalsforma i «gode fiken», «tidlege fiken» og «dårlege fiken».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Då sa Herren til meg: «Kva ser du, Jeremia?» Eg svara: «Fiken. Dei gode fikenane er svært gode, men dei dårlege er så dårlege at dei ikkje kan etast.»",
+   "type": "grammar",
+   "reason": "Hankjønnsordet «fiken» heiter «fikenane» i bunden form fleirtal. «Fikene» i «dei gode fikene» er ei hokjønnsform og høver ikkje til «fiken» i same verset.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "«Så seier Herren, Israels Gud: Som desse gode fikenane, slik vil eg kjennast ved dei bortførte frå Juda, dei eg har sendt bort frå denne staden til kaldearlandet, til det gode.",
+   "type": "grammar",
+   "reason": "Hankjønnsordet «fiken», som kapittelet bruker, heiter «fikenane» i bunden form fleirtal. «Fikene» i «desse gode fikene» er ei hokjønnsform.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Men dei dårlege fikenane, som er så dårlege at dei ikkje kan etast – så seier Herren – slik vil eg gjera med Sidkia, kongen i Juda, og leiarane hans, og med dei som er att i Jerusalem, både dei som blir verande i dette landet og dei som bur i Egypt.",
+   "type": "grammar",
+   "reason": "Hankjønnsordet «fiken», som kapittelet bruker, heiter «fikenane» i bunden form fleirtal. «Fikene» i «dei dårlege fikene» er ei hokjønnsform.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 8: «dei som er att i Jerusalem, både dei som blir verande i dette landet og dei som bur i Egypt» → «dei som er att frå Jerusalem og blir verande i dette landet, og med dei som bur i Egypt»: «Både … og» gjør de som bor i Egypt til en del av dem som er igjen i Jerusalem, mens grunnteksten nevner dem som en egen gruppe."
+ ],
+ "appliedAt": "2026-12-28T15:31:17.117Z",
+ "appliedSignature": "c4cc4c52c5eb95a9"
+}

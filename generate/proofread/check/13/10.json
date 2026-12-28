@@ -1,0 +1,80 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:50:20.896Z",
+ "signature": "c226087d50da5608",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 4,
+    "quote": "for han var redd",
+    "replacement": "for han var svært redd",
+    "type": "error",
+    "reason": "Forsterkningen «svært» (hebraisk מְאֹד) er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 4,
+    "quote": "for han var redd",
+    "replacement": "for han var svært redd",
+    "type": "error",
+    "reason": "Forsterkningen «svært» (hebraisk מְאֹד) er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 13,
+    "quote": "si utruskap",
+    "replacement": "sin utruskap",
+    "type": "grammar",
+    "reason": "«Utruskap» er hankjønn i nynorsk, så eigedomsordet skal vera «sin»."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "si utruskap",
+    "replacement": "sin utruskap",
+    "type": "grammar",
+    "reason": "«Utruskap» er hankjønn på nynorsk, så eigedomsordet skal vera «sin»."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "let Herren han døy",
+    "replacement": "lét Herren han døy",
+    "type": "grammar",
+    "reason": "Preteritum av «lata» skal skrivast «lét», slik som «forlét» i vers 7."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 4,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Da sa Saul til sin våpendrager: «Dra sverdet ditt og gjennombor meg, så ikke disse uomskårne kommer og farer ille med meg.» Men våpendrageren ville ikke, for han var svært redd. Da grep Saul selv sverdet og kastet seg over det.",
+   "type": "error",
+   "reason": "«For han var redd» utelot forsterkningen i den hebraiske teksten, som sier at våpendrageren var «svært» redd.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Saul døydde på grunn av sin utruskap mot Herren. Han hadde ikkje halde seg til Herrens ord, og han hadde òg søkt råd hos ei dødningånd.",
+   "type": "grammar",
+   "reason": "«Si utruskap» hadde feil kjønn på eigedomsordet. «Utruskap» er hankjønn, så det skal heita «sin utruskap».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 14: «let Herren han døy» → «lét Herren han døy»: Preteritum av «lata» skal skrivast «lét», slik som «forlét» i vers 7."
+ ],
+ "appliedAt": "2026-12-28T14:50:20.900Z",
+ "appliedSignature": "d320eabe02c7b8f3"
+}

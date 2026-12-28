@@ -1,0 +1,43 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:01:43.565Z",
+ "signature": "58662b11d2b1c928",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "skipsreeiaren",
+    "replacement": "skipsreiaren",
+    "type": "grammar",
+    "reason": "Skrivefeil: ordet heiter «skipsreiar», i bunden form «skipsreiaren»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "kom vi seint fram, og vi nådde",
+    "replacement": "sigla vi sakte, og vi nådde",
+    "type": "error",
+    "reason": "Grunnteksten seier at dei sigla sakte (βραδυπλοοῦντες), medan «kom seint fram» tyder at dei kom for seint til målet."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    2
+   ],
+   "verse": "Men centurionen lydde meir på styrmannen og skipsreiaren enn på det Paulus sa.",
+   "type": "grammar",
+   "reason": "«skipsreeiaren» var ein skrivefeil. Ordet heiter «skipsreiar», i bunden form «skipsreiaren».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 7: «kom vi seint fram, og vi nådde» → «sigla vi sakte, og vi nådde»: Grunnteksten seier at dei sigla sakte (βραδυπλοοῦντες), medan «kom seint fram» tyder at dei kom for seint til målet."
+ ],
+ "appliedAt": "2026-12-28T16:01:43.567Z",
+ "appliedSignature": "0d9da1c0eb57a858"
+}

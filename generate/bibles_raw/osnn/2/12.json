@@ -259,11 +259,18 @@
     "bookId": 2,
     "chapterId": 12,
     "verseId": 34,
-    "text": "Så tok folket deigen sin før han var syra, og bar bakstetraua innsveipt i kleda sine på skuldrene.",
+    "text": "Så tok folket deigen sin før han var syra, og bar bakstetraua innsveipte i kleda sine på skuldrene.",
     "versions": [
       {
         "text": "Så tok folket deigen sin før han var syra, og bar bakstetraua innsveipt i kappene sine på skuldrene.",
         "explanation": "Det hebraiske 'שִׂמְלֹת' (simlot) er eit generelt ord for 'klede/klesplagg', ikkje spesifikt 'kappar'. 'Kleda' er meir nøytralt og nærare originalen."
+      },
+      {
+        "text": "Så tok folket deigen sin før han var syra, og bar bakstetraua innsveipt i kleda sine på skuldrene.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«innsveipt» stod i eintal, men ordet høyrer til fleirtalsordet «bakstetraua» og skal ha fleirtalsforma «innsveipte».",
+        "alternative": false
       }
     ]
   },
@@ -385,11 +392,18 @@
     "bookId": 2,
     "chapterId": 12,
     "verseId": 48,
-    "text": "Om ein innflyttar bur hos deg og vil feira påske for Herren, må alle menn i huslyden hans omskjerast. Då kan han koma og feira han, og han skal vera som ein innfødd i landet. Men ingen uomskoren skal eta av han.",
+    "text": "Om ein innflyttar bur hos deg og vil feira påske for Herren, må alle menn og gutar i huslyden hans omskjerast. Då kan han koma og feira han, og han skal vera som ein innfødd i landet. Men ingen uomskoren skal eta av han.",
     "versions": [
       {
         "text": "Om ein innflyttar bur hos deg og vil feira påske for Herren, må alle mennene i huset hans omskjerast. Då kan han koma og feira han, og han skal vera som ein innfødd i landet. Men ingen uomskoren skal eta av han.",
         "explanation": "Hebraisk 'כָל־זָכָר' (kol-zakhar) tyder 'alle hannar/menn'. 'Huslyden hans' er meir idiomatisk nynorsk enn 'huset hans' når ein snakkar om personar, og 'alle menn' flyt betre munnleg enn 'alle mennene'."
+      },
+      {
+        "text": "Om ein innflyttar bur hos deg og vil feira påske for Herren, må alle menn i huslyden hans omskjerast. Då kan han koma og feira han, og han skal vera som ein innfødd i landet. Men ingen uomskoren skal eta av han.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«alle menn» femna berre om dei vaksne. Grunnteksten seier «kvar av hankjønn», og då er gutane òg med.",
+        "alternative": false
       }
     ]
   },

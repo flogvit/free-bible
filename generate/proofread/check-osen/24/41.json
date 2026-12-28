@@ -1,0 +1,61 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:29:20.929Z",
+ "signature": "b82344b02d5103de",
+ "findings": {
+  "en": [
+   {
+    "verseId": 16,
+    "quote": "the people whom he had recovered from Ishmael son of Nethaniah at Mizpah",
+    "replacement": "the people from Mizpah whom he had recovered from Ishmael son of Nethaniah",
+    "type": "error",
+    "reason": "The Hebrew says \"from Mizpah\" (the people's place of origin), but \"at Mizpah\" makes the rescue happen there, although it took place at Gibeon."
+   },
+   {
+    "verseId": 4,
+    "quote": "On the second day after the murder of Gedaliah",
+    "replacement": "On the day after the murder of Gedaliah",
+    "type": "error",
+    "reason": "The Hebrew means the next day, counting the day of the murder as the first, but \"the second day after\" says two days later.",
+    "text": "en"
+   },
+   {
+    "verseId": 16,
+    "quote": "Nethaniah at Mizpah after",
+    "replacement": "Nethaniah, from Mizpah, after",
+    "type": "error",
+    "reason": "The Hebrew says the people were \"from Mizpah\"; \"at Mizpah\" wrongly places the recovery there, though it happened at Gibeon.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 4,
+   "confirmed": [
+    1
+   ],
+   "verse": "On the day after the murder of Gedaliah, before anyone knew of it,",
+   "type": "error",
+   "reason": "The Hebrew counts the day of the murder as the first day, so the \"second day\" is the very next day. \"On the second day after the murder\" sounded like two days later.",
+   "oldDefensible": true
+  },
+  {
+   "text": "en",
+   "verseId": 16,
+   "confirmed": [
+    2
+   ],
+   "verse": "Then Johanan son of Kareah and all the commanders of the forces with him took charge of all the remnant of the people from Mizpah whom he had recovered from Ishmael son of Nethaniah after Ishmael had killed Gedaliah son of Ahikam—soldiers, women, children, and court officials whom he brought back from Gibeon.",
+   "type": "error",
+   "reason": "The Hebrew says \"from Mizpah,\" the place the people had been taken from. \"Recovered from Ishmael son of Nethaniah at Mizpah\" wrongly placed the rescue there, though it happened at Gibeon.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 16: «Nethaniah at Mizpah after» → «Nethaniah, from Mizpah, after»: The Hebrew says the people were \"from Mizpah\"; \"at Mizpah\" wrongly places the recovery there, though it happened at Gibeon."
+ ],
+ "appliedAt": "2026-12-28T16:29:20.930Z",
+ "appliedSignature": "fc3ebb1d55321551"
+}

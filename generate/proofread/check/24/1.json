@@ -1,0 +1,161 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:27:45.437Z",
+ "signature": "601008eec4cb023f",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 5,
+    "quote": "Før jeg formet deg",
+    "replacement": "«Før jeg formet deg",
+    "type": "grammar",
+    "reason": "Herrens direkte tale mangler anførselstegn ved åpningen, i motsetning til all annen tale i kapitlet."
+   },
+   {
+    "verseId": 5,
+    "quote": "profet for folkeslagene.",
+    "replacement": "profet for folkeslagene.»",
+    "type": "grammar",
+    "reason": "Herrens direkte tale mangler anførselstegn ved avslutningen av verset."
+   },
+   {
+    "text": "nb",
+    "verseId": 3,
+    "quote": "i Jojakims dager, sønn av Josjia",
+    "replacement": "i dagene til Jojakim, sønn av Josjia",
+    "type": "grammar",
+    "reason": "Apposisjonen «sønn av Josjia» kan ikke stå til genitiven «Jojakims» og knytter seg grammatisk til «dager»."
+   },
+   {
+    "text": "nb",
+    "verseId": 5,
+    "quote": "Før jeg formet",
+    "replacement": "«Før jeg formet",
+    "type": "grammar",
+    "reason": "Anførselstegnet som åpner Herrens tale, mangler."
+   },
+   {
+    "text": "nb",
+    "verseId": 5,
+    "quote": "for folkeslagene.",
+    "replacement": "for folkeslagene.»",
+    "type": "grammar",
+    "reason": "Anførselstegnet som avslutter Herrens tale, mangler."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 15,
+    "quote": "kvar sin trone",
+    "replacement": "kvar si trone",
+    "type": "grammar",
+    "reason": "«Trone» er hokjønn på nynorsk, så eigedomsordet skal vera «si»."
+   },
+   {
+    "verseId": 17,
+    "quote": "lèt eg deg bli til skrekk for dei",
+    "replacement": "gjer eg deg forskrekka framfor dei",
+    "type": "error",
+    "reason": "Meininga er snudd: i grunnteksten er det Jeremia som blir skremd framfor dei, ikkje han som blir ein skrekk for dei."
+   },
+   {
+    "verseId": 18,
+    "quote": "ein fast borg",
+    "replacement": "ei fast borg",
+    "type": "grammar",
+    "reason": "«Borg» er hokjønn på nynorsk, så artikkelen skal vera «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "kvar sin trone",
+    "replacement": "kvar si trone",
+    "type": "grammar",
+    "reason": "«Trone» er hokjønn på nynorsk, så eigedomsordet skal vera «si»."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "elles lèt eg deg bli til skrekk for dei",
+    "replacement": "elles gjer eg deg forskrekka framfor dei",
+    "type": "error",
+    "reason": "Meininga er snudd: I grunnteksten er det Jeremia som blir skremd framfor dei, ikkje dei som blir skremde av han."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "ein fast borg",
+    "replacement": "ein befesta by",
+    "type": "error",
+    "reason": "Grunnteksten har «by» (עיר מבצר), ikkje «borg», og «borg» er dessutan hokjønn på nynorsk."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 3,
+   "confirmed": [
+    1
+   ],
+   "verse": "Det kom også i dagene til Jojakim, sønn av Josjia, Judas konge, og fortsatte til slutten av det ellevte året til Sidkia, sønn av Josjia, Judas konge, inntil Jerusalems bortføring i den femte måneden.",
+   "type": "grammar",
+   "reason": "I «i Jojakims dager, sønn av Josjia» knyttet «sønn av Josjia» seg grammatisk til «dager» og ikke til Jojakim. Nå står tilføyelsen rett etter navnet, slik som i vers 2.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 5,
+   "confirmed": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "verse": "«Før jeg formet deg i mors liv, kjente jeg deg, og før du kom ut av mors skjød, helliget jeg deg. Jeg satte deg til en profet for folkeslagene.»",
+   "type": "grammar",
+   "reason": "Herrens tale, fra «Før jeg formet deg» til «profet for folkeslagene», manglet anførselstegn både foran og bak. All annen direkte tale i kapitlet har det.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "«For sjå, eg kallar på alle slektene i rika i nord,» seier Herren. «Dei skal koma og setja kvar si trone framfor portane i Jerusalem, mot alle murane rundt omkring og mot alle byane i Juda.»",
+   "type": "grammar",
+   "reason": "«Trone» er hokjønn på nynorsk, så «kvar sin trone» hadde feil kjønn på eigedomsordet. Det skal vera «kvar si trone».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "«Men du skal binda opp om livet, stå fram og tala til dei alt det eg byd deg. Ver ikkje forskrekka for dei, elles gjer eg deg forskrekka framfor dei.»",
+   "type": "error",
+   "reason": "«Elles lèt eg deg bli til skrekk for dei» snudde meininga, som om folket skulle bli redde for Jeremia. I grunnteksten er det Jeremia sjølv som blir skremd framfor dei.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    10
+   ],
+   "verse": "«Sjå, i dag gjer eg deg til ei fast borg, til ein jernstolpe og til koparmurar mot heile landet – mot kongane i Juda, mot stormennene, mot prestane og mot folket i landet.»",
+   "type": "grammar",
+   "reason": "«Borg» er hokjønn på nynorsk, så «ein fast borg» hadde feil artikkel. Det skal vera «ei fast borg».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 18: «ein fast borg» → «ein befesta by»: Grunnteksten har «by» (עיר מבצר), ikkje «borg», og «borg» er dessutan hokjønn på nynorsk."
+ ],
+ "appliedAt": "2026-12-28T15:27:45.439Z",
+ "appliedSignature": "e7e3acc04f4e694c"
+}

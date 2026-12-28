@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:26:14.564Z",
+ "signature": "29f7f6da6dac4eb3",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 25,
+    "quote": "klømde",
+    "replacement": "klemde",
+    "type": "grammar",
+    "reason": "Feilstava verbform: preteritum av «klemma» er «klemde»."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "folket hans, og sa",
+    "replacement": "folket hans, for å kalla han til seg, og sa",
+    "type": "error",
+    "reason": "Leddet «for å kalle ham til seg» (לִקְרֹא־לוֹ) er utelatt i den nynorske teksten."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    1
+   ],
+   "verse": "Han sende bod til Bileam, son til Beor, i Petor ved elva, i landet til folket hans, for å kalla han til seg, og sa: «Sjå, eit folk har drege ut frå Egypt. Dei dekkjer heile landet og har slege seg ned rett imot meg.",
+   "type": "error",
+   "reason": "I «i landet til folket hans, og sa» mangla eit ledd frå grunnteksten: Balak sende bod «for å kalla han til seg».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    2
+   ],
+   "verse": "Då eselet såg Herrens engel, pressa det seg mot muren og klemde foten til Bileam mot muren. Då slo han det endå ein gong.",
+   "type": "grammar",
+   "reason": "«klømde» er ei feilstava verbform. Preteritum av «klemma» er «klemde».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:26:14.567Z",
+ "appliedSignature": "64508d03f4955935"
+}

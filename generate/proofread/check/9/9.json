@@ -1,0 +1,135 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:37:48.688Z",
+ "signature": "755c1d027e49d4e0",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 15,
+    "quote": "Saul kom og sagt:",
+    "replacement": "Saul kom, og sagt:",
+    "type": "grammar",
+    "reason": "Det mangler komma etter den innskutte leddsetningen «før Saul kom»."
+   },
+   {
+    "verseId": 19,
+    "quote": "fortelle deg.»",
+    "replacement": "fortelle deg.",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for Samuels tale fortsetter i vers 20."
+   },
+   {
+    "verseId": 20,
+    "quote": "fars hus?",
+    "replacement": "fars hus?»",
+    "type": "grammar",
+    "reason": "Samuels tale slutter her, men det avsluttende anførselstegnet mangler."
+   },
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "Afiak",
+    "replacement": "Afiah",
+    "type": "error",
+    "reason": "Navnet er feil gjengitt: hebraisk אֲפִיחַ ender på het og heter Afiah på norsk, ikke Afiak."
+   },
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "åpenbart for Samuel dagen før Saul kom og sagt:",
+    "replacement": "åpenbart dette for Samuel dagen før Saul kom, og sagt:",
+    "type": "grammar",
+    "reason": "Verbet «åpenbare» mangler objekt, og det mangler komma etter leddsetningen «før Saul kom»."
+   },
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "skal jeg fortelle deg.»",
+    "replacement": "skal jeg fortelle deg.",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for Samuels tale fortsetter i vers 20."
+   },
+   {
+    "text": "nb",
+    "verseId": 20,
+    "quote": "fars hus?",
+    "replacement": "fars hus?»",
+    "type": "grammar",
+    "reason": "Avsluttende anførselstegn mangler der Samuels tale slutter."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "Afiak",
+    "replacement": "Afiah",
+    "type": "error",
+    "reason": "Navnet er feil gjengitt: hebraisk אֲפִיחַ ender på het og heter Afiah på norsk, ikke Afiak."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1
+   ],
+   "verse": "Det var en mann fra Benjamin som het Kisj, sønn av Abiel, sønn av Seror, sønn av Bekorat, sønn av Afiah, en benjaminitt. Han var en mektig mann.",
+   "type": "error",
+   "reason": "Navnet var feil gjengitt som «Afiak». Den hebraiske formen ender på en h-lyd, som i Noah og Terah, og navnet skal være «Afiah».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Herren hadde åpenbart dette for Samuel dagen før Saul kom, og sagt:",
+   "type": "grammar",
+   "reason": "I «hadde åpenbart for Samuel» manglet verbet et objekt, og det manglet komma etter leddsetningen «før Saul kom».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Samuel svarte Saul og sa: «Jeg er seeren. Gå foran meg opp til offerhøyden, for i dag skal dere spise med meg. I morgen tidlig skal jeg sende deg av sted, og alt som er i ditt hjerte, skal jeg fortelle deg.",
+   "type": "grammar",
+   "reason": "Anførselstegnet ble lukket for tidlig etter «skal jeg fortelle deg.». Samuels tale fortsetter i vers 20.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 20,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Når det gjelder eselhoppene som kom bort for deg for tre dager siden, skal du ikke bekymre deg for dem, for de er funnet. Og hvem tilhører alt det dyrebare i Israel? Er det ikke deg og hele din fars hus?»",
+   "type": "grammar",
+   "reason": "Det manglet avsluttende anførselstegn etter «hele din fars hus?», der Samuels tale fra vers 19 slutter.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    8
+   ],
+   "verse": "Det var ein mann frå Benjamin som heitte Kisj, son til Abiel, son til Seror, son til Bekorat, son til Afiah, son til ein benjaminitt. Han var ein mektig krigar.",
+   "type": "error",
+   "reason": "Namnet var feil attgjeve som «Afiak». Den hebraiske forma endar på ein h-lyd, som i Noah og Terah, og namnet skal vera «Afiah».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:37:48.689Z",
+ "appliedSignature": "0155bb92b5cfe34e"
+}

@@ -1,0 +1,114 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:38:21.016Z",
+ "signature": "8bf05b7e35c62ef5",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 2,
+    "quote": "på gudetrone",
+    "replacement": "på en gudetrone",
+    "type": "grammar",
+    "reason": "Den ubestemte artikkelen «en» mangler foran det tellelige substantivet «gudetrone»."
+   },
+   {
+    "verseId": 17,
+    "quote": "glanses",
+    "replacement": "glans'",
+    "type": "grammar",
+    "reason": "Ord som ender på -s, får bare apostrof i genitiv; «glanses» er ikke en gyldig form i bokmål."
+   },
+   {
+    "verseId": 22,
+    "quote": "over henne og viser min hellighet i henne",
+    "replacement": "over det og viser min hellighet i det",
+    "type": "grammar",
+    "reason": "Bynavnet Sidon er intetkjønn på norsk og omtales med «det», slik som i vers 21 og 23, ikke med «henne»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 12,
+    "quote": "ei klagesong",
+    "replacement": "ein klagesong",
+    "type": "grammar",
+    "reason": "«Song» og dermed «klagesong» er hankjønn på nynorsk, så artikkelen skal vera «ein»."
+   },
+   {
+    "verseId": 23,
+    "quote": "kjem mot henne",
+    "replacement": "kjem mot han",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «byen», som er hankjønn, og skal difor vera «han»."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "ei klagesong",
+    "replacement": "ein klagesong",
+    "type": "grammar",
+    "reason": "«Song» er hankjønn på nynorsk, så artikkelen skal være «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "for glansen din skuld",
+    "replacement": "for glansen din si skuld",
+    "type": "grammar",
+    "reason": "Eiendomsordet «si» mangler i uttrykket «for … si skuld»."
+   },
+   {
+    "text": "nn",
+    "verseId": 23,
+    "quote": "mot henne",
+    "replacement": "mot han",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «byen», som er hankjønn, og skal derfor være «han»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 17,
+   "confirmed": [
+    2
+   ],
+   "verse": "Ditt hjerte ble hovmodig på grunn av din skjønnhet. Du ødela din visdom for din glans' skyld. Jeg kastet deg til jorden og la deg frem for konger, så de kunne se på deg.",
+   "type": "grammar",
+   "reason": "Formen «glanses» er feil genitiv. Ord som ender på -s, får bare apostrof i genitiv: «glans'».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Menneske, stem i ein klagesong over kongen i Tyrus og sei til han: Så seier Herren Gud: Du var seglet på det fullkomne, full av visdom og fullendt i venleik.",
+   "type": "grammar",
+   "reason": "Det stod «ei klagesong», men «klagesong» er hankjønn på nynorsk og skal ha artikkelen «ein».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    6
+   ],
+   "verse": "Hjarta ditt vart hovmodig på grunn av venleiken din. Du øydela visdomen din for glansen din si skuld. Eg kasta deg til jorda og la deg framfor kongar, så dei kunne sjå på deg.",
+   "type": "grammar",
+   "reason": "I «for glansen din skuld» mangla eigedomsordet «si». Det heiter «for glansen din si skuld».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 2: «på gudetrone» → «på en gudetrone»: Den ubestemte artikkelen «en» mangler foran det tellelige substantivet «gudetrone».",
+  "nb 22: «over henne og viser min hellighet i henne» → «over det og viser min hellighet i det»: Bynavnet Sidon er intetkjønn på norsk og omtales med «det», slik som i vers 21 og 23, ikke med «henne».",
+  "nn 23: «kjem mot henne» → «kjem mot han»: Pronomenet viser til «byen», som er hankjønn, og skal difor vera «han».",
+  "nn 23: «mot henne» → «mot han»: Pronomenet viser til «byen», som er hankjønn, og skal derfor være «han»."
+ ],
+ "appliedAt": "2026-12-28T15:38:21.017Z",
+ "appliedSignature": "0ab75e849e0fcd7a"
+}

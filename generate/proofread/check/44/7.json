@@ -1,0 +1,126 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:00:03.115Z",
+ "signature": "f2449e6f0f2efad7",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "inga arv",
+    "replacement": "ingen arv",
+    "type": "grammar",
+    "reason": "«Arv» er hankjønn i nynorsk, så det skal heite «ingen arv»."
+   },
+   {
+    "verseId": 39,
+    "quote": "i hjarto sine",
+    "replacement": "i hjarta sine",
+    "type": "grammar",
+    "reason": "«Hjarto» er ikkje lenger offisiell form; bunden form fleirtal av «hjarte» er «hjarta» (jf. vers 54)."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "ein fotbreidd",
+    "replacement": "ei fotbreidd",
+    "type": "grammar",
+    "reason": "«Breidd» er hokjønn på nynorsk, så artikkelen skal vere «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 26,
+    "quote": "to av dei som slost",
+    "replacement": "nokre av dei som slost",
+    "type": "error",
+    "reason": "Talet «to» står ikkje i grunnteksten, som berre seier at han viste seg for dei medan dei slost."
+   },
+   {
+    "text": "nn",
+    "verseId": 30,
+    "quote": "førti år var gått",
+    "replacement": "førti år hadde gått",
+    "type": "grammar",
+    "reason": "Ubøygd partisipp av sterkt verb etter «vera» med subjekt i fleirtal; med «hadde» er forma «gått» rett."
+   },
+   {
+    "text": "nn",
+    "verseId": 51,
+    "quote": "Den Heilage Ande",
+    "replacement": "Den heilage ande",
+    "type": "grammar",
+    "reason": "Etter offisiell rettskriving har berre første ordet i namnet stor forbokstav."
+   },
+   {
+    "text": "nn",
+    "verseId": 55,
+    "quote": "Den Heilage Ande",
+    "replacement": "Den heilage ande",
+    "type": "grammar",
+    "reason": "Etter offisiell rettskriving har berre første ordet i namnet stor forbokstav."
+   },
+   {
+    "text": "nn",
+    "verseId": 59,
+    "quote": "anda mi",
+    "replacement": "ånda mi",
+    "type": "grammar",
+    "reason": "«Anda» er bunden form av fuglen «and»; hokjønnsordet for ånd heiter «ånda»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Han gav han ingen arv der, ikkje så mykje som ei fotbreidd. Men han lova å gje det til han og etterkomarane hans til eige, endå han enno ikkje hadde born.",
+   "type": "grammar",
+   "reason": "Det stod «inga arv» og «ein fotbreidd», men «arv» er hankjønn og «fotbreidd» er hokjønn på nynorsk.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 51,
+   "confirmed": [
+    6
+   ],
+   "verse": "De stivnakkar, uomskorne på hjarte og øyre! De set dykk alltid opp mot Den heilage ande, slik fedrane dykkar gjorde, slik gjer de òg.",
+   "type": "grammar",
+   "reason": "Det stod «Den Heilage Ande», men i slike namn skal berre det første ordet ha stor forbokstav, slik det òg er gjort i «Den høgste» og «Den rettferdige» i same kapittelet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 55,
+   "confirmed": [
+    7
+   ],
+   "verse": "Men Stefanus var fylt av Den heilage ande og stirde opp mot himmelen. Han såg Guds herlegdom og Jesus stå ved Guds høgre hand.",
+   "type": "grammar",
+   "reason": "Det stod «Den Heilage Ande», men i slike namn skal berre det første ordet ha stor forbokstav.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 59,
+   "confirmed": [
+    8
+   ],
+   "verse": "Medan dei steina Stefanus, bad han og sa: «Herre Jesus, tak imot ånda mi!»",
+   "type": "grammar",
+   "reason": "Det stod «anda mi», men «anda» er bunden form av fuglen «and». Hokjønnsordet «ånd» heiter «ånda» i bunden form.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 26: «to av dei som slost» → «nokre av dei som slost»: Talet «to» står ikkje i grunnteksten, som berre seier at han viste seg for dei medan dei slost.",
+  "nn 30: «førti år var gått» → «førti år hadde gått»: Ubøygd partisipp av sterkt verb etter «vera» med subjekt i fleirtal; med «hadde» er forma «gått» rett.",
+  "nn 39: «i hjarto sine» → «i hjarta sine»: «Hjarto» er ikkje lenger offisiell form; bunden form fleirtal av «hjarte» er «hjarta» (jf. vers 54)."
+ ],
+ "appliedAt": "2026-12-28T16:00:03.149Z",
+ "appliedSignature": "1bd628ca95030aec"
+}

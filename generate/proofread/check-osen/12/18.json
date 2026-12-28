@@ -1,0 +1,59 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:18:10.751Z",
+ "signature": "49fdc1195a91e117",
+ "findings": {
+  "en": [
+   {
+    "verseId": 31,
+    "quote": "\"Do not listen to Hezekiah.",
+    "replacement": "Do not listen to Hezekiah.",
+    "type": "grammar",
+    "reason": "The speech opened in verse 28 is still running, so a second opening quotation mark here is wrong."
+   },
+   {
+    "verseId": 37,
+    "quote": "Shebna the secretary",
+    "replacement": "Shebnah the secretary",
+    "type": "error",
+    "reason": "The same man is spelled \"Shebnah\" in verses 18 and 26, so the name is spelled two ways in the chapter."
+   },
+   {
+    "verseId": 31,
+    "quote": "\"Do not listen to Hezekiah.",
+    "replacement": "Do not listen to Hezekiah.",
+    "type": "grammar",
+    "reason": "The Rabshakeh's speech opened in verse 28 and has not been closed, so a new opening quotation mark in the middle of it is wrong.",
+    "text": "en"
+   },
+   {
+    "verseId": 37,
+    "quote": "Shebna the secretary",
+    "replacement": "Shebnah the secretary",
+    "type": "error",
+    "reason": "The same man is spelled \"Shebnah\" in verses 18 and 26, so the name is spelled two ways in the chapter.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 31,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Do not listen to Hezekiah. This is what the king of Assyria says: Make peace with me and come out to me. Then each of you will eat from your own vine and your own fig tree and drink water from your own cistern,",
+   "type": "grammar",
+   "reason": "The Rabshakeh's speech opens in verse 28 and runs through verse 35, so the second opening quotation mark before \"Do not listen to Hezekiah\" was wrong.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 37: «Shebna the secretary» → «Shebnah the secretary»: The same man is spelled \"Shebnah\" in verses 18 and 26, so the name is spelled two ways in the chapter.",
+  "en 37: «Shebna the secretary» → «Shebnah the secretary»: The same man is spelled \"Shebnah\" in verses 18 and 26, so the name is spelled two ways in the chapter."
+ ],
+ "appliedAt": "2026-12-28T16:18:10.759Z",
+ "appliedSignature": "59e03cc237ac524c"
+}

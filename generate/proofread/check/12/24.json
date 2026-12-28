@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:48:52.278Z",
+ "signature": "455b60f6c92e6e51",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 5,
+    "quote": "er skrevet i krøniken for Judas konger.",
+    "replacement": "er ikke det skrevet i krøniken for Judas konger?",
+    "type": "error",
+    "reason": "Grunnteksten har et retorisk spørsmål (הֲלֹא־הֵם כְּתוּבִים, «er ikke de skrevet»), men oversettelsen har gjort det til en påstand."
+   },
+   {
+    "text": "nb",
+    "verseId": 5,
+    "quote": "er skrevet i krøniken for Judas konger.",
+    "replacement": "er det ikke skrevet i krøniken for Judas konger?",
+    "type": "error",
+    "reason": "Grunnteksten har et spørsmål (הֲלֹא־הֵם כְּתוּבִים, «er det ikke skrevet»), men oversettelsen har gjort det til en påstand."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 18,
+    "quote": "tjueein år",
+    "replacement": "tjueeitt år",
+    "type": "grammar",
+    "reason": "«År» er inkjekjønn, så talordet må ha inkjekjønnsforma «tjueeitt»."
+   }
+  ]
+ },
+ "rulings": [],
+ "refused": [
+  "nb 5: «er skrevet i krøniken for Judas konger.» → «er ikke det skrevet i krøniken for Judas konger?»: Grunnteksten har et retorisk spørsmål (הֲלֹא־הֵם כְּתוּבִים, «er ikke de skrevet»), men oversettelsen har gjort det til en påstand.",
+  "nb 5: «er skrevet i krøniken for Judas konger.» → «er det ikke skrevet i krøniken for Judas konger?»: Grunnteksten har et spørsmål (הֲלֹא־הֵם כְּתוּבִים, «er det ikke skrevet»), men oversettelsen har gjort det til en påstand.",
+  "nn 18: «tjueein år» → «tjueeitt år»: «År» er inkjekjønn, så talordet må ha inkjekjønnsforma «tjueeitt»."
+ ],
+ "appliedAt": "2026-12-28T14:48:52.279Z",
+ "appliedSignature": "455b60f6c92e6e51"
+}

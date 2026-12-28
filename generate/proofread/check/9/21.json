@@ -1,0 +1,69 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:39:13.494Z",
+ "signature": "9cf75a42bdbf72f5",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 3,
+    "quote": "et bestemt sted.»",
+    "replacement": "et bestemt sted.",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for Davids replikk fortsetter uten avbrudd i vers 4."
+   },
+   {
+    "verseId": 4,
+    "quote": "«Og nå",
+    "replacement": "Og nå",
+    "type": "grammar",
+    "reason": "Anførselstegnet åpnes på nytt midt i den samme replikken, som begynte i vers 3."
+   },
+   {
+    "text": "nb",
+    "verseId": 3,
+    "quote": "et bestemt sted.»",
+    "replacement": "et bestemt sted.",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for Davids replikk fortsetter uten avbrudd i vers 4."
+   },
+   {
+    "text": "nb",
+    "verseId": 4,
+    "quote": "«Og nå",
+    "replacement": "Og nå",
+    "type": "grammar",
+    "reason": "Anførselstegnet åpnes på nytt midt i Davids replikk, som begynte i vers 3."
+   }
+  ],
+  "nn": []
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 3,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "David svarte presten Akimelek: «Kongen har gitt meg et oppdrag og sa til meg: Ingen må få vite noe om det oppdraget jeg sender deg ut på, og det jeg har befalt deg. Tjenerne mine har jeg sendt til et bestemt sted.",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «et bestemt sted.» lukket replikken for tidlig. David fortsetter å tale i vers 4, og replikken avsluttes først der.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 4,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Og nå, hva har du for hånden? Gi meg fem brød i hånden, eller hva som finnes.»",
+   "type": "grammar",
+   "reason": "Anførselstegnet foran «Og nå» åpnet replikken på nytt, enda David fortsatt taler og replikken begynte i vers 3.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:39:13.495Z",
+ "appliedSignature": "59602d3efdbaf1a2"
+}

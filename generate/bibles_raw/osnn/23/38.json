@@ -144,7 +144,7 @@
     "bookId": 23,
     "chapterId": 38,
     "verseId": 17,
-    "text": "Sjå, til fred vart mi bitre liding. Du har drege mi sjel ut frå fortapinga grav, for du kasta alle syndene mine bak ryggen din.",
+    "text": "Sjå, til fred vart mi bitre liding. Du har i kjærleik drege mi sjel ut frå fortapinga si grav, for du kasta alle syndene mine bak ryggen din.",
     "versions": [
       {
         "text": "Sjå, til fred vart mi bitre liding. Du har elska mi sjel ut av øydelegginga si grav, for du kasta alle syndene mine bak ryggen din.",
@@ -155,6 +155,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'שַׁחַת בְּלִי' betyr 'grava/fortapinga si grav' eller 'øydeleggingsgrava'. 'Øydelegginga si grav' er litt uklart på nynorsk. 'Fortapinga grav' eller 'undergangens grav' er meir naturleg og teologisk presist."
+      },
+      {
+        "text": "Sjå, til fred vart mi bitre liding. Du har drege mi sjel ut frå fortapinga grav, for du kasta alle syndene mine bak ryggen din.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Du har drege» utelét at Gud gjorde det i kjærleik, slik grunnteksten seier. I «fortapinga grav» mangla dessutan eigeforma.",
+        "alternative": false
       }
     ]
   },
@@ -188,7 +195,16 @@
     "bookId": 23,
     "chapterId": 38,
     "verseId": 21,
-    "text": "Jesaja sa: «Lat dei henta ein fikenkake og leggja han på byllen, så skal han leva.»"
+    "text": "Jesaja sa: «Lat dei henta ei fikenkake og leggja ho på byllen, så skal han leva.»",
+    "versions": [
+      {
+        "text": "Jesaja sa: «Lat dei henta ein fikenkake og leggja han på byllen, så skal han leva.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Kake» er hokjønn på nynorsk. Difor var «ein fikenkake» og «leggja han» feil; det skal vera «ei» og «ho».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 23,

@@ -44,7 +44,16 @@
     "bookId": 8,
     "chapterId": 2,
     "verseId": 6,
-    "text": "The servant in charge of the harvesters answered, \"She is the Moabite woman who came back with Naomi from the country of Moab."
+    "text": "The servant in charge of the harvesters answered, \"She is the young Moabite woman who came back with Naomi from the country of Moab.",
+    "versions": [
+      {
+        "text": "The servant in charge of the harvesters answered, \"She is the Moabite woman who came back with Naomi from the country of Moab.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The old wording \"the Moabite woman\" left out \"young.\" The Hebrew word means \"young woman,\" as it is translated in Boaz's question in verse 5.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 8,
@@ -62,13 +71,20 @@
     "bookId": 8,
     "chapterId": 2,
     "verseId": 9,
-    "text": "Keep your eyes on the field where they are harvesting, and follow along behind my young women. I have ordered the men not to touch you. And when you are thirsty, go to the jars and drink the water the men have drawn.",
+    "text": "Keep your eyes on the field where they are harvesting, and follow along behind my young women. I have ordered the men not to touch you. And when you are thirsty, go to the jars and drink the water the men have drawn.\"",
     "versions": [
       {
         "text": "Keep your eyes on the field where the men are harvesting, and follow along behind the women. I have ordered the men not to touch you. And when you are thirsty, go to the jars and drink the water the men have drawn.\"",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "As read aloud, \"the men are harvesting... behind the women\" is confusing, since the Hebrew simply says \"the field they are reaping\" and then uses a feminine plural (\"after them\") pointing back to the young women of verse 8. Naming them explicitly removes the apparent contradiction."
+      },
+      {
+        "text": "Keep your eyes on the field where they are harvesting, and follow along behind my young women. I have ordered the men not to touch you. And when you are thirsty, go to the jars and drink the water the men have drawn.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Boaz's speech, which begins in verse 8, ends with \"the men have drawn.\" but the closing quotation mark was missing.",
+        "alternative": false
       }
     ]
   },

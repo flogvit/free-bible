@@ -89,7 +89,7 @@
     "bookId": 36,
     "chapterId": 1,
     "verseId": 14,
-    "text": "Herrens store dag er nær, han er nær og kjem fort. Høyr! Herrens dag! Bittert skrik den mektige krigsmannen der.",
+    "text": "Herrens store dag er nær, han er nær og kjem svært fort. Høyr! Herrens dag! Bittert skrik den mektige krigsmannen der.",
     "versions": [
       {
         "text": "Herrens store dag er nær, han er nær og kjem fort. Lyden av Herrens dag er bitter, sjølv den mektige krigsmannen skrik der.",
@@ -100,6 +100,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Adverbet 'bittert' er meir korrekt nynorsk her sidan det modifiserer verbet 'skrik' (korleis han skrik), ikkje er eit adjektiv som skildrar krigsmannen. 'Bitter' er adjektivform; adverbforma 'bittert' passar betre."
+      },
+      {
+        "text": "Herrens store dag er nær, han er nær og kjem fort. Høyr! Herrens dag! Bittert skrik den mektige krigsmannen der.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten seier at dagen kjem «svært» fort. Den gamle teksten hadde berre «kjem fort» og utelét forsterkinga.",
+        "alternative": false
       }
     ]
   },

@@ -1,0 +1,98 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:22:30.540Z",
+ "signature": "22ab1ad005d4bbaa",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 4,
+    "quote": "Hærskarenes Gud",
+    "replacement": "Hærskarenes Herre",
+    "type": "error",
+    "reason": "Grunnteksten har gudsnavnet (Herren over hærskarene), ikke ordet «Gud», og resten av kapitlet har «Hærskarenes Herre»."
+   },
+   {
+    "text": "nb",
+    "verseId": 18,
+    "quote": "Solens by",
+    "replacement": "Ødeleggelsens by",
+    "type": "error",
+    "reason": "Grunnteksten her har «heres» med he, som betyr ødeleggelse; «Solens by» følger en annen lesemåte."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 15,
+    "quote": "nokon gjerning",
+    "replacement": "noka gjerning",
+    "type": "grammar",
+    "reason": "«Gjerning» er hokjønn på nynorsk, så det må heita «noka gjerning»."
+   },
+   {
+    "verseId": 15,
+    "quote": "palmegren",
+    "replacement": "palmegrein",
+    "type": "grammar",
+    "reason": "«Gren» er bokmål; på nynorsk heiter det «grein», altså «palmegrein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "åndemaningane",
+    "replacement": "åndemanarane",
+    "type": "error",
+    "reason": "Grunnteksten nemner dei ein søkjer råd hjå (åndemanarar), medan «åndemaningane» er sjølve handlinga."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "kvitt stoff skal bleikna",
+    "replacement": "kvitt stoff likeins",
+    "type": "error",
+    "reason": "«Skal bleikna» er lagt til: det hebraiske ordet er alt omsett med «kvitt stoff», og verbet i verset er «stå til skamme»."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "gjera kjent",
+    "replacement": "skjøna",
+    "type": "error",
+    "reason": "Verbet i grunnteksten tyder «vita, skjøna», ikkje «gjera kjent»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    3
+   ],
+   "verse": "Ånda til Egypt skal tømast ut i brystet deira, og planane deira vil eg gjera til inkjes. Dei skal søkja råd hjå avgudane og dei som mumlar, hjå åndemanarane og spådomsåndene.",
+   "type": "error",
+   "reason": "«Åndemaningane» er sjølve handlinga å mana fram ånder. Grunnteksten nemner dei som folk søkjer råd hjå, altså åndemanarane.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Det skal ikkje finnast noka gjerning for Egypt som hovud eller hale, palmegrein eller siv kan utføra.",
+   "type": "grammar",
+   "reason": "«Gjerning» er hokjønn, så «nokon gjerning» skal vera «noka gjerning». «Palmegren» er bokmålsform; på nynorsk heiter det «palmegrein».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 4: «Hærskarenes Gud» → «Hærskarenes Herre»: Grunnteksten har gudsnavnet (Herren over hærskarene), ikke ordet «Gud», og resten av kapitlet har «Hærskarenes Herre».",
+  "nb 18: «Solens by» → «Ødeleggelsens by»: Grunnteksten her har «heres» med he, som betyr ødeleggelse; «Solens by» følger en annen lesemåte.",
+  "nn 9: «kvitt stoff skal bleikna» → «kvitt stoff likeins»: «Skal bleikna» er lagt til: det hebraiske ordet er alt omsett med «kvitt stoff», og verbet i verset er «stå til skamme».",
+  "nn 12: «gjera kjent» → «skjøna»: Verbet i grunnteksten tyder «vita, skjøna», ikkje «gjera kjent»."
+ ],
+ "appliedAt": "2026-12-28T15:22:30.541Z",
+ "appliedSignature": "a1a3c921b958f3b1"
+}

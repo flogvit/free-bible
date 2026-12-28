@@ -1,0 +1,120 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:51:21.989Z",
+ "signature": "70e382e7b4971c35",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 1,
+    "quote": "disiplene sine:",
+    "replacement": "disiplene sine",
+    "type": "grammar",
+    "reason": "Kolonet er feil, for setningen fortsetter i vers 2 med «og sa:», der kolonet foran sitatet hører hjemme."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "bli sett av menneske",
+    "replacement": "bli sedde av menneske",
+    "type": "grammar",
+    "reason": "Partisippet av det sterke verbet «sjå» skal samsvarsbøyast i fleirtal etter «bli» når subjektet er «dei»."
+   },
+   {
+    "verseId": 6,
+    "quote": "synagogane.",
+    "replacement": "synagogane",
+    "type": "grammar",
+    "reason": "Punktumet bryt av setninga, som held fram med «og å bli helsa» i vers 7."
+   },
+   {
+    "verseId": 15,
+    "quote": "for å vinne",
+    "replacement": "for å vinna",
+    "type": "grammar",
+    "reason": "Infinitiven har e-ending, medan resten av teksten gjennomfører a-infinitiv."
+   },
+   {
+    "verseId": 22,
+    "quote": "han som sit på han",
+    "replacement": "han som sit på trona",
+    "type": "grammar",
+    "reason": "«Trone» er hokjønn på nynorsk og kan ikkje visast til med «han»."
+   },
+   {
+    "verseId": 30,
+    "quote": "medskyldige",
+    "replacement": "medskuldige",
+    "type": "grammar",
+    "reason": "«Medskyldig» er bokmålsform; på nynorsk heiter det «medskuldig»."
+   },
+   {
+    "verseId": 39,
+    "quote": "De skal ikkje sjå meg att",
+    "replacement": "De skal ikkje sjå meg att frå no av",
+    "type": "error",
+    "reason": "Tidsuttrykket ἀπʼ ἄρτι («frå no av») er utelate."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "i synagogane.",
+    "replacement": "i synagogane,",
+    "type": "grammar",
+    "reason": "Setningen fortsetter i vers 7 med liten bokstav («og å bli helsa»), så punktumet er feil og skal være komma."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "for å vinne ein",
+    "replacement": "for å vinna ein",
+    "type": "grammar",
+    "reason": "Teksten bruker ellers a-infinitiv (gjera, halda, koma, sleppa), og nynorsknormalen krever konsekvent infinitivsending."
+   },
+   {
+    "text": "nn",
+    "verseId": 39,
+    "quote": "De skal ikkje sjå meg att før",
+    "replacement": "Frå no av skal de ikkje sjå meg før",
+    "type": "error",
+    "reason": "Tidsuttrykket ἀπʼ ἄρτι («fra nå av») er utelatt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1
+   ],
+   "verse": "Da talte Jesus til folkemengden og disiplene sine",
+   "type": "grammar",
+   "reason": "Kolonet etter «disiplene sine:» var feil, for setningen fortsetter i vers 2 med «og sa:», og der står kolonet foran talen.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    4
+   ],
+   "verse": "Dei elskar æresplassen ved gjestebod og dei fremste seta i synagogane,",
+   "type": "grammar",
+   "reason": "Punktumet etter «i synagogane.» braut av setninga, som held fram i vers 7 med «og å bli helsa på torga». Der skal det stå komma.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 5: «bli sett av menneske» → «bli sedde av menneske»: Partisippet av det sterke verbet «sjå» skal samsvarsbøyast i fleirtal etter «bli» når subjektet er «dei».",
+  "nn 6: «synagogane.» → «synagogane»: Punktumet bryt av setninga, som held fram med «og å bli helsa» i vers 7.",
+  "nn 15: «for å vinne» → «for å vinna»: Infinitiven har e-ending, medan resten av teksten gjennomfører a-infinitiv.",
+  "nn 15: «for å vinne ein» → «for å vinna ein»: Teksten bruker ellers a-infinitiv (gjera, halda, koma, sleppa), og nynorsknormalen krever konsekvent infinitivsending.",
+  "nn 22: «han som sit på han» → «han som sit på trona»: «Trone» er hokjønn på nynorsk og kan ikkje visast til med «han».",
+  "nn 30: «medskyldige» → «medskuldige»: «Medskyldig» er bokmålsform; på nynorsk heiter det «medskuldig».",
+  "nn 39: «De skal ikkje sjå meg att» → «De skal ikkje sjå meg att frå no av»: Tidsuttrykket ἀπʼ ἄρτι («frå no av») er utelate.",
+  "nn 39: «De skal ikkje sjå meg att før» → «Frå no av skal de ikkje sjå meg før»: Tidsuttrykket ἀπʼ ἄρτι («fra nå av») er utelatt."
+ ],
+ "appliedAt": "2026-12-28T15:51:21.991Z",
+ "appliedSignature": "a7d0563caea80468"
+}

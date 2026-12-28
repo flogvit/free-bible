@@ -99,7 +99,7 @@
     "bookId": 2,
     "chapterId": 37,
     "verseId": 16,
-    "text": "Han laget redskapene som skulle stå på bordet: fatene, skålene, kannene og begrene som det ble øst av, alt av rent gull.",
+    "text": "Han laget redskapene som skulle stå på bordet: fatene, skålene, kannene og begrene som det skulle helles drikkoffer med, alt av rent gull.",
     "versions": [
       {
         "text": "Han laget også redskapene som skulle stå på bordet: fatene, skålene, kannene og begrene til drikkoffer, alt av rent gull.",
@@ -110,6 +110,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "This verse has been revised once. The Hebrew מְנַקִּיֹּת refers to bowls/jugs used for libation pouring. The current version is acceptable after its revision. Skipping as the previous revision reasoning is sound."
+      },
+      {
+        "text": "Han laget redskapene som skulle stå på bordet: fatene, skålene, kannene og begrene som det ble øst av, alt av rent gull.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«som det ble øst av» sa at noe ble øst opp av karene. Grunnteksten sier at de ble brukt til å helle ut drikkoffer med.",
+        "alternative": false
       }
     ]
   },
@@ -147,7 +154,16 @@
     "bookId": 2,
     "chapterId": 37,
     "verseId": 22,
-    "text": "Knoppene og armene var i ett med lysestaken. Det hele var drevet arbeid av rent gull."
+    "text": "Knoppene og armene var i ett med lysestaken. Det hele var drevet arbeid av ett stykke rent gull.",
+    "versions": [
+      {
+        "text": "Knoppene og armene var i ett med lysestaken. Det hele var drevet arbeid av rent gull.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«drevet arbeid av rent gull» utelot ordet «ett» i grunnteksten, som sier at det hele var drevet i ett stykke.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 2,

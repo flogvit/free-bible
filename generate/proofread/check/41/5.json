@@ -1,0 +1,70 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:52:21.381Z",
+ "signature": "c42907a326b484af",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "Eg svèr deg ved Gud",
+    "replacement": "Eg bønfell deg ved Gud",
+    "type": "error",
+    "reason": "«ὁρκίζω σε» tyder å be eller påleggja nokon noko ved Gud, medan «eg svèr deg» seier at mannen sjølv gjev ein eid."
+   },
+   {
+    "verseId": 39,
+    "quote": "og gret",
+    "replacement": "og græt",
+    "type": "grammar",
+    "reason": "Presens av «gråta» er «græt»; «gret» er preteritum, og spørsmålet står i presens."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "Eg svèr deg ved Gud",
+    "replacement": "Eg bed deg ved Gud",
+    "type": "error",
+    "reason": "Grunnteksten (ὁρκίζω σε) betyr å besverge eller be noen inntrengende ved Gud, mens «svèr deg» sier at han selv sverger."
+   },
+   {
+    "text": "nn",
+    "verseId": 39,
+    "quote": "gret",
+    "replacement": "græt",
+    "type": "grammar",
+    "reason": "Presens av «gråta» er «græt»; «gret» er preteritum, og både grunnteksten og «støyar» står i presens."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    1
+   ],
+   "verse": "Han skreik med høg røyst: «Kva har eg med deg å gjera, Jesus, Son til Den Høgste Gud? Eg bønfell deg ved Gud: Ikkje pin meg!»",
+   "type": "error",
+   "reason": "«Eg svèr deg ved Gud» seier at mannen sjølv gjer ein eid. Grunnteksten seier at han bed Jesus inntrengjande ved Gud.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 39,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Han gjekk inn og sa til dei: «Kvifor støyar de og græt? Barnet er ikkje dødt, det søv.»",
+   "type": "grammar",
+   "reason": "«gret» er fortid av «gråta», men spørsmålet står i notid saman med «støyar». Notidsforma er «græt».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 7: «Eg svèr deg ved Gud» → «Eg bed deg ved Gud»: Grunnteksten (ὁρκίζω σε) betyr å besverge eller be noen inntrengende ved Gud, mens «svèr deg» sier at han selv sverger."
+ ],
+ "appliedAt": "2026-12-28T15:52:21.382Z",
+ "appliedSignature": "5635d9b89d479907"
+}

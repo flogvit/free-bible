@@ -1,0 +1,100 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:29:28.219Z",
+ "signature": "9994f981b88c1bc1",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 11,
+    "quote": "Åpne gjerne din hånd",
+    "replacement": "Du skal åpne din hånd vidt",
+    "type": "error",
+    "reason": "Grunnteksten har et forsterket påbud, men «åpne gjerne» leses som en valgfri oppfordring."
+   },
+   {
+    "text": "nb",
+    "verseId": 21,
+    "quote": "en lyte",
+    "replacement": "et lyte",
+    "type": "grammar",
+    "reason": "«Lyte» er intetkjønn, så artikkelen skal være «et»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 12,
+    "quote": "ei hebrearkvinna",
+    "replacement": "ei hebrearkvinne",
+    "type": "grammar",
+    "reason": "Etter «ei» skal substantivet stå i ubunden form: «kvinne», ikkje «kvinna»."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "ei hebrearkvinna",
+    "replacement": "ei hebrearkvinne",
+    "type": "grammar",
+    "reason": "Ubestemt form eintal er «kvinne»; «kvinna» er bestemt form og kan ikke stå etter «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "ein lyte",
+    "replacement": "eit lyte",
+    "type": "grammar",
+    "reason": "«Lyte» er inkjekjønn på nynorsk, så artikkelen skal være «eit»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 11,
+   "confirmed": [
+    1
+   ],
+   "verse": "For det vil alltid være fattige i landet. Derfor befaler jeg deg: Du skal åpne din hånd vidt for din bror, for de trengende og fattige i ditt land.",
+   "type": "error",
+   "reason": "«Åpne gjerne din hånd» kan høres ut som en valgfri oppfordring, mens grunnteksten har et forsterket påbud. Det samme uttrykket er gjengitt med «du skal åpne din hånd vidt» i vers 8.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nb",
+   "verseId": 21,
+   "confirmed": [
+    2
+   ],
+   "verse": "Men har dyret et lyte, er det halt eller blindt eller har en annen alvorlig feil, skal du ikke ofre det til Herren din Gud.",
+   "type": "grammar",
+   "reason": "«En lyte» hadde feil kjønn. «Lyte» er intetkjønn og skal ha artikkelen «et».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Om bror din, ein hebrear eller ei hebrearkvinne, vert seld til deg og tener deg i seks år, skal du i det sjuande året senda vedkomande fri frå deg.",
+   "type": "grammar",
+   "reason": "«Ei hebrearkvinna» hadde substantivet i bunden form. Etter «ei» skal det stå i ubunden form: «hebrearkvinne».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    5
+   ],
+   "verse": "Men om dyret har eit lyte, er halt eller blindt eller har ein annan alvorleg feil, skal du ikkje ofra det til Herren din Gud.",
+   "type": "grammar",
+   "reason": "«Ein lyte» hadde feil kjønn. «Lyte» er inkjekjønn og skal ha artikkelen «eit».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:29:28.225Z",
+ "appliedSignature": "aac24ad8bab77aa9"
+}

@@ -1,0 +1,62 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:00:31.913Z",
+ "signature": "a3be094a3b52fc1b",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 18,
+    "quote": "kvart augneblink",
+    "replacement": "kvar augneblink",
+    "type": "grammar",
+    "reason": "«Augneblink» er hankjønn, så det må heita «kvar», ikkje «kvart»."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "jagar meg med syn",
+    "replacement": "set støkk i meg med syn",
+    "type": "error",
+    "reason": "Det hebraiske verbet betyr å skremme eller forferde, ikke å jage."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "Eg er motlaus",
+    "replacement": "Eg avskyr livet",
+    "type": "error",
+    "reason": "Det hebraiske verbet betyr å forkaste eller avsky, ikke å være motløs."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    1
+   ],
+   "verse": "då skremmer du meg med draumar og set støkk i meg med syn.",
+   "type": "error",
+   "reason": "«jagar meg med syn» gav att det hebraiske verbet feil. Det tyder å skremma eller forferda, ikkje å jaga.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    3
+   ],
+   "verse": "Du ser til det kvar morgon og prøver det kvar augneblink.",
+   "type": "grammar",
+   "reason": "«kvart augneblink» hadde feil kjønn. «Augneblink» er hankjønn, så det skal heita «kvar augneblink».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 16: «Eg er motlaus» → «Eg avskyr livet»: Det hebraiske verbet betyr å forkaste eller avsky, ikke å være motløs."
+ ],
+ "appliedAt": "2026-12-28T15:00:31.914Z",
+ "appliedSignature": "82f68ba6595471d2"
+}

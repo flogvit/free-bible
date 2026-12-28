@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:39:59.643Z",
+ "signature": "d3a0c283d0a0c358",
+ "findings": {
+  "en": [
+   {
+    "verseId": 5,
+    "quote": "ask God,",
+    "replacement": "let him ask God,",
+    "type": "grammar",
+    "reason": "The second-person command \"ask God\" clashes with \"given to him\" later in the sentence; the original has a third-person imperative (αἰτείτω), as in verse 6.",
+    "text": "en"
+   },
+   {
+    "verseId": 12,
+    "quote": "that he has promised",
+    "replacement": "that God has promised",
+    "type": "error",
+    "reason": "With no other antecedent in the verse, \"he\" points to the man who endures, as if he had made the promise, whereas the implied subject of ἐπηγγείλατο is God.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 5,
+   "confirmed": [
+    1
+   ],
+   "verse": "If any of you lacks wisdom, let him ask God, who gives generously to all without finding fault, and it will be given to him.",
+   "type": "grammar",
+   "reason": "The old wording shifted from the command \"ask God\", addressed to \"you\", to \"given to him\" in the same sentence. The Greek has \"let him ask\", as in verse 6.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 12,
+   "confirmed": [
+    2
+   ],
+   "verse": "Blessed is the one who endures trial, for having stood the test he will receive the crown of life that God has promised to those who love him.",
+   "type": "error",
+   "reason": "In \"he will receive the crown of life that he has promised\", the second \"he\" seemed to mean the person who endures. The one who promises is God, whom the Greek leaves unnamed but clearly implies.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:39:59.644Z",
+ "appliedSignature": "63561d75abaa3536"
+}

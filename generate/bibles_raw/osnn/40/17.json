@@ -127,13 +127,20 @@
     "bookId": 40,
     "chapterId": 17,
     "verseId": 19,
-    "text": "Då gjekk læresveinane til Jesus i einrom og spurde: «Kvifor kunne ikkje vi driva det ut?»",
+    "text": "Då gjekk læresveinane til Jesus i einrom og spurde: «Kvifor kunne ikkje vi driva han ut?»",
     "versions": [
       {
         "text": "Då gjekk læresveinane til Jesus i einrom og spurde: «Kvifor kunne ikkje vi driva han ut?»",
         "type": "error",
         "severity": "minor",
         "explanation": "Det greske αὐτό er intetkjønn og viser til τὸ δαιμόνιον (demonen). På norsk bør det vere 'det' (som viser til demonen/ånda), ikkje 'han' (som kan forvekslast med guten)."
+      },
+      {
+        "text": "Då gjekk læresveinane til Jesus i einrom og spurde: «Kvifor kunne ikkje vi driva det ut?»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «driva det ut» viste «det» til «demonen» i vers 18. Det ordet er hankjønn og er omtala som «han» der, så pronomenet må vera «han».",
+        "alternative": false
       }
     ]
   },
@@ -200,19 +207,35 @@
     "bookId": 40,
     "chapterId": 17,
     "verseId": 25,
-    "text": "«Jau,» sa han. Då han kom inn i huset, kom Jesus han i forkjøpet og sa: «Kva meiner du, Simon? Kven er det kongane på jorda krev toll og skatt av? Er det borna sine eller dei framande?»"
+    "text": "«Jau», sa han. Då han kom inn i huset, kom Jesus han i forkjøpet og sa: «Kva meiner du, Simon? Kven er det kongane på jorda krev toll og skatt av? Er det sønene deira eller dei framande?»",
+    "versions": [
+      {
+        "text": "«Jau,» sa han. Då han kom inn i huset, kom Jesus han i forkjøpet og sa: «Kva meiner du, Simon? Kven er det kongane på jorda krev toll og skatt av? Er det borna sine eller dei framande?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har «søner», same ordet som i svaret i vers 26, men her stod det «borna sine», og «sine» kunne ikkje visa til kongane i denne setninga. I «Jau,» stod kommaet dessutan innanfor hermeteiknet.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
     "chapterId": 17,
     "verseId": 26,
-    "text": "Då han svara: «Av dei framande,» sa Jesus til han: «Då er sønene frie.",
+    "text": "Då han svara: «Av dei framande», sa Jesus til han: «Då er sønene frie.",
     "versions": [
       {
         "text": "Då han svara: «Av dei framande,» sa Jesus til han: «Då er borna fritekne.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske οἱ υἱοί tyder 'sønene', ikkje 'borna' (som ville vore τὰ τέκνα). I samanhengen med kongar og arv er 'sønene' meir presist. Dessutan er ἐλεύθεροι 'frie', ikkje 'fritekne', sjølv om meininga er nær."
+      },
+      {
+        "text": "Då han svara: «Av dei framande,» sa Jesus til han: «Då er sønene frie.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «Av dei framande,» stod kommaet innanfor hermeteiknet. På norsk skal det stå etter det avsluttande hermeteiknet.",
+        "alternative": false
       }
     ]
   },

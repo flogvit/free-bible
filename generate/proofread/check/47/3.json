@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:05:00.537Z",
+ "signature": "a8a5b8a5ad29d4aa",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "kjøtavler",
+    "replacement": "kjøttavler",
+    "type": "grammar",
+    "reason": "Skrivefeil: samansetjinga av «kjøt» og «tavler» skal ha to t-ar, «kjøttavler»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "innskrivne i hjarta våre, kjende og lesne av",
+    "replacement": "innskrive i hjarta våre, kjent og lese av",
+    "type": "grammar",
+    "reason": "Partisippa står til «brev» (inkjekjønn eintal, som i grunnteksten) og skal difor ha inkjekjønnsform, ikkje fleirtal."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "kjøtavler",
+    "replacement": "kjøttavler",
+    "type": "grammar",
+    "reason": "Skrivefeil: samansetjinga av «kjøt» og «tavler» skal ha to t-ar."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Det er openbert at de er eit Kristus-brev, gjort i stand ved vår teneste, ikkje skrive med blekk, men med den levande Guds Ande, ikkje på steintavler, men på hjartans kjøttavler.",
+   "type": "grammar",
+   "reason": "«kjøtavler» var ein skrivefeil. Ordet er sett saman av «kjøt» og «tavler» og skal ha to t-ar: «kjøttavler».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 2: «innskrivne i hjarta våre, kjende og lesne av» → «innskrive i hjarta våre, kjent og lese av»: Partisippa står til «brev» (inkjekjønn eintal, som i grunnteksten) og skal difor ha inkjekjønnsform, ikkje fleirtal."
+ ],
+ "appliedAt": "2026-12-28T16:05:00.541Z",
+ "appliedSignature": "dcaf3772dc81cfdc"
+}

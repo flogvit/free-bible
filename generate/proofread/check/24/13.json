@@ -1,0 +1,104 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:29:35.629Z",
+ "signature": "b8217c61ffda24aa",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "Slik vil eg",
+    "replacement": "Så seier Herren: Slik vil eg",
+    "type": "error",
+    "reason": "Innleiinga «Så seier Herren» (כֹּה אָמַר יְהוָה) manglar i omsetjinga."
+   },
+   {
+    "verseId": 9,
+    "quote": "storleten til Juda og den store storleten til Jerusalem",
+    "replacement": "hovmodet til Juda og det store hovmodet til Jerusalem",
+    "type": "grammar",
+    "reason": "«Storleten» er ikkje eit ord i nynorsk rettskriving; grunnteksten har «stoltheit, hovmod»."
+   },
+   {
+    "verseId": 24,
+    "quote": "spreie",
+    "replacement": "spreia",
+    "type": "grammar",
+    "reason": "Infinitiv på -e bryt med a-infinitiven i resten av teksten; rettskrivinga krev at ein held seg til éi infinitivsending."
+   },
+   {
+    "verseId": 27,
+    "quote": "brunstiga",
+    "replacement": "brunstige",
+    "type": "grammar",
+    "reason": "Adjektivet skal ha endinga -e i bunden form: «den brunstige vrinskinga»."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "«Slik vil",
+    "replacement": "«Så seier Herren: Slik vil",
+    "type": "error",
+    "reason": "Innleiinga «Så seier Herren» (כֹּה אָמַר יְהוָה) i grunnteksten manglar."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "storleten til Juda og den store storleten til Jerusalem",
+    "replacement": "hovmodet til Juda og det store hovmodet til Jerusalem",
+    "type": "grammar",
+    "reason": "«Storleten» er ikkje ei rett nynorskform; ordet heiter «storlæte» og er inkjekjønn, og «hovmodet» er det klaraste ordet."
+   },
+   {
+    "text": "nn",
+    "verseId": 24,
+    "quote": "spreie",
+    "replacement": "spreia",
+    "type": "grammar",
+    "reason": "Infinitiven har e-ending, medan teksten elles gjennomfører a-infinitiv, og rettskrivinga krev konsekvent val."
+   },
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "brunstiga",
+    "replacement": "brunstige",
+    "type": "grammar",
+    "reason": "Bunden form av adjektivet endar på -e i nynorsk, også ved hokjønnsord; «brunstiga» er ikkje ei gyldig form."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "verse": "«Så seier Herren: Slik vil eg øydeleggja hovmodet til Juda og det store hovmodet til Jerusalem.",
+   "type": "error",
+   "reason": "Innleiinga «Så seier Herren», som står i grunnteksten, mangla framfor «Slik vil eg». Dessutan er «storleten» ikkje eit nynorsk substantiv; det rette ordet her er «hovmodet».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 27,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Horelivet ditt, den brunstige vrinskinga di og den skammelege utuktsferda di på haugane og på marka – eg har sett dei avskyelege gjerningane dine. Ve deg, Jerusalem! Du vil ikkje la deg reinsa. Kor lenge enno?",
+   "type": "grammar",
+   "reason": "«brunstiga» er ikkje ei gyldig form. Adjektivet endar på -e i bunden form, også framfor hokjønnsord: «den brunstige vrinskinga».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 24: «spreie» → «spreia»: Infinitiv på -e bryt med a-infinitiven i resten av teksten; rettskrivinga krev at ein held seg til éi infinitivsending.",
+  "nn 24: «spreie» → «spreia»: Infinitiven har e-ending, medan teksten elles gjennomfører a-infinitiv, og rettskrivinga krev konsekvent val."
+ ],
+ "appliedAt": "2026-12-28T15:29:35.630Z",
+ "appliedSignature": "262616ca60abfe15"
+}

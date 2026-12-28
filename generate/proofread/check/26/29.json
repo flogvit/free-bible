@@ -1,0 +1,80 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:38:15.268Z",
+ "signature": "d06d29c16cd351f2",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 9,
+    "quote": "skapt den.",
+    "replacement": "skapt den,",
+    "type": "grammar",
+    "reason": "Punktumet deler setningen «Fordi han sa …, derfor …», som fortsetter med liten forbokstav i vers 10; det skal være komma."
+   },
+   {
+    "text": "nb",
+    "verseId": 10,
+    "quote": "derfor, se",
+    "replacement": "Derfor, se",
+    "type": "grammar",
+    "reason": "Vers 9 slutter med punktum, så den nye setningen må ha stor forbokstav."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "splintras du",
+    "replacement": "splintrast du",
+    "type": "grammar",
+    "reason": "Verbforma «splintras» er bokmål; på nynorsk endar s-verb på -st: «splintrast»."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "gravlagd",
+    "replacement": "sanka inn",
+    "type": "error",
+    "reason": "Grunnteksten har «tiqqavets» (bli sanket inn), ikke «bli gravlagt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "splintras du",
+    "replacement": "splintrast du",
+    "type": "grammar",
+    "reason": "Nynorsk har endelsen -st i s-verb, ikke -s."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 9,
+   "confirmed": [
+    1
+   ],
+   "verse": "Egyptens land skal bli til ødemark og ruiner, og de skal kjenne at jeg er Herren. Fordi han sa: Nilen er min, og jeg har skapt den,",
+   "type": "grammar",
+   "reason": "Punktumet etter «skapt den.» delte setningen «Fordi han sa …, derfor …», som fortsetter med liten forbokstav i vers 10. Det skal være komma.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Då dei greip tak i deg med handa, splintrast du og reiv opp heile aksla deira. Då dei støtta seg på deg, brotna du og fekk alle hoftene deira til å skjelva.",
+   "type": "grammar",
+   "reason": "Forma «splintras» er ikkje nynorsk. På nynorsk endar slike verb på -st: «splintrast».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 10: «derfor, se» → «Derfor, se»: Vers 9 slutter med punktum, så den nye setningen må ha stor forbokstav.",
+  "nn 5: «gravlagd» → «sanka inn»: Grunnteksten har «tiqqavets» (bli sanket inn), ikke «bli gravlagt»."
+ ],
+ "appliedAt": "2026-12-28T15:38:15.270Z",
+ "appliedSignature": "3e425b84332dc7fa"
+}

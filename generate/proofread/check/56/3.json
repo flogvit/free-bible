@@ -1,0 +1,115 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:10:05.026Z",
+ "signature": "4c345c0eebd26c75",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "nokon, vera",
+    "replacement": "nokon, men vera",
+    "type": "error",
+    "reason": "Utan «men» gjeld nektinga «ikkje» òg det som følgjer, så setninga seier at dei ikkje skal vera fredsæle og milde."
+   },
+   {
+    "verseId": 2,
+    "quote": "fredssæle",
+    "replacement": "fredsæle",
+    "type": "grammar",
+    "reason": "Skrivefeil: adjektivet heiter «fredsæl», med éin s, i fleirtal «fredsæle»."
+   },
+   {
+    "verseId": 3,
+    "quote": "forhatta",
+    "replacement": "forhatte",
+    "type": "grammar",
+    "reason": "Feil bøying: adjektivet «forhatt» heiter «forhatte» i fleirtal."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "rådevaldar",
+    "replacement": "makthavarar",
+    "type": "grammar",
+    "reason": "«Rådevald» er ikke et etablert ord i nynorsknormalen; «makthavarar» gir meningen i ἐξουσίαις."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "fredssæle",
+    "replacement": "fredsæle",
+    "type": "grammar",
+    "reason": "Feilstaving: adjektivet heter «fredsæl», med én s."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "all saktmod",
+    "replacement": "alt saktmod",
+    "type": "grammar",
+    "reason": "«Saktmod» er intetkjønn, så det skal hete «alt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "forhatta",
+    "replacement": "forhatte",
+    "type": "grammar",
+    "reason": "Flertall av adjektivet «forhatt» er «forhatte», ikke «forhatta»."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "Den Heilage Ande",
+    "replacement": "Den heilage ande",
+    "type": "grammar",
+    "reason": "I flerleddede navn skal bare første ord ha stor forbokstav etter gjeldende rettskriving."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "verse": "Dei skal ikkje tala vondt om nokon, men vera fredsæle og milde, og visa alt saktmod mot alle menneske.",
+   "type": "error",
+   "reason": "Utan «men» kunne «ikkje» i «skal ikkje tala vondt om nokon, vera fredssæle og milde» òg gjelda det som følgjer, så meininga vart snudd. Dessutan var «fredssæle» feilstava for «fredsæle», og «all saktmod» skal vera «alt saktmod», for ordet er inkjekjønn.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "For ein gong var òg vi uvituge, ulydige og villfarne. Vi var slavar under alle slags lyster og nytingar, og levde i vondskap og misunning. Vi var forhatte og hata kvarandre.",
+   "type": "grammar",
+   "reason": "«forhatta» var feil bøying. Adjektivet «forhatt» heiter «forhatte» i fleirtal.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    8
+   ],
+   "verse": "frelste han oss, ikkje på grunn av rettferdige gjerningar vi hadde gjort, men etter si miskunn, ved badet som gjev atterføding og fornying i Den heilage ande.",
+   "type": "grammar",
+   "reason": "«Den Heilage Ande» hadde for mange store bokstavar. I slike namn på fleire ord skal berre det fyrste ordet ha stor bokstav.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 1: «rådevaldar» → «makthavarar»: «Rådevald» er ikke et etablert ord i nynorsknormalen; «makthavarar» gir meningen i ἐξουσίαις."
+ ],
+ "appliedAt": "2026-12-28T16:10:05.033Z",
+ "appliedSignature": "028051504f631865"
+}

@@ -3,11 +3,18 @@
     "bookId": 1,
     "chapterId": 44,
     "verseId": 1,
-    "text": "Josef gav ordre til hovmeisteren sin: «Fyll sekkane til mennene med så mykje mat dei kan bera, og legg pengane til kvar av dei øvst i sekken hans.»",
+    "text": "Josef gav ordre til hovmeisteren sin: «Fyll sekkane til mennene med så mykje mat dei kan bera, og legg pengane til kvar av dei øvst i sekken hans.",
     "versions": [
       {
         "text": "Josef gav ordre til hovmeisteren sin og sa: «Fyll sekkane til mennene med så mykje mat dei kan bera, og legg pengane til kvar av dei øvst i sekken hans.»",
         "explanation": "For munnleg framføring flyt 'gav ordre til hovmeisteren sin:' betre enn 'gav ordre til hovmeisteren sin og sa:'. Det hebraiske לֵאמֹר (leamor) introduserer direkte tale og treng ikkje omsetjast med 'og sa'."
+      },
+      {
+        "text": "Josef gav ordre til hovmeisteren sin: «Fyll sekkane til mennene med så mykje mat dei kan bera, og legg pengane til kvar av dei øvst i sekken hans.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Sitatet vart avslutta etter «øvst i sekken hans.», men Josef held fram med å tala i vers 2. Sluttteiknet er difor teke bort.",
+        "alternative": false
       }
     ]
   },
@@ -15,7 +22,16 @@
     "bookId": 1,
     "chapterId": 44,
     "verseId": 2,
-    "text": "«Og legg begeret mitt, sølvbegeret, øvst i sekken til den yngste, saman med pengane for kornet hans.» Og han gjorde som Josef sa."
+    "text": "Og legg begeret mitt, sølvbegeret, øvst i sekken til den yngste, saman med pengane for kornet hans.» Og han gjorde som Josef sa.",
+    "versions": [
+      {
+        "text": "«Og legg begeret mitt, sølvbegeret, øvst i sekken til den yngste, saman med pengane for kornet hans.» Og han gjorde som Josef sa.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det stod eit nytt hermeteikn føre «Og legg begeret mitt», endå det er same talen som tok til i vers 1.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -163,13 +179,20 @@
     "bookId": 1,
     "chapterId": 44,
     "verseId": 20,
-    "text": "Vi svara herren vår: 'Vi har ein gammal far og ein gut fødd på hans gamle dagar. Broren hans er død, og han er den einaste att etter mor si. Far hans elskar han høgt.'",
+    "text": "Vi svara herren vår: 'Vi har ein gammal far og ein ung gut fødd på hans gamle dagar. Broren hans er død, og han er den einaste att etter mor si. Far hans elskar han høgt.'",
     "versions": [
       {
         "text": "Vi svara herren vår: 'Vi har ein gammal far og ein son fødd i alderdommen hans, ein liten gut. Broren hans er død, og han er den einaste att etter mor si. Far hans elskar han høgt.'",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske יֶלֶד זְקֻנִים קָטָן betyr 'ein liten/ung son fødd i alderdommen'. Omsetjinga 'ein son fødd i alderdommen hans, ein liten gut' er litt klossete med to apposisjonar. 'Ein gut fødd på hans gamle dagar' er meir naturleg og flytande på nynorsk."
+      },
+      {
+        "text": "Vi svara herren vår: 'Vi har ein gammal far og ein gut fødd på hans gamle dagar. Broren hans er død, og han er den einaste att etter mor si. Far hans elskar han høgt.'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Den hebraiske teksten seier at guten er liten eller ung, men dette ordet mangla i «ein gut fødd på hans gamle dagar».",
+        "alternative": false
       }
     ]
   },

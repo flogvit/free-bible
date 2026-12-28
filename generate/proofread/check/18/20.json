@@ -1,0 +1,145 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:02:06.606Z",
+ "signature": "56783927473757e2",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 2,
+    "quote": "Mine urolige tanker driver meg",
+    "replacement": "Derfor driver mine urolige tanker meg",
+    "type": "error",
+    "reason": "Innledningsordet «derfor» (לָכֵן) er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 22,
+    "quote": "Midt i hans overflod",
+    "replacement": "Midt i sin overflod",
+    "type": "grammar",
+    "reason": "Eieren er setningens subjekt «han», så det må være refleksivt «sin»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "eit augeblink",
+    "replacement": "ein augeblink",
+    "type": "grammar",
+    "reason": "«Augeblink» er hankjønn på nynorsk, så artikkelen skal vera «ein»."
+   },
+   {
+    "verseId": 7,
+    "quote": "sin eigen avføring",
+    "replacement": "si eiga avføring",
+    "type": "grammar",
+    "reason": "«Avføring» er hokjønn på nynorsk, så det skal heita «si eiga»."
+   },
+   {
+    "verseId": 10,
+    "quote": "tryggja",
+    "replacement": "trygla",
+    "type": "error",
+    "reason": "«Tryggja» tyder å gjera trygg; grunnteksten seier at borna må søkja velvilje hos dei fattige, altså «trygla»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "svara, og difor er det uro i meg",
+    "replacement": "svara, på grunn av uroa i meg",
+    "type": "error",
+    "reason": "Årsaksforholdet er snudd: uroen er grunnen til at han svarer (בַעֲבוּר), ikke en følge."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "eit augeblink.",
+    "replacement": "ein augneblink?",
+    "type": "grammar",
+    "reason": "«Augneblink» er hankjønn, og verset fortsetter spørsmålet fra vers 4 og skal ha spørsmålstegn."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "sin eigen avføring",
+    "replacement": "si eiga avføring",
+    "type": "grammar",
+    "reason": "«Avføring» er hunkjønn på nynorsk og krever «si eiga»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "må tryggja dei fattige",
+    "replacement": "må søkja gunst hos dei fattige",
+    "type": "error",
+    "reason": "Grunnteksten sier at barna må søke de fattiges gunst, ikke at de skal trygge dem."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 2,
+   "confirmed": [
+    1
+   ],
+   "verse": "Derfor driver mine urolige tanker meg til å svare, på grunn av opprøret i mitt indre.",
+   "type": "error",
+   "reason": "Grunnteksten åpner med «derfor», som knytter svaret til det Job nettopp har sagt. Ordet manglet i «Mine urolige tanker driver meg til å svare».",
+   "oldDefensible": true
+  },
+  {
+   "text": "nb",
+   "verseId": 22,
+   "confirmed": [
+    2
+   ],
+   "verse": "Midt i sin overflod kommer han i nød, alle de lidende legger hånd på ham.",
+   "type": "grammar",
+   "reason": "Overfloden tilhører setningens subjekt «han», og da skal det hete «sin». «Midt i hans overflod» ville peke på en annen persons overflod.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    4
+   ],
+   "verse": "At jubelen til dei gudlause er kortvarig, og gleda til den gudsfornektande varer berre ein augeblink.",
+   "type": "grammar",
+   "reason": "«Augeblink» er hankjønn på nynorsk. Difor er «eit augeblink» retta til «ein augeblink».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "skal han gå til grunne for alltid som si eiga avføring. Dei som såg han, skal seia: Kvar er han?",
+   "type": "grammar",
+   "reason": "«Avføring» er hokjønn på nynorsk. Difor er «sin eigen avføring» retta til «si eiga avføring».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    9
+   ],
+   "verse": "Borna hans må søkja gunst hos dei fattige, og hendene hans må gje attende rikdomen hans.",
+   "type": "error",
+   "reason": "«Tryggja dei fattige» tyder å gjera dei fattige trygge. Grunnteksten seier at borna må søkja velvilje hos dei fattige.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 2: «svara, og difor er det uro i meg» → «svara, på grunn av uroa i meg»: Årsaksforholdet er snudd: uroen er grunnen til at han svarer (בַעֲבוּר), ikke en følge.",
+  "nn 5: «eit augeblink.» → «ein augneblink?»: «Augneblink» er hankjønn, og verset fortsetter spørsmålet fra vers 4 og skal ha spørsmålstegn.",
+  "nn 10: «tryggja» → «trygla»: «Tryggja» tyder å gjera trygg; grunnteksten seier at borna må søkja velvilje hos dei fattige, altså «trygla»."
+ ],
+ "appliedAt": "2026-12-28T15:02:06.614Z",
+ "appliedSignature": "2d1781b9455e1423"
+}

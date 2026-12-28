@@ -101,7 +101,16 @@
     "bookId": 1,
     "chapterId": 46,
     "verseId": 15,
-    "text": "Dette var Leas sønner, som hun fødte Jakob i Paddan-Aram, i tillegg til datteren Dina. Alle hennes sønner og døtre utgjorde trettitre personer."
+    "text": "Dette var Leas sønner, som hun fødte Jakob i Paddan-Aram, i tillegg til datteren Dina. Alle disse sønnene og døtrene hans utgjorde trettitre personer.",
+    "versions": [
+      {
+        "text": "Dette var Leas sønner, som hun fødte Jakob i Paddan-Aram, i tillegg til datteren Dina. Alle hennes sønner og døtre utgjorde trettitre personer.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Det stod «Alle hennes sønner og døtre», men grunnteksten sier «hans sønner og hans døtre», altså Jakobs.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -193,7 +202,7 @@
     "bookId": 1,
     "chapterId": 46,
     "verseId": 28,
-    "text": "Han sendte Juda i forveien til Josef for å bane vei til Gosen. Så kom de til landet Gosen.",
+    "text": "Han sendte Juda i forveien til Josef for å vise vei til Gosen. Så kom de til landet Gosen.",
     "versions": [
       {
         "text": "Jakob sendte Juda i forveien til Josef for å vise vei til Gosen. Så kom de til landet Gosen.",
@@ -204,6 +213,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Subjektet i den hebraiske teksten er implisitt (han/Jakob) fra konteksten. 'Jakob' er en rimelig eksplisitering, men det hebraiske originalen sier bare 'han sendte'. Denne endringen er minor og valgfri – 'Jakob' er tydeliggjørende og akseptabelt."
+      },
+      {
+        "text": "Han sendte Juda i forveien til Josef for å bane vei til Gosen. Så kom de til landet Gosen.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Det stod «bane vei», som betyr å rydde vei. Det hebraiske verbet betyr å vise eller anvise veien.",
+        "alternative": false
       }
     ]
   },
@@ -235,7 +251,7 @@
     "bookId": 1,
     "chapterId": 46,
     "verseId": 32,
-    "text": "Mennene er gjetere, for de er fedriftfolk. De har tatt med seg småfeet, storfeet og alt de eier.",
+    "text": "Mennene er gjetere, for de er fedriftsfolk. De har tatt med seg småfeet, storfeet og alt de eier.",
     "versions": [
       {
         "text": "Mennene er sauegjetere, for de driver med buskap. De har tatt med seg småfeet, storfeet og alt de eier.",
@@ -246,6 +262,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'Buskap-folk' er et uvanlig sammensatt ord på norsk og virker konstruert. 'Fedriftfolk' eller 'folk som driver med buskap' ville være mer naturlig norsk. Alternativt kan man skrive 'for de driver med husdyrhold'."
+      },
+      {
+        "text": "Mennene er gjetere, for de er fedriftfolk. De har tatt med seg småfeet, storfeet og alt de eier.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det stod «fedriftfolk» uten binde-s. Sammensetninger med «drift» i forleddet skal ha binde-s: «fedriftsfolk».",
+        "alternative": false
       }
     ]
   },

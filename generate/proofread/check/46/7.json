@@ -1,0 +1,70 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:04:05.896Z",
+ "signature": "69dcad84a4d5268e",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 26,
+    "quote": "den noverande naud",
+    "replacement": "den noverande nauda",
+    "type": "grammar",
+    "reason": "Etter «den» + adjektiv skal substantivet stå i bunden form: «nauda»."
+   },
+   {
+    "verseId": 30,
+    "quote": "dei som gret",
+    "replacement": "dei som græt",
+    "type": "grammar",
+    "reason": "Presens av «gråta» er «græt»; «gret» er preteritum, medan grunnteksten og parallellane («gler seg», «kjøper») har presens."
+   },
+   {
+    "text": "nn",
+    "verseId": 30,
+    "quote": "dei som gret",
+    "replacement": "dei som græt",
+    "type": "grammar",
+    "reason": "«Gret» er preteritum av «gråta»; presens, som grunnteksten og resten av oppramsinga krev, heiter «græt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "bundne",
+    "replacement": "bunden",
+    "type": "grammar",
+    "reason": "To eintalsledd bundne saman med «eller» skal ha partisippet i eintal: «ein bror eller ei syster er ikkje bunden»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    1
+   ],
+   "verse": "Men om den vantruande vil skilja seg, så lat det skje. Ein bror eller ei syster er ikkje bunden i slike tilfelle. Gud har kalla oss til fred.",
+   "type": "grammar",
+   "reason": "«Ein bror eller ei syster er ikkje bundne» hadde fleirtalsforma «bundne», men to eintalsledd med «eller» mellom seg skal ha eintal: «bunden».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 30,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "dei som græt, som om dei ikkje gret, dei som gler seg, som om dei ikkje gledde seg, dei som kjøper, som om dei ikkje eigde noko,",
+   "type": "grammar",
+   "reason": "«Dei som gret» stod i preteritum, men her trengst presens, slik som i «dei som gler seg» og «dei som kjøper». Presens av «gråta» er «græt».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 26: «den noverande naud» → «den noverande nauda»: Etter «den» + adjektiv skal substantivet stå i bunden form: «nauda»."
+ ],
+ "appliedAt": "2026-12-28T16:04:05.897Z",
+ "appliedSignature": "20859e26dfe2bc84"
+}

@@ -1,0 +1,135 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:12:33.157Z",
+ "signature": "84f950d43e1a1547",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 9,
+    "quote": "i Guds lignelse",
+    "replacement": "i Guds bilde",
+    "type": "error",
+    "reason": "«Lignelse» betyr i dagens bokmål en billedlig fortelling, mens ὁμοίωσις her betyr likhet med Gud."
+   },
+   {
+    "text": "nb",
+    "verseId": 3,
+    "quote": "Se, vi legger bissel i munnen på hestene for at de skal adlyde oss, og slik styrer vi hele kroppen deres.",
+    "replacement": "Når vi legger bissel i munnen på hestene for at de skal adlyde oss, styrer vi hele kroppen deres.",
+    "type": "error",
+    "reason": "Grunnteksten har vilkårsleddet «εἰ δὲ» (når/hvis), ikke utropet «se», som først kommer i vers 4."
+   },
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "skapt i Guds lignelse",
+    "replacement": "skapt til å ligne Gud",
+    "type": "error",
+    "reason": "«Lignelse» betyr i dag en billedlig fortelling, mens ὁμοίωσις her betyr likhet med Gud."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "vert temja og har vorte temja",
+    "replacement": "vert tamde og har vorte tamde",
+    "type": "grammar",
+    "reason": "Partisippet av «temja» (tem, tamde, tamt) er «tamd», i fleirtal «tamde»; «temja» er infinitiv."
+   },
+   {
+    "verseId": 12,
+    "quote": "ein vinranke",
+    "replacement": "ei vinranke",
+    "type": "grammar",
+    "reason": "«Vinranke» er hokjønn på nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "verseId": 13,
+    "quote": "gjerningar gjort i",
+    "replacement": "gjerningar gjorde i",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvara med fleirtalsordet «gjerningar» og heiter då «gjorde»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "vert temja og har vorte temja",
+    "replacement": "vert tamde og har vorte tamde",
+    "type": "grammar",
+    "reason": "Partisippet av «temja» er «tamd», og det skal stå i flertall, «tamde», etter «verta»."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "gjorde etter Guds likning",
+    "replacement": "skapte til å likna Gud",
+    "type": "error",
+    "reason": "«Likning» betyr i dag en billedlig fortelling eller et regnestykke, mens ὁμοίωσις her betyr likhet med Gud."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 9,
+   "confirmed": [
+    3
+   ],
+   "verse": "Med den velsigner vi Herren og Faderen, og med den forbanner vi mennesker som er skapt til å ligne Gud.",
+   "type": "error",
+   "reason": "«Guds lignelse» forstås i dag som en fortelling Gud gir. Grunnteksten sier at mennesket er skapt med likhet med Gud.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "For alle slag dyr og fuglar, krypdyr og sjødyr vert tamde og har vorte tamde av menneskenaturen.",
+   "type": "grammar",
+   "reason": "«vert temja og har vorte temja» brukte infinitiven «temja» der det skal stå partisipp. I fleirtal heiter det «tamde».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    6
+   ],
+   "verse": "Med henne velsignar vi Herren og Faderen, og med henne forbannar vi menneska som er skapte til å likna Gud.",
+   "type": "error",
+   "reason": "«Guds likning» vert i dag forstått som ei forteljing eller eit reknestykke. Grunnteksten seier at menneska er skapte med likskap med Gud.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    7
+   ],
+   "verse": "Mine sysken, kan eit fikentre bera oliven, eller ei vinranke fiken? Heller ikkje kan salt vatn gje ferskt vatn.",
+   "type": "grammar",
+   "reason": "«ein vinranke» hadde feil kjønn. «Vinranke» er hokjønn på nynorsk og skal ha «ei».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    8
+   ],
+   "verse": "Kven mellom dykk er vis og forstandig? Lat han visa det gjennom god livsførsel, med gjerningar gjorde i audmjuk visdom.",
+   "type": "grammar",
+   "reason": "I «gjerningar gjort» stod partisippet i eintal inkjekjønn. Det skal samsvara med fleirtalsordet «gjerningar» og heiter då «gjorde».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 3: «Se, vi legger bissel i munnen på hestene for at de skal adlyde oss, og slik styrer vi hele kroppen deres.» → «Når vi legger bissel i munnen på hestene for at de skal adlyde oss, styrer vi hele kroppen deres.»: Grunnteksten har vilkårsleddet «εἰ δὲ» (når/hvis), ikke utropet «se», som først kommer i vers 4.",
+  "nb 9: «i Guds lignelse» → «i Guds bilde»: «Lignelse» betyr i dagens bokmål en billedlig fortelling, mens ὁμοίωσις her betyr likhet med Gud."
+ ],
+ "appliedAt": "2026-12-28T16:12:33.159Z",
+ "appliedSignature": "49ec6ddfe089cac1"
+}

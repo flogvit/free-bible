@@ -1,0 +1,96 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:47:19.083Z",
+ "signature": "4c9aa049c0f56106",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 3,
+    "quote": "enhver som stjeler skal",
+    "replacement": "enhver som stjeler, skal",
+    "type": "grammar",
+    "reason": "Det mangler obligatorisk komma etter leddsetningen «som stjeler»."
+   },
+   {
+    "verseId": 3,
+    "quote": "enhver som sverger falskt skal",
+    "replacement": "enhver som sverger falskt, skal",
+    "type": "grammar",
+    "reason": "Det mangler obligatorisk komma etter leddsetningen «som sverger falskt»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "ei bokrull",
+    "replacement": "ein bokrull",
+    "type": "grammar",
+    "reason": "«Bokrull» er hankjønn i nynorsk (ein rull), så artikkelen skal vera «ein»."
+   },
+   {
+    "verseId": 2,
+    "quote": "ei flygande bokrull",
+    "replacement": "ein flygande bokrull",
+    "type": "grammar",
+    "reason": "«Bokrull» er hankjønn i nynorsk (ein rull), så artikkelen skal vera «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "ei bokrull",
+    "replacement": "ein bokrull",
+    "type": "grammar",
+    "reason": "«Bokrull» er hankjønn i nynorsk (ein rull), så artikkelen skal være «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "ei flygande bokrull",
+    "replacement": "ein flygande bokrull",
+    "type": "grammar",
+    "reason": "«Bokrull» er hankjønn i nynorsk (ein rull), så artikkelen skal være «ein»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 3,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Da sa han til meg: «Dette er forbannelsen som går ut over hele landet. For enhver som stjeler, skal ifølge den ryddes bort, og enhver som sverger falskt, skal ifølge den ryddes bort.»",
+   "type": "grammar",
+   "reason": "Det manglet komma etter de innskutte leddsetningene i «enhver som stjeler skal» og «enhver som sverger falskt skal».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Så vende eg meg om og lyfte blikket, og då såg eg ein bokrull som flaug gjennom lufta.",
+   "type": "grammar",
+   "reason": "«Bokrull» er hankjønn, så «ei bokrull» hadde feil artikkel. Det skal heita «ein bokrull».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Han spurde meg: «Kva ser du?» Eg svara: «Eg ser ein flygande bokrull, tjue alner lang og ti alner brei.»",
+   "type": "grammar",
+   "reason": "«Bokrull» er hankjønn, så «ei flygande bokrull» hadde feil artikkel. Det skal heita «ein flygande bokrull».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:47:19.084Z",
+ "appliedSignature": "3c2f054940850cbe"
+}

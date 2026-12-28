@@ -9,13 +9,20 @@
     "bookId": 22,
     "chapterId": 8,
     "verseId": 2,
-    "text": "Eg ville leia deg og føra deg til huset åt mor mi, ho som lærte meg opp. Eg ville gje deg krydra vin å drikka, saft av granateple.",
+    "text": "Eg ville leia deg og føra deg til huset åt mor mi, ho som lærte meg opp. Eg ville gje deg krydra vin å drikka, saft av granatepla mine.",
     "versions": [
       {
         "text": "Eg ville leia deg og føra deg til huset åt mor mi, ho som har lært meg. Eg ville gje deg krydra vin å drikka, saft av granateple.",
         "type": "error",
         "severity": "major",
         "explanation": "Verbet תְּלַמְּדֵנִי er i imperfekt/jussiv-form og refererer til mora som den som lærte henne (opp), ikkje 'har lært meg'. Ei meir naturleg nynorsk formulering ville vera 'ho som lærte meg opp'. Resten av verset er med for fullstenda."
+      },
+      {
+        "text": "Eg ville leia deg og føra deg til huset åt mor mi, ho som lærte meg opp. Eg ville gje deg krydra vin å drikka, saft av granateple.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Saft av granateple» utelét eigedomsordet. Grunnteksten seier at det er hennar eigen frukt ho byr den elska.",
+        "alternative": false
       }
     ]
   },
@@ -41,11 +48,18 @@
     "bookId": 22,
     "chapterId": 8,
     "verseId": 5,
-    "text": "Kven er ho som kjem opp frå øydemarka, lent mot sin elska? Under apalen vekte eg deg til live. Der var det mor di fekk fødselsrier, der fekk ho rier og fødde deg.",
+    "text": "Kven er ho som kjem opp frå øydemarka, lent mot sin elska? Under apalen vekte eg deg. Der var det mor di fekk fødselsrier, der fekk ho rier og fødde deg.",
     "versions": [
       {
         "text": "Kven er ho som kjem opp frå øydemarka, lent mot sin elska? Under apalen vekte eg deg. Der var det mor di fekk fødselsrier, der fekk ho rier og fødde deg.",
         "explanation": "Uttrykket עוֹרַרְתִּיךָ ('eg vekte deg') i konteksten av fødsel kan tydelegare gjevast att som 'vekte deg til live' for å visa samanhengen med fødselen som blir nemnt rett etterpå."
+      },
+      {
+        "text": "Kven er ho som kjem opp frå øydemarka, lent mot sin elska? Under apalen vekte eg deg til live. Der var det mor di fekk fødselsrier, der fekk ho rier og fødde deg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Til live» i «vekte eg deg til live» var lagt til. Grunnteksten seier berre «vekte eg deg».",
+        "alternative": false
       }
     ]
   },
@@ -53,11 +67,18 @@
     "bookId": 22,
     "chapterId": 8,
     "verseId": 6,
-    "text": "Set meg som eit segl på hjarta ditt, som eit segl på armen din. For kjærleiken er sterk som døden, lidenskapen er hard som dødsriket. Gneistane frå han er eldgneister, ein veldig loge.",
+    "text": "Set meg som eit segl på hjarta ditt, som eit segl på armen din. For kjærleiken er sterk som døden, lidenskapen er hard som dødsriket. Gneistane frå han er eldgneistar, ein veldig loge.",
     "versions": [
       {
         "text": "Set meg som eit segl på hjarta ditt, som eit segl på armen din. For kjærleiken er sterk som døden, lidenskapen er hard som dødsriket. Gneistane frå han er eldgneister, ein loge frå Herren.",
         "explanation": "שַׁלְהֶבֶתְיָה kan tolkast som 'ein loge frå Jahve' eller som ein superlativ ('ein veldig/mektig loge'). Mange eksegeter meiner -יָה her er eit forsterkande suffiks, ikkje Gudsnamnet. Å omsetja det som 'ein loge frå Herren' er ei tydeleg teologisk tolking som ikkje alle tradisjonar støttar."
+      },
+      {
+        "text": "Set meg som eit segl på hjarta ditt, som eit segl på armen din. For kjærleiken er sterk som døden, lidenskapen er hard som dødsriket. Gneistane frå han er eldgneister, ein veldig loge.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Eldgneister» var feil bøying. Ordet er hankjønn og heiter «eldgneistar» i fleirtal, slik «Gneistane» i same verset viser.",
+        "alternative": false
       }
     ]
   },

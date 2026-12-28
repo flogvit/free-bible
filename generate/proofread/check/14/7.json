@@ -1,0 +1,98 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:53:23.597Z",
+ "signature": "7677600f5847cca4",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 3,
+    "quote": "steinhellingen",
+    "replacement": "steinhellene",
+    "type": "grammar",
+    "reason": "«Helling» betyr skråning; det steinlagte gulvet (hebraisk «ritspa») heter «steinhellene»."
+   },
+   {
+    "verseId": 6,
+    "quote": "med Davids lovsanger i deres hender",
+    "replacement": "når David lovpriste ved deres tjeneste",
+    "type": "error",
+    "reason": "Grunnteksten sier at David lovpriste ved levittene («ved deres hånd»), ikke at de holdt lovsangene hans i hendene."
+   },
+   {
+    "text": "nb",
+    "verseId": 3,
+    "quote": "steinhellingen",
+    "replacement": "steingulvet",
+    "type": "grammar",
+    "reason": "«Steinhelling» er ikke et normert ord for steingulv; «helling» betyr skråning."
+   },
+   {
+    "text": "nb",
+    "verseId": 6,
+    "quote": "i deres hender",
+    "replacement": "i sine hender",
+    "type": "grammar",
+    "reason": "Eieren er subjektet «levittene», så det må stå refleksivt eiendomsord, «sine», ikke «deres»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "steinhellet",
+    "replacement": "steinhellene",
+    "type": "grammar",
+    "reason": "«Helle» er hokjønn i nynorsk, så inkjekjønnsforma «steinhellet» er feil bøying."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "steinhellet",
+    "replacement": "steingolvet",
+    "type": "grammar",
+    "reason": "«Steinhellet» finnes ikke i nynorsk; «helle» er hunkjønn (steinhella), og her er det steingolvet som er ment."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 3,
+   "confirmed": [
+    1
+   ],
+   "verse": "Alle Israels barn så ilden komme ned og Herrens herlighet over huset. De bøyde seg med ansiktet mot bakken, ned på steinhellene, tilba og takket Herren, for han er god, og hans miskunn varer evig.",
+   "type": "grammar",
+   "reason": "«Steinhellingen» var feil ord, for «helling» betyr skråning. Det er det steinlagte gulvet som er ment, altså «steinhellene».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 6,
+   "confirmed": [
+    4
+   ],
+   "verse": "Prestene stod på sine poster, og levittene stod med Herrens musikkinstrumenter som kong David hadde laget for å prise Herren, for hans miskunn varer evig, med Davids lovsanger i sine hender. Prestene blåste i trompeter overfor dem, og hele Israel stod.",
+   "type": "grammar",
+   "reason": "I «i deres hender» viste «deres» til levittene, som er subjektet i setningen. Da skal det hete «sine».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    5
+   ],
+   "verse": "Alle Israels folk såg då elden fall ned og Herrens herlegdom var over huset. Dei bøygde seg med andletet mot jorda, ned på steinhellene, tilbad og takka Herren, for han er god, og hans miskunn varer til evig tid.",
+   "type": "grammar",
+   "reason": "«Steinhellet» var feil bøying, for «helle» er hokjønn. Det er dei mange hellene i golvet som er meinte, altså «steinhellene».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 3: «steinhellingen» → «steingulvet»: «Steinhelling» er ikke et normert ord for steingulv; «helling» betyr skråning.",
+  "nb 6: «med Davids lovsanger i deres hender» → «når David lovpriste ved deres tjeneste»: Grunnteksten sier at David lovpriste ved levittene («ved deres hånd»), ikke at de holdt lovsangene hans i hendene.",
+  "nn 3: «steinhellet» → «steingolvet»: «Steinhellet» finnes ikke i nynorsk; «helle» er hunkjønn (steinhella), og her er det steingolvet som er ment."
+ ],
+ "appliedAt": "2026-12-28T14:53:23.598Z",
+ "appliedSignature": "6e9f10235a95c400"
+}

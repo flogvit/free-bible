@@ -1,0 +1,78 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:15:44.554Z",
+ "signature": "918ee0d1873ef5d0",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "ein stor, kvit trone og han som sat på han",
+    "replacement": "ei stor, kvit trone og han som sat på ho",
+    "type": "grammar",
+    "reason": "«Trone» er hokjønn på nynorsk (jf. «trona» i vers 12), så artikkelen og pronomenet må stå i hokjønn."
+   },
+   {
+    "verseId": 15,
+    "quote": "innskreven",
+    "replacement": "innskriven",
+    "type": "grammar",
+    "reason": "«Innskreven» er bokmålsform; på nynorsk heiter partisippet «innskriven»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "ein stor, kvit trone",
+    "replacement": "ei stor, kvit trone",
+    "type": "grammar",
+    "reason": "«Trone» er hokjønn på nynorsk (jf. «trona» i vers 12), så artikkelen skal være «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "sat på han",
+    "replacement": "sat på henne",
+    "type": "grammar",
+    "reason": "Pronomenet viser til hokjønnsordet «trone» og skal være «henne» (eller «ho»), ikke «han»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "innskreven",
+    "replacement": "innskriven",
+    "type": "grammar",
+    "reason": "Partisippet av «skriva» heter «skriven» på nynorsk; «innskreven» er ikke en nynorskform."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    1,
+    2,
+    3
+   ],
+   "verse": "Og eg såg ei stor, kvit trone og han som sat på ho. Jorda og himmelen flydde bort frå andletet hans, og det fanst ikkje lenger nokon stad for dei.",
+   "type": "grammar",
+   "reason": "«Trone» er hokjønn på nynorsk, jamfør «trona» i vers 12. Difor var «ein stor, kvit trone» og «sat på han» feil kjønn; det skal vera «ei» og «ho».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Og om nokon ikkje var funnen innskriven i livsens bok, vart han kasta i eldsjøen.",
+   "type": "grammar",
+   "reason": "«Innskreven» er ikkje ei nynorskform. Partisippet av «skriva» heiter «skriven», og difor skal det stå «innskriven».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:15:44.559Z",
+ "appliedSignature": "8f33b1b9d09d73b8"
+}

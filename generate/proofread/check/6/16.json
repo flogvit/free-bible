@@ -1,0 +1,80 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:33:17.670Z",
+ "signature": "d0a423811c9d75cd",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 3,
+    "quote": "jaflettittenes",
+    "replacement": "jafletittenes",
+    "type": "grammar",
+    "reason": "Feilstavet folkenavn: avledet av Jaflet med endelsen -itt skal det ha enkel t, «jafletittenes»."
+   },
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "fra vannet ved Jeriko mot øst, går grensen opp gjennom ørkenen",
+    "replacement": "til vannet ved Jeriko i øst, går grensen opp fra Jeriko gjennom ørkenen",
+    "type": "error",
+    "reason": "Grunnteksten har «til vannet ved Jeriko», ikke «fra», og leddet «opp fra Jeriko» er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 3,
+    "quote": "jaflettittenes",
+    "replacement": "jafletittenes",
+    "type": "grammar",
+    "reason": "Folkenavnet er feilstavet med dobbel t; det er avledet av Jaflet og skrives «jafletittene»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "Frå Betel, det vil seia Luz, gjekk ho vidare til",
+    "replacement": "Frå Betel gjekk ho til Luz og vidare til",
+    "type": "error",
+    "reason": "Grunnteksten seier at grensa gjekk frå Betel til Luz (retningsforma לוּזָה), ikkje at Betel er det same som Luz."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "Betel, det vil seia Luz, gjekk ho vidare til grensa",
+    "replacement": "Betel gjekk ho til Luz og vidare til grensa",
+    "type": "error",
+    "reason": "Grunnteksten sier at grensen går fra Betel til Luz, ikke at Betel er det samme som Luz."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1
+   ],
+   "verse": "Loddet falt for Josefs barn slik: Grensen går fra Jordan ved Jeriko til vannet ved Jeriko i øst, og fra Jeriko opp gjennom ørkenen og opp i fjellet til Betel.",
+   "type": "error",
+   "reason": "Det sto «fra vannet ved Jeriko», men grunnteksten sier «til vannet ved Jeriko». I «går grensen opp gjennom ørkenen» manglet det også at grensen går opp fra Jeriko.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 3,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Så går den vestover ned til jafletittenes grense, til grensen ved Nedre Bet-Horon og videre til Geser, og dens utløp er ved havet.",
+   "type": "grammar",
+   "reason": "Folkenavnet «jaflettittenes» var feilstavet med dobbel t. Det er avledet av Jaflet og skrives «jafletittenes».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 2: «Frå Betel, det vil seia Luz, gjekk ho vidare til» → «Frå Betel gjekk ho til Luz og vidare til»: Grunnteksten seier at grensa gjekk frå Betel til Luz (retningsforma לוּזָה), ikkje at Betel er det same som Luz.",
+  "nn 2: «Betel, det vil seia Luz, gjekk ho vidare til grensa» → «Betel gjekk ho til Luz og vidare til grensa»: Grunnteksten sier at grensen går fra Betel til Luz, ikke at Betel er det samme som Luz."
+ ],
+ "appliedAt": "2026-12-28T14:33:17.674Z",
+ "appliedSignature": "42d3f549d46604ee"
+}

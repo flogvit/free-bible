@@ -1,0 +1,115 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:22:02.107Z",
+ "signature": "7d26a49a7d9a39cc",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 14,
+    "quote": "løftebogen",
+    "replacement": "løftelåret",
+    "type": "error",
+    "reason": "Hebraisk «sjok» er låret (bakbeinet), mens «bog» er skulderen på dyret, altså feil kroppsdel."
+   },
+   {
+    "verseId": 15,
+    "quote": "Løftebogen",
+    "replacement": "Løftelåret",
+    "type": "error",
+    "reason": "Hebraisk «sjok» er låret (bakbeinet), mens «bog» er skulderen på dyret, altså feil kroppsdel."
+   },
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "løftebogen",
+    "replacement": "løftelåret",
+    "type": "error",
+    "reason": "Hebraisk «sjok» er låret (bakbeinet), ikke bogen, slik nynorsken har med «løftingslåret»."
+   },
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "Løftebogen",
+    "replacement": "Løftelåret",
+    "type": "error",
+    "reason": "Hebraisk «sjok» er låret (bakbeinet), ikke bogen, slik nynorsken har med «Løftingslåret»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "hengja ureidt",
+    "replacement": "henga ureidt",
+    "type": "grammar",
+    "reason": "Det intransitive verbet heiter «henga» på nynorsk; «hengja» er det transitive verbet (hengja noko opp)."
+   },
+   {
+    "verseId": 6,
+    "quote": "har tend",
+    "replacement": "har tent",
+    "type": "grammar",
+    "reason": "Etter «har» skal supinum av «tenna» vera «tent»; «tend» er samsvarsbøygd partisipp i hankjønn/hokjønn."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "For slik har eg fått påbod om.",
+    "replacement": "For slik har eg fått påbod.",
+    "type": "grammar",
+    "reason": "«Slik … påbod om» er ugrammatisk, for preposisjonen «om» står uten utfylling."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Svingebrystet og løftelåret skal dere spise på et rent sted, du og dine sønner og døtre sammen med deg. De er gitt som din og dine sønners rettmessige del av fredsofrene fra Israels barn.",
+   "type": "error",
+   "reason": "«Løftebogen» ga feil del av dyret: bogen er skulderen på forbeinet, mens det hebraiske ordet «sjok» betyr låret.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Løftelåret og svingebrystet skal de bringe sammen med fettstykkenes ildoffer for å svinge det som svingeoffer for Herrens ansikt. Det skal tilhøre deg og dine sønner som en evig rettighet, slik Herren har påbudt.»",
+   "type": "error",
+   "reason": "«Løftebogen» ga feil del av dyret: bogen er skulderen på forbeinet, mens det hebraiske ordet «sjok» betyr låret.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Moses sa til Aron og til sønene hans Eleasar og Itamar: «De skal ikkje la håret henga ureidt og ikkje riva sund kleda dykkar, så de ikkje døyr og han blir vreid på heile forsamlinga. Men brørne dykkar, heile Israels hus, kan gråta over brannen som Herren har tent.",
+   "type": "grammar",
+   "reason": "«Hengja» er verbet for å hengja noko opp; om hår som heng, heiter det «henga». Etter «har» skal det stå «tent», ikkje «tend».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    7
+   ],
+   "verse": "De skal eta det på ein heilag stad, for det er din rett og retten til sønene dine av Herrens eldoffer. For slik har eg fått påbod.",
+   "type": "grammar",
+   "reason": "I «slik har eg fått påbod om» stod «om» att utan noko å visa til, og setninga hang ikkje saman.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:22:02.110Z",
+ "appliedSignature": "8d9e0e92c04b1b33"
+}

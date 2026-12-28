@@ -1,0 +1,135 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:17:02.469Z",
+ "signature": "e21883ed0f90c5a3",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 13,
+    "quote": "En dårlig sønn",
+    "replacement": "En dåraktig sønn",
+    "type": "error",
+    "reason": "Hebraisk «kesil» betyr dåre, mens «dårlig» i dagens bokmål betyr slett eller syk, ikke uforstandig."
+   },
+   {
+    "verseId": 22,
+    "quote": "ønsker er",
+    "replacement": "ønsker, er",
+    "type": "grammar",
+    "reason": "Det mangler komma etter den innskutte relativsetningen «et menneske ønsker»."
+   },
+   {
+    "verseId": 22,
+    "quote": "og bedre å være",
+    "replacement": "og det er bedre å være",
+    "type": "grammar",
+    "reason": "Den andre helsetningen mangler subjekt og verbal («det er»)."
+   },
+   {
+    "text": "nb",
+    "verseId": 13,
+    "quote": "En dårlig sønn",
+    "replacement": "En dåraktig sønn",
+    "type": "error",
+    "reason": "Grunnteksten har kesil, «dåre/dåraktig», mens «dårlig» i dag betyr «av lav kvalitet» eller «syk»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 13,
+    "quote": "Ein dårleg son",
+    "replacement": "Ein uforstandig son",
+    "type": "error",
+    "reason": "Grunnteksten har כְּסִיל (dåre, uforstandig), same ordet som er omsett med «dåre» elles i kapitlet; «dårleg» tyder noko anna."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "Også ei sjel utan kunnskap er ikkje godt",
+    "replacement": "Det er heller ikkje godt for sjela å vera utan kunnskap",
+    "type": "grammar",
+    "reason": "«Godt» samsvarer ikke med hunkjønnsordet «ei sjel», og «også … ikkje» skal være «heller ikkje»."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "Ein dårleg son",
+    "replacement": "Ein dåraktig son",
+    "type": "error",
+    "reason": "Grunnteksten har kesil, «dåre/dåraktig», mens «dårleg» i dag betyr «av låg kvalitet» eller «sjuk»."
+   },
+   {
+    "text": "nn",
+    "verseId": 26,
+    "quote": "fører skam og vanære",
+    "replacement": "fører skam og vanære med seg",
+    "type": "grammar",
+    "reason": "Uttrykket er ufullstendig; det heter «føra med seg» når noe volder skam."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 13,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "En dåraktig sønn er en ulykke for sin far, og en kones krangling er som en stadig drypping.",
+   "type": "error",
+   "reason": "«En dårlig sønn» sa noe annet enn grunnteksten. Det hebraiske ordet kesil betyr dåre, og «dårlig» betyr i dag slett eller syk.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 22,
+   "confirmed": [
+    3
+   ],
+   "verse": "Det et menneske ønsker, er trofast kjærlighet, og bedre å være fattig enn en løgner.",
+   "type": "grammar",
+   "reason": "Det manglet komma etter leddsetningen i «Det et menneske ønsker er trofast kjærlighet».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    5
+   ],
+   "verse": "Det er heller ikkje godt for sjela å vera utan kunnskap, og den som hastar av stad, trør feil.",
+   "type": "grammar",
+   "reason": "«Også ei sjel utan kunnskap er ikkje godt» var ikkje god norsk: «også … ikkje» skal vera «heller ikkje», og «godt» høvde ikkje til «ei sjel».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    6
+   ],
+   "verse": "Ein uforstandig son er ei øydeleggjing for far sin, og kjekling frå ei kone er som ei takdrypping som aldri sluttar.",
+   "type": "error",
+   "reason": "«Ein dårleg son» sa noko anna enn grunnteksten. Det hebraiske ordet kesil tyder dåre eller uforstandig, medan «dårleg» i dag tyder ring eller sjuk.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 26,
+   "confirmed": [
+    8
+   ],
+   "verse": "Den som mishandlar far sin og jagar bort mor si, er ein son som fører skam og vanære med seg.",
+   "type": "grammar",
+   "reason": "Uttrykket «fører skam og vanære» var ufullstendig. Det heiter å «føra med seg» når noko valdar skam.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 22: «og bedre å være» → «og det er bedre å være»: Den andre helsetningen mangler subjekt og verbal («det er»).",
+  "nn 13: «Ein dårleg son» → «Ein dåraktig son»: Grunnteksten har kesil, «dåre/dåraktig», mens «dårleg» i dag betyr «av låg kvalitet» eller «sjuk»."
+ ],
+ "appliedAt": "2026-12-28T15:17:02.472Z",
+ "appliedSignature": "3d73e155fb8efd2c"
+}

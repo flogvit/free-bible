@@ -42,13 +42,20 @@
     "bookId": 34,
     "chapterId": 2,
     "verseId": 4,
-    "text": "Skjolda til krigarane hans er raude, soldatane er kledde i skarlak. Vognene blinkar av stål den dagen dei gjer seg klare, og spyda av sypress blir svinga.",
+    "text": "Skjolda til krigarane hans er raude, soldatane er kledde i skarlak. Vognene blinkar som eld av stål den dagen dei gjer seg klare, og spyda av sypress blir svinga.",
     "versions": [
       {
         "text": "Skjolda til krigarane hans er raude, soldatane er kledde i skarlak. Vognene blinkar av stål den dagen dei gjer seg klare, og spyda av sypress blir svinga vilt.",
         "type": "error",
         "severity": "major",
         "explanation": "הַבְּרֹשִׁים refererer mest sannsynleg til spyd av sypresstre, men הָרְעָלוּ betyr 'blir svinga/svingt' eller 'svaiar'. Tillegget 'vilt' er ikkje direkte i teksten, men dette er ein relativt liten merknad. Verre er at mange forstår הַבְּרֹשִׁים som sypressspyd, men det kan òg bety 'ryttarane' eller 'hestane'. Oversetjinga er akseptabel men 'vilt' er eit tillegg."
+      },
+      {
+        "text": "Skjolda til krigarane hans er raude, soldatane er kledde i skarlak. Vognene blinkar av stål den dagen dei gjer seg klare, og spyda av sypress blir svinga.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Blinkar av stål» utelet ordet «eld», som står i grunnteksten.",
+        "alternative": false
       }
     ]
   },
@@ -62,7 +69,16 @@
     "bookId": 34,
     "chapterId": 2,
     "verseId": 6,
-    "text": "Han kallar på dei fremste mennene sine, dei snublar på vegen. Dei skunda seg mot muren, og stormangreipet blir sett opp."
+    "text": "Han kallar på dei fremste mennene sine, dei snublar på vegen. Dei skundar seg mot muren, og stormtaket blir sett opp.",
+    "versions": [
+      {
+        "text": "Han kallar på dei fremste mennene sine, dei snublar på vegen. Dei skunda seg mot muren, og stormangreipet blir sett opp.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Stormangreipet» er ikkje eit ord, og grunnteksten talar om eit vernetak som blir sett opp, ikkje eit angrep. «Skunda» stod i fortid midt i ei skildring i notid.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 34,
@@ -88,13 +104,20 @@
     "bookId": 34,
     "chapterId": 2,
     "verseId": 9,
-    "text": "Ninive har vore som ein dam full av vatn heilt frå sine dagar, men no flyktar dei. «Stans! Stans!» Men ingen snur seg.",
+    "text": "Ninive har vore som ein dam full av vatn heilt frå sine første dagar, men no flyktar dei. «Stans! Stans!» Men ingen snur seg.",
     "versions": [
       {
         "text": "Ninive har vore som ein dam full av vatn frå dei eldste tider, men no renn dei bort. «Stans! Stans!» Men ingen snur seg.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "נָסִים betyr 'dei flyktar/rømmer', ikkje 'dei renn bort'. Det er folket i byen som flyktar, ikkje vatnet som renn. Vatnet er berre eit bilete. 'Renn bort' kan skapa forvirring mellom bilete og handling."
+      },
+      {
+        "text": "Ninive har vore som ein dam full av vatn heilt frå sine dagar, men no flyktar dei. «Stans! Stans!» Men ingen snur seg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Heilt frå sine dagar» gjev ikkje meining på norsk. Grunnteksten seier at Ninive har vore slik så lenge byen har vore til, altså frå sine første dagar.",
+        "alternative": false
       }
     ]
   },
@@ -134,7 +157,16 @@
     "bookId": 34,
     "chapterId": 2,
     "verseId": 13,
-    "text": "Løva reiv i stykke nok til ungane sine og kvalte bytte for løvinnene sine. Ho fylte holene sine med rov og hia sine med rivne dyr."
+    "text": "Løva reiv i stykke nok til ungane sine og kvelte bytte for løvinnene sine. Ho fylte holene sine med rov og hia sine med rivne dyr.",
+    "versions": [
+      {
+        "text": "Løva reiv i stykke nok til ungane sine og kvalte bytte for løvinnene sine. Ho fylte holene sine med rov og hia sine med rivne dyr.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Kvalte» er ei bokmålsform. På nynorsk heiter fortidsforma av «kvele» «kvelte».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 34,

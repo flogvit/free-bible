@@ -1,0 +1,81 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:31:57.356Z",
+ "signature": "7573502a60d79583",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "gjort opprør med",
+    "replacement": "gjort opprør mot meg med",
+    "type": "error",
+    "reason": "«Mot meg» (בִי) mangler etter «opprør», slik at leddet blir ufullstendig."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 15,
+    "quote": "ein rettferdig spire",
+    "replacement": "ei rettferdig spire",
+    "type": "grammar",
+    "reason": "Substantivet «spire» er hokjønn i nynorsk, så artikkelen skal vera «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "ein rettferdig spire",
+    "replacement": "ei rettferdig spire",
+    "type": "grammar",
+    "reason": "«Spire» er hokjønn på nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 24,
+    "quote": "har han forkasta.'",
+    "replacement": "har han forkasta'?",
+    "type": "grammar",
+    "reason": "Setningen er et spørsmål («Har du ikkje sett …») og mangler spørsmålstegn."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 8,
+   "confirmed": [
+    1
+   ],
+   "verse": "Jeg vil rense dem fra all deres synd som de har begått mot meg, og jeg vil tilgi alle deres synder som de har begått mot meg og gjort opprør mot meg med.",
+   "type": "error",
+   "reason": "I «gjort opprør med» manglet det hvem opprøret var rettet mot. Grunnteksten sier uttrykkelig at de gjorde opprør «mot meg».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "I dei dagane og på den tida vil eg la ei rettferdig spire spira fram for David. Han skal gjera det som er rett og rettferdig i landet.",
+   "type": "grammar",
+   "reason": "I «ein rettferdig spire» stod artikkelen i hankjønn. «Spire» er hokjønn på nynorsk og skal ha «ei».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 24,
+   "confirmed": [
+    4
+   ],
+   "verse": "Har du ikkje sett kva dette folket seier: 'Dei to ættene som Herren valde ut, har han forkasta'? Slik vanærar dei folket mitt, så det ikkje lenger er eit folk i deira auge.",
+   "type": "grammar",
+   "reason": "Setninga «Har du ikkje sett kva dette folket seier» er eit spørsmål, men slutta med punktum i «har han forkasta.'». Spørjeteiknet skal stå etter sitatet, fordi det høyrer til heile setninga.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:31:57.357Z",
+ "appliedSignature": "b07d361c52c5d336"
+}

@@ -1,0 +1,195 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:56:18.786Z",
+ "signature": "f9b073d2698fba7e",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 2,
+    "quote": "overtollner",
+    "replacement": "overtoller",
+    "type": "grammar",
+    "reason": "Ordet heter «toller» på bokmål, så «overtollner» er feil form."
+   },
+   {
+    "verseId": 2,
+    "quote": "svært rik",
+    "replacement": "rik",
+    "type": "error",
+    "reason": "Grunnteksten sier bare «rik» (πλούσιος); «svært» er lagt til."
+   },
+   {
+    "verseId": 14,
+    "quote": "byens innbyggere",
+    "replacement": "landsmennene hans",
+    "type": "error",
+    "reason": "Grunnteksten har «hans medborgere» (οἱ πολῖται αὐτοῦ); «hans» mangler, og en by er lagt til."
+   },
+   {
+    "verseId": 20,
+    "quote": "din mina",
+    "replacement": "din mine",
+    "type": "grammar",
+    "reason": "Ubestemt form er «mine», slik det står i vers 16 og 18; «mina» er feil form."
+   },
+   {
+    "verseId": 41,
+    "quote": "gråt han over den.",
+    "replacement": "gråt han over den",
+    "type": "grammar",
+    "reason": "Punktumet er feil fordi setningen fortsetter med «og sa» i vers 42."
+   },
+   {
+    "verseId": 42,
+    "quote": "Hadde du bare",
+    "replacement": "Hadde bare også du",
+    "type": "error",
+    "reason": "«Også du» (καὶ σύ) i grunnteksten er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 2,
+    "quote": "svært rik",
+    "replacement": "rik",
+    "type": "error",
+    "reason": "Grunnteksten sier bare «rik» (πλούσιος); «svært» er lagt til."
+   },
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "byens innbyggere",
+    "replacement": "landsmennene hans",
+    "type": "error",
+    "reason": "οἱ πολῖται αὐτοῦ betyr hans medborgere eller landsmenn; ingen by er nevnt, og «hans» er falt ut."
+   },
+   {
+    "text": "nb",
+    "verseId": 20,
+    "quote": "din mina",
+    "replacement": "din mine",
+    "type": "grammar",
+    "reason": "Etter foranstilt eiendomsord skal substantivet stå i ubestemt form, «din mine», som i vers 16 og 18."
+   },
+   {
+    "text": "nb",
+    "verseId": 41,
+    "quote": "gråt han over den.",
+    "replacement": "gråt han over den",
+    "type": "grammar",
+    "reason": "Punktumet er feil, for setningen fortsetter med «og sa» i vers 42."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 22,
+    "quote": "Du visste at eg er ein streng mann, som tek opp det eg ikkje har sett inn, og haustar det eg ikkje har sådd.",
+    "replacement": "Visste du at eg er ein streng mann, som tek opp det eg ikkje har sett inn, og haustar det eg ikkje har sådd?",
+    "type": "error",
+    "reason": "Grunnteksten har eit spørsmål (ᾔδεις … ἔσπειρα;), men omsetjinga har gjort det til ei utsegn."
+   },
+   {
+    "verseId": 41,
+    "quote": "gret han over han.",
+    "replacement": "gret han over han",
+    "type": "grammar",
+    "reason": "Punktumet er feil, for setninga held fram med «og sa:» i vers 42."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "det eg ikkje har sådd.",
+    "replacement": "det eg ikkje har sådd?",
+    "type": "error",
+    "reason": "Setningen er et spørsmål i grunnteksten, men er gjort om til en påstand."
+   },
+   {
+    "text": "nn",
+    "verseId": 41,
+    "quote": "gret han over han.",
+    "replacement": "gret han over han",
+    "type": "grammar",
+    "reason": "Punktumet er feil, for setningen fortsetter med «og sa» i vers 42."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2,
+    3
+   ],
+   "verse": "Der var det en mann som het Sakkeus. Han var overtoller og rik.",
+   "type": "error",
+   "reason": "Grunnteksten sier bare at Sakkeus var «rik»; ordet «svært» i «svært rik» var lagt til. Dessuten heter det «toller» på bokmål, så «overtollner» var feil form.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Men landsmennene hans hatet ham og sendte en delegasjon etter ham med beskjed: 'Vi vil ikke ha denne mannen til konge over oss.'",
+   "type": "error",
+   "reason": "Grunnteksten taler om «hans» medborgere. «Byens innbyggere» utelot «hans» og la til en by som ikke er nevnt.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 20,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Så kom en annen og sa: 'Herre, her er din mine, som jeg har hatt liggende innpakket i et tørkle.",
+   "type": "grammar",
+   "reason": "Etter «din» foran substantivet skal ordet stå i ubestemt form: «din mine», som i vers 16 og 18. «Din mina» var feil form.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 41,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Da han kom nærmere og så byen, gråt han over den",
+   "type": "grammar",
+   "reason": "Punktumet etter «gråt han over den.» var feil, for setningen fortsetter med «og sa» i vers 42.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 42,
+   "confirmed": [
+    10
+   ],
+   "verse": "og sa: «Hadde bare også du på denne dagen forstått hva som tjener til din fred! Men nå er det skjult for dine øyne.",
+   "type": "error",
+   "reason": "Grunnteksten har «også du», men «Hadde du bare» utelot ordet «også».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 41,
+   "confirmed": [
+    13,
+    14
+   ],
+   "verse": "Då han kom nærare og såg byen, gret han over han",
+   "type": "grammar",
+   "reason": "Punktumet etter «gret han over han.» var feil, for setninga held fram med «og sa» i vers 42.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 22: «Du visste at eg er ein streng mann, som tek opp det eg ikkje har sett inn, og haustar det eg ikkje har sådd.» → «Visste du at eg er ein streng mann, som tek opp det eg ikkje har sett inn, og haustar det eg ikkje har sådd?»: Grunnteksten har eit spørsmål (ᾔδεις … ἔσπειρα;), men omsetjinga har gjort det til ei utsegn.",
+  "nn 22: «det eg ikkje har sådd.» → «det eg ikkje har sådd?»: Setningen er et spørsmål i grunnteksten, men er gjort om til en påstand."
+ ],
+ "appliedAt": "2026-12-28T15:56:18.792Z",
+ "appliedSignature": "9214b0719d3822da"
+}

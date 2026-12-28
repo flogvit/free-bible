@@ -21,7 +21,16 @@
     "bookId": 20,
     "chapterId": 12,
     "verseId": 4,
-    "text": "Ei dugande kone er ei krone for mannen sin, men ei som valdar skam, er som rotne i beina hans."
+    "text": "Ei dugande kone er ei krone for mannen sin, men ei som valdar skam, er som råte i beina hans.",
+    "versions": [
+      {
+        "text": "Ei dugande kone er ei krone for mannen sin, men ei som valdar skam, er som rotne i beina hans.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Rotne» er eit verb eller ei adjektivform på nynorsk, ikkje eit substantiv. Her trengst substantivet «råte».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 20,
@@ -133,11 +142,18 @@
     "bookId": 20,
     "chapterId": 12,
     "verseId": 18,
-    "text": "Det finst dei som talar tankelaust, som sverdstøyt, men tunga til dei vise lækjer.",
+    "text": "Det finst dei som talar tankelaust, som sverdstøytar, men tunga til dei vise lækjer.",
     "versions": [
       {
         "text": "Det finst dei som talar tankelaust, som støyt av sverd, men tunga til dei vise lækjer.",
         "explanation": "Uttrykket 'som støyt av sverd' er litt uklart. 'Som sverdstøyt' eller 'som stikk av eit sverd' er meir naturleg og tydeleg på norsk."
+      },
+      {
+        "text": "Det finst dei som talar tankelaust, som sverdstøyt, men tunga til dei vise lækjer.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Støyt» er hankjønn og heiter «støytar» i fleirtal. Grunnteksten har fleirtal, så «som sverdstøyt» skal vera «som sverdstøytar».",
+        "alternative": false
       }
     ]
   },
@@ -189,19 +205,35 @@
     "bookId": 20,
     "chapterId": 12,
     "verseId": 25,
-    "text": "Uro i hjartet tyng ein mann ned, men eit godt ord gjer han glad."
+    "text": "Uro i hjartet tyngjer ein mann ned, men eit godt ord gjer han glad.",
+    "versions": [
+      {
+        "text": "Uro i hjartet tyng ein mann ned, men eit godt ord gjer han glad.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Tyng» er berre imperativ. Presens av «tyngja» er «tyngjer».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 20,
     "chapterId": 12,
     "verseId": 26,
-    "text": "Den rettferdige undersøkjer vegen sin nøye, men vegen til dei ugudelege fører dei vill.",
+    "text": "Den rettferdige undersøkjer vegen for nesten sin, men vegen til dei ugudelege fører dei vill.",
     "versions": [
       {
         "text": "Den rettferdige leier venen sin på rett veg, men vegen til dei ugudelege fører dei vill.",
         "type": "error",
         "severity": "major",
         "explanation": "Det hebraiske יָתֵר מֵרֵעֵהוּ צַדִּיק er omdiskutert, men ei vanleg tolking er at den rettferdige utforskar/rekogniserer sin eigen veg (frå רות 'å utforska'), eller at den rettferdige er betre stilt enn grannen sin. Å seia at den rettferdige 'leier venen sin på rett veg' er ei fri tolking som ikkje har god dekning i grunnteksten."
+      },
+      {
+        "text": "Den rettferdige undersøkjer vegen sin nøye, men vegen til dei ugudelege fører dei vill.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten nemner nesten til den rettferdige, men «undersøkjer vegen sin nøye» utelét han og lét det handla om den rettferdige sin eigen veg.",
+        "alternative": false
       }
     ]
   },

@@ -39,11 +39,18 @@
     "bookId": 39,
     "chapterId": 3,
     "verseId": 5,
-    "text": "Jeg vil komme nær til dere for å holde dom. Jeg vil være et raskt vitne mot trollmenn, ekteskapsbrytere og dem som sverger falsk ed, mot dem som undertrykker leiearbeideren, enken og den farløse, og som støter bort den fremmede og ikke frykter meg, sier Herren over hærskarene.",
+    "text": "Jeg vil komme nær til dere for å holde dom. Jeg vil være et raskt vitne mot trollmenn, ekteskapsbrytere og dem som sverger falsk ed, mot dem som holder tilbake lønnen til leiearbeideren, som undertrykker enken og den farløse, og som støter bort den fremmede og ikke frykter meg, sier Herren over hærskarene.",
     "versions": [
       {
         "text": "Jeg vil komme nær til dere for å holde dom. Jeg vil være et raskt vitne mot trollmenn, ekteskapsbrytere og dem som sverger falskt, mot dem som undertrykker leiearbeideren, enken og den farløse, og som støter bort den fremmede og ikke frykter meg, sier Herren over hærskarene.",
         "explanation": "וּבַנִּשְׁבָּעִ֖ים לַשָּׁ֑קֶר refererer til dem som sverger falsk ed (mened), ikke bare generelt 'sverger falskt'. 'Falsk ed' er mer presist og juridisk korrekt."
+      },
+      {
+        "text": "Jeg vil komme nær til dere for å holde dom. Jeg vil være et raskt vitne mot trollmenn, ekteskapsbrytere og dem som sverger falsk ed, mot dem som undertrykker leiearbeideren, enken og den farløse, og som støter bort den fremmede og ikke frykter meg, sier Herren over hærskarene.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«undertrykker leiearbeideren, enken og den farløse» utelot lønnen, som grunnteksten nevner uttrykkelig. Det er leiearbeiderens lønn uretten gjelder.",
+        "alternative": false
       }
     ]
   },
@@ -123,7 +130,7 @@
     "bookId": 39,
     "chapterId": 3,
     "verseId": 14,
-    "text": "Dere har sagt: Det er nytteløst å tjene Gud. Hva gagn har vi av å holde det han har pålagt oss, og av å gå sørgende for Herren, hærskarenes Guds ansikt?",
+    "text": "Dere har sagt: Det er nytteløst å tjene Gud. Hva gagn har vi av å holde det han har pålagt oss, og av å gå sørgende for ansiktet til Herren over hærskarene?",
     "versions": [
       {
         "text": "Dere har sagt: Det er nytteløst å tjene Gud. Hva gagn har vi av å holde det han har pålagt oss, og av å gå i sorg for Herren over hærskarene?",
@@ -134,6 +141,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Uttrykket 'Herrens, hærskarenes Guds ansikt' er grammatisk kronglete og vanskelig å forstå på norsk. Setningen er riktignok ment å gjenspeile det hebraiske מִפְּנֵי, men konstruksjonen er unaturlig. Likevel, gitt at dette er en bevisst revisjon, kan den aksepteres. Ingen endring nødvendig - dette er en grensetilfelle."
+      },
+      {
+        "text": "Dere har sagt: Det er nytteløst å tjene Gud. Hva gagn har vi av å holde det han har pålagt oss, og av å gå sørgende for Herren, hærskarenes Guds ansikt?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«for Herren, hærskarenes Guds ansikt» la til ordet «Gud», som ikke står i grunnteksten her. Genitiven «Guds» passet heller ikke sammen med «Herren», så leddet hang ikke sammen.",
+        "alternative": false
       }
     ]
   },
@@ -165,11 +179,18 @@
     "bookId": 39,
     "chapterId": 3,
     "verseId": 18,
-    "text": "Da skal dere igjen se forskjellen mellom den rettferdige og den urettferdige, mellom den som tjener Gud og den som ikke tjener ham.",
+    "text": "Da skal dere igjen se forskjellen mellom den rettferdige og den urettferdige, mellom den som tjener Gud, og den som ikke tjener ham.",
     "versions": [
       {
         "text": "Da skal dere igjen se forskjellen mellom den rettferdige og den ugudelige, mellom den som tjener Gud og den som ikke tjener ham.",
         "explanation": "רָשָׁע oversettes bedre som 'urettferdig' eller 'ond' her, siden det danner en direkte kontrast til צַדִּיק (rettferdig). 'Ugudelig' er mer religiøst ladet, mens konteksten handler om rettferdighet versus urettferdighet."
+      },
+      {
+        "text": "Da skal dere igjen se forskjellen mellom den rettferdige og den urettferdige, mellom den som tjener Gud og den som ikke tjener ham.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «den som tjener Gud og den» manglet kommaet etter den innskutte leddsetningen «som tjener Gud».",
+        "alternative": false
       }
     ]
   },
@@ -177,7 +198,16 @@
     "bookId": 39,
     "chapterId": 3,
     "verseId": 19,
-    "text": "For se, dagen kommer, brennende som en ovn. Da skal alle overmodige og alle som gjør ondt, være som halm. Dagen som kommer skal brenne dem opp, sier Herren over hærskarene, så verken rot eller gren blir igjen."
+    "text": "For se, dagen kommer, brennende som en ovn. Da skal alle overmodige og alle som gjør ondt, være som halm. Dagen som kommer, skal brenne dem opp, sier Herren over hærskarene, så verken rot eller gren blir igjen.",
+    "versions": [
+      {
+        "text": "For se, dagen kommer, brennende som en ovn. Da skal alle overmodige og alle som gjør ondt, være som halm. Dagen som kommer skal brenne dem opp, sier Herren over hærskarene, så verken rot eller gren blir igjen.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «Dagen som kommer skal» manglet kommaet etter den innskutte leddsetningen «som kommer».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 39,

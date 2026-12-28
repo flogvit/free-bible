@@ -149,13 +149,20 @@
     "bookId": 4,
     "chapterId": 16,
     "verseId": 24,
-    "text": "\"Say to the community: Get away from around the dwelling of Korah, Dathan, and Abiram.\"",
+    "text": "\"Say to the community: 'Get away from around the dwelling of Korah, Dathan, and Abiram.'\"",
     "versions": [
       {
         "text": "\"Say to the community: Move away from the tents of Korah, Dathan, and Abiram.\"",
         "type": "error",
         "severity": "minor",
         "explanation": "The Hebrew has the singular מִשְׁכַּן (\"dwelling\") and the phrase מִסָּבִיב (\"from around\"), which is echoed again in verse 27. The present rendering loses \"from around\" and shifts to a plural noun; matching the wording of verse 27 also keeps the narrative consistent."
+      },
+      {
+        "text": "\"Say to the community: Get away from around the dwelling of Korah, Dathan, and Abiram.\"",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "The words Moses is told to speak, \"Get away from around the dwelling of Korah, Dathan, and Abiram,\" are a quotation within the LORD's speech, but they had no quotation marks of their own. Single quotation marks now open and close them.",
+        "alternative": false
       }
     ],
     "checked": {
@@ -186,7 +193,16 @@
     "bookId": 4,
     "chapterId": 16,
     "verseId": 27,
-    "text": "So they moved away from the tents of Korah, Dathan, and Abiram. Dathan and Abiram had come out and were standing at the entrances of their tents with their wives, their sons, and their little ones."
+    "text": "So they moved away from around the tents of Korah, Dathan, and Abiram. Dathan and Abiram had come out and were standing at the entrances of their tents with their wives, their sons, and their little ones.",
+    "versions": [
+      {
+        "text": "So they moved away from the tents of Korah, Dathan, and Abiram. Dathan and Abiram had come out and were standing at the entrances of their tents with their wives, their sons, and their little ones.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The old wording, \"moved away from the tents,\" left out the Hebrew word for \"from around.\" The same word is translated in the command in verse 24, which the people are obeying here.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 4,
@@ -210,13 +226,31 @@
     "bookId": 4,
     "chapterId": 16,
     "verseId": 31,
-    "text": "As soon as he finished speaking these words, the ground under them split open."
+    "text": "As soon as he finished speaking all these words, the ground under them split open.",
+    "versions": [
+      {
+        "text": "As soon as he finished speaking these words, the ground under them split open.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The old wording, \"speaking these words,\" left out \"all.\" The Hebrew says \"all these words.\"",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 4,
     "chapterId": 16,
     "verseId": 32,
-    "text": "The earth opened its mouth and swallowed them and their households, along with all Korah's men and all their possessions."
+    "text": "The earth opened its mouth and swallowed them and their households, along with all the people who belonged to Korah and all their possessions.",
+    "versions": [
+      {
+        "text": "The earth opened its mouth and swallowed them and their households, along with all Korah's men and all their possessions.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The old wording, \"all Korah's men,\" could be heard as meaning males only. The Hebrew word means human beings in general: all the people who belonged to Korah.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 4,

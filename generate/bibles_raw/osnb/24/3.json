@@ -15,7 +15,7 @@
     "bookId": 24,
     "chapterId": 3,
     "verseId": 2,
-    "text": "Løft blikket mot de nakne høydene og se! Hvor er det du ikke har latt deg ligge med? Ved veiene satt du for dem, som en araber i ørkenen. Du har vanhelliget landet med din utukt og ondskap.",
+    "text": "«Løft blikket mot de nakne høydene og se! Hvor er det du ikke har latt deg ligge med? Ved veiene satt du for dem, som en araber i ørkenen. Du har vanhelliget landet med din utukt og ondskap.",
     "versions": [
       {
         "text": "Løft blikket mot de nakne høydene og se! Hvor har du ikke latt deg ligge med? Ved veiene satt du og ventet på dem, som en araber i ørkenen. Du har vanhelliget landet med din utukt og ondskap.",
@@ -26,6 +26,13 @@
         "type": "error",
         "severity": "critical",
         "explanation": "Den nåværende versjonen mangler store deler av verset. Den forrige versjonen ble endret for å fjerne 'ventet på dem', men den nåværende versjonen har fjernet for mye – hele begynnelsen (שְׂאִי עֵינַיִךְ עַל שְׁפָיִם וּרְאִי אֵיפֹה לֹא שֻׁכַּבְתְּ) og slutten (וַתַּחֲנִיפִי אֶרֶץ בִּזְנוּתַיִךְ וּבְרָעָתֵךְ) av verset er utelatt. Denne foreslåtte versjonen gjenoppretter de manglende delene samtidig som den respekterer endringen fra forrige revisjon ('satt for dem' i stedet for 'satt og ventet på dem')."
+      },
+      {
+        "text": "Løft blikket mot de nakne høydene og se! Hvor er det du ikke har latt deg ligge med? Ved veiene satt du for dem, som en araber i ørkenen. Du har vanhelliget landet med din utukt og ondskap.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Herrens tale fortsetter fra vers 2 til vers 5, men anførselstegnet ble lukket i vers 1 og ikke åpnet igjen foran «Løft blikket».",
+        "alternative": false
       }
     ]
   },
@@ -39,13 +46,31 @@
     "bookId": 24,
     "chapterId": 3,
     "verseId": 4,
-    "text": "Har du ikke nettopp ropt til meg: «Min far, du er min ungdoms venn»?"
+    "text": "Har du ikke nettopp ropt til meg: 'Min far, du er min ungdoms venn'?",
+    "versions": [
+      {
+        "text": "Har du ikke nettopp ropt til meg: «Min far, du er min ungdoms venn»?",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Ordene «Min far, du er min ungdoms venn» er et sitat inne i Herrens tale og skal ha enkle anførselstegn, slik som i vers 16 og 19.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 24,
     "chapterId": 3,
     "verseId": 5,
-    "text": "«Vil han være vred for alltid? Vil han holde på vreden til evig tid?» Se, slik har du talt, men du har gjort det onde og fått det til."
+    "text": "'Vil han være vred for alltid? Vil han holde på vreden til evig tid?' Se, slik har du talt, men du har gjort det onde og fått det til.»",
+    "versions": [
+      {
+        "text": "«Vil han være vred for alltid? Vil han holde på vreden til evig tid?» Se, slik har du talt, men du har gjort det onde og fått det til.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Ordene «Vil han være vred for alltid? Vil han holde på vreden til evig tid?» er et sitat inne i Herrens tale og skal ha enkle anførselstegn. Herrens tale slutter med «fått det til.», men anførselstegnet var ikke lukket.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 24,
@@ -145,13 +170,20 @@
     "bookId": 24,
     "chapterId": 3,
     "verseId": 17,
-    "text": "På den tiden skal Jerusalem kalles Herrens trone, og alle folkeslag skal samles der, til Herrens navn i Jerusalem. De skal ikke lenger følge sitt onde og harde hjertes stahet.",
+    "text": "På den tiden skal Jerusalem kalles Herrens trone, og alle folkeslag skal samles der, til Herrens navn i Jerusalem. De skal ikke lenger følge sitt onde hjertes stahet.",
     "versions": [
       {
         "text": "På den tiden skal Jerusalem kalles Herrens trone, og alle folkeslag skal samles der, til Herrens navn i Jerusalem. De skal ikke lenger følge sitt onde, harde hjerte.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske שְׁרִרוּת לִבָּם הָרָע betyr 'staheten/gjenstrididheten i sitt onde hjerte'. שְׁרִרוּת betyr 'stahet/gjenstriddighet', og det er denne staheten de følger, ikke bare hjertet i seg selv. Nåværende oversettelse mister dette viktige nyansebegrepet."
+      },
+      {
+        "text": "På den tiden skal Jerusalem kalles Herrens trone, og alle folkeslag skal samles der, til Herrens navn i Jerusalem. De skal ikke lenger følge sitt onde og harde hjertes stahet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "I «sitt onde og harde hjertes stahet» var «og harde» lagt til. Grunnteksten kaller bare hjertet ondt, og hardheten er alt uttrykt med «stahet».",
+        "alternative": false
       }
     ]
   },

@@ -1,0 +1,81 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:55:59.968Z",
+ "signature": "aa3dab9e62dcf7bc",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 5,
+    "quote": "utslitt.’»",
+    "replacement": "utslitt.'»",
+    "type": "grammar",
+    "reason": "Det indre sitatet åpnes med rett anførselstegn (') i vers 4, men lukkes med et krøllet tegn (’), ulikt resten av kapitlet."
+   },
+   {
+    "text": "nb",
+    "verseId": 5,
+    "quote": "utslitt.’»",
+    "replacement": "utslitt.'»",
+    "type": "grammar",
+    "reason": "Sitatet åpnes med rett anførselstegn (') i vers 4, men lukkes her med et annet tegn (’)."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 24,
+    "quote": "såg dette",
+    "replacement": "såg han",
+    "type": "error",
+    "reason": "Grunnteksten har «αὐτόν»: Jesus så ham, altså mannen, ikke «dette»."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "eit nålauga",
+    "replacement": "eit nålauge",
+    "type": "grammar",
+    "reason": "Ubestemt form entall av intetkjønnsordet er «nålauge»; «nålauga» er bestemt form."
+   },
+   {
+    "text": "nn",
+    "verseId": 36,
+    "quote": "ein folkemengde",
+    "replacement": "ei folkemengd",
+    "type": "grammar",
+    "reason": "«Folkemengd» er hunkjønn på nynorsk og skal ha artikkelen «ei»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 5,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "vil jeg likevel hjelpe denne enken til hennes rett, fordi hun plager meg. Ellers ender det med at hun kommer og gjør meg helt utslitt.'»",
+   "type": "grammar",
+   "reason": "Dommerens ord åpnes med rett anførselstegn (') i vers 4, men ble lukket med et annet tegn (’) i «utslitt.’»». Nå åpnes og lukkes sitatet med samme tegn.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 36,
+   "confirmed": [
+    5
+   ],
+   "verse": "Han høyrde ei folkemengde som gjekk forbi, og spurde kva som gjekk føre seg.",
+   "type": "grammar",
+   "reason": "«Folkemengde» er hokjønn på nynorsk, så «ein folkemengde» hadde feil artikkel. Det skal vera «ei folkemengde».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 24: «såg dette» → «såg han»: Grunnteksten har «αὐτόν»: Jesus så ham, altså mannen, ikke «dette».",
+  "nn 25: «eit nålauga» → «eit nålauge»: Ubestemt form entall av intetkjønnsordet er «nålauge»; «nålauga» er bestemt form."
+ ],
+ "appliedAt": "2026-12-28T15:55:59.972Z",
+ "appliedSignature": "c447db0b63f2ecb9"
+}

@@ -1,0 +1,217 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:59:21.028Z",
+ "signature": "26ddc67e55d400a9",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 12,
+    "quote": "til å gå?»",
+    "replacement": "til å gå?",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for Peters tale fortsetter til og med vers 26."
+   },
+   {
+    "verseId": 14,
+    "quote": "frigitt i hans sted",
+    "replacement": "frigitt",
+    "type": "error",
+    "reason": "«i hans sted» er lagt til og har ikke dekning i grunnteksten."
+   },
+   {
+    "verseId": 22,
+    "quote": "sier til dere.'",
+    "replacement": "sier til dere.",
+    "type": "grammar",
+    "reason": "Det indre sitatet lukkes for tidlig, for Moses-sitatet fortsetter og avsluttes i vers 23."
+   },
+   {
+    "verseId": 26,
+    "quote": "deres ondskap.",
+    "replacement": "deres ondskap.»",
+    "type": "grammar",
+    "reason": "Avsluttende anførselstegn mangler der Peters tale, som åpner i vers 12, slutter."
+   },
+   {
+    "text": "nb",
+    "verseId": 12,
+    "quote": "til å gå?»",
+    "replacement": "til å gå?",
+    "type": "grammar",
+    "reason": "Peters tale fortsetter til og med vers 26, så anførselstegnet lukkes i feil vers."
+   },
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "frigitt i hans sted",
+    "replacement": "frigitt for dere",
+    "type": "error",
+    "reason": "«I hans sted» står ikke i grunnteksten, og «ὑμῖν» (for dere) er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 22,
+    "quote": "sier til dere.'",
+    "replacement": "sier til dere.",
+    "type": "grammar",
+    "reason": "Moses-sitatet fortsetter i vers 23 og avsluttes der, så sitattegnet lukkes for tidlig."
+   },
+   {
+    "text": "nb",
+    "verseId": 26,
+    "quote": "fra deres ondskap.",
+    "replacement": "fra deres ondskap.»",
+    "type": "grammar",
+    "reason": "Peters tale slutter her, men det avsluttende anførselstegnet mangler."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 17,
+    "quote": "uvitenheit",
+    "replacement": "uvitskap",
+    "type": "grammar",
+    "reason": "«Uvitenheit» er ei omforming av bokmål «uvitenhet»; nynorskforma er «uvitskap»."
+   },
+   {
+    "verseId": 20,
+    "quote": "vederkveiing",
+    "replacement": "lindring",
+    "type": "grammar",
+    "reason": "«Vederkveiing» er ikkje eit rett skrive nynorskord; «lindring» gjev att meininga i grunnteksten."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "til å gå?»",
+    "replacement": "til å gå?",
+    "type": "grammar",
+    "reason": "Peters tale held fram til og med vers 26, så hermeteiknet blir lukka i feil vers."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "vederkveiing",
+    "replacement": "forfrisking",
+    "type": "grammar",
+    "reason": "«Vederkveiing» er ikke et gyldig nynorsk ord."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "seier til dykk.'",
+    "replacement": "seier til dykk.",
+    "type": "grammar",
+    "reason": "Moses-sitatet fortsetter i vers 23 og avsluttes der, så sitattegnet lukkes for tidlig."
+   },
+   {
+    "text": "nn",
+    "verseId": 26,
+    "quote": "frå vondskapen dykkar.",
+    "replacement": "frå vondskapen dykkar.»",
+    "type": "grammar",
+    "reason": "Peters tale slutter her, men det avsluttende anførselstegnet mangler."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Da Peter så dette, tok han til orde og sa til folket: «Israelittiske menn, hvorfor undrer dere dere over dette? Hvorfor stirrer dere på oss som om vi ved egen kraft eller fromhet har fått ham til å gå?",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «til å gå?» lukket Peters tale for tidlig. Talen fortsetter til og med vers 26.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    3
+   ],
+   "verse": "Dere fornektet Den hellige og rettferdige og ba om å få en morder frigitt.",
+   "type": "error",
+   "reason": "Ordene «i hans sted» var lagt til og står ikke i grunnteksten. Den sier bare at de ba om å få en morder frigitt.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 22,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Moses sa: 'Herren deres Gud skal reise opp en profet for dere blant deres brødre, en som meg. Ham skal dere høre på i alt han sier til dere.",
+   "type": "grammar",
+   "reason": "Sitattegnet etter «sier til dere.» lukket Moses-sitatet for tidlig. Sitatet fortsetter og avsluttes i vers 23.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 26,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Det var for dere først Gud reiste opp sin tjener og sendte ham for å velsigne dere ved å vende hver og en av dere bort fra deres ondskap.»",
+   "type": "grammar",
+   "reason": "Det manglet et avsluttende anførselstegn etter «deres ondskap.», der Peters tale fra vers 12 slutter.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    9
+   ],
+   "verse": "Då Peter såg det, sa han til folket: «Israelittar, kvifor undrar de dykk over dette? Kvifor stirar de på oss, som om vi med vår eiga kraft eller gudsfrykt hadde fått han til å gå?",
+   "type": "grammar",
+   "reason": "Hermeteiknet etter «til å gå?» lukka talen til Peter for tidleg. Talen held fram til og med vers 26.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    11
+   ],
+   "verse": "Då skal det koma tider med lindring frå Herrens åsyn, og han skal senda den Messias som er utvald for dykk, Jesus.",
+   "type": "grammar",
+   "reason": "«Vederkveiing» er ikkje eit rett skrive nynorskord. «Lindring» er eit kjent ord som gjev att meininga i grunnteksten.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    13
+   ],
+   "verse": "Moses sa: 'Herren dykkar Gud skal reisa opp ein profet som meg for dykk mellom brørne dykkar. Han skal de lytta til i alt han seier til dykk.",
+   "type": "grammar",
+   "reason": "Sitatteiknet etter «seier til dykk.» lukka Moses-sitatet for tidleg. Sitatet held fram og sluttar i vers 23.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 26,
+   "confirmed": [
+    14
+   ],
+   "verse": "Det var for dykk først Gud reiste opp tenaren sin og sende han for å velsigna dykk ved å venda kvar og ein av dykk bort frå vondskapen dykkar.»",
+   "type": "grammar",
+   "reason": "Det mangla eit avsluttande hermeteikn etter «vondskapen dykkar.», der talen til Peter frå vers 12 sluttar.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 14: «frigitt i hans sted» → «frigitt for dere»: «I hans sted» står ikke i grunnteksten, og «ὑμῖν» (for dere) er utelatt.",
+  "nn 17: «uvitenheit» → «uvitskap»: «Uvitenheit» er ei omforming av bokmål «uvitenhet»; nynorskforma er «uvitskap».",
+  "nn 20: «vederkveiing» → «forfrisking»: «Vederkveiing» er ikke et gyldig nynorsk ord."
+ ],
+ "appliedAt": "2026-12-28T15:59:21.031Z",
+ "appliedSignature": "9e866eaabc82c630"
+}

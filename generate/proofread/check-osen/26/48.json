@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:31:32.695Z",
+ "signature": "47695f607860a53b",
+ "findings": {
+  "en": [
+   {
+    "verseId": 30,
+    "quote": "On the north side, measuring four thousand five hundred cubits,",
+    "replacement": "On the north side, it shall measure four thousand five hundred cubits.",
+    "type": "error",
+    "reason": "The verse is a complete statement of the north side's measurement, but the comma runs it into verse 31, so that the naming of all the city's gates is wrongly limited to the north side.",
+    "text": "en"
+   },
+   {
+    "verseId": 31,
+    "quote": "the gates of the city",
+    "replacement": "The gates of the city",
+    "type": "grammar",
+    "reason": "The statement about all the city's gates begins a new sentence and must start with a capital letter once verse 30 is properly closed.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 30,
+   "confirmed": [
+    1
+   ],
+   "verse": "These are the exits of the city: The north side shall measure four thousand five hundred cubits.",
+   "type": "error",
+   "reason": "The old wording, \"On the north side, measuring four thousand five hundred cubits,\" ran on into verse 31, as if all the gates of the city were on the north side. In the Hebrew the measurement of the north side is a statement of its own.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 31,
+   "confirmed": [
+    2
+   ],
+   "verse": "The gates of the city shall be named after the tribes of Israel. There shall be three gates on the north: the gate of Reuben, the gate of Judah, and the gate of Levi.",
+   "type": "grammar",
+   "reason": "The words \"the gates of the city\" now begin a new sentence, since verse 30 ends with a period, and so they need a capital letter.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:31:32.695Z",
+ "appliedSignature": "fe0f98e983a3f86e"
+}

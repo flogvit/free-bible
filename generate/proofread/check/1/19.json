@@ -1,0 +1,196 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:12:40.176Z",
+ "signature": "6c658f9705fff9ff",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 7,
+    "quote": "noe ondt!»",
+    "replacement": "noe ondt!",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for Lots tale fortsetter uten avbrudd i vers 8."
+   },
+   {
+    "verseId": 8,
+    "quote": "«Se, jeg har",
+    "replacement": "Se, jeg har",
+    "type": "grammar",
+    "reason": "Anførselstegnet åpnes på nytt midt i Lots tale, som begynte i vers 7."
+   },
+   {
+    "verseId": 9,
+    "quote": "gjøre deg verre enn dem",
+    "replacement": "gjøre verre ting mot deg enn mot dem",
+    "type": "error",
+    "reason": "«Gjøre deg verre enn dem» betyr å gjøre Lot til en verre person, mens grunnteksten sier at de vil behandle ham verre enn mennene."
+   },
+   {
+    "verseId": 18,
+    "quote": "Å nei, Herre!»",
+    "replacement": "Å nei, Herre!",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for Lots tale fortsetter uten avbrudd i vers 19."
+   },
+   {
+    "verseId": 19,
+    "quote": "«Se, din tjener",
+    "replacement": "Se, din tjener",
+    "type": "grammar",
+    "reason": "Anførselstegnet åpnes på nytt midt i Lots tale, som begynte i vers 18."
+   },
+   {
+    "verseId": 31,
+    "quote": "over hele jorden.»",
+    "replacement": "over hele jorden.",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for den eldste datterens tale fortsetter uten avbrudd i vers 32."
+   },
+   {
+    "verseId": 32,
+    "quote": "«Kom, la oss",
+    "replacement": "Kom, la oss",
+    "type": "grammar",
+    "reason": "Anførselstegnet åpnes på nytt midt i den eldste datterens tale, som begynte i vers 31."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 13,
+    "quote": "for å øydeleggja han.",
+    "replacement": "for å øydeleggja han.»",
+    "type": "grammar",
+    "reason": "Sluttteiknet for den direkte talen som opna i vers 12, manglar."
+   },
+   {
+    "verseId": 22,
+    "quote": "Skund deg, røm dit!",
+    "replacement": "«Skund deg, røm dit!",
+    "type": "grammar",
+    "reason": "Opningsteiknet for den direkte talen manglar; talen vart avslutta i vers 21 og har sluttteikn i vers 22."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "øydeleggja han.",
+    "replacement": "øydeleggja han.»",
+    "type": "grammar",
+    "reason": "Avsluttende anførselstegn mangler; mennenes tale fra vers 12 slutter her."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "Skund deg, røm dit!",
+    "replacement": "«Skund deg, røm dit!",
+    "type": "grammar",
+    "reason": "Åpnende anførselstegn mangler; talen ble lukket i vers 21 og lukkes på nytt i dette verset."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 7,
+   "confirmed": [
+    1
+   ],
+   "verse": "Han sa: «Jeg ber dere, mine brødre, gjør ikke noe ondt!",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «gjør ikke noe ondt!» lukket talen for tidlig. Lot taler videre uten avbrudd i vers 8.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 8,
+   "confirmed": [
+    2
+   ],
+   "verse": "Se, jeg har to døtre som ikke har vært sammen med noen mann. La meg føre dem ut til dere, og gjør med dem som dere vil. Men disse mennene skal dere ikke gjøre noe, for de har kommet inn under skyggen av mitt tak.»",
+   "type": "grammar",
+   "reason": "Anførselstegnet foran «Se, jeg har to døtre» åpnet talen på nytt, enda Lots tale begynte i vers 7 og fortsetter her.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 9,
+   "confirmed": [
+    3
+   ],
+   "verse": "Men de sa: «Gå unna!» Og de sa: «Denne ene kom hit som fremmed, og så vil han dømme oss! Nå skal vi fare verre med deg enn med dem.» De trengte seg hardt inn på mannen, på Lot, og nærmet seg for å bryte ned døren.",
+   "type": "error",
+   "reason": "«Gjøre deg verre enn dem» betyr å gjøre Lot til et verre menneske enn gjestene. Grunnteksten sier at mennene vil behandle Lot verre enn dem.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 18,
+   "confirmed": [
+    4
+   ],
+   "verse": "Lot sa til dem: «Å nei, Herre!",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «Å nei, Herre!» lukket talen for tidlig. Lot taler videre uten avbrudd i vers 19 og 20.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    5
+   ],
+   "verse": "Se, din tjener har funnet nåde i dine øyne, og du har vist meg stor miskunn ved å la meg leve. Men jeg makter ikke å flykte til fjellet, for ulykken kan innhente meg så jeg dør.",
+   "type": "grammar",
+   "reason": "Anførselstegnet foran «Se, din tjener» åpnet talen på nytt, enda Lots tale begynte i vers 18 og fortsetter her.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 31,
+   "confirmed": [
+    6
+   ],
+   "verse": "Den eldste sa til den yngste: «Vår far er gammel, og det finnes ingen mann i landet som kan komme inn til oss, slik det er skikk over hele jorden.",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «over hele jorden.» lukket talen for tidlig. Den eldste datteren taler videre uten avbrudd i vers 32.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 32,
+   "confirmed": [
+    7
+   ],
+   "verse": "Kom, la oss gi vår far vin å drikke og ligge med ham, så vi kan holde slekten i live gjennom vår far.»",
+   "type": "grammar",
+   "reason": "Anførselstegnet foran «Kom, la oss» åpnet talen på nytt, enda den eldste datterens tale begynte i vers 31 og fortsetter her.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "For vi skal øydeleggja denne staden, fordi klageropet over dei har vorte så stort for Herrens åsyn. Herren har sendt oss for å øydeleggja han.»",
+   "type": "grammar",
+   "reason": "Sluttteiknet mangla etter «for å øydeleggja han.» Talen til mennene, som tok til i vers 12, sluttar her.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    10,
+    11
+   ],
+   "verse": "«Skund deg, røm dit! For eg kan ikkje gjera noko før du kjem dit.» Difor fekk byen namnet Soar.",
+   "type": "grammar",
+   "reason": "Opningsteiknet mangla framfor «Skund deg, røm dit!» Talen vart avslutta i vers 21 og hadde eit nytt sluttteikn i dette verset utan å vera opna att.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:12:40.184Z",
+ "appliedSignature": "13383c5dbe954d13"
+}

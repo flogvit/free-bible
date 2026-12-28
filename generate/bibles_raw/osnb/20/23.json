@@ -101,11 +101,18 @@
     "bookId": 20,
     "chapterId": 23,
     "verseId": 15,
-    "text": "Min sønn, hvis ditt hjerte er vis, da vil også mitt hjerte glede seg.",
+    "text": "Min sønn, hvis ditt hjerte er vist, da vil også mitt hjerte glede seg.",
     "versions": [
       {
         "text": "Min sønn, hvis ditt hjerte er vist, da vil også mitt hjerte glede seg.",
         "explanation": "Skrivefeil: 'vist' skal være 'vis' (adjektiv som beskriver hjertet, ikke perfektum partisipp av 'å vise')."
+      },
+      {
+        "text": "Min sønn, hvis ditt hjerte er vis, da vil også mitt hjerte glede seg.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Hjerte» er intetkjønn, så det måtte hete «vist» og ikke «vis» i «hvis ditt hjerte er vis».",
+        "alternative": false
       }
     ]
   },
@@ -149,7 +156,16 @@
     "bookId": 20,
     "chapterId": 23,
     "verseId": 21,
-    "text": "For drankeren og fråtseren blir fattig, og søvnighet kler en i filler."
+    "text": "For drankeren og fråtseren blir fattige, og søvnighet kler en i filler.",
+    "versions": [
+      {
+        "text": "For drankeren og fråtseren blir fattig, og søvnighet kler en i filler.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Drankeren og fråtseren» er to personer, så adjektivet må stå i flertall: «fattige», ikke «blir fattig».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 20,
@@ -167,13 +183,20 @@
     "bookId": 20,
     "chapterId": 23,
     "verseId": 24,
-    "text": "En rettferdig manns far skal juble stort, og den som har født en vis sønn, skal glede seg over ham.",
+    "text": "En rettferdig manns far skal juble stort, og den som har fått en vis sønn, skal glede seg over ham.",
     "versions": [
       {
         "text": "En rettferdig manns far skal juble stort, og den som får en vis sønn, skal glede seg over ham.",
         "type": "error",
         "severity": "major",
         "explanation": "Det hebraiske וְיוֹלֵד חָכָם refererer til den som har født/avlet et visst barn – det er et partisipp som beskriver faren som allerede har fått barnet. 'Den som får' kan tolkes som fremtidig, mens 'den som har født' er mer presist. Men viktigere: versets subjekt er faren til den rettferdige/vise, så 'får' er akseptabelt. Likevel er 'har født' nærmere den hebraiske partisippformen."
+      },
+      {
+        "text": "En rettferdig manns far skal juble stort, og den som har født en vis sønn, skal glede seg over ham.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har hankjønnsform og taler om faren til den vise sønnen. «Den som har født en vis sønn» gjorde det til moren, som først nevnes i vers 25.",
+        "alternative": false
       }
     ]
   },
@@ -273,13 +296,20 @@
     "bookId": 20,
     "chapterId": 23,
     "verseId": 35,
-    "text": "«De slo meg, men jeg ble ikke syk. De banket meg, men jeg kjente det ikke. Når våkner jeg? Da vil jeg søke etter det igjen.»",
+    "text": "«De slo meg, men jeg kjente ingen smerte. De banket meg, men jeg kjente det ikke. Når våkner jeg? Da vil jeg søke etter det igjen.»",
     "versions": [
       {
         "text": "«De slo meg, men jeg følte ingen smerte. De banket meg, men jeg merket det ikke. Når våkner jeg? Jeg vil søke etter mer vin igjen.»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske חָלִיתִי betyr 'jeg ble syk/svak', ikke 'jeg følte smerte'. Også אֲבַקְשֶׁנּוּ ('jeg vil søke det') refererer tilbake til vinen med suffiks, og 'det' (vinen) er mer tro mot hebraisk enn 'mer vin'. Dessuten antyder עוֹד ('igjen/enda') at han vil fortsette å oppsøke vinen."
+      },
+      {
+        "text": "«De slo meg, men jeg ble ikke syk. De banket meg, men jeg kjente det ikke. Når våkner jeg? Da vil jeg søke etter det igjen.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Det hebraiske verbet gjelder her smerten av slagene, ikke sykdom. «Men jeg ble ikke syk» ga derfor feil mening.",
+        "alternative": false
       }
     ]
   }

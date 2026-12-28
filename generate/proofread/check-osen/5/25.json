@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:13:05.597Z",
+ "signature": "6c5d4b0d353f0f09",
+ "findings": {
+  "en": [
+   {
+    "verseId": 5,
+    "quote": "Her husband's brother shall take her as his wife",
+    "replacement": "Her husband's brother shall go in to her, take her as his wife,",
+    "type": "error",
+    "reason": "The clause \"shall go in to her\" (יָבֹא עָלֶיהָ) is missing from the translation."
+   },
+   {
+    "verseId": 5,
+    "quote": "Her husband's brother shall take her",
+    "replacement": "Her husband's brother shall go in to her and take her",
+    "type": "error",
+    "reason": "The clause \"shall go in to her\" (יָבֹא עָלֶיהָ) is missing from the translation.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 5,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "If brothers live together and one of them dies without a son, the widow of the dead man shall not marry outside the family. Her husband's brother shall go in to her, take her as his wife, and fulfill the duty of a brother-in-law to her.",
+   "type": "error",
+   "reason": "The old wording, \"Her husband's brother shall take her as his wife,\" left out a clause of the Hebrew, which says that he \"shall go in to her\" before it says that he takes her as his wife.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:13:05.605Z",
+ "appliedSignature": "c5d78bf38fbbe059"
+}

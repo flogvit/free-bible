@@ -1,0 +1,97 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:22:12.819Z",
+ "signature": "5bbaf34e5adba85d",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 9,
+    "quote": "forlatt for Israels barn",
+    "replacement": "forlatt på grunn av Israels barn",
+    "type": "error",
+    "reason": "Hebraisk «mippenei» angir årsaken (folk rømte unna Israels barn), mens «forlatt for» betyr at stedene ble oppgitt til fordel for dem."
+   },
+   {
+    "verseId": 13,
+    "quote": "truer dem og de flykter",
+    "replacement": "truer dem, og de flykter",
+    "type": "grammar",
+    "reason": "Det skal være komma foran «og» når det binder sammen to helsetninger med hvert sitt subjekt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 10,
+    "quote": "din frelses Gud",
+    "replacement": "di frelses Gud",
+    "type": "grammar",
+    "reason": "«Frelse» er hokjønn på nynorsk, så eigedomsordet skal vera «di», ikkje «din»."
+   },
+   {
+    "verseId": 10,
+    "quote": "din tilfluktsberg",
+    "replacement": "ditt tilfluktsberg",
+    "type": "grammar",
+    "reason": "«Berg» er inkjekjønn, så eigedomsordet skal vera «ditt», ikkje «din»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "din tilfluktsberg",
+    "replacement": "ditt tilfluktsberg",
+    "type": "grammar",
+    "reason": "«Berg» er inkjekjønn, så eigedomsordet må vera «ditt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "din frelses Gud",
+    "replacement": "Gud, di frelse",
+    "type": "grammar",
+    "reason": "«Frelse» er hokjønn i nynorsk, så eigedomsordet må vera «di», ikkje «din»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 9,
+   "confirmed": [
+    1
+   ],
+   "verse": "På den dagen skal hans festningsbyer bli som de forlatte stedene i skogen og på høydene, som ble forlatt på grunn av Israels barn. Og det skal bli en ødemark.",
+   "type": "error",
+   "reason": "«Forlatt for Israels barn» kunne forstås som at stedene ble oppgitt til fordel for Israels barn. Den hebraiske teksten sier at de ble forlatt på grunn av dem.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 13,
+   "confirmed": [
+    2
+   ],
+   "verse": "Folkeslagene bruser som mange vanns brusen, men han truer dem, og de flykter langt bort, jaget som agner på fjellene for vinden, som støvvirvler for stormen.",
+   "type": "grammar",
+   "reason": "I «truer dem og de flykter» manglet det komma foran «og», som her binder sammen to helsetninger med hvert sitt subjekt.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    3,
+    4,
+    5
+   ],
+   "verse": "For du har gløymt di frelses Gud, og du har ikkje kome i hug ditt tilfluktsberg. Difor plantar du fagre plantar og set framande vinstokkar.",
+   "type": "grammar",
+   "reason": "Eigedomsorda hadde feil kjønn i «din frelses Gud» og «din tilfluktsberg». «Frelse» er hokjønn og skal ha «di», og «berg» er inkjekjønn og skal ha «ditt».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 10: «din frelses Gud» → «Gud, di frelse»: «Frelse» er hokjønn i nynorsk, så eigedomsordet må vera «di», ikkje «din»."
+ ],
+ "appliedAt": "2026-12-28T15:22:12.820Z",
+ "appliedSignature": "9f88f122e485249f"
+}

@@ -1,0 +1,153 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:15:21.049Z",
+ "signature": "ce756d6d8adf0598",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 31,
+    "quote": "Misunne ikke",
+    "replacement": "Misunn ikke",
+    "type": "grammar",
+    "reason": "Imperativ av «misunne» er «misunn»; her står infinitivsformen."
+   },
+   {
+    "text": "nb",
+    "verseId": 2,
+    "quote": "lange dager",
+    "replacement": "langt liv",
+    "type": "error",
+    "reason": "Det hebraiske uttrykket «dagers lengde» betyr et langt liv, ikke at dagene er lange (jf. «Langt liv» i vers 16)."
+   },
+   {
+    "text": "nb",
+    "verseId": 31,
+    "quote": "Misunne ikke",
+    "replacement": "Misunn ikke",
+    "type": "grammar",
+    "reason": "Imperativ av «å misunne» heter «misunn»; «misunne» er infinitiv."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 12,
+    "quote": "lik ein far refsar",
+    "replacement": "slik ein far refsar",
+    "type": "grammar",
+    "reason": "«Lik» er adjektiv og kan ikkje innleia ei leddsetning med verb; her må det stå «slik» (eller «liksom»)."
+   },
+   {
+    "verseId": 13,
+    "quote": "Sæl er det mennesket",
+    "replacement": "Sælt er det mennesket",
+    "type": "grammar",
+    "reason": "«Mennesket» er inkjekjønn, så predikativet må ha inkjekjønnsforma «sælt»."
+   },
+   {
+    "verseId": 20,
+    "quote": "vart djupa kløyvd",
+    "replacement": "vart djupa kløyvde",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvara med fleirtalssubjektet «djupa» etter «vart»: «kløyvde»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "Barnet mitt",
+    "replacement": "Son min",
+    "type": "error",
+    "reason": "Grunnteksten har «sonen min» (בְּנִי), ikkje «barnet mitt», og same ordet er omsett «Son min» i vers 11 og 21."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "kløyvd",
+    "replacement": "kløyvde",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvarsbøyast i fleirtal etter «vart» når subjektet er «djupa»."
+   },
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "den som treng det",
+    "replacement": "den som har krav på det",
+    "type": "error",
+    "reason": "Grunnteksten (בְּעָלָיו) talar om den som det gode høyrer til eller tilkjem, ikkje den som treng det."
+   },
+   {
+    "text": "nn",
+    "verseId": 35,
+    "quote": "haustar berre skam",
+    "replacement": "haustar skam",
+    "type": "error",
+    "reason": "«Berre» er lagt til og har ikkje noko grunnlag i grunnteksten."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 2,
+   "confirmed": [
+    1
+   ],
+   "verse": "For langt liv, mange leveår og fred skal de gi deg.",
+   "type": "error",
+   "reason": "«Lange dager» betyr på norsk at selve dagene er lange. Det hebraiske uttrykket «dagers lengde» betyr et langt liv, slik det også er gjengitt i vers 16.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 31,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Misunn ikke en voldelig mann, og velg ikke noen av hans veier.",
+   "type": "grammar",
+   "reason": "«Misunne» er infinitiv, men setningen er en oppfordring og krever imperativ: «misunn».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    5
+   ],
+   "verse": "For den Herren elskar, refsar han, slik ein far refsar den son han har hugnad i.",
+   "type": "grammar",
+   "reason": "«Lik» er eit adjektiv og kan ikkje innleia leddsetninga «ein far refsar den son …». Der må det stå «slik».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    6
+   ],
+   "verse": "Sælt er det mennesket som finn visdom, det mennesket som vinn forstand.",
+   "type": "grammar",
+   "reason": "«Sæl» er hankjønns- og hokjønnsform, men «mennesket» er inkjekjønn. Då må det heita «sælt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Ved hans kunnskap vart djupa kløyvde, og skyene dryp av dogg.",
+   "type": "grammar",
+   "reason": "«Kløyvd» er eintalsform, men «djupa» er fleirtal. Etter «vart» skal partisippet samsvara med subjektet: «kløyvde».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 1: «Barnet mitt» → «Son min»: Grunnteksten har «sonen min» (בְּנִי), ikkje «barnet mitt», og same ordet er omsett «Son min» i vers 11 og 21.",
+  "nn 27: «den som treng det» → «den som har krav på det»: Grunnteksten (בְּעָלָיו) talar om den som det gode høyrer til eller tilkjem, ikkje den som treng det.",
+  "nn 35: «haustar berre skam» → «haustar skam»: «Berre» er lagt til og har ikkje noko grunnlag i grunnteksten."
+ ],
+ "appliedAt": "2026-12-28T15:15:21.052Z",
+ "appliedSignature": "d3f4a2606baf4d1b"
+}

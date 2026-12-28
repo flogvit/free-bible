@@ -71,13 +71,20 @@
     "bookId": 19,
     "chapterId": 35,
     "verseId": 11,
-    "text": "Voldelige vitner står fram, de anklager meg for ting jeg ikke kjenner til.",
+    "text": "Voldelige vitner står fram, de spør meg ut om ting jeg ikke kjenner til.",
     "versions": [
       {
         "text": "Voldelige vitner står fram, de spør meg om ting jeg ikke vet om.",
         "type": "error",
         "severity": "major",
         "explanation": "Verbet יִשְׁאָלוּנִי betyr her 'de krever meg til regnskap' eller 'de anklager meg', ikke bare 'de spør meg'. Konteksten er en rettssak der falske vitner kommer med anklager, ikke nøytrale spørsmål. 'Spør meg om ting' er for svakt."
+      },
+      {
+        "text": "Voldelige vitner står fram, de anklager meg for ting jeg ikke kjenner til.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«de anklager meg for ting» sa noe annet enn grunnteksten, der vitnene «spør» (hebraisk sha'al). Anklagen ligger i sammenhengen, men ikke i selve ordet.",
+        "alternative": true
       }
     ]
   },

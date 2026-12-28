@@ -1,0 +1,78 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:08:03.035Z",
+ "signature": "e8e715300000a0ab",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 2,
+    "quote": "«David gjemmer seg hos oss.»",
+    "replacement": "«Gjemmer ikke David seg hos oss?»",
+    "type": "error",
+    "reason": "Grunnteksten har et nektende spørsmål (הֲלֹא), men oversettelsen har gjort det til en påstand."
+   },
+   {
+    "text": "nb",
+    "verseId": 2,
+    "quote": "«David gjemmer seg hos oss.»",
+    "replacement": "«Gjemmer ikke David seg hos oss?»",
+    "type": "error",
+    "reason": "Grunnteksten har et spørsmål med nektelse (הֲלֹא), men oversettelsen har gjort det til en påstand."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "David gøymer seg hjå oss.",
+    "replacement": "Gøymer ikkje David seg hjå oss?",
+    "type": "error",
+    "reason": "Grunnteksten har eit spørsmål med nekting (הֲלֹא), men omsetjinga har gjort det om til ei utsegn."
+   },
+   {
+    "verseId": 9,
+    "quote": "har sett med velvilje på mine fiendar",
+    "replacement": "har sett med siger på mine fiendar",
+    "type": "error",
+    "reason": "«Med velvilje» står ikkje i grunnteksten og snur meininga, for uttrykket handlar om å sjå sigrande på fiendane."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "«David gøymer seg hjå oss.»",
+    "replacement": "«Gøymer ikkje David seg hjå oss?»",
+    "type": "error",
+    "reason": "Grunnteksten har et spørsmål med nektelse (הֲלֹא), men oversettelsen har gjort det til en påstand."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "sett med velvilje på mine fiendar",
+    "replacement": "sett på mine fiendar",
+    "type": "error",
+    "reason": "«Med velvilje» står ikke i grunnteksten og snur meningen, som er at han ser fiendene beseiret."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    6
+   ],
+   "verse": "For frå all naud har han berga meg, og mitt auge har sett på mine fiendar.",
+   "type": "error",
+   "reason": "«Med velvilje» står ikkje i grunnteksten og snudde meininga. Der står det berre at auget har sett på fiendane, og tanken er at dei er overvunne.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 2: ««David gjemmer seg hos oss.»» → ««Gjemmer ikke David seg hos oss?»»: Grunnteksten har et nektende spørsmål (הֲלֹא), men oversettelsen har gjort det til en påstand.",
+  "nb 2: ««David gjemmer seg hos oss.»» → ««Gjemmer ikke David seg hos oss?»»: Grunnteksten har et spørsmål med nektelse (הֲלֹא), men oversettelsen har gjort det til en påstand.",
+  "nn 2: «David gøymer seg hjå oss.» → «Gøymer ikkje David seg hjå oss?»: Grunnteksten har eit spørsmål med nekting (הֲלֹא), men omsetjinga har gjort det om til ei utsegn.",
+  "nn 2: ««David gøymer seg hjå oss.»» → ««Gøymer ikkje David seg hjå oss?»»: Grunnteksten har et spørsmål med nektelse (הֲלֹא), men oversettelsen har gjort det til en påstand.",
+  "nn 9: «har sett med velvilje på mine fiendar» → «har sett med siger på mine fiendar»: «Med velvilje» står ikkje i grunnteksten og snur meininga, for uttrykket handlar om å sjå sigrande på fiendane."
+ ],
+ "appliedAt": "2026-12-28T15:08:03.040Z",
+ "appliedSignature": "0ee1c078eaef6574"
+}

@@ -1,0 +1,135 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:50:12.623Z",
+ "signature": "a21df40350c4bd7d",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 13,
+    "quote": "Vasjni og den andre Abia",
+    "replacement": "Vasjni og Abia",
+    "type": "error",
+    "reason": "Det hebraiske ordet «vasjni» er gjengitt to ganger, både som navnet Vasjni og som «den andre»; «den andre» er dermed et tillegg."
+   },
+   {
+    "text": "nb",
+    "verseId": 13,
+    "quote": "Den førstefødte Vasjni og den andre Abia",
+    "replacement": "den førstefødte Vasjni og Abia",
+    "type": "error",
+    "reason": "Ordet ושני er oversatt to ganger, både som navnet Vasjni og som «den andre», og «den andre» er dermed et tillegg; dessuten skal det være liten bokstav etter kolon her."
+   },
+   {
+    "text": "nb",
+    "verseId": 37,
+    "quote": "Akitub",
+    "replacement": "Ahitub",
+    "type": "error",
+    "reason": "Navnet er feilskrevet; grunnteksten har Ahitub (אחיטוב), med h som i Ahimaas."
+   },
+   {
+    "text": "nb",
+    "verseId": 43,
+    "quote": "Hilen",
+    "replacement": "Hiles",
+    "type": "error",
+    "reason": "Grunnteksten som er gitt, har Hiles (חילז); Hilen er en lesemåte fra andre håndskrifter."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "Gersjon",
+    "replacement": "Gersjom",
+    "type": "error",
+    "reason": "Grunnteksten har namneforma Gersjom (גרשם) her, ikkje Gersjon."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "Gersjon",
+    "replacement": "Gersjom",
+    "type": "error",
+    "reason": "Grunnteksten har namneforma Gersjom (גרשום), ikkje Gersjon."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "Gersjon",
+    "replacement": "Gersjom",
+    "type": "error",
+    "reason": "Grunnteksten har namneforma Gersjom (גרשום), ikkje Gersjon."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "og den andre Abia",
+    "replacement": "og Abia",
+    "type": "error",
+    "reason": "Ordet ושני er omsett to gonger, både som namnet Vasjni og som «den andre», og «den andre» er dermed eit tillegg."
+   },
+   {
+    "text": "nn",
+    "verseId": 28,
+    "quote": "Gersjon",
+    "replacement": "Gersjom",
+    "type": "error",
+    "reason": "Grunnteksten har namneforma Gersjom (גרשם), ikkje Gersjon."
+   },
+   {
+    "text": "nn",
+    "verseId": 47,
+    "quote": "Gersjon-sønene",
+    "replacement": "Gersjom-sønene",
+    "type": "error",
+    "reason": "Grunnteksten har namneforma Gersjom (גרשום), ikkje Gersjon."
+   },
+   {
+    "text": "nn",
+    "verseId": 56,
+    "quote": "Gersjon-sønene",
+    "replacement": "Gersjom-sønene",
+    "type": "error",
+    "reason": "Grunnteksten har namneforma Gersjom (גרשום), ikkje Gersjon."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 13,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Samuels sønner var: den førstefødte Vasjni og Abia.",
+   "type": "error",
+   "reason": "I «Vasjni og den andre Abia» var ett og samme hebraiske ord gjengitt to ganger, både som navnet «Vasjni» og som «den andre». Grunnteksten har ordet bare én gang, så «den andre» var et tillegg.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    8
+   ],
+   "verse": "Sønene til Samuel var: den førstefødde Vasjni og Abia.",
+   "type": "error",
+   "reason": "I «Vasjni, og den andre Abia» var eitt og same hebraiske ord attgjeve to gonger, både som namnet «Vasjni» og som «den andre». Grunnteksten har ordet berre éin gong, så «den andre» var eit tillegg.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 37: «Akitub» → «Ahitub»: Navnet er feilskrevet; grunnteksten har Ahitub (אחיטוב), med h som i Ahimaas.",
+  "nb 43: «Hilen» → «Hiles»: Grunnteksten som er gitt, har Hiles (חילז); Hilen er en lesemåte fra andre håndskrifter.",
+  "nn 1: «Gersjon» → «Gersjom»: Grunnteksten har namneforma Gersjom (גרשם) her, ikkje Gersjon.",
+  "nn 2: «Gersjon» → «Gersjom»: Grunnteksten har namneforma Gersjom (גרשום), ikkje Gersjon.",
+  "nn 5: «Gersjon» → «Gersjom»: Grunnteksten har namneforma Gersjom (גרשום), ikkje Gersjon.",
+  "nn 28: «Gersjon» → «Gersjom»: Grunnteksten har namneforma Gersjom (גרשם), ikkje Gersjon.",
+  "nn 47: «Gersjon-sønene» → «Gersjom-sønene»: Grunnteksten har namneforma Gersjom (גרשום), ikkje Gersjon.",
+  "nn 56: «Gersjon-sønene» → «Gersjom-sønene»: Grunnteksten har namneforma Gersjom (גרשום), ikkje Gersjon."
+ ],
+ "appliedAt": "2026-12-28T14:50:12.625Z",
+ "appliedSignature": "f6a18511ca9452fa"
+}

@@ -1,0 +1,232 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:53:49.834Z",
+ "signature": "fecd77638cf9c382",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 15,
+    "quote": "Seks hundre gullstykker uthamret gull",
+    "replacement": "Seks hundre sekel uthamret gull",
+    "type": "error",
+    "reason": "Grunnteksten angir vekten av gullet (underforstått sekel, som i vers 16), ikke et antall gullstykker."
+   },
+   {
+    "text": "nb",
+    "verseId": 11,
+    "quote": "sitarer",
+    "replacement": "lyrer",
+    "type": "error",
+    "reason": "Hebraisk «kinnor» er en lyre; en sitar er et indisk strengeinstrument."
+   },
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "gullstykker uthamret gull",
+    "replacement": "sekel uthamret gull",
+    "type": "error",
+    "reason": "Tallet gjelder vekten i sekel, som i vers 16, ikke et antall gullstykker."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 8,
+    "quote": "på sin trone",
+    "replacement": "på si trone",
+    "type": "grammar",
+    "reason": "«Trone» er hokjønn på nynorsk, så eigedomsordet skal vera «si»."
+   },
+   {
+    "verseId": 9,
+    "quote": "slik krydder",
+    "replacement": "slikt krydder",
+    "type": "grammar",
+    "reason": "«Krydder» er inkjekjønn, så det skal heita «slikt»."
+   },
+   {
+    "verseId": 15,
+    "quote": "shekel",
+    "replacement": "sekel",
+    "type": "grammar",
+    "reason": "«Shekel» er ikkje norsk skrivemåte; vekteininga heiter «sekel», slik det står i vers 16."
+   },
+   {
+    "verseId": 17,
+    "quote": "ein stor trone",
+    "replacement": "ei stor trone",
+    "type": "grammar",
+    "reason": "«Trone» er hokjønn på nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "verseId": 17,
+    "quote": "kledde han",
+    "replacement": "kledde ho",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «trone», som er hokjønn, og skal vera «ho»."
+   },
+   {
+    "verseId": 27,
+    "quote": "morketre",
+    "replacement": "morbærfikentre",
+    "type": "error",
+    "reason": "«Morketre» finst ikkje som ord; den hebraiske teksten har sykomorar, altså morbærfikentre."
+   },
+   {
+    "verseId": 31,
+    "quote": "lagde Salomo seg",
+    "replacement": "la Salomo seg",
+    "type": "grammar",
+    "reason": "Preteritum av «leggja» er «la» i dagens nynorsk, ikkje «lagde»."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "på sin trone",
+    "replacement": "på si trone",
+    "type": "grammar",
+    "reason": "«Trone» er hokjønn på nynorsk, så eigedomsordet skal vera «si»."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "slik krydder",
+    "replacement": "slikt krydder",
+    "type": "grammar",
+    "reason": "«Krydder» er inkjekjønn og krev «slikt», i samsvar med «det» like etter."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "shekel",
+    "replacement": "sekel",
+    "type": "grammar",
+    "reason": "Den gamle vekteininga heiter «sekel» på norsk, slik det òg står i vers 16."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "ein stor trone",
+    "replacement": "ei stor trone",
+    "type": "grammar",
+    "reason": "«Trone» er hokjønn på nynorsk og skal ha artikkelen «ei», jf. «trona» i vers 18."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "kledde han",
+    "replacement": "kledde ho",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «trone», som er hokjønn, og skal vera «ho»."
+   },
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "morketre",
+    "replacement": "morbærfikentre",
+    "type": "error",
+    "reason": "«Morketre» finst ikkje som ord; grunnteksten har morbærfikentre (sykomorar)."
+   },
+   {
+    "text": "nn",
+    "verseId": 29,
+    "quote": "Jeddo",
+    "replacement": "Jedo",
+    "type": "error",
+    "reason": "Namnet på sjåaren er Jedo i grunnteksten (hebraisk Je'do), med éin d."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 11,
+   "confirmed": [
+    1
+   ],
+   "verse": "Kongen laget trapper av algumtreet til Herrens hus og til kongens hus, og lyrer og harper til sangerne. Noe slikt var ikke sett før i Juda land.",
+   "type": "error",
+   "reason": "«Sitarer» forstås i dag som et indisk strengeinstrument. Det hebraiske ordet «kinnor» betegner en lyre.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Kong Salomo laget to hundre store skjold av uthamret gull. Seks hundre sekel uthamret gull gikk med til hvert skjold.",
+   "type": "error",
+   "reason": "«Seks hundre gullstykker» ga inntrykk av et antall stykker. Grunnteksten angir vekten av gullet, med sekel som underforstått enhet, slik som i vers 16.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Lova vere Herren din Gud, som hadde hugnad i deg og sette deg på si trone som konge for Herren din Gud! Fordi din Gud elskar Israel og vil halda det oppe til evig tid, har han sett deg til konge over dei for å gjera rett og rettferd.»",
+   "type": "grammar",
+   "reason": "«Trone» er hokjønn på nynorsk, så «på sin trone» skal vera «på si trone».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Ho gav kongen hundre og tjue talentar gull, svært mykje krydder og dyre steinar. Det har aldri vore slikt krydder som det dronninga av Saba gav til kong Salomo.",
+   "type": "grammar",
+   "reason": "«Krydder» er inkjekjønn, så «slik krydder» skal vera «slikt krydder», i samsvar med «det» like etter.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "verse": "Kongen laga òg ei stor trone av elfenbein og kledde ho med reint gull.",
+   "type": "grammar",
+   "reason": "«Trone» er hokjønn på nynorsk. Difor skal «ein stor trone» vera «ei stor trone», og «kledde han» skal vera «kledde ho».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 27,
+   "confirmed": [
+    14,
+    15
+   ],
+   "verse": "Kongen gjorde sølvet i Jerusalem like vanleg som stein, og sedertre like vanlege som morbærfikentre i låglandet.",
+   "type": "error",
+   "reason": "«Morketre» er ikkje eit norsk ord og gjev inga meining. Grunnteksten talar om sykomorar, det vil seia morbærfikentre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 31,
+   "confirmed": [
+    17
+   ],
+   "verse": "Så la Salomo seg til kvile hos fedrane sine, og dei gravla han i byen til David, far hans. Og Rehabeam, son hans, vart konge etter han.",
+   "type": "grammar",
+   "reason": "«Lagde» er ikkje rett fortidsform av «leggja». Det heiter «la», altså «Så la Salomo seg til kvile».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 15: «shekel» → «sekel»: «Shekel» er ikkje norsk skrivemåte; vekteininga heiter «sekel», slik det står i vers 16.",
+  "nn 15: «shekel» → «sekel»: Den gamle vekteininga heiter «sekel» på norsk, slik det òg står i vers 16.",
+  "nn 29: «Jeddo» → «Jedo»: Namnet på sjåaren er Jedo i grunnteksten (hebraisk Je'do), med éin d."
+ ],
+ "appliedAt": "2026-12-28T14:53:49.838Z",
+ "appliedSignature": "b17818bd9714fa2e"
+}

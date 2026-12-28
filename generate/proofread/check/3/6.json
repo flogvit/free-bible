@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:21:13.617Z",
+ "signature": "47e90cf1073e11cb",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "gjeve av",
+    "replacement": "gjeven av",
+    "type": "grammar",
+    "reason": "Partisippet står til hokjønnsordet «ei evig ordning» og skal difor ha forma «gjeven», ikkje inkjekjønnsforma «gjeve»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "mine offer",
+    "replacement": "mine eldoffer",
+    "type": "error",
+    "reason": "Grunnteksten har «ildofrene mine» (מֵאִשָּׁי); ildleddet er falt bort, enda samme ord er gjengitt med «eldoffer» i vers 11."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "ætter, gjeve av Herrens eldoffer",
+    "replacement": "ætter om Herrens eldoffer",
+    "type": "grammar",
+    "reason": "Partisippet «gjeve» samsvarer ikke med «ei ordning» (ville vært «gjeven»), og setningen sier feilaktig at ordningen er gitt av ildofrene."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    3
+   ],
+   "verse": "Alle menn mellom Arons søner kan eta det. Det er ei evig ordning for Herrens eldoffer gjennom alle ætter. Alt som rører ved det, vert heilagt.»",
+   "type": "error",
+   "reason": "«gjeve av Herrens eldoffer» sa at ordninga var gjeven av eldoffera, men grunnteksten seier at ho gjeld Herrens eldoffer. Forma «gjeve» høvde heller ikkje til hokjønnsordet «ei ordning».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 10: «mine offer» → «mine eldoffer»: Grunnteksten har «ildofrene mine» (מֵאִשָּׁי); ildleddet er falt bort, enda samme ord er gjengitt med «eldoffer» i vers 11.",
+  "nn 11: «gjeve av» → «gjeven av»: Partisippet står til hokjønnsordet «ei evig ordning» og skal difor ha forma «gjeven», ikkje inkjekjønnsforma «gjeve»."
+ ],
+ "appliedAt": "2026-12-28T14:21:13.618Z",
+ "appliedSignature": "b044bae0ed8f55ad"
+}

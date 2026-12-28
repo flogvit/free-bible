@@ -1,0 +1,51 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:35:29.886Z",
+ "signature": "92d8eee6c4d58916",
+ "findings": {
+  "en": [
+   {
+    "verseId": 59,
+    "quote": "was with him —",
+    "replacement": "was with him too —",
+    "type": "error",
+    "reason": "The Greek καὶ (\"also\") in \"καὶ οὗτος μετ' αὐτοῦ ἦν\" is left out, although the same word is translated \"too\" in verses 56 and 58."
+   },
+   {
+    "verseId": 25,
+    "quote": "those in authority are",
+    "replacement": "those in authority over them are",
+    "type": "error",
+    "reason": "The object αὐτῶν (\"over them\") after ἐξουσιάζοντες is left out.",
+    "text": "en"
+   },
+   {
+    "verseId": 71,
+    "quote": "We have heard it from",
+    "replacement": "We have heard it ourselves from",
+    "type": "error",
+    "reason": "The emphatic αὐτοί (\"ourselves\"), which makes the council members the witnesses, is left out.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 59,
+   "confirmed": [
+    2
+   ],
+   "verse": "About an hour later another insisted, \"This man certainly was with him too — after all, he is a Galilean.\"",
+   "type": "error",
+   "reason": "The old wording \"was with him\" left out the Greek word for \"also\". The speaker says that Peter too was with Jesus, as in verses 56 and 58.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 25: «those in authority are» → «those in authority over them are»: The object αὐτῶν (\"over them\") after ἐξουσιάζοντες is left out.",
+  "en 71: «We have heard it from» → «We have heard it ourselves from»: The emphatic αὐτοί (\"ourselves\"), which makes the council members the witnesses, is left out."
+ ],
+ "appliedAt": "2026-12-28T16:35:29.887Z",
+ "appliedSignature": "247ebe6f35aa50ad"
+}

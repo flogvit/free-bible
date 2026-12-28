@@ -59,7 +59,7 @@
     "bookId": 21,
     "chapterId": 5,
     "verseId": 8,
-    "text": "Men fordelen for et land er over alt: selv en konge er avhengig av det dyrkede jord.",
+    "text": "Men fordelen for et land er i alt dette: selv en konge er avhengig av den dyrkede jord.",
     "versions": [
       {
         "text": "Men fordelen for et land er i alt dette: at kongen selv tjener av marken.",
@@ -72,6 +72,13 @@
         "type": "suggestion",
         "severity": "major",
         "explanation": "Det hebraiske 'בַּכֹּל הוּא' betyr 'i alt' eller 'over alt/for alle', ikke 'i alt dette'. Uttrykket 'מֶלֶךְ לְשָׂדֶה נֶעֱבָד' peker på at selv kongen er tjent med/underlagt det dyrkede land. Den nåværende formuleringen 'kongen selv tjener av marken' gir inntrykk av at kongen personlig arbeider på marken, mens poenget er at selv kongemakten er avhengig av jordbruk."
+      },
+      {
+        "text": "Men fordelen for et land er over alt: selv en konge er avhengig av det dyrkede jord.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«over alt» betyr «høyere enn alt», mens grunnteksten har «i alt». «det dyrkede jord» hadde feil kjønn, for «jord» er ikke intetkjønn.",
+        "alternative": false
       }
     ]
   },
@@ -123,7 +130,16 @@
     "bookId": 21,
     "chapterId": 5,
     "verseId": 15,
-    "text": "Også dette er et smertelig onde: akkurat slik han kom, slik skal han gå. Hva fordel har han av å streve for vinden?"
+    "text": "Også dette er et smertelig onde: akkurat slik han kom, slik skal han gå. Hvilken fordel har han av å streve for vinden?",
+    "versions": [
+      {
+        "text": "Også dette er et smertelig onde: akkurat slik han kom, slik skal han gå. Hva fordel har han av å streve for vinden?",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Hva fordel» er ikke riktig norsk, for «hva» kan ikke stå rett foran substantivet «fordel» på denne måten. Det må hete «hvilken fordel».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 21,

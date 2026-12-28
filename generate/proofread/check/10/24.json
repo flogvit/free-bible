@@ -1,0 +1,81 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:43:12.011Z",
+ "signature": "27a636a962bc7d0d",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 23,
+    "quote": "Alt dette ga Aravna til kongen.",
+    "replacement": "«Alt dette, konge, gir Aravna til kongen.»",
+    "type": "error",
+    "reason": "Tiltalen «konge» (הַמֶּלֶךְ) er utelatt, og Aravnas tilbud er gjort om til en fortalt gave, enda David kjøper plassen i vers 24."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 12,
+    "quote": "Vel ei av dei",
+    "replacement": "Vel ein av dei",
+    "type": "grammar",
+    "reason": "«Ting» er hankjønn i denne tydinga, så talordet må vera «ein», ikkje «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "Fer no gjennom",
+    "replacement": "Far no gjennom",
+    "type": "grammar",
+    "reason": "Imperativ av «fara» heiter «far»; «fer» er presens."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "Vel ei av dei",
+    "replacement": "Vel ein av dei",
+    "type": "grammar",
+    "reason": "«Ting» er hankjønn i denne tydinga, så talordet må vera «ein», ikkje «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 23,
+    "quote": "Alt dette gav Aravna til kongen.",
+    "replacement": "«Alt dette, konge, gjev Aravna til kongen.»",
+    "type": "error",
+    "reason": "Tiltalen «konge» (הַמֶּלֶךְ) er utelaten, og tilbodet frå Aravna er gjort om til ei fortald gåve, endå David kjøper plassen i vers 24."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    2
+   ],
+   "verse": "Kongen sa til Joab, hæføraren som var med han: «Far no gjennom alle stammane i Israel, frå Dan til Beer-Sjeba, og tel folket, så eg kan få vita kor mange dei er.»",
+   "type": "grammar",
+   "reason": "«Fer no gjennom» hadde presensforma «fer» der setninga er ei oppmoding. Imperativ av «fara» heiter «far».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "«Gå og sei til David: Så seier Herren: Tre ting legg eg fram for deg. Vel ein av dei, så skal eg gjera det mot deg.»",
+   "type": "grammar",
+   "reason": "«Vel ei av dei» hadde hokjønnsforma «ei», men ordet viser til «ting», som er hankjønn i denne tydinga. Då skal det heita «ein».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 23: «Alt dette ga Aravna til kongen.» → ««Alt dette, konge, gir Aravna til kongen.»»: Tiltalen «konge» (הַמֶּלֶךְ) er utelatt, og Aravnas tilbud er gjort om til en fortalt gave, enda David kjøper plassen i vers 24.",
+  "nn 23: «Alt dette gav Aravna til kongen.» → ««Alt dette, konge, gjev Aravna til kongen.»»: Tiltalen «konge» (הַמֶּלֶךְ) er utelaten, og tilbodet frå Aravna er gjort om til ei fortald gåve, endå David kjøper plassen i vers 24."
+ ],
+ "appliedAt": "2026-12-28T14:43:12.012Z",
+ "appliedSignature": "482b37638b231162"
+}

@@ -1,0 +1,164 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:49:01.806Z",
+ "signature": "3ab0631b02c9b94b",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 14,
+    "quote": "brettet det ut",
+    "replacement": "brettet dem ut",
+    "type": "grammar",
+    "reason": "Pronomenet viser til flertallsordet «brevene» (jf. «leste dem») og må derfor stå i flertall på norsk, selv om hebraisk her har entall."
+   },
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "brettet det ut",
+    "replacement": "brettet dem ut",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «brevene» (flertall, «leste dem») og må være «dem», ikke «det»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 23,
+    "quote": "hvileplassar",
+    "replacement": "kvileplassar",
+    "type": "grammar",
+    "reason": "«Hvile-» er bokmål; på nynorsk heiter det «kvileplassar»."
+   },
+   {
+    "verseId": 31,
+    "quote": "Herrens brennande iver",
+    "replacement": "Herren Sebaots brennande iver",
+    "type": "error",
+    "reason": "Gudsnemninga «Sebaot» (צְבָאוֹת), som står i grunnteksten (qere), er utelaten."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "overhovmeisteren",
+    "replacement": "Rabsjake",
+    "type": "error",
+    "reason": "Rabsjake er den assyriske utsendingen, men «overhovmeisteren» er tittelen Eljakim har i vers 2, så orda ser ut til å koma frå feil person."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "Overhovmeisteren",
+    "replacement": "Rabsjake",
+    "type": "error",
+    "reason": "Rabsjake er den assyriske utsendingen, men «overhovmeisteren» er tittelen Eljakim har i vers 2, så feil person ser ut til å venda attende."
+   },
+   {
+    "text": "nn",
+    "verseId": 23,
+    "quote": "dei ytste hvileplassar",
+    "replacement": "dei ytste kvileplassane",
+    "type": "grammar",
+    "reason": "«Hvile-» er bokmål; nynorsk har «kvile-», og etter «dei ytste» skal substantivet stå i bunden form."
+   },
+   {
+    "text": "nn",
+    "verseId": 30,
+    "quote": "skal slå rot",
+    "replacement": "skal på nytt slå rot",
+    "type": "error",
+    "reason": "«På nytt» (hebraisk wejasefa) er utelate."
+   },
+   {
+    "text": "nn",
+    "verseId": 31,
+    "quote": "Herrens brennande iver",
+    "replacement": "Den brennande iveren til Herren over hærskarane",
+    "type": "error",
+    "reason": "Gudsnemninga «over hærskarane» (sebaot) står i grunnteksten, men er utelaten."
+   },
+   {
+    "text": "nn",
+    "verseId": 34,
+    "quote": "for skulda til David, tenaren min",
+    "replacement": "for David, tenaren min, si skuld",
+    "type": "grammar",
+    "reason": "Uttrykket er «for nokon si skuld»; «for skulda til David» tyder at David er skuldig i noko."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Hiskia tok brevene fra budbærernes hånd og leste dem. Så gikk han opp til Herrens hus, og Hiskia brettet dem ut for Herrens ansikt.",
+   "type": "grammar",
+   "reason": "«brettet det ut» viste til flertallsordet «brevene», som like før er omtalt med «leste dem». Pronomenet må derfor være «dem».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 4,
+   "confirmed": [
+    3
+   ],
+   "verse": "Kanskje Herren din Gud vil høyra alle orda til Rabsjake, som herren hans, kongen av Assyria, har sendt for å spotta den levande Gud, og straffa for dei orda som Herren din Gud har høyrt. Bed du ei bøn for den resten som er att.»",
+   "type": "error",
+   "reason": "Grunnteksten har «Rabsjake», den assyriske utsendingen. «Overhovmeisteren» er tittelen til Eljakim i vers 2, så to ulike menn vart blanda saman.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    4
+   ],
+   "verse": "Rabsjake vende attende og fann assyrarkongen i kamp mot Libna, for han hadde høyrt at han hadde drege bort frå Lakisj.",
+   "type": "error",
+   "reason": "Grunnteksten har «Rabsjake», den assyriske utsendingen. Med «Overhovmeisteren», tittelen til Eljakim i vers 2, såg det ut som om det var Eljakim som vende attende.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 23,
+   "confirmed": [
+    5
+   ],
+   "verse": "Ved dine sendebod har du spotta Herren og sagt: Med mine mange vogner har eg fare opp på dei høgaste fjella, til dei fjernaste avkrokar av Libanon. Eg hogg ned dei høgaste sedrane og dei finaste sypressane. Eg trengde inn til dei ytste kvileplassar, til den tettaste skogen.",
+   "type": "grammar",
+   "reason": "«hvileplassar» hadde bokmålsforma «hvile-». På nynorsk heiter det «kvileplassar».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 30,
+   "confirmed": [
+    7
+   ],
+   "verse": "Dei av Judas hus som er berga og er att, skal på nytt slå rot nedover og bera frukt oppover.",
+   "type": "error",
+   "reason": "Grunnteksten seier at resten «på nytt» skal slå rot. Dette mangla i «skal slå rot nedover».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 34,
+   "confirmed": [
+    10
+   ],
+   "verse": "Eg vil verna denne byen og frelsa han, for mi eiga skuld og for min tenar Davids skuld.»",
+   "type": "grammar",
+   "reason": "«for skulda til David» er ikkje det faste uttrykket og kunne forståast som at David var skuldig i noko. Meininga er «for Davids skuld», altså av omsyn til David.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 23: «dei ytste hvileplassar» → «dei ytste kvileplassane»: «Hvile-» er bokmål; nynorsk har «kvile-», og etter «dei ytste» skal substantivet stå i bunden form.",
+  "nn 31: «Herrens brennande iver» → «Herren Sebaots brennande iver»: Gudsnemninga «Sebaot» (צְבָאוֹת), som står i grunnteksten (qere), er utelaten.",
+  "nn 31: «Herrens brennande iver» → «Den brennande iveren til Herren over hærskarane»: Gudsnemninga «over hærskarane» (sebaot) står i grunnteksten, men er utelaten."
+ ],
+ "appliedAt": "2026-12-28T14:49:01.807Z",
+ "appliedSignature": "0480886185757145"
+}

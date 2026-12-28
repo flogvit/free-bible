@@ -1,0 +1,164 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:28:18.683Z",
+ "signature": "a78ddd6017c6692c",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 7,
+    "quote": "fjellland",
+    "replacement": "fjelland",
+    "type": "grammar",
+    "reason": "Feilstaving: tre like konsonanter på rad forenkles til to i sammensetninger, altså «fjelland»."
+   },
+   {
+    "verseId": 19,
+    "quote": "fjellland",
+    "replacement": "fjelland",
+    "type": "grammar",
+    "reason": "Feilstaving: tre like konsonanter på rad forenkles til to i sammensetninger, altså «fjelland»."
+   },
+   {
+    "verseId": 20,
+    "quote": "fjellland",
+    "replacement": "fjelland",
+    "type": "grammar",
+    "reason": "Feilstaving: tre like konsonanter på rad forenkles til to i sammensetninger, altså «fjelland»."
+   },
+   {
+    "text": "nb",
+    "verseId": 7,
+    "quote": "fjellland",
+    "replacement": "fjelland",
+    "type": "grammar",
+    "reason": "Feilstaving: tre like konsonanter trekkes sammen til to, så fjell + land skrives «fjelland»."
+   },
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "fjellland",
+    "replacement": "fjelland",
+    "type": "grammar",
+    "reason": "Feilstaving: tre like konsonanter trekkes sammen til to, så fjell + land skrives «fjelland»."
+   },
+   {
+    "text": "nb",
+    "verseId": 20,
+    "quote": "fjellland",
+    "replacement": "fjelland",
+    "type": "grammar",
+    "reason": "Feilstaving: tre like konsonanter trekkes sammen til to, så fjell + land skrives «fjelland»."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "Asjtarot og Edrei",
+    "replacement": "Asjtarot ved Edrei",
+    "type": "error",
+    "reason": "Grunnteksten har ikke noe «og» her; det står «i Asjtarot, i Edrei», ikke to sidestilte bosteder."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "det som Herren lova fedrane",
+    "replacement": "det som Herren med eid lova fedrane",
+    "type": "error",
+    "reason": "Grunnteksten har «svor» (nisjba), men eden er falt bort i oversettelsen."
+   },
+   {
+    "text": "nn",
+    "verseId": 33,
+    "quote": "Han som gjekk føre dykk",
+    "replacement": "Han gjekk føre dykk",
+    "type": "grammar",
+    "reason": "Vers 32 slutter med punktum, så vers 33 blir en ufullstendig setning uten hovedverb."
+   },
+   {
+    "text": "nn",
+    "verseId": 41,
+    "quote": "våpna sine og var dumdristige",
+    "replacement": "våpna sine, og de var dumdristige",
+    "type": "grammar",
+    "reason": "Samsvarsfeil: subjektet «kvar og ein» er entall, men adjektivet «dumdristige» står i flertall."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 7,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Bryt opp og dra av sted! Gå til amorittenes fjelland og til alle nabofolkene i Araba-sletten, i fjelltraktene, i lavlandet, i Negev og ved kysten – til kanaaneernes land og til Libanon, helt til den store elven, Eufrat.",
+   "type": "grammar",
+   "reason": "«fjellland» var feilstavet. Tre like konsonanter på rad skrives som to i sammensatte ord, altså «fjelland».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Så brøt vi opp fra Horeb og dro gjennom hele den store og skremmende ørkenen som dere har sett, langs veien mot amorittenes fjelland, slik Herren vår Gud hadde befalt oss. Og vi kom til Kadesj-Barnea.",
+   "type": "grammar",
+   "reason": "«fjellland» var feilstavet. Tre like konsonanter på rad skrives som to i sammensatte ord, altså «fjelland».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 20,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Da sa jeg til dere: Nå er dere kommet til amorittenes fjelland, som Herren vår Gud gir oss.",
+   "type": "grammar",
+   "reason": "«fjellland» var feilstavet. Tre like konsonanter på rad skrives som to i sammensatte ord, altså «fjelland».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    8
+   ],
+   "verse": "Sjå, eg har lagt landet framfor dykk. Gå inn og ta landet i eige, det som Herren med eid lova fedrane dykkar, Abraham, Isak og Jakob, å gje til dei og etterkomarane deira.",
+   "type": "error",
+   "reason": "Grunnteksten seier at Herren svor å gje fedrane landet. I «det som Herren lova fedrane dykkar» var eiden fallen bort.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 33,
+   "confirmed": [
+    9
+   ],
+   "verse": "Han gjekk føre dykk på vegen for å finna ein stad de kunne slå leir, i eld om natta så de kunne sjå vegen de skulle gå, og i ei sky om dagen.",
+   "type": "grammar",
+   "reason": "Vers 32 sluttar med punktum, og då vart «Han som gjekk føre dykk» ei ufullstendig setning utan hovudverb.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 41,
+   "confirmed": [
+    10
+   ],
+   "verse": "Då svara de meg og sa: Vi har synda mot Herren! Vi vil dra opp og kjempa, slik Herren, vår Gud, har bode oss. Så spente kvar og ein av dykk på seg våpna sine, og de var dumdristige nok til å dra opp i fjella.",
+   "type": "grammar",
+   "reason": "Subjektet «kvar og ein av dykk» er eintal, men «var dumdristige» stod i fleirtal. Grunnteksten skifter her til «de», og no har setninga fått det subjektet.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 4: «Asjtarot og Edrei» → «Asjtarot ved Edrei»: Grunnteksten har ikke noe «og» her; det står «i Asjtarot, i Edrei», ikke to sidestilte bosteder."
+ ],
+ "appliedAt": "2026-12-28T14:28:18.684Z",
+ "appliedSignature": "c6304eac3b7267df"
+}

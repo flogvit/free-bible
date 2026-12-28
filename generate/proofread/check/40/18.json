@@ -1,0 +1,54 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:50:22.685Z",
+ "signature": "d234b2cd219ae005",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 6,
+    "quote": "ham ville det være bedre",
+    "replacement": "for ham ville det være bedre",
+    "type": "grammar",
+    "reason": "Preposisjonen «for» mangler; «ham» alene som dativ er foreldet og ikke korrekt i dagens bokmål."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "Atter seier eg dykk",
+    "replacement": "Atter, sanneleg, seier eg dykk",
+    "type": "error",
+    "reason": "Ordet ἀμὴν («sanneleg») i grunnteksten er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 34,
+    "quote": "fangevaktarane",
+    "replacement": "bødlane",
+    "type": "error",
+    "reason": "Βασανισταῖς betyr bødler eller torturister; «fangevaktarane» utelater at tjeneren overgis til pinsler."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 6,
+   "confirmed": [
+    1
+   ],
+   "verse": "Men den som får en av disse små som tror på meg, til å falle, for ham ville det være bedre å få en kvernstein hengt om halsen og bli senket i havets dyp.",
+   "type": "grammar",
+   "reason": "I «ham ville det være bedre» manglet preposisjonen «for». På dagens bokmål heter det «for ham ville det være bedre».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 19: «Atter seier eg dykk» → «Atter, sanneleg, seier eg dykk»: Ordet ἀμὴν («sanneleg») i grunnteksten er utelatt.",
+  "nn 34: «fangevaktarane» → «bødlane»: Βασανισταῖς betyr bødler eller torturister; «fangevaktarane» utelater at tjeneren overgis til pinsler."
+ ],
+ "appliedAt": "2026-12-28T15:50:22.693Z",
+ "appliedSignature": "b014c66d9ddc4e74"
+}

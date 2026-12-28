@@ -27,7 +27,7 @@
     "bookId": 42,
     "chapterId": 19,
     "verseId": 2,
-    "text": "Der var det en mann som het Sakkeus. Han var overtollner og svært rik.",
+    "text": "Der var det en mann som het Sakkeus. Han var overtoller og rik.",
     "footnotes": [
       {
         "text": "Det greske «καὶ ἰδοὺ» (kai idou, «og se») er en narrativ markør som retter oppmerksomheten mot noe nytt. Oversettelsen gjengir dette idiomatisk som «Der var det», noe som fungerer godt for muntlig opplesning og skaper en naturlig introduksjon av den nye personen. Et mer bokstavelig alternativ ville vært «Og se», men dette klinger stivt på norsk. «ὀνόματι καλούμενος» betyr ordrett «kalt ved navn», men forenkles naturlig til «som het».",
@@ -48,6 +48,15 @@
       {
         "text": "Sakkeus-fortellingen har teologisk vekt som et eksempel på at frelse kommer til de utstøtte og foraktede. At han presenteres som overtollner og rik, setter opp en spenning med Jesu undervisning om de rikes vanskelighet med å komme inn i Guds rike (Luk 18,24–25), som nettopp forekommer like før denne fortellingen. Perikopen viser at det som er umulig for mennesker, er mulig for Gud.",
         "source": "teologisk"
+      }
+    ],
+    "versions": [
+      {
+        "text": "Der var det en mann som het Sakkeus. Han var overtollner og svært rik.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten sier bare at Sakkeus var «rik»; ordet «svært» i «svært rik» var lagt til. Dessuten heter det «toller» på bokmål, så «overtollner» var feil form.",
+        "alternative": false
       }
     ]
   },
@@ -430,13 +439,20 @@
     "bookId": 42,
     "chapterId": 19,
     "verseId": 14,
-    "text": "Men byens innbyggere hatet ham og sendte en delegasjon etter ham med beskjed: 'Vi vil ikke ha denne mannen til konge over oss.'",
+    "text": "Men landsmennene hans hatet ham og sendte en delegasjon etter ham med beskjed: 'Vi vil ikke ha denne mannen til konge over oss.'",
     "versions": [
       {
         "text": "Men innbyggerne i landet hatet ham og sendte en delegasjon etter ham med beskjed: 'Vi vil ikke ha denne mannen til konge over oss.'",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske 'πολῖται' betyr 'borgere' eller 'innbyggere i byen', ikke 'innbyggerne i landet'. Det er avledet av 'πόλις' (by). 'Byens innbyggere' eller 'borgerne' er mer presist."
+      },
+      {
+        "text": "Men byens innbyggere hatet ham og sendte en delegasjon etter ham med beskjed: 'Vi vil ikke ha denne mannen til konge over oss.'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten taler om «hans» medborgere. «Byens innbyggere» utelot «hans» og la til en by som ikke er nevnt.",
+        "alternative": false
       }
     ],
     "footnotes": [
@@ -620,7 +636,7 @@
     "bookId": 42,
     "chapterId": 19,
     "verseId": 20,
-    "text": "Så kom en annen og sa: 'Herre, her er din mina, som jeg har hatt liggende innpakket i et tørkle.",
+    "text": "Så kom en annen og sa: 'Herre, her er din mine, som jeg har hatt liggende innpakket i et tørkle.",
     "versions": [
       {
         "text": "Så kom en annen og sa: 'Herre, her er din mine. Jeg har hatt den liggende innpakket i et tørkle.",
@@ -631,6 +647,13 @@
         "type": "error",
         "severity": "critical",
         "explanation": "Ordet 'mine' er en skrivefeil og bør være 'mina' (μνᾶ), som er den greske pengeenheten. 'Mine' gir ingen mening på norsk i denne sammenhengen."
+      },
+      {
+        "text": "Så kom en annen og sa: 'Herre, her er din mina, som jeg har hatt liggende innpakket i et tørkle.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Etter «din» foran substantivet skal ordet stå i ubestemt form: «din mine», som i vers 16 og 18. «Din mina» var feil form.",
+        "alternative": false
       }
     ],
     "footnotes": [
@@ -1286,13 +1309,20 @@
     "bookId": 42,
     "chapterId": 19,
     "verseId": 41,
-    "text": "Da han kom nærmere og så byen, gråt han over den.",
+    "text": "Da han kom nærmere og så byen, gråt han over den",
     "versions": [
       {
         "text": "Da han kom nærmere og så byen, gråt han over den",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Verset mangler punktum på slutten. Selv om vers 42 fortsetter med 'og sa', er dette verset en avsluttet setning i seg selv og bør avsluttes med punktum (eller eventuelt komma hvis man velger å binde det direkte til neste vers). Gitt at neste vers starter med 'og sa', kan man argumentere for komma, men standard praksis er å avslutte hvert vers med riktig tegnsetting. Et punktum er mest naturlig her."
+      },
+      {
+        "text": "Da han kom nærmere og så byen, gråt han over den.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Punktumet etter «gråt han over den.» var feil, for setningen fortsetter med «og sa» i vers 42.",
+        "alternative": false
       }
     ],
     "footnotes": [
@@ -1326,13 +1356,20 @@
     "bookId": 42,
     "chapterId": 19,
     "verseId": 42,
-    "text": "og sa: «Hadde du bare på denne dagen forstått hva som tjener til din fred! Men nå er det skjult for dine øyne.",
+    "text": "og sa: «Hadde bare også du på denne dagen forstått hva som tjener til din fred! Men nå er det skjult for dine øyne.",
     "versions": [
       {
         "text": "og sa: «Hadde du bare på denne dagen forstått hva som tjener til din fred! Men nå er det skjult for dine øyne.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Anførselstegnet som åpnes med « mangler avsluttende ». Selv om sitatet fortsetter i påfølgende vers i den greske teksten, bør man for muntlig lesning og typografisk korrekthet enten markere at sitatet fortsetter, eller avslutte med ». Her legges avsluttende » til for fullstendighetens skyld, selv om mange tradisjoner lar sitatet stå åpent. Dette er en mindre formateringssak."
+      },
+      {
+        "text": "og sa: «Hadde du bare på denne dagen forstått hva som tjener til din fred! Men nå er det skjult for dine øyne.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har «også du», men «Hadde du bare» utelot ordet «også».",
+        "alternative": false
       }
     ],
     "footnotes": [

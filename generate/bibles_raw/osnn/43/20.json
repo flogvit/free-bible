@@ -149,11 +149,18 @@
     "bookId": 43,
     "chapterId": 20,
     "verseId": 22,
-    "text": "Så anda han på dei og sa: «Ta imot Den heilage Ande!",
+    "text": "Så anda han på dei og sa: «Ta imot Den heilage ande!",
     "versions": [
       {
         "text": "Så anda han på dei og sa: «Ta imot Den Heilage Ande!",
         "explanation": "Manglar avsluttande hermeteikn (») etter 'Ande'. Setninga held fram i vers 23, men vers 22 treng ikkje nødvendigvis avsluttande teikn om det er meint som ei fortsetjing. Likevel er det inkonsekvent med resten av formateringa."
+      },
+      {
+        "text": "Så anda han på dei og sa: «Ta imot Den heilage Ande!",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «Den heilage Ande» var «Ande» skrive med stor bokstav. I namn på fleire ord skal her berre det fyrste ordet ha stor bokstav: «Den heilage ande».",
+        "alternative": false
       }
     ]
   },
@@ -179,19 +186,35 @@
     "bookId": 43,
     "chapterId": 20,
     "verseId": 25,
-    "text": "Dei andre læresveinane sa til han: «Vi har sett Herren!» Men han sa til dei: «Om eg ikkje får sjå naglemerkja i hendene hans og leggja fingeren min i naglemerkja og leggja handa mi i sida hans, vil eg ikkje tru.»"
+    "text": "Dei andre læresveinane sa til han: «Vi har sett Herren!» Men han sa til dei: «Om eg ikkje får sjå naglemerka i hendene hans og leggja fingeren min i naglemerka og leggja handa mi i sida hans, vil eg ikkje tru.»",
+    "versions": [
+      {
+        "text": "Dei andre læresveinane sa til han: «Vi har sett Herren!» Men han sa til dei: «Om eg ikkje får sjå naglemerkja i hendene hans og leggja fingeren min i naglemerkja og leggja handa mi i sida hans, vil eg ikkje tru.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Naglemerkja» var feil bøying. Inkjekjønnsordet «naglemerke» heiter «naglemerka» i bunden form fleirtal.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
     "chapterId": 20,
     "verseId": 26,
-    "text": "Åtte dagar seinare var læresveinane igjen samla, og Tomas var med dei. Då kom Jesus medan dørene var stengte. Han stod midt imellom dei og sa: «Fred vere med dykk!»",
+    "text": "Åtte dagar seinare var læresveinane igjen samla inne, og Tomas var med dei. Då kom Jesus medan dørene var stengte. Han stod midt imellom dei og sa: «Fred vere med dykk!»",
     "versions": [
       {
         "text": "Åtte dagar seinare var læresveinane igjen samla, og Tomas var med dei. Då kom Jesus medan dørene var låste. Han stod midt imellom dei og sa: «Fred vere med dykk!»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Same problemet som i vers 19: κεκλεισμένων tyder 'stengte/lukka', ikkje nødvendigvis 'låste'."
+      },
+      {
+        "text": "Åtte dagar seinare var læresveinane igjen samla, og Tomas var med dei. Då kom Jesus medan dørene var stengte. Han stod midt imellom dei og sa: «Fred vere med dykk!»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Igjen samla» sa ikkje at læresveinane var inne. Grunnteksten har ordet «inne» (ἔσω), og det var utelate.",
+        "alternative": false
       }
     ]
   },

@@ -1,0 +1,61 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:54:13.656Z",
+ "signature": "3696238798bb78ee",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 8,
+    "quote": "Da de vendte tilbake til Jerusalem,",
+    "replacement": "Så vendte de tilbake til Jerusalem.",
+    "type": "grammar",
+    "reason": "Leddsetningen mangler hovedsetning og ender i komma, mens vers 9 begynner en ny setning med «Han ga»; grunnteksten har en selvstendig setning."
+   },
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "Da de vendte tilbake til Jerusalem,",
+    "replacement": "Så vendte de tilbake til Jerusalem.",
+    "type": "grammar",
+    "reason": "Leddsetningen henger i luften, for vers 9 begynner som en ny helsetning («Han ga dem …»); grunnteksten har her en selvstendig setning."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 8,
+    "quote": "Dei budde i Jerusalem.",
+    "replacement": "Så vende dei tilbake til Jerusalem.",
+    "type": "error",
+    "reason": "Grunnteksten har וַיָּשֻׁבוּ (av שׁוב, «venda tilbake»), ikkje וַיֵּשְׁבוּ «budde»; omsetjinga følgjer ei anna vokalisering enn den hebraiske teksten som er gjeven."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "Dei budde i Jerusalem.",
+    "replacement": "Så vende dei tilbake til Jerusalem.",
+    "type": "error",
+    "reason": "Grunnteksten har וַיָּשֻׁבוּ (av שׁוב), «dei vende tilbake», ikkje «dei budde» (av ישׁב)."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 8,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Også i Jerusalem innsatte Josjafat noen av levittene, prestene og overhodene for Israels familier til å dømme i Herrens saker og avgjøre tvister. Så vendte de tilbake til Jerusalem.",
+   "type": "grammar",
+   "reason": "«Da de vendte tilbake til Jerusalem,» var en leddsetning uten hovedsetning og endte i komma, mens vers 9 begynner en ny setning med «Han ga dem». Grunnteksten har her en selvstendig setning.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 8: «Dei budde i Jerusalem.» → «Så vende dei tilbake til Jerusalem.»: Grunnteksten har וַיָּשֻׁבוּ (av שׁוב, «venda tilbake»), ikkje וַיֵּשְׁבוּ «budde»; omsetjinga følgjer ei anna vokalisering enn den hebraiske teksten som er gjeven.",
+  "nn 8: «Dei budde i Jerusalem.» → «Så vende dei tilbake til Jerusalem.»: Grunnteksten har וַיָּשֻׁבוּ (av שׁוב), «dei vende tilbake», ikkje «dei budde» (av ישׁב)."
+ ],
+ "appliedAt": "2026-12-28T14:54:13.657Z",
+ "appliedSignature": "000f40f0dd136ad3"
+}

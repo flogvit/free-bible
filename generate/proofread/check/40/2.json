@@ -1,0 +1,62 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:48:45.527Z",
+ "signature": "6a7156b76fa091a0",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 1,
+    "quote": "til Jerusalem",
+    "replacement": "til Jerusalem.",
+    "type": "grammar",
+    "reason": "Punktum mangler etter avsluttet setning; vers 2 begynner en ny setning med «De spurte»."
+   },
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "til Jerusalem",
+    "replacement": "til Jerusalem.",
+    "type": "grammar",
+    "reason": "Punktum mangler: setningen er avsluttet, og vers 2 begynner med en ny setning («De spurte»)."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "græt",
+    "replacement": "gret",
+    "type": "grammar",
+    "reason": "Presens «græt» er samordnet med preteritum «ville» i samme setning; preteritum av «gråte» er «gret»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Da Jesus var født i Betlehem i Judea, i kong Herodes' dager, se, da kom noen vismenn fra Østen til Jerusalem.",
+   "type": "grammar",
+   "reason": "Det manglet punktum etter «til Jerusalem», enda setningen er avsluttet og neste vers begynner på en ny med «De spurte».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    3
+   ],
+   "verse": "«Ei røyst vart høyrd i Rama, gråt og stor klage. Rakel gret over borna sine og ville ikkje la seg trøysta, for dei er ikkje meir.»",
+   "type": "grammar",
+   "reason": "Notidsforma «græt» stod side om side med fortidsforma «ville» i same setning. No står begge verba i fortid: «gret … og ville ikkje».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:48:45.529Z",
+ "appliedSignature": "11fdf0a185cf6cc0"
+}

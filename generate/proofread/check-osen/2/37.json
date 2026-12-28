@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:10:29.786Z",
+ "signature": "65ad8945d1d9fe88",
+ "findings": {
+  "en": [
+   {
+    "verseId": 17,
+    "quote": "of one piece with it",
+    "replacement": "all of one piece",
+    "type": "error",
+    "reason": "\"It\" can only refer to the lampstand, so the sentence says the lampstand was made of one piece with itself, whereas the original says its parts were of one piece with it."
+   },
+   {
+    "verseId": 17,
+    "quote": "lampstand—its base and shaft, its cups, buds, and blossoms—of one piece with it.",
+    "replacement": "lampstand, its base and shaft; its cups, buds, and blossoms were of one piece with it.",
+    "type": "error",
+    "reason": "The original's final clause (\"its cups, buds, and blossoms were of one piece with it\") has lost its verb, so the text illogically says the lampstand was of one piece with itself.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 17,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "He made the lampstand of pure gold. He hammered out the lampstand, its base and shaft; its cups, buds, and blossoms were of one piece with it.",
+   "type": "error",
+   "reason": "The old wording, \"He hammered out the lampstand … of one piece with it,\" said that the lampstand was of one piece with itself. The Hebrew says that its cups, buds, and blossoms were of one piece with the lampstand.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:10:29.791Z",
+ "appliedSignature": "507dfa315ab7e8da"
+}

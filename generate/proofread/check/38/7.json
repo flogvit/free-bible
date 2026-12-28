@@ -1,0 +1,62 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:47:29.729Z",
+ "signature": "b4807e9ffd6c232b",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 14,
+    "quote": "så ingen dro gjennom det.",
+    "replacement": "så ingen dro gjennom det eller vendte tilbake.",
+    "type": "error",
+    "reason": "Leddet «וּמִשָּׁב» (og ingen som vendte tilbake) er utelatt i oversettelsen."
+   },
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "ingen dro gjennom det",
+    "replacement": "ingen dro gjennom det eller vendte tilbake",
+    "type": "error",
+    "reason": "Leddet «og vendte tilbake» (וּמִשָּׁב) i grunnteksten er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "ingen drog gjennom det",
+    "replacement": "ingen drog gjennom det eller vende tilbake",
+    "type": "error",
+    "reason": "Leddet «og vende tilbake» (וּמִשָּׁב) i grunnteksten er utelatt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Jeg virvlet dem bort som i en storm blant alle folkeslagene som de ikke kjente. Landet ble liggende øde etter dem, så ingen dro gjennom det eller vendte tilbake. Slik gjorde de det herlige landet til en ødemark.»",
+   "type": "error",
+   "reason": "Den gamle teksten hadde bare «så ingen dro gjennom det». Grunnteksten har to ledd, og det andre, at ingen vendte tilbake, var utelatt.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    3
+   ],
+   "verse": "Eg spreidde dei som i ein storm blant alle folkeslaga som dei ikkje kjende. Landet låg øydelagt etter dei, så ingen drog gjennom det eller vende tilbake. Slik gjorde dei det fagre landet til ei øydemark.»",
+   "type": "error",
+   "reason": "Den gamle teksten hadde berre «så ingen drog gjennom det». Grunnteksten har to ledd, og det andre, at ingen vende tilbake, var utelate.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:47:29.730Z",
+ "appliedSignature": "1e5fe237382b6fc4"
+}

@@ -1,0 +1,89 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:12:01.307Z",
+ "signature": "c0f178aef5b8f158",
+ "findings": {
+  "en": [
+   {
+    "verseId": 24,
+    "quote": "Get away from around the dwelling of Korah, Dathan, and Abiram.\"",
+    "replacement": "'Get away from around the dwelling of Korah, Dathan, and Abiram.'\"",
+    "type": "grammar",
+    "reason": "The speech Moses is told to deliver is a direct quotation inside the LORD's speech and lacks the required single quotation marks."
+   },
+   {
+    "verseId": 27,
+    "quote": "moved away from the tents",
+    "replacement": "moved away from around the tents",
+    "type": "error",
+    "reason": "The Hebrew \"missaviv\" (from around, on every side) is left out, although the same word is translated in the command in verse 24.",
+    "text": "en"
+   },
+   {
+    "verseId": 31,
+    "quote": "speaking these words",
+    "replacement": "speaking all these words",
+    "type": "error",
+    "reason": "The Hebrew \"kol\" (all) in \"all these words\" is left out.",
+    "text": "en"
+   },
+   {
+    "verseId": 32,
+    "quote": "all Korah's men",
+    "replacement": "all the people who belonged to Korah",
+    "type": "error",
+    "reason": "The Hebrew \"kol ha'adam\" means all the people belonging to Korah, not only the men.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 24,
+   "confirmed": [
+    1
+   ],
+   "verse": "\"Say to the community: 'Get away from around the dwelling of Korah, Dathan, and Abiram.'\"",
+   "type": "grammar",
+   "reason": "The words Moses is told to speak, \"Get away from around the dwelling of Korah, Dathan, and Abiram,\" are a quotation within the LORD's speech, but they had no quotation marks of their own. Single quotation marks now open and close them.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 27,
+   "confirmed": [
+    2
+   ],
+   "verse": "So they moved away from around the tents of Korah, Dathan, and Abiram. Dathan and Abiram had come out and were standing at the entrances of their tents with their wives, their sons, and their little ones.",
+   "type": "error",
+   "reason": "The old wording, \"moved away from the tents,\" left out the Hebrew word for \"from around.\" The same word is translated in the command in verse 24, which the people are obeying here.",
+   "oldDefensible": true
+  },
+  {
+   "text": "en",
+   "verseId": 31,
+   "confirmed": [
+    3
+   ],
+   "verse": "As soon as he finished speaking all these words, the ground under them split open.",
+   "type": "error",
+   "reason": "The old wording, \"speaking these words,\" left out \"all.\" The Hebrew says \"all these words.\"",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 32,
+   "confirmed": [
+    4
+   ],
+   "verse": "The earth opened its mouth and swallowed them and their households, along with all the people who belonged to Korah and all their possessions.",
+   "type": "error",
+   "reason": "The old wording, \"all Korah's men,\" could be heard as meaning males only. The Hebrew word means human beings in general: all the people who belonged to Korah.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:12:01.312Z",
+ "appliedSignature": "ca0b5941479a0f91"
+}

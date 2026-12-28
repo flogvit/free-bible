@@ -1,0 +1,115 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:29:28.032Z",
+ "signature": "4306023fe400fc9c",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 5,
+    "quote": "hjortehinnen",
+    "replacement": "hjortehinden",
+    "type": "grammar",
+    "reason": "Feilstaving: hunnhjorten heter «hind», bestemt form «hinden», mens «hinnen» er bestemt form av «hinne» (membran)."
+   },
+   {
+    "text": "nb",
+    "verseId": 5,
+    "quote": "hjortehinnen",
+    "replacement": "hjortehinden",
+    "type": "grammar",
+    "reason": "Feilstavet: hunnhjorten heter «hind», bestemt form «hinden», mens «hinnen» er bestemt form av «hinne»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "på marka forlet kalven sin",
+    "replacement": "på marka føder og forlet kalven sin",
+    "type": "error",
+    "reason": "Verbet «føder» (יָלְדָה) er utelate; hinda føder og forlet kalven."
+   },
+   {
+    "verseId": 6,
+    "quote": "snapper",
+    "replacement": "snappar",
+    "type": "grammar",
+    "reason": "«Snappe» er a-verb i nynorsk og heiter «snappar» i presens; «snapper» er bokmål."
+   },
+   {
+    "verseId": 16,
+    "quote": "slengte",
+    "replacement": "slengde",
+    "type": "grammar",
+    "reason": "Partisippet av «slengja» (slengde, slengt) heiter «slengde» i fleirtal på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "forlet kalven sin",
+    "replacement": "forlet den nyfødde kalven sin",
+    "type": "error",
+    "reason": "Grunnteksten seier at hinda føder (יָלְדָה) og så forlèt kalven, men fødselen er utelaten."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "snapper",
+    "replacement": "snappar",
+    "type": "grammar",
+    "reason": "«Snappa» er a-verb på nynorsk og heiter «snappar» i presens; «snapper» er bokmål."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 5,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Selv hjortehinden på marken forlater sitt nyfødte kid, fordi det ikke finnes gress.",
+   "type": "grammar",
+   "reason": "«hjortehinnen» var feilstavet. Hunnhjorten heter «hind», i bestemt form «hinden», mens «hinnen» er en form av «hinne».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Sjølv hinda på marka forlet den nyfødde kalven sin fordi det ikkje finst gras.",
+   "type": "error",
+   "reason": "Grunnteksten seier at hinda føder og så forlèt kalven. «forlet kalven sin» utelét at kalven er nyfødd.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Villesla står på dei nakne haugane og snappar etter luft som sjakalar. Augo deira sloknar fordi det ikkje finst grøde.",
+   "type": "grammar",
+   "reason": "«snapper» er bokmål. På nynorsk heiter verbet «snappar» i presens.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    7
+   ],
+   "verse": "Og folket dei profeterer for, skal liggja slengde på gatene i Jerusalem på grunn av hungersnaud og sverd. Ingen skal gravleggja dei – dei, konene, sønene og døtrene deira. Eg vil ausa ulukka deira ut over dei.",
+   "type": "grammar",
+   "reason": "«slengte» er ikkje ei nynorsk form. Partisippet av «slengja» heiter «slengde» i fleirtal.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:29:28.034Z",
+ "appliedSignature": "0300798eb628c2b8"
+}

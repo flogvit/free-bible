@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:47:44.044Z",
+ "signature": "8bbd22e075aeaea6",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 17,
+    "quote": "Ein sigerspil frå Herren!",
+    "replacement": "Ei sigerspil frå Herren!",
+    "type": "grammar",
+    "reason": "«Pil» er hokjønn på nynorsk, så artikkelen skal vera «ei»."
+   },
+   {
+    "verseId": 17,
+    "quote": "Ein sigerspil mot Aram!",
+    "replacement": "Ei sigerspil mot Aram!",
+    "type": "grammar",
+    "reason": "«Pil» er hokjønn på nynorsk, så artikkelen skal vera «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "er skrive i krønikeboka til kongane i Israel.",
+    "replacement": "er ikkje det skrive i krønikeboka til kongane i Israel?",
+    "type": "error",
+    "reason": "Grunnteksten har eit spørsmål med nekting (הֲלוֹא), men omsetjinga har gjort det om til ei utsegn."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "er skrive i krønikeboka til kongane i Israel.",
+    "replacement": "er ikkje det skrive i krønikeboka til kongane i Israel?",
+    "type": "error",
+    "reason": "Grunnteksten har eit spørsmål med nekting (הֲלוֹא), men omsetjinga har gjort det om til ei utsegn."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Så sa han: «Opna vindauget mot aust!» Han opna det, og Elisja sa: «Skyt!» Han skaut. Då sa Elisja: «Ei sigerspil frå Herren! Ei sigerspil mot Aram! Du skal slå Aram ved Afek til dei er heilt utsletta.»",
+   "type": "grammar",
+   "reason": "«Pil» er hokjønn på nynorsk. Difor var «Ein sigerspil» feil begge stadene, og det skal heita «Ei sigerspil».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 8: «er skrive i krønikeboka til kongane i Israel.» → «er ikkje det skrive i krønikeboka til kongane i Israel?»: Grunnteksten har eit spørsmål med nekting (הֲלוֹא), men omsetjinga har gjort det om til ei utsegn.",
+  "nn 12: «er skrive i krønikeboka til kongane i Israel.» → «er ikkje det skrive i krønikeboka til kongane i Israel?»: Grunnteksten har eit spørsmål med nekting (הֲלוֹא), men omsetjinga har gjort det om til ei utsegn."
+ ],
+ "appliedAt": "2026-12-28T14:47:44.046Z",
+ "appliedSignature": "408b6b490bad7758"
+}

@@ -1,0 +1,78 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:17:32.676Z",
+ "signature": "f67842b2e0a16186",
+ "findings": {
+  "en": [
+   {
+    "verseId": 10,
+    "quote": "stone him to death.",
+    "replacement": "stone him to death.\"",
+    "type": "grammar",
+    "reason": "The quotation of the letter that opens in verse 9 is never closed; the closing quotation mark is missing at the end of verse 10."
+   },
+   {
+    "verseId": 4,
+    "quote": "turned his face to the wall",
+    "replacement": "turned his face away",
+    "type": "error",
+    "reason": "The Hebrew says only that he turned his face away; \"to the wall\" is an added detail not in the original."
+   },
+   {
+    "verseId": 4,
+    "quote": "turned his face to the wall",
+    "replacement": "turned his face away",
+    "type": "error",
+    "reason": "The Hebrew says only that he turned his face away; \"to the wall\" is not in the original.",
+    "text": "en"
+   },
+   {
+    "verseId": 8,
+    "quote": "who sat in council with him",
+    "replacement": "who lived there with him",
+    "type": "error",
+    "reason": "The Hebrew says they lived with Naboth in his city, as the same verb is rendered in verse 11; \"in council\" is added.",
+    "text": "en"
+   },
+   {
+    "verseId": 10,
+    "quote": "stone him to death.",
+    "replacement": "stone him to death.\"",
+    "type": "grammar",
+    "reason": "The quotation of the letter opened in verse 9 ends here but is never closed with a quotation mark.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 4,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "So Ahab went home sullen and angry over what Naboth the Jezreelite had told him: \"I will not give you the inheritance of my fathers.\" He lay down on his bed, turned his face away, and refused to eat.",
+   "type": "error",
+   "reason": "The old wording said Ahab \"turned his face to the wall,\" but the Hebrew says only that he turned his face away. The words \"to the wall\" were added.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 10,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Seat two scoundrels opposite him, and have them testify against him: 'You have cursed God and the king.' Then take him out and stone him to death.\"",
+   "type": "grammar",
+   "reason": "Jezebel's letter opens with a quotation mark in verse 9 and ends here with \"stone him to death.\", but the closing quotation mark was missing.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 8: «who sat in council with him» → «who lived there with him»: The Hebrew says they lived with Naboth in his city, as the same verb is rendered in verse 11; \"in council\" is added."
+ ],
+ "appliedAt": "2026-12-28T16:17:32.678Z",
+ "appliedSignature": "971384f93b2d8f5f"
+}

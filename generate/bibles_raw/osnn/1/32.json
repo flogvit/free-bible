@@ -175,7 +175,7 @@
     "bookId": 1,
     "chapterId": 32,
     "verseId": 21,
-    "text": "De skal òg seia: 'Sjå, tenaren din Jakob kjem etter oss.'» For han tenkte: «Eg vil mildna andletet hans med gåva som går føre meg. Når eg så ser andletet hans, vil han kanskje lysa på meg.»",
+    "text": "De skal òg seia: 'Sjå, tenaren din Jakob kjem etter oss.'» For han tenkte: «Eg vil mildna andletet hans med gåva som går føre meg. Når eg så ser andletet hans, vil han kanskje ta vel imot meg.»",
     "versions": [
       {
         "text": "De skal seia: 'Sjå, tenaren din Jakob kjem etter oss.'» For han tenkte: «Eg vil mildna han med gåva som går føre meg. Når eg så møter han, vil han kanskje ta vel imot meg.»",
@@ -186,6 +186,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "Det hebraiske גַּם (gam) tyder 'også/òg'. Sendeboda skal i tillegg til den tidlegare beskjeden også seia dette. 'Òg' bør inkluderast for å gje att dette tillegget."
+      },
+      {
+        "text": "De skal òg seia: 'Sjå, tenaren din Jakob kjem etter oss.'» For han tenkte: «Eg vil mildna andletet hans med gåva som går føre meg. Når eg så ser andletet hans, vil han kanskje lysa på meg.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Lysa på meg» gav feil meining. Grunnteksten har uttrykket «lyfta andletet mitt», som tyder å ta vel imot nokon.",
+        "alternative": false
       }
     ]
   },
@@ -199,11 +206,18 @@
     "bookId": 1,
     "chapterId": 32,
     "verseId": 23,
-    "text": "Same natta stod han opp og tok med seg dei to konene sine, dei to tenestejentene og dei elleve borna sine, og gjekk over vadestedet ved Jabbok.",
+    "text": "Same natta stod han opp og tok med seg dei to konene sine, dei to tenestejentene og dei elleve borna sine, og gjekk over vadestaden ved Jabbok.",
     "versions": [
       {
         "text": "Same natta stod han opp og tok med seg dei to konene sine, dei to tenestejentene og dei elleve borna sine, og gjekk over Jabbok-vadestedet.",
         "explanation": "Formuleringa 'vadestedet ved Jabbok' er meir naturleg nynorsk enn det samanslåtte 'Jabbok-vadestedet'."
+      },
+      {
+        "text": "Same natta stod han opp og tok med seg dei to konene sine, dei to tenestejentene og dei elleve borna sine, og gjekk over vadestedet ved Jabbok.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Vadestedet» er bokmål. På nynorsk heiter det «vadestaden».",
+        "alternative": false
       }
     ]
   },

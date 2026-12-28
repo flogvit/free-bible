@@ -1,0 +1,43 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:51:45.830Z",
+ "signature": "0a9b8b54b8c8b3e5",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "kongens seer",
+    "replacement": "kongens sjåar",
+    "type": "grammar",
+    "reason": "«Seer» er bokmål; på nynorsk heiter det «sjåar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "Jerimot",
+    "replacement": "Jeremot",
+    "type": "error",
+    "reason": "Grunnteksten har her navneformen Jeremot (יְרֵמוֹת), ikke Jerimot som i vers 4."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    1
+   ],
+   "verse": "Alle desse var sønene til Heman, kongens sjåar, i Guds ord, for å opphøgja hornet. Gud gav Heman fjorten søner og tre døtrer.",
+   "type": "grammar",
+   "reason": "«Seer» i «kongens seer» er ei bokmålsform. På nynorsk heiter det «sjåar».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 22: «Jerimot» → «Jeremot»: Grunnteksten har her navneformen Jeremot (יְרֵמוֹת), ikke Jerimot som i vers 4."
+ ],
+ "appliedAt": "2026-12-28T14:51:45.831Z",
+ "appliedSignature": "a90decd7660be4a8"
+}

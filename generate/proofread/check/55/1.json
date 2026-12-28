@@ -1,0 +1,61 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:09:20.020Z",
+ "signature": "1c9007e659d01031",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 6,
+    "quote": "flamme opp",
+    "replacement": "blåse nytt liv i",
+    "type": "grammar",
+    "reason": "«Flamme opp» er intransitivt på bokmål og kan ikke ta «nådegaven» som objekt; ἀναζωπυρεῖν krever et transitivt uttrykk."
+   },
+   {
+    "text": "nb",
+    "verseId": 4,
+    "quote": "og jeg vil bli fylt med glede",
+    "replacement": "så jeg kan bli fylt med glede",
+    "type": "error",
+    "reason": "Grunnteksten har en hensiktssetning (ἵνα): han lengter etter å se Timoteus for å bli fylt med glede, men her er det blitt en selvstendig utsagnssetning."
+   },
+   {
+    "text": "nb",
+    "verseId": 6,
+    "quote": "flamme opp",
+    "replacement": "blåse nytt liv i",
+    "type": "grammar",
+    "reason": "«Flamme opp» er intransitivt på bokmål og kan ikke ta «nådegaven» som objekt."
+   },
+   {
+    "text": "nb",
+    "verseId": 18,
+    "quote": "hvor mye han tjente meg i Efesos",
+    "replacement": "hvor mye han tjente i Efesos",
+    "type": "error",
+    "reason": "«Meg» er lagt til; grunnteksten sier bare hvor mye han tjente i Efesos."
+   }
+  ],
+  "nn": []
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 4,
+   "confirmed": [
+    1
+   ],
+   "verse": "Jeg husker tårene dine og lengter etter å se deg, så jeg kan bli fylt med glede",
+   "type": "error",
+   "reason": "«og jeg vil bli fylt med glede» gjorde gleden til en selvstendig utsagnssetning. I grunnteksten er den hensikten med gjensynet: Paulus lengter etter å se Timoteus for å bli fylt med glede. Leddene er byttet om så dette kommer tydelig fram.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 6: «flamme opp» → «blåse nytt liv i»: «Flamme opp» er intransitivt på bokmål og kan ikke ta «nådegaven» som objekt; ἀναζωπυρεῖν krever et transitivt uttrykk.",
+  "nb 6: «flamme opp» → «blåse nytt liv i»: «Flamme opp» er intransitivt på bokmål og kan ikke ta «nådegaven» som objekt.",
+  "nb 18: «hvor mye han tjente meg i Efesos» → «hvor mye han tjente i Efesos»: «Meg» er lagt til; grunnteksten sier bare hvor mye han tjente i Efesos."
+ ],
+ "appliedAt": "2026-12-28T16:09:20.024Z",
+ "appliedSignature": "7010083d0ae530f7"
+}

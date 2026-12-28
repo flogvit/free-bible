@@ -1,0 +1,150 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:47:18.597Z",
+ "signature": "5ca7e80a3c5da723",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 9,
+    "quote": "så mye førti kameler",
+    "replacement": "så mye som førti kameler",
+    "type": "grammar",
+    "reason": "Ordet «som» mangler i sammenligningen «så mye som»."
+   },
+   {
+    "verseId": 23,
+    "quote": "står skrevet i Judas kongers krønike.",
+    "replacement": "er ikke det skrevet i Judas kongers krønike?",
+    "type": "error",
+    "reason": "Grunnteksten har et spørsmål (הֲלוֹא־הֵם כְּתוּבִים), men oversettelsen har gjort det til en påstand."
+   },
+   {
+    "verseId": 26,
+    "quote": "datterdatter",
+    "replacement": "sønnedatter",
+    "type": "error",
+    "reason": "Atalja var datter av Akab, Omris sønn, og var derfor Omris sønnedatter, ikke datterdatter."
+   },
+   {
+    "text": "nb",
+    "verseId": 26,
+    "quote": "datterdatter av Omri",
+    "replacement": "sønnedatter av Omri",
+    "type": "error",
+    "reason": "Atalja var datter av Omris sønn Akab (jf. vers 18), altså sønnedatter og ikke datterdatter av Omri."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "ei hungersnaude",
+    "replacement": "ei hungersnaud",
+    "type": "grammar",
+    "reason": "Substantivet heiter «hungersnaud» (hokjønn) i nynorsk; forma «hungersnaude» finst ikkje."
+   },
+   {
+    "verseId": 12,
+    "quote": "Kvifor gret du",
+    "replacement": "Kvifor græt du",
+    "type": "grammar",
+    "reason": "«Gret» er preteritum av «gråta»; Hasael spør i presens medan Elisja græt, og presensforma er «græt»."
+   },
+   {
+    "verseId": 19,
+    "quote": "for David, tenaren sin, skuld,",
+    "replacement": "på grunn av David, tenaren sin,",
+    "type": "grammar",
+    "reason": "Uttrykket «for … skuld» krev genitiv eller «si», så «for David, tenaren sin, skuld» er ugrammatisk."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "ei hungersnaude",
+    "replacement": "ei hungersnaud",
+    "type": "grammar",
+    "reason": "Substantivet heter «hungersnaud» i ubestemt form entall på nynorsk, ikke «hungersnaude»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "Då tok han til å gråta.",
+    "replacement": "Då tok gudsmannen til å gråta.",
+    "type": "error",
+    "reason": "«Han» viser her nærmest til Hasael, men i grunnteksten er det uttrykkelig gudsmannen som gråter."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "Kvifor gret du",
+    "replacement": "Kvifor græt du",
+    "type": "grammar",
+    "reason": "«Gret» er preteritum; presens av «gråta» er «græt», og Hasael spør om noe som skjer nå."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "for David, tenaren sin, skuld,",
+    "replacement": "av omsyn til David, tenaren sin,",
+    "type": "grammar",
+    "reason": "Uttrykket «for … skuld» er brutt opp av apposisjonen, slik at «skuld» blir stående uten grammatisk tilknytning."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 9,
+   "confirmed": [
+    1
+   ],
+   "verse": "Hasael gikk ham i møte og tok med seg en gave – alle slags kostbare varer fra Damaskus, så mye som førti kameler kunne bære. Han kom og stilte seg foran ham og sa: «Din sønn Ben-Hadad, Arams konge, har sendt meg til deg med spørsmålet: Skal jeg komme meg av denne sykdommen?»",
+   "type": "grammar",
+   "reason": "I sammenligningen «så mye førti kameler kunne bære» manglet ordet «som». Det skal hete «så mye som førti kameler kunne bære».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 26,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Akasja var tjueto år gammel da han ble konge, og han regjerte ett år i Jerusalem. Hans mor het Atalja og var sønnedatter av Omri, Israels konge.",
+   "type": "error",
+   "reason": "«Datterdatter» var feil slektskap. Atalja var datter av Akab (vers 18), som var Omris sønn, og var derfor Omris sønnedatter.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Elisja hadde tala til kvinna som han hadde vekt opp sonen hennar til liv att, og sagt: «Reis deg og dra av stad, du og huslyden din, og bu som framand der du kan finna deg ein stad å bu. For Herren har kalla fram ei hungersnaud, og ho skal koma over landet i sju år.»",
+   "type": "grammar",
+   "reason": "Forma «hungersnaude» finst ikkje i nynorsk. Ordet heiter «ei hungersnaud».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Hasael spurde: «Kvifor græt du, herre?» Han svara: «Fordi eg veit kva vondt du kjem til å gjera mot israelittane. Du skal setja eld på festningane deira, drepa dei unge mennene deira med sverd, knusa borna deira og rista opp dei svangre kvinnene.»",
+   "type": "grammar",
+   "reason": "«Gret» er fortidsforma av «gråta», men Hasael spør medan gudsmannen græt. Notidsforma er «græt».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 23: «står skrevet i Judas kongers krønike.» → «er ikke det skrevet i Judas kongers krønike?»: Grunnteksten har et spørsmål (הֲלוֹא־הֵם כְּתוּבִים), men oversettelsen har gjort det til en påstand.",
+  "nn 11: «Då tok han til å gråta.» → «Då tok gudsmannen til å gråta.»: «Han» viser her nærmest til Hasael, men i grunnteksten er det uttrykkelig gudsmannen som gråter.",
+  "nn 19: «for David, tenaren sin, skuld,» → «på grunn av David, tenaren sin,»: Uttrykket «for … skuld» krev genitiv eller «si», så «for David, tenaren sin, skuld» er ugrammatisk.",
+  "nn 19: «for David, tenaren sin, skuld,» → «av omsyn til David, tenaren sin,»: Uttrykket «for … skuld» er brutt opp av apposisjonen, slik at «skuld» blir stående uten grammatisk tilknytning."
+ ],
+ "appliedAt": "2026-12-28T14:47:18.598Z",
+ "appliedSignature": "feafc66013c436ea"
+}

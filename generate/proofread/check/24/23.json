@@ -1,0 +1,107 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:30:47.321Z",
+ "signature": "4d21c66d95e063bc",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 33,
+    "quote": "«Hva er Herrens budskap?» – da skal du si til dem: «Hva for budskap?",
+    "replacement": "«Hva er Herrens byrde?» – da skal du si til dem: «Hva for byrde?",
+    "type": "error",
+    "reason": "Samme hebraiske ord (massa) er gjengitt med «byrde» i vers 34–38, så med «budskap» her forsvinner sammenhengen med uttrykket som blir forbudt."
+   },
+   {
+    "text": "nb",
+    "verseId": 6,
+    "quote": "Herren vår rettferdighet",
+    "replacement": "Herren, vår rettferdighet",
+    "type": "grammar",
+    "reason": "Det mangler komma foran apposisjonen «vår rettferdighet»."
+   },
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "han hadde drevet dem bort til",
+    "replacement": "jeg hadde drevet dem bort til",
+    "type": "error",
+    "reason": "Grunnteksten har første person, «jeg hadde drevet dem bort» (הִדַּחְתִּים), ikke tredje person."
+   },
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "en virvlende storm over de ugudeliges hoder",
+    "replacement": "en virvlende storm; over de ugudeliges hoder",
+    "type": "grammar",
+    "reason": "Det mangler skilletegn mellom apposisjonen «en virvlende storm» og den nye helsetningen, så setningen henger ikke sammen."
+   },
+   {
+    "text": "nb",
+    "verseId": 33,
+    "quote": "Herrens budskap",
+    "replacement": "Herrens byrde",
+    "type": "error",
+    "reason": "Det er samme ord (מַשָּׂא) som i vers 34–38, der uttrykket «Herrens byrde» blir forbudt, og med «budskap» forsvinner henvisningen og ordspillet."
+   },
+   {
+    "text": "nb",
+    "verseId": 33,
+    "quote": "Hva for budskap?",
+    "replacement": "Hva for byrde?",
+    "type": "error",
+    "reason": "Svaret spiller på ordet «byrde» (מַשָּׂא), som er gjengitt slik i vers 34–38."
+   },
+   {
+    "text": "nb",
+    "verseId": 39,
+    "quote": "helt og fullt løfte dere opp",
+    "replacement": "helt og fullt glemme dere",
+    "type": "error",
+    "reason": "Grunnteksten har נָשָׁה, «glemme», ikke נָשָׂא, «løfte»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 36,
+    "quote": "har forvrengd",
+    "replacement": "har forvrengt",
+    "type": "grammar",
+    "reason": "Etter «har» skal verbet stå i supinum, som er «forvrengt», ikkje den samsvarsbøygde partisippforma «forvrengd»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    3
+   ],
+   "verse": "Se, Herrens storm, hans vrede, bryter løs, en virvlende storm; over de ugudeliges hoder skal den slå ned.",
+   "type": "grammar",
+   "reason": "I «en virvlende storm over de ugudeliges hoder skal den slå ned» manglet det skilletegn mellom «en virvlende storm» og den nye helsetningen, så setningen hang ikke sammen.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 36,
+   "confirmed": [
+    8
+   ],
+   "verse": "Men «Herrens byrde» skal de ikkje nemna meir, for byrda blir kvart menneske sitt eige ord. De har forvrengt orda til den levande Gud, Herren over hærskarane, vår Gud.",
+   "type": "grammar",
+   "reason": "Etter «har» skal verbet stå i supinum, «forvrengt». Den gamle teksten hadde «har forvrengd», som er den samsvarsbøygde partisippforma.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 6: «Herren vår rettferdighet» → «Herren, vår rettferdighet»: Det mangler komma foran apposisjonen «vår rettferdighet».",
+  "nb 8: «han hadde drevet dem bort til» → «jeg hadde drevet dem bort til»: Grunnteksten har første person, «jeg hadde drevet dem bort» (הִדַּחְתִּים), ikke tredje person.",
+  "nb 33: ««Hva er Herrens budskap?» – da skal du si til dem: «Hva for budskap?» → ««Hva er Herrens byrde?» – da skal du si til dem: «Hva for byrde?»: Samme hebraiske ord (massa) er gjengitt med «byrde» i vers 34–38, så med «budskap» her forsvinner sammenhengen med uttrykket som blir forbudt.",
+  "nb 33: «Herrens budskap» → «Herrens byrde»: Det er samme ord (מַשָּׂא) som i vers 34–38, der uttrykket «Herrens byrde» blir forbudt, og med «budskap» forsvinner henvisningen og ordspillet.",
+  "nb 33: «Hva for budskap?» → «Hva for byrde?»: Svaret spiller på ordet «byrde» (מַשָּׂא), som er gjengitt slik i vers 34–38.",
+  "nb 39: «helt og fullt løfte dere opp» → «helt og fullt glemme dere»: Grunnteksten har נָשָׁה, «glemme», ikke נָשָׂא, «løfte»."
+ ],
+ "appliedAt": "2026-12-28T15:30:47.322Z",
+ "appliedSignature": "efba808840b900b7"
+}

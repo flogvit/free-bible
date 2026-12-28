@@ -126,13 +126,20 @@
     "bookId": 1,
     "chapterId": 36,
     "verseId": 19,
-    "text": "These were the sons of Esau, and these were their chiefs — that is, Edom.",
+    "text": "These were the sons of Esau, that is, Edom, and these were their chiefs.",
     "versions": [
       {
         "text": "These were the sons of Esau, and these were their chiefs. He is Edom.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "\"He is Edom\" as a standalone sentence is abrupt and ambiguous for oral reading (the nearest antecedent sounds like the last-named chief). The formula הוא אדום is rendered \"that is, Edom\" in verse 1; matching that wording keeps the refrain clear and consistent."
+      },
+      {
+        "text": "These were the sons of Esau, and these were their chiefs — that is, Edom.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The Hebrew says \"he is Edom,\" which refers to Esau. The old wording, \"these were their chiefs — that is, Edom,\" tied the name to the chiefs instead.",
+        "alternative": false
       }
     ]
   },

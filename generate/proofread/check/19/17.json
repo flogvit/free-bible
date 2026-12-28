@@ -1,0 +1,189 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:05:44.303Z",
+ "signature": "2780cbd5e332206d",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 13,
+    "quote": "ditt sverd.",
+    "replacement": "ditt sverd,",
+    "type": "grammar",
+    "reason": "Setningen fortsetter med liten forbokstav i vers 14 («fra mennesker»), så punktum etter «sverd» er feil tegnsetting; det skal være komma."
+   },
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "fra mennesker, ved",
+    "replacement": "Fra mennesker, ved",
+    "type": "grammar",
+    "reason": "Forrige vers slutter med punktum, så verset må begynne med stor bokstav."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "Ein bøn",
+    "replacement": "Ei bøn",
+    "type": "grammar",
+    "reason": "«Bøn» er hokjønn på nynorsk, så artikkelen skal vera «ei»."
+   },
+   {
+    "verseId": 9,
+    "quote": "dødsfiender",
+    "replacement": "dødsfiendar",
+    "type": "grammar",
+    "reason": "«Fiende» er hankjønn og heiter «fiendar» i fleirtal på nynorsk; «fiender» er bokmål."
+   },
+   {
+    "verseId": 12,
+    "quote": "ein ungløve",
+    "replacement": "ei ungløve",
+    "type": "grammar",
+    "reason": "«Løve» er hokjønn på nynorsk, så artikkelen skal vera «ei»."
+   },
+   {
+    "verseId": 15,
+    "quote": "di skapnad",
+    "replacement": "din skapnad",
+    "type": "grammar",
+    "reason": "«Skapnad» er hankjønn, så eigedomsordet skal vera «din»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "Ein bøn",
+    "replacement": "Ei bøn",
+    "type": "grammar",
+    "reason": "«Bøn» er hunkjønn på nynorsk, slik «mi bøn» i samme vers også viser."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "luttra",
+    "replacement": "lutra",
+    "type": "grammar",
+    "reason": "Feilstaving: verbet skrives «lutra» med én t."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "vengjer",
+    "replacement": "venger",
+    "type": "grammar",
+    "reason": "Flertall av «veng» er «venger» i dagens nynorsknormal; formen med j er foreldet."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "dødsfiender",
+    "replacement": "dødsfiendar",
+    "type": "grammar",
+    "reason": "«Fiende» er hankjønn med flertall på -ar på nynorsk; «fiender» er bokmål."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "ein ungløve",
+    "replacement": "ei ungløve",
+    "type": "grammar",
+    "reason": "«Løve» er hunkjønn på nynorsk, slik «ei løve» tidligere i verset også viser."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "den gudlause — ditt sverd!",
+    "replacement": "den gudlause med ditt sverd!",
+    "type": "error",
+    "reason": "Sverdet er middelet Gud frelser med, men her står det løst og høres ut som en betegnelse på den gudløse."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "di skapnad",
+    "replacement": "din skapnad",
+    "type": "grammar",
+    "reason": "«Skapnad» er hankjønn og krever eiendomsordet «din»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 13,
+   "confirmed": [
+    1
+   ],
+   "verse": "Reis deg, Herre! Gå ham i møte, slå ham ned! Frels min sjel fra den ugudelige med ditt sverd,",
+   "type": "grammar",
+   "reason": "Setningen fortsetter i vers 14 med «fra mennesker». Punktumet etter «ditt sverd» delte den i to og er rettet til komma.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Ei bøn av David. Høyr mi rettferdige sak, Herre! Lyd til mitt rop, lån øyra til mi bøn, som kjem frå lepper utan svik.",
+   "type": "grammar",
+   "reason": "«Bøn» er hokjønn, så «Ein bøn» var feil. Det skal heita «Ei bøn», slik «mi bøn» i same verset òg viser.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    5
+   ],
+   "verse": "Du har prøvd hjartet mitt, du har granska meg om natta. Du har lutra meg utan å finna noko; det eg har tenkt, har ikkje kome over mine lepper.",
+   "type": "grammar",
+   "reason": "«luttra» var ein skrivefeil. Verbet heiter «lutra», med éin t.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "for dei gudlause som herjar meg, for mine dødsfiendar som ringjer meg inn.",
+   "type": "grammar",
+   "reason": "«dødsfiender» er bokmålsform. På nynorsk heiter fleirtalet «dødsfiendar».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Han liknar ei løve som lengtar etter å riva i stykke, lik ei ungløve som lurer i det løynde.",
+   "type": "grammar",
+   "reason": "Verset hadde både «ei løve» og «ein ungløve», altså to ulike kjønn for same ordet. «Løve» er hokjønn her, så det skal vera «ei ungløve».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    12,
+    13
+   ],
+   "verse": "Men eg skal i rettferd skoda ditt andlet, eg skal verta metta av å sjå din skapnad når eg vaknar.",
+   "type": "grammar",
+   "reason": "«Skapnad» er hankjønn, så «di skapnad» var feil. Det skal heita «din skapnad».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 14: «fra mennesker, ved» → «Fra mennesker, ved»: Forrige vers slutter med punktum, så verset må begynne med stor bokstav.",
+  "nn 8: «vengjer» → «venger»: Flertall av «veng» er «venger» i dagens nynorsknormal; formen med j er foreldet.",
+  "nn 13: «den gudlause — ditt sverd!» → «den gudlause med ditt sverd!»: Sverdet er middelet Gud frelser med, men her står det løst og høres ut som en betegnelse på den gudløse."
+ ],
+ "appliedAt": "2026-12-28T15:05:44.325Z",
+ "appliedSignature": "9b00fa37a7cd4384"
+}

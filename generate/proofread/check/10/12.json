@@ -1,0 +1,142 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:41:31.599Z",
+ "signature": "bed97908116bfe11",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 28,
+    "quote": "så det ikke blir mitt navn",
+    "replacement": "så det ikke blir jeg som inntar byen, og mitt navn",
+    "type": "error",
+    "reason": "Leddet «for at ikke jeg skal innta byen» (פֶּן־אֶלְכֹּד אֲנִי אֶת־הָעִיר) er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 28,
+    "quote": "så det ikke blir mitt navn som knyttes til den",
+    "replacement": "så det ikke blir jeg som inntar byen og mitt navn som knyttes til den",
+    "type": "error",
+    "reason": "Leddet «for at ikke jeg skal innta byen» (פֶּן־אֶלְכֹּד אֲנִי אֶת־הָעִיר) er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 14,
+    "quote": "denne gjerning",
+    "replacement": "denne gjerninga",
+    "type": "grammar",
+    "reason": "Etter «denne» skal substantivet stå i bunden form på nynorsk: «denne gjerninga»."
+   },
+   {
+    "verseId": 14,
+    "quote": "vissast døy",
+    "replacement": "visseleg døy",
+    "type": "grammar",
+    "reason": "«Vissast» er superlativ av «viss» og kan ikkje brukast som forsterkande adverb her; det rette er «visseleg»."
+   },
+   {
+    "verseId": 20,
+    "quote": "bad om mat og åt",
+    "replacement": "bad om mat, og dei sette fram mat for han, og han åt",
+    "type": "error",
+    "reason": "Leddet «og dei sette fram mat for han» (וַיָּשִׂימוּ לוֹ לֶחֶם) manglar i omsetjinga."
+   },
+   {
+    "verseId": 31,
+    "quote": "jernharvar",
+    "replacement": "jernharver",
+    "type": "grammar",
+    "reason": "«Harv» er hokjønn på nynorsk og heiter «harver» i ubunden form fleirtal."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "med denne gjerning har",
+    "replacement": "med denne gjerninga har",
+    "type": "grammar",
+    "reason": "Etter «denne» skal substantivet stå i bestemt form på nynorsk: «denne gjerninga»."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "vissast døy",
+    "replacement": "visseleg døy",
+    "type": "grammar",
+    "reason": "«Vissast» er en superlativform og feil ord her; adverbet som gjengir forsterkningen «מות ימות», er «visseleg»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "det vart sjukt",
+    "replacement": "det vart alvorleg sjukt",
+    "type": "error",
+    "reason": "Verbet וַיֵּאָנַשׁ betyr at barnet ble alvorlig, livstruende sykt, og denne graden mangler."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "bad om mat og åt",
+    "replacement": "og då han bad om det, sette dei fram mat for han, og han åt",
+    "type": "error",
+    "reason": "Leddet «de satte mat fram for ham» (וַיָּשִׂימוּ לוֹ לֶחֶם) er utelatt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 28,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Så samle nå resten av hæren, slå leir mot byen og innta den, så det ikke blir jeg som inntar byen, og mitt navn som knyttes til den.»",
+   "type": "error",
+   "reason": "Den gamle teksten «så det ikke blir mitt navn som knyttes til den» utelot et ledd. Grunnteksten sier også «for at ikke jeg skal innta byen».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "verse": "Men fordi du med denne gjerninga har vanæra Herren så fiendane hans kan spotta, skal sonen som er fødd deg, visseleg døy.»",
+   "type": "grammar",
+   "reason": "Etter «denne» skal substantivet stå i bunden form, så «denne gjerning» er retta til «denne gjerninga». «Vissast» er superlativ av «viss» og kan ikkje brukast som forsterkande adverb; det rette er «visseleg».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Då reiste David seg opp frå jorda, vaska seg, salva seg og skifta klede. Han gjekk inn i Herrens hus og tilbad. Så gjekk han heim og bad om mat. Dei sette mat fram for han, og han åt.",
+   "type": "error",
+   "reason": "Den gamle teksten «bad om mat og åt» utelét eit ledd. Grunnteksten seier òg at dei sette mat fram for han.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 31,
+   "confirmed": [
+    10
+   ],
+   "verse": "Folket som var der, førte han ut og sette dei til arbeid med sager, jernharver og jernøkser, og han lét dei arbeida ved teglverka. Slik gjorde han med alle byane til ammonittane. Så drog David og heile hæren tilbake til Jerusalem.",
+   "type": "grammar",
+   "reason": "«Harv» er hokjønn på nynorsk og heiter «harver» i ubunden form fleirtal. Difor er «jernharvar» retta til «jernharver».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 15: «det vart sjukt» → «det vart alvorleg sjukt»: Verbet וַיֵּאָנַשׁ betyr at barnet ble alvorlig, livstruende sykt, og denne graden mangler."
+ ],
+ "appliedAt": "2026-12-28T14:41:31.602Z",
+ "appliedSignature": "9c2b14f93c706ce1"
+}

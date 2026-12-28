@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:23:04.469Z",
+ "signature": "30a04999167c8187",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "stilna",
+    "replacement": "stilla",
+    "type": "grammar",
+    "reason": "«Stilna» er intransitivt (bli stille) og kan ikkje stå i passiv med «blir»; det transitive verbet er «stilla»."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "si ande",
+    "replacement": "sin ande",
+    "type": "grammar",
+    "reason": "«Ande» er hankjønn på nynorsk, så eigedomsordet må vere «sin»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "saman med hendene sine grep",
+    "replacement": "saman med grepa til hendene hans",
+    "type": "grammar",
+    "reason": "«Sine» viser ikkje til Moab når Herren er subjekt, og eigaren av hendene («hans») manglar."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 4,
+   "confirmed": [
+    1
+   ],
+   "verse": "For du har vore eit vern for den fattige, eit vern for den naudlidande i hans naud, eit ly mot stormen, ein skugge mot heten. For dei valdsame sin ande er som ein storm mot ein vegg.",
+   "type": "grammar",
+   "reason": "«Ande» er hankjønn på nynorsk, så «si ande» hadde feil kjønn på eigedomsordet. Det skal heita «sin ande».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 5: «stilna» → «stilla»: «Stilna» er intransitivt (bli stille) og kan ikkje stå i passiv med «blir»; det transitive verbet er «stilla».",
+  "nn 11: «saman med hendene sine grep» → «saman med grepa til hendene hans»: «Sine» viser ikkje til Moab når Herren er subjekt, og eigaren av hendene («hans») manglar."
+ ],
+ "appliedAt": "2026-12-28T15:23:04.472Z",
+ "appliedSignature": "742188aa37e29b76"
+}

@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:23:14.824Z",
+ "signature": "a7f15b7cf665d01c",
+ "findings": {
+  "en": [
+   {
+    "verseId": 2,
+    "quote": "upon us.",
+    "replacement": "upon us,",
+    "type": "grammar",
+    "reason": "The period ends the sentence, but verse 3 continues it with a lowercase dependent clause (\"that your way may be known\"), so a comma is needed."
+   },
+   {
+    "verseId": 2,
+    "quote": "upon us.",
+    "replacement": "upon us,",
+    "type": "grammar",
+    "reason": "The period ends the sentence, but verse 3 continues it in lowercase with the dependent clause \"that your way may be known,\" so a comma is needed.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "May God be gracious to us and bless us, and make his face shine upon us, Selah",
+   "type": "grammar",
+   "reason": "The period after \"upon us.\" ended the sentence too early, since verse 3 continues it with \"that your way may be known.\" A comma now joins the two verses.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:23:14.828Z",
+ "appliedSignature": "4c822b52f137d662"
+}

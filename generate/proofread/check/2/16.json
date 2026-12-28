@@ -1,0 +1,107 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:17:39.077Z",
+ "signature": "7d12db3c1c8f1e6d",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 15,
+    "quote": "gitt dere å spise.»",
+    "replacement": "gitt dere å spise.",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for Moses' tale fortsetter i vers 16."
+   },
+   {
+    "verseId": 16,
+    "quote": "i sitt telt.",
+    "replacement": "i sitt telt.»",
+    "type": "grammar",
+    "reason": "Moses' tale fra vers 15 slutter her, men det avsluttende anførselstegnet mangler."
+   },
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "å spise.»",
+    "replacement": "å spise.",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for Moses' tale fortsetter i vers 16."
+   },
+   {
+    "text": "nb",
+    "verseId": 16,
+    "quote": "som er i sitt telt.",
+    "replacement": "som er i teltet hans.»",
+    "type": "grammar",
+    "reason": "«Sitt» viser grammatisk til «dem» og ikke til «hver», og det avsluttende anførselstegnet etter Moses' tale mangler."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 23,
+    "quote": "høgtidshvile",
+    "replacement": "høgtidskvile",
+    "type": "grammar",
+    "reason": "«Hvile» er bokmål; på nynorsk heiter det «kvile», altså «høgtidskvile»."
+   },
+   {
+    "text": "nn",
+    "verseId": 23,
+    "quote": "høgtidshvile",
+    "replacement": "høgtidskvile",
+    "type": "grammar",
+    "reason": "«Hvile» er bokmål; på nynorsk heter det «kvile»."
+   },
+   {
+    "text": "nn",
+    "verseId": 34,
+    "quote": "sette Aron det framfor",
+    "replacement": "sette Aron henne framfor",
+    "type": "grammar",
+    "reason": "Pronomenet viser til krukka i vers 33, som er hokjønn og omtales som «henne» der."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Da israelittene så det, sa de til hverandre: «Hva er dette?» For de visste ikke hva det var. Moses sa til dem: «Det er brødet som Herren har gitt dere å spise.",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «gitt dere å spise» lukket talen for tidlig. Moses taler videre i vers 16.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 16,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Dette er det Herren har befalt: Sank av det, hver etter sitt behov, en omer per person etter hvor mange dere er. Hver skal ta for dem som er i teltet hans.»",
+   "type": "grammar",
+   "reason": "I «dem som er i sitt telt» viste «sitt» grammatisk til «dem», men det er teltet til «hver» som er ment. Dessuten manglet anførselstegnet som avslutter Moses' tale fra vers 15.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 23,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Han sa til dei: «Dette er det Herren har sagt: I morgon er det høgtidskvile, ein heilag sabbat for Herren. Bak det de vil baka, og kok det de vil koka. Alt som vert til overs, skal de leggja til sides og ta vare på til i morgon.»",
+   "type": "grammar",
+   "reason": "«Hvile» i «høgtidshvile» er bokmål. På nynorsk heiter det «kvile», altså «høgtidskvile».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 34: «sette Aron det framfor» → «sette Aron henne framfor»: Pronomenet viser til krukka i vers 33, som er hokjønn og omtales som «henne» der."
+ ],
+ "appliedAt": "2026-12-28T14:17:39.078Z",
+ "appliedSignature": "83ca66a79cd9da6d"
+}

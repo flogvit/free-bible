@@ -1,0 +1,100 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:32:58.938Z",
+ "signature": "42a6d9ff101a2829",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 22,
+    "quote": "dra til og bosette dere",
+    "replacement": "dra til og bosette dere på",
+    "type": "grammar",
+    "reason": "Preposisjonen «på» mangler etter «bosette dere», så leddsetningen henger ikke sammen med «det stedet» (hebraisk «šām», der)."
+   },
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "Jaasanja",
+    "replacement": "Jesanja",
+    "type": "error",
+    "reason": "Navnet i grunnteksten er Jesanja (יזניה), ikke Jaasanja, som er en annen navneform."
+   },
+   {
+    "text": "nb",
+    "verseId": 22,
+    "quote": "dra til og bosette dere",
+    "replacement": "dra til for å bosette dere",
+    "type": "grammar",
+    "reason": "Sideordningen er ufullstendig fordi «bosette dere» mangler stedsledd etter «stedet … til»; grunnteksten uttrykker hensikt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "augene dine",
+    "replacement": "auga dine",
+    "type": "grammar",
+    "reason": "Bunden form fleirtal av «auge» er «auga» på nynorsk, ikkje «augene»."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "ikkje lyda røysta",
+    "replacement": "ikkje lydt røysta",
+    "type": "grammar",
+    "reason": "Perfektum partisipp av «lyda» (lyder, lydde) er «lydt», ikkje «lyda»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1
+   ],
+   "verse": "Da kom alle hærførerne fram, sammen med Johanan, sønn av Kareach, og Jesanja, sønn av Hosjaja, og hele folket, fra den minste til den største.",
+   "type": "error",
+   "reason": "Det sto «Jaasanja», men grunnteksten har her navnet Jesanja. Jaasanja er en annen navneform.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 22,
+   "confirmed": [
+    3
+   ],
+   "verse": "Vit derfor for visst at dere skal dø ved sverd, hungersnød og pest på det stedet dere ønsker å dra til for å bosette dere.»",
+   "type": "grammar",
+   "reason": "I «det stedet dere ønsker å dra til og bosette dere» manglet «bosette dere» en preposisjon som knyttet det til stedet. Med «for å» henger setningen sammen, og hensikten kommer fram slik som i grunnteksten.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    4
+   ],
+   "verse": "Dei sa til profeten Jeremia: «Lat bøna vår koma fram for deg, og bed for oss til Herren din Gud, for heile denne resten. For vi er berre nokre få att av mange, slik auga dine ser oss.",
+   "type": "grammar",
+   "reason": "Det stod «augene dine», men bunden form fleirtal av «auge» er «auga» på nynorsk.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    5
+   ],
+   "verse": "Eg har fortalt dykk det i dag, men de har ikkje lydt røysta til Herren dykkar Gud i alt det han har sendt meg til dykk med.",
+   "type": "grammar",
+   "reason": "Det stod «har ikkje lyda», men «lyda» er infinitiv. Etter «har» skal det stå «lydt».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 22: «dra til og bosette dere» → «dra til og bosette dere på»: Preposisjonen «på» mangler etter «bosette dere», så leddsetningen henger ikke sammen med «det stedet» (hebraisk «šām», der)."
+ ],
+ "appliedAt": "2026-12-28T15:32:58.939Z",
+ "appliedSignature": "9ddade173dc3333a"
+}

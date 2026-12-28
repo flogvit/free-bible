@@ -81,7 +81,7 @@ The chapter is translated again from the source, and a judge that does not know
 which reading is which marks the verses where one of them has an error. The
 current text is replaced only there. On the model test in
 `generate/eval/proofread/` this found more real errors than the batch proofread —
-including the nynorsk forms (`honom`, `gjaldt`, `Elska` as an imperative) that
+including the nynorsk object form `honom` that
 the batch proofread missed in every run — at about 1.4× its price. The dry run
 writes the verdicts under `proofread/<name>/`; the run after it reuses them
 without paying again.

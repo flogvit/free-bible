@@ -80,7 +80,16 @@
     "bookId": 23,
     "chapterId": 65,
     "verseId": 9,
-    "text": "I will bring forth offspring from Jacob, and from Judah those who will possess my mountains. My chosen ones will possess it, and my servants will dwell there."
+    "text": "I will bring forth offspring from Jacob, and from Judah those who will possess my mountains. My chosen ones will possess them, and my servants will dwell there.",
+    "versions": [
+      {
+        "text": "I will bring forth offspring from Jacob, and from Judah those who will possess my mountains. My chosen ones will possess it, and my servants will dwell there.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "The singular \"it\" in \"will possess it\" did not agree with \"my mountains,\" the only words it could refer to. It now reads \"will possess them.\"",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 23,
@@ -146,13 +155,20 @@
     "bookId": 23,
     "chapterId": 65,
     "verseId": 20,
-    "text": "Never again will there be an infant who lives but a few days, or an old man who does not live out his years. The one who dies at a hundred will be thought a mere youth, and the sinner who reaches only a hundred will be considered cursed.",
+    "text": "Never again will there be in that city an infant who lives but a few days, or an old man who does not live out his years. The one who dies at a hundred will be thought a mere youth, and the sinner who reaches only a hundred will be considered cursed.",
     "versions": [
       {
         "text": "Never again will there be an infant who lives but a few days, or an old man who does not live out his years. The one who dies at a hundred will be thought a mere youth, and the one who fails to reach a hundred will be considered cursed.",
         "type": "error",
         "severity": "major",
         "explanation": "הַחוֹטֶא means \"the sinner.\" Rendering it \"the one who fails to reach a hundred\" removes the moral element and makes the clause redundant with the first half; the point is that even a full century of life will be seen as a curse cut short for the sinner."
+      },
+      {
+        "text": "Never again will there be an infant who lives but a few days, or an old man who does not live out his years. The one who dies at a hundred will be thought a mere youth, and the sinner who reaches only a hundred will be considered cursed.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The old wording, \"Never again will there be an infant,\" left out the Hebrew word for \"from there,\" which ties the promise to Jerusalem. \"In that city\" restores it.",
+        "alternative": false
       }
     ],
     "checked": {

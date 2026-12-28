@@ -1,0 +1,162 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:42:05.076Z",
+ "signature": "d7e90af6bf55e3cb",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 11,
+    "quote": "jeg så på til dyret",
+    "replacement": "så jeg på til dyret",
+    "type": "grammar",
+    "reason": "Feil ordstilling: etter det innledende «da» må verbet stå før subjektet («da … så jeg på»)."
+   },
+   {
+    "text": "nb",
+    "verseId": 7,
+    "quote": "alle de andre dyrene",
+    "replacement": "alle dyrene som hadde vært før det",
+    "type": "error",
+    "reason": "Grunnteksten sier «alle dyrene som var før det»; leddet «før det» er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "skræmande",
+    "replacement": "skremmande",
+    "type": "grammar",
+    "reason": "Feil skrivemåte: ordet skal skrivast «skremmande», slik det òg står i vers 19."
+   },
+   {
+    "verseId": 9,
+    "quote": "tronane",
+    "replacement": "tronene",
+    "type": "grammar",
+    "reason": "«Trone» er bøygd som hokjønn i same verset («Trona hans»), og då heiter bunden form fleirtal «tronene»."
+   },
+   {
+    "verseId": 9,
+    "quote": "hjula på den",
+    "replacement": "hjula på henne",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «trona», som er hokjønn, og skal vera «henne», ikkje «den»."
+   },
+   {
+    "verseId": 19,
+    "quote": "skremmande med jarntenner",
+    "replacement": "svært skremmande med jarntenner",
+    "type": "error",
+    "reason": "Forsterkinga «yattirah» (svært, overlag) i grunnteksten er utelaten."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "tronane",
+    "replacement": "troner",
+    "type": "error",
+    "reason": "Grunnteksten har ubestemt form («troner»), og hankjønnsforma «tronane» stemmer heller ikke med hokjønnsforma «Trona» i samme vers."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "eldsloge",
+    "replacement": "eldslogar",
+    "type": "grammar",
+    "reason": "«Eldsloge» er et tellelig substantiv og kan ikke stå i entall uten artikkel her; grunnteksten har flertall, «flammer av ild»."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "på jorda",
+    "replacement": "frå jorda",
+    "type": "error",
+    "reason": "Grunnteksten sier at kongene skal stå fram «fra jorden» (min), ikke «på jorden»."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "skremmande",
+    "replacement": "svært skremmande",
+    "type": "error",
+    "reason": "Forsterkningen «overmåte/svært» (jattira) i grunnteksten er utelatt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 7,
+   "confirmed": [
+    1
+   ],
+   "verse": "Deretter så jeg i nattsynene, og se, et fjerde dyr, skremmende og fryktinngytende og overmåte sterkt. Det hadde store tenner av jern. Det fortærte og knuste, og det som var igjen, tråkket det ned med føttene. Det var annerledes enn alle dyrene som hadde vært før det, og det hadde ti horn.",
+   "type": "error",
+   "reason": "Grunnteksten sier at dyret var annerledes enn alle dyrene «som var før det». «Alle de andre dyrene» utelot leddet «før det».",
+   "oldDefensible": true
+  },
+  {
+   "text": "nb",
+   "verseId": 11,
+   "confirmed": [
+    2
+   ],
+   "verse": "Jeg så på, og da – på grunn av lyden av de store ordene som hornet talte – så jeg på til dyret ble drept, kroppen ble ødelagt og kastet på ilden.",
+   "type": "grammar",
+   "reason": "Etter det innledende «og da» må verbet stå før subjektet. «Og da – … – jeg så på» hadde feil ordstilling.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    3
+   ],
+   "verse": "Etter dette såg eg i nattsynene, og sjå, eit fjerde dyr, skremmande og frykteleg og svært sterkt. Det hadde store tenner av jarn. Det åt og knuste, og det som var att, trakka det ned med føtene. Det var annleis enn alle dyra som var før det, og det hadde ti horn.",
+   "type": "grammar",
+   "reason": "«Skræmande» var feil skrivemåte. Ordet heiter «skremmande», slik det òg står i vers 19.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Eg såg på til troner vart sette ned, og Den gamle av dagar sette seg. Kleda hans var kvite som snø, og håret på hovudet hans var som rein ull. Trona hans var eldslogar, og hjula på den var brennande eld.",
+   "type": "error",
+   "reason": "Grunnteksten har ubunden form, «troner», og «tronane» var dessutan feil bøying av eit hokjønnsord. «Eldsloge» stod i eintal utan artikkel, medan grunnteksten har fleirtal, «eldslogar».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    8
+   ],
+   "verse": "Desse fire store dyra er fire kongar som skal stå fram frå jorda.",
+   "type": "error",
+   "reason": "Grunnteksten seier at kongane skal stå fram «frå jorda». «På jorda» sa noko anna og høyrer heime i vers 23.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Då ønskte eg å vita sanninga om det fjerde dyret, som var så ulikt alle dei andre, svært skremmande med jarntenner og bronseklør, som åt og knuste og trakka ned det som var att, med føtene sine.",
+   "type": "error",
+   "reason": "Grunnteksten seier at dyret var «svært skremmande». Den gamle teksten hadde berre «skremmande» og utelét forsterkinga.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 9: «tronane» → «tronene»: «Trone» er bøygd som hokjønn i same verset («Trona hans»), og då heiter bunden form fleirtal «tronene».",
+  "nn 9: «hjula på den» → «hjula på henne»: Pronomenet viser til «trona», som er hokjønn, og skal vera «henne», ikkje «den»."
+ ],
+ "appliedAt": "2026-12-28T15:42:05.078Z",
+ "appliedSignature": "b769a21d165c7678"
+}

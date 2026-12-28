@@ -1,0 +1,134 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:27:06.717Z",
+ "signature": "08a9984ba203bb9d",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "sine leier",
+    "replacement": "sine leie",
+    "type": "grammar",
+    "reason": "«Leie» er inkjekjønn og heiter «leie» i ubunden form fleirtal på nynorsk; «leier» er bokmål."
+   },
+   {
+    "verseId": 17,
+    "quote": "grådighet",
+    "replacement": "grådigheit",
+    "type": "grammar",
+    "reason": "Endinga «-het» er bokmål; på nynorsk heiter det «grådigheit»."
+   },
+   {
+    "verseId": 20,
+    "quote": "Bølgjene deira",
+    "replacement": "Bølgjene",
+    "type": "error",
+    "reason": "Grunnteksten har eintal («vatnet i det») og viser til havet, medan «deira» viser til dei ugudelege."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "sine leier",
+    "replacement": "sine leie",
+    "type": "grammar",
+    "reason": "«Leie» er inkjekjønn på nynorsk og heiter «leie» i ubunden form fleirtal; «leier» er bokmål."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "stege opp",
+    "replacement": "stige opp",
+    "type": "grammar",
+    "reason": "Perfektum partisipp av «stiga» er «stige» på nynorsk, ikkje «stege»."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "skal lydast",
+    "replacement": "skal lyda",
+    "type": "grammar",
+    "reason": "«Lydast» er feil verbform her og kan forståast som «bli adlyden»; det skal vera «lyda»."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "vansmektast",
+    "replacement": "vansmekta",
+    "type": "grammar",
+    "reason": "Verbet heiter «vansmekta»; ei st-form «vansmektast» finst ikkje i rettskrivinga."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "grådighet",
+    "replacement": "grådigskap",
+    "type": "grammar",
+    "reason": "Endinga «-het» er bokmål; på nynorsk heiter det «grådigskap» eller «grådigheit»."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "Bølgjene deira",
+    "replacement": "Bølgjene i havet",
+    "type": "error",
+    "reason": "Grunnteksten har «vatnet i det», altså i havet (eintal), men «deira» viser til dei ugudelege."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Han går inn til fred. Dei som har vandra rett fram, får kvila på sine leie.",
+   "type": "grammar",
+   "reason": "«sine leier» hadde bokmålsbøying. «Leie» i tydinga kvilestad er inkjekjønn og heiter «leie» i ubunden form fleirtal på nynorsk.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    3
+   ],
+   "verse": "Bak døra og dørstolpen har du sett opp dine minneteikn. Du har forlate meg og avdekt deg, stige opp og gjort leiet ditt breitt. Du har gjort pakt med dei, du elska å liggja hos dei, du skoda etter deira symbol.",
+   "type": "grammar",
+   "reason": "«stege opp» var feil bøying. Perfektum partisipp av «stiga» er «stige» på nynorsk.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    6
+   ],
+   "verse": "På grunn av hans syndige grådigheit vart eg vreid og slo han. Eg løynde meg og var harm, men han heldt fram på sin eigenviljuge veg.",
+   "type": "grammar",
+   "reason": "«grådighet» er bokmål. På nynorsk er endinga «-heit», altså «grådigheit».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    8
+   ],
+   "verse": "Men dei ugudelege er som det opprørte havet, som ikkje kan vera stilt. Bølgjene kastar opp gjørme og slam.",
+   "type": "error",
+   "reason": "«Bølgjene deira» viste til dei ugudelege. I grunnteksten er det vatnet i havet som kastar opp gjørme og slam.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 14: «skal lydast» → «skal lyda»: «Lydast» er feil verbform her og kan forståast som «bli adlyden»; det skal vera «lyda».",
+  "nn 16: «vansmektast» → «vansmekta»: Verbet heiter «vansmekta»; ei st-form «vansmektast» finst ikkje i rettskrivinga.",
+  "nn 17: «grådighet» → «grådigskap»: Endinga «-het» er bokmål; på nynorsk heiter det «grådigskap» eller «grådigheit».",
+  "nn 20: «Bølgjene deira» → «Bølgjene i havet»: Grunnteksten har «vatnet i det», altså i havet (eintal), men «deira» viser til dei ugudelege."
+ ],
+ "appliedAt": "2026-12-28T15:27:06.719Z",
+ "appliedSignature": "1d075ea4241baac0"
+}

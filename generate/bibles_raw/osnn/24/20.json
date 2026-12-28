@@ -43,13 +43,20 @@
     "bookId": 24,
     "chapterId": 20,
     "verseId": 5,
-    "text": "Eg gjev all rikdomen i denne byen, alt dei har arbeidd for, alle dyrgriper og alle skattane til Juda-kongane i hendene på fiendane deira. Dei skal plyndra dei, ta dei og føra dei til Babel.",
+    "text": "Eg gjev all rikdomen i denne byen, alt dei har arbeidd for, alle dyrgripar og alle skattane til Juda-kongane i hendene på fiendane deira. Dei skal plyndra dei, ta dei og føra dei til Babel.",
     "versions": [
       {
         "text": "Eg gjev all rikdomen i denne byen, alt dei har arbeidd for, alle dyrgripar og alle skattane til Juda-kongane i hendene på fiendane deira. Dei skal plyndra dei, ta dei og føra dei til Babel.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'Dyrgripar' er ikkje korrekt nynorsk bøying. Fleirtalsforma bør vera 'dyrgriper' (eller alternativt 'kostbarheiter')."
+      },
+      {
+        "text": "Eg gjev all rikdomen i denne byen, alt dei har arbeidd for, alle dyrgriper og alle skattane til Juda-kongane i hendene på fiendane deira. Dei skal plyndra dei, ta dei og føra dei til Babel.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Dyrgriper» er bokmålsbøying. På nynorsk er «dyrgrip» hankjønn og heiter «dyrgripar» i fleirtal.",
+        "alternative": false
       }
     ]
   },
@@ -131,19 +138,35 @@
     "bookId": 24,
     "chapterId": 20,
     "verseId": 16,
-    "text": "Lat den mannen bli som dei byane Herren øydela utan å anga det! Lat han høyra skrik om morgonen og krigsrop midt på dagen!"
+    "text": "Lat den mannen bli som dei byane Herren øydela utan å angra det! Lat han høyra skrik om morgonen og krigsrop midt på dagen!",
+    "versions": [
+      {
+        "text": "Lat den mannen bli som dei byane Herren øydela utan å anga det! Lat han høyra skrik om morgonen og krigsrop midt på dagen!",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Utan å anga det» var ein skrivefeil. Verbet heiter «angra».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 24,
     "chapterId": 20,
     "verseId": 17,
-    "text": "Kvifor drap han meg ikkje i morslivet, så mor mi kunne ha vorte grava mi og hennar morsliv svanger for alltid?",
+    "text": "Fordi han ikkje drap meg i morslivet, så mor mi kunne ha vorte grava mi og hennar morsliv svangert for alltid.",
     "versions": [
       {
         "text": "Fordi han ikkje drap meg i morslivet, så mor mi kunne vore grava mi og livet hennar svanger for alltid.",
         "type": "error",
         "severity": "major",
         "explanation": "Verset er ei klage/eit retorisk spørsmål som følgjer opp forbanninga i v. 15–16. 'אֲשֶׁר לֹא־מוֹתְתַנִי' betyr 'fordi han ikkje drap meg' eller 'at han ikkje drap meg', men samanhengen gjer det til eit klagerande uttrykk. Dessutan er 'livet hennar' feil for 'רַחְמָה' som tyder 'morsliv/livmor', ikkje 'livet hennar'. Formuleringa bør gjera det klart at det er livmora som er meint."
+      },
+      {
+        "text": "Kvifor drap han meg ikkje i morslivet, så mor mi kunne ha vorte grava mi og hennar morsliv svanger for alltid?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Kvifor drap han meg ikkje» gjorde verset til eit spørsmål, men grunnteksten gjev her grunnen til at mannen blir forbanna. «Morsliv» er dessutan inkjekjønn, så «svanger» måtte bli «svangert».",
+        "alternative": false
       }
     ]
   },

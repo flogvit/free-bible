@@ -21,11 +21,18 @@
     "bookId": 13,
     "chapterId": 18,
     "verseId": 4,
-    "text": "David tok fra ham tusen stridsvogner, sju tusen ryttere og tjue tusen fotfolk. David lamslo hestene for alle vognene, men sparte hundre vogner.",
+    "text": "David tok fra ham tusen stridsvogner, sju tusen ryttere og tjue tusen fotfolk. David skar over hasene på alle vognhestene, men sparte hundre vogner.",
     "versions": [
       {
         "text": "David tok fra ham tusen stridsvogner, sju tusen ryttere og tjue tusen fotfolk. David lamslo alle vognhestene, men sparte hundre av dem.",
         "explanation": "Det hebraiske וַיְעַקֵּר (va-ye'aqer) betyr å skjære over hasene/lamslå. Teksten sier at han sparte 'מֵאָה רָכֶב' (hundre vogner), ikke hundre hester. Oversettelsen bør presisere at det var vognene som ble spart."
+      },
+      {
+        "text": "David tok fra ham tusen stridsvogner, sju tusen ryttere og tjue tusen fotfolk. David lamslo hestene for alle vognene, men sparte hundre vogner.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Lamslo hestene» betyr å gjøre dem handlingslammet eller overvelde dem. Grunnteksten sier at David skar over hasene på hestene.",
+        "alternative": false
       }
     ]
   },
@@ -131,11 +138,18 @@
     "bookId": 13,
     "chapterId": 18,
     "verseId": 17,
-    "text": "Benaja, sønn av Jojada, var sjef over kretterne og pletterne. Davids sønner var de nærmeste rådgiverne ved kongens side.",
+    "text": "Benaja, sønn av Jojada, var sjef over kreterne og pleterne. Davids sønner var de nærmeste rådgiverne ved kongens side.",
     "versions": [
       {
         "text": "Benaja, sønn av Jojada, var sjef over kretterne og pletterne. Davids sønner var de fremste ved kongens side.",
         "explanation": "Det hebraiske הָרִאשֹׁנִים לְיַד הַמֶּלֶךְ betyr 'de første/nærmeste ved kongens hånd', altså hans nærmeste rådgivere eller betrodde menn. 'De fremste' kan misforstås som rang i samfunnet generelt, mens poenget er deres nære rådgiverposisjon."
+      },
+      {
+        "text": "Benaja, sønn av Jojada, var sjef over kretterne og pletterne. Davids sønner var de nærmeste rådgiverne ved kongens side.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Folkenavnene «kretterne og pletterne» var feilskrevet med dobbel t. De skrives med enkel t: kreterne og pleterne.",
+        "alternative": false
       }
     ]
   }

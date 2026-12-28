@@ -1,0 +1,124 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:33:37.804Z",
+ "signature": "71d1c5eb4105c2e6",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "nokre ettersankarar att",
+    "replacement": "noko att til ettersanking",
+    "type": "error",
+    "reason": "Det hebraiske ordet tyder druene som vert att til ettersanking, ikkje personane som sankar."
+   },
+   {
+    "verseId": 19,
+    "quote": "dei grøne beitene",
+    "replacement": "dei grøne beita",
+    "type": "grammar",
+    "reason": "«Beite» er inkjekjønn og heiter «beita» i bunden form fleirtal."
+   },
+   {
+    "verseId": 19,
+    "quote": "eit augneblink",
+    "replacement": "ein augneblink",
+    "type": "grammar",
+    "reason": "«Augneblink» er hankjønn og skal ha artikkelen «ein»."
+   },
+   {
+    "verseId": 26,
+    "quote": "tystnast",
+    "replacement": "tystna",
+    "type": "grammar",
+    "reason": "Verbet heiter «tystna» og skal ikkje ha st-ending etter «skal»."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "nokre ettersankarar att",
+    "replacement": "noko att til ettersanking",
+    "type": "error",
+    "reason": "Grunnteksten talar om druer som er att til ettersanking (עוללות), ikkje om personar som sankar etter."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "på eit augneblink",
+    "replacement": "på ein augneblink",
+    "type": "grammar",
+    "reason": "«Augneblink» er hankjønn på nynorsk, så artikkelen skal vera «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 26,
+    "quote": "skal tystnast",
+    "replacement": "skal tystna",
+    "type": "grammar",
+    "reason": "«Tystna» er eit intransitivt verb og kan ikkje stå i passiv med -st."
+   },
+   {
+    "text": "nn",
+    "verseId": 31,
+    "quote": "slåar",
+    "replacement": "slåer",
+    "type": "grammar",
+    "reason": "«Slå» er hokjønn på nynorsk og heiter «slåer» i ubunden form fleirtal."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Om druehausterar kom til deg, ville dei ikkje lata noko att til ettersanking? Om tjuvar kom om natta, ville dei berre øydeleggja til dei hadde nok.",
+   "type": "error",
+   "reason": "«Nokre ettersankarar» tyder personar som sankar etter, men grunnteksten talar om druene som vert hengande att til ettersanking.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Sjå, som ei løve stig opp frå den tette skogen ved Jordan til dei grøne beitene, slik skal eg på ein augneblink jaga dei bort derifrå. Og kven eg vel ut, vil eg setja over henne. For kven er som eg? Kven kan kalla meg til rekneskap? Kven er den gjetaren som kan stå seg mot meg?",
+   "type": "grammar",
+   "reason": "«Augneblink» er hankjønn, så «eit augneblink» var feil. Det heiter «ein augneblink».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 26,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Difor skal dei unge mennene hennar falla på torga, og alle krigarane skal tystna den dagen, seier Herren, Allhærs Gud.",
+   "type": "grammar",
+   "reason": "«Tystna» tyder «verta tyst» og tek ikkje objekt, så passivforma i «krigarane skal tystnast» var feil. Det heiter «skal tystna».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 31,
+   "confirmed": [
+    8
+   ],
+   "verse": "Stå opp, drag opp mot eit fredfullt folkeslag som bur trygt, seier Herren. Dei har korkje portar eller slåer, dei bur for seg sjølve.",
+   "type": "grammar",
+   "reason": "«Slå» er hokjønn og heiter «slåer» i ubunden form fleirtal, ikkje «slåar».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 19: «dei grøne beitene» → «dei grøne beita»: «Beite» er inkjekjønn og heiter «beita» i bunden form fleirtal."
+ ],
+ "appliedAt": "2026-12-28T15:33:37.805Z",
+ "appliedSignature": "8468ace1bd7988d6"
+}

@@ -1,0 +1,176 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:34:15.809Z",
+ "signature": "54d1abfdd9f47667",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 23,
+    "quote": "Hvor ble hammeren over hele jorden hogd av og knust!",
+    "replacement": "Å, som hammeren over hele jorden er hogd av og knust!",
+    "type": "error",
+    "reason": "«Hvor ble …» med omvendt ordstilling betyr «på hvilket sted», mens grunnteksten har et utrop om hvordan hammeren er knust."
+   },
+   {
+    "verseId": 23,
+    "quote": "Hvor ble Babel til en ødemark blant folkene!",
+    "replacement": "Å, som Babel er blitt til en ødemark blant folkene!",
+    "type": "error",
+    "reason": "«Hvor ble …» blir et spørsmål om sted, mens grunnteksten har et utrop om hvordan Babel er blitt en ødemark."
+   },
+   {
+    "verseId": 30,
+    "quote": "skal ties den dagen",
+    "replacement": "skal bringes til taushet den dagen",
+    "type": "grammar",
+    "reason": "«Tie» er intransitivt og kan ikke brukes i s-passiv om personer som blir gjort tause."
+   },
+   {
+    "text": "nb",
+    "verseId": 30,
+    "quote": "skal ties den dagen",
+    "replacement": "skal bringes til taushet den dagen",
+    "type": "grammar",
+    "reason": "«Tie» er intransitivt og kan ikke brukes i passiv («ties») med krigsmennene som subjekt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "spørja etter Sion",
+    "replacement": "spørja etter vegen til Sion",
+    "type": "error",
+    "reason": "Grunnteksten har «vegen» (דֶּרֶךְ): dei spør om vegen til Sion, og dette ordet manglar."
+   },
+   {
+    "verseId": 21,
+    "quote": "vigd dei",
+    "replacement": "vig dei",
+    "type": "grammar",
+    "reason": "Imperativ av «vigja» er «vig»; «vigd» er partisipp."
+   },
+   {
+    "verseId": 26,
+    "quote": "vigd henne",
+    "replacement": "vig henne",
+    "type": "grammar",
+    "reason": "Imperativ av «vigja» er «vig»; «vigd» er partisipp."
+   },
+   {
+    "verseId": 31,
+    "quote": "strafar",
+    "replacement": "straffar",
+    "type": "grammar",
+    "reason": "Skrivefeil: verbet «straffa» har to f-ar."
+   },
+   {
+    "verseId": 43,
+    "quote": "er blitt slappe",
+    "replacement": "har vorte slappe",
+    "type": "grammar",
+    "reason": "Partisippet «blitt» etter «er» samsvarar ikkje med fleirtalssubjektet «hendene»; med «har» er forma ubøygd."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "vigd",
+    "replacement": "vig",
+    "type": "grammar",
+    "reason": "«Vigd» er partisipp; imperativ av «vigja» er «vig»."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "dei til øydelegging",
+    "replacement": "dei som er etter dei, til øydelegging",
+    "type": "error",
+    "reason": "Leddet «etter dem» (אַחֲרֵיהֶם) i grunnteksten er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 26,
+    "quote": "vigd",
+    "replacement": "vig",
+    "type": "grammar",
+    "reason": "«Vigd» er partisipp; imperativ av «vigja» er «vig»."
+   },
+   {
+    "text": "nn",
+    "verseId": 31,
+    "quote": "strafar",
+    "replacement": "straffar",
+    "type": "grammar",
+    "reason": "Skrivefeil: verbet «straffa» skrives med to f-er."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 23,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Å, hvor hammeren over hele jorden er hogd av og knust! Å, hvor Babel er blitt til en ødemark blant folkene!",
+   "type": "error",
+   "reason": "«Hvor ble hammeren …» og «Hvor ble Babel …» leses som spørsmål om sted. Grunnteksten har utrop om hvordan hammeren er knust og Babel lagt øde.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 30,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Derfor skal hennes unge menn falle på hennes torg, og alle hennes krigsmenn skal bringes til taushet den dagen, sier Herren.",
+   "type": "grammar",
+   "reason": "«skal ties» er feil om personer, for «tie» kan ikke brukes slik i passiv. Meningen er at krigsmennene blir brakt til taushet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Drag opp mot Meratajim-landet og mot folket i Pekod! Slå dei ned og vigsla dei til øydelegging, seier Herren. Gjer alt det eg har bode deg!",
+   "type": "grammar",
+   "reason": "«vigd» er partisipp og kan ikkje brukast som bydeform. Her står det eit påbod, og då må det heita «vigsla dei».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 26,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Kom mot henne frå alle kantar, opna kornbodane hennar! Kast henne i haugar som korn og vigsla henne til øydelegging! Lat ikkje noko vera att av henne!",
+   "type": "grammar",
+   "reason": "«vigd» er partisipp og kan ikkje brukast som bydeform. Her står det eit påbod, og då må det heita «vigsla henne».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 31,
+   "confirmed": [
+    11,
+    12
+   ],
+   "verse": "Sjå, eg kjem mot deg, du hovmodige, seier Herren, Herren over hærskarane. For dagen din er komen, tida då eg straffar deg.",
+   "type": "grammar",
+   "reason": "«strafar» var ein skrivefeil. Verbet «straffa» har to f-ar.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 5: «spørja etter Sion» → «spørja etter vegen til Sion»: Grunnteksten har «vegen» (דֶּרֶךְ): dei spør om vegen til Sion, og dette ordet manglar.",
+  "nn 21: «dei til øydelegging» → «dei som er etter dei, til øydelegging»: Leddet «etter dem» (אַחֲרֵיהֶם) i grunnteksten er utelatt.",
+  "nn 43: «er blitt slappe» → «har vorte slappe»: Partisippet «blitt» etter «er» samsvarar ikkje med fleirtalssubjektet «hendene»; med «har» er forma ubøygd."
+ ],
+ "appliedAt": "2026-12-28T15:34:15.810Z",
+ "appliedSignature": "ef5e6e99c266a993"
+}

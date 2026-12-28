@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:27:10.975Z",
+ "signature": "28728d13b0d6ad6f",
+ "findings": {
+  "en": [
+   {
+    "verseId": 6,
+    "quote": "\"Look, the days",
+    "replacement": "Look, the days",
+    "type": "grammar",
+    "reason": "Isaiah's speech opened in verse 5 and is still open, so a second opening quotation mark here leaves the quotation marks unbalanced."
+   },
+   {
+    "verseId": 6,
+    "quote": "\"Look, the days",
+    "replacement": "Look, the days",
+    "type": "grammar",
+    "reason": "Isaiah's speech opened in verse 5 and has not closed, so the second opening quotation mark here is never matched by a closing one.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 6,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Look, the days are coming when everything in your palace, and all that your fathers have stored up until this day, will be carried off to Babylon. Nothing will be left, says the LORD.",
+   "type": "grammar",
+   "reason": "Isaiah's speech already opens in verse 5 with \"Hear the word of the LORD of hosts\" and closes only at the end of verse 7. The second opening quotation mark before \"Look, the days\" was therefore never closed.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:27:10.975Z",
+ "appliedSignature": "9d83da597f9e0a69"
+}

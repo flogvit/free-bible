@@ -1,0 +1,116 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:02:01.140Z",
+ "signature": "1397e69477b21718",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 10,
+    "quote": "parer og svikter ikke",
+    "replacement": "parer seg og svikter ikke",
+    "type": "grammar",
+    "reason": "Verbet er refleksivt i denne betydningen: det heter «å pare seg», så «seg» mangler."
+   },
+   {
+    "verseId": 12,
+    "quote": "gleder seg til fløytens lyd",
+    "replacement": "gleder seg ved fløytens lyd",
+    "type": "error",
+    "reason": "«Glede seg til» betyr å se fram til noe, mens grunnteksten sier at de fryder seg ved lyden av fløyten."
+   },
+   {
+    "text": "nb",
+    "verseId": 10,
+    "quote": "parer og",
+    "replacement": "parer seg og",
+    "type": "grammar",
+    "reason": "Verbet «pare» om dyr er refleksivt og må ha «seg»."
+   },
+   {
+    "text": "nb",
+    "verseId": 12,
+    "quote": "gleder seg til fløytens lyd",
+    "replacement": "gleder seg ved fløytens lyd",
+    "type": "error",
+    "reason": "«Gleder seg til» betyr å se fram til noe, mens originalen sier at de fryder seg ved lyden av fløyten."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 12,
+    "quote": "tamburin og lyra",
+    "replacement": "tamburin og lyre",
+    "type": "grammar",
+    "reason": "Ubunden form eintal er «lyre» (ei lyre – lyra); «lyra» er bunden form og høver ikkje saman med ubunde «tamburin»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "parrar",
+    "replacement": "parar seg",
+    "type": "grammar",
+    "reason": "«Parrar» er feilstavet; verbet heter «para seg» på nynorsk, med én r og refleksivt pronomen."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "tamburin og lyra",
+    "replacement": "tamburin og lyre",
+    "type": "grammar",
+    "reason": "Ubestemt form av hunkjønnsordet er «lyre»; «lyra» er bestemt form og passer ikke sammen med ubestemt «tamburin»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 10,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Deres okse parer seg og svikter ikke, deres ku kalver og mister ikke fosteret.",
+   "type": "grammar",
+   "reason": "Om dyr heter det «å pare seg». I «parer og svikter ikke» manglet ordet «seg».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "De synger til tamburin og lyre og gleder seg ved fløytens lyd.",
+   "type": "error",
+   "reason": "«Gleder seg til fløytens lyd» betyr at de ser fram til lyden. Grunnteksten sier at de gleder seg over den mens de hører den.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    5
+   ],
+   "verse": "Oksen deira parar seg utan å missa, kua kalvar utan å kasta.",
+   "type": "grammar",
+   "reason": "«Parrar» er feil skrive. Verbet heiter «para seg», med éin r og med «seg» når det gjeld dyr.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Dei syng til tamburin og lyre og frydar seg til tonar frå fløyta.",
+   "type": "grammar",
+   "reason": "«Lyra» er bunden form og høver ikkje saman med det ubundne «tamburin». Ubunden form er «lyre».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:02:01.162Z",
+ "appliedSignature": "3aa0881f8c0691f3"
+}

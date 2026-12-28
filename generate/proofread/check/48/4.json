@@ -1,0 +1,82 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:06:32.925Z",
+ "signature": "b9ed563d9d63c29b",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "min tilstand",
+    "replacement": "min kroppslige tilstand",
+    "type": "error",
+    "reason": "«ἐν τῇ σαρκί μου» (i kroppen min) er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 25,
+    "quote": "for hun lever",
+    "replacement": "for det lever",
+    "type": "error",
+    "reason": "Subjektet for «δουλεύει» er det nåværende Jerusalem, som omtales som «det», men «hun» viser tilbake til Hagar."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "Gled deg, du barnlause",
+    "replacement": "«Gled deg, du barnlause",
+    "type": "grammar",
+    "reason": "Hermeteiknet som skal opne skriftsitatet, manglar."
+   },
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "som har mannen.",
+    "replacement": "som har mannen.»",
+    "type": "grammar",
+    "reason": "Hermeteiknet som skal lukke skriftsitatet, manglar."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    1
+   ],
+   "verse": "Og selv om min kroppslige tilstand var en prøvelse for dere, foraktet dere meg ikke og avviste meg ikke. Dere tok imot meg som en Guds engel, ja, som Kristus Jesus selv.",
+   "type": "error",
+   "reason": "«Min tilstand» utelot at det gjaldt kroppen. Grunnteksten sier uttrykkelig «i kroppen min».",
+   "oldDefensible": true
+  },
+  {
+   "text": "nb",
+   "verseId": 25,
+   "confirmed": [
+    2
+   ],
+   "verse": "Hagar er Sinai-fjellet i Arabia, og det svarer til det nåværende Jerusalem, for det lever i slaveri sammen med sine barn.",
+   "type": "error",
+   "reason": "«For hun lever i slaveri» viste tilbake til Hagar. Det er det nåværende Jerusalem som lever i slaveri, i motsetning til det frie Jerusalem i neste vers.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 27,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "For det står skrive: «Gled deg, du barnlause som ikkje føder! Bryt ut i jubelrop, du som ikkje har fødselsrier! For ho som var forlaten, har fleire born enn ho som har mannen.»",
+   "type": "grammar",
+   "reason": "Skriftsitatet frå «Gled deg» til «som har mannen» mangla hermeteikn både framfor og etter.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:06:32.944Z",
+ "appliedSignature": "255e2172618d84d3"
+}

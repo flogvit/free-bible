@@ -1,0 +1,123 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:08:32.053Z",
+ "signature": "24dd0106516ecf2e",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 5,
+    "quote": "og ble overvunnet",
+    "replacement": "og vant",
+    "type": "error",
+    "reason": "Hebraisk «wajjukhal» betyr at Jakob seiret, ikke at han ble overvunnet; meningen er snudd."
+   },
+   {
+    "text": "nb",
+    "verseId": 5,
+    "quote": "ble overvunnet",
+    "replacement": "vant",
+    "type": "error",
+    "reason": "Grunnteksten (וַיֻּכָל) sier at Jakob seiret over engelen, ikke at han selv ble overvunnet."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "ein rettssak",
+    "replacement": "ei rettssak",
+    "type": "grammar",
+    "reason": "«Rettssak» er hokjønn på nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "verseId": 5,
+    "quote": "fann han oss",
+    "replacement": "fann Gud han",
+    "type": "error",
+    "reason": "Hebraisk יִמְצָאֶנּוּ har objekt i tredje person eintal («han», altså Jakob), ikkje «oss»."
+   },
+   {
+    "verseId": 9,
+    "quote": "nokon skuld",
+    "replacement": "noka skuld",
+    "type": "grammar",
+    "reason": "«Skuld» er hokjønn på nynorsk og skal ha «noka», ikkje «nokon»."
+   },
+   {
+    "verseId": 12,
+    "quote": "steinrøysar",
+    "replacement": "steinrøyser",
+    "type": "grammar",
+    "reason": "«Steinrøys» er hokjønn og heiter «steinrøyser» i ubunden form fleirtal."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "ein rettssak",
+    "replacement": "ei rettssak",
+    "type": "grammar",
+    "reason": "«Sak» er hokjønn i nynorsk, så artikkelen skal være «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "nokon skuld",
+    "replacement": "noka skuld",
+    "type": "grammar",
+    "reason": "«Skuld» er hokjønn i nynorsk, så det skal være «noka»."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "steinrøysar",
+    "replacement": "steinrøyser",
+    "type": "grammar",
+    "reason": "«Røys» er hokjønn og heter «røyser» i ubestemt flertall."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 5,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Han kjempet med engelen og vant. Han gråt og bønnfalt ham. I Betel finner han oss, og der taler han med oss.",
+   "type": "error",
+   "reason": "«ble overvunnet» snudde meningen. Det hebraiske verbet betyr at Jakob seiret i kampen med engelen, derfor «vant».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Herren har ei rettssak mot Juda. Han vil straffa Jakob etter vegane hans, og gje han att etter gjerningane hans.",
+   "type": "grammar",
+   "reason": "«ein rettssak» hadde feil kjønn. «Rettssak» er hokjønn og skal ha «ei».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Efraim seier: «Eg har sanneleg vorte rik, eg har skaffa meg velstand. Men i alt mitt strev skal dei ikkje finna noka skuld hjå meg, noka synd.»",
+   "type": "grammar",
+   "reason": "«nokon skuld» hadde feil kjønn. «Skuld» er hokjønn og skal ha «noka», slik «noka synd» har i same verset.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 5: «fann han oss» → «fann Gud han»: Hebraisk יִמְצָאֶנּוּ har objekt i tredje person eintal («han», altså Jakob), ikkje «oss».",
+  "nn 12: «steinrøysar» → «steinrøyser»: «Steinrøys» er hokjønn og heiter «steinrøyser» i ubunden form fleirtal.",
+  "nn 12: «steinrøysar» → «steinrøyser»: «Røys» er hokjønn og heter «røyser» i ubestemt flertall."
+ ],
+ "appliedAt": "2026-12-28T14:09:55.580Z",
+ "appliedSignature": "7cb859d11759c759"
+}

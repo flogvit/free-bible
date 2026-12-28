@@ -57,13 +57,20 @@
     "bookId": 12,
     "chapterId": 11,
     "verseId": 8,
-    "text": "Dere skal stille dere rundt kongen på alle kanter, hver mann med våpen i hånd. Den som kommer inn i rekkene, skal drepes. Vær hos kongen hvor han går ut og hvor han går inn.»",
+    "text": "Dere skal stille dere rundt kongen på alle kanter, hver mann med våpen i hånd. Den som kommer inn i rekkene, skal drepes. Vær hos kongen når han går ut og når han går inn.»",
     "versions": [
       {
         "text": "Dere skal stille dere rundt kongen på alle kanter, hver mann med våpen i hånd. Den som trenger inn i rekkene, skal drepes. Vær hos kongen hvor han går ut og hvor han går inn.»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske הַבָּא אֶל־הַשְּׂדֵרוֹת betyr 'den som kommer inn i rekkene/geleddene', ikke nødvendigvis 'trenger inn'. 'Trenger inn' tillegger en aggressiv konnotasjon som ikke nødvendigvis er i originalen. Men dette er en mindre nyanse og 'kommer inn i' er mer nøytralt og presist."
+      },
+      {
+        "text": "Dere skal stille dere rundt kongen på alle kanter, hver mann med våpen i hånd. Den som kommer inn i rekkene, skal drepes. Vær hos kongen hvor han går ut og hvor han går inn.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Hvor han går ut og hvor han går inn» pekte på stedet der kongen går ut og inn. Grunnteksten sier at de skal være hos ham når han går ut og når han går inn.",
+        "alternative": false
       }
     ]
   },

@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:50:41.553Z",
+ "signature": "d4b8e5906a091595",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "Guds ark",
+    "replacement": "vår Guds ark",
+    "type": "error",
+    "reason": "Grunnteksten har «vår Guds ark» (אֲרוֹן אֱלֹהֵינוּ), men eigedomsordet «vår» er utelate."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "føra Guds ark",
+    "replacement": "føra vår Guds ark",
+    "type": "error",
+    "reason": "Eiendomsordet «vår» mangler; grunnteksten har «vår Guds ark» (אֱלֹהֵינוּ)."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "han som namnet blir ropa over",
+    "replacement": "ho som namnet blir ropa over",
+    "type": "error",
+    "reason": "Leddet gjelder arken, som navnet er nevnt over, men «han» viser til Herren; ark er hunkjønn (arka) og krever «ho»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Lat oss føra vår Guds ark tilbake til oss, for vi søkte han ikkje i Sauls dagar.»",
+   "type": "error",
+   "reason": "Den gamle teksten hadde berre «Guds ark», men grunnteksten seier «vår Guds ark». Ordet «vår» var utelate.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 6: «han som namnet blir ropa over» → «ho som namnet blir ropa over»: Leddet gjelder arken, som navnet er nevnt over, men «han» viser til Herren; ark er hunkjønn (arka) og krever «ho»."
+ ],
+ "appliedAt": "2026-12-28T14:50:41.554Z",
+ "appliedSignature": "451457904336915f"
+}

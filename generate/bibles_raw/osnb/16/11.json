@@ -181,13 +181,20 @@
     "bookId": 16,
     "chapterId": 11,
     "verseId": 24,
-    "text": "Petahja, sønn av Mesjsabel, av etterkommerne til Serah, Judas sønn, var ved kongens hånd i alle saker som gjaldt folket.",
+    "text": "Petahja, sønn av Mesjesabel, av etterkommerne til Serah, Judas sønn, var ved kongens hånd i alle saker som gjaldt folket.",
     "versions": [
       {
         "text": "Petakja, sønn av Mesjésabel, av etterkommerne til Serak, Judas sønn, var ved kongens hånd i alle saker som gjaldt folket.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Aksenttegnet over é i 'Mesjésabel' er uvanlig i norsk translitterering og inkonsistent med resten av oversettelsen som ikke bruker slike aksenter. 'Mesjsabel' eller 'Mesjezabel' ville være mer konsistent."
+      },
+      {
+        "text": "Petahja, sønn av Mesjsabel, av etterkommerne til Serah, Judas sønn, var ved kongens hånd i alle saker som gjaldt folket.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Navnet «Mesjsabel» var feilskrevet. Grunnteksten har en vokal etter «sj», så navnet skal være «Mesjesabel».",
+        "alternative": false
       }
     ]
   },

@@ -1,0 +1,97 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:39:35.568Z",
+ "signature": "ac32b853adf4bd37",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 37,
+    "quote": "Dens forhall vendte",
+    "replacement": "Dens pilarer vendte",
+    "type": "error",
+    "reason": "Grunnteksten har «dens pilarer» (וְאֵילָיו) her, ikke «dens forhall» som i vers 31 og 34."
+   },
+   {
+    "text": "nb",
+    "verseId": 37,
+    "quote": "Dens forhall",
+    "replacement": "Dens pilarer",
+    "type": "error",
+    "reason": "Grunnteksten har her וְאֵילָיו, «dens pilarer», ikke «forhall» som i vers 31 og 34 (forhall følger Septuaginta)."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "eit lintråd",
+    "replacement": "ein lintråd",
+    "type": "grammar",
+    "reason": "«Tråd» er hankjønn på nynorsk, så artikkelen skal vera «ein»."
+   },
+   {
+    "verseId": 44,
+    "quote": "rom for prestane",
+    "replacement": "rom for songarane",
+    "type": "error",
+    "reason": "Grunnteksten har «sharim», songarar, ikkje prestar."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "eit lintråd",
+    "replacement": "ein lintråd",
+    "type": "grammar",
+    "reason": "«Tråd» er hankjønn på nynorsk, så artikkelen skal være «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 44,
+    "quote": "prestane",
+    "replacement": "songarane",
+    "type": "error",
+    "reason": "Grunnteksten har שָׁרִים, «sangere», ikke prester."
+   },
+   {
+    "text": "nn",
+    "verseId": 37,
+    "quote": "Forhallen",
+    "replacement": "Stolpane",
+    "type": "error",
+    "reason": "Grunnteksten har her וְאֵילָיו, «stolpane», ikke «forhallen» som i vers 31 og 34 (forhall følger Septuaginta)."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Han førte meg dit, og sjå, der stod ein mann som såg ut som bronse. Han hadde ein lintråd i handa og ei målestong, og han stod i porten.",
+   "type": "grammar",
+   "reason": "Det stod «eit lintråd», men «tråd» er hankjønn på nynorsk. Difor skal det heita «ein lintråd».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 44,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Utanfor den indre porten var det rom for songarane i den indre føregarden, ved sida av nordporten, og dei vende mot sør. Eitt rom låg ved sida av austporten og vende mot nord.",
+   "type": "error",
+   "reason": "Det stod «rom for prestane», men den hebraiske teksten har ordet for songarar her. Prestane blir først nemnde i vers 45 og 46.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 37: «Dens forhall vendte» → «Dens pilarer vendte»: Grunnteksten har «dens pilarer» (וְאֵילָיו) her, ikke «dens forhall» som i vers 31 og 34.",
+  "nb 37: «Dens forhall» → «Dens pilarer»: Grunnteksten har her וְאֵילָיו, «dens pilarer», ikke «forhall» som i vers 31 og 34 (forhall følger Septuaginta).",
+  "nn 37: «Forhallen» → «Stolpane»: Grunnteksten har her וְאֵילָיו, «stolpane», ikke «forhallen» som i vers 31 og 34 (forhall følger Septuaginta)."
+ ],
+ "appliedAt": "2026-12-28T15:39:35.575Z",
+ "appliedSignature": "bd1c421a2da73e1f"
+}

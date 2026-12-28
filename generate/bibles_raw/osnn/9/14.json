@@ -9,7 +9,7 @@
     "bookId": 9,
     "chapterId": 14,
     "verseId": 2,
-    "text": "Saul sat i utkanten av Gibea, under granatappletreet i Migron. Folket som var med han, var om lag seks hundre mann.",
+    "text": "Saul sat i utkanten av Gibea, under granatepletreet i Migron. Folket som var med han, var om lag seks hundre mann.",
     "versions": [
       {
         "text": "Saul sat i utkanten av Gibea, under granatappletreet i Migron. Folket som var med han, talde om lag seks hundre mann.",
@@ -22,6 +22,13 @@
         "type": "error",
         "severity": "major",
         "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
+      },
+      {
+        "text": "Saul sat i utkanten av Gibea, under granatappletreet i Migron. Folket som var med han, var om lag seks hundre mann.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Granatappletreet» var feil skrive. Frukta heiter «granateple» på nynorsk, og treet heiter då «granatepletreet».",
         "alternative": false
       }
     ]
@@ -120,11 +127,18 @@
     "bookId": 9,
     "chapterId": 14,
     "verseId": 18,
-    "text": "Saul sa til Ahia: «Ber fram Guds ark!» For Guds ark var den dagen der, og israelittane var samla.",
+    "text": "Saul sa til Ahia: «Ber fram Guds ark!» For Guds ark var den dagen hjå israelittane.",
     "versions": [
       {
         "text": "Saul sa til Ahia: «Ber fram Guds ark!» For Guds ark var den dagen hjå israelittane.",
         "explanation": "Den hebraiske teksten seier at arken var der den dagen 'og Israels søner' (וּבְנֵ֥י יִשְׂרָאֵֽל). Dette er ein vanskeleg konstruksjon, men inneber truleg at både arken og israelittane var samla der. Noverande omsetting er litt upresis."
+      },
+      {
+        "text": "Saul sa til Ahia: «Ber fram Guds ark!» For Guds ark var den dagen der, og israelittane var samla.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Og israelittane var samla» la til noko som ikkje står i grunnteksten. Han seier berre at Guds ark var hjå israelittane den dagen.",
+        "alternative": false
       }
     ]
   },

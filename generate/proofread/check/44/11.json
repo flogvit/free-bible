@@ -1,0 +1,149 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:00:21.745Z",
+ "signature": "a202a5c01d596f7d",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 14,
+    "quote": "frelst",
+    "replacement": "frelste",
+    "type": "grammar",
+    "reason": "Partisippet skal stå i fleirtal etter «verta» når subjektet er «du og heile ditt hus»."
+   },
+   {
+    "verseId": 20,
+    "quote": "dei gresktalande jødane",
+    "replacement": "dei gresktalande",
+    "type": "error",
+    "reason": "«Jødane» står ikkje i grunnteksten (Ἑλληνιστάς) og opphevar kontrasten til vers 19, der Ordet berre vart forkynt for jødar."
+   },
+   {
+    "verseId": 24,
+    "quote": "vart lagt til",
+    "replacement": "vart lagd til",
+    "type": "grammar",
+    "reason": "Partisippet av «leggja» skal samsvara med hokjønnsordet «ei mengd»: lagd."
+   },
+   {
+    "verseId": 26,
+    "quote": "dei truande",
+    "replacement": "læresveinane",
+    "type": "error",
+    "reason": "Grunnteksten har τοὺς μαθητάς, «læresveinane», ikkje «dei truande»; same ordet er rett omsett i vers 29."
+   },
+   {
+    "verseId": 28,
+    "quote": "ein stor hungersnaud",
+    "replacement": "ei stor hungersnaud",
+    "type": "grammar",
+    "reason": "«Hungersnaud» er hokjønn på nynorsk."
+   },
+   {
+    "verseId": 28,
+    "quote": "Den kom under",
+    "replacement": "Ho kom under",
+    "type": "grammar",
+    "reason": "Pronomenet skal følgja det grammatiske kjønnet til «hungersnaud», som er hokjønn: ho."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "Eg var i byen",
+    "replacement": "«Eg var i byen",
+    "type": "grammar",
+    "reason": "Hermeteiknet som opnar talen til Peter, manglar; talen vert avslutta med » i vers 17."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "i ei openberring",
+    "replacement": "i ekstase",
+    "type": "error",
+    "reason": "Gresk ἔκστασις er ein tilstand av ekstase eller henrykking, ikkje ei openberring."
+   },
+   {
+    "text": "nn",
+    "verseId": 26,
+    "quote": "dei truande",
+    "replacement": "læresveinane",
+    "type": "error",
+    "reason": "Grunnteksten har τοὺς μαθητάς, «læresveinane», ikkje «dei truande»."
+   },
+   {
+    "text": "nn",
+    "verseId": 28,
+    "quote": "ein stor hungersnaud",
+    "replacement": "ei stor hungersnaud",
+    "type": "grammar",
+    "reason": "«Hungersnaud» er hokjønn på nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 28,
+    "quote": "Den kom",
+    "replacement": "Ho kom",
+    "type": "grammar",
+    "reason": "Pronomenet viser til hokjønnsordet «hungersnaud» og skal vera «ho»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    2
+   ],
+   "verse": "Eg var i byen Jaffa og bad, og i ekstase såg eg eit syn: Noko som likna eit stort linklede, halde i dei fire hjørna, kom ned frå himmelen og nådde heilt bort til meg.",
+   "type": "error",
+   "reason": "«I ei openberring» gav att noko anna enn grunnteksten. Det greske ordet ékstasis fortel om tilstanden Peter var i då han såg synet, ikkje om ei openberring.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    3
+   ],
+   "verse": "Han skal tala ord til deg som du og heile ditt hus skal verta frelste ved.'",
+   "type": "grammar",
+   "reason": "«Frelst» stod i eintal, men subjektet «du og heile ditt hus» er fleirtal. Etter «verta» skal det då heita «frelste».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 24,
+   "confirmed": [
+    5
+   ],
+   "verse": "For han var ein god mann, full av Den Heilage Ande og tru. Og ei stor mengd menneske vart lagd til Herren.",
+   "type": "grammar",
+   "reason": "«Lagt» er inkjekjønn, men «ei stor mengd» er hokjønn. Då skal det heita «vart lagd til».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 28,
+   "confirmed": [
+    8,
+    10
+   ],
+   "verse": "Ein av dei, som heitte Agabus, stod opp og varsla ved Anden at det skulle koma ei stor hungersnaud over heile verda. Den kom under keisar Klaudius.",
+   "type": "grammar",
+   "reason": "«Ein stor hungersnaud» hadde feil kjønn. «Hungersnaud» er hokjønn på nynorsk og skal ha artikkelen «ei».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 5: «Eg var i byen» → ««Eg var i byen»: Hermeteiknet som opnar talen til Peter, manglar; talen vert avslutta med » i vers 17.",
+  "nn 20: «dei gresktalande jødane» → «dei gresktalande»: «Jødane» står ikkje i grunnteksten (Ἑλληνιστάς) og opphevar kontrasten til vers 19, der Ordet berre vart forkynt for jødar.",
+  "nn 26: «dei truande» → «læresveinane»: Grunnteksten har τοὺς μαθητάς, «læresveinane», ikkje «dei truande»; same ordet er rett omsett i vers 29.",
+  "nn 26: «dei truande» → «læresveinane»: Grunnteksten har τοὺς μαθητάς, «læresveinane», ikkje «dei truande».",
+  "nn 28: «Den kom under» → «Ho kom under»: Pronomenet skal følgja det grammatiske kjønnet til «hungersnaud», som er hokjønn: ho.",
+  "nn 28: «Den kom» → «Ho kom»: Pronomenet viser til hokjønnsordet «hungersnaud» og skal vera «ho»."
+ ],
+ "appliedAt": "2026-12-28T16:00:21.760Z",
+ "appliedSignature": "429dc3e180bccedf"
+}

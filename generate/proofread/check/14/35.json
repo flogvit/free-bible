@@ -1,0 +1,51 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:55:38.481Z",
+ "signature": "b6a2b0daa2c79782",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "var heilaga for Herren",
+    "replacement": "var heilage for Herren",
+    "type": "grammar",
+    "reason": "Fleirtal av adjektivet «heilag» er «heilage», ikkje «heilaga»."
+   },
+   {
+    "verseId": 9,
+    "quote": "Hananja",
+    "replacement": "Konanja",
+    "type": "error",
+    "reason": "Namnet er feil: grunnteksten har Konanja (Kananja), med kaf, ikkje Hananja."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "Hananja",
+    "replacement": "Konanja",
+    "type": "error",
+    "reason": "Feil navn: originalen har Konanja (כונניהו), ikke Hananja."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Konanja og brørne hans Sjemaja og Netanel, og Hasjabja, Jeiel og Josabad, leiarane for levittane, gav levittane fem tusen påskelam og fem hundre storfe.",
+   "type": "error",
+   "reason": "Namnet «Hananja» var feil. Grunnteksten har Konanja (også lese Kananja), som er eit anna namn.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 3: «var heilaga for Herren» → «var heilage for Herren»: Fleirtal av adjektivet «heilag» er «heilage», ikkje «heilaga»."
+ ],
+ "appliedAt": "2026-12-28T14:55:38.488Z",
+ "appliedSignature": "2417f9c3f8f926b7"
+}

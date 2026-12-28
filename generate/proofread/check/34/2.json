@@ -1,0 +1,179 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:46:25.892Z",
+ "signature": "478f85ec9809bf9c",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 9,
+    "quote": "helt fra sine dager",
+    "replacement": "i alle sine dager",
+    "type": "error",
+    "reason": "«Helt fra sine dager» gir ikke mening på norsk; grunnteksten sier at Ninive har vært slik så lenge byen har eksistert."
+   },
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "helt fra sine dager",
+    "replacement": "helt fra sine første dager",
+    "type": "error",
+    "reason": "«Fra sine dager» gir ikke mening på norsk; grunnteksten sier «så lenge byen har vært til»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "godt bodskap",
+    "replacement": "god bodskap",
+    "type": "grammar",
+    "reason": "«Bodskap» er hankjønn på nynorsk, så adjektivet skal vera «god»; «godt» følgjer bokmål «budskap»."
+   },
+   {
+    "verseId": 6,
+    "quote": "Dei skunda seg",
+    "replacement": "Dei skundar seg",
+    "type": "grammar",
+    "reason": "Verbet står i preteritum midt i ei skildring i presens (kallar, snublar, blir sett opp)."
+   },
+   {
+    "verseId": 6,
+    "quote": "stormangreipet",
+    "replacement": "stormtaket",
+    "type": "error",
+    "reason": "«Stormangreipet» finst ikkje som ord, og hebraisk «sokek» er eit vernetak som blir sett opp, ikkje eit angrep."
+   },
+   {
+    "verseId": 13,
+    "quote": "kvalte",
+    "replacement": "kvalde",
+    "type": "grammar",
+    "reason": "«Kvalte» er bokmål; preteritum av «kvelja» er «kvalde» på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "så vel som Israels",
+    "replacement": "slik som Israels",
+    "type": "error",
+    "reason": "Grunnteksten har ei samanlikning («som Israels stoltheit»), ikkje eit tillegg («så vel som»)."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "blinkar av stål",
+    "replacement": "blinkar som eld av stål",
+    "type": "error",
+    "reason": "Ordet «eld» (אֵשׁ) i grunnteksten er utelate."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "Dei skunda seg",
+    "replacement": "Dei skundar seg",
+    "type": "error",
+    "reason": "Fortid midt i ei skildring som elles står i notid; det skal vera presens."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "stormangreipet",
+    "replacement": "stormtaket",
+    "type": "error",
+    "reason": "«Stormangreipet» er ikkje eit ord, og grunnteksten talar om eit vernetak (סֹכֵךְ), ikkje eit angrep."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "Ho blir ført",
+    "replacement": "Ho blir avkledd og ført",
+    "type": "error",
+    "reason": "Grunnteksten har to verb, og det første (גֻּלְּתָה, «blir blotta») er utelate."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "heilt frå sine dagar",
+    "replacement": "heilt frå sine første dagar",
+    "type": "error",
+    "reason": "«Frå sine dagar» gjev ikkje meining på norsk; grunnteksten seier «så lenge byen har vore til»."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "kvalte",
+    "replacement": "kvelte",
+    "type": "grammar",
+    "reason": "«Kvalte» er bokmålsform; preteritum av «kvele» på nynorsk er «kvelte»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 9,
+   "confirmed": [
+    2
+   ],
+   "verse": "Ninive har vært som en dam full av vann helt fra sine første dager, men nå flykter de. «Stopp! Stopp!» Men ingen snur seg.",
+   "type": "error",
+   "reason": "«Helt fra sine dager» gir ikke mening på norsk. Grunnteksten sier at Ninive har vært slik så lenge byen har vært til, altså fra sine første dager.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 4,
+   "confirmed": [
+    5
+   ],
+   "verse": "Skjolda til krigarane hans er raude, soldatane er kledde i skarlak. Vognene blinkar som eld av stål den dagen dei gjer seg klare, og spyda av sypress blir svinga.",
+   "type": "error",
+   "reason": "«Blinkar av stål» utelet ordet «eld», som står i grunnteksten.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "verse": "Han kallar på dei fremste mennene sine, dei snublar på vegen. Dei skundar seg mot muren, og stormtaket blir sett opp.",
+   "type": "error",
+   "reason": "«Stormangreipet» er ikkje eit ord, og grunnteksten talar om eit vernetak som blir sett opp, ikkje eit angrep. «Skunda» stod i fortid midt i ei skildring i notid.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    11
+   ],
+   "verse": "Ninive har vore som ein dam full av vatn heilt frå sine første dagar, men no flyktar dei. «Stans! Stans!» Men ingen snur seg.",
+   "type": "error",
+   "reason": "«Heilt frå sine dagar» gjev ikkje meining på norsk. Grunnteksten seier at Ninive har vore slik så lenge byen har vore til, altså frå sine første dagar.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    13
+   ],
+   "verse": "Løva reiv i stykke nok til ungane sine og kvelte bytte for løvinnene sine. Ho fylte holene sine med rov og hia sine med rivne dyr.",
+   "type": "grammar",
+   "reason": "«Kvalte» er ei bokmålsform. På nynorsk heiter fortidsforma av «kvele» «kvelte».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 9: «helt fra sine dager» → «i alle sine dager»: «Helt fra sine dager» gir ikke mening på norsk; grunnteksten sier at Ninive har vært slik så lenge byen har eksistert.",
+  "nn 1: «godt bodskap» → «god bodskap»: «Bodskap» er hankjønn på nynorsk, så adjektivet skal vera «god»; «godt» følgjer bokmål «budskap».",
+  "nn 3: «så vel som Israels» → «slik som Israels»: Grunnteksten har ei samanlikning («som Israels stoltheit»), ikkje eit tillegg («så vel som»).",
+  "nn 8: «Ho blir ført» → «Ho blir avkledd og ført»: Grunnteksten har to verb, og det første (גֻּלְּתָה, «blir blotta») er utelate.",
+  "nn 13: «kvalte» → «kvalde»: «Kvalte» er bokmål; preteritum av «kvelja» er «kvalde» på nynorsk."
+ ],
+ "appliedAt": "2026-12-28T15:46:25.893Z",
+ "appliedSignature": "19248c565243e943"
+}

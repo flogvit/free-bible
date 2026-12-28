@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:31:13.286Z",
+ "signature": "cd6b89a7f818a106",
+ "findings": {
+  "en": [
+   {
+    "verseId": 16,
+    "quote": "five hundred rods by the measuring rod",
+    "replacement": "five hundred rods by the measuring rod, all around",
+    "type": "error",
+    "reason": "The Hebrew word סָבִיב (\"all around\") at the end of the verse is left out."
+   },
+   {
+    "verseId": 17,
+    "quote": "five hundred rods by the measuring rod",
+    "replacement": "five hundred rods by the measuring rod, all around",
+    "type": "error",
+    "reason": "The Hebrew word סָבִיב (\"all around\") at the end of the verse is left out."
+   },
+   {
+    "verseId": 16,
+    "quote": "by the measuring rod",
+    "replacement": "by the measuring rod, all around",
+    "type": "error",
+    "reason": "The Hebrew word סָבִיב (\"all around\") at the end of the verse is left out.",
+    "text": "en"
+   },
+   {
+    "verseId": 17,
+    "quote": "by the measuring rod",
+    "replacement": "by the measuring rod, all around",
+    "type": "error",
+    "reason": "The Hebrew word סָבִיב (\"all around\") at the end of the verse is left out.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 16,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "He measured the east side with the measuring rod: five hundred rods by the measuring rod, all around.",
+   "type": "error",
+   "reason": "The old wording ended with \"by the measuring rod\" and left out the last word of the Hebrew verse, which means \"all around.\"",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 17,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "He measured the north side: five hundred rods by the measuring rod, all around.",
+   "type": "error",
+   "reason": "The old wording ended with \"by the measuring rod\" and left out the last word of the Hebrew verse, which means \"all around.\"",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:31:13.289Z",
+ "appliedSignature": "7e2f030ec6e48da6"
+}

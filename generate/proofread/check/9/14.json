@@ -1,0 +1,79 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:38:42.381Z",
+ "signature": "d066ad933c73d21a",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "granatappletreet",
+    "replacement": "granatepletreet",
+    "type": "grammar",
+    "reason": "Forma «granatapple» finst ikkje i nynorsk; frukta heiter «granateple»."
+   },
+   {
+    "verseId": 20,
+    "quote": "ropa krigsropet",
+    "replacement": "samla seg",
+    "type": "error",
+    "reason": "Det hebraiske verbet (nifal av זעק) tyder at dei vart kalla saman eller samla seg; grunnteksten nemner ikkje noko krigsrop."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "granatappletreet",
+    "replacement": "granatepletreet",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet heter «granateple» på nynorsk, ikke «granatapple»."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "var den dagen der, og israelittane var samla.",
+    "replacement": "var den dagen hjå israelittane.",
+    "type": "error",
+    "reason": "«var samla» står ikke i grunnteksten, som bare sier at arken den dagen var sammen med israelittene."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "ropa krigsropet",
+    "replacement": "samla seg",
+    "type": "error",
+    "reason": "Det hebraiske verbet står i nifal og betyr å bli kalt sammen eller samle seg, ikke å rope et krigsrop."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Saul sat i utkanten av Gibea, under granatepletreet i Migron. Folket som var med han, var om lag seks hundre mann.",
+   "type": "grammar",
+   "reason": "«Granatappletreet» var feil skrive. Frukta heiter «granateple» på nynorsk, og treet heiter då «granatepletreet».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    3
+   ],
+   "verse": "Saul sa til Ahia: «Ber fram Guds ark!» For Guds ark var den dagen hjå israelittane.",
+   "type": "error",
+   "reason": "«Og israelittane var samla» la til noko som ikkje står i grunnteksten. Han seier berre at Guds ark var hjå israelittane den dagen.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 20: «ropa krigsropet» → «samla seg»: Det hebraiske verbet (nifal av זעק) tyder at dei vart kalla saman eller samla seg; grunnteksten nemner ikkje noko krigsrop.",
+  "nn 20: «ropa krigsropet» → «samla seg»: Det hebraiske verbet står i nifal og betyr å bli kalt sammen eller samle seg, ikke å rope et krigsrop."
+ ],
+ "appliedAt": "2026-12-28T14:38:42.417Z",
+ "appliedSignature": "eb178aa7a2fcb10b"
+}

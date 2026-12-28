@@ -3,7 +3,16 @@
     "bookId": 18,
     "chapterId": 33,
     "verseId": 1,
-    "text": "Men høyr no på meg, Job, lytt til orda mine!"
+    "text": "Men høyr no på meg, Job, lytt til alle orda mine!",
+    "versions": [
+      {
+        "text": "Men høyr no på meg, Job, lytt til orda mine!",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten seier «alle orda mine», men «alle» var utelate i «lytt til orda mine».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -205,19 +214,35 @@
     "bookId": 18,
     "chapterId": 33,
     "verseId": 27,
-    "text": "Han vedkjenner seg for menneska og seier: «Eg synda og fordreide det som var rett, men eg fekk ikkje att som eg fortente."
+    "text": "Han vedkjenner seg for menneska og seier: «Eg synda og fordreidde det som var rett, men eg fekk ikkje att som eg fortente.»",
+    "versions": [
+      {
+        "text": "Han vedkjenner seg for menneska og seier: «Eg synda og fordreide det som var rett, men eg fekk ikkje att som eg fortente.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Fordreide» er ikkje ei nynorsk form; fortidsforma er «fordreidde». Sitatet skal dessutan lukkast etter «fortente.», for vers 28 omtalar mannen i tredje person.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 18,
     "chapterId": 33,
     "verseId": 28,
-    "text": "Han fria sjela hans frå å gå ned i grava, og livet hans skal sjå lyset.»",
+    "text": "Han fria sjela hans frå å gå ned i grava, og livet hans skal sjå lyset.",
     "versions": [
       {
         "text": "Han fria sjela mi frå å gå ned i grava, og livet mitt skal sjå lyset.»",
         "type": "error",
         "severity": "major",
         "explanation": "Ketiv har 'נפשי' (mi sjel) og 'וחיתי' (livet mitt), men Qere (som er den autorative lesetradisjonen) har 'נַפְשׁוֹ' (sjela hans) og 'וְחַיָּתוֹ' (livet hans). Sidan konteksten er tredjepersons tale (v.27 «Han vedkjenner seg»), bør det vera konsekvent. Det er vanleg å følgja Qere her, og bruka 'hans' i staden for 'mi/mitt'."
+      },
+      {
+        "text": "Han fria sjela hans frå å gå ned i grava, og livet hans skal sjå lyset.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Verset omtalar mannen i tredje person («sjela hans», «livet hans») og høyrer ikkje med til sitatet i vers 27. Sluttteiknet etter «lyset.» stod difor i feil vers.",
+        "alternative": false
       }
     ]
   },

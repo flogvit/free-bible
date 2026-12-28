@@ -1,0 +1,204 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:17:35.515Z",
+ "signature": "337a3df413414ab2",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 2,
+    "quote": "Hellige for meg",
+    "replacement": "Hellig for meg",
+    "type": "grammar",
+    "reason": "Imperativ av verbet «å hellige» er «hellig»; «hellige» er infinitiv eller adjektiv i flertall."
+   },
+   {
+    "verseId": 17,
+    "quote": "Folket kunne angre",
+    "replacement": "Folket kan angre",
+    "type": "grammar",
+    "reason": "Preteritum «kunne» stemmer ikke med presens «når de ser» i samme setning."
+   },
+   {
+    "text": "nb",
+    "verseId": 2,
+    "quote": "Hellige for meg",
+    "replacement": "Hellig for meg",
+    "type": "grammar",
+    "reason": "Imperativ av verbet «å hellige» er «hellig», ikke «hellige»."
+   },
+   {
+    "text": "nb",
+    "verseId": 3,
+    "quote": "derfra",
+    "replacement": "herfra",
+    "type": "error",
+    "reason": "Grunnteksten har «miZZeh», som betyr «herfra», ikke «derfra»."
+   },
+   {
+    "text": "nb",
+    "verseId": 17,
+    "quote": "Folket kunne angre",
+    "replacement": "Folket kan angre",
+    "type": "grammar",
+    "reason": "Preteritum «kunne» passer ikke sammen med presens «når de ser» i samme setning."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 12,
+    "quote": "Kvart førstefødde hannkjønn",
+    "replacement": "Kvart førstefødt hannkjønn",
+    "type": "grammar",
+    "reason": "Etter «kvart» skal adjektivet stå i ubunden form inkjekjønn: «førstefødt»."
+   },
+   {
+    "verseId": 13,
+    "quote": "Kvar førstefødde",
+    "replacement": "Kvar førstefødd",
+    "type": "grammar",
+    "reason": "Etter «kvar» skal adjektivet stå i ubunden form eintal: «førstefødd»."
+   },
+   {
+    "verseId": 13,
+    "quote": "kvart førstefødde menneskebarn",
+    "replacement": "kvart førstefødt menneskebarn",
+    "type": "grammar",
+    "reason": "Etter «kvart» skal adjektivet stå i ubunden form inkjekjønn: «førstefødt»."
+   },
+   {
+    "verseId": 17,
+    "quote": "endå den var nærast",
+    "replacement": "endå han var nærast",
+    "type": "grammar",
+    "reason": "«Vegen» er hankjønn og skal visast til med «han», ikkje «den»."
+   },
+   {
+    "verseId": 19,
+    "quote": "ei høgtidleg eid",
+    "replacement": "ein høgtidleg eid",
+    "type": "grammar",
+    "reason": "«Eid» er hankjønn og skal ha artikkelen «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "slik han lova deg og fedrane dine",
+    "replacement": "slik han svor for deg og fedrane dine",
+    "type": "error",
+    "reason": "Grunnteksten seier at Herren svor (nisjba), men eiden er borte når det berre står «lova»."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "Kvart førstefødde hannkjønn",
+    "replacement": "Kvart førstefødt hannkjønn",
+    "type": "grammar",
+    "reason": "Etter «kvart» skal adjektivet stå i ubunden form inkjekjønn: «førstefødt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "Kvar førstefødde av eit esel",
+    "replacement": "Kvart førstefødt esel",
+    "type": "grammar",
+    "reason": "Etter «kvar/kvart» skal adjektivet ha ubunden form, og «esel» er inkjekjønn, som «det» seinare i verset viser til."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "kvart førstefødde menneskebarn",
+    "replacement": "kvart førstefødt menneskebarn",
+    "type": "grammar",
+    "reason": "Etter «kvart» skal adjektivet stå i ubunden form inkjekjønn: «førstefødt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "endå den var nærast",
+    "replacement": "endå han var nærast",
+    "type": "grammar",
+    "reason": "«Vegen» er hankjønn og skal visast til med «han» på nynorsk, ikkje «den»."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "ei høgtidleg eid",
+    "replacement": "ein høgtidleg eid",
+    "type": "grammar",
+    "reason": "«Eid» er hankjønn på nynorsk og skal ha artikkelen «ein»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "«Hellig for meg alle førstefødte, alt som åpner mors liv blant Israels barn, både av mennesker og fe. De tilhører meg.»",
+   "type": "grammar",
+   "reason": "«Hellige for meg» var feil bøyning. Verset er en befaling, og imperativ av «å hellige» heter «hellig».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    6
+   ],
+   "verse": "Når Herren fører deg inn i landet til kanaanearane, slik han svor for deg og fedrane dine, og gjev det til deg,",
+   "type": "error",
+   "reason": "«slik han lova deg» utelét eiden. Grunnteksten seier at Herren svor, slik det òg står i vers 5.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "då skal du gje til Herren alt som opnar morslivet. Kvart førstefødt hannkjønn av feet ditt høyrer Herren til.",
+   "type": "grammar",
+   "reason": "«Kvart førstefødde hannkjønn» hadde feil bøying. Etter «kvart» skal adjektivet stå i ubunden form inkjekjønn: «førstefødt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    10,
+    11,
+    12
+   ],
+   "verse": "Kvart førstefødt esel skal du løysa ut med eit lam, og om du ikkje løyser det ut, skal du bryta nakken på det. Men kvart førstefødt menneskebarn blant sønene dine skal du løysa ut.",
+   "type": "grammar",
+   "reason": "«Kvar førstefødde av eit esel» og «kvart førstefødde menneskebarn» hadde feil bøying. Etter «kvar» og «kvart» skal adjektivet stå i ubunden form, og både «esel» og «menneskebarn» er inkjekjønn.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    15,
+    16
+   ],
+   "verse": "Moses tok med seg beina til Josef, for Josef hadde teke ein høgtidleg eid av Israels born og sagt: «Gud skal sanneleg sjå til dykk, og då skal de føra beina mine med dykk herfrå.»",
+   "type": "grammar",
+   "reason": "«ei høgtidleg eid» hadde feil kjønn. «Eid» er ikkje hokjønn, men hankjønn i denne tydinga, og skal ha artikkelen «ein».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 3: «derfra» → «herfra»: Grunnteksten har «miZZeh», som betyr «herfra», ikke «derfra».",
+  "nb 17: «Folket kunne angre» → «Folket kan angre»: Preteritum «kunne» stemmer ikke med presens «når de ser» i samme setning.",
+  "nb 17: «Folket kunne angre» → «Folket kan angre»: Preteritum «kunne» passer ikke sammen med presens «når de ser» i samme setning.",
+  "nn 13: «Kvar førstefødde» → «Kvar førstefødd»: Etter «kvar» skal adjektivet stå i ubunden form eintal: «førstefødd».",
+  "nn 17: «endå den var nærast» → «endå han var nærast»: «Vegen» er hankjønn og skal visast til med «han», ikkje «den».",
+  "nn 17: «endå den var nærast» → «endå han var nærast»: «Vegen» er hankjønn og skal visast til med «han» på nynorsk, ikkje «den»."
+ ],
+ "appliedAt": "2026-12-28T14:17:35.519Z",
+ "appliedSignature": "d6b5c3a93d6c9e2f"
+}

@@ -1,0 +1,125 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:48:20.075Z",
+ "signature": "2f59eeceef45b0de",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 1,
+    "quote": "midt iblant deg",
+    "replacement": "midt i deg",
+    "type": "grammar",
+    "reason": "«Iblant» krever flertall og kan ikke stå til entallsformen «deg», som her er byen Jerusalem."
+   },
+   {
+    "verseId": 5,
+    "quote": "i Judas kong Ussias dager",
+    "replacement": "i de dagene da Ussia var konge i Juda",
+    "type": "grammar",
+    "reason": "«Judas kong Ussias dager» er en ugrammatisk genitivskonstruksjon, for tittelen «kong» kan ikke stå slik etter en genitiv."
+   },
+   {
+    "verseId": 18,
+    "quote": "ikke kommer – over dem som ikke får regn – skal plagen ramme dem",
+    "replacement": "ikke kommer, skal det heller ikke komme regn over dem. Da skal plagen ramme dem",
+    "type": "error",
+    "reason": "Grunnteksten har en egen utsagnssetning om at det ikke skal komme regn over dem, men oversettelsen gjør den til et innskudd som bryter setningen og endrer meningen."
+   },
+   {
+    "text": "nb",
+    "verseId": 5,
+    "quote": "i Judas kong Ussias dager",
+    "replacement": "i de dagene da Ussia var konge i Juda",
+    "type": "grammar",
+    "reason": "«Judas kong Ussias dager» er ugrammatisk, for kortformen «kong» kan ikke stå etter en genitiv."
+   },
+   {
+    "text": "nb",
+    "verseId": 18,
+    "quote": "kommer – over dem som ikke får regn – skal plagen ramme dem",
+    "replacement": "kommer, skal det heller ikke komme regn over dem. Plagen skal ramme dem",
+    "type": "error",
+    "reason": "Innskuddet gjør setningen usammenhengende og gjør følgen «heller ikke over dem (skal det komme regn)» om til en beskrivelse av hvem de er."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "nokon forbanning",
+    "replacement": "noka forbanning",
+    "type": "grammar",
+    "reason": "«Forbanning» er hokjønn, så det må heita «noka», ikkje «nokon»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "til den gamle porten,",
+    "replacement": "til staden der den gamle porten var,",
+    "type": "error",
+    "reason": "Ordet for «staden» (מְקוֹם) er utelatt; grunnteksten nevner stedet der porten var, ikke selve porten."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1
+   ],
+   "verse": "Se, det kommer en dag for Herren, da byttet ditt skal deles i din midte.",
+   "type": "grammar",
+   "reason": "«Midt iblant deg» var feil språk, for «iblant» krever flertall og kan ikke stå til entallsordet «deg», som her er byen Jerusalem.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 5,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Dere skal flykte gjennom min fjellkløft, for fjellkløften skal nå helt til Asal. Dere skal flykte slik dere flyktet fra jordskjelvet i de dagene da Ussia var konge i Juda. Da skal Herren min Gud komme, og alle de hellige med deg.",
+   "type": "grammar",
+   "reason": "«I Judas kong Ussias dager» var ugrammatisk, for kortformen «kong» kan ikke stå etter genitiven «Judas».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 18,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Og hvis Egypts slekt ikke drar opp og ikke kommer, skal det heller ikke komme regn over dem. Da skal plagen ramme dem, den plagen Herren slår de folkeslagene med som ikke drar opp for å feire løvhyttefesten.",
+   "type": "error",
+   "reason": "Innskuddet «– over dem som ikke får regn –» brøt setningen og gjorde det uteblitte regnet til en beskrivelse av folket. I grunnteksten er det en følge av at de ikke drar opp.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    6
+   ],
+   "verse": "Heile landet skal verta som Araba-sletta, frå Geba til Rimmon sør for Jerusalem. Men byen skal vera høgt heva og liggja på sin stad, frå Benjaminporten til staden der den gamle porten var, til Hjørneporten, og frå Hananeltårnet til kongens vinpresser.",
+   "type": "error",
+   "reason": "«Til den gamle porten» utelét ordet for «staden». Grunnteksten nemner staden der den gamle porten var, ikkje berre porten.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    7
+   ],
+   "verse": "Dei skal bu der, og det skal aldri meir vera noka forbanning. Jerusalem skal liggja trygt.",
+   "type": "grammar",
+   "reason": "«Nokon forbanning» hadde feil kjønn. «Forbanning» er hokjønn og skal ha «noka».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:48:20.077Z",
+ "appliedSignature": "1c5c971ace03cd37"
+}

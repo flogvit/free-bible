@@ -47,13 +47,20 @@
     "bookId": 23,
     "chapterId": 16,
     "verseId": 5,
-    "text": "Då skal ein trone bli grunnfest i nåde, og på han skal det sitja ein i truskap, i Davids telt, ein som dømer og søkjer rett og er snøgg til rettferd.",
+    "text": "Då skal ei trone bli grunnfest i nåde, og på trona skal det sitja ein i truskap, i Davids telt, ein som dømer og søkjer rett og er snøgg til rettferd.",
     "versions": [
       {
         "text": "Då skal ein kongsstol bli grunnfest i trufast kjærleik, og på han skal det sitja ein i truskap, i Davids telt, ein som dømer og søkjer rett og er snøgg til rettferd.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske «חֶסֶד» (hesed) er betre omsett med «nåde» i denne konteksten, som er det sentrale teologiske omgrepet. «Trufast kjærleik» er ein mogleg omsetjing, men «nåde» er meir presist i ein messiansk kontekst. «Kongsstol» kan forenklast til «trone» (כִּסֵּא) som er meir direkte og lettlese."
+      },
+      {
+        "text": "Då skal ein trone bli grunnfest i nåde, og på han skal det sitja ein i truskap, i Davids telt, ein som dømer og søkjer rett og er snøgg til rettferd.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det stod «ein trone» og «på han», men «trone» er hokjønn på nynorsk. Difor heiter det «ei trone», og «på han» er retta til «på trona».",
+        "alternative": false
       }
     ]
   },
@@ -61,11 +68,18 @@
     "bookId": 23,
     "chapterId": 16,
     "verseId": 6,
-    "text": "Vi har høyrt om Moabs hovmod, kor ovleg stort det er, om storlåten hans og ovmotet og vreiden. Tomt skryt er det!",
+    "text": "Vi har høyrt om Moabs hovmod, kor ovleg stort det er, om storlætet hans og ovmotet og vreiden. Tomt skryt er det!",
     "versions": [
       {
         "text": "Vi har høyrt om Moabs hovmod, kor ovleg stort det er, om storlåten hans og ovmotet og raseriet. Tomt skryt er det!",
         "explanation": "Det hebraiske «עֶבְרָה» (evra) tyder 'vreide/harme' meir enn 'raseri'. «Vreiden» passar betre og har meir naturleg rytme i nynorsk."
+      },
+      {
+        "text": "Vi har høyrt om Moabs hovmod, kor ovleg stort det er, om storlåten hans og ovmotet og vreiden. Tomt skryt er det!",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det stod «storlåten hans», men «storlåten» er eit adjektiv og kan ikkje stå som substantiv her. Substantivet heiter «storlæte», i bunden form «storlætet».",
+        "alternative": false
       }
     ]
   },
@@ -91,11 +105,18 @@
     "bookId": 23,
     "chapterId": 16,
     "verseId": 9,
-    "text": "Difor gret eg med Jasers gråt over vintreet i Sibma. Eg væter deg med tårene mine, Hesjbon og Elale! For over frukthaustinga di og kornhaustinga di har kampropet falle.",
+    "text": "Difor græt eg med Jasers gråt over vintreet i Sibma. Eg væter deg med tårene mine, Hesjbon og Elale! For over frukthaustinga di og kornhaustinga di har kampropet falle.",
     "versions": [
       {
         "text": "Difor gret eg som Jaser gret over vintreet i Sibma. Eg væter deg med tårene mine, Hesjbon og Elale! For over frukthaustinga di og kornhaustinga di har kampropet falle.",
         "explanation": "«בִּבְכִי יַעְזֵר» tyder meir 'med Jasers gråt' enn 'som Jaser gret'. Profeten gret med same gråt som Jaser, ikkje berre på same måte."
+      },
+      {
+        "text": "Difor gret eg med Jasers gråt over vintreet i Sibma. Eg væter deg med tårene mine, Hesjbon og Elale! For over frukthaustinga di og kornhaustinga di har kampropet falle.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Det stod «gret eg», som er fortid, men i grunnteksten går gråten føre seg no, slik «væter» i same verset òg viser. Notidsforma er «græt».",
+        "alternative": false
       }
     ]
   },
@@ -123,11 +144,18 @@
     "bookId": 23,
     "chapterId": 16,
     "verseId": 12,
-    "text": "Og det skal skje: Når Moab slit seg ut på offerhaugen og går til heilagdomen sin for å be, skal han ikkje makte noko.",
+    "text": "Og det skal skje: Når Moab syner seg, når han slit seg ut på offerhaugen og går til heilagdomen sin for å be, skal han ikkje makte noko.",
     "versions": [
       {
         "text": "Og det skal skje: Når Moab viser seg og slitar seg ut på offerhaugen, og går til heilagdomen sin for å be, så skal han ikkje makte noko.",
         "explanation": "«נִרְאָה» (viser seg) og «נִלְאָה» (vert trøytt/slitar seg ut) er to sider av same handling. Oversettinga kan forenklast for betre flyt. «Så» er overflødig."
+      },
+      {
+        "text": "Og det skal skje: Når Moab slit seg ut på offerhaugen og går til heilagdomen sin for å be, skal han ikkje makte noko.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Det stod berre «Når Moab slit seg ut», og leddet «når Moab syner seg» i grunnteksten var utelate. No er det teke med.",
+        "alternative": false
       }
     ]
   },

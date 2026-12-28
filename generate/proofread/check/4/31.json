@@ -1,0 +1,161 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:27:20.718Z",
+ "signature": "c2abc0a9293887f1",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 34,
+    "quote": "sekstién tusen",
+    "replacement": "sekstiett tusen",
+    "type": "grammar",
+    "reason": "«Tusen» er intetkjønn, så tallordet foran skal ha intetkjønnsformen «sekstiett» (jf. «ett tusen»)."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 16,
+    "quote": "ein plage",
+    "replacement": "ei plage",
+    "type": "grammar",
+    "reason": "«Plage» er hokjønn på nynorsk, så artikkelen skal vera «ei»."
+   },
+   {
+    "verseId": 18,
+    "quote": "kan de la leva",
+    "replacement": "kan de la leva for dykk sjølve",
+    "type": "error",
+    "reason": "Leddet «for dykk» (לָכֶם) i grunnteksten er utelate."
+   },
+   {
+    "verseId": 28,
+    "quote": "ein avgift",
+    "replacement": "ei avgift",
+    "type": "grammar",
+    "reason": "«Avgift» er hokjønn på nynorsk, så artikkelen skal vera «ei»."
+   },
+   {
+    "verseId": 50,
+    "quote": "armringer",
+    "replacement": "armringar",
+    "type": "grammar",
+    "reason": "«Ring» er hankjønn og får fleirtal på -ar på nynorsk; «armringer» er bokmål."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "frå dei tusen i Israel",
+    "replacement": "frå tusena i Israel",
+    "type": "error",
+    "reason": "Grunnteksten har fleirtal, «Israels tusen(er)» (ættene), medan «dei tusen» seier at det berre var tusen i Israel."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "ein plage",
+    "replacement": "ei plage",
+    "type": "grammar",
+    "reason": "«Plage» er hokjønn på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "la leva",
+    "replacement": "la leva for dykk sjølve",
+    "type": "error",
+    "reason": "Leddet לָכֶם («for dykk sjølve») er utelate."
+   },
+   {
+    "text": "nn",
+    "verseId": 28,
+    "quote": "ein avgift",
+    "replacement": "ei avgift",
+    "type": "grammar",
+    "reason": "«Avgift» er hokjønn på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 50,
+    "quote": "armringer",
+    "replacement": "armringar",
+    "type": "grammar",
+    "reason": "«Armring» er hankjønn og heiter «armringar» i fleirtal på nynorsk; «armringer» er bokmål."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 34,
+   "confirmed": [
+    1
+   ],
+   "verse": "sekstiett tusen esler,",
+   "type": "grammar",
+   "reason": "«Tusen» er intetkjønn, så tallordet foran skal ha intetkjønnsform. «Sekstién tusen» er derfor rettet til «sekstiett tusen».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    2
+   ],
+   "verse": "Så vart det mønstra ut frå tusena i Israel tusen mann frå kvar stamme, tolv tusen væpna krigarar.",
+   "type": "error",
+   "reason": "«Dei tusen i Israel» kunne forståast som om det berre var tusen mann i Israel. Grunnteksten har fleirtal og talar om tusena i Israel, som dei tolv tusen vart mønstra ut frå.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Det var jo dei som etter råd frå Bileam fekk israelittane til å vera trulause mot Herren i Peor-saka, så det kom ei plage over Herrens forsamling.",
+   "type": "grammar",
+   "reason": "«Plage» er hokjønn på nynorsk, så «ein plage» er retta til «ei plage».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Men alle jentene som ikkje har lege med nokon mann, kan de la leva for dykk sjølve.",
+   "type": "error",
+   "reason": "Den gamle teksten sa berre «kan de la leva» og utelét leddet «for dykk», som står i grunnteksten.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 28,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Frå krigarane som var med i striden, skal du ta ei avgift til Herren: eitt av kvart fem hundre, både av menneske, storfe, esel og småfe.",
+   "type": "grammar",
+   "reason": "«Avgift» er hokjønn på nynorsk, så «ein avgift» er retta til «ei avgift».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 50,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Difor vil vi bera fram ei offergåve for Herren, det kvar mann har funne av gullsaker: armband, armringar, signetringar, øyreringar og halssmykke, for å gjera soning for oss sjølve framfor Herren.»",
+   "type": "grammar",
+   "reason": "«Armringer» er bokmålsform. På nynorsk heiter det «armringar» i fleirtal.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:27:20.722Z",
+ "appliedSignature": "3a89fe6451409e0d"
+}

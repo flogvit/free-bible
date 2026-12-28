@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:17:08.974Z",
+ "signature": "7716191f831f6168",
+ "findings": {
+  "en": [
+   {
+    "verseId": 10,
+    "quote": "my father's waist.'",
+    "replacement": "my father's waist.",
+    "type": "grammar",
+    "reason": "The inner speech that the king is told to deliver continues through verse 11, so the single quotation mark must not close here."
+   },
+   {
+    "verseId": 11,
+    "quote": "with scorpions.\"",
+    "replacement": "with scorpions.'\"",
+    "type": "grammar",
+    "reason": "The inner speech begun in verse 10 ends here, so its closing single quotation mark is missing before the double one."
+   },
+   {
+    "verseId": 10,
+    "quote": "waist.'",
+    "replacement": "waist.",
+    "type": "grammar",
+    "reason": "The inner speech dictated to Rehoboam continues through verse 11, so the single quotation mark must not close here.",
+    "text": "en"
+   },
+   {
+    "verseId": 11,
+    "quote": "with scorpions.\"",
+    "replacement": "with scorpions.'\"",
+    "type": "grammar",
+    "reason": "The inner speech dictated to Rehoboam ends here, so its closing single quotation mark belongs before the closing double quotation mark.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 10,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "The young men who had grown up with him replied, \"Tell these people who said to you, 'Your father made our yoke heavy; now lighten it for us'—tell them this: 'My little finger is thicker than my father's waist.",
+   "type": "grammar",
+   "reason": "The single quotation mark after \"my father's waist.'\" closed the king's dictated speech too early. That speech continues through verse 11.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 11,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Now then, my father loaded you with a heavy yoke; I will add to your yoke. My father disciplined you with whips; I will discipline you with scorpions.'\"",
+   "type": "grammar",
+   "reason": "The dictated speech that begins in verse 10 ends here, but \"with scorpions.\"\" had only the closing double quotation mark. The closing single quotation mark was missing.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:17:08.974Z",
+ "appliedSignature": "07c1ad5c426b7448"
+}

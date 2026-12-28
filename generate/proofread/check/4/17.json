@@ -1,0 +1,270 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:25:54.767Z",
+ "signature": "f3058ec11f1426e4",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 2,
+    "quote": "Si til presten Elasar",
+    "replacement": "«Si til presten Elasar",
+    "type": "grammar",
+    "reason": "Herrens direkte tale begynner her, men åpnende anførselstegn mangler, i motsetning til i resten av kapitlet."
+   },
+   {
+    "verseId": 3,
+    "quote": "et tegn for Israels barn.",
+    "replacement": "et tegn for Israels barn.»",
+    "type": "grammar",
+    "reason": "Herrens tale fra vers 2 slutter her, men avsluttende anførselstegn mangler."
+   },
+   {
+    "verseId": 4,
+    "quote": "kopperbolene",
+    "replacement": "kopperbollene",
+    "type": "grammar",
+    "reason": "Feilstaving: «bolle» heter «bollene» med to l-er i bestemt form flertall."
+   },
+   {
+    "verseId": 5,
+    "quote": "og ikke bli som Korah",
+    "replacement": "og bli som Korah",
+    "type": "error",
+    "reason": "«Ingen» nekter allerede hele leddet, så «ikke» gir dobbel nektelse og snur meningen."
+   },
+   {
+    "verseId": 23,
+    "quote": "satt blomster",
+    "replacement": "satt knopper, slått ut i blomst",
+    "type": "error",
+    "reason": "Grunnteksten har fire ledd (spirte, satte knopper, blomstret, bar mandler), men ett av dem er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 2,
+    "quote": "Si til presten",
+    "replacement": "«Si til presten",
+    "type": "grammar",
+    "reason": "Anførselstegnet som åpner Herrens tale etter «og sa:» i vers 1, mangler."
+   },
+   {
+    "text": "nb",
+    "verseId": 3,
+    "quote": "tegn for Israels barn.",
+    "replacement": "tegn for Israels barn.»",
+    "type": "grammar",
+    "reason": "Anførselstegnet som avslutter Herrens tale fra vers 2, mangler."
+   },
+   {
+    "text": "nb",
+    "verseId": 4,
+    "quote": "kopperbolene",
+    "replacement": "kobberbollene",
+    "type": "grammar",
+    "reason": "Feilskriving: «bolle» har dobbel l, så bestemt form flertall er «bollene»."
+   },
+   {
+    "text": "nb",
+    "verseId": 20,
+    "quote": "barns klager som de retter",
+    "replacement": "barns klager mot meg, klagene som de retter",
+    "type": "error",
+    "reason": "Grunntekstens «מֵעָלַי» («fra meg / mot meg») er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "glopanene",
+    "replacement": "glopannene",
+    "type": "grammar",
+    "reason": "Skrivefeil: bunden form fleirtal av «glopanne» er «glopannene», med to n-ar etter a."
+   },
+   {
+    "verseId": 3,
+    "quote": "Glopanene",
+    "replacement": "Glopannene",
+    "type": "grammar",
+    "reason": "Skrivefeil: bunden form fleirtal av «glopanne» er «glopannene», med to n-ar etter a."
+   },
+   {
+    "verseId": 4,
+    "quote": "koparglopanene",
+    "replacement": "koparglopannene",
+    "type": "grammar",
+    "reason": "Skrivefeil: bunden form fleirtal av «glopanne» er «glopannene», med to n-ar etter a."
+   },
+   {
+    "verseId": 10,
+    "quote": "eit augneblink",
+    "replacement": "ein augneblink",
+    "type": "grammar",
+    "reason": "Feil kjønn: «augneblink» er hankjønn på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "glopanene",
+    "replacement": "glopannene",
+    "type": "grammar",
+    "reason": "Feilskriving: «panne» har dobbel n, så bunden form fleirtal er «glopannene»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "Glopanene",
+    "replacement": "Glopannene",
+    "type": "grammar",
+    "reason": "Feilskriving: «panne» har dobbel n, så bunden form fleirtal er «glopannene»."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "koparglopanene",
+    "replacement": "koparglopannene",
+    "type": "grammar",
+    "reason": "Feilskriving: «panne» har dobbel n, så bunden form fleirtal er «glopannene»."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "og han hamra dei ut",
+    "replacement": "og dei vart hamra ut",
+    "type": "error",
+    "reason": "Verbet står i fleirtal i grunnteksten («dei hamra dei ut»), så det er ikkje Eleasar åleine som hamrar."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "eit augneblink",
+    "replacement": "ein augneblink",
+    "type": "grammar",
+    "reason": "«Augneblink» er hankjønn på nynorsk og skal ha artikkelen «ein»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "«Si til presten Elasar, sønn av Aron, at han skal ta opp ildbollene fra branntomten og spre glørne langt bort, for de er blitt hellige.",
+   "type": "grammar",
+   "reason": "Anførselstegnet som åpner Herrens tale, manglet foran «Si til presten Elasar».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 3,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Ildbollene til disse synderne som mistet livet, skal hamres til plater som belegg for alteret. For de bar dem fram for Herrens ansikt, og de ble hellige. De skal være et tegn for Israels barn.»",
+   "type": "grammar",
+   "reason": "Herrens tale fra vers 2 slutter her, men anførselstegnet manglet etter «et tegn for Israels barn.»",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 4,
+   "confirmed": [
+    5
+   ],
+   "verse": "Presten Elasar tok kopperbollene som de som var brent opp, hadde båret fram, og de ble hamret ut til belegg for alteret.",
+   "type": "grammar",
+   "reason": "«kopperbolene» var en skrivefeil. Ordet «bolle» har to l-er, også i «kopperbollene».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 5,
+   "confirmed": [
+    7
+   ],
+   "verse": "Dette skulle være et minne for Israels barn, for at ingen fremmed som ikke er av Arons ætt, skulle tre fram og brenne røkelse for Herrens ansikt, og bli som Korah og hans flokk, slik Herren hadde talt til ham ved Moses' hånd.",
+   "type": "error",
+   "reason": "«ingen fremmed … skulle … ikke bli som Korah» hadde dobbel nektelse og sa det motsatte av det som er ment. Meningen er at ingen skal tre fram og lide samme skjebne som Korah.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 20,
+   "confirmed": [
+    8
+   ],
+   "verse": "Den mannens stav som jeg velger, skal blomstre. Slik vil jeg bringe til taushet Israels barns klager mot meg, klagene som de retter mot dere.»",
+   "type": "error",
+   "reason": "«Israels barns klager som de retter mot dere» utelot et ledd i grunnteksten. Der sier Herren at klagene også rammer ham selv.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 23,
+   "confirmed": [
+    9
+   ],
+   "verse": "Dagen etter gikk Moses inn i vitnesbyrdets telt, og se, Arons stav, den for Levis hus, hadde sprunget ut, satt knopper, slått ut i blomst og båret modne mandler.",
+   "type": "error",
+   "reason": "«sprunget ut, satt blomster og båret modne mandler» hadde bare tre ledd. Grunnteksten har fire: Staven spirte, satte knopper, blomstret og bar mandler.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    10,
+    11
+   ],
+   "verse": "«Sei til Eleasar, son til Aron, presten, at han skal ta opp glopannene frå brannstaden og kaste glørne langt bort, for dei er heilage.",
+   "type": "grammar",
+   "reason": "«glopanene» var ein skrivefeil. Bunden form fleirtal av «glopanne» er «glopannene».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    12,
+    13
+   ],
+   "verse": "Glopannene til desse syndarane som det kosta livet, skal dei hamre ut til plater som kledning for altaret. For dei bar dei fram for Herren, og dei vart heilage. Dei skal vere eit teikn for Israels born.»",
+   "type": "grammar",
+   "reason": "«Glopanene» var ein skrivefeil. Bunden form fleirtal av «glopanne» er «glopannene».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 4,
+   "confirmed": [
+    14,
+    15,
+    16
+   ],
+   "verse": "Så tok Eleasar, presten, koparglopannene som dei oppbrende hadde bore fram, og dei vart hamra ut til kledning for altaret.",
+   "type": "error",
+   "reason": "«han hamra dei ut» sa at Eleasar gjorde arbeidet åleine, men grunnteksten har fleirtal: «dei hamra dei ut». «koparglopanene» var dessutan ein skrivefeil for «koparglopannene».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    17,
+    18
+   ],
+   "verse": "«Gå bort frå denne forsamlinga, så eg kan gjere ende på dei i ein augneblink!» Då kasta dei seg ned med andletet mot jorda.",
+   "type": "grammar",
+   "reason": "«eit augneblink» hadde feil kjønn. «Augneblink» er hankjønn og skal ha «ein».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 4: «kopperbolene» → «kobberbollene»: Feilskriving: «bolle» har dobbel l, så bestemt form flertall er «bollene»."
+ ],
+ "appliedAt": "2026-12-28T14:25:54.768Z",
+ "appliedSignature": "4d35a8b13b4f300f"
+}

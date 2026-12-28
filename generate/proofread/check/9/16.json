@@ -1,0 +1,108 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:38:21.181Z",
+ "signature": "b669c4119cfd0a23",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 15,
+    "quote": "redsel.»",
+    "replacement": "redsel.",
+    "type": "grammar",
+    "reason": "Tjenernes replikk fortsetter i vers 16, så anførselstegnet skal ikke lukkes her."
+   },
+   {
+    "verseId": 16,
+    "quote": "«La vår herre",
+    "replacement": "La vår herre",
+    "type": "grammar",
+    "reason": "Replikken fra vers 15 fortsetter uten avbrudd, så det skal ikke åpnes nytt anførselstegn her."
+   },
+   {
+    "verseId": 17,
+    "quote": "spiller godt og før",
+    "replacement": "spiller godt, og før",
+    "type": "grammar",
+    "reason": "Det mangler komma etter den innskutte relativsetningen «som spiller godt»."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "for eg har sett ut ein konge",
+    "replacement": "for eg har sett meg ut ein konge",
+    "type": "error",
+    "reason": "Grunntekstens «for meg» (לִי) mangler: Herren har sett seg ut en konge."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "og du skal salva den",
+    "replacement": "og du skal salva for meg den",
+    "type": "error",
+    "reason": "Grunntekstens «for meg» (לִי) er utelatt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    1
+   ],
+   "verse": "Sauls tjenere sa til ham: «Se, en ond ånd fra Gud slår deg med redsel.",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «redsel.» lukket replikken for tidlig. Tjenerne fortsetter å tale i vers 16.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 16,
+   "confirmed": [
+    2
+   ],
+   "verse": "La vår herre si det, så skal dine tjenere som står foran deg, søke etter en mann som kan spille på harpe. Når den onde ånden fra Gud kommer over deg, kan han spille, og det vil bli bedre med deg.»",
+   "type": "grammar",
+   "reason": "Det sto et nytt anførselstegn foran «La vår herre», enda replikken fra vers 15 fortsetter uten avbrudd.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 17,
+   "confirmed": [
+    3
+   ],
+   "verse": "Saul sa til tjenerne sine: «Finn meg en mann som spiller godt, og før ham til meg.»",
+   "type": "grammar",
+   "reason": "I «en mann som spiller godt og før ham til meg» manglet kommaet som skal stå etter den innskutte leddsetningen «som spiller godt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    4
+   ],
+   "verse": "Herren sa til Samuel: «Kor lenge vil du sørgja over Saul, når eg har forkasta han som konge over Israel? Fyll hornet ditt med olje og gå! Eg sender deg til Isai i Betlehem, for eg har sett meg ut ein konge blant sønene hans.»",
+   "type": "error",
+   "reason": "«Eg har sett ut ein konge» utelét «for meg» i grunnteksten. Herren seier at han har sett seg ut ein konge.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    5
+   ],
+   "verse": "«Så skal du be Isai koma til offeret. Eg vil visa deg kva du skal gjera, og du skal salva for meg den eg seier til deg.»",
+   "type": "error",
+   "reason": "«Du skal salva den eg seier til deg» utelét «for meg» i grunnteksten. Salvinga skal skje for Herren.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:38:21.204Z",
+ "appliedSignature": "12622ddb910cd9ef"
+}

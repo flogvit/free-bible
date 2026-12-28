@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:32:18.902Z",
+ "signature": "d87d368337c5c517",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 11,
+    "quote": "Det skjedde da",
+    "replacement": "Da",
+    "type": "grammar",
+    "reason": "Setningen er ugrammatisk sammen med vers 12: «Det skjedde da …» kan ikke følges av «dro Jeremia ut», så leddsetningen må begynne med «Da»."
+   },
+   {
+    "verseId": 11,
+    "quote": "faraos hær:",
+    "replacement": "faraos hær,",
+    "type": "grammar",
+    "reason": "Leddsetningen fortsetter direkte i hovedsetningen i vers 12 og skal ha komma, ikke kolon."
+   },
+   {
+    "text": "nb",
+    "verseId": 11,
+    "quote": "Det skjedde da den kaldeiske hæren hadde trukket seg tilbake fra Jerusalem på grunn av faraos hær:",
+    "replacement": "Da den kaldeiske hæren hadde trukket seg tilbake fra Jerusalem på grunn av faraos hær,",
+    "type": "grammar",
+    "reason": "Setningen henger ikke sammen med fortsettelsen «dro Jeremia ut» i vers 12; leddsetningen må stå først uten «Det skjedde» og med komma."
+   },
+   {
+    "text": "nb",
+    "verseId": 16,
+    "quote": "cisternehuset",
+    "replacement": "sisternehuset",
+    "type": "grammar",
+    "reason": "Ordet skrives «sisterne» med s i offisiell bokmålsrettskrivning."
+   }
+  ],
+  "nn": []
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 11,
+   "confirmed": [
+    1,
+    2,
+    3
+   ],
+   "verse": "Da den kaldeiske hæren hadde trukket seg tilbake fra Jerusalem på grunn av faraos hær,",
+   "type": "grammar",
+   "reason": "«Det skjedde da …» med kolon etter «faraos hær» hang ikke grammatisk sammen med fortsettelsen «dro Jeremia ut» i vers 12. Leddsetningen begynner nå med «Da» og slutter med komma, så de to versene blir én hel setning.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 16: «cisternehuset» → «sisternehuset»: Ordet skrives «sisterne» med s i offisiell bokmålsrettskrivning."
+ ],
+ "appliedAt": "2026-12-28T15:32:18.903Z",
+ "appliedSignature": "5bb2906696b4250a"
+}

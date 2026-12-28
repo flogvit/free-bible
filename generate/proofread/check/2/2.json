@@ -1,0 +1,97 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:16:09.600Z",
+ "signature": "194d1f0f7d44efe3",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "hebrearkvinna",
+    "replacement": "hebrearkvinne",
+    "type": "grammar",
+    "reason": "Ubunden form eintal av «kvinne» endar på -e i gjeldande nynorsk; «ei … kvinna» er ikkje lenger tillaten form."
+   },
+   {
+    "verseId": 13,
+    "quote": "slåst",
+    "replacement": "slost",
+    "type": "grammar",
+    "reason": "Forteljinga står i preteritum, og preteritum av «slåst» er «slost»; «slåst» er presens eller infinitiv."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "ei hebrearkvinna",
+    "replacement": "ei hebrearkvinne",
+    "type": "grammar",
+    "reason": "Ubunden form eintal av «kvinne» er «ei kvinne»; «kvinna» er bunden form."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "slåst",
+    "replacement": "slost",
+    "type": "grammar",
+    "reason": "Preteritum av «slåst» er «slost»; «slåst» er infinitiv eller presens og passar ikkje i forteljinga i fortid."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "sauene",
+    "replacement": "sauane",
+    "type": "grammar",
+    "reason": "«Sau» er hankjønn og heiter «sauane» i bunden form fleirtal på nynorsk; «sauene» er bokmål."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "sauene",
+    "replacement": "sauane",
+    "type": "grammar",
+    "reason": "«Sau» er hankjønn og heiter «sauane» i bunden form fleirtal på nynorsk; «sauene» er bokmål."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "sauene",
+    "replacement": "sauane",
+    "type": "grammar",
+    "reason": "«Sau» er hankjønn og heiter «sauane» i bunden form fleirtal på nynorsk; «sauene» er bokmål."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Då sa syster hans til dotter til farao: «Skal eg gå og finna ei hebrearkvinne som kan amma barnet for deg?»",
+   "type": "grammar",
+   "reason": "«ei hebrearkvinna» blanda ubunden artikkel med bunden form. Ubunden form eintal er «ei hebrearkvinne», slik som «ei kvinne» i vers 1.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Dagen etter gjekk han ut att, og då såg han to hebrearar som slost. Han sa til den skuldige: «Kvifor slår du landsmannen din?»",
+   "type": "grammar",
+   "reason": "«slåst» er presens eller infinitiv, men forteljinga står i fortid. Preteritum heiter «slost».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 16: «sauene» → «sauane»: «Sau» er hankjønn og heiter «sauane» i bunden form fleirtal på nynorsk; «sauene» er bokmål.",
+  "nn 17: «sauene» → «sauane»: «Sau» er hankjønn og heiter «sauane» i bunden form fleirtal på nynorsk; «sauene» er bokmål.",
+  "nn 19: «sauene» → «sauane»: «Sau» er hankjønn og heiter «sauane» i bunden form fleirtal på nynorsk; «sauene» er bokmål."
+ ],
+ "appliedAt": "2026-12-28T14:16:09.630Z",
+ "appliedSignature": "1b2f610aff244846"
+}

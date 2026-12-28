@@ -1,0 +1,154 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:16:46.047Z",
+ "signature": "ab988bdcfeb86d00",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 16,
+    "quote": "etter sine ætter",
+    "replacement": "etter deres ætter",
+    "type": "grammar",
+    "reason": "Refleksivt «sine» må vise til subjektet, men subjektet er «Dette»; eieren er Levis sønner, så det skal være «deres»."
+   },
+   {
+    "verseId": 19,
+    "quote": "etter sine ætter",
+    "replacement": "etter deres ætter",
+    "type": "grammar",
+    "reason": "Refleksivt «sine» kan ikke vise til «Levis slekter», som ikke er subjekt i setningen; det skal være «deres»."
+   },
+   {
+    "verseId": 25,
+    "quote": "etter sine slekter",
+    "replacement": "etter deres slekter",
+    "type": "grammar",
+    "reason": "Refleksivt «sine» kan ikke vise til levittene, som ikke er subjekt i setningen; det skal være «deres»."
+   },
+   {
+    "text": "nb",
+    "verseId": 16,
+    "quote": "etter sine ætter",
+    "replacement": "etter deres ætter",
+    "type": "grammar",
+    "reason": "«Sine» kan ikke vise til Levis sønner, som ikke er subjekt i setningen; det skal være «deres»."
+   },
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "etter sine ætter",
+    "replacement": "etter deres ætter",
+    "type": "grammar",
+    "reason": "«Sine» har ikke noe subjekt å vise til i setningen «Dette er …»; det skal være «deres»."
+   },
+   {
+    "text": "nb",
+    "verseId": 25,
+    "quote": "etter sine slekter",
+    "replacement": "etter deres slekter",
+    "type": "grammar",
+    "reason": "«Sine» kan ikke vise til levittene, som ikke er subjekt i setningen; det skal være «deres»."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "«Eg er Herren.»",
+    "replacement": "«Eg er Herren.",
+    "type": "grammar",
+    "reason": "Hermeteiknet blir lukka for tidleg; Guds tale held fram til og med vers 8."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "«Eg er Herren.",
+    "replacement": "Eg er Herren.",
+    "type": "grammar",
+    "reason": "Hermeteiknet blir opna på nytt midt i Guds tale, som alt er opna i vers 2 og berre blir lukka éin gong, i vers 8."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "Israels born høyrer ikkje på meg",
+    "replacement": "Israels born har ikkje høyrt på meg",
+    "type": "error",
+    "reason": "Feil tid: grunnteksten har perfektum (לא שמעו) og viser til det som alt har hendt i vers 9."
+   },
+   {
+    "text": "nn",
+    "verseId": 26,
+    "quote": "Det var denne Aron og Moses som",
+    "replacement": "Det var desse, Aron og Moses, som",
+    "type": "grammar",
+    "reason": "Eintalsforma «denne» samsvarar ikkje med to personar; det skal vera «desse»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 16,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Dette er navnene på Levis sønner etter deres ætter: Gersjon, Kehat og Merari. Levi levde i ett hundre og trettisju år.",
+   "type": "grammar",
+   "reason": "I «etter sine ætter» viste «sine» til Levis sønner, som ikke er subjekt i setningen. Da skal det hete «deres».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Sønnene til Merari var Mahli og Musji. Dette er Levis slekter etter deres ætter.",
+   "type": "grammar",
+   "reason": "I «etter sine ætter» viste «sine» til Levis slekter, som ikke er subjekt i setningen. Da skal det hete «deres».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 25,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Elasar, Arons sønn, tok en av Putiels døtre til hustru, og hun fødte ham Pinhas. Dette er overhodene for levittenes fedrehus, etter deres slekter.",
+   "type": "grammar",
+   "reason": "I «etter sine slekter» viste «sine» til levittene, som ikke er subjekt i setningen. Da skal det hete «deres».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    7
+   ],
+   "verse": "Gud tala til Moses og sa til han: «Eg er Herren.",
+   "type": "grammar",
+   "reason": "Hermeteiknet vart lukka etter «Eg er Herren.», men Guds tale held fram til og med vers 8 og skal fyrst lukkast der.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    8
+   ],
+   "verse": "Sei difor til Israels born: Eg er Herren. Eg skal føra dykk ut frå tvangsarbeidet i Egypt og fria dykk frå slaveriet. Eg skal løysa dykk ut med utstrekt arm og med store dommar.",
+   "type": "grammar",
+   "reason": "Hermeteiknet vart opna på nytt føre «Eg er Herren», midt i Guds tale. Talen er alt opna i vers 2 og blir lukka i vers 8.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 12: «Israels born høyrer ikkje på meg» → «Israels born har ikkje høyrt på meg»: Feil tid: grunnteksten har perfektum (לא שמעו) og viser til det som alt har hendt i vers 9.",
+  "nn 26: «Det var denne Aron og Moses som» → «Det var desse, Aron og Moses, som»: Eintalsforma «denne» samsvarar ikkje med to personar; det skal vera «desse»."
+ ],
+ "appliedAt": "2026-12-28T14:16:46.048Z",
+ "appliedSignature": "85cffdb9e296a7a6"
+}

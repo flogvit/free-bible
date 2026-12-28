@@ -1,0 +1,135 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:23:57.765Z",
+ "signature": "bf40297bb5607e4c",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 45,
+    "quote": "Jeg vil huske pakten",
+    "replacement": "Jeg vil for deres skyld huske pakten",
+    "type": "error",
+    "reason": "Hebraisk «lahem» (for dem, til beste for dem) er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "tallrike",
+    "replacement": "talrike",
+    "type": "grammar",
+    "reason": "«Tallrik» er bokmål; på nynorsk heiter det «talrik», fleirtal «talrike»."
+   },
+   {
+    "verseId": 40,
+    "quote": "skal vedkjenna synda si",
+    "replacement": "skal vedkjenna seg synda si",
+    "type": "grammar",
+    "reason": "Verbet «vedkjenna» er refleksivt og må ha «seg»."
+   },
+   {
+    "verseId": 45,
+    "quote": "for dei skuld",
+    "replacement": "for deira skuld",
+    "type": "grammar",
+    "reason": "Uttrykket krev eigedomsordet «deira», ikkje det personlege pronomenet «dei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "tallrike",
+    "replacement": "talrike",
+    "type": "grammar",
+    "reason": "«Tallrik» er bokmål; på nynorsk heiter det «talrik», fleirtal «talrike»."
+   },
+   {
+    "text": "nn",
+    "verseId": 40,
+    "quote": "vedkjenna synda si",
+    "replacement": "vedkjenna seg synda si",
+    "type": "grammar",
+    "reason": "Verbet «vedkjenna» er refleksivt på nynorsk og må ha «seg»."
+   },
+   {
+    "text": "nn",
+    "verseId": 41,
+    "quote": "Så eg òg gjekk imot dei",
+    "replacement": "Så gjekk eg òg imot dei",
+    "type": "grammar",
+    "reason": "Setninga står sjølvstendig etter punktum og må ha verbet på andreplass, elles blir ho ei laus leddsetning."
+   },
+   {
+    "text": "nn",
+    "verseId": 45,
+    "quote": "for dei skuld",
+    "replacement": "for deira skuld",
+    "type": "grammar",
+    "reason": "Uttrykket krev eigedomsordet «deira», ikkje «dei»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 45,
+   "confirmed": [
+    1
+   ],
+   "verse": "Jeg vil for deres skyld huske pakten med fedrene, dem jeg førte ut av Egypt for øynene på folkeslagene, for å være deres Gud. Jeg er Herren.",
+   "type": "error",
+   "reason": "«Jeg vil huske pakten med fedrene» utelot det hebraiske «lahem», som sier at Gud husker pakten til beste for dem. Nå står det «for deres skyld».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Eg skal venda meg til dykk og gjera dykk fruktbare og talrike, og eg skal halda pakta mi med dykk.",
+   "type": "grammar",
+   "reason": "«tallrike» er bokmål. På nynorsk heiter det «talrike».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 40,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Men dei skal vedkjenna seg synda si og synda til fedrane sine, den trulause handlinga dei gjorde mot meg, og at dei gjekk imot meg med fiendskap.",
+   "type": "grammar",
+   "reason": "I «skal vedkjenna synda si» mangla «seg». Verbet er refleksivt: ein vedkjenner seg noko.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 41,
+   "confirmed": [
+    6
+   ],
+   "verse": "Så gjekk eg òg imot dei med fiendskap og førte dei inn i landet til fiendane deira. Kan henda det uomskorne hjarta deira då audmjukar seg, og dei godtek straffa for synda si –",
+   "type": "grammar",
+   "reason": "«Så eg òg gjekk imot dei» stod som ei laus leddsetning etter punktum. Ei sjølvstendig setning må ha verbet på andreplass: «Så gjekk eg òg imot dei».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 45,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Eg skal minnast pakta med forfedrane for deira skuld, dei som eg førte ut frå Egypt framfor augo på folkeslaga, for å vera deira Gud. Eg er Herren.",
+   "type": "grammar",
+   "reason": "«for dei skuld» er feil form. Uttrykket krev eigedomsordet: «for deira skuld».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:23:57.766Z",
+ "appliedSignature": "91218af75348583d"
+}

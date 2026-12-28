@@ -3,7 +3,16 @@
     "bookId": 4,
     "chapterId": 3,
     "verseId": 1,
-    "text": "Dette er slektshistoria til Aron og Moses, frå den dagen Herren tala til Moses på Sinai-fjellet."
+    "text": "Dette er slektshistoria til Aron og Moses, den gongen Herren tala til Moses på Sinai-fjellet.",
+    "versions": [
+      {
+        "text": "Dette er slektshistoria til Aron og Moses, frå den dagen Herren tala til Moses på Sinai-fjellet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Det stod «frå den dagen Herren tala», som om slektshistoria tok til den dagen. Grunnteksten seier berre at dette var den gongen Herren tala til Moses.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 4,
@@ -83,13 +92,20 @@
     "bookId": 4,
     "chapterId": 3,
     "verseId": 12,
-    "text": "«Sjå, eg har teke levittane ut frå Israels born i staden for alle førstefødde som opnar morsskøytet blant Israels born. Levittane skal høyra meg til.",
+    "text": "«Sjå, eg har teke levittane ut frå Israels born i staden for alle førstefødde som opnar morslivet blant Israels born. Levittane skal høyra meg til.",
     "versions": [
       {
         "text": "«Sjå, eg har teke levittane ut frå Israels born i staden for alle førstefødde som opnar morslivet blant Israels born. Levittane skal høyra meg til.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske 'peter rechem' tyder bokstavleg 'den som opnar livmora/morsskøytet'. 'Morslivet' er akseptabelt, men 'morsskøytet' er meir presist og tradisjonelt i norsk bibelspråk. Dette er berre eit mindre forslag."
+      },
+      {
+        "text": "«Sjå, eg har teke levittane ut frå Israels born i staden for alle førstefødde som opnar morsskøytet blant Israels born. Levittane skal høyra meg til.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Morsskøytet» er ikkje eit nynorsk ord. Det rette ordet er «morslivet».",
+        "alternative": false
       }
     ]
   },
@@ -285,13 +301,20 @@
     "bookId": 4,
     "chapterId": 3,
     "verseId": 41,
-    "text": "Du skal ta levittane til meg – eg er Herren – i staden for alle førstefødde blant Israels born, og buskapen til levittane i staden for alt førstefødde fe blant Israels born.»",
+    "text": "Du skal ta levittane til meg – eg er Herren – i staden for alle førstefødde blant Israels born, og buskapen til levittane i staden for alt førstefødt fe blant Israels born.»",
     "versions": [
       {
         "text": "Du skal ta levittane til meg – eg er Herren – i staden for alle førstefødde blant Israels born, og feet til levittane i staden for alt førstefødde fe blant Israels born.»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'בהמת הלוים' tyder 'buskapen/feet til levittane'. Omsetjinga brukar 'feet' lenger ned i setninga, men 'feet til levittane' tidlegare i setninga er utelate og erstatta med berre 'feet'. 'Buskapen til levittane' gjer teksten tydelegare og meir presis."
+      },
+      {
+        "text": "Du skal ta levittane til meg – eg er Herren – i staden for alle førstefødde blant Israels born, og buskapen til levittane i staden for alt førstefødde fe blant Israels born.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det stod «alt førstefødde fe». «Fe» er inkjekjønn eintal, og etter «alt» skal adjektivet ha forma «førstefødt».",
+        "alternative": false
       }
     ]
   },

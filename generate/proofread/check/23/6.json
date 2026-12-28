@@ -1,0 +1,125 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:21:02.486Z",
+ "signature": "eb02cd01ee39768e",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 6,
+    "quote": "en glødende kul",
+    "replacement": "et glødende kull",
+    "type": "grammar",
+    "reason": "«Kul» betyr bule; ordet for glødende brensel er «kull», som er intetkjønn."
+   },
+   {
+    "verseId": 9,
+    "quote": "erkjenn ikke!'»",
+    "replacement": "erkjenn ikke!'",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for Herrens tale fortsetter i vers 10."
+   },
+   {
+    "verseId": 10,
+    "quote": "blir helbredet.",
+    "replacement": "blir helbredet.»",
+    "type": "grammar",
+    "reason": "Herrens tale fra vers 9 slutter her, så det avsluttende anførselstegnet hører hjemme her."
+   },
+   {
+    "text": "nb",
+    "verseId": 6,
+    "quote": "en glødende kul",
+    "replacement": "et glødende kull",
+    "type": "error",
+    "reason": "«Kul» betyr bule eller hevelse; grunnteksten har et glødende kull, som er intetkjønn."
+   },
+   {
+    "text": "nb",
+    "verseId": 7,
+    "quote": "denne har rørt",
+    "replacement": "dette har rørt",
+    "type": "grammar",
+    "reason": "Pronomenet viser til kullet i vers 6, som er intetkjønn, og må derfor være «dette»."
+   },
+   {
+    "text": "nb",
+    "verseId": 10,
+    "quote": "Gjør dette folkets",
+    "replacement": "«Gjør dette folkets",
+    "type": "grammar",
+    "reason": "Herrens tale fortsetter her, men anførselstegnet som åpner replikken, mangler etter at sitatet ble lukket i vers 9."
+   },
+   {
+    "text": "nb",
+    "verseId": 10,
+    "quote": "blir helbredet.",
+    "replacement": "blir helbredet.»",
+    "type": "grammar",
+    "reason": "Anførselstegnet som avslutter Herrens tale før profetens spørsmål i vers 11, mangler."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "vengjer",
+    "replacement": "venger",
+    "type": "grammar",
+    "reason": "Fleirtal av «veng» er «venger» i gjeldande nynorskrettskriving; forma med -j- er utgått."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 6,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Da fløy en av serafene til meg med et glødende kull i hånden, som han hadde tatt fra alteret med en tang.",
+   "type": "error",
+   "reason": "«En glødende kul» var feil, for «kul» betyr bule eller hevelse. Grunnteksten taler om et glødende kull fra alteret.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 7,
+   "confirmed": [
+    3
+   ],
+   "verse": "Han rørte ved munnen min og sa: «Se, dette har rørt ved leppene dine. Din skyld er tatt bort, og din synd er sonet.»",
+   "type": "grammar",
+   "reason": "«Denne har rørt» hadde feil kjønn. Ordet viser til kullet i vers 6, som er intetkjønn, og skal derfor være «dette».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 9,
+   "confirmed": [
+    4
+   ],
+   "verse": "Han sa: «Gå og si til dette folket: 'Hør, ja hør, men forstå ikke! Se, ja se, men erkjenn ikke!'",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «erkjenn ikke!'» lukket Herrens tale for tidlig. Talen fortsetter i vers 10 og avsluttes der.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 10,
+   "confirmed": [
+    5,
+    7
+   ],
+   "verse": "Gjør dette folkets hjerte sløvt, gjør ørene deres tunghørte og stryk øynene deres igjen, så de ikke ser med øynene, ikke hører med ørene og ikke forstår med hjertet, vender om og blir helbredet.»",
+   "type": "grammar",
+   "reason": "Det manglet et avsluttende anførselstegn etter «blir helbredet.» Herrens tale, som begynner i vers 9, slutter her.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 10: «Gjør dette folkets» → ««Gjør dette folkets»: Herrens tale fortsetter her, men anførselstegnet som åpner replikken, mangler etter at sitatet ble lukket i vers 9.",
+  "nn 2: «vengjer» → «venger»: Fleirtal av «veng» er «venger» i gjeldande nynorskrettskriving; forma med -j- er utgått."
+ ],
+ "appliedAt": "2026-12-28T15:21:02.487Z",
+ "appliedSignature": "5e409d6b6b85c644"
+}

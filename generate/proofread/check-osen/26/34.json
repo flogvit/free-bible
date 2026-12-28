@@ -1,0 +1,31 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:30:56.272Z",
+ "signature": "29a576d4a722120e",
+ "findings": {
+  "en": [
+   {
+    "verseId": 10,
+    "quote": "the shepherds will no longer tend them.",
+    "replacement": "the shepherds will no longer feed themselves.",
+    "type": "error",
+    "reason": "The Hebrew אוֹתָם is reflexive here, as in verses 2 and 8 (\"feeding themselves,\" \"fed themselves\"), so \"them\" points to the wrong party and merely repeats the previous clause."
+   },
+   {
+    "verseId": 10,
+    "quote": "the shepherds will no longer tend them",
+    "replacement": "the shepherds will no longer feed themselves",
+    "type": "error",
+    "reason": "The Hebrew object here is reflexive, as in verses 2 and 8: the shepherds will no longer feed themselves, not the flock.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [],
+ "refused": [
+  "en 10: «the shepherds will no longer tend them.» → «the shepherds will no longer feed themselves.»: The Hebrew אוֹתָם is reflexive here, as in verses 2 and 8 (\"feeding themselves,\" \"fed themselves\"), so \"them\" points to the wrong party and merely repeats the previous clause.",
+  "en 10: «the shepherds will no longer tend them» → «the shepherds will no longer feed themselves»: The Hebrew object here is reflexive, as in verses 2 and 8: the shepherds will no longer feed themselves, not the flock."
+ ],
+ "appliedAt": "2026-12-28T16:30:56.273Z",
+ "appliedSignature": "29a576d4a722120e"
+}

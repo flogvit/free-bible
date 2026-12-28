@@ -1,0 +1,107 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:02:50.734Z",
+ "signature": "1eb61cb7f8675bc8",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 12,
+    "quote": "rikelig gir til alle",
+    "replacement": "gir rikelig til alle",
+    "type": "grammar",
+    "reason": "Feil ordstilling: i en helsetning må verbet stå foran adverbet, altså «er Herre over alle og gir rikelig»."
+   },
+   {
+    "text": "nb",
+    "verseId": 12,
+    "quote": "og rikelig gir til alle",
+    "replacement": "og gir rikelig til alle",
+    "type": "grammar",
+    "reason": "Feil ordstilling: i en helsetning skal verbet «gir» stå foran adverbet «rikelig»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "ei iver",
+    "replacement": "ein iver",
+    "type": "grammar",
+    "reason": "«Iver» er hankjønn i nynorsk, så artikkelen skal vera «ein»."
+   },
+   {
+    "verseId": 15,
+    "quote": "det gode bodskapet",
+    "replacement": "den gode bodskapen",
+    "type": "grammar",
+    "reason": "«Bodskap» er hankjønn i nynorsk (jf. «bodskapen vår» i vers 16); inkjekjønn er bokmål."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "ei iver",
+    "replacement": "ein iver",
+    "type": "grammar",
+    "reason": "«Iver» er hankjønn på nynorsk, så artikkelen skal være «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "bli gjort til skamme",
+    "replacement": "bli gjord til skamme",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvare med subjektet «kvar den» (hankjønn entall) etter «bli»: «gjord», ikke intetkjønnsformen «gjort»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "det gode bodskapet",
+    "replacement": "den gode bodskapen",
+    "type": "grammar",
+    "reason": "«Bodskap» er hankjønn på nynorsk (jf. «bodskapen vår» i vers 16), så det skal hete «den gode bodskapen»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "For det er ingen forskjell på jøde og greker, for den samme Herren er Herre over alle og gir rikelig til alle som påkaller ham.",
+   "type": "grammar",
+   "reason": "Ordstillingen i «og rikelig gir til alle» var feil. I en helsetning skal verbet stå foran adverbet: «gir rikelig».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "For eg kan vitna om dei at dei har ein iver for Gud, men utan rett kunnskap.",
+   "type": "grammar",
+   "reason": "«Iver» er hankjønn, så «ei iver» var feil. Det skal heita «ein iver».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    5
+   ],
+   "verse": "For Skrifta seier: «Kvar den som trur på han, skal ikkje bli gjord til skamme.»",
+   "type": "grammar",
+   "reason": "I «bli gjort til skamme» stod partisippet i inkjekjønn. Etter «bli» skal det retta seg etter «kvar den», og då heiter det «gjord».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 15: «det gode bodskapet» → «den gode bodskapen»: «Bodskap» er hankjønn i nynorsk (jf. «bodskapen vår» i vers 16); inkjekjønn er bokmål.",
+  "nn 15: «det gode bodskapet» → «den gode bodskapen»: «Bodskap» er hankjønn på nynorsk (jf. «bodskapen vår» i vers 16), så det skal hete «den gode bodskapen»."
+ ],
+ "appliedAt": "2026-12-28T16:02:50.737Z",
+ "appliedSignature": "ea80245dede41139"
+}

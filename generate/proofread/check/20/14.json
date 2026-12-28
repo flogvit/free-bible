@@ -1,0 +1,222 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:16:44.113Z",
+ "signature": "b39328f48ff68b55",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 9,
+    "quote": "Blant dårer håner skyldofferet dem",
+    "replacement": "Dårer håner skyldofferet",
+    "type": "error",
+    "reason": "Setningen er forvansket: «Blant» og «dem» er lagt til, slik at det blir uklart hvem som håner; dårene håner skyldofferet."
+   },
+   {
+    "verseId": 33,
+    "quote": "gjør den seg til kjenne",
+    "replacement": "gir den seg til kjenne",
+    "type": "grammar",
+    "reason": "Det faste uttrykket heter «gi seg til kjenne», ikke «gjøre seg til kjenne»."
+   },
+   {
+    "verseId": 34,
+    "quote": "folkeslagenes velvilje er synd",
+    "replacement": "synden er folkeslagenes skam",
+    "type": "error",
+    "reason": "Det hebraiske «ḥesed» betyr her skam eller vanære, ikke velvilje, så meningen er blitt en annen."
+   },
+   {
+    "text": "nb",
+    "verseId": 3,
+    "quote": "en ris",
+    "replacement": "et ris",
+    "type": "grammar",
+    "reason": "«Ris» i betydningen kjepp eller kvister til å slå med er intetkjønn."
+   },
+   {
+    "text": "nb",
+    "verseId": 33,
+    "quote": "gjør den seg til kjenne",
+    "replacement": "gir den seg til kjenne",
+    "type": "grammar",
+    "reason": "Det faste uttrykket heter «gi seg til kjenne», ikke «gjøre seg til kjenne»."
+   },
+   {
+    "text": "nb",
+    "verseId": 34,
+    "quote": "folkeslagenes velvilje er synd",
+    "replacement": "synd er en skam for folkeslagene",
+    "type": "error",
+    "reason": "«Chesed» betyr her skam, slik motsetningen til første linje krever, og ikke velvilje."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "den dårlege",
+    "replacement": "den uforstandige",
+    "type": "error",
+    "reason": "Hebraisk «ivvelet» tyder dårskap, men «dårleg» tyder i dag ring eller sjuk, ikkje uforstandig."
+   },
+   {
+    "verseId": 3,
+    "quote": "ein ris",
+    "replacement": "eit ris",
+    "type": "grammar",
+    "reason": "«Ris» i tydinga kvistar til å slå med er inkjekjønn: eit ris."
+   },
+   {
+    "verseId": 7,
+    "quote": "ein dårleg mann",
+    "replacement": "ein uforstandig mann",
+    "type": "error",
+    "reason": "Hebraisk «kesil» tyder dåre, men «ein dårleg mann» tyder i dag ein ring eller vond mann."
+   },
+   {
+    "verseId": 10,
+    "quote": "gleda hans",
+    "replacement": "gleda det har",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «hjartet», som er inkjekjønn, og kan ikkje vera «hans»."
+   },
+   {
+    "verseId": 33,
+    "quote": "vert ho ikkje kjend",
+    "replacement": "gjev han seg til kjenne",
+    "type": "error",
+    "reason": "Grunnteksten har inga nekting («tivvadea» = vert kjend), og «visdom» er hankjønn, så pronomenet skal vera «han»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "den dårlege",
+    "replacement": "den uvituge",
+    "type": "error",
+    "reason": "Grunnteksten taler om dårskap, mens «dårleg» i dagens nynorsk betyr ringe eller syk, ikke tåpelig."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "ein ris",
+    "replacement": "eit ris",
+    "type": "grammar",
+    "reason": "«Ris» i betydningen kjepp eller kvister til å slå med er inkjekjønn."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "for ryggen",
+    "replacement": "av hovmod",
+    "type": "error",
+    "reason": "Grunnteksten har «gaʼava», hovmod, og nevner ingen rygg."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "ein dårleg mann",
+    "replacement": "ein uvitug mann",
+    "type": "error",
+    "reason": "Grunnteksten har «kesil», en tåpelig mann, mens «dårleg» betyr ringe eller syk."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "dela gleda hans",
+    "replacement": "dela gleda med det",
+    "type": "grammar",
+    "reason": "«Hans» viser til «hjartet», som er inkjekjønn og må omtales som «det»."
+   },
+   {
+    "text": "nn",
+    "verseId": 33,
+    "quote": "vert ho ikkje kjend",
+    "replacement": "gjev han seg til kjenne",
+    "type": "error",
+    "reason": "Nektelsen finnes ikke i den hebraiske teksten, og «visdom» er dessuten hankjønn og skal omtales som «han»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 3,
+   "confirmed": [
+    1
+   ],
+   "verse": "I dårens munn er et ris av stolthet, men de vises lepper bevarer dem.",
+   "type": "grammar",
+   "reason": "Det sto «en ris», men «ris» i betydningen kjepp eller kvister til å slå med er intetkjønn. Hankjønnsordet «ris» er kornslaget.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 33,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Visdom hviler i den forstandiges hjerte, men i dårers indre gir den seg til kjenne.",
+   "type": "grammar",
+   "reason": "Det sto «gjør den seg til kjenne», men det faste uttrykket heter «gi seg til kjenne».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Den vise kvinna byggjer huset sitt, men den uforstandige riv det ned med sine eigne hender.",
+   "type": "error",
+   "reason": "Det stod «den dårlege», som i dag tyder ring, vond eller sjuk. Grunnteksten talar om dårskap, altså mangel på forstand, som motsetnad til den vise.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "I munnen til dåren er det eit ris for ryggen, men leppene til dei vise vernar dei.",
+   "type": "grammar",
+   "reason": "Det stod «ein ris», men «ris» i tydinga kjepp eller kvistar til å slå med er inkjekjønn. Hankjønnsordet «ris» er kornslaget.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    12,
+    13
+   ],
+   "verse": "Gå bort frå ein uforstandig mann, for der finn du ikkje kloke ord.",
+   "type": "error",
+   "reason": "Det stod «ein dårleg mann», som i dag tyder ein ring, vond eller sjuk mann. Grunnteksten talar om ein dåre, ein mann utan forstand.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    14,
+    15
+   ],
+   "verse": "Hjartet kjenner si eiga bitterheit, og ingen framand kan dela gleda det har.",
+   "type": "grammar",
+   "reason": "Det stod «gleda hans», men ordet viser til «hjartet», som er inkjekjønn og ikkje kan omtalast med «hans».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 9: «Blant dårer håner skyldofferet dem» → «Dårer håner skyldofferet»: Setningen er forvansket: «Blant» og «dem» er lagt til, slik at det blir uklart hvem som håner; dårene håner skyldofferet.",
+  "nb 34: «folkeslagenes velvilje er synd» → «synden er folkeslagenes skam»: Det hebraiske «ḥesed» betyr her skam eller vanære, ikke velvilje, så meningen er blitt en annen.",
+  "nb 34: «folkeslagenes velvilje er synd» → «synd er en skam for folkeslagene»: «Chesed» betyr her skam, slik motsetningen til første linje krever, og ikke velvilje.",
+  "nn 3: «for ryggen» → «av hovmod»: Grunnteksten har «gaʼava», hovmod, og nevner ingen rygg.",
+  "nn 33: «vert ho ikkje kjend» → «gjev han seg til kjenne»: Grunnteksten har inga nekting («tivvadea» = vert kjend), og «visdom» er hankjønn, så pronomenet skal vera «han».",
+  "nn 33: «vert ho ikkje kjend» → «gjev han seg til kjenne»: Nektelsen finnes ikke i den hebraiske teksten, og «visdom» er dessuten hankjønn og skal omtales som «han»."
+ ],
+ "appliedAt": "2026-12-28T15:16:44.119Z",
+ "appliedSignature": "652cada8c7b63291"
+}

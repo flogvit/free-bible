@@ -1,0 +1,81 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:05:54.270Z",
+ "signature": "1bd0da0be4354b02",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 3,
+    "quote": "venter på deg skal",
+    "replacement": "venter på deg, skal",
+    "type": "grammar",
+    "reason": "Det mangler obligatorisk komma etter den innskutte relativsetningen «som venter på deg»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 18,
+    "quote": "min møde",
+    "replacement": "mi møde",
+    "type": "grammar",
+    "reason": "«Møde» er hokjønn på nynorsk, så eigedomsordet skal vera «mi»."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "min frelsar Gud",
+    "replacement": "Gud, min frelsar",
+    "type": "grammar",
+    "reason": "«Min frelsar Gud» er ugrammatisk som gjengivelse av «min frelses Gud»; genitivsforholdet mangler, og leddene må stå som apposisjon."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "min møde",
+    "replacement": "mi møde",
+    "type": "grammar",
+    "reason": "«Møde» er hunkjønn på nynorsk, så eiendomsordet skal være «mi»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 3,
+   "confirmed": [
+    1
+   ],
+   "verse": "Ja, ingen som venter på deg, skal bli til skamme. De som handler troløst uten grunn, skal stå med skam.",
+   "type": "grammar",
+   "reason": "Det manglet komma etter leddsetningen «som venter på deg». Den innskutte relativsetningen skal avsluttes med komma før «skal».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    2
+   ],
+   "verse": "Lei meg i di sanning og lær meg, for du er Gud, min frelsar. På deg ventar eg heile dagen.",
+   "type": "grammar",
+   "reason": "«Min frelsar Gud» stod som to laust samanstilte substantiv utan rett samband mellom ledda. «Gud, min frelsar» er rett nynorsk og gjev att meininga i grunnteksten.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Sjå mi naud og mi møde, og tilgjev alle mine synder.",
+   "type": "grammar",
+   "reason": "«Møde» er hokjønn, så «min møde» hadde feil kjønn på eigedomsordet. Det skal heita «mi møde».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:05:54.278Z",
+ "appliedSignature": "96e0fe8997251a2f"
+}

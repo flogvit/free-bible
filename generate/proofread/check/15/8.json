@@ -1,0 +1,208 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:57:40.520Z",
+ "signature": "2aaa618b79d9f416",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 10,
+    "quote": "ben-Josifja",
+    "replacement": "Josifjas sønn",
+    "type": "error",
+    "reason": "Det hebraiske «ben» (sønn av) er blitt stående uoversatt, mens samme konstruksjon er oversatt i vers 5 («Jahasiels sønn»)."
+   },
+   {
+    "verseId": 27,
+    "quote": "darikker",
+    "replacement": "dariker",
+    "type": "grammar",
+    "reason": "Myntnavnet «darik» skrives med én k og heter «dariker» i flertall."
+   },
+   {
+    "text": "nb",
+    "verseId": 10,
+    "quote": "ben-Josifja",
+    "replacement": "Josifjas sønn",
+    "type": "error",
+    "reason": "Det hebraiske «ben» betyr «sønn av» og er blitt stående uoversatt som om det var en del av navnet."
+   },
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "med dem",
+    "replacement": "med ham",
+    "type": "error",
+    "reason": "Grunnteksten har entall, «med ham» (וְעִמּוֹ), ikke «med dem»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 19,
+    "quote": "Jesja",
+    "replacement": "Jesaja",
+    "type": "error",
+    "reason": "Namnet er יְשַׁעְיָה, det same som er attgjeve med «Jesaja» i vers 7; «Jesja» er eit anna namn."
+   },
+   {
+    "verseId": 30,
+    "quote": "utvegde",
+    "replacement": "utvegne",
+    "type": "grammar",
+    "reason": "«Vege» er eit sterkt verb (veg, vog, vege), så partisippet i bunden form heiter «utvegne», jamfør «vegne» i vers 33."
+   },
+   {
+    "verseId": 36,
+    "quote": "satrappar",
+    "replacement": "satrapar",
+    "type": "grammar",
+    "reason": "Skrivefeil: ordet heiter «satrap», i fleirtal «satrapar», med éin p."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "tempeltenarene",
+    "replacement": "tempeltenarane",
+    "type": "grammar",
+    "reason": "«Tenar» er hankjønn og heter «tenarane» i bestemt form flertall på nynorsk; endelsen -ene er feil her."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "Jesja",
+    "replacement": "Jesaja",
+    "type": "error",
+    "reason": "Navnet er feil: grunnteksten har Jesaja (יְשַׁעְיָה), samme navn som i vers 7."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "brørne og sønene deira",
+    "replacement": "brørne hans og sønene deira",
+    "type": "error",
+    "reason": "Grunnteksten har «hans brødre og deres sønner», men «hans» er falt ut slik at brødrene også blir «deira»."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "tempeltenarene",
+    "replacement": "tempeltenarane",
+    "type": "grammar",
+    "reason": "«Tenar» er hankjønn og heter «tenarane» i bestemt form flertall på nynorsk; endelsen -ene er feil her."
+   },
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "gullskåler verd tusen",
+    "replacement": "gullskåler verde tusen",
+    "type": "grammar",
+    "reason": "Adjektivet «verd» skal samsvarsbøyes i flertall på nynorsk: «verde»."
+   },
+   {
+    "text": "nn",
+    "verseId": 30,
+    "quote": "utvegde",
+    "replacement": "utvegne",
+    "type": "grammar",
+    "reason": "«Vega» er et sterkt verb, så partisippet i bestemt form heter «utvegne», ikke «utvegde»."
+   },
+   {
+    "text": "nn",
+    "verseId": 36,
+    "quote": "satrappar",
+    "replacement": "satrapar",
+    "type": "grammar",
+    "reason": "Skrivefeil: ordet heter «satrap», i flertall «satrapar», med én p."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 10,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Av Sjelomits etterkommere: Josifjas sønn, og med ham hundre og seksti menn.",
+   "type": "error",
+   "reason": "Det hebraiske «ben», som betyr «sønn av», sto uoversatt i «ben-Josifja», som om det var en del av navnet. Samme uttrykk er oversatt med «sønn» i vers 5.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    5
+   ],
+   "verse": "Eg sende dei til Iddo, leiaren på staden Kasifja, og la ord i munnen deira som dei skulle tala til Iddo og brørne hans, tempeltenarane, på staden Kasifja, så dei kunne senda oss tenarar til huset åt vår Gud.",
+   "type": "grammar",
+   "reason": "«tempeltenarene» hadde feil ending. «Tenar» er hankjønn og heiter «tenarane» i bunden form fleirtal.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    6,
+    7,
+    8
+   ],
+   "verse": "Og Hasjabja, og med han Jesaja av Merari sine etterkomarar, med brørne hans og sønene deira, tjue menn.",
+   "type": "error",
+   "reason": "Namnet «Jesja» var feil: grunnteksten har Jesaja, same namnet som i vers 7. «brørne og sønene deira» gav ikkje att at grunnteksten seier «brørne hans» og «sønene deira».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    9
+   ],
+   "verse": "Av tempeltenarane, som David og leiarane hadde sett til å tena levittane, var det to hundre og tjue tempeltenarar, alle oppførte med namn.",
+   "type": "grammar",
+   "reason": "«tempeltenarene» hadde feil ending. «Tenar» er hankjønn og heiter «tenarane» i bunden form fleirtal.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 27,
+   "confirmed": [
+    10
+   ],
+   "verse": "tjue gullskåler verde tusen darikkar, og to kar av fin, skinande bronse, like kostbare som gull.",
+   "type": "grammar",
+   "reason": "I «gullskåler verd tusen» stod adjektivet i eintal. Det skal rette seg etter fleirtalsordet «gullskåler» og heiter då «verde».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 30,
+   "confirmed": [
+    11,
+    12
+   ],
+   "verse": "Så tok prestane og levittane imot det utvegne sølvet og gullet og kara for å føra det til Jerusalem, til huset åt vår Gud.",
+   "type": "grammar",
+   "reason": "«utvegde» var feil bøygd. «Vega» er eit sterkt verb, og partisippet heiter «utvegne» i bunden form, jamfør «vegne» i vers 33.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 36,
+   "confirmed": [
+    13,
+    14
+   ],
+   "verse": "Dei overleverte kongens påbod til kongens satrapar og guvernørane i landet vest for elva, og desse støtta folket og Guds hus.",
+   "type": "grammar",
+   "reason": "«satrappar» var ein skrivefeil. Ordet heiter «satrap», i fleirtal «satrapar», med éin p.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 14: «med dem» → «med ham»: Grunnteksten har entall, «med ham» (וְעִמּוֹ), ikke «med dem».",
+  "nb 27: «darikker» → «dariker»: Myntnavnet «darik» skrives med én k og heter «dariker» i flertall."
+ ],
+ "appliedAt": "2026-12-28T14:57:40.529Z",
+ "appliedSignature": "76bc80dd048a55e4"
+}

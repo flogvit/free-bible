@@ -111,13 +111,20 @@
     "bookId": 42,
     "chapterId": 20,
     "verseId": 18,
-    "text": "Hver den som faller på denne steinen, skal bli knust. Men den som steinen faller på, skal bli søndermalmet.»",
+    "text": "Hver den som faller på denne steinen, skal bli knust. Men den som steinen faller på, skal bli malt til støv.»",
     "versions": [
       {
         "text": "Hver den som faller på denne steinen, skal bli knust. Men den som steinen faller på, skal den søndermalme.»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'skal den søndermalme' har et uklart subjekt – 'den' ser ut til å referere til steinen, men setningsstrukturen gjør det litt uklart. 'Skal bli søndermalmet' er mer idiomatisk og tydelig på norsk, og speiler konstruksjonen i første setningsdel ('skal bli knust')."
+      },
+      {
+        "text": "Hver den som faller på denne steinen, skal bli knust. Men den som steinen faller på, skal bli søndermalmet.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Søndermalmet» er ikke en riktig form på norsk. Verbet er «male», og partisippet heter «malt».",
+        "alternative": false
       }
     ]
   },
@@ -211,11 +218,18 @@
     "bookId": 42,
     "chapterId": 20,
     "verseId": 31,
-    "text": "og den tredje tok henne. På samme vis døde alle syv uten å etterlate seg barn.",
+    "text": "Og den tredje tok henne. På samme vis døde alle syv uten å etterlate seg barn.",
     "versions": [
       {
         "text": "Og den tredje tok henne. På samme måte etterlot ingen av de syv seg barn, og de døde.",
         "explanation": "Den nåværende oversettelsen bryter opp flyten fra vers 30. Dessuten sier den greske teksten 'ὡσαύτως δὲ καὶ οἱ ἑπτὰ οὐ κατέλιπον τέκνα καὶ ἀπέθανον' - rekkefølgen 'etterlot ikke barn og døde' er mer naturlig som 'døde uten å etterlate seg barn'. Liten forbokstav for å knytte til vers 30."
+      },
+      {
+        "text": "og den tredje tok henne. På samme vis døde alle syv uten å etterlate seg barn.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Vers 30 slutter med punktum, så «og den tredje tok henne» begynner en ny setning og skal ha stor forbokstav.",
+        "alternative": false
       }
     ]
   },

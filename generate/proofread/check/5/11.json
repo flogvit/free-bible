@@ -1,0 +1,109 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:28:55.099Z",
+ "signature": "e5f5a74ddb389bdb",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 17,
+    "quote": "gå til grunne i det gode landet",
+    "replacement": "bli utryddet fra det gode landet",
+    "type": "error",
+    "reason": "Hebraisk מֵעַל betyr «bort fra»: folket skal utryddes fra landet, ikke gå til grunne i det."
+   },
+   {
+    "text": "nb",
+    "verseId": 24,
+    "quote": "fra ørkenen til Libanon",
+    "replacement": "fra ørkenen og Libanon",
+    "type": "error",
+    "reason": "Grunnteksten har «og Libanon» (והלבנון), ikke «til Libanon»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 17,
+    "quote": "gå til grunne i det gode landet",
+    "replacement": "gå til grunne og bli borte frå det gode landet",
+    "type": "error",
+    "reason": "Hebraisk «meʿal» tyder «bort frå»: folket skal bli borte frå landet, ikkje berre gå til grunne i det."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "Herren lova fedrane",
+    "replacement": "Herren med eid lova fedrane",
+    "type": "error",
+    "reason": "Grunnteksten har «svor» (נשבע); eden er utelatt i nynorsken."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "Herren lova fedrane",
+    "replacement": "Herren med eid lova fedrane",
+    "type": "error",
+    "reason": "Grunnteksten har «svor» (נשבע); eden er utelatt i nynorsken."
+   },
+   {
+    "text": "nn",
+    "verseId": 30,
+    "quote": "Desse fjella ligg på den andre sida av Jordan, bortanfor vegen mot vest, i landet til kanaanearane som bur i Araba-dalen, midt imot Gilgal, ved Mores eikelund.",
+    "replacement": "Ligg ikkje desse fjella på den andre sida av Jordan, bortanfor vegen mot vest, i landet til kanaanearane som bur i Araba-dalen, midt imot Gilgal, ved Mores eikelund?",
+    "type": "error",
+    "reason": "Spørsmålet i grunnteksten (הלא, «er ikke») er gjort om til en påstand."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 17,
+   "confirmed": [
+    1
+   ],
+   "verse": "Da vil Herrens vrede flamme opp mot dere, og han vil lukke himmelen så det ikke kommer regn, og jorden ikke gir sin grøde. Da vil dere raskt bli utryddet fra det gode landet som Herren gir dere.",
+   "type": "error",
+   "reason": "Det sto «gå til grunne i det gode landet», men grunnteksten sier at folket skal bli borte fra landet, ikke at de skal gå under i det.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    3
+   ],
+   "verse": "Då skal de leva lenge i det landet Herren med eid lova fedrane dykkar å gje til dei og etterkomarane deira, eit land som fløymer av mjølk og honning.",
+   "type": "error",
+   "reason": "Det stod berre «Herren lova fedrane dykkar», men grunnteksten seier at Herren svor. Eiden var utelaten.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    4
+   ],
+   "verse": "Då kjem vreiden til Herren til å loga mot dykk, og han vil stengja himmelen så det ikkje kjem regn, og jorda ikkje gjev grøde. Då kjem de snart til å gå til grunne og bli borte frå det gode landet Herren gjev dykk.",
+   "type": "error",
+   "reason": "Det stod «gå til grunne i det gode landet», men grunnteksten seier at folket skal bli borte frå landet, ikkje at dei skal gå under i det.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    5
+   ],
+   "verse": "Då skal de og borna dykkar få leva lenge i det landet Herren med eid lova fedrane dykkar å gje dei, så lenge himmelen kvelver seg over jorda.",
+   "type": "error",
+   "reason": "Det stod berre «Herren lova fedrane dykkar», men grunnteksten seier at Herren svor. Eiden var utelaten.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 24: «fra ørkenen til Libanon» → «fra ørkenen og Libanon»: Grunnteksten har «og Libanon» (והלבנון), ikke «til Libanon».",
+  "nn 30: «Desse fjella ligg på den andre sida av Jordan, bortanfor vegen mot vest, i landet til kanaanearane som bur i Araba-dalen, midt imot Gilgal, ved Mores eikelund.» → «Ligg ikkje desse fjella på den andre sida av Jordan, bortanfor vegen mot vest, i landet til kanaanearane som bur i Araba-dalen, midt imot Gilgal, ved Mores eikelund?»: Spørsmålet i grunnteksten (הלא, «er ikke») er gjort om til en påstand."
+ ],
+ "appliedAt": "2026-12-28T14:28:55.100Z",
+ "appliedSignature": "00ed32e06a9105f0"
+}

@@ -1,0 +1,88 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:43:07.288Z",
+ "signature": "63cc30db11da46b3",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 10,
+    "quote": "Tyrus' mur",
+    "replacement": "Tyros' mur",
+    "type": "error",
+    "reason": "Byen heter «Tyros» i vers 9, og samme navn må ha samme form i vers 10."
+   },
+   {
+    "text": "nb",
+    "verseId": 10,
+    "quote": "Tyrus' mur",
+    "replacement": "Tyros' mur",
+    "type": "grammar",
+    "reason": "Bynavnet skrives «Tyros» på bokmål, slik det også står i vers 9; «Tyrus» er en eldre form."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "jernsleder",
+    "replacement": "jernsledar",
+    "type": "grammar",
+    "reason": "«Slede» er hankjønn og heiter «sledar» i ubunden form fleirtal på nynorsk; «sleder» er bokmål."
+   },
+   {
+    "verseId": 9,
+    "quote": "gav eit heilt folk over til Edom",
+    "replacement": "gav eit heilt folk av fangar over til Edom",
+    "type": "error",
+    "reason": "Grunnteksten har «galut» (bortførte, fangar), men at folket var fangar, er utelate her."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "jernsleder",
+    "replacement": "jernsledar",
+    "type": "grammar",
+    "reason": "«Slede» er hankjønn på nynorsk og heter «sledar» i ubestemt flertall; «-sleder» er bokmålsform."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 10,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Jeg vil sende ild mot Tyros' mur, og den skal fortære palassene der.",
+   "type": "grammar",
+   "reason": "Byen ble kalt «Tyrus» her, men «Tyros» i vers 9. Samme by skal ha samme navneform.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Så seier Herren: For tre brotsverk av Damaskus, ja, for fire, vil eg ikkje ta det tilbake – fordi dei treska Gilead med jernsledar.",
+   "type": "grammar",
+   "reason": "«Slede» er hankjønn og heiter «sledar» i fleirtal på nynorsk. «Jernsleder» var bokmålsform.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    5
+   ],
+   "verse": "Så seier Herren: For tre brotsverk av Tyrus, ja, for fire, vil eg ikkje ta det tilbake – fordi dei gav eit heilt folk av fangar over til Edom og ikkje hugsa pakta mellom brør.",
+   "type": "error",
+   "reason": "Grunnteksten seier at dei som vart overgjevne, var bortførte fangar. Det kom ikkje fram i «gav eit heilt folk over til Edom».",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:43:07.293Z",
+ "appliedSignature": "8f3223b4bf3dba5f"
+}

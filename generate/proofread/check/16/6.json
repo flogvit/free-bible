@@ -1,0 +1,45 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:57:35.580Z",
+ "signature": "fad927676ecd18b6",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 16,
+    "quote": "sank de i sine egne øyne",
+    "replacement": "sank de dypt i sine egne øyne",
+    "type": "error",
+    "reason": "Forsterkningen מְאֹד («svært, dypt») i grunnteksten er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "mange av stormennene i Juda brev til Tobia",
+    "replacement": "stormennene i Juda mange brev til Tobia",
+    "type": "error",
+    "reason": "I grunnteksten er det breva som er mange (מַרְבִּים … אִגְּרֹתֵיהֶם), ikke stormennene."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 16,
+   "confirmed": [
+    1
+   ],
+   "verse": "Da alle fiendene våre hørte dette og alle folkeslagene rundt oss så det, sank de dypt i sine egne øyne. De forsto at dette arbeidet var gjort med hjelp fra vår Gud.",
+   "type": "error",
+   "reason": "«sank de i sine egne øyne» utelot forsterkningen i grunnteksten, som sier at de sank svært dypt. Derfor står det nå «sank de dypt i sine egne øyne».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 17: «mange av stormennene i Juda brev til Tobia» → «stormennene i Juda mange brev til Tobia»: I grunnteksten er det breva som er mange (מַרְבִּים … אִגְּרֹתֵיהֶם), ikke stormennene."
+ ],
+ "appliedAt": "2026-12-28T14:57:35.583Z",
+ "appliedSignature": "b8205cbd8027260a"
+}

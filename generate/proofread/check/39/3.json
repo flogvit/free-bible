@@ -1,0 +1,144 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:48:56.794Z",
+ "signature": "85c20de913687e56",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 5,
+    "quote": "undertrykker leiearbeideren, enken og den farløse",
+    "replacement": "holder tilbake lønnen til leiearbeideren, undertrykker enken og den farløse",
+    "type": "error",
+    "reason": "Ordet «lønn» (שְׂכַר) i grunnteksten er utelatt; det gjelder leiearbeiderens lønn."
+   },
+   {
+    "verseId": 18,
+    "quote": "den som tjener Gud og den",
+    "replacement": "den som tjener Gud, og den",
+    "type": "grammar",
+    "reason": "Det mangler komma etter den innskutte leddsetningen «som tjener Gud»."
+   },
+   {
+    "verseId": 19,
+    "quote": "Dagen som kommer skal",
+    "replacement": "Dagen som kommer, skal",
+    "type": "grammar",
+    "reason": "Det mangler komma etter den innskutte leddsetningen «som kommer»."
+   },
+   {
+    "text": "nb",
+    "verseId": 5,
+    "quote": "undertrykker leiearbeideren, enken og den farløse",
+    "replacement": "holder tilbake lønnen til leiearbeideren, undertrykker enken og den farløse",
+    "type": "error",
+    "reason": "Grunnteksten nevner uttrykkelig leiearbeiderens lønn (שְׂכַר), men lønnen er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "for Herren, hærskarenes Guds ansikt",
+    "replacement": "for Herren over hærskarene",
+    "type": "error",
+    "reason": "«Gud» står ikke i grunnteksten her, og genitiven «Guds» samsvarer ikke med «Herren», så leddet blir ugrammatisk."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "bodbæraren",
+    "replacement": "bodberaren",
+    "type": "grammar",
+    "reason": "«Bodbærar» er påverka av bokmål «budbærer»; på nynorsk heiter det «bodberar», av verbet «bera»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "bodbæraren",
+    "replacement": "bodberaren",
+    "type": "grammar",
+    "reason": "Nynorsk skriv «bodberar» med e, av «bera»; «-bærar» er bokmålspåverka."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "luttra",
+    "replacement": "lutra",
+    "type": "grammar",
+    "reason": "Verbet heiter «lutra» med éin t i nynorsk rettskriving."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 5,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Jeg vil komme nær til dere for å holde dom. Jeg vil være et raskt vitne mot trollmenn, ekteskapsbrytere og dem som sverger falsk ed, mot dem som holder tilbake lønnen til leiearbeideren, som undertrykker enken og den farløse, og som støter bort den fremmede og ikke frykter meg, sier Herren over hærskarene.",
+   "type": "error",
+   "reason": "«undertrykker leiearbeideren, enken og den farløse» utelot lønnen, som grunnteksten nevner uttrykkelig. Det er leiearbeiderens lønn uretten gjelder.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    3
+   ],
+   "verse": "Dere har sagt: Det er nytteløst å tjene Gud. Hva gagn har vi av å holde det han har pålagt oss, og av å gå sørgende for ansiktet til Herren over hærskarene?",
+   "type": "error",
+   "reason": "«for Herren, hærskarenes Guds ansikt» la til ordet «Gud», som ikke står i grunnteksten her. Genitiven «Guds» passet heller ikke sammen med «Herren», så leddet hang ikke sammen.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 18,
+   "confirmed": [
+    4
+   ],
+   "verse": "Da skal dere igjen se forskjellen mellom den rettferdige og den urettferdige, mellom den som tjener Gud, og den som ikke tjener ham.",
+   "type": "grammar",
+   "reason": "I «den som tjener Gud og den» manglet kommaet etter den innskutte leddsetningen «som tjener Gud».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    5
+   ],
+   "verse": "For se, dagen kommer, brennende som en ovn. Da skal alle overmodige og alle som gjør ondt, være som halm. Dagen som kommer, skal brenne dem opp, sier Herren over hærskarene, så verken rot eller gren blir igjen.",
+   "type": "grammar",
+   "reason": "I «Dagen som kommer skal» manglet kommaet etter den innskutte leddsetningen «som kommer».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Sjå, eg sender bodberaren min, og han skal rydja vegen føre meg. Brått skal Herren de søkjer, koma til tempelet sitt. Paktens engel som de lengtar etter, sjå, han kjem, seier Herren over hærskarane.",
+   "type": "grammar",
+   "reason": "«bodbæraren» er ei bokmålspåverka form. På nynorsk heiter det «bodberaren», av verbet «bera».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    8
+   ],
+   "verse": "Han skal sitja og smelta og reinsa sølv. Han skal reinsa Levi-sønene og lutra dei som gull og sølv, så dei kan bera fram offergåver for Herren i rettferd.",
+   "type": "grammar",
+   "reason": "«luttra» var feil skrive. Verbet heiter «lutra», med éin t.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:48:56.800Z",
+ "appliedSignature": "e962554a9c35cdd6"
+}

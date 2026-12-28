@@ -1,0 +1,32 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:30:03.299Z",
+ "signature": "5f9f3f40434bd490",
+ "findings": {
+  "en": [
+   {
+    "verseId": 10,
+    "quote": "\"Look, the day!",
+    "replacement": "Look, the day!",
+    "type": "grammar",
+    "reason": "The speech opened in verse 5 is still open here, so this second opening quotation mark has no matching close."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 10,
+   "confirmed": [
+    1
+   ],
+   "verse": "Look, the day! Look, it comes! Doom has gone out. The rod has budded; arrogance has blossomed.",
+   "type": "grammar",
+   "reason": "The speech that opens in verse 5 (\"Disaster!\") runs on to the end of verse 27, so the second opening quotation mark before \"Look, the day!\" was one too many.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:30:03.300Z",
+ "appliedSignature": "9c1e6e27f6cb37d7"
+}

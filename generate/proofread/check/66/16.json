@@ -1,0 +1,98 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:15:36.565Z",
+ "signature": "b9b43af66ec42215",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 10,
+    "quote": "riket hans",
+    "replacement": "riket dets",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «dyret», som er intetkjønn, og må være «dets», slik det også står i vers 2 («dets bilde»)."
+   },
+   {
+    "text": "nb",
+    "verseId": 10,
+    "quote": "riket hans",
+    "replacement": "dyrets rike",
+    "type": "grammar",
+    "reason": "«Hans» viser til dyret, som er intetkjønn (jf. «dets bilde» i vers 2), og kan feilaktig forstås som engelens rike."
+   },
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "det store Babylon",
+    "replacement": "Babylon den store",
+    "type": "grammar",
+    "reason": "Intetkjønnsformen «det store» samsvarer ikke med pronomenet «henne» som viser tilbake til Babylon."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 10,
+    "quote": "riket hans",
+    "replacement": "riket til dyret",
+    "type": "grammar",
+    "reason": "«Dyret» er inkjekjønn og kan ikkje visast til med «hans» (jf. «biletet av det» i vers 2)."
+   },
+   {
+    "verseId": 21,
+    "quote": "talentar",
+    "replacement": "talent",
+    "type": "grammar",
+    "reason": "«Talent» er inkjekjønn og heiter «talent» i ubunden form fleirtal, ikkje «talentar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "riket hans",
+    "replacement": "riket til dyret",
+    "type": "grammar",
+    "reason": "«Hans» viser til dyret, som er inkjekjønn, og kan feilaktig bli forstått som riket til engelen."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 10,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Den femte engelen tømte sin skål ut over dyrets trone. Da ble dyrets rike lagt i mørke, og de bet seg i tungen av smerte.",
+   "type": "grammar",
+   "reason": "«Riket hans» viste til «dyret», som er intetkjønn og ellers omtales med «dets» (vers 2). «Hans» kunne også misforstås som engelens rike.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    3
+   ],
+   "verse": "Den store byen ble delt i tre deler, og folkeslagenes byer falt. Gud husket Babylon den store og ga henne begeret med vinen fra sin brennende vrede.",
+   "type": "grammar",
+   "reason": "«Det store Babylon» var intetkjønn, men ble fulgt opp med «henne» i samme setning. «Babylon den store» passer sammen med «henne».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Den femte engelen tømde skåla si ut over trona til dyret. Då vart riket til dyret lagt i mørker, og dei beit seg i tunga av pine.",
+   "type": "grammar",
+   "reason": "«Riket hans» viste til «dyret», som er inkjekjønn og elles blir omtala med «det» (vers 2). «Hans» kunne òg bli misforstått som riket til engelen.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 21: «talentar» → «talent»: «Talent» er inkjekjønn og heiter «talent» i ubunden form fleirtal, ikkje «talentar»."
+ ],
+ "appliedAt": "2026-12-28T16:15:36.580Z",
+ "appliedSignature": "63a6a6e98016ddbd"
+}

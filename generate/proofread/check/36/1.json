@@ -1,0 +1,70 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:46:22.095Z",
+ "signature": "ccd574eec93820d5",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 18,
+    "quote": "gjøre ende på dem, ja, en brå og fullstendig ødeleggelse av alle",
+    "replacement": "gjøre brått og fullstendig ende på alle",
+    "type": "grammar",
+    "reason": "Setningen henger ikke sammen: leddet «en brå og fullstendig ødeleggelse av alle» mangler verb og kan ikke styres av «gjøre ende på»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "Mortelkvarteret",
+    "replacement": "Morterkvarteret",
+    "type": "grammar",
+    "reason": "«Mortel» er ikkje ei norsk ordform; ordet heiter «morter»."
+   },
+   {
+    "verseId": 17,
+    "quote": "skal rennast ut",
+    "replacement": "skal ausast ut",
+    "type": "grammar",
+    "reason": "«Renna» er her intransitivt og kan ikkje stå i s-passiv; den hebraiske passiven tyder «ausast ut»."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "kjem fort",
+    "replacement": "kjem svært fort",
+    "type": "error",
+    "reason": "Forsterkningen «meget» (מְאֹד) i grunnteksten er utelatt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 18,
+   "confirmed": [
+    1
+   ],
+   "verse": "Verken deres sølv eller gull skal kunne redde dem på Herrens vredes dag. I hans nidkjærhets ild skal hele jorden fortæres. For han skal gjøre brått og fullstendig ende på alle som bor på jorden.",
+   "type": "grammar",
+   "reason": "Setningen «gjøre ende på dem, ja, en brå og fullstendig ødeleggelse av alle» hang ikke sammen, for leddet «en brå og fullstendig ødeleggelse» manglet et verb.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    3
+   ],
+   "verse": "Herrens store dag er nær, han er nær og kjem svært fort. Høyr! Herrens dag! Bittert skrik den mektige krigsmannen der.",
+   "type": "error",
+   "reason": "Grunnteksten seier at dagen kjem «svært» fort. Den gamle teksten hadde berre «kjem fort» og utelét forsterkinga.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 11: «Mortelkvarteret» → «Morterkvarteret»: «Mortel» er ikkje ei norsk ordform; ordet heiter «morter».",
+  "nn 17: «skal rennast ut» → «skal ausast ut»: «Renna» er her intransitivt og kan ikkje stå i s-passiv; den hebraiske passiven tyder «ausast ut»."
+ ],
+ "appliedAt": "2026-12-28T15:46:22.117Z",
+ "appliedSignature": "edcd7b68596cfe4c"
+}

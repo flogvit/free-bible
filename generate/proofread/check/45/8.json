@@ -1,0 +1,162 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:03:08.816Z",
+ "signature": "7e14650ea86c1c03",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 12,
+    "quote": "kjøttet, så vi skulle leve etter kjøttet",
+    "replacement": "kjødet, så vi skulle leve etter kjødet",
+    "type": "error",
+    "reason": "Σάρξ er gjengitt med «kjødet» i resten av kapitlet, også i vers 13 som fortsetter setningen; «kjøttet» gir her feil betydning."
+   },
+   {
+    "verseId": 19,
+    "quote": "lengselfulle",
+    "replacement": "lengselsfulle",
+    "type": "grammar",
+    "reason": "Ordet skrives med binde-s: «lengselsfull»."
+   },
+   {
+    "verseId": 21,
+    "quote": "For også skapningen",
+    "replacement": "om at også skapningen",
+    "type": "grammar",
+    "reason": "Vers 20 slutter med «i håp» uten punktum, så «For» med stor bokstav bryter setningen; ὅτι innleder her det håpet går ut på."
+   },
+   {
+    "text": "nb",
+    "verseId": 12,
+    "quote": "til kjøttet, så vi skulle leve etter kjøttet",
+    "replacement": "til kjødet, så vi skulle leve etter kjødet",
+    "type": "error",
+    "reason": "«Kjøttet» betyr kjøtt som mat; σάρξ er gjengitt med «kjødet» i resten av kapitlet."
+   },
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "lengselfulle",
+    "replacement": "lengselsfulle",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet skrives med binde-s, «lengselsfull»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "syndigt kjøt",
+    "replacement": "syndig kjøt",
+    "type": "grammar",
+    "reason": "Adjektiv på -ig får ikkje -t i inkjekjønn på nynorsk; det heiter «syndig kjøt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "syndigt kjøt",
+    "replacement": "syndig kjøt",
+    "type": "grammar",
+    "reason": "Adjektiv på -ig får ikke -t i intetkjønn på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "for synda skuld",
+    "replacement": "for synda si skuld",
+    "type": "grammar",
+    "reason": "Genitivsmarkeringen mangler; det må hete «for synda si skuld»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "også gjere dykkar",
+    "replacement": "også gjera dykkar",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv ellers (jf. «gjera» i vers 7), og infinitivsendingen skal være konsekvent."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "skulle leve etter",
+    "replacement": "skulle leva etter",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv ellers (jf. «leva» i vers 13), og infinitivsendingen skal være konsekvent."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "dødar",
+    "replacement": "døyder",
+    "type": "grammar",
+    "reason": "«Dødar» er laget etter bokmål «døde»; det nynorske verbet er «døyda», i presens «døyder»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Derfor, søsken, står vi i gjeld, men ikke til kjødet, så vi skulle leve etter kjødet.",
+   "type": "error",
+   "reason": "«Kjøttet» betyr kjøtt som mat og gir feil mening her. Det greske ordet er det samme som er gjengitt med «kjødet» i resten av kapitlet, også i vers 13, som fører tanken videre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "For skapningens lengselsfulle forventning venter på at Guds barn skal bli åpenbart.",
+   "type": "grammar",
+   "reason": "«lengselfulle» var feilstavet. Ordet skrives med binde-s: «lengselsfulle».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 21,
+   "confirmed": [
+    5
+   ],
+   "verse": "om at også skapningen selv skal bli frigjort fra forgjengelighetens trelldom til Guds barns herlige frihet.",
+   "type": "grammar",
+   "reason": "Vers 20 slutter med «i håp» uten punktum, så «For også skapningen» brøt av setningen. Nå fortsetter den riktig: «i håp om at også skapningen …».",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "For det som var umogleg for lova, sidan ho var kraftlaus på grunn av kjøtet, det gjorde Gud. Han sende sin eigen Son i likning av syndig kjøt og for synda skuld, og fordømde synda i kjøtet.",
+   "type": "grammar",
+   "reason": "«syndigt kjøt» var feil bøying. Adjektiv på -ig får ikkje -t i inkjekjønn, så det heiter «syndig kjøt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    11
+   ],
+   "verse": "For om de lever etter kjøtet, skal de døy. Men om de ved Anden døyder gjerningane åt kroppen, skal de leva.",
+   "type": "grammar",
+   "reason": "«dødar» finst ikkje som verbform på nynorsk. Verbet er «døyda», som heiter «døyder» i presens.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 3: «for synda skuld» → «for synda si skuld»: Genitivsmarkeringen mangler; det må hete «for synda si skuld».",
+  "nn 11: «også gjere dykkar» → «også gjera dykkar»: Teksten bruker a-infinitiv ellers (jf. «gjera» i vers 7), og infinitivsendingen skal være konsekvent.",
+  "nn 12: «skulle leve etter» → «skulle leva etter»: Teksten bruker a-infinitiv ellers (jf. «leva» i vers 13), og infinitivsendingen skal være konsekvent."
+ ],
+ "appliedAt": "2026-12-28T16:03:08.827Z",
+ "appliedSignature": "c325f964e1a141b6"
+}

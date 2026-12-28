@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:10:57.322Z",
+ "signature": "d1bbabf27cbf04c2",
+ "findings": {
+  "en": [
+   {
+    "verseId": 2,
+    "quote": "Say to the Israelites: These",
+    "replacement": "\"Say to the Israelites: 'These",
+    "type": "grammar",
+    "reason": "The LORD's direct speech, and the speech to the Israelites inside it, begin here without the required opening quotation marks.",
+    "text": "en"
+   },
+   {
+    "verseId": 47,
+    "quote": "may not be eaten.",
+    "replacement": "may not be eaten.'\"",
+    "type": "grammar",
+    "reason": "The speech and the inner speech that begin in verse 2 end here without the required closing quotation marks.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 2,
+   "confirmed": [
+    1
+   ],
+   "verse": "\"Say to the Israelites: 'These are the creatures you may eat among all the animals on the earth.",
+   "type": "grammar",
+   "reason": "The LORD's speech and the message to the Israelites within it both begin in this verse, but \"Say to the Israelites: These\" had no opening quotation marks.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 47,
+   "confirmed": [
+    2
+   ],
+   "verse": "to distinguish between the unclean and the clean, between the living creature that may be eaten and the living creature that may not be eaten.'\"",
+   "type": "grammar",
+   "reason": "The speech and the inner message that begin in verse 2 end here, but \"may not be eaten.\" had no closing quotation marks.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:10:57.325Z",
+ "appliedSignature": "b8bc7120ccf5c3b8"
+}

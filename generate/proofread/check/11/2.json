@@ -1,0 +1,61 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:43:48.300Z",
+ "signature": "b885addfaff4e403",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 12,
+    "quote": "ble grunnfestet",
+    "replacement": "ble solid grunnfestet",
+    "type": "error",
+    "reason": "Forsterkningsordet מְאֹד («meget, svært») er utelatt i oversettelsen."
+   },
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "la ham være uskyldig",
+    "replacement": "la ham gå fri for straff",
+    "type": "error",
+    "reason": "Grunnteksten sier at Sjimi ikke skal holdes for skyldfri og slippe straff, ikke at han ikke skal få «være uskyldig»."
+   },
+   {
+    "text": "nb",
+    "verseId": 12,
+    "quote": "ble grunnfestet",
+    "replacement": "ble solid grunnfestet",
+    "type": "error",
+    "reason": "Forsterkningen מְאֹד («meget, svært») i grunnteksten er utelatt."
+   }
+  ],
+  "nn": []
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 9,
+   "confirmed": [
+    1
+   ],
+   "verse": "Men nå skal du ikke la ham gå fri for straff. Du er en vis mann og vet hva du skal gjøre med ham. Send hans grå hår ned til dødsriket med blod.»",
+   "type": "error",
+   "reason": "«La ham være uskyldig» ga feil mening. Grunnteksten sier at Sjimi ikke skal slippe straff for det han gjorde.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Salomo satte seg på sin far Davids trone, og hans kongedømme ble godt grunnfestet.",
+   "type": "error",
+   "reason": "«Ble grunnfestet» utelot forsterkningen i grunnteksten, det hebraiske ordet for «meget». Kongedømmet ble ikke bare grunnfestet, men godt grunnfestet.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:43:48.302Z",
+ "appliedSignature": "991ce7a8e0c3e4c0"
+}

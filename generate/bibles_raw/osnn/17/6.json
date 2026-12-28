@@ -3,7 +3,16 @@
     "bookId": 17,
     "chapterId": 6,
     "verseId": 1,
-    "text": "Den natta kunne ikkje kongen sova. Han gav ordre om å henta krønikeboka med hendingane frå hans tid, og dei vart lesne opp for kongen."
+    "text": "Den natta kunne ikkje kongen sova. Han gav ordre om å henta krønikeboka der hendingane var skrivne ned, og dei vart lesne opp for kongen.",
+    "versions": [
+      {
+        "text": "Den natta kunne ikkje kongen sova. Han gav ordre om å henta krønikeboka med hendingane frå hans tid, og dei vart lesne opp for kongen.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«frå hans tid» avgrensa krønikeboka til tida til denne kongen. Grunnteksten seier berre at det var boka med dei nedskrivne hendingane, krønikene.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 17,
@@ -59,11 +68,18 @@
     "bookId": 17,
     "chapterId": 6,
     "verseId": 9,
-    "text": "Lat klednaden og hesten bli overgjeven til ein av dei fremste stormennene til kongen. Dei skal kle mannen som kongen ønskjer å æra, og la han ri på hesten gjennom hovudgata i byen. Og dei skal ropa framfor han: 'Slik gjer ein med den mannen som kongen ønskjer å æra!'»",
+    "text": "Lat klednaden og hesten bli overgjevne til ein av dei fremste stormennene til kongen. Dei skal kle mannen som kongen ønskjer å æra, og la han ri på hesten gjennom hovudgata i byen. Og dei skal ropa framfor han: 'Slik gjer ein med den mannen som kongen ønskjer å æra!'»",
     "versions": [
       {
         "text": "Lat klednaden og hesten bli overgjeven til ein av dei fremste stormennene til kongen. Dei skal kle mannen som kongen ønskjer å æra, og la han ri på hesten gjennom byens gater. Og dei skal ropa framfor han: 'Slik gjer ein med den mannen som kongen ønskjer å æra!'»",
         "explanation": "Det hebraiske 'בִּרְח֣וֹב הָעִ֔יר' refererer til hovudgata eller den breie plassen i byen (eintal), ikkje gatene generelt. Dette var den sentrale offentlege plassen der proklamasjonar vart gjorde."
+      },
+      {
+        "text": "Lat klednaden og hesten bli overgjeven til ein av dei fremste stormennene til kongen. Dei skal kle mannen som kongen ønskjer å æra, og la han ri på hesten gjennom hovudgata i byen. Og dei skal ropa framfor han: 'Slik gjer ein med den mannen som kongen ønskjer å æra!'»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«overgjeven» stod i eintal, men viser til både «klednaden og hesten» og skal difor stå i fleirtal: «overgjevne».",
+        "alternative": false
       }
     ]
   },

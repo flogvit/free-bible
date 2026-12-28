@@ -1,0 +1,90 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:02:12.743Z",
+ "signature": "4f889f7d6e9f6976",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 1,
+    "quote": "du menneske som dømmer.",
+    "replacement": "du menneske som dømmer, hvem du enn er.",
+    "type": "error",
+    "reason": "Det greske «πᾶς» (enhver, hvem du enn er) er utelatt i oversettelsen."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 26,
+    "quote": "førehuden hans",
+    "replacement": "førehuda hans",
+    "type": "grammar",
+    "reason": "«Førehud» er hokjønn på nynorsk (ei hud – huda), så bunden form er «førehuda», ikkje «førehuden»."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "gjerningane sine",
+    "replacement": "gjerningane hans",
+    "type": "grammar",
+    "reason": "«Sine» viser tilbake til subjektet «Han» (Gud), men det er gjerningene til hver enkelt det gjelder."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "klagar eller forsvarar dei",
+    "replacement": "skuldar eller forsvarar dei",
+    "type": "error",
+    "reason": "Grunnteksten har «anklager» (κατηγορούντων), mens «klagar» her leses som å beklage seg."
+   },
+   {
+    "text": "nn",
+    "verseId": 26,
+    "quote": "førehuden hans",
+    "replacement": "førehuda hans",
+    "type": "grammar",
+    "reason": "«Hud» er hunkjønn på nynorsk, så bestemt form er «førehuda»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1
+   ],
+   "verse": "Derfor er du uten unnskyldning, du menneske som dømmer, hvem du enn er. For når du dømmer en annen, fordømmer du deg selv, siden du som dømmer, gjør de samme tingene.",
+   "type": "error",
+   "reason": "«du menneske som dømmer» utelot det greske ordet «pas» (enhver). Teksten retter seg mot alle som dømmer, og derfor er «hvem du enn er» føyd til.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    2
+   ],
+   "verse": "Han skal gje kvar ein att etter gjerningane hans.",
+   "type": "grammar",
+   "reason": "«gjerningane sine» viste tilbake til subjektet «Han», altså Gud. Det er gjerningane til kvar einskild det gjeld, og då skal det stå «gjerningane hans».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 26,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Om då den uomskorne held boda i lova, skal ikkje då førehuda hans reknast som omskjering?",
+   "type": "grammar",
+   "reason": "«førehuden» hadde hankjønnsending. «Hud» er hokjønn på nynorsk, så bunden form er «førehuda».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 15: «klagar eller forsvarar dei» → «skuldar eller forsvarar dei»: Grunnteksten har «anklager» (κατηγορούντων), mens «klagar» her leses som å beklage seg."
+ ],
+ "appliedAt": "2026-12-28T16:02:12.779Z",
+ "appliedSignature": "9f7e61ac78642f91"
+}

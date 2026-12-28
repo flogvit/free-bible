@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:27:46.680Z",
+ "signature": "774100e668f2840d",
+ "findings": {
+  "en": [
+   {
+    "verseId": 18,
+    "quote": "those who mourn with him,",
+    "replacement": "those who mourn with him.",
+    "type": "grammar",
+    "reason": "The comma at the end of the verse creates a comma splice, because verse 19 begins a new independent clause (\"I create the word on the lips\")."
+   },
+   {
+    "verseId": 1,
+    "quote": "the righteous is taken away",
+    "replacement": "the righteous man is taken away",
+    "type": "grammar",
+    "reason": "\"The righteous\" used alone as a noun is plural in American English and cannot take \"is\"; the Hebrew is singular, as in \"The righteous man\" at the start of the verse.",
+    "text": "en"
+   },
+   {
+    "verseId": 18,
+    "quote": "those who mourn with him,",
+    "replacement": "those who mourn with him.",
+    "type": "grammar",
+    "reason": "The sentence ends here, and verse 19 begins a new independent clause (\"I create\"), so the comma creates a comma splice.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 1,
+   "confirmed": [
+    1
+   ],
+   "verse": "The righteous man perishes, and no one takes it to heart; the faithful are swept away, and no one understands that the righteous man is taken away from the face of evil.",
+   "type": "grammar",
+   "reason": "In \"the righteous is taken away,\" the phrase \"the righteous\" standing alone is plural in standard English and does not agree with \"is.\" The Hebrew is singular, so it now reads \"the righteous man is taken away,\" as at the start of the verse.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 18,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "I have seen his ways, and I will heal him; I will lead him and give him comfort in full measure, him and those who mourn with him.",
+   "type": "grammar",
+   "reason": "The verse ended with a comma after \"those who mourn with him,\" although verse 19 begins a new independent sentence, \"I create the word on the lips.\" A period now closes the sentence.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:27:46.681Z",
+ "appliedSignature": "7a835297330adcd3"
+}

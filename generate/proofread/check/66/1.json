@@ -1,0 +1,71 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:14:07.073Z",
+ "signature": "c4fcd38de0db8d32",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 13,
+    "quote": "en Menneskesønn",
+    "replacement": "en menneskesønn",
+    "type": "grammar",
+    "reason": "Med ubestemt artikkel er «menneskesønn» et fellesnavn (gresk uten artikkel) og skal ha liten forbokstav."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "gjennomstinga",
+    "replacement": "gjennomstakk",
+    "type": "grammar",
+    "reason": "Verbet er sterkt, så preteritum heiter «gjennomstakk»; «gjennomstinga» er infinitivforma."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "gjennomstinga",
+    "replacement": "gjennombora",
+    "type": "grammar",
+    "reason": "«Gjennomstinga» er ikkje ei rett preteritumsform, for «stinga» er eit sterkt verb (sting – stakk – stunge)."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "Skriv ned",
+    "replacement": "Skriv difor ned",
+    "type": "error",
+    "reason": "Det greske «οὖν» (difor) er utelate, slik at koplinga til det førre verset fell bort."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 13,
+   "confirmed": [
+    1
+   ],
+   "verse": "Midt mellom lysestakene var det en som lignet en menneskesønn, kledd i en fotsid kappe og med et gullbelte spent rundt brystet.",
+   "type": "grammar",
+   "reason": "«en Menneskesønn» hadde stor forbokstav, men med ubestemt artikkel er ordet et vanlig fellesnavn og skal skrives med liten: «en menneskesønn».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    2
+   ],
+   "verse": "Sjå, han kjem med skyene, og kvart auga skal sjå han, også dei som gjennomstakk han. Alle ætter på jorda skal gråta over han. Ja, amen.",
+   "type": "grammar",
+   "reason": "«gjennomstinga» er infinitivforma og kan ikkje stå som fortid. Verbet er sterkt (sting – stakk – stunge), så det skal heita «gjennomstakk».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 7: «gjennomstinga» → «gjennombora»: «Gjennomstinga» er ikkje ei rett preteritumsform, for «stinga» er eit sterkt verb (sting – stakk – stunge).",
+  "nn 19: «Skriv ned» → «Skriv difor ned»: Det greske «οὖν» (difor) er utelate, slik at koplinga til det førre verset fell bort."
+ ],
+ "appliedAt": "2026-12-28T16:14:07.080Z",
+ "appliedSignature": "67499134101d5281"
+}

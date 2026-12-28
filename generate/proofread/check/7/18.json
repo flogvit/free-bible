@@ -1,0 +1,160 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:36:31.228Z",
+ "signature": "c9e024d889b19eb3",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 7,
+    "quote": "sidonernes",
+    "replacement": "sidoniernes",
+    "type": "grammar",
+    "reason": "Feilstavet folkenavn: det heter «sidoniere», slik det også står senere i samme vers («sidonierne»)."
+   },
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": ", som lå ved Mikas hus,",
+    "replacement": ", til Mikas hus,",
+    "type": "error",
+    "reason": "Grunnteksten sier at levittens hus er Mikas hus (apposisjon); «som lå ved» er lagt til og endrer meningen."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "noko arv",
+    "replacement": "nokon arv",
+    "type": "grammar",
+    "reason": "«Arv» er hankjønn, så det skal heita «nokon arv»."
+   },
+   {
+    "verseId": 3,
+    "quote": "kjende dei at røysta",
+    "replacement": "kjende dei att røysta",
+    "type": "grammar",
+    "reason": "«Kjenna att» (dra kjensel på) skal skrivast med «att», ikkje «at»."
+   },
+   {
+    "verseId": 9,
+    "quote": "ta landet i eige!»",
+    "replacement": "ta landet i eige!",
+    "type": "grammar",
+    "reason": "Talen held fram i vers 10, så sluttteiknet for sitatet skal ikkje stå her."
+   },
+   {
+    "verseId": 10,
+    "quote": "finst på jorda.",
+    "replacement": "finst på jorda.»",
+    "type": "grammar",
+    "reason": "Talen frå vers 9 sluttar her, og sitatteiknet manglar."
+   },
+   {
+    "verseId": 22,
+    "quote": "tok etter Dans søner",
+    "replacement": "nådde att Dans søner",
+    "type": "error",
+    "reason": "Hebraisk «vajjadbiqu» tyder at dei nådde dei att, medan «ta etter» tyder å likna på eller herma."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "ta landet i eige!»",
+    "replacement": "ta landet i eige!",
+    "type": "grammar",
+    "reason": "Sitatet blir avslutta for tidleg; talen til dei fem mennene held fram i vers 10."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "finst på jorda.",
+    "replacement": "finst på jorda.»",
+    "type": "grammar",
+    "reason": "Sluttteiknet for sitatet manglar; talen som tek til i vers 9, sluttar her."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "tok etter Dans søner",
+    "replacement": "nådde att Dans søner",
+    "type": "error",
+    "reason": "Det hebraiske verbet tyder å nå att eller hente inn, medan «ta etter» tyder å likne på eller herme."
+   },
+   {
+    "text": "nn",
+    "verseId": 23,
+    "quote": "sidan du kjem med slik skriking",
+    "replacement": "sidan du har ropa saman folk",
+    "type": "error",
+    "reason": "Verbet (nifal av זעק) tyder å bli kalla saman, som i vers 22, ikkje å skrike."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 7,
+   "confirmed": [
+    1
+   ],
+   "verse": "De fem mennene dro videre og kom til Lajisj. De så at folket der levde trygt på sidoniernes vis, rolig og sorgløst. Det var ingen i landet som krenket dem eller la bånd på dem. De bodde langt fra sidonierne og hadde ikke forbindelse med noe annet folk.",
+   "type": "grammar",
+   "reason": "Det samme folket ble skrevet på to måter i verset: «sidonernes» og «sidonierne». Nå er formen den samme begge steder.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    4
+   ],
+   "verse": "Då dei var ved huset til Mika, kjende dei att røysta til den unge levitten. Dei gjekk bort til han og spurde: «Kven har ført deg hit? Kva gjer du her? Og kva har du her å gjera?»",
+   "type": "grammar",
+   "reason": "I «kjende dei at røysta» var «att» feilskrive som «at». Det heiter å kjenna att ei røyst.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Dei svara: «Kom, lat oss dra opp mot dei! For vi har sett landet, og det er svært godt. Kvifor sit de stille? Ver ikkje treige med å dra av stad og ta landet i eige!",
+   "type": "grammar",
+   "reason": "Sitatet vart avslutta for tidleg etter «ta landet i eige!». Talen til dei fem mennene held fram i vers 10.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Når de kjem dit, kjem de til eit folk som lever trygt. Landet er vidstrekt, og Gud har gjeve det i hendene dykkar – ein stad der det ikkje manglar noko av det som finst på jorda.»",
+   "type": "grammar",
+   "reason": "Sluttteiknet for sitatet mangla etter «finst på jorda». Talen som tek til i vers 9, sluttar her.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Dei hadde kome eit godt stykke frå huset til Mika då mennene som budde i husa nær huset til Mika, vart ropa saman og nådde att Dans søner.",
+   "type": "error",
+   "reason": "«Tok etter Dans søner» tyder at dei likna på dei eller herma etter dei. Den hebraiske teksten seier at mennene nådde dei att.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 15: «, som lå ved Mikas hus,» → «, til Mikas hus,»: Grunnteksten sier at levittens hus er Mikas hus (apposisjon); «som lå ved» er lagt til og endrer meningen.",
+  "nn 1: «noko arv» → «nokon arv»: «Arv» er hankjønn, så det skal heita «nokon arv».",
+  "nn 23: «sidan du kjem med slik skriking» → «sidan du har ropa saman folk»: Verbet (nifal av זעק) tyder å bli kalla saman, som i vers 22, ikkje å skrike."
+ ],
+ "appliedAt": "2026-12-28T14:36:31.229Z",
+ "appliedSignature": "771d492a2285d3af"
+}

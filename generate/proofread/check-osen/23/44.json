@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:27:24.954Z",
+ "signature": "bf8dea2007bcae0d",
+ "findings": {
+  "en": [
+   {
+    "verseId": 7,
+    "quote": "before me—who has announced from of old what was to come, since I established an ancient people. Let them tell what is yet to be.",
+    "replacement": "before me, since I established an ancient people. Let them tell what is coming and what is yet to be.",
+    "type": "error",
+    "reason": "The clause \"who has announced from of old what was to come\" is not in the Hebrew; it adds an emended reading alongside the actual text, and \"the things that are coming\" belongs with what they are to tell."
+   },
+   {
+    "verseId": 7,
+    "quote": "before me—who has announced from of old what was to come, since I established an ancient people. Let them tell what is yet to be.",
+    "replacement": "before me, since I established an ancient people. Let them tell what is coming and what is yet to be.",
+    "type": "error",
+    "reason": "The clause \"who has announced from of old what was to come\" is not in the Hebrew; it adds an emended reading of the same words that are also translated as \"since I established an ancient people,\" and the coming things belong with what they are to tell.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 7,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Who is like me? Let him proclaim it, let him declare and lay it out before me, since I established an ancient people. Let them tell what is coming and what is yet to be.",
+   "type": "error",
+   "reason": "The words \"who has announced from of old what was to come\" come from a proposed change to the same Hebrew words that are already translated as \"since I established an ancient people,\" so one phrase was translated twice. The Hebrew says that they are to tell both what is coming and what is yet to be.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:27:24.955Z",
+ "appliedSignature": "9334a2b22b753ff3"
+}

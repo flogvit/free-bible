@@ -1,0 +1,158 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:42:36.705Z",
+ "signature": "44b76ef315074c5a",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 12,
+    "quote": "i hans hjem.»",
+    "replacement": "i hans hjem.",
+    "type": "grammar",
+    "reason": "Davids budskap fortsetter i vers 13 og 14, så anførselstegnet skal ikke lukkes her."
+   },
+   {
+    "verseId": 13,
+    "quote": "«Dere er mine brødre",
+    "replacement": "Dere er mine brødre",
+    "type": "grammar",
+    "reason": "Verset fortsetter talen fra vers 12, så det skal ikke åpnes et nytt anførselstegn her."
+   },
+   {
+    "verseId": 29,
+    "quote": "Hva mer rett har jeg til",
+    "replacement": "Hvilken rett har jeg lenger til",
+    "type": "grammar",
+    "reason": "«Hva mer rett» er ugrammatisk; foran substantivet «rett» kreves «hvilken»."
+   },
+   {
+    "text": "nb",
+    "verseId": 12,
+    "quote": "i hans hjem.»",
+    "replacement": "i hans hjem.",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig; kongens budskap fortsetter til og med vers 14."
+   },
+   {
+    "text": "nb",
+    "verseId": 13,
+    "quote": "«Dere er mine brødre",
+    "replacement": "Dere er mine brødre",
+    "type": "grammar",
+    "reason": "Anførselstegnet åpnes på nytt midt i en tale som begynte i vers 12."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 4,
+    "quote": "snøk seg",
+    "replacement": "sneik seg",
+    "type": "grammar",
+    "reason": "Preteritum av det sterke verbet «snika» er «sneik»; «snøk» finst ikkje som bøyingsform."
+   },
+   {
+    "verseId": 4,
+    "quote": "sniker seg",
+    "replacement": "snik seg",
+    "type": "grammar",
+    "reason": "«Snika» er eit sterkt verb og heiter «snik» i presens på nynorsk; «sniker» er bokmål."
+   },
+   {
+    "verseId": 43,
+    "quote": "noko gåve",
+    "replacement": "noka gåve",
+    "type": "grammar",
+    "reason": "«Gåve» er hokjønn, så det må heita «noka», ikkje inkjekjønnsforma «noko»."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "Folket snøk seg",
+    "replacement": "Folket sneik seg",
+    "type": "grammar",
+    "reason": "Fortid av «snika» er «sneik»; «snøk» er feil bøying."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "folk sniker seg",
+    "replacement": "folk snik seg",
+    "type": "grammar",
+    "reason": "Presens av det sterke verbet «snika» er «snik» på nynorsk; «sniker» er bokmål."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "skjemmest",
+    "replacement": "skjemst",
+    "type": "grammar",
+    "reason": "Presens av «skjemmast» er «skjemst»; «skjemmest» finnes ikke."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "Juda-folket var komne",
+    "replacement": "Juda-folket var kome",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvare med «folket», som er intetkjønn entall: «var kome»."
+   },
+   {
+    "text": "nn",
+    "verseId": 43,
+    "quote": "noko gåve",
+    "replacement": "noka gåve",
+    "type": "grammar",
+    "reason": "«Gåve» er hunkjønn, så det skal være «noka», ikke «noko»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Kong David sendte bud til prestene Sadok og Ebjatar og sa: «Tal til Judas eldste og si: Hvorfor skal dere være de siste til å føre kongen tilbake til hans hus? Ordet fra hele Israel har nådd kongen i hans hjem.",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «i hans hjem.» lukket talen for tidlig. Kongens budskap fortsetter uten avbrudd til slutten av vers 14.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 13,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Dere er mine brødre, mitt eget kjøtt og blod. Hvorfor skal dere være de siste til å føre kongen tilbake?",
+   "type": "grammar",
+   "reason": "Anførselstegnet foran «Dere er mine brødre» åpnet talen på nytt, enda den begynte i vers 12 og fortsetter her.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 4,
+   "confirmed": [
+    6,
+    8
+   ],
+   "verse": "Folket sneik seg inn i byen den dagen, slik folk sniker seg bort når dei skjemmest over å ha flykta frå krigen.",
+   "type": "grammar",
+   "reason": "Forma «snøk» i «Folket snøk seg» finst ikkje. Fortid av «snika» er «sneik».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 29: «Hva mer rett har jeg til» → «Hvilken rett har jeg lenger til»: «Hva mer rett» er ugrammatisk; foran substantivet «rett» kreves «hvilken».",
+  "nn 4: «sniker seg» → «snik seg»: «Snika» er eit sterkt verb og heiter «snik» i presens på nynorsk; «sniker» er bokmål.",
+  "nn 4: «folk sniker seg» → «folk snik seg»: Presens av det sterke verbet «snika» er «snik» på nynorsk; «sniker» er bokmål.",
+  "nn 4: «skjemmest» → «skjemst»: Presens av «skjemmast» er «skjemst»; «skjemmest» finnes ikke.",
+  "nn 16: «Juda-folket var komne» → «Juda-folket var kome»: Partisippet skal samsvare med «folket», som er intetkjønn entall: «var kome».",
+  "nn 43: «noko gåve» → «noka gåve»: «Gåve» er hokjønn, så det må heita «noka», ikkje inkjekjønnsforma «noko».",
+  "nn 43: «noko gåve» → «noka gåve»: «Gåve» er hunkjønn, så det skal være «noka», ikke «noko»."
+ ],
+ "appliedAt": "2026-12-28T14:42:36.708Z",
+ "appliedSignature": "05e1f6a046082590"
+}

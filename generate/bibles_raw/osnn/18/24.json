@@ -59,13 +59,20 @@
     "bookId": 18,
     "chapterId": 24,
     "verseId": 9,
-    "text": "Dei røvar den farlause barnet, og tek pant frå den fattige.",
+    "text": "Dei riv det farlause barnet frå morsbrystet, og tek pant frå den fattige.",
     "versions": [
       {
         "text": "Dei riv den farlause frå brystet, og tek pant frå den fattige.",
         "type": "error",
         "severity": "major",
         "explanation": "Det hebraiske מִשֹּׁד (mi-shod) tyder ikkje 'frå brystet' (det ville vore משד med annan vokalisering). Her tyder יִגְזְלוּ מִשֹּׁד יָתוֹם 'dei røvar/plyndrar den farlause' - שֹׁד tyder 'ran/plyndring'. Uttrykket skildrar at dei plyndrar den farlause."
+      },
+      {
+        "text": "Dei røvar den farlause barnet, og tek pant frå den fattige.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Dei røvar den farlause barnet» utelét at barnet blir rive frå brystet, som står i grunnteksten. «Den farlause barnet» hadde òg feil samsvar, for «barnet» er inkjekjønn.",
+        "alternative": false
       }
     ]
   },
@@ -97,7 +104,16 @@
     "bookId": 18,
     "chapterId": 24,
     "verseId": 13,
-    "text": "Dei høyrer til dei som gjer opprør mot lyset, dei kjenner ikkje vegane hans og held seg ikkje på stigane hans."
+    "text": "Dei høyrer til dei som gjer opprør mot lyset, dei kjenner ikkje vegane til lyset og held seg ikkje på stigane til lyset.",
+    "versions": [
+      {
+        "text": "Dei høyrer til dei som gjer opprør mot lyset, dei kjenner ikkje vegane hans og held seg ikkje på stigane hans.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Vegane hans» og «stigane hans» skulle vise til «lyset», men «lyset» er inkjekjønn og kan ikkje visast til med «hans».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -155,11 +171,18 @@
     "bookId": 18,
     "chapterId": 24,
     "verseId": 20,
-    "text": "Morsliv skal gløyme han, makken skal nyte han søtt, han skal ikkje lenger minnast. Slik blir urett knekt som eit tre.",
+    "text": "Morsliv skal gløyme han, makken skal nyte han søtt, ingen skal lenger minnast han. Slik blir urett knekt som eit tre.",
     "versions": [
       {
         "text": "Morsliv skal gløyme han, makken skal nyte han søtt, han skal ikkje lenger minnast. Slik blir uretten broten som eit tre.",
         "explanation": "עַוְלָה tyder 'urett/ondskap' (abstrakt), ikkje 'uretten' (bestemt form). 'Knekt' er meir naturleg munnleg enn 'broten' i denne samanhengen, og gjev betre rytme."
+      },
+      {
+        "text": "Morsliv skal gløyme han, makken skal nyte han søtt, han skal ikkje lenger minnast. Slik blir urett knekt som eit tre.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Minnast» tyder «hugse», så «han skal ikkje lenger minnast» sa at han sjølv ikkje skal hugse. Grunnteksten seier at han ikkje lenger blir hugsa.",
+        "alternative": false
       }
     ]
   },
@@ -199,13 +222,20 @@
     "bookId": 18,
     "chapterId": 24,
     "verseId": 25,
-    "text": "Kven kan då prove at eg tek feil, og gjere orda mine til inkjes?",
+    "text": "Er det ikkje slik? Kven kan då prove at eg tek feil, og gjere orda mine til inkjes?",
     "versions": [
       {
         "text": "Er det ikkje slik? Kven kan då prove at eg lyg, og gjere orda mine til inkjes?",
         "type": "grammar",
         "severity": "minor",
         "explanation": "'Prove at eg lyg' er for sterkt. Det hebraiske יַכְזִיבֵנִי tyder 'gjere meg til ein løgnar' i tydinga 'motbevise meg'. 'Prove at eg tek feil' er meir presist og naturleg."
+      },
+      {
+        "text": "Kven kan då prove at eg tek feil, og gjere orda mine til inkjes?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Verset byrja rett på «Kven kan då prove» og utelét innleiinga i grunnteksten, «om det ikkje er slik». No er ho med.",
+        "alternative": false
       }
     ]
   }

@@ -155,13 +155,20 @@
     "bookId": 29,
     "chapterId": 4,
     "verseId": 6,
-    "text": "Judas barn og Jerusalems barn har dere solgt til grekerne for å drive dem langt bort fra sitt område.",
+    "text": "Judas barn og Jerusalems barn har dere solgt til grekerne for å drive dem langt bort fra deres område.",
     "versions": [
       {
         "text": "Judas barn og Jerusalems barn har dere solgt til grekerne for å drive dem langt bort fra sitt land.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske ordet גְּבוּלָם (gevulam) betyr primært 'grense' eller 'område/territorium', ikke 'land' i betydningen nasjon. 'Område' er mer presist og beholder den geografiske konnotasjonen. I tillegg bør man vurdere om 'sitt' bør være 'deres' for konsistens med referansen til Judas og Jerusalems barn (3. person flertall), men 'sitt' fungerer grammatisk i norsk bokmål som refleksivt pronomen."
+      },
+      {
+        "text": "Judas barn og Jerusalems barn har dere solgt til grekerne for å drive dem langt bort fra sitt område.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Sitt» i «fra sitt område» kan ikke vise tilbake til «dem» når subjektet er «dere». Det er området til Judas og Jerusalems barn det gjelder, og da heter det «deres».",
+        "alternative": false
       }
     ],
     "footnotes": [
@@ -215,7 +222,7 @@
     "bookId": 29,
     "chapterId": 4,
     "verseId": 8,
-    "text": "Jeg vil selge deres sønner og døtre ved Judas barns hånd, og de skal selge dem til sabeerne, til et folk langt borte. For Herren har talt.",
+    "text": "Jeg vil selge deres sønner og døtre til Judas barn, og de skal selge dem til sabeerne, til et folk langt borte. For Herren har talt.",
     "footnotes": [
       {
         "text": "«Ved Judas barns hånd» gjengir det hebraiske בְּיַד בְּנֵי יְהוּדָה. Uttrykket «ved … hånd» er en hebraisk idiom for «gjennom» eller «ved hjelp av». «Judas barn» er valgt for å beholde noe av den poetiske klangen, men alternativt kunne man oversatt «gjennom Judas folk» eller «til Judas etterkommere» for en mer modernisert gjengivelse.",
@@ -236,6 +243,15 @@
       {
         "text": "Den hebraiske teksten har setuma-markering (ס) etter dette verset, noe som indikerer et avsnittsskille i den masoretiske tradisjonen. Septuaginta gjengir שְׁבָאיִם med Σαβαίους, i samsvar med den masoretiske teksten.",
         "source": "tekstkritisk"
+      }
+    ],
+    "versions": [
+      {
+        "text": "Jeg vil selge deres sønner og døtre ved Judas barns hånd, og de skal selge dem til sabeerne, til et folk langt borte. For Herren har talt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Ved Judas barns hånd» gjorde Judas barn til mellommenn for salget. Det hebraiske uttrykket betyr å selge i hendene på noen, altså til Judas barn, som så selger videre til sabeerne.",
+        "alternative": false
       }
     ]
   },

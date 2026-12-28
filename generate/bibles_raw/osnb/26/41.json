@@ -59,7 +59,16 @@
     "bookId": 26,
     "chapterId": 41,
     "verseId": 9,
-    "text": "Ytterveggen til sidekamrene var fem alen bred, og det åpne området ved husets sidekamre."
+    "text": "Ytterveggen til sidekamrene var fem alen bred, og det var et åpent område ved husets sidekamre.",
+    "versions": [
+      {
+        "text": "Ytterveggen til sidekamrene var fem alen bred, og det åpne området ved husets sidekamre.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Leddet «og det åpne området ved husets sidekamre» manglet verb, så setningen var ufullstendig.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 26,
@@ -97,7 +106,16 @@
     "bookId": 26,
     "chapterId": 41,
     "verseId": 14,
-    "text": "Husets forside mot øst sammen med det åpne området var hundre alen bredt."
+    "text": "Husets forside mot øst sammen med det åpne området var hundre alen bred.",
+    "versions": [
+      {
+        "text": "Husets forside mot øst sammen med det åpne området var hundre alen bredt.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Bredt» var bøyd feil. Ordet hører til «husets forside», som er felleskjønn, og skal derfor være «bred».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 26,
@@ -109,7 +127,16 @@
     "bookId": 26,
     "chapterId": 41,
     "verseId": 16,
-    "text": "tersklene, de smale vinduene og galleriene rundt alle tre etasjene – mot terskelen var det trepanel rundt omkring. Fra gulvet opp til vinduene, og vinduene var dekket til."
+    "text": "tersklene, de smale vinduene og galleriene rundt alle tre etasjene – mot terskelen var det trepanel rundt omkring, fra gulvet opp til vinduene, og vinduene var dekket til.",
+    "versions": [
+      {
+        "text": "tersklene, de smale vinduene og galleriene rundt alle tre etasjene – mot terskelen var det trepanel rundt omkring. Fra gulvet opp til vinduene, og vinduene var dekket til.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Fra gulvet opp til vinduene» sto som begynnelsen på en egen setning uten verb. Leddet hører til trepanelet i setningen foran.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 26,
@@ -193,13 +220,20 @@
     "bookId": 26,
     "chapterId": 41,
     "verseId": 26,
-    "text": "Det var smale vinduer og palmemotiver på begge sider av forhallens sidevegger, og på husets sidekamre og tykke bjelker.",
+    "text": "Det var smale vinduer og palmemotiver på begge sider, på forhallens sidevegger, og på husets sidekamre og tykke bjelker.",
     "versions": [
       {
         "text": "Det var smale vinduer og palmemotiver på begge sider av forhallens sidevegger, i husets sidekammer og på takene.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "הָעֻבִּים refererer til tykke bjelker/trebjelker (samme rot som עָב i vers 25), ikke 'takene'. Og צַלְעוֹת er flertall 'sidekamre', ikke entall."
+      },
+      {
+        "text": "Det var smale vinduer og palmemotiver på begge sider av forhallens sidevegger, og på husets sidekamre og tykke bjelker.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«På begge sider av forhallens sidevegger» sa at vinduene og palmene var på begge sider av hver vegg. Grunnteksten sier at de var på begge sider, på sideveggene i forhallen.",
+        "alternative": false
       }
     ]
   }

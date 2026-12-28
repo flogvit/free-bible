@@ -1,0 +1,114 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:13:46.263Z",
+ "signature": "89fdffc91422e915",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 28,
+    "quote": "doggen",
+    "replacement": "dogga",
+    "type": "grammar",
+    "reason": "«Dogg» er hokjønn i nynorsk, så bunden form er «dogga»."
+   },
+   {
+    "verseId": 32,
+    "quote": "den førstefødde son din",
+    "replacement": "den førstefødde sonen din",
+    "type": "grammar",
+    "reason": "Etter «den» + adjektiv skal substantivet ha bunden form: «sonen din»."
+   },
+   {
+    "verseId": 36,
+    "quote": "lurra",
+    "replacement": "lurt",
+    "type": "grammar",
+    "reason": "«Lurra» er feilskrive; perfektum partisipp av «lura» er «lurt» (eller «lura»)."
+   },
+   {
+    "verseId": 39,
+    "quote": "doggen",
+    "replacement": "dogga",
+    "type": "grammar",
+    "reason": "«Dogg» er hokjønn i nynorsk, så bunden form er «dogga»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "Hent vilt til meg og lag ein god rett så eg kan eta, og så skal eg velsigna deg for Herrens andlet før eg døyr.",
+    "replacement": "'Hent vilt til meg og lag ein god rett så eg kan eta, og så skal eg velsigna deg for Herrens andlet før eg døyr.'",
+    "type": "grammar",
+    "reason": "Isaks ord er direkte tale inne i Rebekkas replikk og manglar hermeteikn."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "bera det inn",
+    "replacement": "bera han inn",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «ein god rett» i vers 9, som er hankjønn, og skal vera «han»."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "Han bar det til han",
+    "replacement": "Han bar maten til han",
+    "type": "grammar",
+    "reason": "«Det» viser til «maten», som er hankjønn, så pronomenet har feil kjønn."
+   },
+   {
+    "text": "nn",
+    "verseId": 36,
+    "quote": "Førstefødderetten",
+    "replacement": "Førstefødselsretten",
+    "type": "grammar",
+    "reason": "«Førstefødderett» er ei feillaga samansetjing; ordet heiter «førstefødselsrett»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    1
+   ],
+   "verse": "'Hent vilt til meg og lag ein god rett så eg kan eta, og så skal eg velsigna deg for Herrens andlet før eg døyr.'",
+   "type": "grammar",
+   "reason": "Orda «Hent vilt til meg … før eg døyr» er Isaks ord, som Rebekka siterer i sin eigen replikk, men dei stod utan hermeteikn.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    2
+   ],
+   "verse": "Så skal du bera retten inn til far din og la han eta, så han kan velsigna deg før han døyr.»",
+   "type": "grammar",
+   "reason": "I «bera det inn» viste «det» til «ein god rett» i vers 9, som er hankjønn, så pronomenet hadde feil kjønn. Her står no «retten», så det ikkje blir blanda saman med «han» om faren.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 32,
+   "confirmed": [
+    5
+   ],
+   "verse": "Isak, far hans, sa til han: «Kven er du?» Han svara: «Eg er Esau, den førstefødde sonen din.»",
+   "type": "grammar",
+   "reason": "I «den førstefødde son din» mangla substantivet bunden form. Etter «den» og adjektiv skal det heita «sonen din», slik som i «den eldste sonen sin» i vers 1.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 25: «Han bar det til han» → «Han bar maten til han»: «Det» viser til «maten», som er hankjønn, så pronomenet har feil kjønn.",
+  "nn 28: «doggen» → «dogga»: «Dogg» er hokjønn i nynorsk, så bunden form er «dogga».",
+  "nn 36: «lurra» → «lurt»: «Lurra» er feilskrive; perfektum partisipp av «lura» er «lurt» (eller «lura»).",
+  "nn 36: «Førstefødderetten» → «Førstefødselsretten»: «Førstefødderett» er ei feillaga samansetjing; ordet heiter «førstefødselsrett».",
+  "nn 39: «doggen» → «dogga»: «Dogg» er hokjønn i nynorsk, så bunden form er «dogga»."
+ ],
+ "appliedAt": "2026-12-28T14:13:46.264Z",
+ "appliedSignature": "84404754398b68a9"
+}

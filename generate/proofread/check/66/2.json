@@ -1,0 +1,80 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:14:12.504Z",
+ "signature": "9091d96b58298c00",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 29,
+    "quote": "har øre,",
+    "replacement": "har ører,",
+    "type": "grammar",
+    "reason": "Entallsformen «øre» uten artikkel er feil her; det skal være «ører», som i det samme omkvedet i vers 7, 11 og 17."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "den uthaldande tolmoden din",
+    "replacement": "det uthaldande tolmodet ditt",
+    "type": "grammar",
+    "reason": "«Tolmod» er inkjekjønn i nynorsk (tolmodet), så artikkel, bøying og eigedomsord må stå i inkjekjønn."
+   },
+   {
+    "verseId": 19,
+    "quote": "den uthaldande tolmoden din",
+    "replacement": "det uthaldande tolmodet ditt",
+    "type": "grammar",
+    "reason": "«Tolmod» er inkjekjønn i nynorsk (tolmodet), så artikkel, bøying og eigedomsord må stå i inkjekjønn."
+   },
+   {
+    "text": "nn",
+    "verseId": 28,
+    "quote": "Slik eg òg har fått det",
+    "replacement": "Slik har eg òg fått det",
+    "type": "grammar",
+    "reason": "Leddsetninga står åleine som heilsetning etter punktum i vers 27, så verbet må stå på andreplass."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    2
+   ],
+   "verse": "Eg kjenner gjerningane dine, strevet ditt og det uthaldande tolmodet ditt. Eg veit at du ikkje kan tola vonde menneske, og at du har prøvd dei som kallar seg apostlar, men ikkje er det, og du fann at dei var løgnarar.",
+   "type": "grammar",
+   "reason": "«Tolmod» er inkjekjønn på nynorsk, så «den uthaldande tolmoden din» hadde feil kjønn. Det heiter «det uthaldande tolmodet ditt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    3
+   ],
+   "verse": "Eg kjenner gjerningane dine, kjærleiken din, trua di, tenesta di og det uthaldande tolmodet ditt. Og dei siste gjerningane dine er fleire enn dei første.",
+   "type": "grammar",
+   "reason": "«Tolmod» er inkjekjønn på nynorsk, så «den uthaldande tolmoden din» hadde feil kjønn. Det heiter «det uthaldande tolmodet ditt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 28,
+   "confirmed": [
+    4
+   ],
+   "verse": "Slik har eg òg fått det frå Far min. Og eg vil gje han morgonstjerna.",
+   "type": "grammar",
+   "reason": "«Slik eg òg har fått det frå Far min» var ei leddsetning som stod åleine som heil setning. I ei sjølvstendig setning må verbet stå på andreplass: «Slik har eg òg fått det».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 29: «har øre,» → «har ører,»: Entallsformen «øre» uten artikkel er feil her; det skal være «ører», som i det samme omkvedet i vers 7, 11 og 17."
+ ],
+ "appliedAt": "2026-12-28T16:14:12.507Z",
+ "appliedSignature": "97a9cecbb16d0b28"
+}

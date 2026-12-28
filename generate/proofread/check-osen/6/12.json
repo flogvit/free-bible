@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:13:56.072Z",
+ "signature": "bfbe612d834c5151",
+ "findings": {
+  "en": [
+   {
+    "verseId": 6,
+    "quote": "and Moses gave",
+    "replacement": "and Moses, the servant of the LORD, gave",
+    "type": "error",
+    "reason": "The second occurrence of \"the servant of the LORD\" (עֶבֶד־יְהוָה) in the Hebrew is omitted."
+   },
+   {
+    "verseId": 6,
+    "quote": "and Moses gave their land",
+    "replacement": "and Moses, the servant of the LORD, gave their land",
+    "type": "error",
+    "reason": "The original repeats the title \"the servant of the LORD\" after the second mention of Moses, and the translation leaves it out.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 6,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Moses, the servant of the LORD, and the Israelites defeated them, and Moses, the servant of the LORD, gave their land as a possession to the Reubenites, the Gadites, and the half-tribe of Manasseh.",
+   "type": "error",
+   "reason": "The Hebrew calls Moses \"the servant of the LORD\" twice in this verse. The old wording \"and Moses gave their land\" left out the second occurrence.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:13:56.075Z",
+ "appliedSignature": "543d3af4ff4c7b86"
+}

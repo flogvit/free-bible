@@ -1,0 +1,42 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:36:47.266Z",
+ "signature": "c6cbda0d847254ba",
+ "findings": {
+  "en": [
+   {
+    "verseId": 10,
+    "quote": "he said, \"his life is in him.\"",
+    "replacement": "he said, \"for his life is in him.\"",
+    "type": "grammar",
+    "reason": "Without the original's \"for\" (γάρ), two independent clauses are joined only by a comma, which is a comma splice."
+   },
+   {
+    "verseId": 10,
+    "quote": "\"his life is in him.\"",
+    "replacement": "\"for his life is in him.\"",
+    "type": "error",
+    "reason": "The Greek γὰρ (\"for\") is left out, which drops the stated reason and leaves two independent clauses joined only by a comma.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 10,
+   "confirmed": [
+    1
+   ],
+   "verse": "But Paul went down, threw himself upon him, and took him in his arms. \"Do not be alarmed,\" he said, \"for his life is in him.\"",
+   "type": "grammar",
+   "reason": "The old wording, \"Do not be alarmed,\" he said, \"his life is in him,\" joined two complete sentences with only a comma. The word \"for\" now links them properly, as in the Greek.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 10: «\"his life is in him.\"» → «\"for his life is in him.\"»: The Greek γὰρ (\"for\") is left out, which drops the stated reason and leaves two independent clauses joined only by a comma."
+ ],
+ "appliedAt": "2026-12-28T16:36:47.266Z",
+ "appliedSignature": "37a6de2ffebad08d"
+}

@@ -153,13 +153,20 @@
     "bookId": 4,
     "chapterId": 13,
     "verseId": 26,
-    "text": "They came back to Moses and Aaron and the whole congregation of Israel in the Wilderness of Paran, at Kadesh. There they gave their report to the whole assembly and showed them the fruit of the land.",
+    "text": "They came back to Moses and Aaron and the whole congregation of Israel in the Wilderness of Paran, at Kadesh. There they gave their report to them and to the whole assembly and showed them the fruit of the land.",
     "versions": [
       {
         "text": "They came back to Moses and Aaron and the whole congregation of Israel in the Wilderness of Paran, at Kadesh. There they reported to them and to the whole congregation and showed them the fruit of the land.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "The phrase \"the whole congregation\" occurs twice in a single sentence, which is clumsy when read aloud. Varying the wording keeps the sense of the Hebrew while improving oral flow."
+      },
+      {
+        "text": "They came back to Moses and Aaron and the whole congregation of Israel in the Wilderness of Paran, at Kadesh. There they gave their report to the whole assembly and showed them the fruit of the land.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The Hebrew says the scouts reported \"to them and to the whole assembly.\" The old wording, \"gave their report to the whole assembly,\" left out \"to them,\" that is, Moses and Aaron.",
+        "alternative": false
       }
     ]
   },
@@ -203,13 +210,20 @@
     "bookId": 4,
     "chapterId": 13,
     "verseId": 33,
-    "text": "We even saw the Nephilim there—the descendants of Anak come from the Nephilim. In our own eyes we seemed like grasshoppers, and so we seemed to them.",
+    "text": "We even saw the Nephilim there—the descendants of Anak come from the Nephilim. In our own eyes we seemed like grasshoppers, and so we seemed to them.\"",
     "versions": [
       {
         "text": "We even saw the Nephilim there—the descendants of Anak come from the Nephilim. Next to them we felt like grasshoppers, and that is how we looked to them.\"",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "The Hebrew sets up a deliberate parallel: \"in our eyes ... in their eyes.\" \"Next to them we felt\" loses that mirrored structure, which is both rhetorically important and pleasing when read aloud."
+      },
+      {
+        "text": "We even saw the Nephilim there—the descendants of Anak come from the Nephilim. In our own eyes we seemed like grasshoppers, and so we seemed to them.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "The scouts' speech that opens in verse 32 ends with \"and so we seemed to them.\" but the closing quotation mark was missing.",
+        "alternative": false
       }
     ]
   }

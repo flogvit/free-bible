@@ -1,0 +1,89 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:22:02.105Z",
+ "signature": "b27d8429b5e4fb9d",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 5,
+    "quote": "Dens flyktninger",
+    "replacement": "Dets flyktninger",
+    "type": "grammar",
+    "reason": "Landsnavn som Moab er intetkjønn på bokmål, så eiendomsordet må være «dets», ikke «dens»."
+   },
+   {
+    "text": "nb",
+    "verseId": 3,
+    "quote": "går ned i gråt",
+    "replacement": "brister i gråt",
+    "type": "error",
+    "reason": "«Går ned i gråt» er en ordrett overføring fra hebraisk som ikke er et norsk uttrykk; meningen er at de brister i gråt."
+   },
+   {
+    "text": "nb",
+    "verseId": 5,
+    "quote": "Dens flyktninger",
+    "replacement": "Dets flyktninger",
+    "type": "grammar",
+    "reason": "Landnavn som Moab er intetkjønn på bokmål, så pronomenet skal være «dets»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "Pileviebekken",
+    "replacement": "Pilebekken",
+    "type": "grammar",
+    "reason": "«Pilevie» er ikkje eit ord i nynorsk; treet heiter «pil» eller «vier», så samansetjinga er feillaga."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "eigedelar",
+    "replacement": "eigedelar, og det dei har spart",
+    "type": "error",
+    "reason": "Det andre leddet i grunnteksten (וּפְקֻדָּתָם, «det dei har gøymt/spart») manglar."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "Pileviebekken",
+    "replacement": "Pilebekken",
+    "type": "grammar",
+    "reason": "«Pilevie» er ikkje eit nynorsk ord; treet heiter «pil» (eller «vier»)."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 5,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Mitt hjerte skriker for Moab. Dets flyktninger når helt til Soar, til Eglat-Sjelisija. For oppover bakken til Luhit går de gråtende opp, og på veien til Horonajim hever de klagerop over ødeleggelsen.",
+   "type": "grammar",
+   "reason": "«Dens flyktninger» viste til Moab, men landsnavn er intetkjønn på bokmål. Derfor skal det hete «Dets flyktninger».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    5
+   ],
+   "verse": "Difor tek dei med seg det dei har att av eigedelar, og det dei har spart, og ber det over Pileviebekken.",
+   "type": "error",
+   "reason": "Grunnteksten nemner to ting som folket ber med seg: det dei har att, og det dei har lagt til sides. Den gamle teksten hadde berre «det dei har att av eigedelar» og utelét det andre leddet.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 3: «går ned i gråt» → «brister i gråt»: «Går ned i gråt» er en ordrett overføring fra hebraisk som ikke er et norsk uttrykk; meningen er at de brister i gråt.",
+  "nn 7: «Pileviebekken» → «Pilebekken»: «Pilevie» er ikkje eit ord i nynorsk; treet heiter «pil» eller «vier», så samansetjinga er feillaga.",
+  "nn 7: «Pileviebekken» → «Pilebekken»: «Pilevie» er ikkje eit nynorsk ord; treet heiter «pil» (eller «vier»)."
+ ],
+ "appliedAt": "2026-12-28T15:22:02.106Z",
+ "appliedSignature": "a02e98ac05757d69"
+}

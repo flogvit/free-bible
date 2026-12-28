@@ -1,0 +1,107 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:52:50.386Z",
+ "signature": "3996cda6d7cc7d2f",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 17,
+    "quote": "kasta han i fengsel",
+    "replacement": "leggja han i lenkjer i fengselet",
+    "type": "error",
+    "reason": "Grunnteksten har ἔδησεν («batt»), men at Johannes vart bunden, er utelate i omsetjinga."
+   },
+   {
+    "verseId": 27,
+    "quote": "ein livvakt",
+    "replacement": "ei livvakt",
+    "type": "grammar",
+    "reason": "«Livvakt» er hokjønn i nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "kasta han i fengsel",
+    "replacement": "lagt han i lenkjer i fengsel",
+    "type": "error",
+    "reason": "Grunnteksten seier at Johannes vart bunden (ἔδησεν), men dette er utelate."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "vart han rådvill",
+    "replacement": "vart han svært rådvill",
+    "type": "error",
+    "reason": "Forsterkinga πολλά («mykje/svært») i grunnteksten er utelaten."
+   },
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "ein livvakt",
+    "replacement": "ei livvakt",
+    "type": "grammar",
+    "reason": "«Livvakt» er hokjønn på nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 34,
+    "quote": "ein stor folkemengd",
+    "replacement": "ei stor folkemengd",
+    "type": "grammar",
+    "reason": "«Folkemengd» er hokjønn på nynorsk og skal ha artikkelen «ei»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "For Herodes hadde sjølv sendt folk for å gripa Johannes og lagt han i lenkjer i fengsel på grunn av Herodias, kona til Filip, bror sin, fordi han hadde gift seg med henne.",
+   "type": "error",
+   "reason": "«Kasta han i fengsel» utelét at Johannes vart bunden. Grunnteksten har ἔδησεν, «batt», og difor står det no «lagt han i lenkjer i fengsel».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    3
+   ],
+   "verse": "For Herodes var redd Johannes, fordi han visste at han var ein rettferdig og heilag mann, og han verna han. Når han høyrde på han, vart han svært rådvill, men han høyrde likevel gjerne på han.",
+   "type": "error",
+   "reason": "«Vart han rådvill» utelét ordet πολλά i grunnteksten, som her forsterkar kor rådvill Herodes vart. Difor står det no «svært rådvill».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 27,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Straks sende kongen ei livvakt og gav han ordre om å henta hovudet hans. Han gjekk og hogg hovudet av han i fengselet.",
+   "type": "grammar",
+   "reason": "«Ein livvakt» hadde feil kjønn. «Livvakt» er hokjønn på nynorsk og skal ha artikkelen «ei».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 34,
+   "confirmed": [
+    6
+   ],
+   "verse": "Då han steig i land, såg han ei stor folkemengd. Han fekk inderleg medkjensle med dei, for dei var som sauer utan gjetar. Og han tok til å undervisa dei om mange ting.",
+   "type": "grammar",
+   "reason": "«Ein stor folkemengd» hadde feil kjønn. «Folkemengd» er hokjønn på nynorsk og skal ha artikkelen «ei».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:52:50.387Z",
+ "appliedSignature": "56dd3fa6b57ae404"
+}

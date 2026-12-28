@@ -1,0 +1,145 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:08:05.636Z",
+ "signature": "2160c02b78809f1b",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 5,
+    "quote": "ond begjær",
+    "replacement": "ondt begjær",
+    "type": "grammar",
+    "reason": "«Begjær» er intetkjønn, så adjektivet må ha formen «ondt»."
+   },
+   {
+    "text": "nb",
+    "verseId": 22,
+    "quote": "Dere tjenere",
+    "replacement": "Dere slaver",
+    "type": "error",
+    "reason": "Δοῦλοι betyr slaver, slik samme ord er gjengitt i vers 11; «tjenere» endrer meningen."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "grådighet",
+    "replacement": "grådigskap",
+    "type": "grammar",
+    "reason": "Endinga «-het» er bokmål og finst ikkje i nynorsk rettskriving."
+   },
+   {
+    "verseId": 20,
+    "quote": "velbehagelegt",
+    "replacement": "velbehageleg",
+    "type": "grammar",
+    "reason": "Adjektiv på «-leg» får ikkje «-t» i inkjekjønn på nynorsk."
+   },
+   {
+    "verseId": 25,
+    "quote": "her er det ikkje personsans",
+    "replacement": "her blir det ikkje gjort skilnad på folk",
+    "type": "grammar",
+    "reason": "«Personsans» er ikkje eit norsk ord; grunnteksten seier at det ikkje blir gjort skilnad på folk."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "grådighet",
+    "replacement": "grådigheit",
+    "type": "grammar",
+    "reason": "Endingen «-het» er bokmål; på nynorsk heter det «grådigheit»."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "skal de leggja",
+    "replacement": "skal også de leggja",
+    "type": "error",
+    "reason": "«Også» (καὶ ὑμεῖς) i grunnteksten er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "hymner",
+    "replacement": "hymnar",
+    "type": "grammar",
+    "reason": "«Hymne» er hankjønn på nynorsk og heter «hymnar» i flertall."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "her er det ikkje personsans",
+    "replacement": "her blir det ikkje gjort skilnad på folk",
+    "type": "grammar",
+    "reason": "«Personsans» er ikke et nynorsk ord og gir ikke meningen «forskjellsbehandling» (προσωπολημψία)."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 5,
+   "confirmed": [
+    1
+   ],
+   "verse": "Drep derfor deres jordiske lemmer: seksuell umoral, urenhet, lidenskap, ondt begjær og grådighet, som er avgudsdyrkelse.",
+   "type": "grammar",
+   "reason": "«Begjær» er intetkjønn, så «ond begjær» hadde feil bøyning av adjektivet. Det skal være «ondt begjær».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    3
+   ],
+   "verse": "Så drep då det jordiske i dykk: seksuell umoral, ureinskap, lidenskap, vond lyst og grådigskap, som er avgudsdyrking.",
+   "type": "grammar",
+   "reason": "«Grådighet» er ei bokmålsform som ikkje finst i nynorsk. Det rette er «grådigskap».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    5
+   ],
+   "verse": "Men no skal også de leggja av alt dette: sinne, raseri, vondskap, spott og skammeleg tale frå munnen dykkar.",
+   "type": "error",
+   "reason": "Grunnteksten seier «også de» (καὶ ὑμεῖς), men «Men no skal de leggja av» hadde utelate «også».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    7
+   ],
+   "verse": "De born, ver lydige mot foreldra dykkar i alle ting, for dette er velbehageleg i Herren.",
+   "type": "grammar",
+   "reason": "Adjektiv på «-leg» får ikkje «-t» i inkjekjønn på nynorsk. «Velbehagelegt» skal difor vera «velbehageleg».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "For den som gjer urett, skal få att det urette han har gjort, og her blir det ikkje gjort skilnad på folk.",
+   "type": "grammar",
+   "reason": "«Personsans» er ikkje eit vanleg norsk ord og gav ikkje meininga i grunnteksten. Der står det at det ikkje blir gjort skilnad på folk.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 22: «Dere tjenere» → «Dere slaver»: Δοῦλοι betyr slaver, slik samme ord er gjengitt i vers 11; «tjenere» endrer meningen.",
+  "nn 5: «grådighet» → «grådigheit»: Endingen «-het» er bokmål; på nynorsk heter det «grådigheit».",
+  "nn 16: «hymner» → «hymnar»: «Hymne» er hankjønn på nynorsk og heter «hymnar» i flertall."
+ ],
+ "appliedAt": "2026-12-28T16:08:05.644Z",
+ "appliedSignature": "927dcb3e39e07914"
+}

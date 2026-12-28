@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:26:57.848Z",
+ "signature": "56754eddeb484b8b",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "pryde",
+    "replacement": "pryda",
+    "type": "grammar",
+    "reason": "Infinitiven skal ha a-ending som i resten av teksta (jf. «pryda» i vers 13); blanding av a- og e-infinitiv er feil."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "amma ved kongebringa",
+    "replacement": "verta amma ved kongebringa",
+    "type": "error",
+    "reason": "«Amma» i aktiv tyder å gje bryst, men i grunnteksten er det du som syg, så rollene er bytte om."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "pryde",
+    "replacement": "pryda",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv elles (koma, tena, og «pryda» i vers 13), så e-infinitiven «pryde» bryt med kravet om konsekvent infinitivsending."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    3
+   ],
+   "verse": "Du skal dia mjølk frå folkeslaga og verta amma ved kongebringa. Då skal du kjenna at eg, Herren, er frelsaren din og utløysaren din, Jakobs Mektige.",
+   "type": "error",
+   "reason": "«Du skal … amma ved kongebringa» sa at byen sjølv skulle gje bryst. I grunnteksten er det byen som syg og får næring, og difor må det heita «verta amma».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 7: «pryde» → «pryda»: Infinitiven skal ha a-ending som i resten av teksta (jf. «pryda» i vers 13); blanding av a- og e-infinitiv er feil.",
+  "nn 7: «pryde» → «pryda»: Teksten bruker a-infinitiv elles (koma, tena, og «pryda» i vers 13), så e-infinitiven «pryde» bryt med kravet om konsekvent infinitivsending."
+ ],
+ "appliedAt": "2026-12-28T15:26:57.849Z",
+ "appliedSignature": "ccc41436f763ab0f"
+}

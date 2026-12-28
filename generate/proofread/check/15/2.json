@@ -1,0 +1,109 @@
+{
+  "model": "claude-opus-5-6",
+  "at": "2026-12-28T14:56:08.624Z",
+  "signature": "925f4a6dbe720ea8",
+  "findings": {
+    "nb": [
+      {
+        "text": "nb",
+        "verseId": 42,
+        "quote": "Portvakternes",
+        "replacement": "Portvaktenes",
+        "type": "grammar",
+        "reason": "Feil bøyning: «portvakt» heter «portvaktene» i bestemt form flertall, genitiv «portvaktenes» (jf. vers 70)."
+      },
+      {
+        "text": "nb",
+        "verseId": 46,
+        "quote": "Sjalmajs",
+        "replacement": "Sjalmais",
+        "type": "grammar",
+        "reason": "Navnet Sjalmai er feilstavet; genitiv er «Sjalmais», som i «Bebais» og «Sotais»."
+      }
+    ],
+    "nn": [
+      {
+        "verseId": 50,
+        "quote": "Nefusjsim",
+        "replacement": "Nefusim",
+        "type": "error",
+        "reason": "Namnet er feilskrive; grunnteksten har Nefusim (נפוסים) med enkel s-lyd og ingen «sj»."
+      },
+      {
+        "verseId": 69,
+        "quote": "gulldarikmar",
+        "replacement": "gulldareikar",
+        "type": "grammar",
+        "reason": "«Darikmar» er ikkje eit norsk ord, men ei samanblanding av «dareikar» og «drakmar»; mynten heiter dareik."
+      },
+      {
+        "text": "nn",
+        "verseId": 50,
+        "quote": "Nefusjsim",
+        "replacement": "Nefusim",
+        "type": "grammar",
+        "reason": "Namnet er feilstava; originalen har Nefusim, med s og ikkje «sjs»."
+      },
+      {
+        "text": "nn",
+        "verseId": 69,
+        "quote": "gulldarikmar",
+        "replacement": "gulldarikar",
+        "type": "grammar",
+        "reason": "«Darikmar» finst ikkje som ord; mynten heiter «darik», i fleirtal «darikar»."
+      }
+    ]
+  },
+  "rulings": [
+    {
+      "text": "nb",
+      "verseId": 42,
+      "confirmed": [
+        1
+      ],
+      "verse": "Portvaktenes etterkommere: Sjallums etterkommere, Aters etterkommere, Talmons etterkommere, Akkubs etterkommere, Hatitas etterkommere og Sjobais etterkommere: til sammen ett hundre og trettini.",
+      "type": "grammar",
+      "reason": "«Portvakternes» var feil bøyd. «Portvakt» heter «portvaktene» i bestemt form flertall, som i vers 70, og i genitiv «portvaktenes».",
+      "oldDefensible": false
+    },
+    {
+      "text": "nb",
+      "verseId": 46,
+      "confirmed": [
+        2
+      ],
+      "verse": "Hagabs etterkommere, Sjalmais etterkommere, Hanans etterkommere,",
+      "type": "grammar",
+      "reason": "Navnet var skrevet «Sjalmajs» med j. Navn med samme endelse skrives ellers i kapitlet med -ai, som «Bebais», «Sotais» og «Sjobais».",
+      "oldDefensible": false
+    },
+    {
+      "text": "nn",
+      "verseId": 50,
+      "confirmed": [
+        3,
+        4
+      ],
+      "verse": "Asna, Meunim, Nefusim,",
+      "type": "error",
+      "reason": "Namnet var skrive «Nefusjsim», men grunnteksten har her Nefusim, med enkel s og utan sj-lyd. Forma med «sj» høyrer til den parallelle lista i Nehemja 7.",
+      "oldDefensible": false
+    },
+    {
+      "text": "nn",
+      "verseId": 69,
+      "confirmed": [
+        6
+      ],
+      "verse": "Etter evne gav dei til byggekassa sekstieitt tusen gulldarikar, fem tusen miner sølv og hundre prestekjortlar.",
+      "type": "grammar",
+      "reason": "«Gulldarikmar» er ei feilskriving; «darikmar» finst ikkje som ord. Mynten heiter «darik», i fleirtal «darikar».",
+      "oldDefensible": false
+    }
+  ],
+  "refused": [
+    "nn 69: «gulldarikmar» → «gulldareikar»: «Darikmar» er ikkje eit norsk ord, men ei samanblanding av «dareikar» og «drakmar»; mynten heiter dareik."
+  ],
+  "appliedAt": "2026-12-28T14:56:08.641Z",
+  "appliedSignature": "12800c5aefc93346"
+}

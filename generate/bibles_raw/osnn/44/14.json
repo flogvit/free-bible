@@ -51,7 +51,7 @@
     "bookId": 44,
     "chapterId": 14,
     "verseId": 9,
-    "text": "Han høyrde på når Paulus tala. Paulus såg fast på han og såg at han hadde tru til å bli helbreda.",
+    "text": "Han høyrde på når Paulus tala. Paulus såg fast på han, og då han såg at mannen hadde tru til å bli helbreda,",
     "versions": [
       {
         "text": "Han høyrde på når Paulus tala. Paulus såg fast på han og la merke til at han hadde tru til å bli lækt.",
@@ -62,6 +62,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Gresk σωθῆναι kan bety 'bli frelst/helbreda'. I denne konteksten er 'helbreda' meir presist enn 'lækt' (som er meir uformelt). 'Helbreda' er dessutan det meir tradisjonelle og teologisk presise ordet for denne typen mirakuløs lækjing. Men dette er eit mindre stilistisk poeng - begge er akseptable."
+      },
+      {
+        "text": "Han høyrde på når Paulus tala. Paulus såg fast på han og såg at han hadde tru til å bli helbreda.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Verset slutta med punktum etter «såg at han hadde tru til å bli helbreda.», men setninga held fram i vers 10 med «sa han». Difor må ho vera ei leddsetning som endar med komma.",
+        "alternative": false
       }
     ]
   },
@@ -122,13 +129,20 @@
     "bookId": 44,
     "chapterId": 14,
     "verseId": 15,
-    "text": "«Menn, kva er det de gjer? Vi er berre menneske, like svake som de. Vi forkynner evangeliet for dykk, at de skal vende om frå desse tomme gudane til den levande Gud, han som skapte himmelen og jorda og havet og alt som er i dei.",
+    "text": "«Menn, kva er det de gjer? Vi er berre menneske, like svake som de. Vi forkynner evangeliet for dykk, at de skal venda om frå desse tomme gudane til den levande Gud, han som skapte himmelen og jorda og havet og alt som er i dei.",
     "versions": [
       {
         "text": "«Kvifor gjer de dette? Vi er menneske av same slag som dykk! Vi forkynner evangeliet for dykk, så de skal venda om frå desse tomme tinga til den levande Gud, han som skapte himmelen og jorda og havet og alt som er i dei.",
         "type": "error",
         "severity": "major",
         "explanation": "Omsetjinga let ut tiltalen «Menn» (Ἄνδρες) og skriv «same slag som dykk», der nynorsk krev subjektsforma «som de».",
+        "alternative": false
+      },
+      {
+        "text": "«Menn, kva er det de gjer? Vi er berre menneske, like svake som de. Vi forkynner evangeliet for dykk, at de skal vende om frå desse tomme gudane til den levande Gud, han som skapte himmelen og jorda og havet og alt som er i dei.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «skal vende om» stod infinitiven med e-ending, medan teksten elles bruker a-infinitiv, som «forkynna» og «halda». Rett form her er «venda».",
         "alternative": false
       }
     ]

@@ -1,0 +1,81 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:05:30.350Z",
+ "signature": "89a31c841fccea2b",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 2,
+    "quote": "trengsler, har",
+    "replacement": "trengsler har",
+    "type": "grammar",
+    "reason": "Det skal ikke være komma mellom et innledende adverbialledd og verbalet i en helsetning."
+   },
+   {
+    "text": "nb",
+    "verseId": 2,
+    "quote": "trengsler, har",
+    "replacement": "trengsler har",
+    "type": "grammar",
+    "reason": "Det skal ikke være komma etter et innledende adverbialledd som ikke er en leddsetning."
+   },
+   {
+    "text": "nb",
+    "verseId": 23,
+    "quote": "Når det gjelder Titus, han er min partner",
+    "replacement": "Når det gjelder Titus, så er han min partner",
+    "type": "grammar",
+    "reason": "Feil ordstilling: Etter den innledende leddsetningen må verbet stå foran subjektet."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "ein befaling",
+    "replacement": "ei befaling",
+    "type": "grammar",
+    "reason": "«Befaling» er hokjønn i nynorsk, så artikkelen skal vere «ei»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Midt i en hard prøvelse av trengsler har deres overstrømmende glede og deres dype fattigdom strømmet over i en rikdom av gavmildhet.",
+   "type": "grammar",
+   "reason": "I «trengsler, har» sto det komma mellom det innledende leddet og verbet. Det skal ikke være komma der, siden leddet ikke er en leddsetning.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 23,
+   "confirmed": [
+    3
+   ],
+   "verse": "Når det gjelder Titus, så er han min partner og medarbeider blant dere. Når det gjelder våre brødre, er de menighetenes utsendinger, til ære for Kristus.",
+   "type": "grammar",
+   "reason": "I «Når det gjelder Titus, han er min partner» var ordstillingen feil. Etter den innledende leddsetningen må verbet stå foran subjektet: «så er han».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    4
+   ],
+   "verse": "Eg seier ikkje dette som ei befaling, men eg vil prøva kor ekte kjærleiken dykkar er, ved å visa til iveren hjå andre.",
+   "type": "grammar",
+   "reason": "I «ein befaling» stod det hankjønnsartikkel, men «befaling» er hokjønn på nynorsk. Det skal heita «ei befaling».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:05:30.356Z",
+ "appliedSignature": "319939f26343980b"
+}

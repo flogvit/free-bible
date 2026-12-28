@@ -1,0 +1,124 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:36:36.532Z",
+ "signature": "b66ba60fa325333a",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 13,
+    "quote": "Rimmon-klippen",
+    "replacement": "Rimmon-klippa",
+    "type": "grammar",
+    "reason": "«Klippe» er hokjønn i nynorsk, så bunden form er «klippa»."
+   },
+   {
+    "verseId": 15,
+    "quote": "ein rivne",
+    "replacement": "ei rivne",
+    "type": "grammar",
+    "reason": "«Rivne» er hokjønn og skal ha artikkelen «ei»."
+   },
+   {
+    "verseId": 19,
+    "quote": "ein årleg høgtid",
+    "replacement": "ei årleg høgtid",
+    "type": "grammar",
+    "reason": "«Høgtid» er hokjønn i nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "verseId": 23,
+    "quote": "rovna",
+    "replacement": "røva",
+    "type": "grammar",
+    "reason": "«Rovna» er feil ord; preteritum av «røva» (ta med makt) er «røva»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "ein rivne",
+    "replacement": "ei rivne",
+    "type": "grammar",
+    "reason": "«Rivne» er hokjønn i nynorsk, så artikkelen skal vere «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "etterkomarar for dei overlevande",
+    "replacement": "ein arv for dei overlevande",
+    "type": "error",
+    "reason": "Det hebraiske «jerusjat» betyr arv eller eigedom, ikkje etterkomarar."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "ein årleg høgtid",
+    "replacement": "ei årleg høgtid",
+    "type": "grammar",
+    "reason": "«Høgtid» er hokjønn i nynorsk, så artikkelen skal vere «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 23,
+    "quote": "rovna",
+    "replacement": "røva",
+    "type": "grammar",
+    "reason": "«Rovna» er feil form; preteritum av «røva» er «røva»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    1
+   ],
+   "verse": "Heile forsamlinga sende bod til benjaminittane som var ved Rimmon-klippa, og lyste fred til dei.",
+   "type": "grammar",
+   "reason": "«Rimmon-klippen» hadde hankjønnsending. «Klippe» er hokjønn i nynorsk og heiter «klippa» i bunden form.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Folket hadde medkjensle med Benjamin, for Herren hadde gjort ei rivne i Israels stammar.",
+   "type": "grammar",
+   "reason": "«ein rivne» hadde feil artikkel. «Rivne» er hokjønn og skal ha «ei».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Då sa dei: «Sjå, det er ei årleg høgtid for Herren i Sjilo, som ligg nord for Betel, aust for vegen som går frå Betel til Sikem, og sør for Lebona.»",
+   "type": "grammar",
+   "reason": "«ein årleg høgtid» hadde feil artikkel. «Høgtid» er hokjønn og skal ha «ei».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 23,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Benjaminittane gjorde som dei vart bedne om. Dei tok seg koner etter talet sitt av dei dansande kvinnene som dei røva. Så drog dei av stad og vende tilbake til arvelandet sitt. Dei bygde opp att byane og busette seg i dei.",
+   "type": "grammar",
+   "reason": "«rovna» finst ikkje som form i nynorsk. Fortid av «røva», å ta med makt, er «røva».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 17: «etterkomarar for dei overlevande» → «ein arv for dei overlevande»: Det hebraiske «jerusjat» betyr arv eller eigedom, ikkje etterkomarar."
+ ],
+ "appliedAt": "2026-12-28T14:36:36.534Z",
+ "appliedSignature": "97618d20e3767a4f"
+}

@@ -1,0 +1,118 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:38:01.392Z",
+ "signature": "29395b1795aaab96",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 1,
+    "quote": "arv?»",
+    "replacement": "arv?",
+    "type": "grammar",
+    "reason": "Samuels tale fortsetter uten avbrudd til vers 8, så anførselstegnet skal ikke lukkes her."
+   },
+   {
+    "verseId": 2,
+    "quote": "«Når du går",
+    "replacement": "Når du går",
+    "type": "grammar",
+    "reason": "Samuels tale fra vers 1 fortsetter, så det skal ikke åpnes et nytt anførselstegn her."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 19,
+    "quote": "Stil dykk",
+    "replacement": "Still dykk",
+    "type": "grammar",
+    "reason": "Imperativ av «stilla» skal skrivast «still» med dobbel l."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "sonen min?'»",
+    "replacement": "sonen min?'",
+    "type": "grammar",
+    "reason": "Hermeteiknet lukkar talen til Samuel for tidleg; han held fram til og med vers 8."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "kva du skal gjera.",
+    "replacement": "kva du skal gjera.»",
+    "type": "grammar",
+    "reason": "Slutthermeteiknet manglar der talen til Samuel, som opna i vers 1, sluttar."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "med son til Kisj",
+    "replacement": "med sonen til Kisj",
+    "type": "grammar",
+    "reason": "Substantivet må stå i bunden form her: «sonen til Kisj»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1
+   ],
+   "verse": "Da tok Samuel oljeflasken og helte olje over hodet hans og kysset ham. Han sa: «Har ikke Herren salvet deg til fyrste over sin arv?",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «sin arv?» lukket talen for tidlig. Samuel taler uten avbrudd til og med vers 8.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 2,
+   "confirmed": [
+    2
+   ],
+   "verse": "Når du går fra meg i dag, vil du møte to menn ved Rakels grav i Benjamins område, ved Selsah. De vil si til deg: 'Eselhoppene du gikk for å lete etter, er funnet. Nå har din far sluttet å bekymre seg for eselhoppene og er i stedet urolig for dere. Han sier: Hva skal jeg gjøre med sønnen min?'",
+   "type": "grammar",
+   "reason": "Det sto et nytt anførselstegn foran «Når du går», men Samuels tale fra vers 1 fortsetter her og skal ikke åpnes på nytt.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    3
+   ],
+   "verse": "Når du går frå meg i dag, vil du møta to menn ved grava til Rakel, på grensa til Benjamin ved Selsah. Dei vil seia til deg: 'Esla som du gjekk for å leita etter, er funne. No har far din slutta å uroa seg for esla og er bekymra for dykk og seier: Kva skal eg gjera med sonen min?'",
+   "type": "grammar",
+   "reason": "Det siste hermeteiknet etter «sonen min?» lukka talen til Samuel for tidleg. Han talar vidare til og med vers 8.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    4
+   ],
+   "verse": "Du skal gå ned til Gilgal føre meg, og sjå, eg kjem ned til deg for å ofra brennoffer og fredsoffer. Sju dagar skal du venta til eg kjem til deg og fortel deg kva du skal gjera.»",
+   "type": "grammar",
+   "reason": "Det mangla hermeteikn etter «kva du skal gjera.», der talen til Samuel frå vers 1 sluttar.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    6
+   ],
+   "verse": "Men i dag har de forkasta Gud dykkar, han som frelser dykk frå alle ulukker og trengsler. De sa til han: 'Set ein konge over oss!' Still dykk no fram for Herren etter stammane og tusengruppene dykkar.»",
+   "type": "grammar",
+   "reason": "«Stil dykk» var feil skrive. Imperativ av «stilla» er «still», medan «stil» høyrer til eit anna verb.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 11: «med son til Kisj» → «med sonen til Kisj»: Substantivet må stå i bunden form her: «sonen til Kisj»."
+ ],
+ "appliedAt": "2026-12-28T14:38:01.394Z",
+ "appliedSignature": "3db3641b44ed1d5f"
+}

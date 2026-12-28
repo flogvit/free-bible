@@ -1,0 +1,79 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:36:50.220Z",
+ "signature": "88061c4d7725e24d",
+ "findings": {
+  "en": [
+   {
+    "verseId": 26,
+    "quote": "\"And you can see",
+    "replacement": "And you can see",
+    "type": "grammar",
+    "reason": "Demetrius's speech opened in verse 25 and has not closed, so a second opening quotation mark in the middle of it is wrong."
+   },
+   {
+    "verseId": 26,
+    "quote": "\"And you can see",
+    "replacement": "And you can see",
+    "type": "grammar",
+    "reason": "Demetrius's speech is already open from verse 25 and never closed, so a second opening quotation mark here is wrong.",
+    "text": "en"
+   },
+   {
+    "verseId": 27,
+    "quote": "the whole world worships",
+    "replacement": "the whole world worship",
+    "type": "grammar",
+    "reason": "The compound subject \"all Asia and the whole world\" requires a plural verb.",
+    "text": "en"
+   },
+   {
+    "verseId": 38,
+    "quote": "let them bring their charges there",
+    "replacement": "let them bring charges against one another there",
+    "type": "error",
+    "reason": "The Greek ἀλλήλοις (\"one another\") has been left out.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 26,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "And you can see and hear that not only in Ephesus but in almost all of Asia this Paul has persuaded and misled a great many people, saying that gods made by human hands are no gods at all.",
+   "type": "grammar",
+   "reason": "Demetrius's speech opens in verse 25 and runs through verse 27, so the second opening quotation mark before \"And you can see\" was wrong.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 27,
+   "confirmed": [
+    3
+   ],
+   "verse": "Not only is our trade in danger of falling into disrepute, but the temple of the great goddess Artemis may be discredited, and she herself, whom all Asia and the whole world worship, may be stripped of her majesty.\"",
+   "type": "grammar",
+   "reason": "The subject \"all Asia and the whole world\" is plural, so the verb must be \"worship,\" not \"worships.\"",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 38,
+   "confirmed": [
+    4
+   ],
+   "verse": "If Demetrius and his fellow craftsmen have a charge against anyone, there are courts in session and there are proconsuls; let them bring charges against one another there.",
+   "type": "error",
+   "reason": "The old wording, \"let them bring their charges there,\" left out the Greek word for \"one another.\" The clerk says that the parties may bring charges against each other.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:36:50.221Z",
+ "appliedSignature": "93fc91b4fca9562f"
+}

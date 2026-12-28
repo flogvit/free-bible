@@ -1,0 +1,43 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:23:47.597Z",
+ "signature": "104063b5cd62b95a",
+ "findings": {
+  "en": [
+   {
+    "verseId": 2,
+    "quote": "He is my refuge and my fortress, my God, in whom I trust.",
+    "replacement": "\"He is my refuge and my fortress, my God, in whom I trust.\"",
+    "type": "grammar",
+    "reason": "The direct speech introduced by \"I say of the LORD:\" is missing its quotation marks.",
+    "text": "en"
+   },
+   {
+    "verseId": 9,
+    "quote": "the LORD your refuge, the Most High your dwelling place",
+    "replacement": "the LORD, my refuge, the Most High, your dwelling place",
+    "type": "error",
+    "reason": "The Hebrew has \"my refuge\" (מַחְסִי), the psalmist's own confession, not \"your refuge\".",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 2,
+   "confirmed": [
+    1
+   ],
+   "verse": "I say of the LORD: \"He is my refuge and my fortress, my God, in whom I trust.\"",
+   "type": "grammar",
+   "reason": "The direct speech after \"I say of the LORD:\" had no quotation marks. They now open before \"He is my refuge\" and close after \"in whom I trust.\"",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 9: «the LORD your refuge, the Most High your dwelling place» → «the LORD, my refuge, the Most High, your dwelling place»: The Hebrew has \"my refuge\" (מַחְסִי), the psalmist's own confession, not \"your refuge\"."
+ ],
+ "appliedAt": "2026-12-28T16:23:47.598Z",
+ "appliedSignature": "e630f2674c1a4090"
+}

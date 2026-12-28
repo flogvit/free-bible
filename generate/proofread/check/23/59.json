@@ -1,0 +1,77 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:26:48.389Z",
+ "signature": "b82ea9c8e7ca23e4",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "øyra hans",
+    "replacement": "øyret hans",
+    "type": "grammar",
+    "reason": "«Øyre» er inkjekjønn og heiter «øyret» i bunden form eintal; «øyra» er fleirtal og høver ikkje med «tungt»."
+   },
+   {
+    "verseId": 4,
+    "quote": "Dei svangrar med ulukke",
+    "replacement": "Dei er svangre med ulukke",
+    "type": "grammar",
+    "reason": "Verbet «svangre» tyder å gjera nokon gravid; her skal det stå at dei sjølve er svangre med ulukke."
+   },
+   {
+    "verseId": 18,
+    "quote": "gjengjelde",
+    "replacement": "gjengjelda",
+    "type": "grammar",
+    "reason": "Teksten nyttar elles a-infinitiv (frelsa, høyra, koma, reisa), og rettskrivinga krev same infinitivsending gjennom heile teksten."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "øyra hans",
+    "replacement": "øyret hans",
+    "type": "grammar",
+    "reason": "«Øyre» er inkjekjønn og heter «øyret» i bestemt form entall; «øyra» er flertall og passer ikke med «tungt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "Dei svangrar med ulukke",
+    "replacement": "Dei går svangre med ulukke",
+    "type": "error",
+    "reason": "«Svangra» betyr å gjøre gravid, mens grunnteksten sier at de selv unnfanger eller går svangre med ulykke."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "gjengjelde:",
+    "replacement": "gjengjelda:",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv ellers (frelsa, høyra, koma), og nynorsknormalen krever samme infinitivsending gjennom hele teksten."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 4,
+   "confirmed": [
+    4
+   ],
+   "verse": "Ingen fører sak med rettferd, og ingen går til retten med sanning. Dei set si lit til tomheit og talar falskheit. Dei går svangre med ulukke og føder vondskap.",
+   "type": "error",
+   "reason": "«Dei svangrar med ulukke» var feil, for «svangra» tyder å gjera nokon gravid. Grunnteksten seier at dei sjølve går svangre med ulukke.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 1: «øyra hans» → «øyret hans»: «Øyre» er inkjekjønn og heiter «øyret» i bunden form eintal; «øyra» er fleirtal og høver ikkje med «tungt».",
+  "nn 1: «øyra hans» → «øyret hans»: «Øyre» er inkjekjønn og heter «øyret» i bestemt form entall; «øyra» er flertall og passer ikke med «tungt».",
+  "nn 4: «Dei svangrar med ulukke» → «Dei er svangre med ulukke»: Verbet «svangre» tyder å gjera nokon gravid; her skal det stå at dei sjølve er svangre med ulukke.",
+  "nn 18: «gjengjelde» → «gjengjelda»: Teksten nyttar elles a-infinitiv (frelsa, høyra, koma, reisa), og rettskrivinga krev same infinitivsending gjennom heile teksten.",
+  "nn 18: «gjengjelde:» → «gjengjelda:»: Teksten bruker a-infinitiv ellers (frelsa, høyra, koma), og nynorsknormalen krever samme infinitivsending gjennom hele teksten."
+ ],
+ "appliedAt": "2026-12-28T15:26:48.390Z",
+ "appliedSignature": "343088242904a338"
+}

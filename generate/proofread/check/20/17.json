@@ -1,0 +1,134 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:16:42.514Z",
+ "signature": "4199676a2c9e1d3c",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 25,
+    "quote": "En dårlig sønn",
+    "replacement": "En uforstandig sønn",
+    "type": "error",
+    "reason": "Hebraisk «kesil» betyr dåre eller uforstandig, mens «dårlig» i dag betyr slett eller syk."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "dela arven mellom brørne",
+    "replacement": "få del i arven saman med brørne",
+    "type": "error",
+    "reason": "Grunnteksten seier at tenaren sjølv får del i arven blant brørne, ikkje at han deler arven ut mellom dei."
+   },
+   {
+    "verseId": 9,
+    "quote": "ei brot",
+    "replacement": "eit brot",
+    "type": "grammar",
+    "reason": "«Brot» er inkjekjønn på nynorsk og skal ha artikkelen «eit»."
+   },
+   {
+    "verseId": 12,
+    "quote": "ei bjørn",
+    "replacement": "ei binne",
+    "type": "grammar",
+    "reason": "«Bjørn» er hankjønn på nynorsk; hobjørnen heiter «ei binne»."
+   },
+   {
+    "verseId": 25,
+    "quote": "ein bitter sut",
+    "replacement": "ei bitter sut",
+    "type": "grammar",
+    "reason": "«Sut» er hokjønn på nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "dela arven mellom brørne",
+    "replacement": "dela arven med brørne",
+    "type": "error",
+    "reason": "Grunnteksten seier at tenaren sjølv får del i arven saman med brørne, ikkje at han fordeler arven mellom dei."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "ei brot",
+    "replacement": "eit brot",
+    "type": "grammar",
+    "reason": "«Brot» er inkjekjønn på nynorsk, så artikkelen skal vera «eit»."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "ei bjørn",
+    "replacement": "ein bjørn",
+    "type": "grammar",
+    "reason": "«Bjørn» er hankjønn på nynorsk, så artikkelen skal vera «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "Ein dårleg son",
+    "replacement": "Ein uvitug son",
+    "type": "error",
+    "reason": "Hebraisk «kesil» tyder dåre eller uvitug, medan «dårleg» i dag tyder slett eller sjuk."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 25,
+   "confirmed": [
+    1
+   ],
+   "verse": "En uforstandig sønn er til harme for sin far og bitter sorg for henne som fødte ham.",
+   "type": "error",
+   "reason": "«En dårlig sønn» sier i dag at sønnen er slett eller syk. Det hebraiske ordet betyr dåre, altså en som mangler forstand.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Den som løyner eit brot, søkjer kjærleik, men den som dreg fram ei sak att, skil vener.",
+   "type": "grammar",
+   "reason": "«ei brot» hadde feil kjønn. «Brot» er inkjekjønn og skal ha artikkelen «eit».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    7
+   ],
+   "verse": "Heller møta ein bjørn som har mista ungane, enn ein dåre i dårskapen hans.",
+   "type": "grammar",
+   "reason": "«ei bjørn» hadde feil kjønn. «Bjørn» er hankjønn og skal ha artikkelen «ein».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Ein uvitug son er harme for far sin og ei bitter sut for mor si.",
+   "type": "error",
+   "reason": "«Ein dårleg son» seier i dag at sonen er slett eller sjuk, medan det hebraiske ordet tyder dåre, ein som manglar vit. I «ein bitter sut» var kjønnet feil, for «sut» er hokjønn.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 2: «dela arven mellom brørne» → «få del i arven saman med brørne»: Grunnteksten seier at tenaren sjølv får del i arven blant brørne, ikkje at han deler arven ut mellom dei.",
+  "nn 2: «dela arven mellom brørne» → «dela arven med brørne»: Grunnteksten seier at tenaren sjølv får del i arven saman med brørne, ikkje at han fordeler arven mellom dei.",
+  "nn 12: «ei bjørn» → «ei binne»: «Bjørn» er hankjønn på nynorsk; hobjørnen heiter «ei binne»."
+ ],
+ "appliedAt": "2026-12-28T15:16:42.515Z",
+ "appliedSignature": "4c8fa4c3dfeaf720"
+}

@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:21:59.200Z",
+ "signature": "0eefdaca85e10ad0",
+ "findings": {
+  "en": [
+   {
+    "verseId": 5,
+    "quote": "denied me justice.\"",
+    "replacement": "denied me justice.",
+    "type": "grammar",
+    "reason": "Job's quoted speech continues into verse 6, so the quotation mark must not close here."
+   },
+   {
+    "verseId": 6,
+    "quote": "\"Though I am in the right",
+    "replacement": "Though I am in the right",
+    "type": "grammar",
+    "reason": "This continues the same speech opened in verse 5, so the quotation mark must not open again here."
+   },
+   {
+    "verseId": 5,
+    "quote": "justice.\"",
+    "replacement": "justice.",
+    "type": "grammar",
+    "reason": "Job's quoted speech continues into verse 6, so the quotation mark must not close here.",
+    "text": "en"
+   },
+   {
+    "verseId": 6,
+    "quote": "\"Though I am in the right",
+    "replacement": "Though I am in the right",
+    "type": "grammar",
+    "reason": "Verse 6 continues the speech opened in verse 5, so a new opening quotation mark wrongly splits one speech into two.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 5,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "For Job has said, \"I am innocent, yet God has denied me justice.",
+   "type": "grammar",
+   "reason": "Job's words continue into verse 6, so the quotation mark after \"denied me justice.\" closed the speech too early.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 6,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Though I am in the right, I am called a liar; though I am without transgression, my wound will not heal.\"",
+   "type": "grammar",
+   "reason": "This verse continues the speech opened in verse 5, so the new quotation mark before \"Though I am in the right\" wrongly split one speech into two.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:21:59.201Z",
+ "appliedSignature": "cf58b58c62a5ea84"
+}

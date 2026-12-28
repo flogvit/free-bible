@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:29:44.157Z",
+ "signature": "0224f373c52c954d",
+ "findings": {
+  "en": [
+   {
+    "verseId": 21,
+    "quote": "you will drink and be stripped bare",
+    "replacement": "you will become drunk and strip yourself bare",
+    "type": "error",
+    "reason": "The Hebrew says Edom will become drunk (תִּשְׁכְּרִי), not merely drink, and will strip herself bare (reflexive וְתִתְעָרִי), not be stripped by someone else."
+   },
+   {
+    "verseId": 21,
+    "quote": "you will drink",
+    "replacement": "you will become drunk",
+    "type": "error",
+    "reason": "The Hebrew תשכרי means to become drunk, not merely to drink, so the drunkenness is lost.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 21,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Rejoice and be glad, daughter of Edom, you who dwell in the land of Uz; yet the cup will pass to you as well — you will become drunk and strip yourself bare.",
+   "type": "error",
+   "reason": "The old wording \"you will drink\" left out the drunkenness that the Hebrew verb expresses. \"Be stripped bare\" made it something done by others, while the Hebrew says that Edom will strip herself bare.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:29:44.158Z",
+ "appliedSignature": "7872e95b0697a889"
+}

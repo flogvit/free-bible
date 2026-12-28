@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:11:03.580Z",
+ "signature": "b1c30c26d19df1ab",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 1,
+    "quote": "gjorde han ham",
+    "replacement": "gjorde han det",
+    "type": "grammar",
+    "reason": "Pronomenet viser til intetkjønnsordet «mennesket» og må derfor være «det», ikke «ham»."
+   },
+   {
+    "verseId": 1,
+    "quote": "lignelse",
+    "replacement": "likhet",
+    "type": "grammar",
+    "reason": "«Lignelse» betyr i dagens bokmål en billedlig fortelling; betydningen «det å ligne» heter «likhet»."
+   },
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "gjorde han ham i Guds lignelse",
+    "replacement": "laget han det i Guds likhet",
+    "type": "grammar",
+    "reason": "«Mennesket» er intetkjønn og krever «det», og «lignelse» betyr i dagens bokmål en billedfortelling, ikke likhet."
+   },
+   {
+    "text": "nb",
+    "verseId": 29,
+    "quote": "trøst fra vårt arbeid",
+    "replacement": "trøst i vårt arbeid",
+    "type": "error",
+    "reason": "«Trøst fra vårt arbeid» sier at arbeidet er kilden til trøsten, mens grunnteksten sier at Noah skal trøste dem i strevet."
+   }
+  ],
+  "nn": []
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1
+   ],
+   "verse": "Dette er boken om Adams slekt. Den dagen Gud skapte mennesket, laget han det i Guds lignelse.",
+   "type": "grammar",
+   "reason": "I «gjorde han ham» viste «ham» til intetkjønnsordet «mennesket», som krever «det». Verbet er samtidig endret til «laget», fordi «gjorde han det» kunne misforstås som «utførte han det».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 1: «lignelse» → «likhet»: «Lignelse» betyr i dagens bokmål en billedlig fortelling; betydningen «det å ligne» heter «likhet».",
+  "nb 1: «gjorde han ham i Guds lignelse» → «laget han det i Guds likhet»: «Mennesket» er intetkjønn og krever «det», og «lignelse» betyr i dagens bokmål en billedfortelling, ikke likhet.",
+  "nb 29: «trøst fra vårt arbeid» → «trøst i vårt arbeid»: «Trøst fra vårt arbeid» sier at arbeidet er kilden til trøsten, mens grunnteksten sier at Noah skal trøste dem i strevet."
+ ],
+ "appliedAt": "2026-12-28T14:11:03.581Z",
+ "appliedSignature": "9f1e4b445823401c"
+}

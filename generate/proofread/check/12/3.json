@@ -1,0 +1,71 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:46:28.242Z",
+ "signature": "07c3d74067254766",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 14,
+    "quote": "han som jeg står for:",
+    "replacement": "han som jeg står foran:",
+    "type": "error",
+    "reason": "Grunnteksten sier at Elisja står foran Herren (som hans tjener), mens «står for» på dagens bokmål betyr å representere eller gå god for."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 26,
+    "quote": "dragne sverd",
+    "replacement": "dregne sverd",
+    "type": "grammar",
+    "reason": "Partisippet av «dra» heiter «dregen», fleirtal «dregne», på nynorsk; «dragne» er bokmålsform."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "slyngjekastararane",
+    "replacement": "slyngjekastarane",
+    "type": "grammar",
+    "reason": "Feilstaving med en stavelse for mye: bestemt form flertall av «kastar» er «kastarane»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    1
+   ],
+   "verse": "Elisja sa: «Så sant Herren Sebaot lever, han som jeg står foran: Hadde jeg ikke hatt respekt for Josjafat, Judas konge, ville jeg ikke engang ha sett på deg eller lagt merke til deg.",
+   "type": "error",
+   "reason": "«Han som jeg står for» betyr i dag å representere eller gå god for noen. Grunnteksten sier at Elisja står foran Herren, som hans tjener.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    2
+   ],
+   "verse": "Byane reiv dei ned, og på kvart godt jordstykke kasta kvar mann steinen sin til det var fullt. Alle vasskjelder tetta dei, og alle gode tre felte dei. Til slutt stod berre Kir-Hareset att med steinane sine, men slyngjekastarane omringa og angreip byen.",
+   "type": "grammar",
+   "reason": "«Slyngjekastararane» var ein skrivefeil med ei staving for mykje. Bunden form fleirtal av «slyngjekastar» er «slyngjekastarane».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 26,
+   "confirmed": [
+    3
+   ],
+   "verse": "Då kongen av Moab såg at striden vart for hard for han, tok han med seg sju hundre menn med dregne sverd for å bryta gjennom til kongen av Edom, men dei greidde det ikkje.",
+   "type": "grammar",
+   "reason": "«Dragne» i «dragne sverd» er ikkje ei nynorsk partisippform av «dra». Fleirtal av partisippet heiter «dregne».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:46:28.243Z",
+ "appliedSignature": "6bf9ac07807be919"
+}

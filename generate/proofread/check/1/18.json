@@ -1,0 +1,196 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:12:40.300Z",
+ "signature": "4935f0b3dd15e82e",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 1,
+    "quote": "midt på den heteste dagen",
+    "replacement": "i den heteste tiden på dagen",
+    "type": "error",
+    "reason": "Grunnteksten sier «i dagens hete», altså den varmeste tiden av døgnet, ikke midt på den varmeste av flere dager."
+   },
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "midt på den heteste dagen",
+    "replacement": "på den heteste tiden av dagen",
+    "type": "error",
+    "reason": "Originalen sier «i dagens hete», altså tidspunktet på dagen, ikke at det var den heteste dagen."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "brødleiver",
+    "replacement": "brødleivar",
+    "type": "grammar",
+    "reason": "«Leiv» er hankjønn og heiter «leivar» i fleirtal."
+   },
+   {
+    "verseId": 8,
+    "quote": "tillagd",
+    "replacement": "tillaga",
+    "type": "grammar",
+    "reason": "Partisippet av «laga til» er «tillaga»; «tillagd» høyrer til «leggja til»."
+   },
+   {
+    "verseId": 13,
+    "quote": "gammal?'»",
+    "replacement": "gammal?'",
+    "type": "grammar",
+    "reason": "Herrens tale held fram i vers 14, så hermeteiknet skal ikkje lukkast her."
+   },
+   {
+    "verseId": 14,
+    "quote": "ein son.",
+    "replacement": "ein son.»",
+    "type": "grammar",
+    "reason": "Verset er framleis Herrens tale, og sluttteiknet for sitatet manglar her."
+   },
+   {
+    "verseId": 24,
+    "quote": "for dei femti rettferdige som bur der",
+    "replacement": "av omsyn til dei femti rettferdige som bur der",
+    "type": "error",
+    "reason": "Grunntyding «for deira skuld» (lema'an) har falle bort, så setninga seier ikkje kvifor staden skal sparast."
+   },
+   {
+    "verseId": 28,
+    "quote": "for fem sin skuld",
+    "replacement": "for fem si skuld",
+    "type": "grammar",
+    "reason": "«Skuld» er hokjønn og krev «si»."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "tillagd",
+    "replacement": "tillaga",
+    "type": "grammar",
+    "reason": "Partisippet av «laga til» er «tillaga»; «tillagd» kommer av «leggja til»."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "gammal?'»",
+    "replacement": "gammal?'",
+    "type": "grammar",
+    "reason": "Herrens tale fortsetter i vers 14, så det ytre anførselstegnet skal ikke lukkes her."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "ha ein son.",
+    "replacement": "ha ein son.»",
+    "type": "grammar",
+    "reason": "Herrens tale slutter her, men det avsluttende anførselstegnet mangler."
+   },
+   {
+    "text": "nn",
+    "verseId": 24,
+    "quote": "staden for dei femti rettferdige som bur der",
+    "replacement": "staden på grunn av dei femti rettferdige som bur der",
+    "type": "error",
+    "reason": "Originalen sier «for de femti rettferdiges skyld», men begrunnelsen har falt ut, så meningen blir en annen."
+   },
+   {
+    "text": "nn",
+    "verseId": 28,
+    "quote": "for fem sin skuld",
+    "replacement": "for dei fem si skuld",
+    "type": "grammar",
+    "reason": "«Skuld» er hunkjønn og krever «si», ikke «sin»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Herren viste seg for ham ved Mamres terebinter mens han satt i teltåpningen på den heteste tiden av dagen.",
+   "type": "error",
+   "reason": "«Midt på den heteste dagen» sa at det var den varmeste av flere dager. Grunnteksten sier «i dagens hete», altså den varmeste tiden av dagen.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    3
+   ],
+   "verse": "Abraham skunda seg inn i teltet til Sara og sa: «Skund deg! Ta tre mål fint mjøl, elta det og bak brødleivar.»",
+   "type": "grammar",
+   "reason": "«Brødleiver» var feil bøying. «Leiv» er hankjønn og heiter «leivar» i fleirtal.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Så tok han rjome og mjølk og kalven som var tillaga, og sette det fram for dei. Sjølv stod han hos dei under treet medan dei åt.",
+   "type": "grammar",
+   "reason": "«Tillagd» høyrer til «leggja til» og tyder noko anna. Kalven var laga til, og då heiter det «tillaga».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Då sa Herren til Abraham: «Kvifor lo Sara og sa: 'Skulle eg verkeleg føda barn no når eg er så gammal?'",
+   "type": "grammar",
+   "reason": "Talen til Herren vart avslutta med «»» etter «gammal?'», men han held fram i vers 14. Sluttteiknet høyrer heime der.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Er noko umogleg for Herren? Til fastsett tid, om eit år, kjem eg attende til deg, og då skal Sara ha ein son.»",
+   "type": "grammar",
+   "reason": "Talen til Herren sluttar med «ha ein son.», men sluttteiknet for sitatet mangla der.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 24,
+   "confirmed": [
+    10,
+    11
+   ],
+   "verse": "Kan henda finst det femti rettferdige i byen. Vil du då rydda ut byen og ikkje spara staden av omsyn til dei femti rettferdige som bur der?",
+   "type": "error",
+   "reason": "«Spara staden for dei femti rettferdige» kunne forståast som at staden skulle haldast av til dei. Grunnteksten seier at staden skal sparast for deira skuld, og denne grunngjevinga hadde falle bort.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 28,
+   "confirmed": [
+    12,
+    13
+   ],
+   "verse": "Kan henda manglar det fem på dei femti rettferdige. Vil du då øydeleggja heile byen for fem si skuld?» Han svara: «Eg vil ikkje øydeleggja byen om eg finn førtifem der.»",
+   "type": "grammar",
+   "reason": "I «for fem sin skuld» stod eigedomsordet i hankjønn. «Skuld» er hokjønn og krev «si».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:12:40.305Z",
+ "appliedSignature": "42a03ababcaee947"
+}

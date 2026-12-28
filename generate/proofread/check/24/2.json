@@ -1,0 +1,169 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:28:04.629Z",
+ "signature": "cf704a8a11676971",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 5,
+    "quote": "Hva urett",
+    "replacement": "Hvilken urett",
+    "type": "grammar",
+    "reason": "«Hva» kan ikke stå direkte foran et substantiv i dagens bokmål; det skal være «hvilken»."
+   },
+   {
+    "verseId": 16,
+    "quote": "skal skalle deg på issen",
+    "replacement": "skal gjøre issen din skallet",
+    "type": "error",
+    "reason": "«Skalle» om en person betyr å støte til med hodet, mens grunnteksten sier at issen blir snaugnagd."
+   },
+   {
+    "verseId": 23,
+    "quote": "Ba'alene",
+    "replacement": "Baalene",
+    "type": "grammar",
+    "reason": "Navnet skrives uten apostrof på norsk, slik «Baal» er skrevet i vers 8."
+   },
+   {
+    "verseId": 34,
+    "quote": "kjoleflipper",
+    "replacement": "kjolefliker",
+    "type": "grammar",
+    "reason": "Feil ord: «flipp» er en skjortekrage, mens kanten på kjolen heter «flik»."
+   },
+   {
+    "text": "nb",
+    "verseId": 5,
+    "quote": "Hva urett",
+    "replacement": "Hvilken urett",
+    "type": "grammar",
+    "reason": "«Hva» kan ikke stå som bestemmerord foran et substantiv i dagens bokmål; det heter «hvilken urett»."
+   },
+   {
+    "text": "nb",
+    "verseId": 16,
+    "quote": "skal skalle deg på issen",
+    "replacement": "skal snauklippe issen din",
+    "type": "error",
+    "reason": "«Skalle» betyr å støte med hodet, mens grunnteksten sier at de gjør issen snau (beiter den av)."
+   },
+   {
+    "text": "nb",
+    "verseId": 34,
+    "quote": "kjoleflipper",
+    "replacement": "kjolefliker",
+    "type": "error",
+    "reason": "«Flipp» er en krage; grunnteksten (כְּנָפַיִךְ) taler om flikene eller kanten på kledningen."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 19,
+    "quote": "Di eiga vondskap",
+    "replacement": "Din eigen vondskap",
+    "type": "grammar",
+    "reason": "«Vondskap» er hankjønn på nynorsk, så eigedomsordet og adjektivet må stå i hankjønn."
+   },
+   {
+    "verseId": 23,
+    "quote": "ei ung kamelhoppe",
+    "replacement": "ei rask, ung kamelhoppe",
+    "type": "error",
+    "reason": "Adjektivet קַלָּה («rask, lett på foten») i grunnteksten er utelate."
+   },
+   {
+    "verseId": 24,
+    "quote": "Eit villesel, vant",
+    "replacement": "Ei villeselhoppe, van",
+    "type": "grammar",
+    "reason": "«Villesel» er inkjekjønn og samsvarar ikkje med «henne» og «hennar» i resten av verset; grunnteksten har hokjønnsformer om dyret."
+   },
+   {
+    "text": "nn",
+    "verseId": 23,
+    "quote": "ei ung kamelhoppe",
+    "replacement": "ei ung, rask kamelhoppe",
+    "type": "error",
+    "reason": "Adjektivet קַלָּה («rask, lett på foten») er utelatt i omsetjinga."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 5,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Så sier Herren: Hvilken urett fant deres fedre hos meg, siden de fjernet seg fra meg? De fulgte tomme avguder og ble selv tomme.",
+   "type": "grammar",
+   "reason": "«Hva urett» var feil språk, for «hva» står ikke direkte foran et substantiv i dagens bokmål. Det heter «hvilken urett».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 16,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Også Memfis' og Tahpanhes' sønner skal gjøre issen din snau.",
+   "type": "error",
+   "reason": "«Skalle deg på issen» betyr å støte til noen med hodet. Grunnteksten sier at issen blir beitet av, altså gjort snau.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 23,
+   "confirmed": [
+    5
+   ],
+   "verse": "Hvordan kan du si: Jeg har ikke gjort meg uren, jeg har ikke fulgt Baalene? Se på din ferd i dalen, erkjenn hva du har gjort! Du er som en rask kamelhoppe som løper hit og dit.",
+   "type": "grammar",
+   "reason": "«Ba'alene» var skrevet med apostrof, mens det samme navnet er skrevet «Baal» i vers 8. Navnet skal skrives likt.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 34,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Også på dine kjolefliker finnes blodet av uskyldige fattige. Du tok dem ikke på fersk gjerning i innbrudd, men likevel er alt dette der.",
+   "type": "error",
+   "reason": "«Kjoleflipper» var feil ord, for en flipp er en krage. Grunnteksten taler om flikene, kanten nederst på kledningen.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    8
+   ],
+   "verse": "Din eigen vondskap skal tukta deg, ditt fråfall skal refsa deg. Forstå og sjå kor vondt og bittert det er at du forlet Herren din Gud og ikkje har age for meg, seier Herren Gud, Allhærs Gud.",
+   "type": "grammar",
+   "reason": "«Di eiga vondskap» hadde feil kjønn. «Vondskap» er hankjønn, og då heiter det «din eigen vondskap».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 23,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Korleis kan du seia: Eg er ikkje urein, eg har ikkje følgt Baal-gudane? Sjå på ferda di i dalen, erkjenn kva du har gjort! Du er ei ung, rask kamelhoppe som flettar saman vegane sine.",
+   "type": "error",
+   "reason": "«Ei ung kamelhoppe» utelét eit ord i grunnteksten, som seier at kamelhoppa òg er rask og lett på foten.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 24: «Eit villesel, vant» → «Ei villeselhoppe, van»: «Villesel» er inkjekjønn og samsvarar ikkje med «henne» og «hennar» i resten av verset; grunnteksten har hokjønnsformer om dyret."
+ ],
+ "appliedAt": "2026-12-28T15:28:04.631Z",
+ "appliedSignature": "9cbf056d93c8b8de"
+}

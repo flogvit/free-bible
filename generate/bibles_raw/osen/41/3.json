@@ -39,13 +39,20 @@
     "bookId": 41,
     "chapterId": 3,
     "verseId": 7,
-    "text": "Jesus withdrew with his disciples to the sea, and a great crowd from Galilee followed him. They came also from Judea,",
+    "text": "Jesus withdrew with his disciples to the sea, and a great crowd from Galilee followed him. Also from Judea,",
     "versions": [
       {
         "text": "Jesus withdrew with his disciples to the sea, and a great crowd followed him from Galilee. From Judea as well,",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "\"From Judea as well,\" leaves the verse ending on a bare fragment, which is hard to read aloud. Recasting it as a clause with a verb keeps the sentence running smoothly into verse 8 without changing the sense."
+      },
+      {
+        "text": "Jesus withdrew with his disciples to the sea, and a great crowd from Galilee followed him. They came also from Judea,",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "The sentence continues into verse 8, where \"a great multitude came to him\" already supplies the subject and verb. The words \"They came also from Judea\" therefore joined two full sentences with only a comma.",
+        "alternative": false
       }
     ]
   },

@@ -1,0 +1,171 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:02:27.112Z",
+ "signature": "07131ccff8e816b1",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 9,
+    "quote": "anklaget at både jøder og grekere, alle sammen, er under synden",
+    "replacement": "anklaget både jøder og grekere for at de, alle sammen, er under synden",
+    "type": "grammar",
+    "reason": "Verbet «anklage» kan ikke styre en at-setning direkte; det heter «anklage noen for at»."
+   },
+   {
+    "verseId": 10,
+    "quote": "Som det står skrevet",
+    "replacement": "som det står skrevet",
+    "type": "grammar",
+    "reason": "Vers 9 slutter med komma og setningen fortsetter, så «som» skal ha liten forbokstav."
+   },
+   {
+    "verseId": 28,
+    "quote": "holder fast at",
+    "replacement": "holder fast ved at",
+    "type": "grammar",
+    "reason": "Preposisjonen mangler; det faste uttrykket er «holde fast ved at»."
+   },
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "anklaget at både jøder og grekere, alle sammen, er under synden,",
+    "replacement": "anklaget både jøder og grekere for å være under synden, alle sammen.",
+    "type": "grammar",
+    "reason": "«Anklage» kan ikke styre en at-setning (det heter «anklage noen for noe»), og verset må slutte med punktum siden vers 10 begynner med stor bokstav."
+   },
+   {
+    "text": "nb",
+    "verseId": 28,
+    "quote": "holder fast at",
+    "replacement": "holder fast ved at",
+    "type": "grammar",
+    "reason": "Uttrykket «holde fast» krever preposisjonen «ved» foran at-setningen."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 15,
+    "quote": "utøsa",
+    "replacement": "ausa ut",
+    "type": "grammar",
+    "reason": "«Utøsa» er laga etter bokmål «utøse»; på nynorsk heiter verbet «ausa (ut)»."
+   },
+   {
+    "verseId": 27,
+    "quote": "utestengd",
+    "replacement": "utestengt",
+    "type": "grammar",
+    "reason": "Partisippet skal stå i inkjekjønn, «utestengt», fordi det viser til «skrytet … det»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "som det står skrive",
+    "replacement": "Som det står skrive",
+    "type": "grammar",
+    "reason": "Vers 9 sluttar med punktum, så den nye setninga må ha stor forbokstav."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "utøsa blod",
+    "replacement": "renna ut blod",
+    "type": "grammar",
+    "reason": "«Utøsa» er laga etter bokmål «utøse»; på nynorsk heiter det «renna ut blod»."
+   },
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "Det er utestengd",
+    "replacement": "Det er utestengt",
+    "type": "grammar",
+    "reason": "Partisippet må stå i inkjekjønn og samsvare med «skrytet … det»."
+   },
+   {
+    "text": "nn",
+    "verseId": 28,
+    "quote": "held fast at",
+    "replacement": "held fast ved at",
+    "type": "grammar",
+    "reason": "Uttrykket «halda fast» krev preposisjonen «ved» framfor at-setninga."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 9,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Hva da? Er vi bedre stilt? Slett ikke! For vi har allerede anklaget både jøder og grekere for å være under synden, alle sammen.",
+   "type": "grammar",
+   "reason": "«Anklaget at» er ikke riktig norsk; det heter å anklage noen for noe. Verset sluttet dessuten med komma, enda vers 10 begynner med stor bokstav.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 28,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "For vi holder fast ved at et menneske blir rettferdiggjort ved tro, uten lovgjerninger.",
+   "type": "grammar",
+   "reason": "I «holder fast at» manglet preposisjonen «ved»; uttrykket heter «holde fast ved at».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    6
+   ],
+   "verse": "Som det står skrive: «Det finst ingen rettferdig, ikkje ein einaste.",
+   "type": "grammar",
+   "reason": "Vers 9 sluttar med punktum, men «som det står skrive» byrja med liten forbokstav. Ei ny setning skal ha stor forbokstav.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Føtene deira er snare til å ausa ut blod.",
+   "type": "grammar",
+   "reason": "«Utøsa» er laga etter bokmål «utøse» og er ikkje nynorsk. På nynorsk heiter det «ausa ut».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 27,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Kvar er då skrytet? Det er utestengt. Ved kva lov? Gjerningane si lov? Nei, ved trua si lov.",
+   "type": "grammar",
+   "reason": "«Utestengd» er hankjønns- og hokjønnsform, men ordet viser til «skrytet», som er inkjekjønn. Då skal det heita «utestengt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 28,
+   "confirmed": [
+    11
+   ],
+   "verse": "For vi held fast ved at eit menneske vert rettferdiggjort ved tru, utan lovgjerningar.",
+   "type": "grammar",
+   "reason": "I «held fast at» mangla preposisjonen «ved»; uttrykket heiter «halda fast ved at».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 10: «Som det står skrevet» → «som det står skrevet»: Vers 9 slutter med komma og setningen fortsetter, så «som» skal ha liten forbokstav."
+ ],
+ "appliedAt": "2026-12-28T16:02:27.119Z",
+ "appliedSignature": "5bbdb8cbe426a4c6"
+}

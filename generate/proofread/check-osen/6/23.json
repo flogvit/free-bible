@@ -1,0 +1,43 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:14:18.194Z",
+ "signature": "41bfbd77dbcdff5b",
+ "findings": {
+  "en": [
+   {
+    "verseId": 12,
+    "quote": "mingling with them,",
+    "replacement": "mingling with them and they with you,",
+    "type": "error",
+    "reason": "The Hebrew clause \"and they with you\" (וְהֵם בָּכֶם) is missing.",
+    "text": "en"
+   },
+   {
+    "verseId": 13,
+    "quote": "a whip on your backs",
+    "replacement": "a whip on your sides",
+    "type": "error",
+    "reason": "The Hebrew בְּצִדֵּיכֶם means \"on your sides,\" not \"on your backs.\"",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 13,
+   "confirmed": [
+    2
+   ],
+   "verse": "then know for certain that the LORD your God will no longer drive out these nations before you. Instead they will become a snare and a trap for you, a whip on your sides and thorns in your eyes, until you perish from this good land the LORD your God has given you.",
+   "type": "error",
+   "reason": "The old wording had \"a whip on your backs,\" but the Hebrew word means \"sides,\" not \"backs.\"",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 12: «mingling with them,» → «mingling with them and they with you,»: The Hebrew clause \"and they with you\" (וְהֵם בָּכֶם) is missing."
+ ],
+ "appliedAt": "2026-12-28T16:14:18.196Z",
+ "appliedSignature": "531c8f6f585d3c56"
+}

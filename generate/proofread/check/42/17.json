@@ -1,0 +1,126 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:55:58.465Z",
+ "signature": "4ef18f4f66e146d7",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 12,
+    "quote": "på avstand.",
+    "replacement": "på avstand",
+    "type": "grammar",
+    "reason": "Punktumet bryter av setningen, som fortsetter med «og ropte» i vers 13."
+   },
+   {
+    "text": "nb",
+    "verseId": 12,
+    "quote": "på avstand.",
+    "replacement": "på avstand",
+    "type": "grammar",
+    "reason": "Punktumet bryter setningen, som fortsetter med liten forbokstav i vers 13 («og ropte»)."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 35,
+    "quote": "bli att.»",
+    "replacement": "bli att.",
+    "type": "grammar",
+    "reason": "Sluttteiknet for sitatet står for tidleg, for talen til Jesus held fram i vers 36."
+   },
+   {
+    "verseId": 36,
+    "quote": "bli att.",
+    "replacement": "bli att.»",
+    "type": "grammar",
+    "reason": "Talen til Jesus sluttar her, så det avsluttande hermeteiknet skal stå i dette verset og ikkje i vers 35."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "var hengt rundt",
+    "replacement": "var hengd rundt",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvare med hankjønnsordet «ein kvernstein» etter «vera»: hengd, ikke intetkjønnsformen hengt."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "sjå det.",
+    "replacement": "sjå han.",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «ein av dagane», som er hankjønn, og skal derfor være «han»."
+   },
+   {
+    "text": "nn",
+    "verseId": 35,
+    "quote": "bli att.»",
+    "replacement": "bli att.",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes ett vers for tidlig, for Jesu tale fortsetter i vers 36."
+   },
+   {
+    "text": "nn",
+    "verseId": 36,
+    "quote": "bli att.",
+    "replacement": "bli att.»",
+    "type": "grammar",
+    "reason": "Det avsluttende anførselstegnet mangler her, der Jesu tale slutter."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Da han kom inn i en landsby, møtte han ti spedalske menn som ble stående på avstand",
+   "type": "grammar",
+   "reason": "Punktumet etter «på avstand» brøt av setningen, som fortsetter med «og ropte» i vers 13.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    3
+   ],
+   "verse": "Det ville vore betre for han om ein kvernstein var hengd rundt halsen hans og han vart kasta i havet, enn at han skulle føra ein av desse små til fall.",
+   "type": "grammar",
+   "reason": "«hengt» er inkjekjønnsform, men partisippet skal samsvara med hankjønnsordet «ein kvernstein». Difor skal det stå «hengd».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 35,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "To kvinner skal mala korn saman; den eine skal bli henta, den andre bli att.",
+   "type": "grammar",
+   "reason": "Hermeteiknet etter «bli att.» stod eitt vers for tidleg, for talen til Jesus held fram i vers 36.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 36,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "To skal vera ute på marka; den eine skal bli henta, den andre bli att.»",
+   "type": "grammar",
+   "reason": "Det mangla eit avsluttande hermeteikn etter «bli att.», der talen til Jesus sluttar.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 22: «sjå det.» → «sjå han.»: Pronomenet viser til «ein av dagane», som er hankjønn, og skal derfor være «han»."
+ ],
+ "appliedAt": "2026-12-28T15:55:58.466Z",
+ "appliedSignature": "961c839e4cb1195e"
+}

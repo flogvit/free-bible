@@ -1,0 +1,134 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:33:16.340Z",
+ "signature": "efca0bd6555dccfe",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 3,
+    "quote": "ryk fram",
+    "replacement": "rykk fram",
+    "type": "grammar",
+    "reason": "Imperativ av «rykke» er «rykk»; «ryk» er imperativ av «ryke»."
+   },
+   {
+    "verseId": 9,
+    "quote": "Ryk fram",
+    "replacement": "Rykk fram",
+    "type": "grammar",
+    "reason": "Imperativ av «rykke» er «rykk»; «ryk» er imperativ av «ryke»."
+   },
+   {
+    "verseId": 27,
+    "quote": "fra deres fangenskap",
+    "replacement": "fra landet der de er i fangenskap",
+    "type": "error",
+    "reason": "Ordet «landet» (מֵאֶרֶץ) i «fra landet for deres fangenskap» er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 3,
+    "quote": "ryk fram",
+    "replacement": "rykk fram",
+    "type": "grammar",
+    "reason": "Imperativ av «rykke» er «rykk»; «ryk» er imperativ av «ryke»."
+   },
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "Ryk fram",
+    "replacement": "Rykk fram",
+    "type": "grammar",
+    "reason": "Imperativ av «rykke» er «rykk»; «ryk» er imperativ av «ryke»."
+   },
+   {
+    "text": "nb",
+    "verseId": 25,
+    "quote": "dens guder og dens konger",
+    "replacement": "dets guder og dets konger",
+    "type": "grammar",
+    "reason": "Landsnavnet Egypt er intetkjønn, så eiendomsordet skal være «dets», ikke «dens»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 10,
+    "quote": "drikkast utørst",
+    "replacement": "drikka seg utørst",
+    "type": "grammar",
+    "reason": "Uttrykket er refleksivt, «drikka seg utørst»; s-passiven «drikkast» tyder «bli drukke» og er feil her."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "drikkast utørst",
+    "replacement": "drikka seg utørst",
+    "type": "grammar",
+    "reason": "Uttrykket er refleksivt, «drikka seg utørst»; passivforma «drikkast» er feil her."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 3,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Gjør klar småskjold og storskjold, og rykk fram til kamp!",
+   "type": "grammar",
+   "reason": "«ryk fram» er imperativ av «ryke». Her er verbet «rykke», og det heter «rykk fram».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 9,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Rykk fram, dere hester! Kjør vilt, dere vogner! La krigerne dra ut, Kusj og Put som bærer skjold, og lyderne som spenner bue.",
+   "type": "grammar",
+   "reason": "«Ryk fram» er imperativ av «ryke». Her er verbet «rykke», og det heter «Rykk fram».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 25,
+   "confirmed": [
+    5
+   ],
+   "verse": "Herren Sebaot, Israels Gud, sier: Se, jeg straffer Amon fra No og farao og Egypt og dets guder og dets konger – farao og alle som stoler på ham.",
+   "type": "grammar",
+   "reason": "Landsnavnet Egypt er intetkjønn, så «dens guder og dens konger» skal være «dets guder og dets konger».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 27,
+   "confirmed": [
+    6
+   ],
+   "verse": "Men du, frykt ikke, min tjener Jakob, vær ikke redd, Israel! For se, jeg frelser deg fra det fjerne og din ætt fra landet der de er i fangenskap. Jakob skal vende tilbake og ha ro og være trygg, og ingen skal skremme ham.",
+   "type": "error",
+   "reason": "«fra deres fangenskap» utelot ordet «landet». Grunnteksten sier at ætten blir frelst fra landet der de er i fangenskap.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Den dagen høyrer Herren, Allhærs Gud, til – ein hemnedag då han tek hemn over fiendane sine. Sverdet skal eta og mettast og drikka seg utørst av blodet deira. For Herren, Allhærs Gud, held slakteoffer i landet i nord, ved elva Eufrat.",
+   "type": "grammar",
+   "reason": "«drikkast utørst» er feil, for «drikkast» tyder «bli drukke». Uttrykket er refleksivt og heiter «drikka seg utørst».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:33:16.341Z",
+ "appliedSignature": "0a343b9e29b873b2"
+}

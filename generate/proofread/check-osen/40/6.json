@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:33:29.301Z",
+ "signature": "43762e8dfcbff857",
+ "findings": {
+  "en": [
+   {
+    "verseId": 9,
+    "quote": "\"Our Father",
+    "replacement": "'Our Father",
+    "type": "grammar",
+    "reason": "The prayer is a quotation inside Jesus' ongoing speech, so it must open with a single quotation mark."
+   },
+   {
+    "verseId": 13,
+    "quote": "evil.\"",
+    "replacement": "evil.'",
+    "type": "grammar",
+    "reason": "The prayer is a quotation inside Jesus' speech, which continues in verse 14, so it must close with a single quotation mark."
+   },
+   {
+    "verseId": 9,
+    "quote": "\"Our Father",
+    "replacement": "'Our Father",
+    "type": "grammar",
+    "reason": "The prayer is quoted inside Jesus' ongoing speech, so it must open with a single quotation mark, as the inner quotes in verse 31 do.",
+    "text": "en"
+   },
+   {
+    "verseId": 13,
+    "quote": "evil.\"",
+    "replacement": "evil.'",
+    "type": "grammar",
+    "reason": "The prayer is a quotation inside Jesus' speech and must close with a single quotation mark; the double mark wrongly ends the speech, which continues in verse 14.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 9,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "This, then, is how you should pray: 'Our Father in heaven, hallowed be your name,",
+   "type": "grammar",
+   "reason": "The prayer is a quotation inside Jesus' ongoing speech, so it opens with a single quotation mark; the old text had a double mark before \"Our Father.\"",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 13,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "And lead us not into temptation, but deliver us from evil.'",
+   "type": "grammar",
+   "reason": "The prayer is a quotation inside Jesus' speech, so it closes with a single quotation mark. The old double mark after \"evil.\" wrongly ended the whole speech, which continues in verse 14.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:33:29.304Z",
+ "appliedSignature": "c25e386ca241d211"
+}

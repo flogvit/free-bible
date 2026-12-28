@@ -1,0 +1,125 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:54:59.664Z",
+ "signature": "d1cfa51442e8d4c6",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 18,
+    "quote": "Herrens hus, deres fedres Gud",
+    "replacement": "huset til Herren, sine fedres Gud",
+    "type": "grammar",
+    "reason": "Eieren er setningens subjekt («De»), så det må være refleksivt «sine», og «fedres Gud» må stå til «Herren», ikke til «hus»."
+   },
+   {
+    "verseId": 27,
+    "quote": "lagt på ham og gjenoppbyggingen",
+    "replacement": "lagt på ham, og gjenoppbyggingen",
+    "type": "grammar",
+    "reason": "Det mangler komma etter den innskutte relativsetningen «som ble lagt på ham»."
+   },
+   {
+    "text": "nb",
+    "verseId": 18,
+    "quote": "De forlot Herrens hus, deres fedres Gud,",
+    "replacement": "De forlot huset til Herren, sine fedres Gud,",
+    "type": "grammar",
+    "reason": "Apposisjonen «fedres Gud» knytter seg feilaktig til «hus» i stedet for til Herren, og eiendomsordet som viser til subjektet, skal være «sine»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 12,
+    "quote": "steinhoggjarar",
+    "replacement": "steinhoggarar",
+    "type": "grammar",
+    "reason": "Ordet heiter «steinhoggar» i nynorsk, fleirtal «steinhoggarar», utan j."
+   },
+   {
+    "verseId": 18,
+    "quote": "deira fedrars Gud",
+    "replacement": "sine fedrars Gud",
+    "type": "grammar",
+    "reason": "Eigaren er subjektet «dei» i same setning, så det må vera refleksivt «sine», slik det står i vers 24."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "Herrens auga",
+    "replacement": "Herrens auge",
+    "type": "grammar",
+    "reason": "Etter genitiv skal substantivet stå i ubunden form fleirtal, som er «auge»; «auga» er bunden form."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "deira fedrars Gud",
+    "replacement": "sine fedrars Gud",
+    "type": "grammar",
+    "reason": "Eigedomsordet viser til subjektet «dei» og skal vera refleksivt «sine», slik det er i vers 24."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 18,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "De forlot huset til Herren, sine fedres Gud, og dyrket Asjera-stolpene og avgudene. Da kom det vrede over Juda og Jerusalem på grunn av denne skylden.",
+   "type": "grammar",
+   "reason": "I «Herrens hus, deres fedres Gud» så «fedres Gud» ut til å høre til «hus» i stedet for til Herren. «Deres» viste dessuten til subjektet «De» og skal da være «sine», slik som i vers 24.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 27,
+   "confirmed": [
+    3
+   ],
+   "verse": "Hans sønner, den store byrden som ble lagt på ham, og gjenoppbyggingen av Guds hus er nedskrevet i utlegningen til Kongenes bok. Hans sønn Amasja ble konge etter ham.",
+   "type": "grammar",
+   "reason": "Det manglet komma etter den innskutte leddsetningen «som ble lagt på ham». Uten komma kunne «gjenoppbyggingen» leses som en del av det som ble lagt på ham.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    4
+   ],
+   "verse": "Joasj gjorde det som var rett i Herrens auge, så lenge presten Jojada levde.",
+   "type": "grammar",
+   "reason": "I «Herrens auga» stod substantivet i bunden form. Etter genitiv skal det stå i ubunden form, og i fleirtal heiter det «auge».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    5
+   ],
+   "verse": "Kongen og Jojada gav pengane til dei som leidde arbeidet på Herrens hus. Dei leigde steinhoggarar og handverkarar til å setja Herrens hus i stand, og dessutan jern- og koparsmedar til å styrkja Herrens hus.",
+   "type": "grammar",
+   "reason": "«Steinhoggjarar» var feil skrive. Ordet heiter «steinhoggar» på nynorsk, i fleirtal «steinhoggarar», utan j.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Dei forlét huset til Herren, sine fedrars Gud, og dyrka Asjera-stolpane og avgudsbileta. Då kom det vreide over Juda og Jerusalem på grunn av denne skulda deira.",
+   "type": "grammar",
+   "reason": "I «deira fedrars Gud» viste «deira» til subjektet «Dei» i same setning. Då skal eigedomsordet vera «sine», slik som i vers 24.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:54:59.670Z",
+ "appliedSignature": "4b3ab086c9b4fdca"
+}

@@ -145,13 +145,20 @@
     "bookId": 1,
     "chapterId": 40,
     "verseId": 16,
-    "text": "Da den øverste bakeren så at Josef hadde gitt en god tydning, sa han til ham: «Jeg drømte også. Jeg hadde tre kurver av hvitt brød på hodet.",
+    "text": "Da den øverste bakeren så at Josef hadde gitt en god tydning, sa han til ham: «Jeg drømte også. Jeg hadde tre kurver med hvitt brød på hodet.",
     "versions": [
       {
         "text": "Da den øverste bakeren så at Josef hadde gitt en god tydning, sa han til ham: «Jeg drømte også. Jeg hadde tre kurver med bakverk på hodet.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske סַלֵּי חֹרִי betyr 'kurver med hvitt (brød)' – חֹרִי refererer til hvitt/fint brød/bakverk, ikke generelt 'bakverk'. Flere oversettelser gjengir dette som 'hvitt brød' eller 'fint bakverk'. 'Bakverk' er akseptabelt men mister spesifisiteten i originalen."
+      },
+      {
+        "text": "Da den øverste bakeren så at Josef hadde gitt en god tydning, sa han til ham: «Jeg drømte også. Jeg hadde tre kurver av hvitt brød på hodet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Kurver av hvitt brød» sier at kurvene var laget av brød. Meningen er at det lå hvitt brød i kurvene, derfor «kurver med hvitt brød».",
+        "alternative": false
       }
     ]
   },

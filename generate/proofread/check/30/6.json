@@ -1,0 +1,61 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:44:16.546Z",
+ "signature": "85a7c182ed659eee",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 2,
+    "quote": "større enn deres eget",
+    "replacement": "større enn det dere selv har",
+    "type": "error",
+    "reason": "Grunnteksten sammenligner rikenes område med tilhørernes («deres» mot «deres» i 2. person), men her sammenlignes området med seg selv."
+   },
+   {
+    "text": "nb",
+    "verseId": 2,
+    "quote": "større enn deres eget?",
+    "replacement": "større enn det dere selv har?",
+    "type": "error",
+    "reason": "«Deres … deres eget» viser språklig til samme eier, så grunntekstens motsetning mellom «deres område» (de andres) og «området til dere» går tapt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "flisar",
+    "replacement": "fliser",
+    "type": "grammar",
+    "reason": "«Flis» er hokjønn (ei flis) og heiter «fliser» i ubunden form fleirtal."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Dra over til Kalne og se, gå derfra til det store Hamat, og dra ned til Gat i Filistia. Er de bedre enn disse rikene? Er deres landområde større enn det dere selv har?",
+   "type": "error",
+   "reason": "«Er deres landområde større enn deres eget?» lød som om landområdet ble sammenlignet med seg selv. Grunnteksten sammenligner de andres område med området til dem som blir tiltalt.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    3
+   ],
+   "verse": "For sjå, Herren gjev påbod, og det store huset skal slåast i småbitar, og det vesle huset i fliser.",
+   "type": "grammar",
+   "reason": "«flisar» var feil bøying. «Flis» er hokjønn og heiter «fliser» i ubunden form fleirtal.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:44:16.554Z",
+ "appliedSignature": "214f596472dcc271"
+}

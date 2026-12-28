@@ -1,0 +1,114 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:38:55.790Z",
+ "signature": "2222ff20693684a2",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "eit evig fiendskap",
+    "replacement": "ein evig fiendskap",
+    "type": "grammar",
+    "reason": "«Fiendskap» er hankjønn på nynorsk, så artikkelen skal vera «ein»."
+   },
+   {
+    "verseId": 11,
+    "quote": "Difor, så sant",
+    "replacement": "difor, så sant",
+    "type": "grammar",
+    "reason": "Setninga held fram frå vers 10 etter tankestreken og skal ha liten forbokstav, slik som i vers 6."
+   },
+   {
+    "verseId": 11,
+    "quote": "sjuken",
+    "replacement": "sjalusien",
+    "type": "error",
+    "reason": "Hebraisk «qin'a» tyder sjalusi eller brennhug, medan «sjuken» tyder sjukdom og gjev feil meining."
+   },
+   {
+    "verseId": 15,
+    "quote": "vart lagt aud",
+    "replacement": "vart lagd aud",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvara med hankjønnsordet «arven» etter «vart»: «lagd», ikkje «lagt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "fjella hans",
+    "replacement": "fjella der",
+    "type": "grammar",
+    "reason": "«Seir-fjellet» er inkjekjønn og er omtala som «det» i vers 7, så «hans» har feil kjønn."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "Difor",
+    "replacement": "difor",
+    "type": "grammar",
+    "reason": "Setningen held fram frå vers 10 («Fordi du sa … –») og skal ha liten forbokstav, som i vers 6."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "sjuken",
+    "replacement": "sjalusien",
+    "type": "error",
+    "reason": "Originalen har «sjalusi» (קנאה), medan «sjuken» tyder sjukdommen."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "vart lagt aud",
+    "replacement": "vart lagd aud",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvara med hankjønnsordet «arven» etter «vart»: «lagd», ikkje «lagt»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    2
+   ],
+   "verse": "Eg vil fylla fjella der med drepne. På haugane dine, i dalane dine og i alle bekkefara dine skal dei falla som er drepne med sverd.",
+   "type": "grammar",
+   "reason": "«Fjella hans» viste til Seir-fjellet, som er inkjekjønn og heiter «det» i vers 7. «Hans» høver difor ikkje.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "verse": "difor, så sant eg lever, seier Herren Gud: Eg vil gjera mot deg etter den vreiden og sjalusien du viste i hatet ditt mot dei. Eg skal gjera meg kjend blant dei når eg dømmer deg.",
+   "type": "error",
+   "reason": "«Sjuken» tyder sjukdom, men grunnteksten talar om sjalusi. «Difor» hadde stor forbokstav, endå setninga held fram frå vers 10.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Liksom du gledde deg då arven til Israels hus vart lagd aud, slik vil eg gjera mot deg. Du skal verta ei audn, Seir-fjell, ja, heile Edom. Då skal dei kjenna at eg er Herren.",
+   "type": "grammar",
+   "reason": "I «arven … vart lagt aud» stod partisippet i inkjekjønn. «Arven» er hankjønn, så det skal heita «lagd».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 5: «eit evig fiendskap» → «ein evig fiendskap»: «Fiendskap» er hankjønn på nynorsk, så artikkelen skal vera «ein»."
+ ],
+ "appliedAt": "2026-12-28T15:38:55.791Z",
+ "appliedSignature": "a11bd171a6bdee64"
+}

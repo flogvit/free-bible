@@ -21,7 +21,16 @@
     "bookId": 21,
     "chapterId": 7,
     "verseId": 4,
-    "text": "Dei vise har hjartet i sørgjehuset, men dårane har hjartet i gledehuset."
+    "text": "Dei vise har hjartet i sørgjehuset, men dårane har hjartet i huset der det er glede.",
+    "versions": [
+      {
+        "text": "Dei vise har hjartet i sørgjehuset, men dårane har hjartet i gledehuset.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Gledehuset» tyder til vanleg bordell på norsk. Grunnteksten talar om eit hus der det er glede og fest.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 21,
@@ -77,11 +86,18 @@
     "bookId": 21,
     "chapterId": 7,
     "verseId": 11,
-    "text": "Visdom er god saman med arv, og ho er til gagn for dei som ser sola.",
+    "text": "Visdom er god saman med arv, og han er til gagn for dei som ser sola.",
     "versions": [
       {
         "text": "Visdom er god saman med arv, og han er til gagn for dei som ser sola.",
         "explanation": "Visdom (חָכְמָה) er femininum på hebraisk, og på nynorsk er 'visdom' også hokjønn. Pronomenet bør difor vera 'ho', ikkje 'han'."
+      },
+      {
+        "text": "Visdom er god saman med arv, og ho er til gagn for dei som ser sola.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Visdom» er hankjønn på nynorsk, så pronomenet «ho» var feil. Det skal vera «han».",
+        "alternative": false
       }
     ]
   },
@@ -95,7 +111,16 @@
     "bookId": 21,
     "chapterId": 7,
     "verseId": 13,
-    "text": "Sjå på Guds verk! Kven kan retta ut det han har gjort krokt?"
+    "text": "Sjå på Guds verk! Kven kan retta ut det han har gjort krokete?",
+    "versions": [
+      {
+        "text": "Sjå på Guds verk! Kven kan retta ut det han har gjort krokt?",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Krokt» er ikkje ei gyldig nynorskform. Adjektivet heiter «krokete», også i inkjekjønn.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 21,
@@ -165,11 +190,18 @@
     "bookId": 21,
     "chapterId": 7,
     "verseId": 21,
-    "text": "Legg heller ikkje alle ord på hjartet, så slepp du å høyra tenaren din forbanna deg.",
+    "text": "Legg heller ikkje alle ord som folk seier, på hjartet, så slepp du å høyra tenaren din forbanna deg.",
     "versions": [
       {
         "text": "Legg heller ikkje alle ord på hjartet, så du ikkje får høyra tenaren din forbanna deg.",
         "explanation": "For betre munnleg flyt og meir naturleg nynorsk. 'Så slepp du å høyra' flyt betre enn 'så du ikkje får høyra' ved høgtlesing."
+      },
+      {
+        "text": "Legg heller ikkje alle ord på hjartet, så slepp du å høyra tenaren din forbanna deg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "I «alle ord» mangla leddsetninga frå grunnteksten, som talar om alle ord «som folk seier».",
+        "alternative": true
       }
     ]
   },

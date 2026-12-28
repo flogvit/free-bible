@@ -1,0 +1,97 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:51:18.704Z",
+ "signature": "562b4da3a8977929",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 4,
+    "quote": "lamslo hestene for alle vognene",
+    "replacement": "skar over hasene på hestene for alle vognene",
+    "type": "error",
+    "reason": "Hebraisk «vay'akker» betyr å skjære over hasene, mens «lamslo» betyr å lamme eller overvelde og gir feil handling."
+   },
+   {
+    "verseId": 17,
+    "quote": "kretterne og pletterne",
+    "replacement": "kreterne og pleterne",
+    "type": "grammar",
+    "reason": "Folkenavnene er feilstavet med dobbel t; de skrives «kreterne» og «pleterne»."
+   },
+   {
+    "text": "nb",
+    "verseId": 4,
+    "quote": "lamslo hestene",
+    "replacement": "skar over hasene på hestene",
+    "type": "error",
+    "reason": "Grunnteksten (וַיְעַקֵּר) sier at han skar over hasene på hestene; «lamslå» betyr å gjøre handlingslammet eller målløs."
+   },
+   {
+    "text": "nb",
+    "verseId": 16,
+    "quote": "Akitub",
+    "replacement": "Ahitub",
+    "type": "error",
+    "reason": "Navnet er feilskrevet; grunnteksten har אֲחִיטוּב, Ahitub."
+   },
+   {
+    "text": "nb",
+    "verseId": 17,
+    "quote": "kretterne og pletterne",
+    "replacement": "kreterne og pleterne",
+    "type": "grammar",
+    "reason": "Folkenavnene er feilskrevet med dobbel t; de skal ha enkel t, som i kreterne og pleterne."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 16,
+    "quote": "Ahimelek",
+    "replacement": "Abimelek",
+    "type": "error",
+    "reason": "Grunnteksten her har namnet Abimelek (אֲבִימֶלֶךְ), ikkje Ahimelek, som er ei harmonisering med 2 Sam 8,17 og nokre andre tekstvitne."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "Ahimelek",
+    "replacement": "Abimelek",
+    "type": "error",
+    "reason": "Grunnteksten har אֲבִימֶלֶךְ, Abimelek, i dette verset; Ahimelek er hentet fra parallellstedet i 2 Sam 8,17."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 4,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "David tok fra ham tusen stridsvogner, sju tusen ryttere og tjue tusen fotfolk. David skar over hasene på alle vognhestene, men sparte hundre vogner.",
+   "type": "error",
+   "reason": "«Lamslo hestene» betyr å gjøre dem handlingslammet eller overvelde dem. Grunnteksten sier at David skar over hasene på hestene.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 17,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Benaja, sønn av Jojada, var sjef over kreterne og pleterne. Davids sønner var de nærmeste rådgiverne ved kongens side.",
+   "type": "grammar",
+   "reason": "Folkenavnene «kretterne og pletterne» var feilskrevet med dobbel t. De skrives med enkel t: kreterne og pleterne.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 16: «Akitub» → «Ahitub»: Navnet er feilskrevet; grunnteksten har אֲחִיטוּב, Ahitub.",
+  "nn 16: «Ahimelek» → «Abimelek»: Grunnteksten her har namnet Abimelek (אֲבִימֶלֶךְ), ikkje Ahimelek, som er ei harmonisering med 2 Sam 8,17 og nokre andre tekstvitne.",
+  "nn 16: «Ahimelek» → «Abimelek»: Grunnteksten har אֲבִימֶלֶךְ, Abimelek, i dette verset; Ahimelek er hentet fra parallellstedet i 2 Sam 8,17."
+ ],
+ "appliedAt": "2026-12-28T14:51:18.711Z",
+ "appliedSignature": "7ca3b71bbd3bbe37"
+}

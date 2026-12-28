@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:21:02.876Z",
+ "signature": "8e4e776eb751aab7",
+ "findings": {
+  "en": [
+   {
+    "verseId": 9,
+    "quote": "honor!'",
+    "replacement": "honor!'\"",
+    "type": "grammar",
+    "reason": "Haman's speech, opened in verse 7, is never closed: the double quotation mark is missing after the inner quotation."
+   },
+   {
+    "verseId": 9,
+    "quote": "wishes to honor!'",
+    "replacement": "wishes to honor!'\"",
+    "type": "grammar",
+    "reason": "Haman's speech, opened in verse 7, ends here but is never closed with a double quotation mark after the inner quotation.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 9,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Let the robe and the horse be entrusted to one of the king's most noble officials, and let them clothe the man whom the king wishes to honor and lead him on horseback through the city square, proclaiming before him: 'So shall it be done for the man whom the king wishes to honor!'\"",
+   "type": "grammar",
+   "reason": "Haman's speech, which opens in verse 7, was never closed. After \"wishes to honor!'\" the closing double quotation mark was missing.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:21:02.877Z",
+ "appliedSignature": "fa6511f46fb48a57"
+}

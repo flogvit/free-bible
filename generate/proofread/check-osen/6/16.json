@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:14:01.703Z",
+ "signature": "a3395bc73e59c4a7",
+ "findings": {
+  "en": [
+   {
+    "verseId": 5,
+    "quote": "Upper Beth-horon,",
+    "replacement": "Upper Beth-horon.",
+    "type": "grammar",
+    "reason": "The sentence ends here, since verse 6 begins a new sentence with \"From there,\" so a period is required instead of a comma."
+   },
+   {
+    "verseId": 3,
+    "quote": "the Great Sea",
+    "replacement": "the sea",
+    "type": "error",
+    "reason": "The Hebrew says only \"the sea\" (yammah), as in verse 8; \"Great\" is added.",
+    "text": "en"
+   },
+   {
+    "verseId": 5,
+    "quote": "Upper Beth-horon,",
+    "replacement": "Upper Beth-horon.",
+    "type": "grammar",
+    "reason": "The sentence ends here and verse 6 begins a new one with \"From there,\" so a period is required instead of a comma.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 3,
+   "confirmed": [
+    1
+   ],
+   "verse": "Then it went down westward to the territory of the Japhletites, as far as the territory of Lower Beth-horon and on to Gezer, and it ended at the sea.",
+   "type": "error",
+   "reason": "The old wording had \"the Great Sea,\" but the Hebrew says only \"the sea,\" as in verse 8. The word \"Great\" was added.",
+   "oldDefensible": true
+  },
+  {
+   "text": "en",
+   "verseId": 5,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "This was the territory of the Ephraimites, clan by clan: the boundary of their inheritance ran from Ataroth-addar on the east to Upper Beth-horon.",
+   "type": "grammar",
+   "reason": "The verse ended with a comma after \"Upper Beth-horon,\" although the sentence is complete and verse 6 begins a new one with \"From there.\" A period is needed.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:14:01.718Z",
+ "appliedSignature": "87d9249953bae19a"
+}

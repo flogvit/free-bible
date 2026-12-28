@@ -1,0 +1,172 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:49:35.788Z",
+ "signature": "48f17fd6d37b5991",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 8,
+    "quote": "den som var ved inngangen",
+    "replacement": "dem som var ved inngangen",
+    "type": "grammar",
+    "reason": "Pronomenet viser til flertallsordet «høydene» og må stå i flertall."
+   },
+   {
+    "verseId": 28,
+    "quote": "er skrevet i krønikeboken for Judas konger.",
+    "replacement": "er ikke det skrevet i krønikeboken for Judas konger?",
+    "type": "error",
+    "reason": "Grunnteksten har et spørsmål (הֲלֹא, «er ikke …?»), men oversettelsen har gjort det til en påstand."
+   },
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "Jerusalem",
+    "replacement": "Jerusalem til seg",
+    "type": "error",
+    "reason": "«Til ham» (אֵלָיו) er utelatt: de eldste ble samlet hos kongen."
+   },
+   {
+    "text": "nb",
+    "verseId": 3,
+    "quote": "paktens ord",
+    "replacement": "denne paktens ord",
+    "type": "error",
+    "reason": "Påpekende «denne» (הַזֹּאת) om pakten er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "den som var ved inngangen",
+    "replacement": "de som var ved inngangen",
+    "type": "grammar",
+    "reason": "Pronomenet viser til flertallsordet «høydene» og må stå i flertall."
+   },
+   {
+    "text": "nb",
+    "verseId": 26,
+    "quote": "sin brennende vrede mot Juda",
+    "replacement": "sin store, brennende vrede, som var flammet opp mot Juda",
+    "type": "error",
+    "reason": "«Store» (הַגָּדוֹל) og relativsetningen om at vreden var flammet opp mot Juda, er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 30,
+    "quote": "førte ham død fra Megiddo",
+    "replacement": "kjørte ham død i vogn fra Megiddo",
+    "type": "error",
+    "reason": "Verbet וַיַּרְכִּבֻהוּ sier at de fraktet ham i vogn, og dette er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "tempelprostituerande",
+    "replacement": "tempelprostituerte",
+    "type": "grammar",
+    "reason": "Feil partisippform: det skal vera perfektum partisipp «prostituerte», ikkje presens partisipp «prostituerande»."
+   },
+   {
+    "verseId": 24,
+    "quote": "husgudebildeta",
+    "replacement": "husgudebileta",
+    "type": "grammar",
+    "reason": "«bildeta» er inga gyldig bøying; bunden form fleirtal av «bilete» er «bileta»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "tempelprostituerande menn",
+    "replacement": "tempelprostituerte menn",
+    "type": "grammar",
+    "reason": "«Tempelprostituerande» er feil partisippform; det heter «prostituerte»."
+   },
+   {
+    "text": "nn",
+    "verseId": 24,
+    "quote": "husgudebildeta",
+    "replacement": "husgudebileta",
+    "type": "grammar",
+    "reason": "«Bildeta» finnes ikke i nynorsk; bestemt form flertall av «bilete» er «bileta»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1
+   ],
+   "verse": "Kongen sendte bud og samlet alle de eldste i Juda og Jerusalem til seg.",
+   "type": "error",
+   "reason": "Grunnteksten sier at de eldste ble samlet «til ham», altså hos kongen. Dette manglet i «samlet alle de eldste i Juda og Jerusalem».",
+   "oldDefensible": true
+  },
+  {
+   "text": "nb",
+   "verseId": 8,
+   "confirmed": [
+    3
+   ],
+   "verse": "Han hentet alle prestene fra Judas byer og gjorde høydene urene, der prestene hadde tent offerild, fra Geba til Beer-Sjeba. Han rev ned høydene ved portene, dem som var ved inngangen til byporten til Josva, byens øverste, på venstre side når en gikk inn i byporten.",
+   "type": "grammar",
+   "reason": "«den som var ved inngangen» sto i entall, men viser til flertallsordet «høydene». Det skal derfor være «dem som».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 26,
+   "confirmed": [
+    5
+   ],
+   "verse": "Likevel vendte ikke Herren seg fra sin store, brennende vrede, som var flammet opp mot Juda, for alt det Manasse hadde gjort for å vekke hans harme.",
+   "type": "error",
+   "reason": "«sin brennende vrede mot Juda» utelot at vreden var stor, og at den var flammet opp mot Juda. Begge deler står i grunnteksten.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 30,
+   "confirmed": [
+    7
+   ],
+   "verse": "Tjenerne hans førte ham død i en vogn fra Megiddo og brakte ham til Jerusalem, og de gravla ham i hans grav. Folket i landet tok Joakas, Josjias sønn, salvet ham og gjorde ham til konge i hans fars sted.",
+   "type": "error",
+   "reason": "Det hebraiske verbet sier at tjenerne fraktet den døde kongen i vogn. Dette manglet i «førte ham død fra Megiddo».",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Han reiv ned husa til tempelprostituerte menn som var i Herrens hus, der kvinnene vov klede for Asjera.",
+   "type": "grammar",
+   "reason": "«tempelprostituerande» var feil partisippform. Det heiter «prostituerte», og dermed «tempelprostituerte menn».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 24,
+   "confirmed": [
+    10,
+    11
+   ],
+   "verse": "Josjia rydda også ut dei som mana fram dei døde, spåmennene, husgudebileta, avgudane og alle dei motbydelege tinga som hadde synt seg i Juda-landet og i Jerusalem. Slik oppfylte han orda i lova som var skrivne i boka presten Hilkia hadde funne i Herrens hus.",
+   "type": "grammar",
+   "reason": "«husgudebildeta» er inga gyldig bøying. Bunden form fleirtal av «bilete» er «bileta», altså «husgudebileta».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 3: «paktens ord» → «denne paktens ord»: Påpekende «denne» (הַזֹּאת) om pakten er utelatt.",
+  "nb 8: «den som var ved inngangen» → «de som var ved inngangen»: Pronomenet viser til flertallsordet «høydene» og må stå i flertall.",
+  "nb 28: «er skrevet i krønikeboken for Judas konger.» → «er ikke det skrevet i krønikeboken for Judas konger?»: Grunnteksten har et spørsmål (הֲלֹא, «er ikke …?»), men oversettelsen har gjort det til en påstand."
+ ],
+ "appliedAt": "2026-12-28T14:49:35.790Z",
+ "appliedSignature": "2c9100a5ef20cef7"
+}

@@ -1,0 +1,162 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:02:42.277Z",
+ "signature": "5945eb587bac42ac",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 23,
+    "quote": "klapper hendene",
+    "replacement": "klapper i hendene",
+    "type": "grammar",
+    "reason": "Preposisjonen «i» mangler; uttrykket heter «klappe i hendene» på bokmål."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 8,
+    "quote": "skjer av vinning",
+    "replacement": "skaffar seg urett vinning",
+    "type": "error",
+    "reason": "«Skjer av vinning» gjev inga meining på norsk; verbet בצע tyder her å skaffa seg urett vinning."
+   },
+   {
+    "verseId": 19,
+    "quote": "til gravferds",
+    "replacement": "til gravferd",
+    "type": "grammar",
+    "reason": "Forma «gravferds» finst ikkje i dette uttrykket; det heiter «til gravferd»."
+   },
+   {
+    "verseId": 20,
+    "quote": "ei flaum",
+    "replacement": "ein flaum",
+    "type": "grammar",
+    "reason": "«Flaum» er hankjønn og skal ha artikkelen «ein»."
+   },
+   {
+    "verseId": 23,
+    "quote": "hyser han bort",
+    "replacement": "plystrar han bort",
+    "type": "error",
+    "reason": "«Hyser» tyder å gje husrom, medan grunnteksten (שרק) tyder å plystra eller kvesa hånleg."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "skjer av vinning",
+    "replacement": "skaffar seg vinning",
+    "type": "error",
+    "reason": "«Skjer av vinning» gir ikke mening på nynorsk; grunnteksten sier her at han skaffer seg vinning."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "Han kan gjerne hopa opp",
+    "replacement": "så kan han gjerne hopa opp",
+    "type": "grammar",
+    "reason": "Hovedsetningen følger etter leddsetningen «Om han samlar …» i vers 16 og må ha omvendt ordstilling og liten forbokstav."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "gravferds",
+    "replacement": "gravferd",
+    "type": "grammar",
+    "reason": "«Gravferds» er feil form; etter «til» heter det «gravferd»."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "ei flaum",
+    "replacement": "ein flaum",
+    "type": "grammar",
+    "reason": "«Flaum» er hankjønn på nynorsk og skal ha artikkelen «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 23,
+    "quote": "hyser han bort",
+    "replacement": "pip han bort",
+    "type": "error",
+    "reason": "«Hyser» betyr å gi husrom; grunnteksten har å plystre eller pipe hånlig."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 23,
+   "confirmed": [
+    1
+   ],
+   "verse": "Man klapper i hendene mot ham og piper foraktelig mot ham fra hans sted.",
+   "type": "grammar",
+   "reason": "I «klapper hendene mot ham» manglet preposisjonen «i». Det faste uttrykket er «klappe i hendene».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    3
+   ],
+   "verse": "For kva von har hyklaren når han skaffar seg vinning, når Gud krev sjela hans tilbake?",
+   "type": "error",
+   "reason": "«Skjer av vinning» gav inga meining på norsk. Det hebraiske verbet tyder her å skaffa seg vinning.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    4
+   ],
+   "verse": "så kan han gjerne hopa opp, men den rettferdige skal kle seg i det, og den uskyldige skal dela sølvet.",
+   "type": "grammar",
+   "reason": "Verset held fram setninga «Om han samlar …» frå vers 16, som sluttar med komma. Då kan det ikkje byrja som ei ny setning med «Han kan gjerne hopa opp».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Han legg seg rik, men vert ikkje samla til gravferd. Han opnar auga, og alt er borte.",
+   "type": "grammar",
+   "reason": "Forma «gravferds» i «til gravferds» finst ikkje i nynorsk. Det heiter «til gravferd».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Redsler tek han som ein flaum, om natta riv stormen han bort.",
+   "type": "grammar",
+   "reason": "«Flaum» er hankjønn, så «ei flaum» hadde feil artikkel. Det heiter «ein flaum».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 23,
+   "confirmed": [
+    9
+   ],
+   "verse": "Dei klappar hendene mot han og plystrar han bort frå staden hans.",
+   "type": "error",
+   "reason": "«Hyser» tyder å gje husrom, så «hyser han bort» sa noko anna enn grunnteksten. Det hebraiske verbet tyder å plystra hånleg.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 8: «skjer av vinning» → «skaffar seg urett vinning»: «Skjer av vinning» gjev inga meining på norsk; verbet בצע tyder her å skaffa seg urett vinning.",
+  "nn 23: «hyser han bort» → «pip han bort»: «Hyser» betyr å gi husrom; grunnteksten har å plystre eller pipe hånlig."
+ ],
+ "appliedAt": "2026-12-28T15:02:42.287Z",
+ "appliedSignature": "58475edd00c817b4"
+}

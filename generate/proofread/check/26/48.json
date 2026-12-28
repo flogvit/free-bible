@@ -1,0 +1,53 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:40:44.465Z",
+ "signature": "d7161a9ccc8337b0",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 1,
+    "quote": "Hasar-Enon",
+    "replacement": "Hasar-Enan",
+    "type": "error",
+    "reason": "Navnet er feil gjengitt: grunnteksten har her עֵינָן (Enan), ikke Enon."
+   },
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "Hasar-Enon",
+    "replacement": "Hasar-Enan",
+    "type": "error",
+    "reason": "Grunnteksten har navneformen Enan (עֵינָן) i dette verset, ikke Enon."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "Ein firedel av det heilage området skal de skilja ut til eigedom for byen.",
+    "replacement": "Som ein firkant skal de skilja ut det heilage området, saman med eigedomen til byen.",
+    "type": "error",
+    "reason": "Grunnteksten seier at det heilage området skal skiljast ut som ein firkant saman med byeigedomen, ikkje at byen får ein firedel av det heilage området."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Dette er navnene på stammene: Ved den nordlige grensen, langs veien til Hetlon og inn mot Hamat, med Hasar-Enan ved grensen til Damaskus mot nord, ved siden av Hamat – fra østsiden til vestsiden: Dan, én lodd.",
+   "type": "error",
+   "reason": "Den gamle teksten hadde navnet «Hasar-Enon», men grunnteksten har formen Hasar-Enan i dette verset.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 20: «Ein firedel av det heilage området skal de skilja ut til eigedom for byen.» → «Som ein firkant skal de skilja ut det heilage området, saman med eigedomen til byen.»: Grunnteksten seier at det heilage området skal skiljast ut som ein firkant saman med byeigedomen, ikkje at byen får ein firedel av det heilage området."
+ ],
+ "appliedAt": "2026-12-28T15:40:44.466Z",
+ "appliedSignature": "173adcae3f23d212"
+}

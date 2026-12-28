@@ -83,13 +83,20 @@
     "bookId": 13,
     "chapterId": 6,
     "verseId": 13,
-    "text": "Samuels sønner var: Den førstefødte Vasjni og den andre Abia.",
+    "text": "Samuels sønner var: den førstefødte Vasjni og Abia.",
     "versions": [
       {
         "text": "Samuels sønner var: Den førstefødte, og den andre Abia.",
         "type": "error",
         "severity": "major",
         "explanation": "The Hebrew הַבְּכֹ֥ר וַשְׁנִ֖י (habbəkōr waššənî) is ambiguous and has been interpreted differently, but וַשְׁנִי (Vashni) is most likely a proper name here (as in some traditions), referring to the firstborn son. The current translation omits the name entirely, leaving a gap. Even if one follows the interpretation that the firstborn's name was accidentally omitted (cf. 1 Sam 8:2 where Joel is mentioned), the text as it stands in Chronicles has וַשְׁנִי which should be rendered as the name 'Vasjni'."
+      },
+      {
+        "text": "Samuels sønner var: Den førstefødte Vasjni og den andre Abia.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "I «Vasjni og den andre Abia» var ett og samme hebraiske ord gjengitt to ganger, både som navnet «Vasjni» og som «den andre». Grunnteksten har ordet bare én gang, så «den andre» var et tillegg.",
+        "alternative": false
       }
     ]
   },

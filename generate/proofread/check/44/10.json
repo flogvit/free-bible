@@ -1,0 +1,125 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:00:09.235Z",
+ "signature": "a7032399cdc1cf68",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 4,
+    "quote": "Guds ansikt.»",
+    "replacement": "Guds ansikt.",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for engelens tale fortsetter uavbrutt i vers 5 og 6."
+   },
+   {
+    "verseId": 5,
+    "quote": "«Send nå",
+    "replacement": "Send nå",
+    "type": "grammar",
+    "reason": "Anførselstegnet åpnes på nytt midt i engelens tale, som begynte i vers 4."
+   },
+   {
+    "text": "nb",
+    "verseId": 4,
+    "quote": "for Guds ansikt.»",
+    "replacement": "for Guds ansikt.",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for engelens tale fortsetter uten avbrudd til slutten av vers 6."
+   },
+   {
+    "text": "nb",
+    "verseId": 5,
+    "quote": "«Send nå",
+    "replacement": "Send nå",
+    "type": "grammar",
+    "reason": "Anførselstegnet åpnes på nytt midt i engelens tale, som begynte i vers 4."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 35,
+    "quote": "men at han i kvart folk tek imot den som fryktar han og gjer det som rett er.",
+    "replacement": "«men at han i kvart folk tek imot den som fryktar han og gjer det som rett er.»",
+    "type": "grammar",
+    "reason": "Verset er framleis Peters tale, men manglar hermeteikna som resten av talen har, og står dermed som forteljartekst."
+   },
+   {
+    "text": "nn",
+    "verseId": 35,
+    "quote": "men at han",
+    "replacement": "«men at han",
+    "type": "grammar",
+    "reason": "Peters tale held fram, men verset manglar opningsteikn etter at sitatet vart lukka i vers 34."
+   },
+   {
+    "text": "nn",
+    "verseId": 35,
+    "quote": "som rett er.",
+    "replacement": "som rett er.»",
+    "type": "grammar",
+    "reason": "Sluttteiknet for Peters tale manglar, og vers 36 opnar eit nytt sitat."
+   },
+   {
+    "text": "nn",
+    "verseId": 45,
+    "quote": "forskrekka",
+    "replacement": "forundra",
+    "type": "error",
+    "reason": "ἐξέστησαν tyder her at dei vart forundra, ikkje at dei vart skremde."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 4,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Han stirret på engelen og ble grepet av frykt og sa: «Hva er det, herre?» Engelen sa til ham: «Dine bønner og dine almisser har steget opp som et minne for Guds ansikt.",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «for Guds ansikt.» lukket engelens tale for tidlig. Talen fortsetter uten avbrudd til slutten av vers 6.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 5,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Send nå menn til Joppa og hent en som heter Simon, han som kalles Peter.",
+   "type": "grammar",
+   "reason": "Anførselstegnet foran «Send nå» åpnet talen på nytt, enda engelen fortsatt taler. Talen begynner i vers 4 og slutter i vers 6.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 35,
+   "confirmed": [
+    5,
+    6,
+    7
+   ],
+   "verse": "«men at han i kvart folk tek imot den som fryktar han og gjer det som rett er.»",
+   "type": "grammar",
+   "reason": "Verset er ein del av talen til Peter, men «men at han i kvart folk … som rett er.» stod utan hermeteikn, som om det var forteljartekst. Versa før og etter har hermeteikn rundt kvart vers.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 45,
+   "confirmed": [
+    8
+   ],
+   "verse": "Dei truande av dei omskorne som hadde kome med Peter, vart forundra over at Den Heilage Andens gåve vart aust ut også over heidningane.",
+   "type": "error",
+   "reason": "«forskrekka» seier at dei vart skremde. Det greske ordet tyder her at dei vart svært forundra over at også heidningane fekk Anden.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:00:09.248Z",
+ "appliedSignature": "d4cb222c89b3bba9"
+}

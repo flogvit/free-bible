@@ -1,0 +1,43 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:49:23.368Z",
+ "signature": "9058552bf4749acc",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 17,
+    "quote": "Jekonjas sønn var Sjealtiel, som var fange",
+    "replacement": "Sønnene til Jekonja, han som var fange, var hans sønn Sjealtiel",
+    "type": "error",
+    "reason": "«Fange» (אַסִּר) hører til Jekonja i grunnteksten, ikke til Sjealtiel, og «sønner» står i flertall fordi listen fortsetter i vers 18."
+   },
+   {
+    "text": "nb",
+    "verseId": 17,
+    "quote": "Jekonjas sønn var Sjealtiel, som var fange.",
+    "replacement": "Sønnen til Jekonja, han som var fange, var Sjealtiel.",
+    "type": "error",
+    "reason": "I grunnteksten står «fange» til Jekonja, men her er det Sjealtiel som blir fangen."
+   }
+  ],
+  "nn": []
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 17,
+   "confirmed": [
+    2
+   ],
+   "verse": "Jekonja var fange. Hans sønn var Sjealtiel.",
+   "type": "error",
+   "reason": "I den gamle teksten, «Sjealtiel, som var fange», var det sønnen som var fange. I grunnteksten hører ordet «fange» til faren, Jekonja.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 17: «Jekonjas sønn var Sjealtiel, som var fange» → «Sønnene til Jekonja, han som var fange, var hans sønn Sjealtiel»: «Fange» (אַסִּר) hører til Jekonja i grunnteksten, ikke til Sjealtiel, og «sønner» står i flertall fordi listen fortsetter i vers 18."
+ ],
+ "appliedAt": "2026-12-28T14:49:23.369Z",
+ "appliedSignature": "de1669c8586fa64c"
+}

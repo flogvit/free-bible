@@ -1,0 +1,97 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:31:13.965Z",
+ "signature": "38c2e8318e632474",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 10,
+    "quote": "i det øde og hylende villmark",
+    "replacement": "i den øde og hylende villmark",
+    "type": "grammar",
+    "reason": "«Villmark» er hankjønn/hunkjønn, så det skal hete «den», ikke «det»."
+   },
+   {
+    "verseId": 14,
+    "quote": "værer, bukker fra Basan,",
+    "replacement": "værer fra Basan og bukker,",
+    "type": "error",
+    "reason": "I grunnteksten er det værene som er fra Basan, mens bukkene er et eget ledd bundet til med «og»."
+   },
+   {
+    "text": "nb",
+    "verseId": 10,
+    "quote": "i det øde og hylende villmark",
+    "replacement": "i den øde og hylende villmark",
+    "type": "grammar",
+    "reason": "«Villmark» er hankjønn/hunkjønn, så artikkelen skal være «den», ikke «det»."
+   },
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "værer, bukker fra Basan",
+    "replacement": "værer fra Basan og bukker",
+    "type": "error",
+    "reason": "I grunnteksten er det værene som er fra Basan, mens bukkene er et eget ledd etterpå."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 21,
+    "quote": "dårlegt",
+    "replacement": "dårleg",
+    "type": "grammar",
+    "reason": "Adjektiv på -leg får ikkje -t i inkjekjønn på nynorsk; det heiter «eit dårleg folkeslag»."
+   },
+   {
+    "verseId": 36,
+    "quote": "dømma",
+    "replacement": "døma",
+    "type": "grammar",
+    "reason": "Verbet heiter «døma» med éin m på nynorsk; «dømma» er feilskrive etter bokmål «dømme»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 10,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Han fant ham i ørkenens land, i den øde og hylende villmark. Han omsluttet ham, våket over ham, voktet ham som sin øyensten.",
+   "type": "grammar",
+   "reason": "«Villmark» er hankjønn eller hunkjønn, ikke intetkjønn. Derfor var «det øde og hylende villmark» feil, og det skal hete «den».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Smør fra storfe og melk fra småfe, med fett fra lam og værer fra Basan og bukker, med den fineste hvete. Druenes blod drakk du som skummende vin.",
+   "type": "error",
+   "reason": "Den gamle teksten «værer, bukker fra Basan» knyttet Basan til bukkene. I grunnteksten er det værene som er fra Basan, og bukkene er et eget ledd etterpå.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    5
+   ],
+   "verse": "Dei har gjort meg sjalu med det som ikkje er gud, harma meg med tomme avgudar. Så vil eg gjera dei sjalu med det som ikkje er eit folk, med eit dårleg folkeslag vil eg harma dei.",
+   "type": "grammar",
+   "reason": "Adjektiv på «-leg» får ikkje «-t» i inkjekjønn på nynorsk. «Eit dårlegt folkeslag» var difor feil bøygd og skal vera «eit dårleg folkeslag».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 36: «dømma» → «døma»: Verbet heiter «døma» med éin m på nynorsk; «dømma» er feilskrive etter bokmål «dømme»."
+ ],
+ "appliedAt": "2026-12-28T14:31:13.966Z",
+ "appliedSignature": "6af8d205f408f14c"
+}

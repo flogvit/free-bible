@@ -168,13 +168,20 @@
     "bookId": 44,
     "chapterId": 19,
     "verseId": 26,
-    "text": "\"And you can see and hear that not only in Ephesus but in almost all of Asia this Paul has persuaded and misled a great many people, saying that gods made by human hands are no gods at all.",
+    "text": "And you can see and hear that not only in Ephesus but in almost all of Asia this Paul has persuaded and misled a great many people, saying that gods made by human hands are no gods at all.",
     "versions": [
       {
         "text": "And you can see and hear that not only in Ephesus but in almost all of Asia this Paul has persuaded and misled a great many people, saying that gods made by human hands are no gods at all.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Demetrius' speech begins in verse 25 with an opening quotation mark and is closed only at the end of verse 27. Continued direct speech in a new paragraph should carry an opening quotation mark so readers can track who is speaking."
+      },
+      {
+        "text": "\"And you can see and hear that not only in Ephesus but in almost all of Asia this Paul has persuaded and misled a great many people, saying that gods made by human hands are no gods at all.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Demetrius's speech opens in verse 25 and runs through verse 27, so the second opening quotation mark before \"And you can see\" was wrong.",
+        "alternative": false
       }
     ],
     "checked": {
@@ -185,7 +192,16 @@
     "bookId": 44,
     "chapterId": 19,
     "verseId": 27,
-    "text": "Not only is our trade in danger of falling into disrepute, but the temple of the great goddess Artemis may be discredited, and she herself, whom all Asia and the whole world worships, may be stripped of her majesty.\""
+    "text": "Not only is our trade in danger of falling into disrepute, but the temple of the great goddess Artemis may be discredited, and she herself, whom all Asia and the whole world worship, may be stripped of her majesty.\"",
+    "versions": [
+      {
+        "text": "Not only is our trade in danger of falling into disrepute, but the temple of the great goddess Artemis may be discredited, and she herself, whom all Asia and the whole world worships, may be stripped of her majesty.\"",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "The subject \"all Asia and the whole world\" is plural, so the verb must be \"worship,\" not \"worships.\"",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 44,
@@ -267,7 +283,16 @@
     "bookId": 44,
     "chapterId": 19,
     "verseId": 38,
-    "text": "If Demetrius and his fellow craftsmen have a charge against anyone, there are courts in session and there are proconsuls; let them bring their charges there."
+    "text": "If Demetrius and his fellow craftsmen have a charge against anyone, there are courts in session and there are proconsuls; let them bring charges against one another there.",
+    "versions": [
+      {
+        "text": "If Demetrius and his fellow craftsmen have a charge against anyone, there are courts in session and there are proconsuls; let them bring their charges there.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The old wording, \"let them bring their charges there,\" left out the Greek word for \"one another.\" The clerk says that the parties may bring charges against each other.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 44,

@@ -1,0 +1,80 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:02:13.881Z",
+ "signature": "368ddfeab6c4a359",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 17,
+    "quote": "det er ikke det dype mørket som dekker mitt ansikt – det er ham",
+    "replacement": "heller ikke det dype mørket som dekker mitt ansikt",
+    "type": "error",
+    "reason": "Leddet «det er ham» er lagt til og har ikke noe grunnlag i den hebraiske teksten."
+   },
+   {
+    "text": "nb",
+    "verseId": 17,
+    "quote": "mitt ansikt – det er ham",
+    "replacement": "mitt ansikt",
+    "type": "error",
+    "reason": "Leddet «det er ham» er lagt til og har ikke grunnlag i den hebraiske teksten."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 17,
+    "quote": "er ikkje gjort",
+    "replacement": "er ikkje gjord",
+    "type": "grammar",
+    "reason": "Partisippet av «gjera» skal samsvara med subjektet «eg» (hankjønn eintal) etter «er»: «gjord», ikkje inkjekjønnsforma «gjort»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "handa hans ligg tungt på meg",
+    "replacement": "handa mi ligg tungt",
+    "type": "error",
+    "reason": "Grunnteksten har «mi hand» (יָדִי), ikkje «handa hans», og «på meg» står ikkje der."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "gjort til inkjes",
+    "replacement": "gjord til inkjes",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvara med subjektet «eg» etter «er»: «gjord», ikkje inkjekjønnsforma «gjort»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 17,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "For det er ikke mørket som har brakt meg til taushet, heller ikke det dype mørket som dekker mitt ansikt.",
+   "type": "error",
+   "reason": "Leddet «– det er ham» var lagt til og har ikke noe grunnlag i den hebraiske teksten. Når det faller bort, må «det er ikke det dype mørket» bli «heller ikke det dype mørket», så det fortsatt sies at mørket dekker ansiktet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Men eg er ikkje gjord til inkjes av mørkret, ikkje av det djupe mørkret som dekkjer andletet mitt.",
+   "type": "grammar",
+   "reason": "I «eg er ikkje gjort til inkjes» stod partisippet i inkjekjønn. Etter «er» skal det samsvara med «eg», og då heiter det «gjord».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 2: «handa hans ligg tungt på meg» → «handa mi ligg tungt»: Grunnteksten har «mi hand» (יָדִי), ikkje «handa hans», og «på meg» står ikkje der."
+ ],
+ "appliedAt": "2026-12-28T15:02:13.894Z",
+ "appliedSignature": "cdbf76cbef5d918e"
+}

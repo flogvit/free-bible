@@ -1,0 +1,61 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:11:56.761Z",
+ "signature": "bebf81125f6430e2",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 16,
+    "quote": "Det gjekk Abram vel på grunn av henne.",
+    "replacement": "Farao gjorde vel mot Abram på grunn av henne.",
+    "type": "error",
+    "reason": "Grunnteksten har eit aktivt verb (hiphil הֵיטִיב) med farao som subjekt: han gjorde vel mot Abram, men omsetjinga gjer det til ei upersonleg hending."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "eikelunden i More",
+    "replacement": "More-eika",
+    "type": "error",
+    "reason": "Grunnteksten har eintal (אֵלוֹן), eitt enkelt tre og ikkje ein lund."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "Det gjekk Abram vel på grunn av henne. Han fekk",
+    "replacement": "Farao gjorde vel mot Abram på grunn av henne, og Abram fekk",
+    "type": "error",
+    "reason": "Verbet הֵיטִיב er aktivt med farao som subjekt: han gjorde vel mot Abram, men omsetjinga utelèt kven som handlar."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    1
+   ],
+   "verse": "Abram drog gjennom landet til staden Sikem, til More-eika. På den tida budde kanaanearane i landet.",
+   "type": "error",
+   "reason": "«eikelunden i More» gjorde eitt tre til ein heil lund. Grunnteksten har eintal og talar om éi eik.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Farao gjorde vel mot Abram på grunn av henne, og Abram fekk småfe og storfe, esel, slavar og slavekvinner, eselhopper og kamelar.",
+   "type": "error",
+   "reason": "«Det gjekk Abram vel» utelét kven som handla. Grunnteksten seier at farao gjorde vel mot Abram for hennar skuld.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:11:56.764Z",
+ "appliedSignature": "629c35a418e5b0a9"
+}

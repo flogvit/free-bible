@@ -1,0 +1,106 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:30:18.704Z",
+ "signature": "462e90744f38c87b",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "dyrgriper",
+    "replacement": "dyrgripar",
+    "type": "grammar",
+    "reason": "«Dyrgrip» er hankjønn og heiter «dyrgripar» i fleirtal på nynorsk; «dyrgriper» er bokmål."
+   },
+   {
+    "verseId": 16,
+    "quote": "utan å anga det",
+    "replacement": "utan å angra det",
+    "type": "grammar",
+    "reason": "Skrivefeil: verbet heiter «angra», ikkje «anga»."
+   },
+   {
+    "verseId": 17,
+    "quote": "hennar morsliv svanger",
+    "replacement": "hennar morsliv svangert",
+    "type": "grammar",
+    "reason": "«Morsliv» er inkjekjønn, så adjektivet må ha forma «svangert»."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "alle dyrgriper",
+    "replacement": "alle dyrgripane",
+    "type": "grammar",
+    "reason": "«Dyrgriper» er bokmålsbøying; nynorsk har «dyrgripar», og her krevst bunden form «dyrgripane»."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "anga",
+    "replacement": "angra",
+    "type": "grammar",
+    "reason": "Skrivefeil: «anga» skal være «angra»."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "Kvifor drap han meg ikkje",
+    "replacement": "Fordi han ikkje drap meg",
+    "type": "error",
+    "reason": "Grunnteksten har en årsakssetning (אֲשֶׁר, «fordi») som begrunner forbannelsen, ikke et spørsmål."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "svanger for alltid?",
+    "replacement": "svangert for alltid.",
+    "type": "grammar",
+    "reason": "«Morsliv» er intetkjønn, så adjektivet skal hete «svangert», og setningen er ikke et spørsmål i grunnteksten."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    1
+   ],
+   "verse": "Eg gjev all rikdomen i denne byen, alt dei har arbeidd for, alle dyrgripar og alle skattane til Juda-kongane i hendene på fiendane deira. Dei skal plyndra dei, ta dei og føra dei til Babel.",
+   "type": "grammar",
+   "reason": "«Dyrgriper» er bokmålsbøying. På nynorsk er «dyrgrip» hankjønn og heiter «dyrgripar» i fleirtal.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Lat den mannen bli som dei byane Herren øydela utan å angra det! Lat han høyra skrik om morgonen og krigsrop midt på dagen!",
+   "type": "grammar",
+   "reason": "«Utan å anga det» var ein skrivefeil. Verbet heiter «angra».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    5,
+    6,
+    7
+   ],
+   "verse": "Fordi han ikkje drap meg i morslivet, så mor mi kunne ha vorte grava mi og hennar morsliv svangert for alltid.",
+   "type": "error",
+   "reason": "«Kvifor drap han meg ikkje» gjorde verset til eit spørsmål, men grunnteksten gjev her grunnen til at mannen blir forbanna. «Morsliv» er dessutan inkjekjønn, så «svanger» måtte bli «svangert».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 5: «alle dyrgriper» → «alle dyrgripane»: «Dyrgriper» er bokmålsbøying; nynorsk har «dyrgripar», og her krevst bunden form «dyrgripane»."
+ ],
+ "appliedAt": "2026-12-28T15:30:18.706Z",
+ "appliedSignature": "cc120f1e274dcbea"
+}

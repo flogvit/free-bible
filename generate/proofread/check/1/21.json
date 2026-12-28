@@ -1,0 +1,109 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:12:52.213Z",
+ "signature": "eddb9276d9fa42b5",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 16,
+    "quote": "et bueskyts lengde",
+    "replacement": "et bueskudds lengde",
+    "type": "grammar",
+    "reason": "«Bueskyts» er feil ordform; avstanden en pil skytes heter «bueskudd», i genitiv «bueskudds»."
+   },
+   {
+    "text": "nb",
+    "verseId": 7,
+    "quote": "Hvem ville trodd at Sara skulle amme barn for Abraham?",
+    "replacement": "Hvem ville ha sagt til Abraham at Sara skulle amme barn?",
+    "type": "error",
+    "reason": "Grunnteksten har «sagt til Abraham», ikke «trodd», og Abraham er den det tales til, ikke den hun ammer for."
+   },
+   {
+    "text": "nb",
+    "verseId": 30,
+    "quote": "et vitne på at",
+    "replacement": "et vitne for meg på at",
+    "type": "error",
+    "reason": "Grunntekstens «for meg» (לי) er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 20,
+    "quote": "bogeskytar",
+    "replacement": "bogeskyttar",
+    "type": "grammar",
+    "reason": "Feil skrivemåte: ordet heiter «skyttar» med dobbel t på nynorsk, altså «bogeskyttar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "bogeskytar",
+    "replacement": "bogeskyttar",
+    "type": "grammar",
+    "reason": "Ordet skrives «skyttar» med to t-er på nynorsk, altså «bogeskyttar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 31,
+    "quote": "kalla dei den staden",
+    "replacement": "kalla han den staden",
+    "type": "error",
+    "reason": "Verbet קרא står i entall («han kalte»), ikke flertall."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 7,
+   "confirmed": [
+    1
+   ],
+   "verse": "Og hun sa: «Hvem ville ha sagt til Abraham at Sara skulle amme barn? For jeg har født ham en sønn på hans gamle dager.»",
+   "type": "error",
+   "reason": "Grunnteksten sier «sagt til Abraham», ikke «trodd». I «amme barn for Abraham» var Abraham dessuten blitt den hun ammer for, mens han i grunnteksten er den det tales til.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 16,
+   "confirmed": [
+    2
+   ],
+   "verse": "Så gikk hun og satte seg et stykke unna, omtrent et bueskudds lengde borte, for hun sa: «La meg slippe å se barnet dø.» Hun satt der borte, løftet røsten og gråt.",
+   "type": "grammar",
+   "reason": "«Bueskyts» var feil ordform. Avstanden en pil når, heter «bueskudd», i genitiv «bueskudds».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 30,
+   "confirmed": [
+    3
+   ],
+   "verse": "Han svarte: «Disse syv søyene skal du ta imot fra min hånd, så det kan være et vitne for meg på at jeg har gravd denne brønnen.»",
+   "type": "error",
+   "reason": "Grunnteksten sier at dette skal være et vitne «for meg», altså for Abraham. Det manglet i «et vitne på at».",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Gud var med guten, og han voks opp. Han budde i øydemarka og vart bogeskyttar.",
+   "type": "grammar",
+   "reason": "«Bogeskytar» var feil skrive. Ordet heiter «skyttar» med to t-ar, altså «bogeskyttar».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 31: «kalla dei den staden» → «kalla han den staden»: Verbet קרא står i entall («han kalte»), ikke flertall."
+ ],
+ "appliedAt": "2026-12-28T14:12:52.219Z",
+ "appliedSignature": "65f278e91cf7b633"
+}

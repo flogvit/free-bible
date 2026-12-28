@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:23:59.163Z",
+ "signature": "1e78f6d8d96ddde9",
+ "findings": {
+  "en": [
+   {
+    "verseId": 40,
+    "quote": "He pours",
+    "replacement": "he pours",
+    "type": "grammar",
+    "reason": "Verse 39 ends with a comma and this verse continues the same sentence, so the pronoun must be lowercase, as it is mid-sentence elsewhere in the chapter."
+   },
+   {
+    "verseId": 40,
+    "quote": "He pours contempt",
+    "replacement": "he pours contempt",
+    "type": "grammar",
+    "reason": "Verse 39 is a subordinate \"When\" clause ending in a comma, so verse 40 continues the same sentence and must not begin with a capital letter.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 40,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "he pours contempt on princes and makes them wander in a trackless waste.",
+   "type": "grammar",
+   "reason": "Verse 39 (\"When they grow few...\") ends with a comma and its sentence continues here, so the capital letter in \"He pours\" was wrong in mid-sentence.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:23:59.163Z",
+ "appliedSignature": "1adf66c36fbbacf2"
+}

@@ -1,0 +1,59 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:35:11.385Z",
+ "signature": "3f84133fb1c2cc5d",
+ "findings": {
+  "en": [
+   {
+    "verseId": 46,
+    "quote": "The master of that servant",
+    "replacement": "the master of that servant",
+    "type": "grammar",
+    "reason": "The sentence begun in verse 45 continues after the dash, so the article must not be capitalized."
+   },
+   {
+    "verseId": 49,
+    "quote": "\"I came to bring fire",
+    "replacement": "I came to bring fire",
+    "type": "grammar",
+    "reason": "The speech opened in verse 42 is still running and was never closed, so a new opening quotation mark is wrong here."
+   },
+   {
+    "verseId": 49,
+    "quote": "\"I came to bring fire",
+    "replacement": "I came to bring fire",
+    "type": "grammar",
+    "reason": "The speech that opens in verse 42 is still open here and closes in verse 53, so this second opening quotation mark is unmatched.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 46,
+   "confirmed": [
+    1
+   ],
+   "verse": "the master of that servant will come on a day he does not expect and at an hour he does not know. He will cut him in pieces and assign him a place with the unbelievers.",
+   "type": "grammar",
+   "reason": "The sentence begun in verse 45 (\"But suppose that servant says...\") continues after the dash, so \"The master\" should not begin with a capital letter.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 49,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "I came to bring fire on the earth, and how I wish it were already kindled!",
+   "type": "grammar",
+   "reason": "The speech that opens in verse 42 is still running here and closes in verse 53, so the second opening quotation mark before \"I came to bring fire\" had no match.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:35:11.386Z",
+ "appliedSignature": "0b6dae5135b9d7f7"
+}

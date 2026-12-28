@@ -1,0 +1,124 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:39:33.636Z",
+ "signature": "49c7576f285835f1",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 19,
+    "quote": "Jesjimmon",
+    "replacement": "Jesjimon",
+    "type": "error",
+    "reason": "Navnet er feilstavet; hebraisk הַיְשִׁימוֹן har enkel m."
+   },
+   {
+    "verseId": 28,
+    "quote": "Skillelsesklippen",
+    "replacement": "Skilleklippen",
+    "type": "grammar",
+    "reason": "«Skillelse» er ikke et ord i dagens bokmål; sammensetningen må bygges på «skille»."
+   },
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "Kakilahøyden",
+    "replacement": "Hakilahøyden",
+    "type": "error",
+    "reason": "Stedsnavnet er feil gjengitt; originalen har Hakila, med H først."
+   },
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "Jesjimmon",
+    "replacement": "Jesjimon",
+    "type": "error",
+    "reason": "Navnet er feilstavet; originalen har enkel m (Jesjimon)."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "slåar",
+    "replacement": "slåer",
+    "type": "grammar",
+    "reason": "«Slå» (stengsle) er hokjønn og heiter «slåer» i ubunden form fleirtal, ikkje «slåar»."
+   },
+   {
+    "verseId": 19,
+    "quote": "David gøymer seg hjå oss i fjellborgene i skogen, på Hakila-høgda, som ligg sør for øydemarka.",
+    "replacement": "Gøymer ikkje David seg hjå oss i fjellborgene i skogen, på Hakila-høgda, som ligg sør for øydemarka?",
+    "type": "error",
+    "reason": "Grunnteksten har eit spørsmål med nekting (הֲלוֹא, «er det ikkje så at»), men omsetjinga har gjort det om til ei utsegn."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "slåar",
+    "replacement": "slåer",
+    "type": "grammar",
+    "reason": "«Slå» (tverrtre, bom) er hokjønn på nynorsk og heiter «slåer» i ubunden form fleirtal."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "kringseta",
+    "replacement": "kringsetja",
+    "type": "grammar",
+    "reason": "Verbet heiter «kringsetja» på nynorsk; «kringseta» er feil form."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "David gøymer seg hjå oss i fjellborgene i skogen, på Hakila-høgda, som ligg sør for øydemarka.",
+    "replacement": "Gøymer ikkje David seg hjå oss i fjellborgene i skogen, på Hakila-høgda, som ligg sør for øydemarka?",
+    "type": "error",
+    "reason": "Originalen har eit spørsmål med nekting («Gøymer ikkje David seg …?»), men omsetjinga har gjort det til ei utsegn."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    1,
+    3
+   ],
+   "verse": "Noen sifitter dro opp til Saul i Gibea og sa: «Gjemmer ikke David seg hos oss i fjellborgene i skogområdet, på Kakilahøyden sør for Jesjimon?",
+   "type": "error",
+   "reason": "Stedsnavnet var feilstavet som «Jesjimmon». Den hebraiske teksten har enkel m, altså «Jesjimon».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Saul fekk vita at David var komen til Ke'ila, og han sa: «Gud har gjeve han i mi hand, for han har stengt seg inne ved å gå inn i ein by med portar og slåer.»",
+   "type": "grammar",
+   "reason": "«Slåar» var feil bøying. Ordet «slå» (bom, stengsle) er hokjønn og heiter «slåer» i fleirtal.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    7
+   ],
+   "verse": "Saul kalla saman heile hæren til krig for å dra ned til Ke'ila og kringsetja David og mennene hans.",
+   "type": "grammar",
+   "reason": "«Kringseta» er ikkje ei rett form av verbet. Infinitiven heiter «kringsetja».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 19: «Kakilahøyden» → «Hakilahøyden»: Stedsnavnet er feil gjengitt; originalen har Hakila, med H først.",
+  "nb 28: «Skillelsesklippen» → «Skilleklippen»: «Skillelse» er ikke et ord i dagens bokmål; sammensetningen må bygges på «skille».",
+  "nn 19: «David gøymer seg hjå oss i fjellborgene i skogen, på Hakila-høgda, som ligg sør for øydemarka.» → «Gøymer ikkje David seg hjå oss i fjellborgene i skogen, på Hakila-høgda, som ligg sør for øydemarka?»: Grunnteksten har eit spørsmål med nekting (הֲלוֹא, «er det ikkje så at»), men omsetjinga har gjort det om til ei utsegn.",
+  "nn 19: «David gøymer seg hjå oss i fjellborgene i skogen, på Hakila-høgda, som ligg sør for øydemarka.» → «Gøymer ikkje David seg hjå oss i fjellborgene i skogen, på Hakila-høgda, som ligg sør for øydemarka?»: Originalen har eit spørsmål med nekting («Gøymer ikkje David seg …?»), men omsetjinga har gjort det til ei utsegn."
+ ],
+ "appliedAt": "2026-12-28T14:39:33.639Z",
+ "appliedSignature": "04c024ff6921febe"
+}

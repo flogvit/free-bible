@@ -1,0 +1,116 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:11:24.549Z",
+ "signature": "507e008a027885ec",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 1,
+    "quote": "av alle trærne i hagen",
+    "replacement": "av noe tre i hagen",
+    "type": "error",
+    "reason": "Hebraisk «lo … mikkol» betyr «ikke av noe tre»; «ikke av alle trærne» leses naturlig som at bare noen trær er forbudt."
+   },
+   {
+    "verseId": 16,
+    "quote": "stort",
+    "replacement": "store",
+    "type": "grammar",
+    "reason": "Adjektivet viser til to sideordnede ledd (møye og svangerskap) og må stå i flertall."
+   },
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "av alle trærne i hagen",
+    "replacement": "av noe tre i hagen",
+    "type": "error",
+    "reason": "Den hebraiske nektingen betyr «ikke av noe tre», mens «ikke av alle trærne» sier at bare noen av trærne er forbudt."
+   },
+   {
+    "text": "nb",
+    "verseId": 7,
+    "quote": "øynene deres åpnet",
+    "replacement": "øynene åpnet på dem begge",
+    "type": "error",
+    "reason": "Grunnteksten sier «øynene på dem begge», men «begge» er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 16,
+    "quote": "din møye og ditt svangerskap stort",
+    "replacement": "din møye stor og ditt svangerskap tungt",
+    "type": "grammar",
+    "reason": "Adjektivet «stort» står i intetkjønn entall og samsvarer ikke med «din møye», som det også skal gjelde for."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 19,
+    "quote": "I sveittens andlet",
+    "replacement": "Med sveitte i andletet",
+    "type": "error",
+    "reason": "Orda er ombytte: grunnteksten seier «i sveitten i andletet ditt», ikkje «i andletet til sveitten»."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "I sveittens andlet",
+    "replacement": "I ditt andlets sveitte",
+    "type": "error",
+    "reason": "Genitiven er snudd, slik at det står «ansiktet til svetten» i stedet for «svetten i ansiktet ditt», og «ditt» mangler."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Slangen var listigere enn alle markens dyr som Herren Gud hadde skapt. Den sa til kvinnen: «Har Gud virkelig sagt at dere ikke skal spise av noe tre i hagen?»",
+   "type": "error",
+   "reason": "«Ikke skal spise av alle trærne» kan forstås som at bare noen av trærne var forbudt. Den hebraiske nektingen betyr «ikke av noe tre», og det er denne overdrivelsen kvinnen retter på i svaret sitt.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 7,
+   "confirmed": [
+    3
+   ],
+   "verse": "Da ble øynene åpnet på dem begge, og de skjønte at de var nakne. De flettet sammen fikenblader og laget seg lendeklær.",
+   "type": "error",
+   "reason": "«Øynene deres» utelot ordet «begge». Grunnteksten sier uttrykkelig at øynene ble åpnet på dem begge.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nb",
+   "verseId": 16,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Til kvinnen sa han: «Jeg vil gjøre din møye stor og ditt svangerskap tungt. Med smerte skal du føde dine barn. Din lengsel skal stå til din mann, og han skal herske over deg.»",
+   "type": "grammar",
+   "reason": "I «din møye og ditt svangerskap stort» sto «stort» i intetkjønn entall og passet ikke til «din møye», som det også skulle gjelde for. Nå har hvert ledd sitt eget adjektiv i riktig form.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Med sveitte i andletet skal du eta ditt brød, til du vender attende til jorda, for av henne er du teken. Støv er du, og til støv skal du venda attende.»",
+   "type": "error",
+   "reason": "«I sveittens andlet» hadde bytt om orda, slik at det tydde «i andletet til sveitten». Grunnteksten talar om sveitten i andletet til mannen.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:11:24.564Z",
+ "appliedSignature": "dd96d794c9518b67"
+}

@@ -1,0 +1,97 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:06:52.436Z",
+ "signature": "44e6a7e20cebe0ba",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 9,
+    "quote": "Idet han kunngjorde for oss",
+    "replacement": "Han kunngjorde for oss",
+    "type": "grammar",
+    "reason": "Vers 8 slutter med punktum, så «Idet» innleder en leddsetning uten noen hovedsetning, og perioden blir ufullstendig."
+   },
+   {
+    "verseId": 15,
+    "quote": "Derfor har også jeg, siden jeg hørte",
+    "replacement": "Derfor, siden også jeg har hørt",
+    "type": "grammar",
+    "reason": "Hjelpeverbet «har» står uten hovedverb og kolliderer med «holder jeg ikke opp» i vers 16, så setningen henger ikke sammen."
+   },
+   {
+    "verseId": 18,
+    "quote": "arven er",
+    "replacement": "hans arv er",
+    "type": "error",
+    "reason": "Eiendomsordet «hans» (αὐτοῦ) er utelatt, så det kommer ikke fram at det er Guds arv."
+   },
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "Idet han kunngjorde",
+    "replacement": "Han kunngjorde",
+    "type": "grammar",
+    "reason": "Leddsetningen med «Idet» får aldri noen hovedsetning, verken i vers 9 eller 10, så setningen er ufullstendig."
+   },
+   {
+    "text": "nb",
+    "verseId": 16,
+    "quote": "holder jeg ikke opp",
+    "replacement": "ikke holdt opp",
+    "type": "grammar",
+    "reason": "Setningen begynner i vers 15 med «Derfor har også jeg» og må fortsette med partisipp, ikke med nytt subjekt og presens."
+   },
+   {
+    "text": "nb",
+    "verseId": 18,
+    "quote": "arven er",
+    "replacement": "hans arv er",
+    "type": "error",
+    "reason": "«Hans» (αὐτοῦ) er utelatt; grunnteksten taler om Guds arv."
+   }
+  ],
+  "nn": []
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 9,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Han kunngjorde for oss sin viljes hemmelighet, etter sitt gode forsett som han hadde fattet i seg selv,",
+   "type": "grammar",
+   "reason": "«Idet han kunngjorde» innledet en leddsetning som aldri fikk noen hovedsetning, siden vers 8 slutter med punktum. Nå er det en hel setning: «Han kunngjorde».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    3
+   ],
+   "verse": "Derfor, siden også jeg har hørt om deres tro på Herren Jesus og deres kjærlighet til alle de hellige,",
+   "type": "grammar",
+   "reason": "I «Derfor har også jeg, siden jeg hørte» manglet «har» et hovedverb, og setningen hang ikke sammen med «holder jeg ikke opp» i vers 16.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 18,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Må deres hjertes øyne bli opplyst, så dere kan forstå hvilket håp hans kall gir, hvor rik og herlig hans arv er blant de hellige,",
+   "type": "error",
+   "reason": "«Arven er» utelot ordet «hans», som står i grunnteksten. Det er Guds egen arv det er tale om.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 16: «holder jeg ikke opp» → «ikke holdt opp»: Setningen begynner i vers 15 med «Derfor har også jeg» og må fortsette med partisipp, ikke med nytt subjekt og presens."
+ ],
+ "appliedAt": "2026-12-28T16:06:52.442Z",
+ "appliedSignature": "162cca216479e674"
+}

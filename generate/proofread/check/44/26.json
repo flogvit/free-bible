@@ -1,0 +1,99 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:01:35.706Z",
+ "signature": "7876b25c4d9d22c1",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 15,
+    "quote": "han som du forfølger.'",
+    "replacement": "han som du forfølger.",
+    "type": "grammar",
+    "reason": "Sitatet lukkes for tidlig, for Jesu tale fortsetter uavbrutt til slutten av vers 18."
+   },
+   {
+    "verseId": 16,
+    "quote": "'Men reis deg opp",
+    "replacement": "Men reis deg opp",
+    "type": "grammar",
+    "reason": "Sitatet åpnes på nytt midt i samme tale; det ble åpnet i vers 15 og skal ikke ha nytt anførselstegn her."
+   },
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "forfølger.'",
+    "replacement": "forfølger.",
+    "type": "grammar",
+    "reason": "Sitatet lukkes for tidlig, for Jesu tale fortsetter uavbrutt til og med vers 18."
+   },
+   {
+    "text": "nb",
+    "verseId": 16,
+    "quote": "'Men",
+    "replacement": "Men",
+    "type": "grammar",
+    "reason": "Anførselstegnet åpner sitatet på nytt midt i den samme talen, som begynte i vers 15."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "I mitt raseri",
+    "replacement": "I mitt grenselause raseri",
+    "type": "error",
+    "reason": "Forsterkingsordet περισσῶς («i overmål») er utelatt i nynorsken, men er med i bokmålsteksten."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "det du har sett",
+    "replacement": "det du har sett av meg",
+    "type": "error",
+    "reason": "Objektet με («meg») i «εἶδές με» er utelatt i nynorsken."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Jeg sa: 'Hvem er du, Herre?' Og Herren svarte: 'Jeg er Jesus, han som du forfølger.",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «forfølger.'» lukket sitatet for tidlig. Jesu tale fortsetter uten avbrudd til slutten av vers 18.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 16,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Men reis deg opp og stå på føttene dine! For jeg har vist meg for deg for å utvelge deg til tjener og vitne, både om det du har sett av meg, og det jeg skal åpenbare for deg.",
+   "type": "grammar",
+   "reason": "Anførselstegnet foran «'Men reis deg opp» åpnet sitatet på nytt midt i en tale som allerede begynte i vers 15.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    5
+   ],
+   "verse": "Gong på gong straffa eg dei i alle synagogane og tvinga dei til å spotta. I mitt grenselause raseri mot dei forfølgde eg dei heilt til byar i utlandet.",
+   "type": "error",
+   "reason": "«I mitt raseri» utelét forsterkinga i grunnteksten, der det står at raseriet var overlag stort (περισσῶς).",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 16: «det du har sett» → «det du har sett av meg»: Objektet με («meg») i «εἶδές με» er utelatt i nynorsken."
+ ],
+ "appliedAt": "2026-12-28T16:01:35.709Z",
+ "appliedSignature": "06a0e449096b56b1"
+}

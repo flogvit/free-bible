@@ -69,13 +69,20 @@
     "bookId": 17,
     "chapterId": 9,
     "verseId": 12,
-    "text": "Kongen sa til dronning Ester: «I borgen Susan har jødene drept og utryddet fem hundre menn og Hamans ti sønner. Hva har de da ikke gjort i resten av kongens provinser! Hva er nå din bønn? Den skal bli innfridd. Hva er ditt ønske? Det skal bli oppfylt.»",
+    "text": "Kongen sa til dronning Ester: «I borgen Susan har jødene drept og utryddet fem hundre menn og Hamans ti sønner. Hva har de da ikke gjort i resten av kongens provinser! Hva er nå din bønn? Den skal bli innfridd. Hva mer ønsker du? Det skal bli oppfylt.»",
     "versions": [
       {
         "text": "Kongen sa til dronning Ester: «I borgen Susan har jødene drept og utryddet fem hundre menn og Hamans ti sønner. Hva har de ikke gjort i resten av kongens provinser! Hva er nå din bønn? Den skal bli innfridd. Hva er ditt ønske? Det skal bli oppfylt.»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Den retoriske formuleringen מֶה עָשׂוּ ('hva har de gjort') kan tydeliggjøres med et 'da' for å forsterke den retoriske sammenligningen kongen gjør – at hvis de allerede har drept så mange i Susan, hva må de ikke ha gjort i de andre provinsene."
+      },
+      {
+        "text": "Kongen sa til dronning Ester: «I borgen Susan har jødene drept og utryddet fem hundre menn og Hamans ti sønner. Hva har de da ikke gjort i resten av kongens provinser! Hva er nå din bønn? Den skal bli innfridd. Hva er ditt ønske? Det skal bli oppfylt.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Hva er ditt ønske?» utelot det hebraiske ordet for «mer» eller «ytterligere». Kongen spør hva Ester ønsker i tillegg til det som alt er gjort.",
+        "alternative": false
       }
     ]
   },
@@ -143,7 +150,16 @@
     "bookId": 17,
     "chapterId": 9,
     "verseId": 22,
-    "text": "som de dagene da jødene fikk ro fra sine fiender, og den måneden da deres sorg ble vendt til glede og deres sørgetid til høytid. De skulle gjøre disse dagene til dager med fest og glede, da de sender gaver til hverandre og gir gaver til de fattige."
+    "text": "som de dagene da jødene fikk ro fra sine fiender, og den måneden da deres sorg ble vendt til glede og deres sørgetid til høytid. De skulle gjøre disse dagene til dager med fest og glede, da de skulle sende gaver til hverandre og gi gaver til de fattige.",
+    "versions": [
+      {
+        "text": "som de dagene da jødene fikk ro fra sine fiender, og den måneden da deres sorg ble vendt til glede og deres sørgetid til høytid. De skulle gjøre disse dagene til dager med fest og glede, da de sender gaver til hverandre og gir gaver til de fattige.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Presens i «da de sender gaver til hverandre og gir gaver til de fattige» brøt med fortidsformen «skulle gjøre» i samme setning. Gavene hører med til det jødene ble pålagt å gjøre.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 17,

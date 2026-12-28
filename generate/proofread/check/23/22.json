@@ -1,0 +1,124 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:22:43.502Z",
+ "signature": "98f67c695b40416d",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 24,
+    "quote": "fra bollen til",
+    "replacement": "fra bollene til",
+    "type": "error",
+    "reason": "Grunnteksten har flertall (הָאַגָּנוֹת, «bollene»), men oversettelsen har entall."
+   },
+   {
+    "text": "nb",
+    "verseId": 24,
+    "quote": "fra bollen til",
+    "replacement": "fra bollene til",
+    "type": "error",
+    "reason": "Grunnteksten har flertall (הָאַגָּנוֹת, «bollene»), ikke entall."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 15,
+    "quote": "denne forvaltar",
+    "replacement": "denne forvaltaren",
+    "type": "grammar",
+    "reason": "Etter «denne» skal substantivet stå i bunden form på nynorsk."
+   },
+   {
+    "verseId": 16,
+    "quote": "Du hoggar ut",
+    "replacement": "Du høgg ut",
+    "type": "grammar",
+    "reason": "«Hogga» er eit sterkt verb og heiter «høgg» i presens, ikkje «hoggar»."
+   },
+   {
+    "verseId": 25,
+    "quote": "losna og falla ned",
+    "replacement": "losna, verta hoggen av og falla ned",
+    "type": "error",
+    "reason": "Verbet וְנִגְדְּעָה («og han skal hoggast av») er utelate i omsetjinga."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "denne forvaltar",
+    "replacement": "denne forvaltaren",
+    "type": "grammar",
+    "reason": "Etter «denne» skal substantivet stå i bunden form: «denne forvaltaren»."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "Du hoggar ut",
+    "replacement": "Du høgg ut",
+    "type": "grammar",
+    "reason": "«Hogga» er eit sterkt verb og heiter «høgg» i presens, ikkje «hoggar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "losna og falla ned",
+    "replacement": "losna, verta hoggen ned og falla",
+    "type": "error",
+    "reason": "Verbet וְנִגְדְּעָה («og bli hoggen ned») er utelate i omsetjinga."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 24,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "På ham skal de henge hele hans fars hus' ære, avkommet og skuddene, alle de små karene, fra bollene til alle krukkene.",
+   "type": "error",
+   "reason": "Det stod «fra bollen» i entall, men grunnteksten har flertall: «bollene».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Så seier Herren, Herren over hærskarane: Gå til denne forvaltaren, til Sjebna, som styrer huset:",
+   "type": "grammar",
+   "reason": "Det stod «denne forvaltar», men etter «denne» skal substantivet stå i bunden form: «denne forvaltaren».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Kva har du her, og kven har du her, sidan du har hogge ut ei grav her? Du høgg ut grava di høgt oppe og meislar ut ein bustad i berget!",
+   "type": "grammar",
+   "reason": "Det stod «Du hoggar ut», men «hoggar» er ikkje ei verbform. Presens av «hogga» er «høgg».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Den dagen, seier Herren over hærskarane, skal pluggen som var slegen inn på ein trygg stad, losna, verta hoggen av og falla ned. Børa som hang på han, skal verta avskoren, for Herren har tala.",
+   "type": "error",
+   "reason": "Det stod berre «losna og falla ned». Grunnteksten har tre verb, og det midtarste, at pluggen skal verta hoggen av, var utelate.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:22:43.504Z",
+ "appliedSignature": "07003c546da30dec"
+}

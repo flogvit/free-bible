@@ -1,0 +1,133 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:19:42.073Z",
+ "signature": "6a602e517ba88eb8",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 9,
+    "quote": "gittersprekken",
+    "replacement": "gittersprekkene",
+    "type": "error",
+    "reason": "Grunnteksten har flertall (הַחֲרַכִּים), parallelt med «vinduene», men oversettelsen har entall."
+   },
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "gittersprekken",
+    "replacement": "gittersprekkene",
+    "type": "error",
+    "reason": "Grunnteksten har flertall (הַחֲרַכִּים), parallelt med «vinduene», men oversettelsen har entall."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "hindane",
+    "replacement": "hindene",
+    "type": "grammar",
+    "reason": "«Hind» er hokjønn og heiter «hindene» i bunden form fleirtal."
+   },
+   {
+    "verseId": 9,
+    "quote": "sprikkene",
+    "replacement": "sprekkene",
+    "type": "grammar",
+    "reason": "«Sprikkene» er feilstava; substantivet heiter «sprekk/sprekke»."
+   },
+   {
+    "verseId": 17,
+    "quote": "bles",
+    "replacement": "blæs",
+    "type": "grammar",
+    "reason": "«Bles» er preteritum av «blåsa»; her krevst presens «blæs», slik som «flyr»."
+   },
+   {
+    "verseId": 17,
+    "quote": "skyggane",
+    "replacement": "skuggane",
+    "type": "grammar",
+    "reason": "«Skygge» er bokmålsform; på nynorsk heiter det «skugge», slik som i vers 3."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "hadde eg lyst å sitja",
+    "replacement": "sat eg med glede",
+    "type": "error",
+    "reason": "Grunnteksten seier at ho gledde seg og sette seg (וְיָשַׁבְתִּי), ikkje berre at ho hadde lyst til å sitja."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "hindane",
+    "replacement": "hindene",
+    "type": "grammar",
+    "reason": "«Hind» er hokjønn på nynorsk og heiter «hindene» i bunden form fleirtal."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "dagen bles",
+    "replacement": "dagen blæs",
+    "type": "grammar",
+    "reason": "«Bles» er preteritum av «blåsa»; presens, som setninga krev ved sida av «flyr», er «blæs»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 9,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Min elskede er lik en gasell eller en ung hjort. Se, der står han bak veggen vår, han speider inn gjennom vinduene, han kikker gjennom gittersprekkene.",
+   "type": "error",
+   "reason": "«gittersprekken» sto i entall, men grunnteksten har flertall, slik som i «vinduene» like foran. Derfor «gittersprekkene».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Eg tek dykk i eid, Jerusalems døtrer, ved gasellane og ved hindene på marka: Vekk ikkje kjærleiken, og eggja han ikkje, før han sjølv vil!",
+   "type": "grammar",
+   "reason": "«hindane» var feil bøygd. «Hind» er hokjønn og heiter «hindene» i bunden form fleirtal.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    6
+   ],
+   "verse": "Min elska er lik ein gasell eller ein ung hjort. Sjå, der står han bak veggen vår, han speiar inn gjennom vindauga, han glyttar gjennom sprekkene.",
+   "type": "grammar",
+   "reason": "«sprikkene» var feil skrive. Ordet heiter «sprekk» eller «sprekke», og i bunden form fleirtal «sprekkene».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    7,
+    8,
+    9
+   ],
+   "verse": "Til dagen blæs og skuggane flyr, vend om, min elska, lik ein gasell eller ein ung hjort på Beter-fjella.",
+   "type": "grammar",
+   "reason": "«bles» er fortid, men setninga krev notid, «blæs», slik som «flyr». «skyggane» er ikkje ei nynorsk form; det heiter «skuggane», jamfør «skuggen» i vers 3.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 3: «hadde eg lyst å sitja» → «sat eg med glede»: Grunnteksten seier at ho gledde seg og sette seg (וְיָשַׁבְתִּי), ikkje berre at ho hadde lyst til å sitja."
+ ],
+ "appliedAt": "2026-12-28T15:19:42.079Z",
+ "appliedSignature": "e3a476957473cd01"
+}

@@ -57,13 +57,20 @@
     "bookId": 23,
     "chapterId": 10,
     "verseId": 9,
-    "text": "Er ikkje Karkemisj som Kalno? Er ikkje Hamat som Arpad? Er ikkje Samaria som Damaskus?",
+    "text": "Er ikkje Kalno som Karkemisj? Er ikkje Hamat som Arpad? Er ikkje Samaria som Damaskus?",
     "versions": [
       {
         "text": "Er ikkje Kalno som Karkemisj? Er ikkje Hamat som Arpad? Er ikkje Samaria som Damaskus?",
         "type": "error",
         "severity": "major",
         "explanation": "Den hebraiske teksten seier 'Er ikkje Kalno som Karkemisj?' (כְּכַרְכְּמִישׁ כַּלְנוֹ) - dvs. Kalno blir samanlikna med Karkemisj, ikkje omvendt. Noverande omsetting snur rekkefølgja. Karkemisj er standarden som Kalno blir målt mot."
+      },
+      {
+        "text": "Er ikkje Karkemisj som Kalno? Er ikkje Hamat som Arpad? Er ikkje Samaria som Damaskus?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Er ikkje Karkemisj som Kalno?» snudde samanlikninga. Grunnteksten spør om Kalno er som Karkemisj.",
+        "alternative": false
       }
     ]
   },
@@ -111,7 +118,16 @@
     "bookId": 23,
     "chapterId": 10,
     "verseId": 14,
-    "text": "Handa mi fann rikdomen til folka som eit fuglereir. Som ein samlar forlatne egg, samla eg heile jorda. Ingen rørte ei veng, opna munnen eller kvitra.»"
+    "text": "Handa mi fann rikdomen til folka som eit fuglereir. Som ein samlar forlatne egg, samla eg heile jorda. Ingen rørte ein veng, opna munnen eller kvitra.»",
+    "versions": [
+      {
+        "text": "Handa mi fann rikdomen til folka som eit fuglereir. Som ein samlar forlatne egg, samla eg heile jorda. Ingen rørte ei veng, opna munnen eller kvitra.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«ei veng» hadde feil kjønn. «Veng» er hankjønn på nynorsk, så det skal heita «ein veng».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 23,
@@ -269,7 +285,16 @@
     "bookId": 23,
     "chapterId": 10,
     "verseId": 33,
-    "text": "Sjå, Herren, Herren over hærskarane, høgg av greinene med fælsleg kraft. Dei høgvaksne blir nedhogne, dei stolte blir gjort låge."
+    "text": "Sjå, Herren, Herren over hærskarane, høgg av greinene med fælsleg kraft. Dei høgvaksne blir nedhogne, dei stolte blir gjorde låge.",
+    "versions": [
+      {
+        "text": "Sjå, Herren, Herren over hærskarane, høgg av greinene med fælsleg kraft. Dei høgvaksne blir nedhogne, dei stolte blir gjort låge.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «dei stolte blir gjort låge» mangla partisippet samsvarsbøying. Etter «blir» skal det stå i fleirtal, «gjorde», slik som «nedhogne» tidlegare i verset.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 23,

@@ -27,13 +27,20 @@
     "bookId": 24,
     "chapterId": 21,
     "verseId": 4,
-    "text": "Så seier Herren, Israels Gud: Sjå, eg vil snu våpna de har i hendene, dei de kjempar med mot Babels konge og kaldearane som kringsett dykk utanfor muren, og samla dei midt i denne byen.",
+    "text": "Så seier Herren, Israels Gud: Sjå, eg vil snu våpna de har i hendene, dei de kjempar med mot Babels konge og kaldearane som kringset dykk utanfor muren, og samla dei midt i denne byen.",
     "versions": [
       {
         "text": "Så seier Herren, Israels Gud: Sjå, eg vil venda våpna de har i hendene, dei de kjempar med mot Babels konge og kaldearane som kringsett dykk utanfor muren. Eg vil samla dei midt i denne byen.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Hebraisk מֵסֵב betyr 'snu/vende tilbake'. 'Snu' er meir naturleg nynorsk enn 'venda' i denne samanhengen. Dessutan er 'og samla dei' i same setning meir flytande og svarar til den hebraiske syntaksen der begge handlingane høyrer saman."
+      },
+      {
+        "text": "Så seier Herren, Israels Gud: Sjå, eg vil snu våpna de har i hendene, dei de kjempar med mot Babels konge og kaldearane som kringsett dykk utanfor muren, og samla dei midt i denne byen.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Kringsett» er perfektum partisipp, men setninga krev presens. Presens av «kringsetja» er «kringset».",
+        "alternative": false
       }
     ]
   },
@@ -53,7 +60,16 @@
     "bookId": 24,
     "chapterId": 21,
     "verseId": 7,
-    "text": "Og etter dette, seier Herren, vil eg gje Sidkia, kongen i Juda, og tenarane hans og folket – dei som er att i denne byen etter pest, sverd og hungersnaud – i hendene på Nebukadnesar, Babels konge, i hendene på fiendane deira, i hendene på dei som står dei etter livet. Han skal slå dei med sverd, utan skånsle, utan medkjensle, utan miskunn.»"
+    "text": "Og etter dette, seier Herren, vil eg gje Sidkia, kongen i Juda, og tenarane hans og folket – dei som er att i denne byen etter pest, sverd og hungersnaud – i hendene på Nebukadnesar, Babels konge, i hendene på fiendane deira, i hendene på dei som står dei etter livet. Han skal slå dei med sverd, utan skånsel, utan medkjensle, utan miskunn.»",
+    "versions": [
+      {
+        "text": "Og etter dette, seier Herren, vil eg gje Sidkia, kongen i Juda, og tenarane hans og folket – dei som er att i denne byen etter pest, sverd og hungersnaud – i hendene på Nebukadnesar, Babels konge, i hendene på fiendane deira, i hendene på dei som står dei etter livet. Han skal slå dei med sverd, utan skånsle, utan medkjensle, utan miskunn.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Skånsle» er ikkje ei gyldig form på nynorsk. Ordet heiter «skånsel».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 24,
@@ -65,7 +81,7 @@
     "bookId": 24,
     "chapterId": 21,
     "verseId": 9,
-    "text": "Den som blir verande i denne byen, skal døy av sverd, hungersnaud og pest. Men den som går ut og gjev seg over til kaldearane som kringsett dykk, skal leva, og livet hans skal vera hans krigsbytte.",
+    "text": "Den som blir verande i denne byen, skal døy av sverd, hungersnaud og pest. Men den som går ut og gjev seg over til kaldearane som kringset dykk, skal leva, og livet hans skal vera hans krigsbytte.",
     "versions": [
       {
         "text": "Den som blir verande i denne byen, skal døy av sverd, hungersnaud og pest. Men den som går ut og gjev seg over til kaldearane som kringsett dykk, skal leva og berga livet sitt.",
@@ -79,6 +95,13 @@
         "severity": "major",
         "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
         "alternative": false
+      },
+      {
+        "text": "Den som blir verande i denne byen, skal døy av sverd, hungersnaud og pest. Men den som går ut og gjev seg over til kaldearane som kringsett dykk, skal leva, og livet hans skal vera hans krigsbytte.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Kringsett» er perfektum partisipp, men setninga krev presens. Presens av «kringsetja» er «kringset».",
+        "alternative": false
       }
     ]
   },
@@ -86,13 +109,20 @@
     "bookId": 24,
     "chapterId": 21,
     "verseId": 10,
-    "text": "For eg har vendt andletet mitt mot denne byen til ulukke og ikkje til lukke, seier Herren. Ho skal gjevast i hendene på Babels konge, og han skal brenna ho ned med eld.",
+    "text": "For eg har vendt andletet mitt mot denne byen til ulukke og ikkje til lukke, seier Herren. Han skal gjevast i hendene på Babels konge, og han skal brenna byen ned med eld.",
     "versions": [
       {
         "text": "For eg har vendt andletet mitt mot denne byen til ulukke og ikkje til lukke, seier Herren. Han skal gjevast i hendene på Babels konge, og han skal brenna han ned med eld.",
         "type": "error",
         "severity": "major",
         "explanation": "Subjektet som blir gjeve over er byen (הָעִיר, femininum). Det bør vera 'ho' (byen), ikkje 'han'. Både 'gjevast' og 'brenna' refererer til byen (femininum), medan 'han' (Babels konge) er den som brenn. Gjeldande tekst brukar 'han' for byen, noko som er feil kjønn."
+      },
+      {
+        "text": "For eg har vendt andletet mitt mot denne byen til ulukke og ikkje til lukke, seier Herren. Ho skal gjevast i hendene på Babels konge, og han skal brenna ho ned med eld.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Ho skal gjevast» og «brenna ho ned» viste til «byen», som er hankjønn. Pronomenet er retta til «han», og «byen» er teke opp att så det er klart kven som brenn kva.",
+        "alternative": false
       }
     ]
   },

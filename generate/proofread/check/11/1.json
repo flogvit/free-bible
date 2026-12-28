@@ -1,0 +1,146 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:43:50.748Z",
+ "signature": "34d91263289303fa",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 11,
+    "quote": "vet det ikke.»",
+    "replacement": "vet det ikke.",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for Natans tale fortsetter uten nytt åpningstegn i vers 12 og slutter først i vers 14."
+   },
+   {
+    "verseId": 13,
+    "quote": "Hvorfor er da Adonja blitt konge?",
+    "replacement": "Hvorfor er da Adonja blitt konge?»",
+    "type": "grammar",
+    "reason": "Det indre sitatet som åpnes med «Min herre og konge», mangler avsluttende anførselstegn, for i vers 14 er det Natan selv som taler igjen."
+   },
+   {
+    "text": "nb",
+    "verseId": 11,
+    "quote": "vet det ikke.»",
+    "replacement": "vet det ikke.",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig; Natans tale fortsetter til og med vers 14."
+   },
+   {
+    "text": "nb",
+    "verseId": 13,
+    "quote": "er da Adonja blitt konge?",
+    "replacement": "er da Adonja blitt konge?»",
+    "type": "grammar",
+    "reason": "Det indre sitatet som åpner med «Min herre og konge», mangler avsluttende anførselstegn."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "Adonja blitt konge?'»",
+    "replacement": "Adonja blitt konge?'",
+    "type": "grammar",
+    "reason": "Det ytre anførselstegnet lukkes for tidlig; Natans tale fortsetter i vers 14."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "«Medan",
+    "replacement": "Medan",
+    "type": "grammar",
+    "reason": "Anførselstegnet åpnes på nytt midt i Natans tale, som begynte i vers 11."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "på trona mi.'»",
+    "replacement": "på trona mi.'",
+    "type": "grammar",
+    "reason": "Det ytre anførselstegnet lukkes for tidlig; Batsebas tale fortsetter til og med vers 21."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "«Men no",
+    "replacement": "Men no",
+    "type": "grammar",
+    "reason": "Anførselstegnet åpnes på nytt midt i Batsebas tale, som begynte i vers 17."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 11,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Da sa Natan til Batseba, Salomos mor: «Har du ikke hørt at Adonja, sønn av Haggit, er blitt konge? Og vår herre David vet det ikke.",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «vet det ikke.» lukket Natans tale for tidlig. Talen fortsetter til og med vers 14.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 13,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Gå inn til kong David og si til ham: «Min herre og konge, har du ikke sverget for din tjenestekvinne og sagt: Din sønn Salomo skal bli konge etter meg, og han skal sitte på min trone? Hvorfor er da Adonja blitt konge?»",
+   "type": "grammar",
+   "reason": "Sitatet som åpner med «Min herre og konge», manglet avsluttende anførselstegn etter «blitt konge?». I vers 14 er det Natan selv som taler til Batseba igjen.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    5
+   ],
+   "verse": "Gå inn til kong David og sei til han: 'Har ikkje du, herre min og konge, svore for tenestkvinna di og sagt: Salomo, son din, skal vera konge etter meg, og han skal sitja på trona mi? Kvifor er då Adonja blitt konge?'",
+   "type": "grammar",
+   "reason": "Det ytre hermeteiknet etter «blitt konge?» lukka talen til Natan for tidleg. Talen held fram i vers 14.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    6
+   ],
+   "verse": "Medan du enno talar med kongen, skal eg koma inn etter deg og stadfesta orda dine.»",
+   "type": "grammar",
+   "reason": "Hermeteiknet framfor «Medan» opna talen på nytt, endå Natan har tala samanhengande sidan vers 11.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    7
+   ],
+   "verse": "Ho svara han: «Herre, du svor ved Herren din Gud til tenestkvinna di: 'Salomo, son din, skal vera konge etter meg, og han skal sitja på trona mi.'",
+   "type": "grammar",
+   "reason": "Det ytre hermeteiknet etter «på trona mi.» lukka talen til Batseba for tidleg. Talen held fram til og med vers 21.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    8
+   ],
+   "verse": "Men no, sjå, Adonja er blitt konge, og du, herre min og konge, veit det ikkje.",
+   "type": "grammar",
+   "reason": "Hermeteiknet framfor «Men no» opna talen på nytt, endå Batseba har tala samanhengande sidan vers 17.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:43:50.749Z",
+ "appliedSignature": "8bcea12183f5ccfc"
+}

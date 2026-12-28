@@ -1,0 +1,135 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:45:56.702Z",
+ "signature": "8a4376cd5d4e73c6",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 14,
+    "quote": "oljemuggen ikke mangle",
+    "replacement": "oljemuggen ikke mangle olje",
+    "type": "error",
+    "reason": "Uten objektet «olje» sier setningen at selve muggen ikke skal være borte, mens grunnteksten sier at den ikke skal gå tom for olje."
+   },
+   {
+    "verseId": 16,
+    "quote": "oljemuggen manglet ikke",
+    "replacement": "oljemuggen manglet ikke olje",
+    "type": "error",
+    "reason": "Uten objektet «olje» sier setningen at selve muggen ikke var borte, mens grunnteksten sier at den ikke gikk tom for olje."
+   },
+   {
+    "text": "nb",
+    "verseId": 13,
+    "quote": "en liten kake til meg",
+    "replacement": "en liten kake til meg av det du har",
+    "type": "error",
+    "reason": "Grunntekstens «derfra» (מִשָּׁם), altså av melet og oljen hun har, er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "oljemuggen ikke mangle",
+    "replacement": "oljemuggen ikke mangle olje",
+    "type": "error",
+    "reason": "Uten objekt betyr «mangle» at selve muggen er borte, mens grunnteksten sier at oljen ikke skal ta slutt."
+   },
+   {
+    "text": "nb",
+    "verseId": 16,
+    "quote": "oljemuggen manglet ikke",
+    "replacement": "oljemuggen manglet ikke olje",
+    "type": "error",
+    "reason": "Uten objekt betyr «manglet» at selve muggen var borte, mens grunnteksten sier at oljen ikke tok slutt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 12,
+    "quote": "ein brødkake",
+    "replacement": "ei brødkake",
+    "type": "grammar",
+    "reason": "«Kake» er hokjønn på nynorsk, så artikkelen skal vera «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "ein brødkake",
+    "replacement": "ei brødkake",
+    "type": "grammar",
+    "reason": "«Kake» er hunkjønn på nynorsk, så artikkelen skal være «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "koma over enkja",
+    "replacement": "koma også over enkja",
+    "type": "error",
+    "reason": "Grunntekstens «også» (הֲגַם) er utelatt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 13,
+   "confirmed": [
+    1
+   ],
+   "verse": "Men Elia sa til henne: «Frykt ikke! Gå og gjør som du har sagt. Men lag først en liten kake til meg av det du har, og kom ut med den. Deretter kan du lage mat til deg og sønnen din.",
+   "type": "error",
+   "reason": "«Lag først en liten kake til meg» utelot grunntekstens «derfra», det vil si av det lille melet og den oljen hun hadde igjen. Dette er nå tatt med.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "For så sier Herren, Israels Gud: Melkrukken skal ikke bli tom og oljemuggen ikke mangle olje, før den dagen Herren sender regn over jorden.»",
+   "type": "error",
+   "reason": "«Oljemuggen ikke mangle» sa at selve muggen ikke skulle være borte. Grunnteksten sier at muggen ikke skal gå tom for olje.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 16,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Melkrukken ble ikke tom, og oljemuggen manglet ikke olje, slik som Herren hadde sagt gjennom Elia.",
+   "type": "error",
+   "reason": "«Oljemuggen manglet ikke» sa at selve muggen ikke var borte. Grunnteksten sier at muggen ikke gikk tom for olje.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Ho svara: «Så sant Herren din Gud lever, eg har ikkje ei brødkake, berre ein neve mjøl i krukka og litt olje i kruset. No sankar eg eit par vedpinnar, så eg kan gå heim og laga mat til meg og son min. Når vi har ete det, må vi døy.»",
+   "type": "grammar",
+   "reason": "«Ein brødkake» hadde feil kjønn. «Kake» er hokjønn på nynorsk, så det skal heita «ei brødkake».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    8
+   ],
+   "verse": "Og han ropa til Herren og sa: «Herre, min Gud, har du verkeleg late ulukke koma også over enkja eg bur hos, så son hennar døyr?»",
+   "type": "error",
+   "reason": "«Koma over enkja» utelét ordet «også», som står rett framfor «over enkja» i grunnteksten. Elia spør om ulukka skal råka også henne.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:45:56.703Z",
+ "appliedSignature": "f2a7ed388d296fdb"
+}

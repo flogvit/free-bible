@@ -1,0 +1,136 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:40:44.794Z",
+ "signature": "f93fb0dea28daa68",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 14,
+    "quote": "filisterforhudner",
+    "replacement": "filisterforhuder",
+    "type": "grammar",
+    "reason": "Feil flertallsform: «forhud» heter «forhuder» i ubestemt flertall, ikke «forhudner»."
+   },
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "filisterforhudner",
+    "replacement": "filisterforhuder",
+    "type": "grammar",
+    "reason": "Feil flertallsform: «forhud» heter «forhuder» i flertall, ikke «forhudner»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 8,
+    "quote": "skuldast du meg",
+    "replacement": "skuldar du meg",
+    "type": "grammar",
+    "reason": "Presens av «skulda» (nokon for noko) er «skuldar»; «skuldast» tyder «koma av» og kan ikkje ta objekt."
+   },
+   {
+    "verseId": 19,
+    "quote": "hadde samtykka i",
+    "replacement": "hadde samtykt i",
+    "type": "grammar",
+    "reason": "Perfektum partisipp av «samtykkja» er «samtykt» på nynorsk, ikkje «samtykka»."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "skuldast du meg",
+    "replacement": "skuldar du meg",
+    "type": "grammar",
+    "reason": "Feil verbform: «å skulda nokon for noko» heter «skuldar» i presens; «skuldast» betyr «koma av»."
+   },
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "i einsemd",
+    "replacement": "på tomannshand",
+    "type": "error",
+    "reason": "«Einsemd» betyr ensomhet, mens grunnteksten sier at Joab ville snakke med Abner uforstyrret, på tomannshånd."
+   },
+   {
+    "text": "nn",
+    "verseId": 35,
+    "quote": "Folket kom",
+    "replacement": "Heile folket kom",
+    "type": "error",
+    "reason": "Grunnteksten har «hele folket» (כָל־הָעָם), men «heile» er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 39,
+    "quote": "Eg er enno svak",
+    "replacement": "Eg er i dag svak",
+    "type": "error",
+    "reason": "Grunnteksten har «i dag» (הַיּוֹם), ikke «ennå»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Så sendte David sendebud til Isjbosjet, Sauls sønn, og sa: «Gi meg min kone Mikal, som jeg vant med hundre filisterforhuder.»",
+   "type": "grammar",
+   "reason": "«filisterforhudner» var feil flertallsform. «Forhud» heter «forhuder» i flertall.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Abner vart brennande harm over orda til Isjbosjet og sa: «Er eg eit hundehovud som høyrer til Juda? I dag viser eg truskap mot huset til Saul, far din, mot brørne hans og vennene hans, og eg har ikkje gjeve deg i hendene på David. Og no skuldar du meg for synd med denne kvinna!",
+   "type": "grammar",
+   "reason": "«skuldast du meg» var feil verbform. Å skulda nokon for noko heiter «skuldar» i presens.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    5
+   ],
+   "verse": "Abner tala òg til Benjamin. Så drog Abner til Hebron for å fortelja David alt det Israel og heile Benjamins hus hadde samtykt i.",
+   "type": "grammar",
+   "reason": "«hadde samtykka i» hadde feil verbform, for «samtykka» er infinitiv. Etter «hadde» skal det stå «samtykt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 35,
+   "confirmed": [
+    7
+   ],
+   "verse": "Heile folket kom for å få David til å eta medan det enno var dag. Men David svor og sa: «Må Gud gjera så med meg, ja, endå meir, om eg smakar brød eller noko anna før sola går ned!»",
+   "type": "error",
+   "reason": "«Folket kom» utelét eit ord. Grunnteksten seier at heile folket kom.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 39,
+   "confirmed": [
+    8
+   ],
+   "verse": "Eg er i dag svak, sjølv om eg er salva til konge. Desse mennene, sønene til Seruja, er for harde for meg. Måtte Herren løna den som gjer vondt, etter hans vondskap!»",
+   "type": "error",
+   "reason": "«Eg er enno svak» gav att det hebraiske ordet for «i dag» med «enno». Grunnteksten seier at David er svak i dag, ikkje at han framleis er det.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [
+  "nn 27: «i einsemd» → «på tomannshand»: «Einsemd» betyr ensomhet, mens grunnteksten sier at Joab ville snakke med Abner uforstyrret, på tomannshånd."
+ ],
+ "appliedAt": "2026-12-28T14:40:44.795Z",
+ "appliedSignature": "a4f79d700c82cee1"
+}

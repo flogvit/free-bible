@@ -1,0 +1,180 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:53:10.611Z",
+ "signature": "46da06f0a91c2fef",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 22,
+    "quote": "knivsakene",
+    "replacement": "knivene",
+    "type": "grammar",
+    "reason": "«Knivsakene» er ikke et etablert ord på bokmål; det hebraiske ordet betegner kniver eller vekesakser, altså «knivene»."
+   },
+   {
+    "text": "nb",
+    "verseId": 22,
+    "quote": "knivsakene",
+    "replacement": "knivene",
+    "type": "grammar",
+    "reason": "«Knivsakene» er ikke et etablert ord; grunnteksten nevner kniver til å stelle lampene med."
+   },
+   {
+    "text": "nb",
+    "verseId": 22,
+    "quote": "kannene",
+    "replacement": "skjeene",
+    "type": "error",
+    "reason": "Det hebraiske «kappot» betyr skjeer eller små skåler, ikke kanner."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "lysestaker",
+    "replacement": "lysestakar",
+    "type": "grammar",
+    "reason": "«Stake» er hankjønn og får -ar i ubunden fleirtal på nynorsk; -er er bokmål."
+   },
+   {
+    "verseId": 13,
+    "quote": "granateplene",
+    "replacement": "granateple",
+    "type": "grammar",
+    "reason": "«-eplene» er bokmålsbøying; her trengst ubunden fleirtal, som på nynorsk er «granateple»."
+   },
+   {
+    "verseId": 14,
+    "quote": "vognstolingane og vassfata på vognstolingane",
+    "replacement": "vognstella og vassfata på vognstella",
+    "type": "grammar",
+    "reason": "«Vognstoling» er ikkje eit etablert nynorsk ord; understellet til vassfata heiter «vognstell»."
+   },
+   {
+    "verseId": 21,
+    "quote": "ljossakene",
+    "replacement": "ljossaksene",
+    "type": "grammar",
+    "reason": "Skrivefeil: ordet er «ljossaks», i bunden fleirtal «ljossaksene», ikkje «sakene»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "lysestaker",
+    "replacement": "lysestakar",
+    "type": "grammar",
+    "reason": "«Lysestake» er hankjønn og heter «lysestakar» i ubestemt flertall på nynorsk; «lysestaker» er bokmål."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "to rader med granateplene",
+    "replacement": "to rader med granateple",
+    "type": "grammar",
+    "reason": "Feil form: her kreves ubestemt flertall «granateple», og «granateplene» er dessuten bokmålsbøyning."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "vognstolingane og vassfata på vognstolingane",
+    "replacement": "understella han laga, og vassfata han laga til å stå på understella",
+    "type": "error",
+    "reason": "«Vognstolingane» er et oppdiktet ord, og verbet «han laga», som står to ganger i grunnteksten, er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "ljossakene",
+    "replacement": "ljossaksene",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet er «saks», bestemt flertall «saksene», ikke «sakene»."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "skjeiene",
+    "replacement": "skeiene",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet heter «skei» på nynorsk, bestemt flertall «skeiene»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 22,
+   "confirmed": [
+    1,
+    2,
+    3
+   ],
+   "verse": "knivene, skålene, skjeene og ildpannene av rent gull. Og inngangen til huset – de indre dørene til Det aller helligste og dørene til tempelhallen – var av gull.",
+   "type": "error",
+   "reason": "«Kannene» var feil: det hebraiske ordet betyr skjeer eller små, grunne skåler, ikke kanner. «Knivsakene» er ikke et norsk ord; grunnteksten nevner kniver.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Han laga ti lysestakar av gull etter forskriftene for dei, og sette dei i tempelet, fem på høgre sida og fem på venstre sida.",
+   "type": "grammar",
+   "reason": "«Lysestaker» er bokmålsbøying. På nynorsk heiter det «lysestakar» i ubunden fleirtal.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "dei fire hundre granatepla til dei to nettverka, to rader med granateple til kvart nettverk, som dekte dei to kuleforma søylehovuda på søylene,",
+   "type": "grammar",
+   "reason": "«Granateplene» er bokmålsbøying, og her trengst ubunden fleirtal, som på nynorsk er «granateple».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    8
+   ],
+   "verse": "vognstella og vassfata på vognstella,",
+   "type": "grammar",
+   "reason": "«Vognstolingane» er ikkje eit norsk ord. Understellet som vassfata stod på, heiter «vognstell», i bunden fleirtal «vognstella».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    10,
+    11
+   ],
+   "verse": "blomsterprydnadene, lampene og ljossaksene av gull, alt av det finaste gull,",
+   "type": "grammar",
+   "reason": "«Ljossakene» var ein skrivefeil. Ordet er «ljossaks», i bunden fleirtal «ljossaksene».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    12
+   ],
+   "verse": "ljossløkkjarane, skålene, skeiene og glopannene av reint gull. Og inngangen til huset, dei indre dørene inn til Det høgheilage, og dørene til hovudhallen var av gull.",
+   "type": "grammar",
+   "reason": "«Skjeiene» var feil skrive. Ordet heiter «skei» på nynorsk, i bunden fleirtal «skeiene».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 14: «vognstolingane og vassfata på vognstolingane» → «understella han laga, og vassfata han laga til å stå på understella»: «Vognstolingane» er et oppdiktet ord, og verbet «han laga», som står to ganger i grunnteksten, er utelatt."
+ ],
+ "appliedAt": "2026-12-28T14:53:10.613Z",
+ "appliedSignature": "416108e0a1c93f17"
+}

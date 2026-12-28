@@ -119,7 +119,16 @@
     "bookId": 13,
     "chapterId": 5,
     "verseId": 16,
-    "text": "De bodde i Gilead, i Basan og dens nabobyer, og på alle Sarons beitemarker så langt de strakte seg."
+    "text": "De bodde i Gilead, i Basan og dets nabobyer, og på alle Sarons beitemarker så langt de strakte seg.",
+    "versions": [
+      {
+        "text": "De bodde i Gilead, i Basan og dens nabobyer, og på alle Sarons beitemarker så langt de strakte seg.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«dens nabobyer» hadde feil kjønn. Landskapsnavnet Basan er intetkjønn, så det skal hete «dets nabobyer».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 13,
@@ -201,13 +210,20 @@
     "bookId": 13,
     "chapterId": 5,
     "verseId": 27,
-    "text": "Levis sønner var Gersjom, Kehat og Merari.",
+    "text": "Levis sønner var Gersjon, Kehat og Merari.",
     "versions": [
       {
         "text": "Levis sønner var Gersjon, Kehat og Merari.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske 'גֵּרְשׁ֕וֹן' (Gershon) oversettes ofte som 'Gersjom' i norske bibeloversettelser for konsistens med andre steder i Krønikeboken, men 'Gersjon' er også en akseptabel form. Dette er en mindre uenighet om navneform."
+      },
+      {
+        "text": "Levis sønner var Gersjom, Kehat og Merari.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Gersjom» var feil navneform her. Grunnteksten har Gersjon i dette verset.",
+        "alternative": false
       }
     ]
   },

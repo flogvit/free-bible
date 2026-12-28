@@ -1,0 +1,116 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:47:50.228Z",
+ "signature": "6c52b07b56d10d49",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 12,
+    "quote": "sålast",
+    "replacement": "såast",
+    "type": "grammar",
+    "reason": "«Sålast» finst ikkje; passiv infinitiv av «så» heiter «såast»."
+   },
+   {
+    "verseId": 21,
+    "quote": "bønahalda",
+    "replacement": "bønfalla",
+    "type": "grammar",
+    "reason": "«Bønahalda» er ikkje ei offisiell nynorskform; verbet heiter «bønfalla»."
+   },
+   {
+    "verseId": 22,
+    "quote": "bønahalda",
+    "replacement": "bønfalla",
+    "type": "grammar",
+    "reason": "«Bønahalda» er ikkje ei offisiell nynorskform; verbet heiter «bønfalla»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "Så seier Herren over hærskarane:",
+    "replacement": "Så seier Herren:",
+    "type": "error",
+    "reason": "Grunnteksten har berre «Herren» i innleiinga her; «over hærskarane» er lagt til."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "Endå ein gong skal folkeslag koma",
+    "replacement": "Endå skal det skje at folkeslag skal koma",
+    "type": "error",
+    "reason": "Grunnteksten seier at det enno skal skje, ikkje at folkeslaga skal koma ein gong til."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "bønahalda",
+    "replacement": "bønfalla",
+    "type": "grammar",
+    "reason": "«Bønahalda» er ikkje ei gyldig form i dagens nynorske rettskriving; det heiter «bønfalla»."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "bønahalda",
+    "replacement": "bønfalla",
+    "type": "grammar",
+    "reason": "«Bønahalda» er ikkje ei gyldig form i dagens nynorske rettskriving; det heiter «bønfalla»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    1
+   ],
+   "verse": "Så seier Herren: Eg vender attende til Sion og vil bu midt i Jerusalem. Jerusalem skal kallast Sanningsbyen, og fjellet til Herren over hærskarane skal kallast Det heilage fjellet.",
+   "type": "error",
+   "reason": "I innleiinga stod det «Så seier Herren over hærskarane», men grunnteksten har berre «Herren» der. «Over hærskarane» høyrer til seinare i verset.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    2
+   ],
+   "verse": "For det skal såast i fred: Vintreet skal gje si frukt, jorda skal gje si avling, og himmelen skal gje si dogg. Eg skal la den resten som er att av dette folket, arva alt dette.",
+   "type": "grammar",
+   "reason": "«Sålast» er ikkje ei form av verbet «så», men høyrer til «såla» (setja sole på sko). Passiv infinitiv av «så» heiter «såast».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Dei som bur i éin by, skal gå til dei i ein annan og seia: Lat oss gå for å bønfalla Herren og søkja Herren over hærskarane! Eg vil òg gå!",
+   "type": "grammar",
+   "reason": "«Bønahalda» er ikkje eit gangbart nynorsk verb. Det heiter «bønfalla».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Mange folk og mektige nasjonar skal koma for å søkja Herren over hærskarane i Jerusalem og bønfalla Herren.",
+   "type": "grammar",
+   "reason": "«Bønahalda» er ikkje eit gangbart nynorsk verb. Det heiter «bønfalla».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 20: «Endå ein gong skal folkeslag koma» → «Endå skal det skje at folkeslag skal koma»: Grunnteksten seier at det enno skal skje, ikkje at folkeslaga skal koma ein gong til."
+ ],
+ "appliedAt": "2026-12-28T15:47:50.229Z",
+ "appliedSignature": "ccc87bf9b048f90e"
+}

@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:11:29.408Z",
+ "signature": "fcae79dc06d203bd",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 3,
+    "quote": "Jeg hater dem som viker av",
+    "replacement": "Jeg hater det de frafalne gjør",
+    "type": "error",
+    "reason": "Grunnteksten sier at det er gjerningen (עֲשֹׂה) salmisten hater, ikke personene; «gjør» er utelatt, og «det» i neste ledd mangler dermed noe å vise til."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "eit stort hjarte",
+    "replacement": "eit ovmodig hjarte",
+    "type": "error",
+    "reason": "Hebraisk «rechav levav» tyder her eit ovmodig, oppblåse hjarte, medan «eit stort hjarte» på norsk tyder at ein er raus og god, altså motsett meining."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "eit stort hjarte",
+    "replacement": "eit stolt hjarte",
+    "type": "error",
+    "reason": "Hebraisk «rechav levav» betyr her et hovmodig hjerte, mens «eit stort hjarte» på norsk betyr gavmild og god, altså det motsatte."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    3
+   ],
+   "verse": "Den som baktalar nesten sin i løynd, han vil eg gjera ende på. Den som har hovmodige augo og eit stolt hjarte, han toler eg ikkje.",
+   "type": "error",
+   "reason": "«Eit stort hjarte» tyder på norsk at ein er raus og god. Det hebraiske uttrykket tyder her eit stolt og oppblåse hjarte, altså nærast det motsette.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 3: «Jeg hater dem som viker av» → «Jeg hater det de frafalne gjør»: Grunnteksten sier at det er gjerningen (עֲשֹׂה) salmisten hater, ikke personene; «gjør» er utelatt, og «det» i neste ledd mangler dermed noe å vise til.",
+  "nn 5: «eit stort hjarte» → «eit ovmodig hjarte»: Hebraisk «rechav levav» tyder her eit ovmodig, oppblåse hjarte, medan «eit stort hjarte» på norsk tyder at ein er raus og god, altså motsett meining."
+ ],
+ "appliedAt": "2026-12-28T15:11:29.415Z",
+ "appliedSignature": "c9c44cf4d4aa72df"
+}

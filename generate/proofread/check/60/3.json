@@ -1,0 +1,163 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:12:39.781Z",
+ "signature": "61e229ddb744db9e",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 1,
+    "quote": "hustruenes livsførsel.",
+    "replacement": "hustruenes livsførsel,",
+    "type": "grammar",
+    "reason": "Punktum bryter av setningen, som fortsetter med liten forbokstav i vers 2 («når de ser …»)."
+   },
+   {
+    "verseId": 15,
+    "quote": "som er i dere.",
+    "replacement": "som er i dere,",
+    "type": "grammar",
+    "reason": "Punktum bryter av setningen, som fortsetter med liten forbokstav i vers 16 («men gjør det …»)."
+   },
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "livsførsel.",
+    "replacement": "livsførsel,",
+    "type": "grammar",
+    "reason": "Setningen fortsetter med «når de ser» i vers 2, så punktum her er feil tegnsetting."
+   },
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "hellige Kristus",
+    "replacement": "hellig Kristus",
+    "type": "grammar",
+    "reason": "Imperativ av verbet «hellige» er «hellig» på bokmål, ikke infinitivsformen."
+   },
+   {
+    "text": "nb",
+    "verseId": 16,
+    "quote": "men gjør det",
+    "replacement": "Men gjør det",
+    "type": "grammar",
+    "reason": "Vers 15 slutter med punktum, så den nye setningen må ha stor forbokstav."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "konene lever.",
+    "replacement": "konene lever,",
+    "type": "grammar",
+    "reason": "Setninga held fram i vers 2 («når dei ser …» med liten førebokstav), så punktumet deler setninga feil."
+   },
+   {
+    "verseId": 21,
+    "quote": "urenskap",
+    "replacement": "ureinskap",
+    "type": "grammar",
+    "reason": "«Urenskap» er ikkje nynorsk; ordet heiter «ureinskap», av «urein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "konene lever.",
+    "replacement": "konene lever,",
+    "type": "grammar",
+    "reason": "Setningen held fram med «når dei ser» i vers 2, så punktum her er feil teiknsetjing."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "slik pynta",
+    "replacement": "slik pynta òg",
+    "type": "error",
+    "reason": "Grunnteksten har «καὶ» (også), som er utelatt i nynorskteksten."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "urenskap",
+    "replacement": "ureinskap",
+    "type": "grammar",
+    "reason": "Ordet heter «ureinskap» på nynorsk, av «urein»; «urenskap» er ikke rett nynorsk."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "På samme måte skal dere hustruer underordne dere under deres egne menn, slik at selv om noen ikke adlyder Ordet, kan de bli vunnet uten ord gjennom hustruenes livsførsel,",
+   "type": "grammar",
+   "reason": "Punktumet etter «hustruenes livsførsel.» delte setningen feil, for den fortsetter i vers 2 med «når de ser». Det skal være komma.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    4
+   ],
+   "verse": "Men hellig Kristus som Herre i deres hjerter. Vær alltid klare til forsvar overfor enhver som ber dere om å forklare det håpet som er i dere.",
+   "type": "grammar",
+   "reason": "«hellige Kristus» hadde infinitivsformen av verbet der setningen er en oppfordring. Imperativ av «å hellige» er «hellig».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 16,
+   "confirmed": [
+    5
+   ],
+   "verse": "Men gjør det med mildhet og ærefrykt, og ha en god samvittighet. Slik skal de som baktaler dere, bli gjort til skamme – de som håner deres gode livsførsel i Kristus.",
+   "type": "grammar",
+   "reason": "Vers 15 slutter med punktum, så «men gjør det» begynner en ny setning og skal ha stor forbokstav.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "På same vis skal de, koner, underordna dykk under mennene dykkar, slik at sjølv om nokon ikkje lyder Ordet, kan dei bli vunne utan ord gjennom korleis konene lever,",
+   "type": "grammar",
+   "reason": "Punktumet etter «korleis konene lever.» delte setninga feil, for ho held fram i vers 2 med «når dei ser». Det skal vera komma.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    8
+   ],
+   "verse": "For slik pynta òg dei heilage kvinnene seg i gamle dagar, dei som sette si von til Gud og underordna seg mennene sine.",
+   "type": "error",
+   "reason": "«For slik pynta dei heilage kvinnene seg» utelét ordet «òg», som står i grunnteksten (καί) og knyter kvinnene i gamle dagar til dei som blir tala til.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Som eit motbilete frelser dåpen no òg dykk – ikkje som fjerning av ureinskap frå kroppen, men som ei vedkjenning til Gud frå eit godt samvit – gjennom Jesu Kristi oppstode.",
+   "type": "grammar",
+   "reason": "«urenskap» er ikkje ei nynorsk form. Ordet heiter «ureinskap», av «urein».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 15: «som er i dere.» → «som er i dere,»: Punktum bryter av setningen, som fortsetter med liten forbokstav i vers 16 («men gjør det …»)."
+ ],
+ "appliedAt": "2026-12-28T16:12:39.786Z",
+ "appliedSignature": "addf5f4b3a6433d6"
+}

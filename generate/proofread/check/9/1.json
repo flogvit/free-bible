@@ -1,0 +1,123 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:36:49.792Z",
+ "signature": "d8f7cfd217546376",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 5,
+    "quote": "en dobbelt del",
+    "replacement": "en dobbel del",
+    "type": "grammar",
+    "reason": "«Del» er hankjønn, så adjektivet skal ha formen «dobbel»; «dobbelt» er intetkjønn."
+   },
+   {
+    "text": "nb",
+    "verseId": 28,
+    "quote": "Og de tilba Herren der.",
+    "replacement": "Og han tilba Herren der.",
+    "type": "error",
+    "reason": "Verbet וַיִּשְׁתַּחוּ står i entall («han tilba»), i motsetning til flertallsformen i vers 19."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 8,
+    "quote": "kvifor gret du?",
+    "replacement": "kvifor græt du?",
+    "type": "grammar",
+    "reason": "Presens av «gråta» er «græt»; «gret» er preteritum, men Elkana spør kvifor ho græt no."
+   },
+   {
+    "verseId": 23,
+    "quote": "du har avvand han",
+    "replacement": "du har avvant han",
+    "type": "grammar",
+    "reason": "Etter «ha» skal supinum av «avvenja» stå i inkjekjønn: «har avvant»."
+   },
+   {
+    "verseId": 23,
+    "quote": "ho hadde avvand han",
+    "replacement": "ho hadde avvant han",
+    "type": "grammar",
+    "reason": "Etter «ha» skal supinum av «avvenja» stå i inkjekjønn: «hadde avvant»."
+   },
+   {
+    "verseId": 24,
+    "quote": "hadde avvand han",
+    "replacement": "hadde avvant han",
+    "type": "grammar",
+    "reason": "Etter «ha» skal supinum av «avvenja» stå i inkjekjønn: «hadde avvant»."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "kvifor gret du?",
+    "replacement": "kvifor græt du?",
+    "type": "grammar",
+    "reason": "Presens av «gråta» er «græt»; «gret» er preteritum, men Elkana spør i presens."
+   },
+   {
+    "text": "nn",
+    "verseId": 28,
+    "quote": "Difor gjev eg han no til Herren.",
+    "replacement": "Difor gjev også eg han til Herren.",
+    "type": "error",
+    "reason": "«Også eg» (וְגַם אָנֹכִי) er utelate, og «no» er lagt til utan grunnlag i grunnteksten."
+   },
+   {
+    "text": "nn",
+    "verseId": 28,
+    "quote": "Og dei tilbad Herren der.",
+    "replacement": "Og han tilbad Herren der.",
+    "type": "error",
+    "reason": "Verbet וַיִּשְׁתַּחוּ står i eintal («han tilbad»), i motsetnad til fleirtalsforma i vers 19."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Elkana, mannen hennar, sa til henne: «Hanna, kvifor græt du? Kvifor et du ikkje? Kvifor er hjarta ditt så tungt? Er ikkje eg meir verd for deg enn ti søner?»",
+   "type": "grammar",
+   "reason": "«Kvifor gret du» hadde verbet i preteritum, men Elkana spør kvifor Hanna græt no. Presens av «gråta» er «græt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 23,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Elkana, mannen hennar, sa til henne: «Gjer det som er godt i augo dine. Bli heime til du har avvant han. Måtte berre Herren oppfylla ordet sitt.» Så vart kvinna heime og amma sonen sin til ho hadde avvant han.",
+   "type": "grammar",
+   "reason": "«Har avvand» og «hadde avvand» hadde feil form av verbet. Etter «ha» skal det stå «avvant».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 24,
+   "confirmed": [
+    7
+   ],
+   "verse": "Då ho hadde avvant han, tok ho han med seg opp saman med tre oksar, ein efa mjøl og ein skinnsekk med vin. Ho førte han til Herrens hus i Sjilo, og guten var endå liten.",
+   "type": "grammar",
+   "reason": "«Hadde avvand» hadde feil form av verbet. Etter «ha» skal det stå «avvant».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 5: «en dobbelt del» → «en dobbel del»: «Del» er hankjønn, så adjektivet skal ha formen «dobbel»; «dobbelt» er intetkjønn.",
+  "nb 28: «Og de tilba Herren der.» → «Og han tilba Herren der.»: Verbet וַיִּשְׁתַּחוּ står i entall («han tilba»), i motsetning til flertallsformen i vers 19.",
+  "nn 28: «Difor gjev eg han no til Herren.» → «Difor gjev også eg han til Herren.»: «Også eg» (וְגַם אָנֹכִי) er utelate, og «no» er lagt til utan grunnlag i grunnteksten.",
+  "nn 28: «Og dei tilbad Herren der.» → «Og han tilbad Herren der.»: Verbet וַיִּשְׁתַּחוּ står i eintal («han tilbad»), i motsetnad til fleirtalsforma i vers 19."
+ ],
+ "appliedAt": "2026-12-28T14:36:49.793Z",
+ "appliedSignature": "4e9b5f03a3df49e6"
+}

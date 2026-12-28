@@ -1,0 +1,88 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:29:21.860Z",
+ "signature": "837fddf1a47fbbcb",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 21,
+    "quote": "det du bygger for ham",
+    "replacement": "det du bygger deg",
+    "type": "error",
+    "reason": "Grunnteksten har «lakh» («for deg»), ikke «for ham»; hvem alteret bygges for, er endret."
+   },
+   {
+    "text": "nb",
+    "verseId": 21,
+    "quote": "det du bygger for ham",
+    "replacement": "det du bygger deg",
+    "type": "error",
+    "reason": "Grunnteksten har «lakh» («for deg»), ikke «for ham»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "fei påske",
+    "replacement": "feir påske",
+    "type": "grammar",
+    "reason": "Feilskriven imperativ: «fei» kjem av «feia» (sopa), medan imperativ av «feira» er «feir»."
+   },
+   {
+    "verseId": 22,
+    "quote": "nokon steinstøtte",
+    "replacement": "noka steinstøtte",
+    "type": "grammar",
+    "reason": "«Støtte» er hokjønn på nynorsk, så det må heita «noka steinstøtte»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "fei påske",
+    "replacement": "feir påske",
+    "type": "grammar",
+    "reason": "Skrivefeil: imperativ av «feira» er «feir», mens «fei» kommer av «feia» (å sope)."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 21,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Du skal ikke plante noen Asjera, noe slags tre, ved siden av Herren din Guds alter, det du bygger deg.",
+   "type": "error",
+   "reason": "Det sto «det du bygger for ham», men grunnteksten sier «for deg», ikke «for ham».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Ta vare på abib-månaden og feir påske for Herren din Gud, for i abib-månaden førte Herren din Gud deg ut frå Egypt om natta.",
+   "type": "grammar",
+   "reason": "Det stod «fei påske», men «fei» kjem av «feia» (sopa). Imperativ av «feira» er «feir».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    5
+   ],
+   "verse": "Du skal ikkje reisa noka steinstøtte, for det hatar Herren din Gud.",
+   "type": "grammar",
+   "reason": "Det stod «nokon steinstøtte», men «steinstøtte» er hokjønn, så det skal heita «noka steinstøtte».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:29:21.861Z",
+ "appliedSignature": "dc7f9ea407ee13a5"
+}

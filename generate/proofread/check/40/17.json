@@ -1,0 +1,126 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:50:22.045Z",
+ "signature": "e3fc3e4e603d0df0",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 20,
+    "quote": "umulig for dere.»",
+    "replacement": "umulig for dere.",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for Jesu tale fortsetter i vers 21."
+   },
+   {
+    "verseId": 21,
+    "quote": "bønn og faste.",
+    "replacement": "bønn og faste.»",
+    "type": "grammar",
+    "reason": "Verset er fortsatt Jesu tale, så det avsluttende anførselstegnet hører hjemme her og ikke i vers 20."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 19,
+    "quote": "driva det ut",
+    "replacement": "driva han ut",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «demonen» (hankjønn, omtala som «han» i vers 18) og må difor vera «han», ikkje «det»."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "driva det ut",
+    "replacement": "driva han ut",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «demonen» (hankjønn, «han fór ut» i vers 18) og skal være «han», ikke «det»."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "Er det borna sine eller",
+    "replacement": "Er det sønene deira eller",
+    "type": "error",
+    "reason": "Grunnteksten har «sønnene» (υἱῶν), samme ord som i vers 26, ikke «barna», og «sine» kan ikke vise tilbake til kongene når subjektet er «det»."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "«Jau,» sa han.",
+    "replacement": "«Jau», sa han.",
+    "type": "grammar",
+    "reason": "Kommaet skal stå etter det avsluttende anførselstegnet på norsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 26,
+    "quote": "framande,» sa",
+    "replacement": "framande», sa",
+    "type": "grammar",
+    "reason": "Kommaet skal stå etter det avsluttende anførselstegnet på norsk."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 20,
+   "confirmed": [
+    1
+   ],
+   "verse": "Han sa til dem: «På grunn av deres svake tro. Sannelig, jeg sier dere: Om dere har tro som et sennepsfrø, kan dere si til dette fjellet: 'Flytt deg herfra dit bort!' – og det skal flytte seg. Ingenting skal være umulig for dere.",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «umulig for dere.» avsluttet Jesu tale for tidlig. Talen fortsetter i vers 21.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 21,
+   "confirmed": [
+    2
+   ],
+   "verse": "Men dette slaget farer ikke ut uten ved bønn og faste.»",
+   "type": "grammar",
+   "reason": "Verset hører med til Jesu tale, men det avsluttende anførselstegnet manglet etter «bønn og faste.»",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Då gjekk læresveinane til Jesus i einrom og spurde: «Kvifor kunne ikkje vi driva han ut?»",
+   "type": "grammar",
+   "reason": "I «driva det ut» viste «det» til «demonen» i vers 18. Det ordet er hankjønn og er omtala som «han» der, så pronomenet må vera «han».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "«Jau», sa han. Då han kom inn i huset, kom Jesus han i forkjøpet og sa: «Kva meiner du, Simon? Kven er det kongane på jorda krev toll og skatt av? Er det sønene deira eller dei framande?»",
+   "type": "error",
+   "reason": "Grunnteksten har «søner», same ordet som i svaret i vers 26, men her stod det «borna sine», og «sine» kunne ikkje visa til kongane i denne setninga. I «Jau,» stod kommaet dessutan innanfor hermeteiknet.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 26,
+   "confirmed": [
+    7
+   ],
+   "verse": "Då han svara: «Av dei framande», sa Jesus til han: «Då er sønene frie.",
+   "type": "grammar",
+   "reason": "I «Av dei framande,» stod kommaet innanfor hermeteiknet. På norsk skal det stå etter det avsluttande hermeteiknet.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:50:22.047Z",
+ "appliedSignature": "66eb0f317c75a6bd"
+}

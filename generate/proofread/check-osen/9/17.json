@@ -1,0 +1,61 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:15:36.833Z",
+ "signature": "04ea8708b9dda140",
+ "findings": {
+  "en": [
+   {
+    "verseId": 36,
+    "quote": "the living God.",
+    "replacement": "the living God.\"",
+    "type": "grammar",
+    "reason": "David's speech, opened in verse 34, is never closed before the narrator resumes in verse 37 with \"David went on,\" and a new opening quotation mark."
+   },
+   {
+    "verseId": 39,
+    "quote": "he said to Saul, \"I'm not used to them.\"",
+    "replacement": "he said to Saul, \"because I'm not used to them.\"",
+    "type": "grammar",
+    "reason": "Two independent clauses are joined only by a comma across the speech tag (a comma splice), and the original's connecting \"for\" (כִּי) has been left out.",
+    "text": "en"
+   },
+   {
+    "verseId": 52,
+    "quote": "the entrance of Gath",
+    "replacement": "the entrance of the valley",
+    "type": "error",
+    "reason": "The Hebrew here reads גַיְא, \"valley,\" not Gath; \"Gath\" follows the Septuagint rather than the given original, which names Gath only later in the verse.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 36,
+   "confirmed": [
+    1
+   ],
+   "verse": "Your servant has killed both lion and bear, and this uncircumcised Philistine will be like one of them, because he has defied the armies of the living God.\"",
+   "type": "grammar",
+   "reason": "David's speech, which opens in verse 34, was never closed after \"the living God.\" before the narrator resumes in verse 37. The closing quotation mark has been added.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 39,
+   "confirmed": [
+    2
+   ],
+   "verse": "David strapped Saul's sword over the tunic and tried to walk, but he was not used to it. \"I cannot go in these,\" he said to Saul, \"because I'm not used to them.\" So he took them off.",
+   "type": "grammar",
+   "reason": "\"I cannot go in these,\" and \"I'm not used to them\" are two complete sentences that were joined only by a comma. The connecting word \"because,\" which the Hebrew also has, now joins them.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 52: «the entrance of Gath» → «the entrance of the valley»: The Hebrew here reads גַיְא, \"valley,\" not Gath; \"Gath\" follows the Septuagint rather than the given original, which names Gath only later in the verse."
+ ],
+ "appliedAt": "2026-12-28T16:15:36.837Z",
+ "appliedSignature": "d6afb8c077cbd19d"
+}

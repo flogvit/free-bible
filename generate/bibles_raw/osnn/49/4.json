@@ -57,7 +57,7 @@
     "bookId": 49,
     "chapterId": 4,
     "verseId": 9,
-    "text": "Men kva tyder «han steig opp» utan at han òg har stege ned til dei lågare delane av jorda?",
+    "text": "Men kva tyder «han steig opp» utan at han òg har stige ned til dei lågare delane av jorda?",
     "versions": [
       {
         "text": "Men kva tyder «han steig opp» om det ikkje er at han òg steig ned til dei lågare delane av jorda?",
@@ -68,6 +68,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Grammatisk: «utan at han òg steig ned» bryt med tidslogikken i setninga. «Utan at» krev typisk perfektum ('har stege ned') for å uttrykkja at nedstigninga er ein føresetnad for oppstigninga. Men dette er ein mindre merknad, og den noverande formuleringa er forståeleg."
+      },
+      {
+        "text": "Men kva tyder «han steig opp» utan at han òg har stege ned til dei lågare delane av jorda?",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «har stege ned» var verbet «stiga» bøygd feil. Etter «har» heiter det «stige».",
+        "alternative": false
       }
     ]
   },
@@ -81,7 +88,16 @@
     "bookId": 49,
     "chapterId": 4,
     "verseId": 11,
-    "text": "Og han gav nokre til å vera apostlar, nokre til profetar, nokre til evangelistar, nokre til hyrdingar og lærarar."
+    "text": "Og han gav nokre til å vera apostlar, nokre til profetar, nokre til evangelistar, nokre til hyrdingar og lærarar,",
+    "versions": [
+      {
+        "text": "Og han gav nokre til å vera apostlar, nokre til profetar, nokre til evangelistar, nokre til hyrdingar og lærarar.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det stod punktum etter «hyrdingar og lærarar», men setninga held fram i vers 12 med «for å utrusta dei heilage». Difor skal det vera komma.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 49,
@@ -101,7 +117,16 @@
     "bookId": 49,
     "chapterId": 4,
     "verseId": 13,
-    "text": "Slik skal vi alle nå fram til einskap i trua og i kjennskapen til Guds Son, til mogen manndom, til det fulle målet av Kristi fylde."
+    "text": "til vi alle når fram til einskap i trua og i kjennskapen til Guds Son, til mogen manndom, til det fulle målet av Kristi fylde.",
+    "versions": [
+      {
+        "text": "Slik skal vi alle nå fram til einskap i trua og i kjennskapen til Guds Son, til mogen manndom, til det fulle målet av Kristi fylde.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Slik skal vi alle nå fram» gav ikkje att ordet «til» (inntil) i grunnteksten, som seier kor lenge tenesta skal vara. Setninga frå vers 12 held dessutan fram her.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 49,

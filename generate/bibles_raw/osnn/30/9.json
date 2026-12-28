@@ -47,13 +47,20 @@
     "bookId": 30,
     "chapterId": 9,
     "verseId": 5,
-    "text": "Herren Gud Sebaot, han som rører ved jorda så ho smeltar og alle som bur på henne, sørgjer – ho stig som Nilen og søkk som elva i Egypt.",
+    "text": "Herren Gud Sebaot, han som rører ved jorda så ho smeltar og alle som bur på henne, sørgjer – heile jorda stig som Nilen og søkk som elva i Egypt.",
     "versions": [
       {
         "text": "Herren Gud Sebaot, han som rører ved jorda så ho skjelv og alle som bur på henne, sørgjer – ho stig som Nilen og søkk som elva i Egypt.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Det hebraiske וַתָּמוֹג tyder 'smeltar' eller 'løyser seg opp', ikkje 'skjelv'. Verbet מוג handlar om å smelta/løysa seg opp. 'Skjelv' (רעש) er eit anna hebraisk ord. Å omsetja med 'smeltar' er meir presist."
+      },
+      {
+        "text": "Herren Gud Sebaot, han som rører ved jorda så ho smeltar og alle som bur på henne, sørgjer – ho stig som Nilen og søkk som elva i Egypt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«ho stig som Nilen» utelét ordet «heile», som står i grunnteksten: Det er heile jorda som stig og søkk.",
+        "alternative": false
       }
     ]
   },
@@ -79,7 +86,7 @@
     "bookId": 30,
     "chapterId": 9,
     "verseId": 9,
-    "text": "For sjå, eg gjev påbod og skal sikta Israels hus mellom alle folkeslaga, slik ein siktar med ei sikt, men ikkje ei steinkorn skal falla til jorda.",
+    "text": "For sjå, eg gjev påbod og skal sikta Israels hus mellom alle folkeslaga, slik ein siktar med ei sikt, men ikkje eit steinkorn skal falla til jorda.",
     "versions": [
       {
         "text": "For sjå, eg gjev påbod og skal sikta Israels hus mellom alle folkeslaga, slik ein siktar med ei sikt, men ikkje eit korn skal falla til jorda.",
@@ -90,6 +97,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Forma 'ei steinkornet' er grammatisk feil på nynorsk. Anten 'ei steinkorn' (ubunden form) eller 'steinkornet' (bunden form), men ikkje begge samstundes."
+      },
+      {
+        "text": "For sjå, eg gjev påbod og skal sikta Israels hus mellom alle folkeslaga, slik ein siktar med ei sikt, men ikkje ei steinkorn skal falla til jorda.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«ei steinkorn» hadde feil kjønn på artikkelen. «Korn» er inkjekjønn, så det skal heita «eit steinkorn».",
+        "alternative": false
       }
     ]
   },

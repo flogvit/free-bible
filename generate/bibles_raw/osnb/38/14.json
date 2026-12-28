@@ -3,13 +3,20 @@
     "bookId": 38,
     "chapterId": 14,
     "verseId": 1,
-    "text": "Se, det kommer en dag for Herren, da byttet ditt skal deles midt iblant deg.",
+    "text": "Se, det kommer en dag for Herren, da byttet ditt skal deles i din midte.",
     "versions": [
       {
         "text": "Se, en dag kommer for Herren, da byttet som er tatt fra deg, skal deles midt iblant deg.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Hebraisk שְׁלָלֵךְ betyr 'ditt bytte' eller 'byttet ditt' (2. person suffiks), ikke 'byttet som er tatt fra deg'. Teksten adresserer Jerusalem og sier at byttet (som er plyndret fra henne) skal bli fordelt innenfor henne. 'Byttet ditt' er mer bokstavelig. I tillegg er 'det kommer en dag' mer naturlig norsk."
+      },
+      {
+        "text": "Se, det kommer en dag for Herren, da byttet ditt skal deles midt iblant deg.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Midt iblant deg» var feil språk, for «iblant» krever flertall og kan ikke stå til entallsordet «deg», som her er byen Jerusalem.",
+        "alternative": false
       }
     ]
   },
@@ -35,7 +42,7 @@
     "bookId": 38,
     "chapterId": 14,
     "verseId": 5,
-    "text": "Dere skal flykte gjennom min fjellkløft, for fjellkløften skal nå helt til Asal. Dere skal flykte slik dere flyktet fra jordskjelvet i Judas kong Ussias dager. Da skal Herren min Gud komme, og alle de hellige med deg.",
+    "text": "Dere skal flykte gjennom min fjellkløft, for fjellkløften skal nå helt til Asal. Dere skal flykte slik dere flyktet fra jordskjelvet i de dagene da Ussia var konge i Juda. Da skal Herren min Gud komme, og alle de hellige med deg.",
     "versions": [
       {
         "text": "Dere skal flykte gjennom min fjellkløft, for fjellkløften skal nå helt til Asal. Dere skal flykte slik dere flyktet fra jordskjelvet i Judas kong Ussias dager. Da skal Herren min Gud komme, og alle de hellige med deg.",
@@ -46,6 +53,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske עִמָּֽךְ er tydelig 2. person 'med deg'. Endringen fra 'deg' til 'ham' i versjonshistorikken begrunnes med at det er lettere å lese, men det endrer faktisk den profetiske tiltaleformen som er viktig i originalen. Profeten henvender seg direkte til Gud i 2. person, noe som er en bevisst retorisk vending. MERK: Jeg ser at dette ble bevisst endret, men rettferdiggjøringen om 'liten tilpasning' skjuler at det er en faktisk innholdsmessig endring. Likevel, siden dette allerede er bevisst revidert, kan dette ignoreres."
+      },
+      {
+        "text": "Dere skal flykte gjennom min fjellkløft, for fjellkløften skal nå helt til Asal. Dere skal flykte slik dere flyktet fra jordskjelvet i Judas kong Ussias dager. Da skal Herren min Gud komme, og alle de hellige med deg.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«I Judas kong Ussias dager» var ugrammatisk, for kortformen «kong» kan ikke stå etter genitiven «Judas».",
+        "alternative": false
       }
     ]
   },
@@ -166,13 +180,20 @@
     "bookId": 38,
     "chapterId": 14,
     "verseId": 18,
-    "text": "Og hvis Egypts slekt ikke drar opp og ikke kommer – over dem som ikke får regn – skal plagen ramme dem, den plagen Herren slår de folkeslagene med som ikke drar opp for å feire løvhyttefesten.",
+    "text": "Og hvis Egypts slekt ikke drar opp og ikke kommer, skal det heller ikke komme regn over dem. Da skal plagen ramme dem, den plagen Herren slår de folkeslagene med som ikke drar opp for å feire løvhyttefesten.",
     "versions": [
       {
         "text": "Og hvis Egypts slekt ikke drar opp og ikke kommer, skal plagen ramme dem – den plagen Herren slår de folkeslagene med som ikke drar opp for å feire løvhyttefesten.",
         "type": "error",
         "severity": "major",
         "explanation": "Verset har en spesiell konstruksjon: וְלֹא עֲלֵיהֶם refererer tilbake til v.17 om at regn ikke skal komme over dem. Den hebraiske teksten inneholder en implisitt referanse til straffen fra v.17 (mangel på regn) som deretter utvides med plagen. Nåværende oversettelse utelater denne koblingen. Alternativt kan frasen forstås som at Egypt (som ikke er avhengig av regn, men av Nilen) i stedet vil rammes av plagen. Oversettelsen bør gjøre denne nyansen tydeligere."
+      },
+      {
+        "text": "Og hvis Egypts slekt ikke drar opp og ikke kommer – over dem som ikke får regn – skal plagen ramme dem, den plagen Herren slår de folkeslagene med som ikke drar opp for å feire løvhyttefesten.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Innskuddet «– over dem som ikke får regn –» brøt setningen og gjorde det uteblitte regnet til en beskrivelse av folket. I grunnteksten er det en følge av at de ikke drar opp.",
+        "alternative": false
       }
     ]
   },

@@ -1,0 +1,98 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:13:06.158Z",
+ "signature": "1d13013cbf110675",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "Simon Peter",
+    "replacement": "Simeon Peter",
+    "type": "error",
+    "reason": "Grunnteksten har navneformen Συμεών (Simeon), ikke Simon."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 4,
+    "quote": "øydeleggjinga",
+    "replacement": "øydelegginga",
+    "type": "grammar",
+    "reason": "Substantivet heiter «øydelegging» på nynorsk, utan j framfor -ing."
+   },
+   {
+    "verseId": 13,
+    "quote": "denne kroppstelt-bustad",
+    "replacement": "dette teltet",
+    "type": "grammar",
+    "reason": "«Kroppstelt-bustad» er eit oppdikta ord og manglar dessutan bunden form etter «denne»; grunnteksten har berre «dette teltet»."
+   },
+   {
+    "verseId": 20,
+    "quote": "Inga profeti",
+    "replacement": "Ingen profeti",
+    "type": "grammar",
+    "reason": "«Profeti» er ikkje hokjønn, så «inga» er feil kjønnsform; vers 21 har hankjønn, «nokon profeti»."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "denne kroppstelt-bustad",
+    "replacement": "dette teltet",
+    "type": "grammar",
+    "reason": "«Kroppstelt-bustad» er eit oppdikta ord, og substantivet manglar bunden form etter «denne»; grunnteksten har berre «dette teltet»."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "Inga profeti",
+    "replacement": "Ingen profeti",
+    "type": "grammar",
+    "reason": "«Profeti» er ikkje hokjønn på nynorsk, så det skal heita «ingen profeti», slik vers 21 har «nokon profeti»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 4,
+   "confirmed": [
+    2
+   ],
+   "verse": "Gjennom dette har han gjeve oss dei dyrebare og overlag store lovnadene, så de ved dei kan få del i guddomleg natur, etter at de har flydd frå den øydelegginga som er i verda på grunn av lysta.",
+   "type": "grammar",
+   "reason": "«Øydeleggjinga» var feil skrive. Substantivet heiter «øydelegging» på nynorsk, utan j framfor -ing.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Eg meiner det er rett, så lenge eg er i dette teltet, å vekkja dykk med påminning.",
+   "type": "grammar",
+   "reason": "«Denne kroppstelt-bustad» mangla bunden form etter «denne», og «kroppstelt-bustad» er ikkje eit vanleg norsk ord. Grunnteksten har berre «dette teltet».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Framfor alt skal de vita dette: Ingen profeti i Skrifta kjem til av eiga tyding.",
+   "type": "grammar",
+   "reason": "«Inga profeti» hadde feil kjønn. «Profeti» er hankjønn på nynorsk og skal ha «ingen», slik vers 21 har «nokon profeti».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 1: «Simon Peter» → «Simeon Peter»: Grunnteksten har navneformen Συμεών (Simeon), ikke Simon."
+ ],
+ "appliedAt": "2026-12-28T16:13:06.166Z",
+ "appliedSignature": "f85613d0b53eac7b"
+}

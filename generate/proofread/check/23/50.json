@@ -1,0 +1,105 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:25:49.989Z",
+ "signature": "5686edf7ad0a1075",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 10,
+    "quote": "sin tjeners røst",
+    "replacement": "hans tjeners røst",
+    "type": "error",
+    "reason": "«Sin» viser tilbake til subjektet «hvem», slik at tjeneren blir den gudfryktiges egen; grunnteksten mener Herrens tjener, altså «hans»."
+   },
+   {
+    "text": "nb",
+    "verseId": 10,
+    "quote": "sin tjeners røst",
+    "replacement": "hans tjeners røst",
+    "type": "error",
+    "reason": "«Sin» viser tilbake til «hvem», men grunnteksten taler om Herrens tjener, så det må være «hans»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "mi trugsmål",
+    "replacement": "mitt trugsmål",
+    "type": "grammar",
+    "reason": "«Trugsmål» er inkjekjønn, så eigedomsordet må vera «mitt»."
+   },
+   {
+    "verseId": 11,
+    "quote": "gjerdar dykk",
+    "replacement": "gyrder dykk",
+    "type": "error",
+    "reason": "«Gjerda» tyder å setja opp gjerde; grunnteksten har «binda om seg, væpna seg», som heiter «gyrda»."
+   },
+   {
+    "verseId": 11,
+    "quote": "de har tend",
+    "replacement": "de har tent",
+    "type": "grammar",
+    "reason": "Etter «har» skal supinum stå i inkjekjønnsforma «tent», ikkje «tend»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "med mi trugsmål",
+    "replacement": "med mitt trugsmål",
+    "type": "grammar",
+    "reason": "«Trugsmål» er inkjekjønn, så eigedomsordet skal vera «mitt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "har tend",
+    "replacement": "har tent",
+    "type": "grammar",
+    "reason": "Etter «har» skal supinum av «tenna» vera «tent», ikkje den bøygde partisippforma «tend»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 10,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Hvem blant dere frykter Herren og lyder hans tjeners røst? Den som vandrer i mørke og ikke har noe lys, la ham stole på Herrens navn og støtte seg til sin Gud.",
+   "type": "error",
+   "reason": "«Sin tjeners røst» viste tilbake til «hvem», slik at tjeneren ble den gudfryktiges egen. Grunnteksten taler om Herrens tjener, derfor «hans tjeners røst».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Kvifor var det ingen der då eg kom? Kvifor svara ingen då eg ropa? Er handa mi for kort til å fria ut? Eller har eg ikkje kraft til å berga? Sjå, med mitt trugsmål tørkar eg ut havet, eg gjer elvane til ørken. Fiskane rotnar fordi det ikkje finst vatn, og dei døyr av torste.",
+   "type": "grammar",
+   "reason": "«Mi trugsmål» hadde feil kjønn. «Trugsmål» er inkjekjønn, så det heiter «mitt trugsmål».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    5,
+    6,
+    7
+   ],
+   "verse": "Sjå, alle de som tenner eld og gyrder dykk med gneistrar: Gå i lyset av dykkar eigen eld og mellom gneistrane de har tent! Frå mi hand skal dette koma over dykk: De skal leggja dykk ned i pine.",
+   "type": "error",
+   "reason": "«Gjerdar dykk» tyder å setja gjerde kring seg, men grunnteksten seier å binda om seg, altså «gyrder dykk». «Har tend» var òg feil form; etter «har» heiter det «tent».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:25:49.991Z",
+ "appliedSignature": "427dcd34e7cda9fc"
+}

@@ -1,0 +1,51 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:28:02.510Z",
+ "signature": "e719c5a7fd41625c",
+ "findings": {
+  "en": [
+   {
+    "verseId": 9,
+    "quote": "will possess it",
+    "replacement": "will possess them",
+    "type": "grammar",
+    "reason": "The singular pronoun \"it\" does not agree with its only antecedent, the plural \"my mountains.\""
+   },
+   {
+    "verseId": 20,
+    "quote": "Never again will there be an infant",
+    "replacement": "Never again will there be in her an infant",
+    "type": "error",
+    "reason": "The Hebrew word for \"from there\" (מִשָּׁם), which ties the promise to Jerusalem, is left out, since \"there\" in \"will there be\" does not indicate a place.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 9,
+   "confirmed": [
+    1
+   ],
+   "verse": "I will bring forth offspring from Jacob, and from Judah those who will possess my mountains. My chosen ones will possess them, and my servants will dwell there.",
+   "type": "grammar",
+   "reason": "The singular \"it\" in \"will possess it\" did not agree with \"my mountains,\" the only words it could refer to. It now reads \"will possess them.\"",
+   "oldDefensible": true
+  },
+  {
+   "text": "en",
+   "verseId": 20,
+   "confirmed": [
+    2
+   ],
+   "verse": "Never again will there be in that city an infant who lives but a few days, or an old man who does not live out his years. The one who dies at a hundred will be thought a mere youth, and the sinner who reaches only a hundred will be considered cursed.",
+   "type": "error",
+   "reason": "The old wording, \"Never again will there be an infant,\" left out the Hebrew word for \"from there,\" which ties the promise to Jerusalem. \"In that city\" restores it.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:28:02.511Z",
+ "appliedSignature": "8664941714c3f13b"
+}

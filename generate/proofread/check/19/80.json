@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:10:03.242Z",
+ "signature": "ba930f48c4823edd",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "rykkja",
+    "replacement": "ryka",
+    "type": "error",
+    "reason": "«Rykkja» tyder å nappa eller dra brått; grunnteksten har עָשַׁן, «ryka» (gje frå seg røyk)."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "rykkja av vreide",
+    "replacement": "ryka av vreide",
+    "type": "grammar",
+    "reason": "Feil ord: «rykkja» betyr å nappe eller dra brått, mens grunnteksten har «ryke» (gi fra seg røyk), på nynorsk «ryka»."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "den planten",
+    "replacement": "den planta",
+    "type": "grammar",
+    "reason": "«Plante» er hunkjønn på nynorsk, så bestemt form er «planta», ikke «planten»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Herre Gud Sebaot, kor lenge vil du ryka av vreide mot bøna til folket ditt?",
+   "type": "error",
+   "reason": "«Rykkja» tyder å nappa eller dra brått, men grunnteksten har eit ord for å gje frå seg røyk. Rett ord er «ryka», så «rykkja av vreide» er retta til «ryka av vreide».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 16: «den planten» → «den planta»: «Plante» er hunkjønn på nynorsk, så bestemt form er «planta», ikke «planten»."
+ ],
+ "appliedAt": "2026-12-28T15:10:03.259Z",
+ "appliedSignature": "394344d070a703f3"
+}

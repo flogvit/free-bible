@@ -101,11 +101,18 @@
     "bookId": 40,
     "chapterId": 13,
     "verseId": 14,
-    "text": "På dem blir Jesajas profeti oppfylt, den som sier: «Dere skal høre og høre, men ikke forstå, og se og se, men ikke oppfatte.",
+    "text": "På dem blir Jesajas profeti oppfylt, den som sier: 'Dere skal høre og høre, men ikke forstå, og se og se, men ikke oppfatte.",
     "versions": [
       {
         "text": "På dem blir Jesajas profeti oppfylt, den som sier: Dere skal høre og høre, men ikke forstå, og se og se, men ikke oppfatte.",
         "explanation": "Sitatet fra Jesaja bør ha anførselstegn for å markere at det er et direkte sitat. Sitatet fortsetter i vers 15, så kun åpnende anførselstegn her."
+      },
+      {
+        "text": "På dem blir Jesajas profeti oppfylt, den som sier: «Dere skal høre og høre, men ikke forstå, og se og se, men ikke oppfatte.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Sitatet fra Jesaja står inne i Jesu tale, men «Dere skal høre» åpnet med samme anførselstegn som selve talen. Et sitat i sitatet skal ha enkle anførselstegn, som i vers 27–30.",
+        "alternative": false
       }
     ]
   },
@@ -113,11 +120,18 @@
     "bookId": 40,
     "chapterId": 13,
     "verseId": 15,
-    "text": "For dette folkets hjerte er blitt sløvt, og med ørene hører de tungt, og øynene sine har de lukket, så de ikke ser med øynene og hører med ørene og forstår med hjertet og vender om, så jeg kan helbrede dem.»",
+    "text": "For dette folkets hjerte er blitt sløvt, og med ørene hører de tungt, og øynene sine har de lukket, så de ikke ser med øynene og hører med ørene og forstår med hjertet og vender om, så jeg kan helbrede dem.'",
     "versions": [
       {
         "text": "For dette folkets hjerte er blitt sløvt, og med ørene hører de tungt, og øynene sine har de lukket, så de ikke ser med øynene og hører med ørene og forstår med hjertet og vender om, så jeg kan helbrede dem.",
         "explanation": "Sitatet fra Jesaja som startet i vers 14 avsluttes her, og trenger avsluttende anførselstegn."
+      },
+      {
+        "text": "For dette folkets hjerte er blitt sløvt, og med ørene hører de tungt, og øynene sine har de lukket, så de ikke ser med øynene og hører med ørene og forstår med hjertet og vender om, så jeg kan helbrede dem.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Etter «helbrede dem.» sto det et dobbelt anførselstegn, som om Jesu tale var slutt. Her slutter bare sitatet fra Jesaja, og det skal lukkes med enkelt anførselstegn.",
+        "alternative": false
       }
     ]
   },
@@ -149,13 +163,20 @@
     "bookId": 40,
     "chapterId": 13,
     "verseId": 20,
-    "text": "Det som ble sådd på steingrunn, er den som hører ordet og straks tar imot det med glede,",
+    "text": "Det som ble sådd på steingrunn, er den som hører ordet og straks tar imot det med glede.",
     "versions": [
       {
         "text": "Det som ble sådd på steingrunn, er den som hører ordet og straks tar imot det med glede.",
         "type": "grammar",
         "severity": "major",
         "explanation": "Setningen avsluttes med punktum, men den fortsetter i neste vers med liten forbokstav («men han har ingen rot»), så tegnsettingen blir feil.",
+        "alternative": false
+      },
+      {
+        "text": "Det som ble sådd på steingrunn, er den som hører ordet og straks tar imot det med glede,",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Verset sluttet med komma etter «med glede,», men neste vers begynner en ny setning med stor forbokstav. Her skal det være punktum.",
         "alternative": false
       }
     ]
@@ -176,11 +197,18 @@
     "bookId": 40,
     "chapterId": 13,
     "verseId": 23,
-    "text": "Men det som ble sådd i den gode jorden, er den som hører ordet og forstår det. Han bærer frukt: hundre ganger, seksti ganger, tretti ganger.»",
+    "text": "Men det som ble sådd i den gode jorden, er den som hører ordet og forstår det. Han bærer frukt: den ene hundre ganger, den andre seksti ganger, den tredje tretti ganger.»",
     "versions": [
       {
         "text": "Men det som ble sådd i den gode jorden, er den som hører ordet og forstår det. Han bærer frukt: noe hundre ganger, noe seksti ganger, noe tretti ganger.»",
         "explanation": "Lignelsen avsluttes her, men åpnende anførselstegn er i vers 3. Vurder også at «noe» gjentas tre ganger, noe som kan være litt tungt. Gresk bruker bare «ὃ μὲν... ὃ δὲ... ὃ δὲ» (den ene... den andre... den andre) uten ordet «noe». Dette er dog en stilistisk vurdering og kan beholdes for konsistens med vers 8."
+      },
+      {
+        "text": "Men det som ble sådd i den gode jorden, er den som hører ordet og forstår det. Han bærer frukt: hundre ganger, seksti ganger, tretti ganger.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Han bærer frukt: hundre ganger, seksti ganger, tretti ganger» lød som om samme person bar alle tre mengdene. Grunnteksten fordeler dem: én bærer hundre ganger, en annen seksti, en annen tretti.",
+        "alternative": false
       }
     ]
   },
@@ -366,7 +394,7 @@
     "bookId": 40,
     "chapterId": 13,
     "verseId": 43,
-    "text": "Da skal de rettferdige skinne som solen i sin Fars rike. Den som har ører, la ham høre!»",
+    "text": "Da skal de rettferdige skinne som solen i sin Fars rike. Den som har ører, la ham høre!",
     "versions": [
       {
         "text": "Da skal de rettferdige skinne som solen i sin Fars rike. Den som har ører, hør!",
@@ -377,6 +405,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "For konsistens med vers 9, som bruker samme greske uttrykk (ὁ ἔχων ὦτα ἀκουέτω) og som ble endret til 'la ham høre' for å bevare imperativ 3. person. Samme begrunnelse gjelder her."
+      },
+      {
+        "text": "Da skal de rettferdige skinne som solen i sin Fars rike. Den som har ører, la ham høre!»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Anførselstegnet etter «la ham høre!» lukket talen for tidlig. Jesus taler videre uten avbrudd i vers 44.",
+        "alternative": false
       }
     ]
   },
@@ -384,11 +419,18 @@
     "bookId": 40,
     "chapterId": 13,
     "verseId": 44,
-    "text": "«Himmelriket er likt en skatt som var gjemt i en åker. En mann fant den og gjemte den igjen. I sin glede gikk han bort og solgte alt han eide, og kjøpte den åkeren.",
+    "text": "Himmelriket er likt en skatt som var gjemt i en åker. En mann fant den og gjemte den igjen. I sin glede gikk han bort og solgte alt han eide, og kjøpte den åkeren.",
     "versions": [
       {
         "text": "Himmelriket er likt en skatt som var gjemt i en åker. En mann fant den og gjemte den igjen. I sin glede gikk han bort og solgte alt han eide, og kjøpte den åkeren.",
         "explanation": "Det mangler åpnende anførselstegn. Dette er starten på en ny lignelse Jesus forteller."
+      },
+      {
+        "text": "«Himmelriket er likt en skatt som var gjemt i en åker. En mann fant den og gjemte den igjen. I sin glede gikk han bort og solgte alt han eide, og kjøpte den åkeren.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Anførselstegnet foran «Himmelriket» åpnet talen på nytt, enda det er den samme talen som begynte i vers 37.",
+        "alternative": false
       }
     ]
   },
@@ -452,11 +494,18 @@
     "bookId": 40,
     "chapterId": 13,
     "verseId": 50,
-    "text": "og kaste dem i ildovnen. Der skal de gråte og skjære tenner.»",
+    "text": "og kaste dem i ildovnen. Der skal de gråte og skjære tenner.",
     "versions": [
       {
         "text": "og kaste dem i ildovnen. Der skal de gråte og skjære tenner.",
         "explanation": "Det mangler et avsluttende anførselstegn. Jesu tale som startet i vers 44 (eller eventuelt vers 47) avsluttes her før spørsmålet i vers 51."
+      },
+      {
+        "text": "og kaste dem i ildovnen. Der skal de gråte og skjære tenner.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Anførselstegnet etter «skjære tenner.» lukket talen for tidlig. Jesus taler videre i vers 51.",
+        "alternative": false
       }
     ]
   },
@@ -464,7 +513,16 @@
     "bookId": 40,
     "chapterId": 13,
     "verseId": 51,
-    "text": "«Har dere forstått alt dette?» De svarte: «Ja.»"
+    "text": "Har dere forstått alt dette?» De svarte: «Ja.»",
+    "versions": [
+      {
+        "text": "«Har dere forstått alt dette?» De svarte: «Ja.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Anførselstegnet foran «Har dere» åpnet talen på nytt, enda Jesus fortsetter å tale fra vers 50.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -496,7 +554,7 @@
     "bookId": 40,
     "chapterId": 13,
     "verseId": 54,
-    "text": "Han kom til hjembyen sin og underviste dem i synagogen deres, så de ble slått av undring og sa: «Hvor har han denne visdommen fra, og disse kraftgjerningene?»",
+    "text": "Han kom til hjembyen sin og underviste dem i synagogen deres, så de ble slått av undring og sa: «Hvor har han denne visdommen fra, og disse kraftgjerningene?",
     "versions": [
       {
         "text": "Han kom til hjembyen sin og underviste dem i synagogen deres, så de ble slått av undring og sa: «Hvor har han denne visdommen fra, og disse mektige gjerningene?",
@@ -505,6 +563,13 @@
       {
         "text": "Han kom til hjembyen sin og underviste dem i synagogen deres, så de ble slått av undring og sa: «Hvor har han denne visdommen fra, og disse mektige gjerningene?»",
         "explanation": "αἱ δυνάμεις refererer spesifikt til 'kraftgjerninger' eller 'underfulle gjerninger' - mirakler som demonstrerer guddommelig kraft. 'Kraftgjerninger' er mer presist enn 'mektige gjerninger' og er en etablert bibelterm."
+      },
+      {
+        "text": "Han kom til hjembyen sin og underviste dem i synagogen deres, så de ble slått av undring og sa: «Hvor har han denne visdommen fra, og disse kraftgjerningene?»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Anførselstegnet etter «kraftgjerningene?» lukket talen for tidlig. Det folket sier, fortsetter til slutten av vers 56.",
+        "alternative": false
       }
     ]
   },
@@ -512,11 +577,18 @@
     "bookId": 40,
     "chapterId": 13,
     "verseId": 55,
-    "text": "«Er ikke dette tømmermannens sønn? Heter ikke moren hans Maria, og brødrene hans Jakob, Josef, Simon og Judas?",
+    "text": "Er ikke dette tømmermannens sønn? Heter ikke moren hans Maria, og brødrene hans Jakob, Josef, Simon og Judas?",
     "versions": [
       {
         "text": "Er ikke dette tømmermannens sønn? Heter ikke moren hans Maria, og brødrene hans Jakob, Josef, Simon og Judas?",
         "explanation": "Vers 55-56 er en fortsettelse av sitatet som startet i vers 54. Vers 55 mangler innledende anførselstegn for å vise at dette fortsatt er folkets tale. Alternativt kan man utelate anførselstegn helt i v.55-56 siden sitatet fortsetter fra v.54, men da må v.54 ikke ha avsluttende anførselstegn."
+      },
+      {
+        "text": "«Er ikke dette tømmermannens sønn? Heter ikke moren hans Maria, og brødrene hans Jakob, Josef, Simon og Judas?",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Anførselstegnet foran «Er ikke dette» åpnet talen på nytt, enda det er den samme talen som begynte i vers 54.",
+        "alternative": false
       }
     ]
   },

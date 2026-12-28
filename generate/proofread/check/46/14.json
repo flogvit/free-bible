@@ -1,0 +1,98 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:04:41.951Z",
+ "signature": "71691afc251b8353",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 6,
+    "quote": "hvilken nytte vil jeg være for dere",
+    "replacement": "til hvilken nytte vil jeg være for dere",
+    "type": "grammar",
+    "reason": "Uttrykket heter «være til nytte for noen»; preposisjonen «til» mangler."
+   },
+   {
+    "verseId": 11,
+    "quote": "og den som taler vil være",
+    "replacement": "og den som taler, vil være",
+    "type": "grammar",
+    "reason": "Det mangler komma etter den innskutte leddsetningen «som taler»."
+   },
+   {
+    "verseId": 37,
+    "quote": "er Herrens bud",
+    "replacement": "er fra Herren",
+    "type": "error",
+    "reason": "Ordet «bud» er lagt til; grunnteksten her har bare κυρίου ἐστίν, «er Herrens / fra Herren», mens «bud» (ἐντολή) bygger på en annen lesemåte."
+   },
+   {
+    "text": "nb",
+    "verseId": 11,
+    "quote": "den som taler vil være",
+    "replacement": "den som taler, vil være",
+    "type": "grammar",
+    "reason": "Det mangler obligatorisk komma etter den innskutte relativsetningen."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "Det finst så mange",
+    "replacement": "Det finst kanskje så mange",
+    "type": "error",
+    "reason": "Atterhaldet «εἰ τύχοι» (kanskje, truleg) er utelate."
+   },
+   {
+    "text": "nn",
+    "verseId": 39,
+    "quote": "Difor, søsken,",
+    "replacement": "Difor, mine søsken,",
+    "type": "error",
+    "reason": "Eigedomsordet «μου» (mine) er utelate."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 6,
+   "confirmed": [
+    1
+   ],
+   "verse": "Brødre og søstre, om jeg nå kommer til dere og taler i tunger, hvilken nytte vil dere ha av meg hvis jeg ikke taler til dere med åpenbaring, kunnskap, profeti eller undervisning?",
+   "type": "grammar",
+   "reason": "«Hvilken nytte vil jeg være for dere» er ikke riktig norsk, for det heter «være til nytte for noen» eller «ha nytte av noen». Setningen er rettet til «hvilken nytte vil dere ha av meg».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 11,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Men om jeg ikke forstår betydningen av språket, vil jeg være som en utlending for den som taler, og den som taler, vil være som en utlending for meg.",
+   "type": "grammar",
+   "reason": "I «den som taler vil være» manglet det komma etter leddsetningen «som taler».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    5
+   ],
+   "verse": "Det finst kanskje så mange slags språk i verda, og ingen av dei er utan meining.",
+   "type": "error",
+   "reason": "«Det finst så mange slags språk» utelét atterhaldet i grunnteksten (εἰ τύχοι, «kanskje»). Det er no teke med.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 37: «er Herrens bud» → «er fra Herren»: Ordet «bud» er lagt til; grunnteksten her har bare κυρίου ἐστίν, «er Herrens / fra Herren», mens «bud» (ἐντολή) bygger på en annen lesemåte.",
+  "nn 39: «Difor, søsken,» → «Difor, mine søsken,»: Eigedomsordet «μου» (mine) er utelate."
+ ],
+ "appliedAt": "2026-12-28T16:04:41.955Z",
+ "appliedSignature": "cc849f650eae6a72"
+}

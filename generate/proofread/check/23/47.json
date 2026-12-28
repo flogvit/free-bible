@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:25:43.172Z",
+ "signature": "30f3a37014bc8f8b",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "på eit augeblink",
+    "replacement": "på ein augeblink",
+    "type": "grammar",
+    "reason": "«Augeblink» er hankjønn i nynorsk, så artikkelen skal vera «ein»."
+   },
+   {
+    "verseId": 14,
+    "quote": "elden brenn dei opp",
+    "replacement": "elden brenner dei opp",
+    "type": "grammar",
+    "reason": "Med objekt skal verbet «brenna» bøyast svakt (brenner, brende); «brenn» er den sterke forma utan objekt."
+   },
+   {
+    "verseId": 14,
+    "quote": "ingen glo",
+    "replacement": "inga glo",
+    "type": "grammar",
+    "reason": "«Glo» er hokjønn, så det skal heita «inga glo»."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "elden brenn dei opp",
+    "replacement": "elden brenner dei opp",
+    "type": "grammar",
+    "reason": "Verbet har objekt her, og transitivt «brenne» er svakt på nynorsk og heiter «brenner» i presens; «brenn» høyrer til det intransitive, sterke verbet."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    1
+   ],
+   "verse": "Men begge desse tinga skal koma over deg på ein augeblink, på ein einaste dag: tap av born og enkjestand. I fullt mål skal dei koma over deg, trass i alle trolldomskunstane dine og dei mange magiske formlane dine.",
+   "type": "grammar",
+   "reason": "Det stod «på eit augeblink», men «augeblink» er hankjønn på nynorsk og skal ha artikkelen «ein».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    2,
+    3,
+    4
+   ],
+   "verse": "Sjå, dei er som halm, elden brenner dei opp. Dei kan ikkje berga livet sitt frå flammen. Det er inga glo å varma seg ved, ingen eld å sitja framfor.",
+   "type": "grammar",
+   "reason": "Det stod «elden brenn dei opp», men når verbet har objekt, heiter det «brenner» i presens. Det stod òg «ingen glo», men «glo» er hokjønn og skal ha «inga».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:25:43.174Z",
+ "appliedSignature": "e2ba1da649d5334f"
+}

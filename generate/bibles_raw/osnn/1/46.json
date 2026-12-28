@@ -117,7 +117,7 @@
     "bookId": 1,
     "chapterId": 46,
     "verseId": 15,
-    "text": "Dette var sønene til Lea, som ho fødde til Jakob i Paddan-Aram, og dessutan Dina, dotter hans. Alle som stamma frå henne, var trettitre i talet.",
+    "text": "Dette var sønene til Lea, som ho fødde til Jakob i Paddan-Aram, og dessutan Dina, dotter hans. Alle desse sønene og døtrene hans var trettitre i talet.",
     "versions": [
       {
         "text": "Dette var sønene til Lea, som ho fødde til Jakob i Paddan-Aram, og dessutan Dina, dotter hans. Talet på søner og døtrer var trettitre.",
@@ -128,6 +128,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "For konsistens med dei andre samandragsversa (v. 18, 22, 25) som alle bruker formuleringa 'X i talet', bør ein leggja til 'i talet' etter 'trettitre'. Dette gjev ein meir einskapleg stil i ættelistene."
+      },
+      {
+        "text": "Dette var sønene til Lea, som ho fødde til Jakob i Paddan-Aram, og dessutan Dina, dotter hans. Alle som stamma frå henne, var trettitre i talet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Det stod «Alle som stamma frå henne», men grunnteksten seier «sønene hans og døtrene hans», altså Jakobs.",
+        "alternative": false
       }
     ]
   },
@@ -245,11 +252,18 @@
     "bookId": 1,
     "chapterId": 46,
     "verseId": 29,
-    "text": "Josef spente for vogna si og drog opp for å møta Israel, far sin, i Gosen. Då han såg han, kasta han seg om halsen hans og gret lenge ved halsen hans.",
+    "text": "Josef spente for vogna si og drog opp for å møta Israel, far sin, i Gosen. Då han synte seg for han, kasta han seg om halsen hans og gret lenge ved halsen hans.",
     "versions": [
       {
         "text": "Josef spente for vogna si og drog opp for å møta Israel, far sin, i Gosen. Då han møtte han, kasta han seg om halsen hans og gret lenge ved halsen hans.",
         "explanation": "Det hebraiske 'wayyērāʾ ʾēlāyw' betyr 'og han såg han' eller 'då han fekk sjå han'. 'Då han møtte han' er ei tolking, men 'då han såg han' er meir direkte og fangar det emosjonelle augeblinken betre."
+      },
+      {
+        "text": "Josef spente for vogna si og drog opp for å møta Israel, far sin, i Gosen. Då han såg han, kasta han seg om halsen hans og gret lenge ved halsen hans.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Det stod «Då han såg han», men grunnteksten seier at Josef synte seg for far sin, ikkje at han såg han.",
+        "alternative": false
       }
     ]
   },

@@ -1,0 +1,134 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:18:50.648Z",
+ "signature": "62bd15f9cde0dc26",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 17,
+    "quote": "nådelokk",
+    "replacement": "soningslokk",
+    "type": "error",
+    "reason": "Samme hebraiske ord (kapporet) er gjengitt med «soningslokket» i vers 18–22, så «nådelokk» her får det til å høres ut som en annen gjenstand."
+   },
+   {
+    "text": "nb",
+    "verseId": 17,
+    "quote": "nådelokk",
+    "replacement": "soningslokk",
+    "type": "error",
+    "reason": "Samme hebraiske ord (kapporet) gjengis med «soningslokket» i vers 18–22, så «nådelokk» får det til å høres ut som en annen gjenstand."
+   },
+   {
+    "text": "nb",
+    "verseId": 27,
+    "quote": "Like under listen",
+    "replacement": "Tett ved listen",
+    "type": "error",
+    "reason": "Grunnteksten (le'ummat) sier at ringene skal sitte tett ved listen, ikke under den."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 18,
+    "quote": "driven arbeid",
+    "replacement": "drive arbeid",
+    "type": "grammar",
+    "reason": "«Arbeid» er inkjekjønn, så partisippet må heita «drive», slik det står i vers 36."
+   },
+   {
+    "verseId": 31,
+    "quote": "driven arbeid",
+    "replacement": "drive arbeid",
+    "type": "grammar",
+    "reason": "«Arbeid» er inkjekjønn, så partisippet må heita «drive», slik det står i vers 36."
+   },
+   {
+    "verseId": 29,
+    "quote": "haldast drikkoffer",
+    "replacement": "hellast drikkoffer",
+    "type": "error",
+    "reason": "Grunnteksten har «hella ut» (יֻסַּךְ), ikkje «halda»; drikkofferet skal hellast ut med kara."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "I driven arbeid",
+    "replacement": "I drive arbeid",
+    "type": "grammar",
+    "reason": "«Arbeid» er inkjekjønn på nynorsk, så partisippet skal vere «drive», slik det står i vers 36."
+   },
+   {
+    "text": "nn",
+    "verseId": 29,
+    "quote": "haldast drikkoffer",
+    "replacement": "hellast ut drikkoffer",
+    "type": "error",
+    "reason": "Grunnteksten seier at drikkofferet skal hellast ut; «haldast» kjem av «halda» og gjev feil meining."
+   },
+   {
+    "text": "nn",
+    "verseId": 31,
+    "quote": "I driven arbeid",
+    "replacement": "I drive arbeid",
+    "type": "grammar",
+    "reason": "«Arbeid» er inkjekjønn på nynorsk, så partisippet skal vere «drive», slik det står i vers 36."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 17,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Du skal lage et soningslokk av rent gull, to og en halv alen langt og en og en halv alen bredt.",
+   "type": "error",
+   "reason": "Det sto «nådelokk» her, men «soningslokket» i vers 18–22, enda grunnteksten har samme ord (kapporet) hele veien. Det kunne høres ut som to forskjellige gjenstander.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Du skal laga to kjerubar av gull. I drive arbeid skal du laga dei, ved begge endane av soningsloket.",
+   "type": "grammar",
+   "reason": "Det stod «driven arbeid», men «arbeid» er inkjekjønn, og då heiter det «drive arbeid», slik det står i vers 36.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 29,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Du skal laga fata, skålene, kannene og begera som det skal hellast ut drikkoffer med. Av reint gull skal du laga dei.",
+   "type": "error",
+   "reason": "Det stod «haldast drikkoffer», men grunnteksten seier at drikkofferet skal hellast ut. «Haldast» kjem av «halda» og gav feil meining.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 31,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Du skal laga ein lysestake av reint gull. I drive arbeid skal lysestaken lagast. Foten, stammen, begera, knoppane og blomane skal vera i eitt med han.",
+   "type": "grammar",
+   "reason": "Det stod «driven arbeid», men «arbeid» er inkjekjønn, og då heiter det «drive arbeid», slik det står i vers 36.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 27: «Like under listen» → «Tett ved listen»: Grunnteksten (le'ummat) sier at ringene skal sitte tett ved listen, ikke under den."
+ ],
+ "appliedAt": "2026-12-28T14:18:50.649Z",
+ "appliedSignature": "e34cd42b21788153"
+}

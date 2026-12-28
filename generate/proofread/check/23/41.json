@@ -1,0 +1,124 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:25:16.407Z",
+ "signature": "af0f9378a741882e",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "myrte",
+    "replacement": "myrt",
+    "type": "grammar",
+    "reason": "Planten heter «myrt» i offisiell bokmålsrettskrivning, ikke «myrte»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "Han gjer sverda deira til støv og bogane til fykande halm.",
+    "replacement": "Sverdet hans gjer dei til støv, og bogen hans gjer dei til fykande halm.",
+    "type": "error",
+    "reason": "Grunnteksten har «hans sverd» og «hans boge» (eintal), ikkje våpna til fiendane."
+   },
+   {
+    "verseId": 7,
+    "quote": "glatter",
+    "replacement": "glattar",
+    "type": "grammar",
+    "reason": "Verbet «glatta» er a-verb på nynorsk og heiter «glattar» i presens; «glatter» er bokmål."
+   },
+   {
+    "verseId": 15,
+    "quote": "ei ny og kvass treskjeslegde",
+    "replacement": "ein ny og kvass treskjeslede",
+    "type": "grammar",
+    "reason": "«Slegde» er ikkje rett ordform; ordet er «slede», som er hankjønn."
+   },
+   {
+    "verseId": 16,
+    "quote": "spreie",
+    "replacement": "spreia",
+    "type": "grammar",
+    "reason": "Infinitiven har e-ending, medan teksten elles har a-infinitiv («kasta», «føra», «jubla»)."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "Han gjer sverda deira til støv og bogane til fykande halm.",
+    "replacement": "Sverdet hans gjer dei til støv, bogen hans gjer dei til fykande halm.",
+    "type": "error",
+    "reason": "Grunnteksten har «hans sverd» og «hans boge», altså våpna til den som blir vekt, ikkje våpna til fiendane."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "glatter",
+    "replacement": "glattar",
+    "type": "grammar",
+    "reason": "Verbet «glatte» er a-verb på nynorsk og heiter «glattar» i presens; «glatter» er bokmål."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "ei ny og kvass treskjeslegde",
+    "replacement": "ein ny og kvass treskjeslede",
+    "type": "grammar",
+    "reason": "«Slegde» er ikkje eit gyldig ord; det heiter «slede», som er hankjønn."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "spreie",
+    "replacement": "spreia",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv elles (kasta, føra, jubla), så e-infinitiven «spreie» bryt med bøyingsmønsteret."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    1
+   ],
+   "verse": "Jeg vil plante sedertre i ørkenen, akasie, myrt og oliventre. Jeg vil sette sypress, platantre og buksbom sammen i ødemarken,",
+   "type": "grammar",
+   "reason": "Formen «myrte» finnes ikke i bokmålsrettskrivningen. Planten heter «myrt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Handverkaren set mot i gullsmeden, han som glattar med hammar, i han som slår på ambolten. Han seier om loddinga: «Ho er god!» Og dei fester avguden med spikrar så han ikkje skal falla.",
+   "type": "grammar",
+   "reason": "«Glatter» er ikkje presens av verbet på nynorsk. Verbet «glatta» heiter «glattar» i presens.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Sjå, eg gjer deg til ein ny og kvass treskjeslede med mange taggar. Du skal treskja fjell og knusa dei og gjera haugar til agner.",
+   "type": "grammar",
+   "reason": "«Treskjeslegde» er ei feilskriving, for reiskapen er ein slede. «Slede» er hankjønn, så «ei ny og kvass» må òg bli «ein ny og kvass».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 2: «Han gjer sverda deira til støv og bogane til fykande halm.» → «Sverdet hans gjer dei til støv, og bogen hans gjer dei til fykande halm.»: Grunnteksten har «hans sverd» og «hans boge» (eintal), ikkje våpna til fiendane.",
+  "nn 2: «Han gjer sverda deira til støv og bogane til fykande halm.» → «Sverdet hans gjer dei til støv, bogen hans gjer dei til fykande halm.»: Grunnteksten har «hans sverd» og «hans boge», altså våpna til den som blir vekt, ikkje våpna til fiendane.",
+  "nn 16: «spreie» → «spreia»: Infinitiven har e-ending, medan teksten elles har a-infinitiv («kasta», «føra», «jubla»).",
+  "nn 16: «spreie» → «spreia»: Teksten bruker a-infinitiv elles (kasta, føra, jubla), så e-infinitiven «spreie» bryt med bøyingsmønsteret."
+ ],
+ "appliedAt": "2026-12-28T15:25:16.430Z",
+ "appliedSignature": "ddfcf1e0f82d0aa9"
+}

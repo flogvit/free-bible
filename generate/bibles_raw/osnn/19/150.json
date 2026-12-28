@@ -45,11 +45,18 @@
     "bookId": 19,
     "chapterId": 150,
     "verseId": 5,
-    "text": "Lovsyng han med tonande cymbalar, lovsyng han med rungjande cymbalar!",
+    "text": "Lovsyng han med tonande cymbalar, lovsyng han med rungande cymbalar!",
     "versions": [
       {
         "text": "Lovsyng han med klingande cymbalar, lovsyng han med rungjande cymbalar!",
         "explanation": "Det hebraiske צִלְצְלֵי־שָׁמַע refererer til cymbaler med klar/tydelig lyd (שָׁמַע = høre), mens צִלְצְלֵי תְרוּעָה refererer til cymbaler med kraftig/høylydt lyd. 'Klingande' og 'rungjande' er begge gode, men 'tonande' for den første typen kan skape bedre kontrast og variasjon. Dette er imidlertid en mindre preferanse."
+      },
+      {
+        "text": "Lovsyng han med tonande cymbalar, lovsyng han med rungjande cymbalar!",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Forma «rungjande» finst ikkje i nynorsk. Verbet heiter «runga», utan j, og då heiter det «rungande».",
+        "alternative": false
       }
     ]
   },
@@ -57,11 +64,18 @@
     "bookId": 19,
     "chapterId": 150,
     "verseId": 6,
-    "text": "Lat alt som andar, lovsynga Gud! Halleluja!",
+    "text": "Lat alt som andar, lovsynga Herren! Halleluja!",
     "versions": [
       {
         "text": "Lat alt som andar, lovsynga Herren! Halleluja!",
         "explanation": "Det hebraiske יָהּ (Jah) er ei kortform av JHVH, men her i poetisk kontekst passar «Gud» betre for konsistens med vers 1 («Lovsyng Gud»). Alternativt kan «Herren» behaldast, men «Gud» skapar betre inclusio med opninga av salmen."
+      },
+      {
+        "text": "Lat alt som andar, lovsynga Gud! Halleluja!",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har gudsnamnet Jah, som svarar til «Herren». Den gamle teksten hadde «Gud», som er eit anna ord i grunnteksten (vers 1).",
+        "alternative": false
       }
     ]
   }

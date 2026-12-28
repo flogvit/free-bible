@@ -85,13 +85,20 @@
     "bookId": 10,
     "chapterId": 11,
     "verseId": 9,
-    "text": "Men Uria la seg ved inngangen til kongens palass sammen med sin herres tjenere. Han gikk ikke ned til huset sitt.",
+    "text": "Men Uria la seg ved inngangen til kongens palass sammen med alle sin herres tjenere. Han gikk ikke ned til huset sitt.",
     "versions": [
       {
         "text": "Men Uria la seg ved inngangen til kongens palass sammen med alle sin herres tjenere. Han gikk ikke ned til huset sitt.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Hebraisk כָּל־עַבְדֵי אֲדֹנָיו betyr 'alle sin herres tjenere'. 'Alle sin herres' er grammatisk korrekt, men litt klossete. I den nåværende versjonen står det imidlertid 'alle sin herres tjenere' som er akseptabelt – det mer alvorlige problemet er at ordstillingen 'alle sin herres' er dårlig bokmål. 'Sin herres tjenere' (uten 'alle') eller 'alle tjenerne til sin herre' ville vært bedre, men den enkleste løsningen er å fjerne 'alle' da det ikke endrer vesentlig mening."
+      },
+      {
+        "text": "Men Uria la seg ved inngangen til kongens palass sammen med sin herres tjenere. Han gikk ikke ned til huset sitt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Den gamle teksten hadde bare «sammen med sin herres tjenere». Grunnteksten sier «alle» tjenerne, og dette ordet var utelatt.",
+        "alternative": false
       }
     ]
   },

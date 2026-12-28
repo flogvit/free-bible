@@ -1,0 +1,105 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:01:13.652Z",
+ "signature": "14f39d342ac2c305",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 25,
+    "quote": "turr halmstrå",
+    "replacement": "turt halmstrå",
+    "type": "grammar",
+    "reason": "«Halmstrå» er inkjekjønn, så adjektivet må ha forma «turt»."
+   },
+   {
+    "verseId": 28,
+    "quote": "Og det smuldrar bort",
+    "replacement": "Og han smuldrar bort",
+    "type": "error",
+    "reason": "Grunnteksten har «han» (וְהוּא), om mennesket som går til grunne, ikkje eit upersonleg «det»."
+   },
+   {
+    "verseId": 28,
+    "quote": "mòll",
+    "replacement": "møll",
+    "type": "grammar",
+    "reason": "«Mòll» er feilstava; rett nynorsk form er «møll»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "auga mitt",
+    "replacement": "auget mitt",
+    "type": "grammar",
+    "reason": "«Auge» er inkjekjønn og heiter «auget» i bunden form eintal; «auga» er fleirtal og høver ikkje til «mitt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "turr halmstrå",
+    "replacement": "turt halmstrå",
+    "type": "grammar",
+    "reason": "«Halmstrå» er inkjekjønn, så adjektivet må ha forma «turt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 28,
+    "quote": "Og det smuldrar",
+    "replacement": "Og han smuldrar",
+    "type": "error",
+    "reason": "Grunnteksten har «han» (hebraisk hu) om mennesket, ikkje eit upersonleg «det»."
+   },
+   {
+    "text": "nn",
+    "verseId": 28,
+    "quote": "mòll",
+    "replacement": "møll",
+    "type": "grammar",
+    "reason": "«Mòll» er feil skrivemåte; insektet heiter «møll» på nynorsk."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    1
+   ],
+   "verse": "Sjå, alt dette har auget mitt sett, øyret mitt har høyrt det og forstått det.",
+   "type": "grammar",
+   "reason": "«auga mitt» blanda fleirtalsforma «auga» med eintalsordet «mitt». Bunden form eintal er «auget».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Vil du skremma eit blad som vert drive av vinden, vil du jaga etter turt halmstrå?",
+   "type": "grammar",
+   "reason": "«turr halmstrå» hadde feil bøying av adjektivet. «Halmstrå» er inkjekjønn og krev forma «turt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 28,
+   "confirmed": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "verse": "Og han smuldrar bort som det som rotnar, som eit klesplagg som møll har ete.",
+   "type": "error",
+   "reason": "«Og det smuldrar bort» gjorde utsegna upersonleg, men grunnteksten har «han», om mennesket som går til grunne. «mòll» var dessutan feilskrive for «møll».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:01:13.657Z",
+ "appliedSignature": "21d6e5143f43fc67"
+}

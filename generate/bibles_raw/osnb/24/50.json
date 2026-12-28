@@ -151,11 +151,18 @@
     "bookId": 24,
     "chapterId": 50,
     "verseId": 23,
-    "text": "Hvor ble hammeren over hele jorden hogd av og knust! Hvor ble Babel til en ødemark blant folkene!",
+    "text": "Å, hvor hammeren over hele jorden er hogd av og knust! Å, hvor Babel er blitt til en ødemark blant folkene!",
     "versions": [
       {
         "text": "Å, at hammeren over hele jorden er hogd av og knust! Å, at Babel er blitt til en ødemark blant folkene!",
         "explanation": "אֵיךְ er et utropsspørsmål som betyr 'hvordan/hvor' og uttrykker forbauselse. 'Å, at' gir feil inntrykk av et ønske. Det hebraiske uttrykker sjokkert undring over Babels fall."
+      },
+      {
+        "text": "Hvor ble hammeren over hele jorden hogd av og knust! Hvor ble Babel til en ødemark blant folkene!",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Hvor ble hammeren …» og «Hvor ble Babel …» leses som spørsmål om sted. Grunnteksten har utrop om hvordan hammeren er knust og Babel lagt øde.",
+        "alternative": false
       }
     ]
   },
@@ -207,7 +214,16 @@
     "bookId": 24,
     "chapterId": 50,
     "verseId": 30,
-    "text": "Derfor skal hennes unge menn falle på hennes torg, og alle hennes krigsmenn skal ties den dagen, sier Herren."
+    "text": "Derfor skal hennes unge menn falle på hennes torg, og alle hennes krigsmenn skal bringes til taushet den dagen, sier Herren.",
+    "versions": [
+      {
+        "text": "Derfor skal hennes unge menn falle på hennes torg, og alle hennes krigsmenn skal ties den dagen, sier Herren.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«skal ties» er feil om personer, for «tie» kan ikke brukes slik i passiv. Meningen er at krigsmennene blir brakt til taushet.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 24,

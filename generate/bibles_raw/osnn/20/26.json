@@ -39,13 +39,20 @@
     "bookId": 20,
     "chapterId": 26,
     "verseId": 6,
-    "text": "Den som sender bod med ein dåre, det er som å hogga av sine eigne føter og drikka vald.",
+    "text": "Å senda bod med ein dåre, det er som å hogga av sine eigne føter og drikka vald.",
     "versions": [
       {
         "text": "Den som sender bod med ein dåre, høgg av sine eigne føter og drikk vald.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Setningsstrukturen er litt brå utan samanlikningsleddet. Ved å leggje til 'det er som å' vert det tydelegare at dette er eit biletleg uttrykk, noko som gjer teksten meir forståeleg for lesaren."
+      },
+      {
+        "text": "Den som sender bod med ein dåre, det er som å hogga av sine eigne føter og drikka vald.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Setninga hang ikkje saman: «Den som sender bod» er ein person og kan ikkje takast opp att med «det er som å hogga».",
+        "alternative": false
       }
     ]
   },
@@ -161,11 +168,18 @@
     "bookId": 20,
     "chapterId": 26,
     "verseId": 19,
-    "text": "slik er den som sviker nesten sin og seier: «Eg spøkte jo berre!»",
+    "text": "slik er den som svik nesten sin og seier: «Eg spøkte jo berre!»",
     "versions": [
       {
         "text": "slik er den som sviker nesten sin og seier: «Eg berre tulla!»",
         "explanation": "Det hebraiske 'מְשַׂחֵק' tyder 'å leika/spøka'. 'Eg berre tulla' er svært uformelt og kan verka for moderne/kvardagsleg for bibeltekst. 'Eg spøkte jo berre' er meir passande i tone og framleis naturleg for munnleg framføring."
+      },
+      {
+        "text": "slik er den som sviker nesten sin og seier: «Eg spøkte jo berre!»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Sviker» er ei bokmålsform. På nynorsk heiter verbet «svik» i presens.",
+        "alternative": false
       }
     ]
   },
@@ -179,19 +193,35 @@
     "bookId": 20,
     "chapterId": 26,
     "verseId": 21,
-    "text": "Kol til glør og ved til eld, og ein stridslyndt mann til å eggja opp kiv."
+    "text": "Kol til glør og ved til eld, og ein stridslynt mann til å eggja opp kiv.",
+    "versions": [
+      {
+        "text": "Kol til glør og ved til eld, og ein stridslyndt mann til å eggja opp kiv.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Stridslyndt» var feil stava. Adjektiv på «-lynt» skal ikkje ha d.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 20,
     "chapterId": 26,
     "verseId": 22,
-    "text": "Orda til ein baktalar er som godbit, dei går ned i dei djupaste romma i magen.",
+    "text": "Orda til ein baktalar er som godbitar, dei går ned i dei djupaste romma i magen.",
     "versions": [
       {
         "text": "Orda til ein baktalar er som godbit, dei går ned i det djupaste av magen.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske חַדְרֵי־בָטֶן tyder bokstaveleg 'dei indre romma i magen/buken'. 'Det djupaste av magen' er akseptabelt, men 'dei djupaste romma i magen' fangar betre biletet om at orda trengjer inn i dei innerste delane av kroppen."
+      },
+      {
+        "text": "Orda til ein baktalar er som godbit, dei går ned i dei djupaste romma i magen.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Godbit» stod i eintal utan artikkel, men viser til «orda» og må stå i fleirtal: «godbitar».",
+        "alternative": false
       }
     ]
   },
@@ -199,11 +229,18 @@
     "bookId": 20,
     "chapterId": 26,
     "verseId": 23,
-    "text": "Som glitrande slagg drege over leirkar, slik er brennande lepper og eit vondt hjarte.",
+    "text": "Som sølvslagg drege over leirkar, slik er brennande lepper og eit vondt hjarte.",
     "versions": [
       {
         "text": "Som slagg av sølv drege over leirkar, slik er brennande lepper og eit vondt hjarte.",
         "explanation": "Det hebraiske 'כֶּסֶף סִיגִים' kan tolkast som 'sølvslagg' eller 'glitrande slagg/glasur'. Poenget er at det ser fint ut utanpå men er verdilaust - ein glasur som skjuler billeg leirkar. 'Slagg av sølv' kan verka forvirrande."
+      },
+      {
+        "text": "Som glitrande slagg drege over leirkar, slik er brennande lepper og eit vondt hjarte.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Glitrande slagg» utelét sølvet, som grunnteksten nemner, og la til «glitrande», som ikkje står der.",
+        "alternative": false
       }
     ]
   },
@@ -243,6 +280,15 @@
     "bookId": 20,
     "chapterId": 26,
     "verseId": 28,
-    "text": "Ei falsk tunge hatar dei ho knusar, og ein sleisk munn valdar fall."
+    "text": "Ei falsk tunge hatar dei ho knuser, og ein sleisk munn valdar fall.",
+    "versions": [
+      {
+        "text": "Ei falsk tunge hatar dei ho knusar, og ein sleisk munn valdar fall.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Knusar» er feil presensform. Verbet «knusa» heiter «knuser» i presens.",
+        "alternative": false
+      }
+    ]
   }
 ]

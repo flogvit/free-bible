@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:29:15.174Z",
+ "signature": "ff203759548717f3",
+ "findings": {
+  "en": [
+   {
+    "verseId": 30,
+    "quote": "who sought his life.",
+    "replacement": "who sought his life.\"",
+    "type": "grammar",
+    "reason": "Jeremiah's speech, opened with a double quotation mark in verse 24, is never closed at its end in verse 30."
+   },
+   {
+    "verseId": 30,
+    "quote": "his enemy who sought his life.",
+    "replacement": "his enemy who sought his life.\"",
+    "type": "grammar",
+    "reason": "Jeremiah's speech, opened with a quotation mark in verse 24, ends here but is never closed.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 30,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "This is what the LORD says: I am going to hand Pharaoh Hophra king of Egypt over to his enemies, to those who seek his life, just as I handed Zedekiah king of Judah over to Nebuchadnezzar king of Babylon, his enemy who sought his life.\"",
+   "type": "grammar",
+   "reason": "Jeremiah's speech, which opens with a quotation mark in verse 24, ends here, but the closing quotation mark was missing after \"his enemy who sought his life.\"",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:29:15.174Z",
+ "appliedSignature": "b7d42a427408b446"
+}

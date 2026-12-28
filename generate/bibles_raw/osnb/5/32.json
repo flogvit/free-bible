@@ -75,7 +75,16 @@
     "bookId": 5,
     "chapterId": 32,
     "verseId": 10,
-    "text": "Han fant ham i ørkenens land, i det øde og hylende villmark. Han omsluttet ham, våket over ham, voktet ham som sin øyensten."
+    "text": "Han fant ham i ørkenens land, i den øde og hylende villmark. Han omsluttet ham, våket over ham, voktet ham som sin øyensten.",
+    "versions": [
+      {
+        "text": "Han fant ham i ørkenens land, i det øde og hylende villmark. Han omsluttet ham, våket over ham, voktet ham som sin øyensten.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Villmark» er hankjønn eller hunkjønn, ikke intetkjønn. Derfor var «det øde og hylende villmark» feil, og det skal hete «den».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 5,
@@ -99,13 +108,20 @@
     "bookId": 5,
     "chapterId": 32,
     "verseId": 14,
-    "text": "Smør fra storfe og melk fra småfe, med fett fra lam og værer, bukker fra Basan, med den fineste hvete. Druenes blod drakk du som skummende vin.",
+    "text": "Smør fra storfe og melk fra småfe, med fett fra lam og værer fra Basan og bukker, med den fineste hvete. Druenes blod drakk du som skummende vin.",
     "versions": [
       {
         "text": "Smør fra storfe og melk fra småfe, med fett fra lam og værer fra Basan og bukker, med den fineste hvete. Druenes blod drakk du som skummende vin.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "I det hebraiske er 'fra Basan' (בְּנֵי־בָשָׁן) knyttet til værene (אֵילִים), ikke til bukkene (עַתּוּדִים). Men mer presist er בְּנֵי־בָשָׁן en apposisjon som kan knyttes til både værer og bukker. Nåværende plassering ('værer fra Basan og bukker') antyder at bare værene er fra Basan, mens det er bukkene som gjerne assosieres med Basan-området. Alternativ gruppering gir bedre mening."
+      },
+      {
+        "text": "Smør fra storfe og melk fra småfe, med fett fra lam og værer, bukker fra Basan, med den fineste hvete. Druenes blod drakk du som skummende vin.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Den gamle teksten «værer, bukker fra Basan» knyttet Basan til bukkene. I grunnteksten er det værene som er fra Basan, og bukkene er et eget ledd etterpå.",
+        "alternative": false
       }
     ]
   },

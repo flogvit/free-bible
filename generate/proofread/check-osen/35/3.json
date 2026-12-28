@@ -1,0 +1,51 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:32:41.576Z",
+ "signature": "94ee3262bf001963",
+ "findings": {
+  "en": [
+   {
+    "verseId": 14,
+    "quote": "to scatter us",
+    "replacement": "to scatter me",
+    "type": "error",
+    "reason": "The Hebrew לַהֲפִיצֵנִי has a first person singular object, \"me,\" not the plural \"us.\""
+   },
+   {
+    "verseId": 14,
+    "quote": "scatter us",
+    "replacement": "scatter me",
+    "type": "error",
+    "reason": "The Hebrew לַהֲפִיצֵנִי has a first-person singular suffix, \"to scatter me,\" not \"us.\"",
+    "text": "en"
+   },
+   {
+    "verseId": 19,
+    "quote": "The LORD God is my strength",
+    "replacement": "The LORD, my Lord, is my strength",
+    "type": "error",
+    "reason": "The Hebrew reads YHWH Adonai, and Adonai is to be rendered \"Lord,\" not \"God.\"",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 14,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "With his own spears you pierced the head of his warriors, who stormed out to scatter me, gloating as if to devour the poor in secret.",
+   "type": "error",
+   "reason": "The old wording \"to scatter us\" made the object plural. The Hebrew has the singular, \"to scatter me,\" with the prophet speaking in his own person.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [
+  "en 19: «The LORD God is my strength» → «The LORD, my Lord, is my strength»: The Hebrew reads YHWH Adonai, and Adonai is to be rendered \"Lord,\" not \"God.\""
+ ],
+ "appliedAt": "2026-12-28T16:32:41.577Z",
+ "appliedSignature": "5887511f748ac99d"
+}

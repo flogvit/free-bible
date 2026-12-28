@@ -1,0 +1,189 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:19:24.282Z",
+ "signature": "0aed0e34220097cc",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 34,
+    "quote": "stakk",
+    "replacement": "stakte",
+    "type": "grammar",
+    "reason": "Feilskrevet ord: det velluktende stoffet (hebraisk nataf) heter «stakte» på norsk, mens «stakk» er fortid av «stikke»."
+   },
+   {
+    "text": "nb",
+    "verseId": 34,
+    "quote": "stakk",
+    "replacement": "stakte",
+    "type": "error",
+    "reason": "Feil ord: det velluktende stoffet heter «stakte», mens «stakk» betyr noe helt annet."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "to alnar",
+    "replacement": "to alner",
+    "type": "grammar",
+    "reason": "«Alen» er brukt som hokjønnsord i verset («ei alen») og heiter då «alner» i fleirtal."
+   },
+   {
+    "verseId": 8,
+    "quote": "røykjelseoffer",
+    "replacement": "røykjelsesoffer",
+    "type": "grammar",
+    "reason": "Samansetjingar med «røykjelse» skal ha binde-s, slik som «røykjelsesaltaret» i vers 27."
+   },
+   {
+    "verseId": 20,
+    "quote": "ildoffer",
+    "replacement": "eldoffer",
+    "type": "grammar",
+    "reason": "«Ild» er bokmål; på nynorsk heiter det «eld», altså «eldoffer»."
+   },
+   {
+    "verseId": 28,
+    "quote": "koparfatet",
+    "replacement": "karet",
+    "type": "error",
+    "reason": "Grunnteksten har berre «karet» utan materiale, og «kopar» strir mot bronsekaret i vers 18, som er same gjenstanden."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "to alnar",
+    "replacement": "to alner",
+    "type": "grammar",
+    "reason": "«Alen» er hokjønn i nynorsk (ei alen) og heter «alner» i flertall."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "røykjelseoffer",
+    "replacement": "røykjelsesoffer",
+    "type": "grammar",
+    "reason": "Sammensetninger med ord på -else skal ha binde-s, slik som i «røykjelsesaltaret» i vers 27."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "ildoffer",
+    "replacement": "eldoffer",
+    "type": "grammar",
+    "reason": "«Ild» er bokmål; på nynorsk heter det «eld», altså «eldoffer»."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "salvemaker",
+    "replacement": "salvemakar",
+    "type": "grammar",
+    "reason": "«-maker» er bokmålsform; nynorsk har «-makar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 28,
+    "quote": "koparfatet",
+    "replacement": "karet",
+    "type": "error",
+    "reason": "Grunnteksten har bare «karet», det samme bronsekaret som i vers 18, og nevner verken kopar eller fat."
+   },
+   {
+    "text": "nn",
+    "verseId": 35,
+    "quote": "salvemaker",
+    "replacement": "salvemakar",
+    "type": "grammar",
+    "reason": "«-maker» er bokmålsform; nynorsk har «-makar»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 34,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Herren sa til Moses: Ta deg velluktende stoffer: stakte, sjønegl og galban – velluktende krydder – og ren virak, like deler av hvert slag.",
+   "type": "error",
+   "reason": "«stakk» var feil ord og er ikke navnet på noe velluktende stoff. Stoffet som grunnteksten nevner, heter «stakte» på norsk.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Det skal vera ei alen langt og ei alen breitt, altså firkanta, og to alner høgt. Horna skal vera i eitt med altaret.",
+   "type": "grammar",
+   "reason": "«alnar» var feil bøying. «Alen» er hokjønn («ei alen») og heiter «alner» i fleirtal.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Og når Aron tenner lampene i skumringa, skal han brenna røykjelse. Det skal vera eit stadig røykjelsesoffer for Herrens andlet gjennom alle slekter.",
+   "type": "grammar",
+   "reason": "«røykjelseoffer» mangla binde-s. Samansetjingar med «røykjelse» skal ha -s-, slik som «røykjelsesaltaret» i vers 27.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Når dei går inn i møteteltet, skal dei vaska seg med vatn så dei ikkje døyr, eller når dei går fram til altaret for å gjera teneste og brenna eldoffer for Herren.",
+   "type": "grammar",
+   "reason": "«ildoffer» var bokmålsform. På nynorsk heiter det «eld», og difor «eldoffer».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    9
+   ],
+   "verse": "Av dette skal du laga ei heilag salvingsolje, ei krydderblanding laga slik ein salvemakar gjer det. Det skal vera ei heilag salvingsolje.",
+   "type": "grammar",
+   "reason": "«salvemaker» var bokmålsform. På nynorsk endar ordet på «-makar»: «salvemakar».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 28,
+   "confirmed": [
+    10,
+    11
+   ],
+   "verse": "brennofferaltaret med alt utstyret, og karet med foten.",
+   "type": "error",
+   "reason": "«koparfatet» la til eit materiale som grunnteksten ikkje nemner her, og høvde ikkje med «bronsekar» i vers 18, som er same karet. Grunnteksten har berre «karet».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 35,
+   "confirmed": [
+    12
+   ],
+   "verse": "Du skal laga røykjelse av det, ei krydderblanding laga slik ein salvemakar gjer det, salta, rein og heilag.",
+   "type": "grammar",
+   "reason": "«salvemaker» var bokmålsform. På nynorsk endar ordet på «-makar»: «salvemakar».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:19:24.284Z",
+ "appliedSignature": "8207a73a4e4c0fd3"
+}

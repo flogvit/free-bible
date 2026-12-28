@@ -1,0 +1,61 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:13:17.641Z",
+ "signature": "75bf7857feeed810",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 25,
+    "quote": "ein hårkappe",
+    "replacement": "ei hårkappe",
+    "type": "grammar",
+    "reason": "«Kappe» er hokjønn på nynorsk, så artikkelen skal vera «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "«Kvifor skjer dette med meg?»",
+    "replacement": "«Om det skal vera slik, kvifor skjer dette med meg?»",
+    "type": "error",
+    "reason": "Vilkårsleddet «om det er slik» (אִם־כֵּן) i spørsmålet til Rebekka er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "ein hårkappe",
+    "replacement": "ei hårkappe",
+    "type": "grammar",
+    "reason": "«Kappe» er hunkjønn på nynorsk, så artikkelen skal være «ei»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    1
+   ],
+   "verse": "Men borna støytte mot kvarandre i magen hennar, og ho sa: «Om det skal vera slik, kvifor skjer dette med meg?» Så gjekk ho for å søkja råd hos Herren.",
+   "type": "error",
+   "reason": "«Kvifor skjer dette med meg?» utelét vilkåret i spørsmålet til Rebekka. Den hebraiske teksten har òg «om det er slik».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Den første som kom ut, var raudleg og lodden som ei hårkappe over heile kroppen. Dei kalla han Esau.",
+   "type": "grammar",
+   "reason": "«ein hårkappe» hadde feil kjønn. «Kappe» er hokjønn på nynorsk, så det skal heita «ei hårkappe».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:13:17.642Z",
+ "appliedSignature": "6080fee8012190f8"
+}

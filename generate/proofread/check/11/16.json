@@ -1,0 +1,99 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:45:56.790Z",
+ "signature": "9f8b8babe5dbd4e1",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 3,
+    "quote": "Nebats sønns hus",
+    "replacement": "Nebats sønns, hus",
+    "type": "grammar",
+    "reason": "Komma mangler etter den innskutte apposisjonen «Nebats sønns» (jf. vers 26 og 31)."
+   },
+   {
+    "verseId": 18,
+    "quote": "Slik døde han.",
+    "replacement": "Slik døde han,",
+    "type": "grammar",
+    "reason": "Setningen fortsetter i vers 19 med liten forbokstav («på grunn av …»), så punktumet må være komma."
+   },
+   {
+    "text": "nb",
+    "verseId": 18,
+    "quote": "Slik døde han.",
+    "replacement": "Slik døde han",
+    "type": "grammar",
+    "reason": "Punktumet bryter setningen, for vers 19 fortsetter med liten bokstav («på grunn av de syndene …») og blir ellers stående som et løsrevet setningsledd."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "Tjenaren",
+    "replacement": "Tenaren",
+    "type": "grammar",
+    "reason": "«Tjenar» er bokmålsform; på nynorsk heiter det «tenar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "blodshemnar",
+    "replacement": "blodhemnar",
+    "type": "grammar",
+    "reason": "Feil samansetjingsform: ordet heiter «blodhemnar» på nynorsk, utan binde-s, jamfør «blodhemn»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 3,
+   "confirmed": [
+    1
+   ],
+   "verse": "Se, jeg vil feie bort Basja og hans hus, og jeg vil gjøre med ditt hus som med Jeroboams, Nebats sønns, hus.",
+   "type": "grammar",
+   "reason": "I «Jeroboams, Nebats sønns hus» manglet kommaet som avslutter innskuddet «Nebats sønns». Det skal stå komma både før og etter, slik som i vers 26 og 31.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 18,
+   "confirmed": [
+    2
+   ],
+   "verse": "Da Simri så at byen var tatt, gikk han inn i borgen i kongens palass og satte fyr på kongens hus over seg selv. Slik døde han,",
+   "type": "grammar",
+   "reason": "Punktumet etter «Slik døde han.» brøt av setningen, som fortsetter i vers 19 med «på grunn av de syndene». Det skal være komma.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    4
+   ],
+   "verse": "Tenaren hans, Simri, som var hovding over halvparten av stridsvognene, svor seg saman mot han. Medan Ela var i Tirsa og drakk seg full i huset til Arsa, som var overforvaltar i Tirsa,",
+   "type": "grammar",
+   "reason": "«Tjenaren» er ikkje rett nynorsk form. Ordet heiter «tenar», i bunden form «tenaren».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    5
+   ],
+   "verse": "Då han vart konge og sat på trona si, slo han ned heile Basjas hus. Han lét ikkje ein einaste mann vera att, korkje blodhemnar eller ven.",
+   "type": "grammar",
+   "reason": "«blodshemnar» hadde feil samansetjingsform. Ordet heiter «blodhemnar», utan s, slik som «blodhemn».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 18: «Slik døde han.» → «Slik døde han»: Punktumet bryter setningen, for vers 19 fortsetter med liten bokstav («på grunn av de syndene …») og blir ellers stående som et løsrevet setningsledd."
+ ],
+ "appliedAt": "2026-12-28T14:45:56.791Z",
+ "appliedSignature": "4d373ed93b390b9d"
+}

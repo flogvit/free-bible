@@ -1,0 +1,44 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:43:09.039Z",
+ "signature": "6fa97937cdb011fa",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "kasta bort",
+    "replacement": "kasta bort, alle saman",
+    "type": "error",
+    "reason": "Ordet כֻּלָּהַם («alle saman») i grunnteksten er utelate."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "ein storvegsmann",
+    "replacement": "ein mann med imponerande utsjånad",
+    "type": "error",
+    "reason": "Grunnteksten (אִישׁ מַרְאֶה) talar om utsjånaden til mannen, medan «storvegsmann» seier at han hadde høg rang."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    1
+   ],
+   "verse": "Men dei vonde er som tornekratt som blir kasta bort, alle saman, for ingen tek dei med handa.",
+   "type": "error",
+   "reason": "Den gamle teksten hadde berre «kasta bort» og utelét ordet «alle saman», som står i grunnteksten.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 21: «ein storvegsmann» → «ein mann med imponerande utsjånad»: Grunnteksten (אִישׁ מַרְאֶה) talar om utsjånaden til mannen, medan «storvegsmann» seier at han hadde høg rang."
+ ],
+ "appliedAt": "2026-12-28T14:43:09.040Z",
+ "appliedSignature": "c306841c35a26ae2"
+}

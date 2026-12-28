@@ -41,11 +41,18 @@
     "bookId": 1,
     "chapterId": 11,
     "verseId": 6,
-    "text": "Herren sa: «Se, de er ett folk og har alle ett språk. Dette er bare begynnelsen på det de vil gjøre. Nå vil ingenting være umulig for dem, uansett hva de setter seg fore.»",
+    "text": "Herren sa: «Se, de er ett folk og har alle ett språk. Dette er bare begynnelsen på det de vil gjøre. Nå vil ingenting være umulig for dem, uansett hva de setter seg fore.",
     "versions": [
       {
         "text": "Herren sa: «Se, de er ett folk og har alle ett språk. Dette er bare begynnelsen på det de kommer til å gjøre. Nå vil ingenting være umulig for dem, uansett hva de setter seg fore.»",
         "explanation": "«kommer til å gjøre» er litt tungt for muntlig lesning. «vil gjøre» er mer naturlig og flytende, og dekker samme betydning."
+      },
+      {
+        "text": "Herren sa: «Se, de er ett folk og har alle ett språk. Dette er bare begynnelsen på det de vil gjøre. Nå vil ingenting være umulig for dem, uansett hva de setter seg fore.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Anførselstegnet etter «setter seg fore.» lukket Herrens tale for tidlig. Talen fortsetter i vers 7 og avsluttes først der.",
+        "alternative": false
       }
     ]
   },
@@ -53,13 +60,20 @@
     "bookId": 1,
     "chapterId": 11,
     "verseId": 7,
-    "text": "«Kom, la oss stige ned og forvirre språket deres, så ingen forstår det den andre sier.»",
+    "text": "Kom, la oss stige ned og forvirre språket deres, så ingen forstår det den andre sier.»",
     "versions": [
       {
         "text": "Kom, la oss stige ned og forvirre språket deres, så ingen forstår det den andre sier.»",
         "type": "error",
         "severity": "major",
         "explanation": "Verset mangler åpningssitatstegn. Dette er en direkte tale fra Herren som begynner her, og trenger derfor «-tegn i begynnelsen."
+      },
+      {
+        "text": "«Kom, la oss stige ned og forvirre språket deres, så ingen forstår det den andre sier.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det sto et nytt anførselstegn foran «Kom», enda verset fortsetter Herrens tale fra vers 6. Talen skal bare åpnes én gang.",
+        "alternative": false
       }
     ]
   },
@@ -97,13 +111,20 @@
     "bookId": 1,
     "chapterId": 11,
     "verseId": 12,
-    "text": "Da Arpaksjad var trettifem år gammel, fikk han sønnen Sjalah.",
+    "text": "Da Arpaksjad var trettifem år gammel, fikk han sønnen Sjelah.",
     "versions": [
       {
         "text": "Da Arpaksjad var trettifem år gammel, fikk han sønnen Sjelah.",
         "type": "error",
         "severity": "major",
         "explanation": "Det hebraiske navnet שָׁלַח (Shelach) bør gjengis konsekvent. I vers 12 står 'Sjelah' mens det i vers 13-15 brukes 'Sjelah'. Imidlertid er den vanlige norske formen 'Sjalah' eller 'Shelah'. Viktigere: i vers 13 brukes שֶׁלַח (med segol), men dette er samme person. Navneformen bør være konsistent – det viktigste er at vers 12, 13, 14 og 15 bruker samme form."
+      },
+      {
+        "text": "Da Arpaksjad var trettifem år gammel, fikk han sønnen Sjalah.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Navnet var skrevet «Sjalah», mens samme person heter Sjelah i vers 13–15. Det kunne se ut som to forskjellige personer.",
+        "alternative": false
       }
     ]
   },
@@ -209,13 +230,20 @@
     "bookId": 1,
     "chapterId": 11,
     "verseId": 24,
-    "text": "Da Nakor var tjueni år gammel, fikk han sønnen Terah.",
+    "text": "Da Nakor var tjueni år gammel, fikk han sønnen Tarah.",
     "versions": [
       {
         "text": "Da Nakor var tjueni år gammel, fikk han sønnen Tarah.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Det hebraiske תֶּרַח (Terach) gjengis tradisjonelt som 'Terah' på norsk (jf. norsk bibeltradisjon). 'Tarah' er en uvanlig form. Dette gjelder konsekvent i vers 24-32."
+      },
+      {
+        "text": "Da Nakor var tjueni år gammel, fikk han sønnen Terah.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Navnet var skrevet «Terah», mens samme person heter Tarah i vers 25–32. Det kunne se ut som to forskjellige personer.",
+        "alternative": false
       }
     ]
   },

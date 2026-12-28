@@ -1,0 +1,114 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:20:41.651Z",
+ "signature": "ca3554ff4c2b4fb6",
+ "findings": {
+  "en": [
+   {
+    "verseId": 2,
+    "quote": "this is what was written in it:",
+    "replacement": "this memorandum was written in it:",
+    "type": "error",
+    "reason": "The Aramaic word דִּכְרוֹנָה (\"memorandum, record\"), which names the document, is left out."
+   },
+   {
+    "verseId": 6,
+    "quote": "Now then, Tattenai",
+    "replacement": "\"Now then, Tattenai",
+    "type": "grammar",
+    "reason": "Darius's direct speech in verses 6–12 has no opening quotation mark, although the decree of Cyrus in verses 3–5 is quoted."
+   },
+   {
+    "verseId": 12,
+    "quote": "with all diligence.",
+    "replacement": "with all diligence.\"",
+    "type": "grammar",
+    "reason": "Darius's direct speech, which begins in verse 6, ends here and needs a closing quotation mark."
+   },
+   {
+    "verseId": 2,
+    "quote": "written in it:",
+    "replacement": "written in it as a memorandum:",
+    "type": "error",
+    "reason": "The original word דִּכְרוֹנָה (\"memorandum, record\") is left out.",
+    "text": "en"
+   },
+   {
+    "verseId": 4,
+    "quote": "one course of timber",
+    "replacement": "one course of new timber",
+    "type": "error",
+    "reason": "The original describes the timber as new (חֲדַת), and that word is left out.",
+    "text": "en"
+   },
+   {
+    "verseId": 6,
+    "quote": "Now then, Tattenai",
+    "replacement": "\"Now then, Tattenai",
+    "type": "grammar",
+    "reason": "Darius's direct address begins here after Cyrus's quoted decree has closed, but the opening quotation mark is missing.",
+    "text": "en"
+   },
+   {
+    "verseId": 12,
+    "quote": "with all diligence.",
+    "replacement": "with all diligence.\"",
+    "type": "grammar",
+    "reason": "Darius's decree, which begins in verse 6, ends here, but the closing quotation mark is missing.",
+    "text": "en"
+   },
+   {
+    "verseId": 21,
+    "quote": "all who had separated themselves",
+    "replacement": "all who had joined them and separated themselves",
+    "type": "error",
+    "reason": "The original word אֲלֵהֶם (\"to them\"), saying that these people joined the returned Israelites, is left out.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "And at Ecbatana, in the fortress in the province of Media, a scroll was found, and this record was written in it:",
+   "type": "error",
+   "reason": "The old wording, \"this is what was written in it,\" left out the Aramaic word that calls the text a \"record\" or \"memorandum.\"",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 6,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "\"Now then, Tattenai, governor of the province Beyond the River, Shethar-bozenai, and their associates, the officials of Beyond the River: keep far away from there.",
+   "type": "grammar",
+   "reason": "Darius's own words begin at \"Now then, Tattenai,\" after the quotation of Cyrus's decree has closed, but the opening quotation mark was missing.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 12,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "And may the God who has caused his name to dwell there overthrow any king or people who lifts a hand to alter this or to destroy this house of God in Jerusalem. I, Darius, have issued this decree; let it be carried out with all diligence.\"",
+   "type": "grammar",
+   "reason": "Darius's speech, which begins in verse 6, ends at \"with all diligence,\" but the closing quotation mark was missing.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 4: «one course of timber» → «one course of new timber»: The original describes the timber as new (חֲדַת), and that word is left out.",
+  "en 21: «all who had separated themselves» → «all who had joined them and separated themselves»: The original word אֲלֵהֶם (\"to them\"), saying that these people joined the returned Israelites, is left out."
+ ],
+ "appliedAt": "2026-12-28T16:20:41.653Z",
+ "appliedSignature": "aa27823bb5968cc4"
+}

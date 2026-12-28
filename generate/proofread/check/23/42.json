@@ -1,0 +1,163 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:25:28.698Z",
+ "signature": "e266f36146ef5d95",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 20,
+    "quote": "Dere har sett mye",
+    "replacement": "Du har sett mye",
+    "type": "error",
+    "reason": "Grunnteksten har entall (tiltale til tjeneren, «du tar ikke vare på»), ikke flertall «dere»."
+   },
+   {
+    "text": "nb",
+    "verseId": 16,
+    "quote": "på stier de ikke kjenner vil jeg lede dem",
+    "replacement": "på stier de ikke kjenner, vil jeg lede dem",
+    "type": "grammar",
+    "reason": "Det mangler obligatorisk komma etter leddsetningen «de ikke kjenner»."
+   },
+   {
+    "text": "nb",
+    "verseId": 20,
+    "quote": "Dere har sett mye",
+    "replacement": "Du har sett mye",
+    "type": "error",
+    "reason": "Grunnteksten har andre person entall («du»), ikke flertall."
+   },
+   {
+    "text": "nb",
+    "verseId": 22,
+    "quote": "fanget i snarer",
+    "replacement": "fanget i huler",
+    "type": "error",
+    "reason": "Ordet בַּחוּרִים («i huler/hull») er utelatt; verbet betyr alene «fanget i snare»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 14,
+    "quote": "har teia",
+    "replacement": "har tagt",
+    "type": "grammar",
+    "reason": "Perfektum av «teia» heiter «tagt» på nynorsk, ikkje «teia»."
+   },
+   {
+    "verseId": 20,
+    "quote": "du tek det ikkje vare",
+    "replacement": "du tek ikkje vare på det",
+    "type": "grammar",
+    "reason": "Uttrykket heiter «ta vare på noko»; preposisjonen «på» manglar."
+   },
+   {
+    "verseId": 25,
+    "quote": "Så aust han",
+    "replacement": "Så auste han",
+    "type": "grammar",
+    "reason": "Preteritum av «ausa» heiter «auste»; «aust» er perfektum partisipp."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "du tek det ikkje vare",
+    "replacement": "du tek ikkje vare på det",
+    "type": "grammar",
+    "reason": "Uttrykket heiter «ta vare på noko»; preposisjonen «på» manglar."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "Dei er blitt til bytte",
+    "replacement": "Dei har blitt til bytte",
+    "type": "grammar",
+    "reason": "Etter «er» må partisippet samsvarsbøyast med «dei»; den ubøygde forma «blitt» skal stå til «har»."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "Så aust han",
+    "replacement": "Så auste han",
+    "type": "grammar",
+    "reason": "Preteritum av «ausa» er «auste»; «aust» er perfektum partisipp."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 16,
+   "confirmed": [
+    1
+   ],
+   "verse": "Jeg vil føre blinde på en vei de ikke kjenner, på stier de ikke kjenner, vil jeg lede dem. Jeg vil gjøre mørket til lys foran dem og det ujevne til flat mark. Dette er det jeg vil gjøre, jeg forlater dem ikke.",
+   "type": "grammar",
+   "reason": "Det manglet komma etter leddsetningen «de ikke kjenner» i «på stier de ikke kjenner vil jeg lede dem».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 20,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Du har sett mye, men tar ikke vare på det. Ørene er åpne, men han hører ikke.",
+   "type": "error",
+   "reason": "«Dere har sett mye» hadde flertall, men grunnteksten tiltaler én, Herrens tjener: «du tar ikke vare på det».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 22,
+   "confirmed": [
+    4
+   ],
+   "verse": "Men dette er et folk som er plyndret og ranet. De er alle fanget i huler og gjemt i fengsler. De er blitt til bytte uten noen som redder, til rov uten at noen sier: Gi tilbake!",
+   "type": "error",
+   "reason": "«fanget i snarer» gjengav bare verbet og utelot stedet. Grunnteksten sier at de er fanget i huler, ved siden av «gjemt i fengsler».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    5
+   ],
+   "verse": "Eg har tagt frå eldgammal tid, vore stille og halde meg att. No skrik eg som ei fødande kvinne, eg pustar og peser på ein gong.",
+   "type": "grammar",
+   "reason": "«har teia» var feil bøying. Perfektum av «teia» heiter «har tagt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Du har sett mykje, men du tek ikkje vare på det. Du har opne øyre, men du høyrer ikkje.",
+   "type": "grammar",
+   "reason": "I «du tek det ikkje vare» mangla preposisjonen «på». Uttrykket heiter «ta vare på noko».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Så auste han over dei sin brennande vreide og krigens vald. Det loga rundt dei, men dei skjøna ikkje. Det brann i dei, men dei la det ikkje på hjarta.",
+   "type": "grammar",
+   "reason": "«Så aust han» hadde feil verbform. «Aust» er perfektum partisipp, medan preteritum av «ausa» er «auste».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 22: «Dei er blitt til bytte» → «Dei har blitt til bytte»: Etter «er» må partisippet samsvarsbøyast med «dei»; den ubøygde forma «blitt» skal stå til «har»."
+ ],
+ "appliedAt": "2026-12-28T15:25:28.699Z",
+ "appliedSignature": "6ec7c96061129f41"
+}

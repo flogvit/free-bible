@@ -1,0 +1,215 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:55:33.411Z",
+ "signature": "bba50230bce82164",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 53,
+    "quote": "mangt,",
+    "replacement": "mangt.",
+    "type": "grammar",
+    "reason": "Verset slutter med komma, men vers 54 begynner en ny helsetning med stor bokstav («De lurte»), så det må stå punktum."
+   },
+   {
+    "text": "nb",
+    "verseId": 7,
+    "quote": "ligger sammen med meg",
+    "replacement": "ligger i sengen sammen med meg",
+    "type": "error",
+    "reason": "Leddet «i sengen» (εἰς τὴν κοίτην) er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 21,
+    "quote": "fullt våpenskap",
+    "replacement": "full rustning",
+    "type": "error",
+    "reason": "«Våpenskap» i inkjekjønn tyder eit skap til våpen; grunnteksten seier at mannen er fullt væpna."
+   },
+   {
+    "verseId": 31,
+    "quote": "dommen",
+    "replacement": "domen",
+    "type": "grammar",
+    "reason": "«Dommen» er bokmål; på nynorsk heiter det «domen», slik det òg står i vers 32."
+   },
+   {
+    "verseId": 32,
+    "quote": "dømme",
+    "replacement": "dømma",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv («dømma» i vers 19), og infinitivsendinga skal vera den same gjennom heile teksten."
+   },
+   {
+    "verseId": 37,
+    "quote": "for å ete",
+    "replacement": "for å eta",
+    "type": "grammar",
+    "reason": "E-infinitiv i ein tekst som elles har a-infinitiv; infinitivsendinga skal vera gjennomført."
+   },
+   {
+    "verseId": 54,
+    "quote": "for å fange",
+    "replacement": "for å fanga",
+    "type": "grammar",
+    "reason": "E-infinitiv i ein tekst som elles har a-infinitiv; infinitivsendinga skal vera gjennomført."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "den Heilage Ande",
+    "replacement": "Den heilage ande",
+    "type": "grammar",
+    "reason": "I namn på fleire ord skal berre det første ordet ha stor forbokstav: «Den heilage ande»."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "fullt våpenskap",
+    "replacement": "full rustning",
+    "type": "error",
+    "reason": "«Våpenskap» (inkjekjønn) tyder eit skap til våpen, medan grunnteksten seier at mannen er fullt væpna."
+   },
+   {
+    "text": "nn",
+    "verseId": 32,
+    "quote": "domen",
+    "replacement": "dommen",
+    "type": "grammar",
+    "reason": "Bunden form av «dom» er «dommen» i dagens nynorsk, slik det òg står i vers 31."
+   },
+   {
+    "text": "nn",
+    "verseId": 32,
+    "quote": "dømme henne",
+    "replacement": "dømma henne",
+    "type": "grammar",
+    "reason": "Infinitiv på -e bryt med a-infinitiven i resten av teksten (jf. «dømma» i vers 19)."
+   },
+   {
+    "text": "nn",
+    "verseId": 33,
+    "quote": "lampestaden",
+    "replacement": "lysestaken",
+    "type": "grammar",
+    "reason": "«Lampestaden» er ikkje eit etablert ord for ein lampehaldar; λυχνία er ein stake til å setja lampa på."
+   },
+   {
+    "text": "nn",
+    "verseId": 37,
+    "quote": "å ete",
+    "replacement": "å eta",
+    "type": "grammar",
+    "reason": "Infinitiv på -e bryt med a-infinitiven i resten av teksten."
+   },
+   {
+    "text": "nn",
+    "verseId": 43,
+    "quote": "ærbøding",
+    "replacement": "vyrdnad",
+    "type": "grammar",
+    "reason": "«Ærbøding» er ikkje eit nynorsk ord; det rette er til dømes «vyrdnad»."
+   },
+   {
+    "text": "nn",
+    "verseId": 46,
+    "quote": "umogelege å bera",
+    "replacement": "tunge å bera",
+    "type": "error",
+    "reason": "δυσβάστακτα tyder «tunge å bera», ikkje «umogelege å bera»."
+   },
+   {
+    "text": "nn",
+    "verseId": 54,
+    "quote": "for å fange han",
+    "replacement": "for å fanga han",
+    "type": "grammar",
+    "reason": "Infinitiv på -e bryt med a-infinitiven i resten av teksten."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 7,
+   "confirmed": [
+    1
+   ],
+   "verse": "skulle da han der inne svare: 'Ikke mas på meg! Døren er allerede låst, og barna mine ligger i sengen sammen med meg. Jeg kan ikke stå opp og gi deg noe.'",
+   "type": "error",
+   "reason": "«ligger sammen med meg» utelot at barna er i sengen, som grunnteksten sier uttrykkelig.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nb",
+   "verseId": 53,
+   "confirmed": [
+    2
+   ],
+   "verse": "Da han gikk derfra, begynte de skriftlærde og fariseerne å trenge hardt inn på ham og fritte ham ut om mangt.",
+   "type": "grammar",
+   "reason": "Verset sluttet med komma etter «mangt», men neste vers begynner en ny setning med «De lurte». Derfor skal det være punktum.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    3
+   ],
+   "verse": "Når då de som er vonde, veit å gje borna dykkar gode gåver, kor mykje meir skal ikkje Far i himmelen gje Den heilage ande til dei som bed han!»",
+   "type": "grammar",
+   "reason": "«den Heilage Ande» hadde feil bruk av store bokstavar. I namn på fleire ord skal berre det første ordet ha stor forbokstav.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Når ein sterk mann med full rustning vaktar garden sin, får eigedomen hans vera i fred.",
+   "type": "error",
+   "reason": "«fullt våpenskap» tyder eit skap fullt av våpen. Grunnteksten seier at mannen sjølv er fullt rusta.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 43,
+   "confirmed": [
+    13
+   ],
+   "verse": "Ve dykk, farisearar! De vil gjerne ha dei fremste seta i synagogane og bli helsa med vyrdnad på torget.",
+   "type": "grammar",
+   "reason": "«ærbøding» er ikkje eit etablert ord på nynorsk. Det rette ordet er «vyrdnad».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 46,
+   "confirmed": [
+    14
+   ],
+   "verse": "Han svara: «Ve òg dykk lovkunnige! De lesser på folk bører som er tunge å bera, men sjølve rører de dei ikkje med ein finger.",
+   "type": "error",
+   "reason": "«umogelege å bera» sa for mykje. Grunnteksten seier at børene er tunge å bera, ikkje at det er umogeleg.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 31: «dommen» → «domen»: «Dommen» er bokmål; på nynorsk heiter det «domen», slik det òg står i vers 32.",
+  "nn 32: «dømme» → «dømma»: Teksten bruker a-infinitiv («dømma» i vers 19), og infinitivsendinga skal vera den same gjennom heile teksten.",
+  "nn 32: «domen» → «dommen»: Bunden form av «dom» er «dommen» i dagens nynorsk, slik det òg står i vers 31.",
+  "nn 32: «dømme henne» → «dømma henne»: Infinitiv på -e bryt med a-infinitiven i resten av teksten (jf. «dømma» i vers 19).",
+  "nn 33: «lampestaden» → «lysestaken»: «Lampestaden» er ikkje eit etablert ord for ein lampehaldar; λυχνία er ein stake til å setja lampa på.",
+  "nn 37: «for å ete» → «for å eta»: E-infinitiv i ein tekst som elles har a-infinitiv; infinitivsendinga skal vera gjennomført.",
+  "nn 37: «å ete» → «å eta»: Infinitiv på -e bryt med a-infinitiven i resten av teksten.",
+  "nn 54: «for å fange» → «for å fanga»: E-infinitiv i ein tekst som elles har a-infinitiv; infinitivsendinga skal vera gjennomført.",
+  "nn 54: «for å fange han» → «for å fanga han»: Infinitiv på -e bryt med a-infinitiven i resten av teksten."
+ ],
+ "appliedAt": "2026-12-28T15:55:33.416Z",
+ "appliedSignature": "eb2afca881ace96d"
+}

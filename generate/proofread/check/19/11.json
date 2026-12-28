@@ -1,0 +1,88 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:04:48.829Z",
+ "signature": "4173a63f8f02ff7f",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "fjellene deres",
+    "replacement": "fjellet deres",
+    "type": "error",
+    "reason": "Grunnteksten har entall («fjellet deres», הַרְכֶם), ikke flertall."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 4,
+    "quote": "sin trone",
+    "replacement": "si trone",
+    "type": "grammar",
+    "reason": "«Trone» er hokjønn i nynorsk, så eigedomsordet skal vera «si»."
+   },
+   {
+    "verseId": 4,
+    "quote": "menneskeborni",
+    "replacement": "menneskeborna",
+    "type": "grammar",
+    "reason": "Fleirtalsendinga -i i bunden form inkjekjønn er ikkje lenger tillaten i offisiell nynorsk; det heiter «borna»."
+   },
+   {
+    "verseId": 6,
+    "quote": "snårer",
+    "replacement": "snarer",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet for felle heiter «snare», fleirtal «snarer»."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "menneskeborni",
+    "replacement": "menneskeborna",
+    "type": "grammar",
+    "reason": "I-endelsen i bestemt form flertall av intetkjønnsord er ikke lenger tillatt i nynorsk; riktig form er «-borna»."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "snårer",
+    "replacement": "snarer",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet for felle heter «snare», i flertall «snarer»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 4,
+   "confirmed": [
+    2,
+    3,
+    4
+   ],
+   "verse": "Herren er i sitt heilage tempel, Herren har si trone i himmelen. Auga hans ser, augneloka hans prøver menneskeborna.",
+   "type": "grammar",
+   "reason": "«Trone» er hokjønn i nynorsk, så «sin trone» skal vera «si trone». Forma «menneskeborni» er ikkje lenger tillaten i rettskrivinga; det heiter «menneskeborna».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Over dei gudlause let han det regna snarer, eld og svovel. Ein gloheit vind er den delen dei får i begeret sitt.",
+   "type": "grammar",
+   "reason": "«Snårer» var ei feilstaving. Ordet for felle heiter «snare», i fleirtal «snarer».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 1: «fjellene deres» → «fjellet deres»: Grunnteksten har entall («fjellet deres», הַרְכֶם), ikke flertall."
+ ],
+ "appliedAt": "2026-12-28T15:04:48.831Z",
+ "appliedSignature": "8d981cf67a46f946"
+}

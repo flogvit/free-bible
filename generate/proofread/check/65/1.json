@@ -1,0 +1,124 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:14:24.744Z",
+ "signature": "56c64f6905325fc1",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 6,
+    "quote": "i varig forvaring i mørket",
+    "replacement": "i forvaring med evige lenker i mørket",
+    "type": "error",
+    "reason": "Lenkene i grunnteksten (δεσμοῖς ἀϊδίοις, «evige lenker») er utelatt, og «evige» er svekket til «varig»."
+   },
+   {
+    "text": "nb",
+    "verseId": 6,
+    "quote": "varig forvaring",
+    "replacement": "evige lenker",
+    "type": "error",
+    "reason": "Grunnteksten har δεσμοῖς ἀϊδίοις, «evige lenker»; lenkene er utelatt i oversettelsen."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "at Herren fyrst",
+    "replacement": "at Jesus fyrst",
+    "type": "error",
+    "reason": "Grunnteksten som er oppgjeven, har namnet Ἰησοῦς (Jesus), ikkje «Herren»."
+   },
+   {
+    "verseId": 15,
+    "quote": "ugudslegheit",
+    "replacement": "ugudelegheit",
+    "type": "grammar",
+    "reason": "«Ugudslegheit» er feilstava; ordet er laga av «ugudeleg» og heiter «ugudelegheit»."
+   },
+   {
+    "verseId": 16,
+    "quote": "knotarar som alltid klagar",
+    "replacement": "folk som murrar og alltid klagar",
+    "type": "error",
+    "reason": "«Knotar» er ein som talar tilgjort eller fumlar, medan γογγυσταί tyder folk som murrar eller knurrar."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "de som ein gong",
+    "replacement": "dykk som ein gong",
+    "type": "grammar",
+    "reason": "Leddet står i apposisjon til objektet «dykk» og skal ha objektsforma «dykk», ikkje subjektsforma «de»."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "Herren",
+    "replacement": "Jesus",
+    "type": "error",
+    "reason": "Grunnteksten har Ἰησοῦς (Jesus), ikke «Herren»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "ugudslegheit",
+    "replacement": "ugudelegheit",
+    "type": "grammar",
+    "reason": "Feilstavet ord; det heter «ugudelegheit», av «ugudeleg»."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "knotarar som alltid klagar",
+    "replacement": "folk som murrar og alltid klagar",
+    "type": "error",
+    "reason": "«Knotar» er en som knoter (snakker tilgjort), mens γογγυσταί betyr folk som murrer."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 6,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Og englene som ikke tok vare på sin høye stilling, men forlot sin egen bolig, dem holder han i evige lenker i mørket til dommen på den store dagen.",
+   "type": "error",
+   "reason": "«I varig forvaring» utelot lenkene som grunnteksten nevner. Der står det at englene holdes i «evige lenker».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "for å halda dom over alle og refsa alle dei ugudelege for alle dei ugudelege gjerningane dei har gjort i si ugudelegheit, og for alle dei harde orda som ugudelege syndarar har tala mot han.»",
+   "type": "grammar",
+   "reason": "«Ugudslegheit» var feilskrive. Ordet er laga av «ugudeleg» og heiter «ugudelegheit».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Desse er folk som murrar og alltid klagar over lagnaden sin, og som fylgjer sine eigne lyster. Munnen deira talar store ord, og dei smigrar folk for å få fordel av det.",
+   "type": "error",
+   "reason": "«Knotarar» er vanlegvis folk som talar tilgjort. Grunnteksten talar om folk som murrar.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 5: «at Herren fyrst» → «at Jesus fyrst»: Grunnteksten som er oppgjeven, har namnet Ἰησοῦς (Jesus), ikkje «Herren».",
+  "nn 5: «de som ein gong» → «dykk som ein gong»: Leddet står i apposisjon til objektet «dykk» og skal ha objektsforma «dykk», ikkje subjektsforma «de».",
+  "nn 5: «Herren» → «Jesus»: Grunnteksten har Ἰησοῦς (Jesus), ikke «Herren»."
+ ],
+ "appliedAt": "2026-12-28T16:14:24.754Z",
+ "appliedSignature": "8ffda9e42733f761"
+}

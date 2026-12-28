@@ -1,0 +1,115 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:37:06.070Z",
+ "signature": "c1105489e2352c19",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 11,
+    "quote": "han selv har ikke gjort noe av dette. For han holder",
+    "replacement": "faren selv har ikke gjort noe av dette. For sønnen holder",
+    "type": "error",
+    "reason": "«Han selv» (faren) og «For han» (sønnen) viser til to ulike personer, men teksten leses som om det er samme mann, slik at faren får skylden for sønnens synder."
+   },
+   {
+    "verseId": 18,
+    "quote": "undertrykte og ranet",
+    "replacement": "undertrykte og ranet sin bror",
+    "type": "error",
+    "reason": "Ordet «bror» (אָח) i grunnteksten er utelatt; han ranet sin bror."
+   },
+   {
+    "text": "nb",
+    "verseId": 11,
+    "quote": "men han selv har ikke gjort noe av dette. For han holder",
+    "replacement": "enda faren selv ikke har gjort noe av dette. Sønnen holder",
+    "type": "error",
+    "reason": "«For han» viser tilbake til den som ikke har gjort noe av dette, slik at faren ser ut til å gjøre syndene; i grunnteksten er det sønnen som gjør dem."
+   },
+   {
+    "text": "nb",
+    "verseId": 18,
+    "quote": "undertrykte og ranet",
+    "replacement": "undertrykte andre og ranet sin bror",
+    "type": "error",
+    "reason": "Grunntekstens «bror» (גָּזַל גֵּזֶל אָח) er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 30,
+    "quote": "hver etter hans veier",
+    "replacement": "hver etter sine veier",
+    "type": "grammar",
+    "reason": "Etter distributivt «hver» skal det stå refleksivt eiendomsord, «sine», ikke «hans»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 10,
+    "quote": "utøser blod",
+    "replacement": "auser ut blod",
+    "type": "grammar",
+    "reason": "«Utøse» er bokmål; på nynorsk heiter verbet «ausa ut»."
+   },
+   {
+    "verseId": 18,
+    "quote": "røva",
+    "replacement": "røva frå bror sin",
+    "type": "error",
+    "reason": "Ordet «bror» (אָח) i grunnteksten er utelate; faren røva frå bror sin."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "undertrykte og røva",
+    "replacement": "undertrykte andre og røva frå bror sin",
+    "type": "error",
+    "reason": "Grunntekstens «bror» (גָּזַל גֵּזֶל אָח) er utelatt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 11,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "enda faren selv ikke har gjort noe av dette. Sønnen holder offermåltid på fjellene og vanærer sin nestes hustru,",
+   "type": "error",
+   "reason": "«Han selv» og «For han» så ut til å vise til samme mann, slik at faren fikk skylden for sønnens synder. I grunnteksten er det faren som ikke har gjort noe av dette, mens sønnen gjør det.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 30,
+   "confirmed": [
+    5
+   ],
+   "verse": "Derfor vil jeg dømme dere, Israels hus, hver etter sine veier, sier Herren Gud. Vend om! Vend om fra alle deres overtredelser, så synden ikke blir til fall for dere.",
+   "type": "grammar",
+   "reason": "I «hver etter hans veier» viser eiendomsordet tilbake til «hver», og da skal det hete «sine». «Hans» kunne leses som om det gjaldt en annens veier.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    6
+   ],
+   "verse": "Men om han får ein son som er valdeleg, ein som auser ut blod og gjer noko av dette:",
+   "type": "grammar",
+   "reason": "«Utøser» er ei bokmålsform. På nynorsk heiter det «auser ut».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 18: «undertrykte og ranet» → «undertrykte og ranet sin bror»: Ordet «bror» (אָח) i grunnteksten er utelatt; han ranet sin bror.",
+  "nb 18: «undertrykte og ranet» → «undertrykte andre og ranet sin bror»: Grunntekstens «bror» (גָּזַל גֵּזֶל אָח) er utelatt.",
+  "nn 18: «røva» → «røva frå bror sin»: Ordet «bror» (אָח) i grunnteksten er utelate; faren røva frå bror sin.",
+  "nn 18: «undertrykte og røva» → «undertrykte andre og røva frå bror sin»: Grunntekstens «bror» (גָּזַל גֵּזֶל אָח) er utelatt."
+ ],
+ "appliedAt": "2026-12-28T15:37:06.074Z",
+ "appliedSignature": "1ba6f17a6639586a"
+}

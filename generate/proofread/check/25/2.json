@@ -1,0 +1,70 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:34:24.757Z",
+ "signature": "6b5fcb70a93ef87d",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 12,
+    "quote": "i sine mødres fang",
+    "replacement": "i deres mødres fang",
+    "type": "grammar",
+    "reason": "Subjektet i leddsetningen er «deres sjel», så det refleksive «sine» viser feilaktig til sjelen og ikke til barna; det skal være «deres»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 15,
+    "quote": "klapper",
+    "replacement": "klappar",
+    "type": "grammar",
+    "reason": "«Klappe» er a-verb i nynorsk og heiter «klappar» i presens; «klapper» er bokmål."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "klapper",
+    "replacement": "klappar",
+    "type": "grammar",
+    "reason": "«Klappe» er a-verb i nynorsk og heiter «klappar» i presens; «klapper» er bokmål."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "Dei bles",
+    "replacement": "Dei blæs",
+    "type": "grammar",
+    "reason": "«Bles» er preteritum av «blåse», men setningen står i presens («går», «rister»), og presens heter «blæs»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    1
+   ],
+   "verse": "Til sine mødre sier de: «Hvor er korn og vin?» mens de svimer av som dødelig sårede på byens gater, mens deres sjel ebber ut i deres mødres fang.",
+   "type": "grammar",
+   "reason": "I «mens deres sjel ebber ut i sine mødres fang» viste «sine» tilbake til sjelen, som er subjektet i leddsetningen. Det er barnas mødre det gjelder, og da heter det «deres».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    2,
+    3,
+    4
+   ],
+   "verse": "Alle som går forbi, klappar hendene mot deg. Dei blæs og rister på hovudet over Jerusalems dotter: «Er dette byen dei kalla fullkomen i venleik, ei glede for heile jorda?»",
+   "type": "grammar",
+   "reason": "«Klapper» er bokmål; på nynorsk heiter det «klappar». «Bles» er fortid, men resten av skildringa står i notid («går», «rister»), og då heiter det «blæs».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:34:24.758Z",
+ "appliedSignature": "35111ad9f4c41781"
+}

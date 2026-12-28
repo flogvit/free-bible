@@ -1,0 +1,99 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:51:57.252Z",
+ "signature": "16778238083fe61b",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 26,
+    "quote": "hans sønn Beno",
+    "replacement": "Beno",
+    "type": "error",
+    "reason": "Det ene hebraiske ordet «beno» er oversatt to ganger, både som «hans sønn» og som navnet Beno, så noe er lagt til."
+   },
+   {
+    "text": "nb",
+    "verseId": 11,
+    "quote": "Josva",
+    "replacement": "Jesjua",
+    "type": "error",
+    "reason": "Grunnteksten har navnet Jesjua (ישוע), ikke Josva (יהושע)."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 31,
+    "quote": "den yngste bror hans",
+    "replacement": "den yngste broren hans",
+    "type": "grammar",
+    "reason": "Etter «den yngste» må substantivet stå i bunden form: «broren», ikkje «bror»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "døydde framfor far sin",
+    "replacement": "døydde før far sin",
+    "type": "error",
+    "reason": "Grunnteksten seier at dei døydde tidlegare enn faren, medan «framfor» her tyder at dei døydde framfor auga på han."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "Josva",
+    "replacement": "Jesjua",
+    "type": "error",
+    "reason": "Grunnteksten har namnet Jesjua (ישוע), ikkje Josva (יהושע)."
+   },
+   {
+    "text": "nn",
+    "verseId": 31,
+    "quote": "den yngste bror hans",
+    "replacement": "den yngste broren hans",
+    "type": "grammar",
+    "reason": "Etter «den yngste» og med etterstilt eigedomsord må substantivet stå i bunden form: «broren»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 26,
+   "confirmed": [
+    2
+   ],
+   "verse": "Meraris sønner var Mahli og Musji. Jaasijas sønner: Beno.",
+   "type": "error",
+   "reason": "I «hans sønn Beno» var ett hebraisk ord oversatt to ganger, både som «hans sønn» og som navnet Beno. Grunnteksten har ordet bare én gang.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    3
+   ],
+   "verse": "Men Nadab og Abihu døydde før far sin, og dei hadde ingen søner. Difor tenestegjorde Eleasar og Itamar som prestar.",
+   "type": "error",
+   "reason": "«døydde framfor far sin» kunne forståast som at dei døydde framfor auga på faren. Meininga er at dei døydde tidlegare enn han.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 31,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Også dei kasta lodd, liksom brørne deira, Arons søner, framfor kong David, Sadok, Ahimelek og overhovuda for presteættene og levittættene. Overhovudet for ei ætt vart handsama på same måte som den yngste broren hans.",
+   "type": "grammar",
+   "reason": "I «den yngste bror hans» stod substantivet i ubunden form. Etter «den yngste» og framfor «hans» skal det heite «broren».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 11: «Josva» → «Jesjua»: Grunnteksten har navnet Jesjua (ישוע), ikke Josva (יהושע).",
+  "nn 11: «Josva» → «Jesjua»: Grunnteksten har namnet Jesjua (ישוע), ikkje Josva (יהושע)."
+ ],
+ "appliedAt": "2026-12-28T14:51:57.253Z",
+ "appliedSignature": "b8b032e02eab27b8"
+}

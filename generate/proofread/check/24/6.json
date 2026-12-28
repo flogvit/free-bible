@@ -1,0 +1,108 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:28:23.019Z",
+ "signature": "9f8cfbfba9ec649a",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 13,
+    "quote": "grådig etter",
+    "replacement": "grådige etter",
+    "type": "grammar",
+    "reason": "Predikativt adjektiv må stå i flertall når subjektet er «de alle»: «grådige»."
+   },
+   {
+    "text": "nb",
+    "verseId": 13,
+    "quote": "grådig",
+    "replacement": "grådige",
+    "type": "grammar",
+    "reason": "Adjektivet skal stå i flertall etter «de alle»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "Aust henne ut",
+    "replacement": "Aus henne ut",
+    "type": "grammar",
+    "reason": "Imperativ av «ausa» er «aus»; «aust» er ikkje ei imperativform."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "Aust henne ut",
+    "replacement": "Aus henne ut",
+    "type": "grammar",
+    "reason": "Imperativ av «ausa» er «aus», ikke «aust»."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "skal snubla over dei",
+    "replacement": "skal snubla over dei saman",
+    "type": "error",
+    "reason": "Ordet «sammen» (יַחְדָּו) i grunnteksten er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 26,
+    "quote": "over einaste son",
+    "replacement": "over ein einaste son",
+    "type": "grammar",
+    "reason": "Artikkelen mangler foran «einaste son»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 13,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "For fra den minste til den største er de alle grådige etter urettferdig vinning. Fra profet til prest handler de alle med løgn.",
+   "type": "grammar",
+   "reason": "«grådig» sto i entall, men adjektivet hører til «de alle» og må stå i flertall: «grådige».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Eg er full av Herrens vreide, eg er trøytt av å halda henne tilbake. Aus henne ut over borna på gata og over flokken av unge menn! For både mann og kone skal takast, den gamle saman med den som er mett av dagar.",
+   "type": "grammar",
+   "reason": "«Aust» er ikkje ei imperativform. Imperativ av «ausa» er «aus».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    5
+   ],
+   "verse": "Difor, så seier Herren: Sjå, eg legg støytesteinar framfor dette folket. Fedrar og born skal snubla over dei saman, granne og ven skal gå til grunne.",
+   "type": "error",
+   "reason": "I «Fedrar og born skal snubla over dei» mangla ordet «saman», som står i den hebraiske teksten.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 26,
+   "confirmed": [
+    6
+   ],
+   "verse": "Dotter, folket mitt, kle deg i sekkestrie og velt deg i oske! Syrg som over ein einaste son, med bitter klage! For brått kjem øydeleggaren over oss.",
+   "type": "grammar",
+   "reason": "I «over einaste son» mangla artikkelen framfor substantivet. Det skal heita «over ein einaste son».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:28:23.021Z",
+ "appliedSignature": "719579dd89045e67"
+}

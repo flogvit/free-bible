@@ -1,0 +1,72 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:52:53.829Z",
+ "signature": "c0235d939f40b6b3",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 44,
+    "quote": "Der marken",
+    "replacement": "der marken",
+    "type": "grammar",
+    "reason": "Vers 43 slutter med komma og setningen fortsetter, så «der» skal ha liten forbokstav."
+   },
+   {
+    "text": "nb",
+    "verseId": 16,
+    "quote": "diskuterer med dem",
+    "replacement": "diskuterer med hverandre",
+    "type": "error",
+    "reason": "Grunnteksten her har det refleksive «πρὸς αὑτούς», altså «med hverandre», ikke «med dem»."
+   },
+   {
+    "text": "nb",
+    "verseId": 43,
+    "quote": "slukner,",
+    "replacement": "slukner.",
+    "type": "grammar",
+    "reason": "Verset slutter med komma, men neste vers begynner som ny setning med stor forbokstav, så her skal det stå punktum."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "såg dei ingen annan enn",
+    "replacement": "såg dei ikkje lenger nokon annan enn",
+    "type": "error",
+    "reason": "«οὐκέτι» (ikke lenger) er utelatt, så det går tapt at Moses og Elia nå er borte."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 44,
+   "confirmed": [
+    3
+   ],
+   "verse": "der marken deres ikke dør og ilden ikke slukkes.",
+   "type": "grammar",
+   "reason": "Vers 43 slutter med komma, og setningen fortsetter i vers 44. Derfor skal «Der marken» ha liten forbokstav: «der marken».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    4
+   ],
+   "verse": "Og brått, då dei såg seg omkring, såg dei ikkje lenger nokon annan enn Jesus åleine hos seg.",
+   "type": "error",
+   "reason": "«såg dei ingen annan enn» utelét ordet «ikkje lenger» (οὐκέτι) i grunnteksten. Då kom det ikkje fram at Moses og Elia no var borte.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 16: «diskuterer med dem» → «diskuterer med hverandre»: Grunnteksten her har det refleksive «πρὸς αὑτούς», altså «med hverandre», ikke «med dem».",
+  "nb 43: «slukner,» → «slukner.»: Verset slutter med komma, men neste vers begynner som ny setning med stor forbokstav, så her skal det stå punktum."
+ ],
+ "appliedAt": "2026-12-28T15:52:53.831Z",
+ "appliedSignature": "38d3c454c0177824"
+}

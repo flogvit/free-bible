@@ -1,0 +1,53 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:13:02.554Z",
+ "signature": "523d6058ecedd91f",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 9,
+    "quote": "hus skyld",
+    "replacement": "hus' skyld",
+    "type": "grammar",
+    "reason": "Genitiv av ord som ender på -s skal markeres med apostrof: «for … hus' skyld»."
+   },
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "hus skyld",
+    "replacement": "hus’ skyld",
+    "type": "grammar",
+    "reason": "Genitiv av «hus» foran «skyld» må markeres med apostrof."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "For mine brør og vener",
+    "replacement": "For mine brør og vener si skuld",
+    "type": "error",
+    "reason": "«For … skuld» (hebraisk lema'an) manglar, så teksten kan forståast som at orda blir sagde til brørne og venene."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 9,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "For Herrens, vår Guds hus’ skyld vil jeg søke ditt beste.",
+   "type": "grammar",
+   "reason": "I «hus skyld» manglet genitivsmerket. Ord som ender på -s, får apostrof i genitiv: «hus’ skyld».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 8: «For mine brør og vener» → «For mine brør og vener si skuld»: «For … skuld» (hebraisk lema'an) manglar, så teksten kan forståast som at orda blir sagde til brørne og venene."
+ ],
+ "appliedAt": "2026-12-28T15:13:02.562Z",
+ "appliedSignature": "196d80dc8c3fc9ef"
+}

@@ -1,0 +1,98 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:07:46.287Z",
+ "signature": "e95a2992091c519d",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 14,
+    "quote": "som hun sa:",
+    "replacement": "som hun sa om:",
+    "type": "grammar",
+    "reason": "Preposisjonen «om» mangler i relativsetningen; det heter «som hun sa om», siden «som» viser til vintrærne og fikentrærne."
+   },
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "som hun sa:",
+    "replacement": "som hun sa om:",
+    "type": "grammar",
+    "reason": "Preposisjonen «om» mangler; relativsetningen viser til trærne hun snakker om."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 23,
+    "quote": "og dei skal svara jorda",
+    "replacement": "og han skal svara jorda",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «himmelen», som er hankjønn eintal, og må difor vera «han», ikkje «dei»."
+   },
+   {
+    "verseId": 4,
+    "quote": "horedomen",
+    "replacement": "hordomen",
+    "type": "grammar",
+    "reason": "Normert skrivemåte er «hordom», bunden form «hordomen», utan -e- i samansetjinga."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "dei ho sa:",
+    "replacement": "dei ho sa om:",
+    "type": "grammar",
+    "reason": "Preposisjonen «om» mangler; relativsetningen viser til trærne ho snakkar om."
+   },
+   {
+    "text": "nn",
+    "verseId": 23,
+    "quote": "og dei skal svara jorda",
+    "replacement": "og han skal svara jorda",
+    "type": "grammar",
+    "reason": "«Himmelen» er hankjønn eintal og må visast til med «han», ikkje «dei»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Jeg legger øde hennes vintrær og fikentrær, som hun sa om: «De er min horelønn som mine elskere har gitt meg.» Jeg gjør dem til villmark, og markens dyr skal ete dem.",
+   "type": "grammar",
+   "reason": "I «som hun sa:» manglet preposisjonen «om». Hun taler om vintrærne og fikentrærne, så det må hete «som hun sa om».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    4
+   ],
+   "verse": "Eg vil øydeleggja vintreet hennar og fikentreet hennar, dei ho sa om: «Dei er løna mi som elskarane mine har gjeve meg.» Eg vil gjera dei til villmark, og villdyra skal eta dei.",
+   "type": "grammar",
+   "reason": "I «dei ho sa:» mangla preposisjonen «om». Ho talar om vintreet og fikentreet, så det må heita «dei ho sa om».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 23,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Den dagen skal det skje, seier Herren, at eg vil svara. Eg vil svara himmelen, og han skal svara jorda.",
+   "type": "grammar",
+   "reason": "«dei» i «og dei skal svara jorda» viste til «himmelen», som er hankjønn eintal på norsk. Pronomenet må difor vera «han».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 4: «horedomen» → «hordomen»: Normert skrivemåte er «hordom», bunden form «hordomen», utan -e- i samansetjinga."
+ ],
+ "appliedAt": "2026-12-28T14:09:55.571Z",
+ "appliedSignature": "1834420d9c5d88b7"
+}

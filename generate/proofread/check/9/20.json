@@ -1,0 +1,158 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:39:06.142Z",
+ "signature": "fbcea69e53992e39",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 5,
+    "quote": "den tredje kvelden.»",
+    "replacement": "den tredje kvelden.",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for Davids replikk fortsetter til og med vers 8."
+   },
+   {
+    "verseId": 6,
+    "quote": "«Hvis din far",
+    "replacement": "Hvis din far",
+    "type": "grammar",
+    "reason": "Nytt anførselstegn åpnes midt i Davids sammenhengende replikk fra vers 5."
+   },
+   {
+    "verseId": 6,
+    "quote": "årlige offer.»",
+    "replacement": "årlige offer.",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for Davids replikk fortsetter i vers 7."
+   },
+   {
+    "verseId": 7,
+    "quote": "«Sier han da",
+    "replacement": "Sier han da",
+    "type": "grammar",
+    "reason": "Nytt anførselstegn åpnes midt i Davids sammenhengende replikk."
+   },
+   {
+    "verseId": 7,
+    "quote": "å gjøre ondt.»",
+    "replacement": "å gjøre ondt.",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for Davids replikk fortsetter i vers 8."
+   },
+   {
+    "verseId": 8,
+    "quote": "«Vis da",
+    "replacement": "Vis da",
+    "type": "grammar",
+    "reason": "Nytt anførselstegn åpnes midt i Davids sammenhengende replikk, som først skal lukkes i slutten av dette verset."
+   },
+   {
+    "verseId": 13,
+    "quote": "med min far.»",
+    "replacement": "med min far.",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for Jonatans replikk fortsetter til og med vers 15."
+   },
+   {
+    "verseId": 14,
+    "quote": "«Og mens",
+    "replacement": "Og mens",
+    "type": "grammar",
+    "reason": "Nytt anførselstegn åpnes midt i Jonatans sammenhengende replikk fra vers 12."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 25,
+    "quote": "Jonatan sette seg på den andre sida",
+    "replacement": "Jonatan reiste seg",
+    "type": "error",
+    "reason": "Grunnteksten har «vajjaqom» (reiste seg), ikkje at Jonatan sette seg, og «på den andre sida» står ikkje i den hebraiske teksten."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "Jonatan sette seg på den andre sida",
+    "replacement": "Jonatan reiste seg",
+    "type": "error",
+    "reason": "Grunnteksten seier at Jonatan reiste seg (וַיָּקָם), ikkje at han sette seg på den andre sida."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 5,
+   "confirmed": [
+    1
+   ],
+   "verse": "David svarte Jonatan: «I morgen er det nymåne, og da skulle jeg sitte til bords med kongen. Men la meg gå, så jeg kan skjule meg ute på marken til den tredje kvelden.",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «den tredje kvelden.» lukket replikken for tidlig. David taler videre til og med vers 8.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 6,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Hvis din far savner meg, skal du si: David ba meg inntrengende om å få dra til sin hjemby Betlehem, for der holder hele slekten sitt årlige offer.",
+   "type": "grammar",
+   "reason": "Verset hadde egne anførselstegn foran «Hvis din far» og etter «årlige offer.», enda det står midt i Davids sammenhengende replikk i vers 5–8.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 7,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Sier han da: Godt! – så er din tjener trygg. Men hvis han blir rasende, da vet du at han har bestemt seg for å gjøre ondt.",
+   "type": "grammar",
+   "reason": "Verset hadde egne anførselstegn foran «Sier han da» og etter «å gjøre ondt.», enda det står midt i Davids sammenhengende replikk i vers 5–8.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 8,
+   "confirmed": [
+    6
+   ],
+   "verse": "Vis da troskap mot din tjener, for du har inngått en pakt med din tjener for Herrens åsyn. Men er det skyld i meg, så drep meg selv! Hvorfor skulle du føre meg til din far?»",
+   "type": "grammar",
+   "reason": "Anførselstegnet foran «Vis da» åpnet replikken på nytt, enda David har talt sammenhengende siden vers 5. Replikken skal bare lukkes i slutten av dette verset.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 13,
+   "confirmed": [
+    7
+   ],
+   "verse": "da skal Herren gjøre slik og slik mot Jonatan! Men hvis min far har ondt i sinne mot deg, skal jeg åpenbare det for deg og sende deg av sted, så du kan dra i fred. Og måtte Herren være med deg, slik han var med min far.",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «med min far.» lukket replikken for tidlig. Jonatan taler videre til og med vers 15.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    8
+   ],
+   "verse": "Og mens jeg ennå lever, vis Herrens troskap mot meg, så jeg ikke dør!",
+   "type": "grammar",
+   "reason": "Anførselstegnet foran «Og mens» åpnet replikken på nytt, enda Jonatan har talt sammenhengende siden vers 12.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 25: «Jonatan sette seg på den andre sida» → «Jonatan reiste seg»: Grunnteksten har «vajjaqom» (reiste seg), ikkje at Jonatan sette seg, og «på den andre sida» står ikkje i den hebraiske teksten.",
+  "nn 25: «Jonatan sette seg på den andre sida» → «Jonatan reiste seg»: Grunnteksten seier at Jonatan reiste seg (וַיָּקָם), ikkje at han sette seg på den andre sida."
+ ],
+ "appliedAt": "2026-12-28T14:39:06.144Z",
+ "appliedSignature": "74673db608ada47e"
+}

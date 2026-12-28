@@ -1,0 +1,51 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:38:40.767Z",
+ "signature": "0f108ab8abb09cf8",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "David spela",
+    "replacement": "David spela på strengene med handa",
+    "type": "error",
+    "reason": "Grunnteksten har «med handa» (בְּיָד) om strengespelet til David, og dette leddet er utelate."
+   },
+   {
+    "verseId": 13,
+    "quote": "husgudebilete",
+    "replacement": "husgudebiletet",
+    "type": "grammar",
+    "reason": "Substantivet må stå i bunden form eintal (inkjekjønn), slik grunnteksten har det og «la det» krev."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "husgudebilete",
+    "replacement": "husgudebiletet",
+    "type": "grammar",
+    "reason": "Substantivet skal stå i bunden form eintal (hebraisk har bunden artikkel), og inkjekjønnsordet «bilete» heiter då «biletet»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Mikal tok husgudebiletet og la det i senga. Ho la eit fletteverk av geitehår ved hovudet og breidde eit klede over.",
+   "type": "grammar",
+   "reason": "«husgudebilete» stod i ubunden form, men her er det tale om eit bestemt bilete («la det i senga»). Bunden form eintal av «bilete» er «biletet», altså «husgudebiletet».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 9: «David spela» → «David spela på strengene med handa»: Grunnteksten har «med handa» (בְּיָד) om strengespelet til David, og dette leddet er utelate."
+ ],
+ "appliedAt": "2026-12-28T14:38:40.768Z",
+ "appliedSignature": "dfdf4f98cf26f37e"
+}

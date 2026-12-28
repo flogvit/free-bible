@@ -1,0 +1,125 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:21:30.128Z",
+ "signature": "ad11f176f6b89ed1",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 1,
+    "quote": "Rask rov",
+    "replacement": "Raskt rov",
+    "type": "grammar",
+    "reason": "«Rov» er intetkjønn, så adjektivet må ha t-ending: «raskt rov»."
+   },
+   {
+    "verseId": 9,
+    "quote": "Ras og skjelv, dere folk",
+    "replacement": "Ras, dere folk",
+    "type": "error",
+    "reason": "«og skjelv» er lagt til; grunnteksten har bare to verb her, «ras» og «bli knust»."
+   },
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "Rask rov",
+    "replacement": "Raskt rov",
+    "type": "grammar",
+    "reason": "«Rov» er intetkjønn, så adjektivet må ha formen «raskt»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 8,
+    "quote": "oversvøyma",
+    "replacement": "overfløyma",
+    "type": "grammar",
+    "reason": "«Oversvøyma» finst ikkje i nynorsk; det rette ordet er «overfløyma»."
+   },
+   {
+    "verseId": 20,
+    "quote": "inga morgonraud",
+    "replacement": "ingen morgonrode",
+    "type": "grammar",
+    "reason": "«Morgonraud» er ikkje eit substantiv i nynorsk; ordet heiter «morgonrode» og er hankjønn, så det må vera «ingen»."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "over son til Remalja",
+    "replacement": "over sonen til Remalja",
+    "type": "grammar",
+    "reason": "Substantivet må stå i bestemt form foran «til Remalja» når det ikke er apposisjon til et navn."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "oversvøyma",
+    "replacement": "overfløyma",
+    "type": "grammar",
+    "reason": "«Oversvøyma» er ikke et ord i nynorsk rettskriving; det heter «overfløyma»."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "inga morgonraud",
+    "replacement": "ingen morgonrode",
+    "type": "grammar",
+    "reason": "Substantivet heter «morgonrode» på nynorsk og er hankjønn; «morgonraud» er ikke et substantiv."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Herren sa til meg: «Ta deg en stor tavle og skriv på den med vanlig skrift: 'Raskt rov, hurtig bytte'.»",
+   "type": "grammar",
+   "reason": "«Rask rov» hadde feil bøyning. «Rov» er intetkjønn, så det må hete «raskt rov».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    4
+   ],
+   "verse": "«Fordi dette folket har vraka vatnet frå Siloa, som renn stilt, og frydar seg over Resin og over sonen til Remalja,",
+   "type": "grammar",
+   "reason": "I «over son til Remalja» mangla den bundne forma. Når ordet ikkje står til eit namn, må det heita «sonen til Remalja».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Det skal fløyma inn i Juda, overfløyma og strøyma over, til det når opp til halsen. Vengene hans skal breia seg ut og fylla heile breidda av landet ditt, Immanuel.»",
+   "type": "grammar",
+   "reason": "«Oversvøyma» er ikkje eit nynorsk ord, men ei omlaging av bokmål «oversvømme». På nynorsk heiter det «overfløyma».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Til lova og til vitnemålet! Dersom dei ikkje talar i samsvar med dette ordet, har dei ingen morgonrode.",
+   "type": "grammar",
+   "reason": "«Morgonraud» i «inga morgonraud» er ikkje eit substantiv på nynorsk. Ordet heiter «morgonrode» og er hankjønn, så det må vera «ingen morgonrode».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 9: «Ras og skjelv, dere folk» → «Ras, dere folk»: «og skjelv» er lagt til; grunnteksten har bare to verb her, «ras» og «bli knust»."
+ ],
+ "appliedAt": "2026-12-28T15:21:30.131Z",
+ "appliedSignature": "40c1861ec4716043"
+}

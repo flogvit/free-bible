@@ -1,0 +1,107 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:30:36.120Z",
+ "signature": "6d35d7565ef89695",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 12,
+    "quote": "hvor de førte ham bort",
+    "replacement": "dit de førte ham bort",
+    "type": "error",
+    "reason": "«Hvor de førte ham bort» betyr stedet han ble hentet fra, mens grunnteksten taler om stedet han ble ført til."
+   },
+   {
+    "verseId": 15,
+    "quote": "Din far spiste og drakk også, men han gjorde det som var rett og rettferdig",
+    "replacement": "Spiste og drakk ikke din far også? Han gjorde det som var rett og rettferdig",
+    "type": "error",
+    "reason": "Det retoriske spørsmålet i grunnteksten (הֲלוֹא) er gjort om til en påstand."
+   },
+   {
+    "verseId": 23,
+    "quote": "hvor skal du stønne",
+    "replacement": "hvor du skal stønne",
+    "type": "grammar",
+    "reason": "Utropet har spørsmålets ordstilling og blir forstått som «på hvilket sted»; i utrop skal subjektet stå foran verbet."
+   },
+   {
+    "text": "nb",
+    "verseId": 12,
+    "quote": "hvor de førte ham bort",
+    "replacement": "de førte ham bort til",
+    "type": "error",
+    "reason": "Teksten sier at han skal dø på stedet han ble ført bort fra, mens grunnteksten mener stedet han ble ført til."
+   },
+   {
+    "text": "nb",
+    "verseId": 23,
+    "quote": "hvor skal du stønne",
+    "replacement": "hvor du skal stønne",
+    "type": "grammar",
+    "reason": "Utropet har ordstilling som et spørsmål og leses som «på hvilket sted»; et utrop skal ha subjektet foran verbet."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "kappar om sedertre",
+    "replacement": "kappast om sedertre",
+    "type": "grammar",
+    "reason": "Verbet for å konkurrere heter «kappast» på nynorsk, ikke «kappar», som betyr å kutte."
+   },
+   {
+    "text": "nn",
+    "verseId": 24,
+    "quote": "riva han av",
+    "replacement": "riva deg av",
+    "type": "error",
+    "reason": "Grunnteksten har andre person («rive deg av»), ikke tredje person."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "For på det stedet de førte ham bort til, der skal han dø. Dette landet skal han aldri se igjen.",
+   "type": "error",
+   "reason": "«Stedet hvor de førte ham bort» kunne forstås som stedet han ble hentet fra. Grunnteksten taler om stedet han ble ført til.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 23,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Du som bor på Libanon, du som har bygd rede i sedertrærne – hvor du skal stønne når veene kommer over deg, smerter som hos en fødende kvinne!",
+   "type": "grammar",
+   "reason": "«Hvor skal du stønne» hadde ordstilling som et spørsmål og kunne høres som «på hvilket sted». Setningen er et utrop, og da skal subjektet stå foran verbet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 24,
+   "confirmed": [
+    7
+   ],
+   "verse": "Så sant eg lever, seier Herren: Sjølv om Konja, son til Jojakim, Juda-kongen, var ein signetring på mi høgre hand, ville eg riva deg av.",
+   "type": "error",
+   "reason": "«Riva han av» hadde tredje person, men i grunnteksten vender Herren seg direkte til kongen: «riva deg av». Tiltalen held fram i neste vers.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 15: «Din far spiste og drakk også, men han gjorde det som var rett og rettferdig» → «Spiste og drakk ikke din far også? Han gjorde det som var rett og rettferdig»: Det retoriske spørsmålet i grunnteksten (הֲלוֹא) er gjort om til en påstand.",
+  "nn 15: «kappar om sedertre» → «kappast om sedertre»: Verbet for å konkurrere heter «kappast» på nynorsk, ikke «kappar», som betyr å kutte."
+ ],
+ "appliedAt": "2026-12-28T15:30:36.123Z",
+ "appliedSignature": "89ccbd8e7a80eea9"
+}

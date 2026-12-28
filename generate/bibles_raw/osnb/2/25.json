@@ -123,13 +123,20 @@
     "bookId": 2,
     "chapterId": 25,
     "verseId": 17,
-    "text": "Du skal lage et nådelokk av rent gull, to og en halv alen langt og en og en halv alen bredt.",
+    "text": "Du skal lage et soningslokk av rent gull, to og en halv alen langt og en og en halv alen bredt.",
     "versions": [
       {
         "text": "Du skal lage et soningslokk av rent gull, to og en halv alen langt og en og en halv alen bredt.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "כַּפֹּרֶת (kapporet) kan oversettes med 'soningslokk' eller 'nådelokk'/'nådestol'. Begge er akseptable, men 'soningslokk' er konsekvent brukt gjennom teksten, så dette er bare en mindre merknad. Beholdes gjerne som det er."
+      },
+      {
+        "text": "Du skal lage et nådelokk av rent gull, to og en halv alen langt og en og en halv alen bredt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Det sto «nådelokk» her, men «soningslokket» i vers 18–22, enda grunnteksten har samme ord (kapporet) hele veien. Det kunne høres ut som to forskjellige gjenstander.",
+        "alternative": true
       }
     ]
   },

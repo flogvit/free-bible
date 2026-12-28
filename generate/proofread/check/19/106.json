@@ -1,0 +1,134 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:12:18.528Z",
+ "signature": "625c8741eae2defc",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 33,
+    "quote": "mot Hans ånd",
+    "replacement": "mot hans ånd",
+    "type": "grammar",
+    "reason": "Pronomenet «hans» skal ha liten forbokstav inne i setningen, slik det har ellers i kapitlet."
+   },
+   {
+    "text": "nb",
+    "verseId": 33,
+    "quote": "Hans ånd",
+    "replacement": "hans ånd",
+    "type": "grammar",
+    "reason": "Pronomenet «hans» skal ha liten forbokstav inne i setningen, slik det ellers har i teksten."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "din store miskunn",
+    "replacement": "di store miskunn",
+    "type": "grammar",
+    "reason": "«Miskunn» er hokjønn på nynorsk, så eigedomsordet skal vera «di»."
+   },
+   {
+    "verseId": 43,
+    "quote": "dei vart nedrige i si skuld",
+    "replacement": "dei sokk ned i si skuld",
+    "type": "error",
+    "reason": "«Nedrig» tyder ussel eller gemen, medan grunnteksten seier at dei sokk ned eller vart nedbøygde på grunn av skulda si."
+   },
+   {
+    "verseId": 45,
+    "quote": "sin store miskunn",
+    "replacement": "si store miskunn",
+    "type": "grammar",
+    "reason": "«Miskunn» er hokjønn på nynorsk, så eigedomsordet skal vera «si»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "din store miskunn",
+    "replacement": "di store miskunn",
+    "type": "grammar",
+    "reason": "«Miskunn» er hunkjønn på nynorsk, så eiendomsordet skal være «di»."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "Herlegdom",
+    "replacement": "herlegdom",
+    "type": "grammar",
+    "reason": "«Herlegdom» er et fellesnavn og skal ha liten forbokstav inne i setningen."
+   },
+   {
+    "text": "nn",
+    "verseId": 43,
+    "quote": "dei vart nedrige i si skuld",
+    "replacement": "dei sokk ned i si skuld",
+    "type": "error",
+    "reason": "«Nedrig» betyr gemen eller sjofel, mens grunnteksten sier at de sank ned eller gikk til grunne i sin skyld."
+   },
+   {
+    "text": "nn",
+    "verseId": 45,
+    "quote": "sin store miskunn",
+    "replacement": "si store miskunn",
+    "type": "grammar",
+    "reason": "«Miskunn» er hunkjønn på nynorsk, så eiendomsordet skal være «si»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 33,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "For de var gjenstridige mot hans ånd, og han talte ubesindig med sine lepper.",
+   "type": "grammar",
+   "reason": "Pronomenet i «mot Hans ånd» hadde stor forbokstav midt i setningen. Det skal være «hans», slik det er ellers i kapitlet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Fedrane våre i Egypt forstod ikkje underverka dine, dei kom ikkje i hug di store miskunn, men var trassige ved havet, ved Sivsjøen.",
+   "type": "grammar",
+   "reason": "«Miskunn» er hokjønn på nynorsk, men stod med hankjønnsforma «din» i «din store miskunn». Det skal vera «di store miskunn».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 43,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Mange gonger berga han dei, men dei var opprørske i sine eigne planar, og dei sokk ned i si skuld.",
+   "type": "error",
+   "reason": "«Dei vart nedrige i si skuld» gav feil meining, for «nedrig» tyder ussel eller gemen. Grunnteksten seier at dei sokk ned i skulda si.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 45,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Han kom i hug pakta si for dei og viste medkjensle etter si store miskunn.",
+   "type": "grammar",
+   "reason": "«Miskunn» er hokjønn på nynorsk, men stod med hankjønnsforma «sin» i «sin store miskunn». Det skal vera «si store miskunn».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 20: «Herlegdom» → «herlegdom»: «Herlegdom» er et fellesnavn og skal ha liten forbokstav inne i setningen."
+ ],
+ "appliedAt": "2026-12-28T15:12:18.529Z",
+ "appliedSignature": "f97d1783c730d0b2"
+}

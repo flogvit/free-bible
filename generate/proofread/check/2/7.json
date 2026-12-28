@@ -1,0 +1,79 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:16:41.464Z",
+ "signature": "96c947943c531c33",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 16,
+    "quote": "høre til nå.'",
+    "replacement": "høre til nå.",
+    "type": "grammar",
+    "reason": "Det indre sitattegnet lukkes for tidlig, for budskapet til farao fortsetter i vers 17 og 18."
+   },
+   {
+    "verseId": 18,
+    "quote": "drikke vann fra Nilen.»",
+    "replacement": "drikke vann fra Nilen.'»",
+    "type": "grammar",
+    "reason": "Talen til farao som åpnes i vers 16, slutter først her, så det indre sitattegnet skal lukkes i dette verset."
+   },
+   {
+    "text": "nb",
+    "verseId": 16,
+    "quote": "høre til nå.'",
+    "replacement": "høre til nå.",
+    "type": "grammar",
+    "reason": "Det indre sitatet lukkes for tidlig; budskapet til farao fortsetter gjennom vers 17 og 18."
+   },
+   {
+    "text": "nb",
+    "verseId": 18,
+    "quote": "drikke vann fra Nilen.»",
+    "replacement": "drikke vann fra Nilen.'»",
+    "type": "grammar",
+    "reason": "Det indre sitatet som åpner i vers 16, skal lukkes her, der budskapet til farao slutter."
+   },
+   {
+    "text": "nb",
+    "verseId": 21,
+    "quote": "elven stanket",
+    "replacement": "elven stinket",
+    "type": "grammar",
+    "reason": "Preteritum av «stinke» er «stinket» eller «stank»; «stanket» er ikke en gyldig bøyningsform."
+   }
+  ],
+  "nn": []
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 16,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Si til ham: 'Herren, hebreernes Gud, har sendt meg til deg og sagt: La mitt folk dra, så de kan tjene meg i ørkenen! Men du har ikke villet høre til nå.",
+   "type": "grammar",
+   "reason": "Det indre sitatet ble avsluttet for tidlig, etter «høre til nå.'». Budskapet til farao fortsetter gjennom vers 17 og 18.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 18,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Fisken i Nilen skal dø, og elven skal stinke. Egypterne vil ikke kunne drikke vann fra Nilen.'»",
+   "type": "grammar",
+   "reason": "Etter «drikke vann fra Nilen.» manglet det indre sluttegnet. Budskapet til farao, som begynner i vers 16, slutter først her.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 21: «elven stanket» → «elven stinket»: Preteritum av «stinke» er «stinket» eller «stank»; «stanket» er ikke en gyldig bøyningsform."
+ ],
+ "appliedAt": "2026-12-28T14:16:41.476Z",
+ "appliedSignature": "13cce451743a1068"
+}

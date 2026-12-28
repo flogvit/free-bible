@@ -1,0 +1,72 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:15:31.746Z",
+ "signature": "27b91e35d3b89369",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "Du skal befale dem:",
+    "replacement": "Du har fått befaling:",
+    "type": "error",
+    "reason": "Verbet er passivt i grunnteksten: Det er Josef som får befalingen, ikke han som skal befale brødrene."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 18,
+    "quote": "feitmena",
+    "replacement": "feitmen",
+    "type": "grammar",
+    "reason": "«Feitme» er hankjønn og heiter «feitmen» i bunden form eintal; «feitmena» er inga gyldig bøying."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "feitmena",
+    "replacement": "det feitaste",
+    "type": "grammar",
+    "reason": "«Feitmena» er ikke en gyldig bøyningsform på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "pålagd: Gjer dette!",
+    "replacement": "pålagd: 'Gjer dette!",
+    "type": "grammar",
+    "reason": "Det indre sitatet som lukkes i slutten av vers 20, mangler åpningstegn her, for det forrige ble lukket i vers 18."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    3
+   ],
+   "verse": "Hent far dykkar og familiane dykkar og kom til meg. Eg vil gje dykk det beste i Egypt, og de skal eta av det feitaste i landet.'",
+   "type": "grammar",
+   "reason": "«Feitmena» er inga gyldig bøyingsform på nynorsk. Det er retta til «det feitaste».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    4
+   ],
+   "verse": "Og du er pålagd: 'Gjer dette! Ta med dykk vogner frå Egypt til borna og konene dykkar, hent far dykkar og kom!",
+   "type": "grammar",
+   "reason": "Det indre sitatet som sluttar i vers 20, mangla opningsteikn før «Gjer dette!», for det førre sitatet vart avslutta i vers 18.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 19: «Du skal befale dem:» → «Du har fått befaling:»: Verbet er passivt i grunnteksten: Det er Josef som får befalingen, ikke han som skal befale brødrene.",
+  "nn 18: «feitmena» → «feitmen»: «Feitme» er hankjønn og heiter «feitmen» i bunden form eintal; «feitmena» er inga gyldig bøying."
+ ],
+ "appliedAt": "2026-12-28T14:15:31.748Z",
+ "appliedSignature": "a8f7d72e6551b41f"
+}

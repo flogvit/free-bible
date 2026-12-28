@@ -1,0 +1,218 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:58:28.747Z",
+ "signature": "cc40b41d5c0a9488",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 3,
+    "quote": "og Jesus visste",
+    "replacement": "og da Jesus visste",
+    "type": "grammar",
+    "reason": "Leddsetningen mangler subjunksjon, slik at setningen fra vers 2 til «reiste han seg» i vers 4 ikke henger sammen syntaktisk."
+   },
+   {
+    "verseId": 5,
+    "quote": "linkleet",
+    "replacement": "linkledet",
+    "type": "grammar",
+    "reason": "Bestemt form av «linklede», som står i vers 4, er «linkledet», ikke «linkleet»."
+   },
+   {
+    "text": "nb",
+    "verseId": 5,
+    "quote": "linkleet",
+    "replacement": "linkledet",
+    "type": "grammar",
+    "reason": "Bestemt form av «linklede», som er brukt i vers 4, er «linkledet»."
+   },
+   {
+    "text": "nb",
+    "verseId": 29,
+    "quote": "høytiden,» eller",
+    "replacement": "høytiden», eller",
+    "type": "grammar",
+    "reason": "På norsk skal kommaet stå etter det avsluttende anførselstegnet."
+   },
+   {
+    "text": "nb",
+    "verseId": 33,
+    "quote": "komme,' slik",
+    "replacement": "komme', slik",
+    "type": "grammar",
+    "reason": "På norsk skal kommaet stå etter det avsluttende anførselstegnet."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 35,
+    "quote": "kjærleik seg imellom",
+    "replacement": "kjærleik dykk imellom",
+    "type": "grammar",
+    "reason": "Subjektet er «de» (2. person fleirtal), så det refleksive pronomenet må vera «dykk», ikkje «seg»."
+   },
+   {
+    "verseId": 34,
+    "quote": "De skal elske",
+    "replacement": "De skal elska",
+    "type": "grammar",
+    "reason": "Teksten har a-infinitiv elles (vaska, svika, kjenna), og infinitivsendinga skal vera gjennomført: «elska»."
+   },
+   {
+    "verseId": 34,
+    "quote": "skal òg de elske",
+    "replacement": "skal òg de elska",
+    "type": "grammar",
+    "reason": "Teksten har a-infinitiv elles (vaska, svika, kjenna), og infinitivsendinga skal vera gjennomført: «elska»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "Ikkje alle er reine.",
+    "replacement": "Ikkje alle av dykk er reine.",
+    "type": "error",
+    "reason": "Grunnteksten har andre person fleirtal (ἐστε, «de er»), men tiltalen til læresveinane er fallen ut."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "for dykk?»",
+    "replacement": "for dykk?",
+    "type": "grammar",
+    "reason": "Sitatet blir avslutta for tidleg, for Jesus talar vidare til og med vers 20."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "han som har sendt meg.",
+    "replacement": "han som har sendt meg.»",
+    "type": "grammar",
+    "reason": "Sluttteiknet for sitatet manglar der talen til Jesus frå vers 12 endar."
+   },
+   {
+    "text": "nn",
+    "verseId": 31,
+    "quote": "herleggjord i han.»",
+    "replacement": "herleggjord i han.",
+    "type": "grammar",
+    "reason": "Sitatet blir avslutta for tidleg, for Jesus talar vidare til og med vers 35."
+   },
+   {
+    "text": "nn",
+    "verseId": 35,
+    "quote": "kjærleik seg",
+    "replacement": "kjærleik dykk",
+    "type": "grammar",
+    "reason": "Refleksivt pronomen til subjektet «de» er «dykk», ikkje «seg»."
+   },
+   {
+    "text": "nn",
+    "verseId": 35,
+    "quote": "imellom.",
+    "replacement": "imellom.»",
+    "type": "grammar",
+    "reason": "Sluttteiknet for sitatet manglar der talen til Jesus frå vers 31 endar."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 3,
+   "confirmed": [
+    1
+   ],
+   "verse": "og da Jesus visste at Faderen hadde gitt alt i hans hender, og at han var utgått fra Gud og gikk tilbake til Gud,",
+   "type": "grammar",
+   "reason": "«og Jesus visste» manglet «da», slik at setningen ikke hang sammen med fortsettelsen «reiste han seg» i vers 4.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 29,
+   "confirmed": [
+    4
+   ],
+   "verse": "Siden Judas hadde pengekassen, trodde noen at Jesus sa til ham: «Kjøp det vi trenger til høytiden», eller at han skulle gi noe til de fattige.",
+   "type": "grammar",
+   "reason": "I «høytiden,» sto kommaet foran det avsluttende anførselstegnet. På norsk skal det stå etter.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 33,
+   "confirmed": [
+    5
+   ],
+   "verse": "Mine barn, ennå en liten stund er jeg hos dere. Dere skal søke meg, og som jeg sa til jødene: 'Dit jeg går, kan dere ikke komme', slik sier jeg nå også til dere.",
+   "type": "grammar",
+   "reason": "I «komme,'» sto kommaet foran det avsluttende anførselstegnet. På norsk skal det stå etter.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    6
+   ],
+   "verse": "For han visste kven som skulle svika han. Difor sa han: «Ikkje alle av dykk er reine.»",
+   "type": "error",
+   "reason": "«Ikkje alle er reine» utelét tiltalen til læresveinane. Grunnteksten har «de er», så Jesus talar her om dei han har framfor seg.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    7
+   ],
+   "verse": "Då han hadde vaska føtene deira og teke på seg kleda att og lagt seg til bords, sa han til dei: «Forstår de kva eg har gjort for dykk?",
+   "type": "grammar",
+   "reason": "Sluttteiknet etter «for dykk?» avslutta talen for tidleg. Jesus talar vidare til og med vers 20.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    8
+   ],
+   "verse": "Sanneleg, sanneleg, eg seier dykk: Den som tek imot ein eg sender, tek imot meg. Og den som tek imot meg, tek imot han som har sendt meg.»",
+   "type": "grammar",
+   "reason": "Sluttteiknet mangla etter «han som har sendt meg.», der talen til Jesus frå vers 12 endar.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 31,
+   "confirmed": [
+    9
+   ],
+   "verse": "Då han var gått ut, sa Jesus: «No er Menneskesonen herleggjord, og Gud er herleggjord i han.",
+   "type": "grammar",
+   "reason": "Sluttteiknet etter «herleggjord i han.» avslutta talen for tidleg. Jesus talar vidare til og med vers 35.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 35,
+   "confirmed": [
+    12,
+    13,
+    14
+   ],
+   "verse": "På dette skal alle kjenna at de er læresveinane mine: at de har kjærleik dykk imellom.»",
+   "type": "grammar",
+   "reason": "«seg imellom» høver ikkje til subjektet «de»; det skal heita «dykk imellom». Sluttteiknet mangla òg etter «imellom.», der talen til Jesus frå vers 31 endar.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 5: «linkleet» → «linkledet»: Bestemt form av «linklede», som står i vers 4, er «linkledet», ikke «linkleet».",
+  "nb 5: «linkleet» → «linkledet»: Bestemt form av «linklede», som er brukt i vers 4, er «linkledet».",
+  "nn 34: «De skal elske» → «De skal elska»: Teksten har a-infinitiv elles (vaska, svika, kjenna), og infinitivsendinga skal vera gjennomført: «elska».",
+  "nn 34: «skal òg de elske» → «skal òg de elska»: Teksten har a-infinitiv elles (vaska, svika, kjenna), og infinitivsendinga skal vera gjennomført: «elska»."
+ ],
+ "appliedAt": "2026-12-28T15:58:28.754Z",
+ "appliedSignature": "b61ca3d6097bb873"
+}

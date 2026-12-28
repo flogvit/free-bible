@@ -3,13 +3,20 @@
     "bookId": 30,
     "chapterId": 8,
     "verseId": 1,
-    "text": "Dette synte Herren Gud meg: Og sjå, ein korg med sommerfrukt.",
+    "text": "Dette synte Herren Gud meg: Og sjå, ein korg med sommarfrukt.",
     "versions": [
       {
         "text": "Dette synte Herren Gud meg: Sjå, ein korg med mogen frukt.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Hebraisk 'קָיִץ' tyder 'sommerfrukt' (ikkje berre 'mogen frukt'). Ordet er viktig fordi det skapar eit ordspel med 'קֵץ' (ende) i vers 2. Ved å bruka 'sommerfrukt' held ein betre på den semantiske koplinga. 'וְהִנֵּה' er best omsett med 'og sjå' for å markera det visjonære."
+      },
+      {
+        "text": "Dette synte Herren Gud meg: Og sjå, ein korg med sommerfrukt.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det stod «sommerfrukt», som er bokmålsform. På nynorsk heiter det «sommar», og difor «sommarfrukt».",
+        "alternative": false
       }
     ]
   },
@@ -23,11 +30,18 @@
     "bookId": 30,
     "chapterId": 8,
     "verseId": 3,
-    "text": "Den dagen skal songane i tempelet bli til klagerop, seier Herren Gud. Det skal liggja lik overalt. Kast dei ut i stille!",
+    "text": "Den dagen skal songane i tempelet bli til klagerop, seier Herren Gud. Det skal liggja mange lik overalt. Kast dei ut i stille!",
     "versions": [
       {
         "text": "Den dagen skal songane i tempelet bli til klagerop, seier Herren Gud. Det skal liggja lik overalt. I stille skal dei kasta dei ut.",
         "explanation": "Det hebraiske uttrykket 'הִשְׁלִ֥יךְ הָֽס' er ein imperativ ('kast ut! stille!'). Den noverande omsettinga gjer det til ei forteljande setning. Ein imperativ gjev meir kraft og er truare mot originalteksten."
+      },
+      {
+        "text": "Den dagen skal songane i tempelet bli til klagerop, seier Herren Gud. Det skal liggja lik overalt. Kast dei ut i stille!",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Det stod berre «liggja lik overalt». Grunnteksten seier uttrykkjeleg at lika er mange, og det var utelate.",
+        "alternative": false
       }
     ]
   },

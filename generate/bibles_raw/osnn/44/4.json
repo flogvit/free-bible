@@ -220,11 +220,18 @@
     "bookId": 44,
     "chapterId": 4,
     "verseId": 29,
-    "text": "Og no, Herre, sjå til trugsmåla deira, og lat tenarane dine forkynna ordet ditt med all frimod,",
+    "text": "Og no, Herre, sjå til trugsmåla deira, og lat tenarane dine forkynna ordet ditt med alt frimod,",
     "versions": [
       {
         "text": "Og no, Herre, sjå til trugsmåla deira, og gjev tenarane dine å forkynna ordet ditt med all frimod,",
         "explanation": "Formuleringa 'gjev tenarane dine å forkynna' er grammatisk tung på nynorsk. 'Lat tenarane dine forkynna' eller 'gjev at tenarane dine kan forkynna' flyt betre munnleg."
+      },
+      {
+        "text": "Og no, Herre, sjå til trugsmåla deira, og lat tenarane dine forkynna ordet ditt med all frimod,",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«all frimod» hadde feil kjønnsform. «Frimod» er inkjekjønn, jf. «frimodet» i vers 13, og då heiter det «alt frimod».",
+        "alternative": false
       }
     ]
   },
@@ -250,7 +257,16 @@
     "bookId": 44,
     "chapterId": 4,
     "verseId": 32,
-    "text": "Heile flokken av dei truande var eitt i hjarte og sinn. Ingen sa at noko av det han eigde, var hans eige, men dei hadde alt saman."
+    "text": "Heile flokken av dei truande var eitt i hjarte og sinn. Ingen sa at noko av det han eigde, var hans eige, men dei hadde alt felles.",
+    "versions": [
+      {
+        "text": "Heile flokken av dei truande var eitt i hjarte og sinn. Ingen sa at noko av det han eigde, var hans eige, men dei hadde alt saman.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«dei hadde alt saman» blir lett forstått som «dei hadde alt i hop». Grunnteksten seier at dei hadde alt felles.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 44,

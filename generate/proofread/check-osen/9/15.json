@@ -1,0 +1,59 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:15:28.134Z",
+ "signature": "da285532c08dd83f",
+ "findings": {
+  "en": [
+   {
+    "verseId": 21,
+    "quote": "your God at Gilgal.",
+    "replacement": "your God at Gilgal.\"",
+    "type": "grammar",
+    "reason": "Saul's speech, opened in verse 20, ends here but the closing quotation mark is missing."
+   },
+   {
+    "verseId": 29,
+    "quote": "that he should change his mind.",
+    "replacement": "that he should change his mind.\"",
+    "type": "grammar",
+    "reason": "Samuel's speech, opened in verse 28, ends here but the closing quotation mark is missing."
+   },
+   {
+    "verseId": 29,
+    "quote": "that he should change his mind.",
+    "replacement": "that he should change his mind.\"",
+    "type": "grammar",
+    "reason": "Samuel's speech, opened in verse 28, ends here but is never closed with a quotation mark before Saul speaks in verse 30.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 21,
+   "confirmed": [
+    1
+   ],
+   "verse": "The troops took sheep and cattle from the plunder, the best of what was devoted to destruction, to sacrifice to the LORD your God at Gilgal.\"",
+   "type": "grammar",
+   "reason": "Saul's speech, which opens in verse 20, ends with \"your God at Gilgal.\" but the closing quotation mark was missing.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 29,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Moreover, the Glory of Israel does not lie or change his mind; for he is not a man, that he should change his mind.\"",
+   "type": "grammar",
+   "reason": "Samuel's speech, which opens in verse 28, ends with \"that he should change his mind.\" but the closing quotation mark was missing.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:15:28.140Z",
+ "appliedSignature": "2e268cee71bd0153"
+}

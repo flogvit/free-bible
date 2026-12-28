@@ -1,0 +1,102 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:42:37.426Z",
+ "signature": "6e2729d6936dbd42",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 2,
+    "quote": "for kongen kom forbi",
+    "replacement": "for kongen, kom forbi",
+    "type": "grammar",
+    "reason": "Det mangler komma etter den innskutte relativsetningen."
+   },
+   {
+    "text": "nb",
+    "verseId": 4,
+    "quote": "rettssak komme til meg",
+    "replacement": "rettssak, komme til meg",
+    "type": "grammar",
+    "reason": "Det mangler komma etter den innskutte relativsetningen."
+   },
+   {
+    "text": "nb",
+    "verseId": 18,
+    "quote": "gitittene",
+    "replacement": "gittittene",
+    "type": "grammar",
+    "reason": "Folkenavnet er feilstavet; det heter gittitt, med dobbel t også etter første i."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "gittitane",
+    "replacement": "gittittane",
+    "type": "grammar",
+    "reason": "Folkenavnet er feilstavet; endelsen er -itt med dobbel t, som i israelittar og levittar."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "Måtte Herren visa deg nåde og truskap!",
+    "replacement": "Måtte nåde og truskap følgja deg!",
+    "type": "error",
+    "reason": "«Herren» er lagt til; grunnteksten har bare «nåde og troskap» uten å nevne Herren."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 2,
+   "confirmed": [
+    1
+   ],
+   "verse": "Absalom pleide å stå opp tidlig og stille seg ved veien til byporten. Hver gang en mann som hadde en rettssak han ville føre fram for kongen, kom forbi, ropte Absalom på ham og spurte: «Hvilken by kommer du fra?» Mannen svarte: «Din tjener er fra en av Israels stammer.»",
+   "type": "grammar",
+   "reason": "Det manglet komma etter den innskutte leddsetningen i «føre fram for kongen kom forbi».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 4,
+   "confirmed": [
+    2
+   ],
+   "verse": "Og Absalom sa: «Hvem vil gjøre meg til dommer i landet! Da kunne alle som har en tvist eller rettssak, komme til meg, og jeg ville sørge for at de fikk sin rett.»",
+   "type": "grammar",
+   "reason": "Det manglet komma etter den innskutte leddsetningen i «som har en tvist eller rettssak komme til meg».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 18,
+   "confirmed": [
+    3
+   ],
+   "verse": "Alle hans menn gikk forbi ham, og alle kretere og pletere, og alle gittittene – seks hundre mann som hadde fulgt ham fra Gat – gikk forbi foran kongen.",
+   "type": "grammar",
+   "reason": "Folkenavnet «gitittene» var feilstavet. Det skrives med dobbel t begge steder: «gittittene».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    4
+   ],
+   "verse": "Alle tenarane hans gjekk framom han, og alle kretarane og pletarane. Alle gittittane, seks hundre mann som hadde følgt han frå Gat, gjekk framom kongen.",
+   "type": "grammar",
+   "reason": "Folkenamnet «gittitane» var feilstava. Endinga har dobbel t, som i «levittane» og «israelittar».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 20: «Måtte Herren visa deg nåde og truskap!» → «Måtte nåde og truskap følgja deg!»: «Herren» er lagt til; grunnteksten har bare «nåde og troskap» uten å nevne Herren."
+ ],
+ "appliedAt": "2026-12-28T14:42:37.428Z",
+ "appliedSignature": "a46fb8500cabf1cb"
+}

@@ -1,0 +1,80 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:50:08.994Z",
+ "signature": "65b88f6154058daa",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 8,
+    "quote": "ikke har brød",
+    "replacement": "ikke tok med brød",
+    "type": "error",
+    "reason": "Grunnteksten som er oppgitt, har ἐλάβετε («tok med», fortid, som i vers 7), mens «har» følger en annen lesemåte (ἔχετε)."
+   },
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "ikke har brød",
+    "replacement": "ikke tok med brød",
+    "type": "error",
+    "reason": "Grunnteksten har ἐλάβετε («tok med», fortid, som i vers 7), ikke «har»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 10,
+    "quote": "kurver",
+    "replacement": "kurvar",
+    "type": "grammar",
+    "reason": "«Kurv» (korg) er hankjønn på nynorsk og heiter «kurvar» i fleirtal; «kurver» er fleirtal av «kurve» (boge)."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "ikkje har brød",
+    "replacement": "ikkje tok med brød",
+    "type": "error",
+    "reason": "Grunnteksten har ἐλάβετε («tok med», fortid, som i vers 7), ikke «har»."
+   },
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "etter gjerningane sine",
+    "replacement": "etter det han har gjort",
+    "type": "grammar",
+    "reason": "Refleksivt «sine» viser tilbake til subjektet «han» (Menneskesonen), men det er gjerningene til hver enkelt det gjelder."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    4
+   ],
+   "verse": "Eller dei sju brøda til dei fire tusen, og kor mange kurvar de samla?",
+   "type": "grammar",
+   "reason": "«Kurv» (korg) er hankjønn og heiter «kurvar» i fleirtal. «Kurver» er fleirtal av «kurve», som tyder boge.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 27,
+   "confirmed": [
+    5
+   ],
+   "verse": "For Menneskesonen skal koma i herlegdomen til Far sin saman med englane sine, og då skal han løna kvar og ein etter det han har gjort.",
+   "type": "grammar",
+   "reason": "I «etter gjerningane sine» viser «sine» grammatisk tilbake til subjektet, Menneskesonen. Det er det kvar einskild har gjort, som er meint.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 8: «ikke har brød» → «ikke tok med brød»: Grunnteksten som er oppgitt, har ἐλάβετε («tok med», fortid, som i vers 7), mens «har» følger en annen lesemåte (ἔχετε).",
+  "nb 8: «ikke har brød» → «ikke tok med brød»: Grunnteksten har ἐλάβετε («tok med», fortid, som i vers 7), ikke «har».",
+  "nn 8: «ikkje har brød» → «ikkje tok med brød»: Grunnteksten har ἐλάβετε («tok med», fortid, som i vers 7), ikke «har»."
+ ],
+ "appliedAt": "2026-12-28T15:50:08.995Z",
+ "appliedSignature": "e078f5a5506267a3"
+}

@@ -1,0 +1,61 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:37:46.545Z",
+ "signature": "066b8d2d07d221ce",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "sola steik som heitast",
+    "replacement": "sola steikjer som heitast",
+    "type": "grammar",
+    "reason": "Presens av det linne verbet «steikja» er «steikjer» (eller «steiker»), ikkje «steik»."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "når sola steik som heitast",
+    "replacement": "når sola steikjer som heitast",
+    "type": "grammar",
+    "reason": "Presens av «steikja» er «steikjer»; «steik» er imperativ eller substantiv."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "stadfesta kongedømet",
+    "replacement": "fornya kongedømet",
+    "type": "error",
+    "reason": "Grunnteksten har «fornye» (חדשׁ), ikke «stadfeste», slik at tanken om fornyelse faller bort."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Dei sa til sendeboda som var komne: «Sei til mennene i Jabesj i Gilead: I morgon, når sola steikjer som heitast, skal de få hjelp.» Sendeboda kom og fortalde dette til mennene i Jabesj, og dei vart glade.",
+   "type": "grammar",
+   "reason": "«steik» i «når sola steik som heitast» er ikkje ei presensform av verbet «steikja». Presens heiter «steikjer».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    3
+   ],
+   "verse": "Samuel sa til folket: «Kom, lat oss gå til Gilgal og fornya kongedømet der.»",
+   "type": "error",
+   "reason": "Det hebraiske ordet tyder «gjera ny att, fornya». «stadfesta» fekk ikkje fram at kongedømet skulle fornyast.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:37:46.546Z",
+ "appliedSignature": "f536bdba34650fae"
+}

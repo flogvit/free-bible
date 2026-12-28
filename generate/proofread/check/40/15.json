@@ -1,0 +1,97 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:50:04.287Z",
+ "signature": "ad7a7854a17f7829",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 27,
+    "quote": "herrene sine",
+    "replacement": "herrene deres",
+    "type": "grammar",
+    "reason": "Refleksivt «sine» viser til subjektet i relativsetningen (smulene), men eierne er hundenes, så det må hete «deres»."
+   },
+   {
+    "text": "nb",
+    "verseId": 27,
+    "quote": "herrene sine",
+    "replacement": "herrene deres",
+    "type": "grammar",
+    "reason": "I relativsetningen er smulene subjekt, så «sine» viser feilaktig til smulene; hundenes herrer krever «deres»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "for tradisjonen dykkar skuld",
+    "replacement": "på grunn av tradisjonen dykkar",
+    "type": "grammar",
+    "reason": "«For … skuld» krev genitiv («for Guds skuld»); «for tradisjonen dykkar skuld» manglar genitiv og er ugrammatisk."
+   },
+   {
+    "verseId": 22,
+    "quote": "ein vond ånd",
+    "replacement": "ei vond ånd",
+    "type": "grammar",
+    "reason": "«Ånd» er hokjønn på nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "for tradisjonen dykkar skuld?",
+    "replacement": "på grunn av tradisjonen dykkar?",
+    "type": "grammar",
+    "reason": "«For tradisjonen dykkar skuld» manglar genitivsmarkering («si skuld») og er ugrammatisk; vers 6 har den rette vendinga «på grunn av tradisjonen dykkar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "ein vond ånd",
+    "replacement": "ei vond ånd",
+    "type": "grammar",
+    "reason": "«Ånd» er hokjønn i nynorsk, så artikkelen skal vera «ei»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 27,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "«Det er sant, Herre», sa hun, «men også de små hundene spiser av smulene som faller fra bordet til herrene deres.»",
+   "type": "grammar",
+   "reason": "I «smulene som faller fra bordet til herrene sine» viser «sine» tilbake til smulene, som er subjekt i leddsetningen. Herrene er hundenes, og da må det hete «herrene deres».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Han svara dei: «Kvifor bryt de sjølve Guds bod på grunn av tradisjonen dykkar?",
+   "type": "grammar",
+   "reason": "Uttrykket «for … skuld» krev genitiv, og det manglar i «for tradisjonen dykkar skuld». No står det «på grunn av tradisjonen dykkar», slik som i vers 6.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Og sjå, ei kanaaneisk kvinne frå dei traktene kom og ropa: «Ha miskunn med meg, Herre, du Davids son! Dottera mi er hardt plaga av ei vond ånd.»",
+   "type": "grammar",
+   "reason": "«Ånd» er hokjønn på nynorsk, så «ein vond ånd» hadde feil artikkel. Det skal heita «ei vond ånd».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:50:04.288Z",
+ "appliedSignature": "cfea6b168da06018"
+}

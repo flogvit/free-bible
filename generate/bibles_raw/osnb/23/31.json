@@ -15,7 +15,7 @@
     "bookId": 23,
     "chapterId": 31,
     "verseId": 3,
-    "text": "Egypterne er mennesker og ikke Gud, og deres hester er kjøtt og blod og ikke ånd. Når Herren strekker ut sin hånd, skal hjelperen snuble og den som får hjelp skal falle, og de skal alle sammen gå til grunne.",
+    "text": "Egypterne er mennesker og ikke Gud, og deres hester er kjøtt og blod og ikke ånd. Når Herren strekker ut sin hånd, skal hjelperen snuble og den som får hjelp, skal falle, og de skal alle sammen gå til grunne.",
     "versions": [
       {
         "text": "Egypterne er mennesker og ikke Gud, og deres hester er kjøtt og ikke ånd. Når Herren strekker ut sin hånd, skal hjelperen snuble og den som får hjelp skal falle, og de skal alle sammen gå til grunne.",
@@ -28,6 +28,13 @@
         "type": "error",
         "severity": "major",
         "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
+      },
+      {
+        "text": "Egypterne er mennesker og ikke Gud, og deres hester er kjøtt og blod og ikke ånd. Når Herren strekker ut sin hånd, skal hjelperen snuble og den som får hjelp skal falle, og de skal alle sammen gå til grunne.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «den som får hjelp skal falle» manglet kommaet etter den innskutte leddsetningen «som får hjelp».",
         "alternative": false
       }
     ]
@@ -48,7 +55,7 @@
     "bookId": 23,
     "chapterId": 31,
     "verseId": 5,
-    "text": "Som fugler som svever over sine unger, slik skal Hærskarenes Herre beskyte Jerusalem. Han skal verne og befri, han skal spare og redde.",
+    "text": "Som fugler som svever, slik skal Hærskarenes Herre beskytte Jerusalem. Han skal verne og befri, han skal spare og redde.",
     "versions": [
       {
         "text": "Som fugler som flyr over reiret, slik skal Hærskarenes Herre verne Jerusalem. Han skal verne og utfri, han skal skåne og redde.",
@@ -59,6 +66,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "This is very minor: the Hebrew uses four distinct verbs (גָּנוֹן וְהִצִּיל פָּסֹחַ וְהִמְלִיט). The current translation repeats 'verne' (both for יָגֵן and גָּנוֹן), which is understandable since it's the same root, but loses some rhetorical force. However, given version history this is a minor stylistic point and the current version is acceptable. Withdrawing this suggestion."
+      },
+      {
+        "text": "Som fugler som svever over sine unger, slik skal Hærskarenes Herre beskyte Jerusalem. Han skal verne og befri, han skal spare og redde.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Beskyte» betyr å skyte på, mens grunnteksten sier at Herren skal verne byen: «beskytte». Ordene «over sine unger» var lagt til; grunnteksten taler bare om flygende fugler.",
+        "alternative": false
       }
     ]
   },
@@ -78,7 +92,16 @@
     "bookId": 23,
     "chapterId": 31,
     "verseId": 8,
-    "text": "Assur skal falle for et sverd som ikke er fra en mann, et sverd som ikke tilhører et menneske skal fortære ham. Han skal flykte for sverdet, og hans unge menn skal bli tvangsarbeidere."
+    "text": "Assur skal falle for et sverd som ikke er fra en mann, et sverd som ikke tilhører et menneske, skal fortære ham. Han skal flykte for sverdet, og hans unge menn skal bli tvangsarbeidere.",
+    "versions": [
+      {
+        "text": "Assur skal falle for et sverd som ikke er fra en mann, et sverd som ikke tilhører et menneske skal fortære ham. Han skal flykte for sverdet, og hans unge menn skal bli tvangsarbeidere.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «et sverd som ikke tilhører et menneske skal fortære ham» manglet kommaet etter den innskutte leddsetningen «som ikke tilhører et menneske».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 23,

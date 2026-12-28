@@ -21,11 +21,18 @@
     "bookId": 3,
     "chapterId": 24,
     "verseId": 3,
-    "text": "Utanfor forhenget framfor vitnemålet i møteteltet skal Aron stella lampa frå kveld til morgon for Herrens andlet. Det skal vera ei evig ordning gjennom alle ætter.",
+    "text": "Utanfor forhenget framfor vitnemålet i møteteltet skal Aron alltid stella lampa frå kveld til morgon for Herrens andlet. Det skal vera ei evig ordning for dykk gjennom alle ætter.",
     "versions": [
       {
         "text": "Utanfor forhenget framfor vitnemålet i møteteltet skal Aron stella til lampa frå kveld til morgon for Herrens andlet. Det skal vera ei evig ordning gjennom alle ætter.",
         "explanation": "'Stella til' er litt tungt; 'stella' åleine fungerer betre på nynorsk og dekkjer det hebraiske יַעֲרֹךְ (ordna/stella)."
+      },
+      {
+        "text": "Utanfor forhenget framfor vitnemålet i møteteltet skal Aron stella lampa frå kveld til morgon for Herrens andlet. Det skal vera ei evig ordning gjennom alle ætter.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "I «skal Aron stella lampa» mangla ordet «alltid» (tamid), og i «ei evig ordning gjennom alle ætter» mangla tiltalen «dykk», som ligg i grunnteksten («ættene dykkar»).",
+        "alternative": false
       }
     ]
   },
@@ -57,13 +64,20 @@
     "bookId": 3,
     "chapterId": 24,
     "verseId": 8,
-    "text": "Kvar sabbatsdag skal han leggja det fram for Herrens andlet. Det skal vera ei evig pakt frå israelittane si side.",
+    "text": "Kvar sabbatsdag skal han leggja det fram for Herrens andlet, til alle tider. Det skal vera ei evig pakt frå israelittane si side.",
     "versions": [
       {
         "text": "Kvar sabbatsdag skal han leggja det fram for Herrens andlet. Det er ei evig pakt frå israelittane.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske מֵאֵת בְּנֵי יִשְׂרָאֵל בְּרִית עוֹלָם betyr at dette er ei evig pakt frå israelittane si side – altså deira forplikting. 'Frå israelittane' er litt uklart; 'frå israelittane si side' gjer det tydelegare at dette er deira paktforplikting."
+      },
+      {
+        "text": "Kvar sabbatsdag skal han leggja det fram for Herrens andlet. Det skal vera ei evig pakt frå israelittane si side.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Kvar sabbatsdag skal han leggja det fram for Herrens andlet» gav att sabbatsdagane, men utelét ordet for «alltid, til alle tider» (tamid) i grunnteksten.",
+        "alternative": false
       }
     ]
   },
@@ -123,11 +137,18 @@
     "bookId": 3,
     "chapterId": 24,
     "verseId": 15,
-    "text": "Til israelittane skal du seia: Kvar den som bannar Gud, skal bera si synd.",
+    "text": "Til israelittane skal du seia: Kvar den som bannar sin Gud, skal bera si synd.",
     "versions": [
       {
         "text": "Til israelittane skal du seia: Den som bannar sin Gud, skal bera si synd.",
         "explanation": "Det hebraiske אִישׁ אִישׁ (ish ish) er ein forsterkande konstruksjon som tyder 'kvar einskild/kvar den som'. אֱלֹהָיו kan omsetjast 'sin Gud', men i konteksten handlar det om Israels Gud. 'Kvar den som bannar Gud' formidlar både forsterkninga og teologien betre."
+      },
+      {
+        "text": "Til israelittane skal du seia: Kvar den som bannar Gud, skal bera si synd.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten seier «sin Gud», men i «bannar Gud» var eigedomsordet utelate.",
+        "alternative": false
       }
     ]
   },
@@ -159,7 +180,16 @@
     "bookId": 3,
     "chapterId": 24,
     "verseId": 19,
-    "text": "Når nokon skamfarer landsmannen sin, skal det gjerast mot han som han sjølv har gjort:"
+    "text": "Når nokon skamferer landsmannen sin, skal det gjerast mot han som han sjølv har gjort:",
+    "versions": [
+      {
+        "text": "Når nokon skamfarer landsmannen sin, skal det gjerast mot han som han sjølv har gjort:",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Forma «skamfarer» finst ikkje i nynorsk. Verbet «skamfera» heiter «skamferer» i presens.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 3,

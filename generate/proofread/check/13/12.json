@@ -1,0 +1,80 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:50:41.952Z",
+ "signature": "be0199e5f5098844",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 24,
+    "quote": "de væpnede hærførerne som",
+    "replacement": "høvdingene for de væpnede krigerne som",
+    "type": "error",
+    "reason": "Grunnteksten sier høvdingene for de væpnede, ikke at det er hærførerne selv som er væpnet."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 19,
+    "quote": "hovdingen over dei tre,",
+    "replacement": "hovdingen over dei tretti,",
+    "type": "error",
+    "reason": "Grunnteksten har «dei tretti» (ketiv) eller «stridshovdingane» (qere), ikkje talet tre."
+   },
+   {
+    "verseId": 20,
+    "quote": "rådslege seg",
+    "replacement": "rådslege",
+    "type": "grammar",
+    "reason": "Verbet «rådslå» er ikkje refleksivt på nynorsk; «seg» høyrer til «samrå seg»."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "hovdingen over dei tre,",
+    "replacement": "hovdingen over dei tretti,",
+    "type": "error",
+    "reason": "Grunnteksten har «dei tretti» (ketiv) eller «stridshovdingane» (qere), ikkje talet tre."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "etter å ha rådslege seg og sagt",
+    "replacement": "etter å ha rådslege og sagt",
+    "type": "grammar",
+    "reason": "Verbet «rådslå» er ikkje refleksivt, så «seg» skal bort."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Då kom Anden over Amasai, hovdingen over dei tretti, og han sa: «Vi høyrer deg til, David! Vi er med deg, du son til Isai! Fred, fred vere med deg, og fred med dei som hjelper deg, for din Gud hjelper deg.» David tok imot dei og sette dei mellom førarane for hæren.",
+   "type": "error",
+   "reason": "Det stod «hovdingen over dei tre», men den hebraiske teksten har «dei tretti», eller «stridshovdingane» etter ein annan lesemåte. Talet tre står ikkje der.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Frå Manasse gjekk nokre over til David då han kom med filistrane mot Saul til strid. Men dei hjelpte dei ikkje, for fyrstane til filistrane sende han bort etter å ha rådslege og sagt: «Det kan kosta oss hovuda om han går tilbake til sin herre Saul.»",
+   "type": "grammar",
+   "reason": "Det stod «rådslege seg», men verbet «rådslå» skal ikkje ha «seg» etter seg.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 24: «de væpnede hærførerne som» → «høvdingene for de væpnede krigerne som»: Grunnteksten sier høvdingene for de væpnede, ikke at det er hærførerne selv som er væpnet."
+ ],
+ "appliedAt": "2026-12-28T14:50:41.961Z",
+ "appliedSignature": "140a7fd7d35b47d4"
+}

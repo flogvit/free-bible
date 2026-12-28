@@ -1,0 +1,148 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:12:26.946Z",
+ "signature": "9aeb2f169ecd6d4e",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 16,
+    "quote": "All slik skryt er ond.",
+    "replacement": "Alt slikt skryt er ondt.",
+    "type": "grammar",
+    "reason": "«Skryt» er intetkjønn, så «all», «slik» og «ond» må bøyes i intetkjønn: «alt slikt skryt er ondt»."
+   },
+   {
+    "text": "nb",
+    "verseId": 16,
+    "quote": "All slik skryt er ond",
+    "replacement": "Alt slikt skryt er ondt",
+    "type": "grammar",
+    "reason": "«Skryt» er vanligvis intetkjønn, så bestemmerordene og adjektivet skal stå i intetkjønn."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "lemmene",
+    "replacement": "lemene",
+    "type": "grammar",
+    "reason": "«Lemmene» er bokmålsform; på nynorsk heiter kroppsdelen ein lem, lemen, lemer, lemene."
+   },
+   {
+    "verseId": 2,
+    "quote": "krangler",
+    "replacement": "kranglar",
+    "type": "grammar",
+    "reason": "«Krangler» er bokmål; å krangla er a-verb på nynorsk og heiter «kranglar» i presens."
+   },
+   {
+    "verseId": 2,
+    "quote": "stridar",
+    "replacement": "strir",
+    "type": "grammar",
+    "reason": "Verbet stri/strida er ikkje a-verb, så presens er «strir»; «stridar» er fleirtal av substantivet strid."
+   },
+   {
+    "verseId": 7,
+    "quote": "flykte",
+    "replacement": "flykta",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv elles (bruka, vera, koma), og rettskrivinga krev at infinitivsendinga er gjennomført."
+   },
+   {
+    "verseId": 16,
+    "quote": "skryter",
+    "replacement": "skryt",
+    "type": "grammar",
+    "reason": "Skryta er eit sterkt verb og har presens utan ending på nynorsk: «skryt»."
+   },
+   {
+    "verseId": 16,
+    "quote": "All slik skryt er vond",
+    "replacement": "Alt slikt skryt er vondt",
+    "type": "grammar",
+    "reason": "Skryt er inkjekjønn, så «alt», «slikt» og «vondt» må samsvara med det."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "krangler",
+    "replacement": "kranglar",
+    "type": "grammar",
+    "reason": "«Krangler» er bokmål; på nynorsk er «krangla» et a-verb med presens «kranglar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "stridar",
+    "replacement": "strir",
+    "type": "grammar",
+    "reason": "Verbet «stri» heter «strir» i presens; «stridar» er flertall av substantivet «strid»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "flykte",
+    "replacement": "flykta",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv ellers (koma, vera, gjera), og e-infinitiv skal ikke blandes inn."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "All slik skryt er vond",
+    "replacement": "Alt slikt skryt er vondt",
+    "type": "grammar",
+    "reason": "«Skryt» er intetkjønn på nynorsk, så bestemmerordene og adjektivet skal stå i intetkjønn."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 16,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Men nå skryter dere i deres hovmod. Alt slikt skryt er ondt.",
+   "type": "grammar",
+   "reason": "«Skryt» er intetkjønn, men sto med felleskjønnsformer i «All slik skryt er ond». Det skal hete «Alt slikt skryt er ondt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "verse": "De lengtar etter noko, men har det ikkje. De drep og misunner, men kan ikkje oppnå det de vil. De kranglar og strir. De har ikkje fordi de ikkje bed.",
+   "type": "grammar",
+   "reason": "«Krangler» er bokmål; på nynorsk heiter det «kranglar». «Stridar» er fleirtal av substantivet «strid», medan verbet heiter «strir» i presens.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    11,
+    12
+   ],
+   "verse": "Men no skryter de i overmotet dykkar. Alt slikt skryt er vondt.",
+   "type": "grammar",
+   "reason": "«Skryt» er inkjekjønn, men stod med hankjønns- og hokjønnsformer i «All slik skryt er vond». Det skal heita «Alt slikt skryt er vondt».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 1: «lemmene» → «lemene»: «Lemmene» er bokmålsform; på nynorsk heiter kroppsdelen ein lem, lemen, lemer, lemene.",
+  "nn 7: «flykte» → «flykta»: Teksten bruker a-infinitiv elles (bruka, vera, koma), og rettskrivinga krev at infinitivsendinga er gjennomført.",
+  "nn 7: «flykte» → «flykta»: Teksten bruker a-infinitiv ellers (koma, vera, gjera), og e-infinitiv skal ikke blandes inn.",
+  "nn 16: «skryter» → «skryt»: Skryta er eit sterkt verb og har presens utan ending på nynorsk: «skryt»."
+ ],
+ "appliedAt": "2026-12-28T16:12:26.969Z",
+ "appliedSignature": "ecedef44a786958a"
+}

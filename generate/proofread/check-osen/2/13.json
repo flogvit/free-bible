@@ -1,0 +1,41 @@
+{
+  "model": "claude-opus-5-6",
+  "at": "2026-12-28T16:09:44.676Z",
+  "signature": "3d55483c30e7629a",
+  "findings": {
+    "en": [
+      {
+        "verseId": 16,
+        "quote": "brought us out of Egypt.",
+        "replacement": "brought us out of Egypt.\"",
+        "type": "grammar",
+        "reason": "Moses' speech, which opens in verse 3, ends here but is never closed with a double quotation mark before the narrative resumes in verse 17."
+      },
+      {
+        "verseId": 16,
+        "quote": "brought us out of Egypt.",
+        "replacement": "brought us out of Egypt.\"",
+        "type": "grammar",
+        "reason": "Moses' speech, which opens in verse 3 and resumes with a new paragraph in verse 11, ends here but the closing quotation mark is missing.",
+        "text": "en"
+      }
+    ]
+  },
+  "rulings": [
+    {
+      "text": "en",
+      "verseId": 16,
+      "confirmed": [
+        1,
+        2
+      ],
+      "verse": "It shall be a sign on your hand and a symbol between your eyes that with a mighty hand the LORD brought us out of Egypt.\"",
+      "type": "grammar",
+      "reason": "Moses' speech, which opens in verse 3 and continues in a new paragraph at verse 11, ends with \"brought us out of Egypt.\" but had no closing quotation mark.",
+      "oldDefensible": false
+    }
+  ],
+  "refused": [],
+  "appliedAt": "2026-12-28T16:09:44.678Z",
+  "appliedSignature": "049157c98e45d9ac"
+}

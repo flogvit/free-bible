@@ -155,13 +155,20 @@
     "bookId": 23,
     "chapterId": 38,
     "verseId": 20,
-    "text": "Herren er rede til å frelse meg. Så vil vi spille våre sanger alle vårt livs dager i Herrens hus.",
+    "text": "Herren er rede til å frelse meg. Så vil vi spille mine sanger alle vårt livs dager i Herrens hus.",
     "versions": [
       {
         "text": "Herren er rede til å frelse meg. Vi vil spille på våre strengeinstrumenter alle vårt livs dager i Herrens hus.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "נְגִינוֹת betyr 'strengespill/sanger' snarere enn 'strengeinstrumenter'. Ordet refererer til musikken/sangene som spilles, ikke instrumentene. 'Våre sanger' er mer idiomatisk og nøyaktig."
+      },
+      {
+        "text": "Herren er rede til å frelse meg. Så vil vi spille våre sanger alle vårt livs dager i Herrens hus.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Det sto «våre sanger», men grunnteksten har «mine sanger»: Det er Hiskias egne sanger som skal spilles i Herrens hus.",
+        "alternative": false
       }
     ]
   },

@@ -1,0 +1,145 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:06:41.394Z",
+ "signature": "26f00107d5a5dbca",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 2,
+    "quote": "Boas, som du har vært sammen med tjenestejentene hans, vår slektning?",
+    "replacement": "Boas, han som eier åkeren der du har vært sammen med tjenestejentene, vår slektning?",
+    "type": "grammar",
+    "reason": "placeholder"
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "Rut, tenestekvinne di",
+    "replacement": "Rut, tenestekvinna di",
+    "type": "grammar",
+    "reason": "Substantivet skal stå i bunden form når eigedomsordet kjem etter: tenestekvinna di."
+   },
+   {
+    "verseId": 9,
+    "quote": "over tenestekvinne di",
+    "replacement": "over tenestekvinna di",
+    "type": "grammar",
+    "reason": "Substantivet skal stå i bunden form når eigedomsordet kjem etter: tenestekvinna di."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "ha det godt?»",
+    "replacement": "ha det godt?",
+    "type": "grammar",
+    "reason": "Sitatet blir lukket for tidlig; Noomis tale fortsetter uten nytt anførselstegn til og med vers 4."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "kva du skal gjera.",
+    "replacement": "kva du skal gjera.»",
+    "type": "grammar",
+    "reason": "Avsluttende anførselstegn mangler der Noomis tale slutter."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "tenestekvinne di. Breid",
+    "replacement": "tenestekvinna di. Breid",
+    "type": "grammar",
+    "reason": "Substantivet må stå i bestemt form foran etterstilt eiendomsord: «tenestekvinna di»."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "tenestekvinne di, for",
+    "replacement": "tenestekvinna di, for",
+    "type": "grammar",
+    "reason": "Substantivet må stå i bestemt form foran etterstilt eiendomsord: «tenestekvinna di»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "fattige eller rike.»",
+    "replacement": "fattige eller rike.",
+    "type": "grammar",
+    "reason": "Sitatet blir lukket for tidlig; Boas' tale fortsetter uten nytt anførselstegn til og med vers 13."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "Ligg her til morgonen!",
+    "replacement": "Ligg her til morgonen!»",
+    "type": "grammar",
+    "reason": "Avsluttende anførselstegn mangler der Boas' tale slutter."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    2
+   ],
+   "verse": "Svigermor hennar, Noomi, sa til henne: «Dotter mi, skal ikkje eg finna ein trygg heim til deg der du kan ha det godt?",
+   "type": "grammar",
+   "reason": "Sitatet vart avslutta for tidleg etter «ha det godt?». Noomi held fram med å tala til og med vers 4, så sluttteiknet høyrer heime der.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 4,
+   "confirmed": [
+    3
+   ],
+   "verse": "Når han legg seg, skal du merka deg staden der han ligg. Så går du dit, løfter kappa ved føtene hans og legg deg der. Då vil han fortelja deg kva du skal gjera.»",
+   "type": "grammar",
+   "reason": "Det mangla sluttande hermeteikn etter «kva du skal gjera.», der talen til Noomi sluttar.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "verse": "Han spurde: «Kven er du?» Ho svara: «Eg er Rut, tenestekvinna di. Breid vengja di over tenestekvinna di, for du er løysar.»",
+   "type": "grammar",
+   "reason": "«tenestekvinne di» hadde substantivet i ubunden form. Når eigedomsordet kjem etter, skal det stå i bunden form: «tenestekvinna di».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    8
+   ],
+   "verse": "Då sa han: «Velsigna vere du av Herren, dotter mi! Du har vist endå større truskap no enn før, sidan du ikkje har gått etter unge menn, korkje fattige eller rike.",
+   "type": "grammar",
+   "reason": "Sitatet vart avslutta for tidleg etter «korkje fattige eller rike.». Boas held fram med å tala til og med vers 13.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    9
+   ],
+   "verse": "Bli her i natt! Så skal det om morgonen visa seg om han vil løysa deg ut. Dersom han vil det, så lat han gjera det. Men om han ikkje vil, då skal eg løysa deg ut, så sant Herren lever. Ligg her til morgonen!»",
+   "type": "grammar",
+   "reason": "Det mangla sluttande hermeteikn etter «Ligg her til morgonen!», der talen til Boas sluttar.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 2: «Boas, som du har vært sammen med tjenestejentene hans, vår slektning?» → «Boas, han som eier åkeren der du har vært sammen med tjenestejentene, vår slektning?»: placeholder"
+ ],
+ "appliedAt": "2026-12-28T14:09:49.651Z",
+ "appliedSignature": "48c50944e9c5682a"
+}

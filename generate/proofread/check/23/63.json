@@ -1,0 +1,140 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:27:43.390Z",
+ "signature": "3db71d01edb2e740",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 15,
+    "quote": "Ditt indre rører seg, men din barmhjertighet holder seg tilbake fra meg.",
+    "replacement": "Din inderlige medfølelse og din barmhjertighet holder seg tilbake fra meg.",
+    "type": "error",
+    "reason": "Grunnteksten sier at både Guds indre medfølelse og hans barmhjertighet holdes tilbake, mens oversettelsen gjør det første til en egen, bekreftende setning og legger til et «men»."
+   },
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "Ditt indre rører seg, men din barmhjertighet holder seg tilbake fra meg.",
+    "replacement": "Din inderlige medfølelse og din barmhjertighet holder seg tilbake fra meg.",
+    "type": "error",
+    "reason": "I grunnteksten er både medfølelsen og barmhjertigheten holdt tilbake; det står ikke at Guds indre rører seg i motsetning til barmhjertigheten."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "godheten",
+    "replacement": "godleiken",
+    "type": "grammar",
+    "reason": "«Godheten» er bokmål; på nynorsk heiter det «godleiken» (eller «godheita»)."
+   },
+   {
+    "verseId": 7,
+    "quote": "si store nåde",
+    "replacement": "sin store nåde",
+    "type": "grammar",
+    "reason": "«Nåde» er hankjønn og skal ha eigedomsordet «sin»."
+   },
+   {
+    "verseId": 11,
+    "quote": "minnast",
+    "replacement": "mintest",
+    "type": "grammar",
+    "reason": "«Minnast» er infinitiv; her trengst preteritum «mintest», slik den hebraiske forteljeforma krev."
+   },
+   {
+    "verseId": 11,
+    "quote": "førte hyrdingen for flokken sin opp frå havet",
+    "replacement": "førte dei opp frå havet saman med hyrdingen for flokken sin",
+    "type": "error",
+    "reason": "Objektet «dei» i grunnteksten (הַמַּעֲלֵם) er utelate, så berre hyrdingen vert ført opp frå havet."
+   },
+   {
+    "verseId": 17,
+    "quote": "for dine tenarar skuld",
+    "replacement": "for dine tenarars skuld",
+    "type": "grammar",
+    "reason": "Genitivs-s manglar i «tenarars» framfor «skuld»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "den store godheten",
+    "replacement": "den store godheita",
+    "type": "grammar",
+    "reason": "«Godheten» er bokmål; på nynorsk heter det «godheita»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "si store nåde",
+    "replacement": "sin store nåde",
+    "type": "grammar",
+    "reason": "«Nåde» er hankjønn på nynorsk, så eiendomsordet skal være «sin»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "Då minnast folket",
+    "replacement": "Då mintest folket",
+    "type": "grammar",
+    "reason": "Grunnteksten forteller i fortid, og fortidsformen av «minnast» er «mintest»."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "for dine tenarar skuld",
+    "replacement": "for dine tenarars skuld",
+    "type": "grammar",
+    "reason": "Genitivs-s mangler i uttrykket «for nokons skuld»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Se ned fra himmelen og sku fra din hellige og herlige bolig! Hvor er din nidkjærhet og dine veldige gjerninger? Din inderlige medfølelse og din barmhjertighet holder seg tilbake fra meg.",
+   "type": "error",
+   "reason": "«Ditt indre rører seg, men …» gjorde Guds medfølelse til en motsetning til barmhjertigheten. I grunnteksten er det både medfølelsen og barmhjertigheten som holdes tilbake, og det står ikke noe «men».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "verse": "Eg vil minna om Herrens nådegjerningar, Herrens lovsong, etter alt det Herren har gjort for oss, og den store godleiken mot Israels hus, som han har vist dei etter si miskunn og sin store nåde.",
+   "type": "grammar",
+   "reason": "«Godheten» er ei bokmålsform; på nynorsk heiter det «godleiken». «Nåde» er hankjønn, så «si store nåde» skal vera «sin store nåde».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    7,
+    9
+   ],
+   "verse": "Då mintest folket hans dei gamle dagar med Moses: Kvar er han som førte hyrdingen for flokken sin opp frå havet? Kvar er han som la sin heilage Ande i deira midte?",
+   "type": "grammar",
+   "reason": "«Minnast» er infinitiv og kan ikkje stå som bøygd verb i «Då minnast folket». Forteljinga går i fortid, og då heiter det «mintest».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 11: «førte hyrdingen for flokken sin opp frå havet» → «førte dei opp frå havet saman med hyrdingen for flokken sin»: Objektet «dei» i grunnteksten (הַמַּעֲלֵם) er utelate, så berre hyrdingen vert ført opp frå havet.",
+  "nn 17: «for dine tenarar skuld» → «for dine tenarars skuld»: Genitivs-s manglar i «tenarars» framfor «skuld».",
+  "nn 17: «for dine tenarar skuld» → «for dine tenarars skuld»: Genitivs-s mangler i uttrykket «for nokons skuld»."
+ ],
+ "appliedAt": "2026-12-28T15:27:43.393Z",
+ "appliedSignature": "c7a364efb3920fc1"
+}

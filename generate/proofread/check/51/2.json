@@ -1,0 +1,143 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:07:56.547Z",
+ "signature": "86266214293820b7",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 2,
+    "quote": "Jeg ber om at",
+    "replacement": "Jeg kjemper for at",
+    "type": "error",
+    "reason": "Grunnteksten har ingen bønn her; ἵνα angir formålet med kampen i vers 1."
+   },
+   {
+    "verseId": 18,
+    "quote": "forgjeves oppblåst",
+    "replacement": "uten grunn oppblåst",
+    "type": "error",
+    "reason": "εἰκῇ betyr her «uten grunn», mens «forgjeves» betyr «til ingen nytte» og gir feil mening."
+   },
+   {
+    "text": "nb",
+    "verseId": 2,
+    "quote": "Jeg ber om at",
+    "replacement": "Jeg kjemper for at",
+    "type": "error",
+    "reason": "Grunnteksten har ingen bønn her; ἵνα angir formålet med kampen i vers 1."
+   },
+   {
+    "text": "nb",
+    "verseId": 18,
+    "quote": "forgjeves oppblåst",
+    "replacement": "uten grunn oppblåst",
+    "type": "error",
+    "reason": "εἰκῇ betyr her «uten grunn», ikke «til ingen nytte», som «forgjeves» sier."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "styrkja i trua",
+    "replacement": "styrkte i trua",
+    "type": "grammar",
+    "reason": "Perfektum partisipp av «styrkja» er «styrkt», i fleirtal «styrkte», i samsvar med «rotfeste og oppbygde»; «styrkja» er infinitiv."
+   },
+   {
+    "verseId": 13,
+    "quote": "uomskjæringa",
+    "replacement": "uomskjeringa",
+    "type": "grammar",
+    "reason": "Nynorsk skriv «omskjering» med e, slik det òg står i vers 11; forma med æ er bokmål."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "Eg gleder meg over den gode",
+    "replacement": "Eg gleder meg når eg ser den gode",
+    "type": "error",
+    "reason": "Partisippet βλέπων («ser») er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "styrkja i trua",
+    "replacement": "styrkte i trua",
+    "type": "grammar",
+    "reason": "Perfektum partisipp av «styrkja» heter «styrkt», i flertall «styrkte»; «styrkja» er infinitiv."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "uomskjæringa",
+    "replacement": "uomskjeringa",
+    "type": "grammar",
+    "reason": "Nynorsk skriver «omskjering» med e, slik det også står i vers 11; formen med æ er bokmål."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Jeg kjemper for at deres hjerter må bli trøstet, idet de blir knyttet sammen i kjærlighet og når fram til hele rikdommen av full overbevisning og forstand, til kunnskap om Guds hemmelighet, som er Kristus.",
+   "type": "error",
+   "reason": "«Jeg ber om at» la til en bønn som ikke står i grunnteksten. Verset sier hva som er målet med kampen i vers 1.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 18,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "La ingen frata dere seiersprisen, en som finner behag i ydmykhet og engledyrkelse, og som fordyper seg i syner han har sett. En slik person er uten grunn oppblåst av sitt kjødelige sinn.",
+   "type": "error",
+   "reason": "«forgjeves oppblåst» betyr oppblåst til ingen nytte. Grunnteksten sier her at han er oppblåst uten grunn.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    5
+   ],
+   "verse": "For sjølv om eg er fråverande i kroppen, er eg likevel hos dykk i ånda. Eg gleder meg når eg ser den gode ordninga dykkar og den faste grunnvollen i trua dykkar på Kristus.",
+   "type": "error",
+   "reason": "«Eg gleder meg over den gode ordninga» utelét at Paulus ser ordninga og den faste trua deira. Grunnteksten har både «gleder meg» og «ser».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Ver rotfeste og oppbygde i han, styrkte i trua slik de vart opplærte, og fløym over av takkseiing.",
+   "type": "grammar",
+   "reason": "«styrkja» er infinitiv, men her trengst partisippet i fleirtal, «styrkte», på line med «rotfeste og oppbygde».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Og dykk som var døde på grunn av misgjerningane dykkar og uomskjeringa av kjøtet dykkar, dykk gjorde han levande saman med han. Han tilgav oss alle misgjerningane våre.",
+   "type": "grammar",
+   "reason": "«uomskjæringa» var skrive med æ som på bokmål. Nynorsk har e, slik «omskjering» står i vers 11.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:07:56.558Z",
+ "appliedSignature": "0c79c650b78774eb"
+}

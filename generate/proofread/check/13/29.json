@@ -1,0 +1,155 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:52:45.403Z",
+ "signature": "7285d27e7b32720c",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "han som Gud har utvalgt",
+    "replacement": "den eneste Gud har utvalgt",
+    "type": "error",
+    "reason": "«Den eneste» (hebraisk אחד) er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 2,
+    "quote": "broderarbeid",
+    "replacement": "broderiarbeid",
+    "type": "grammar",
+    "reason": "«Broderarbeid» er feil orddannelse; sammensetningen lages av «broderi»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "brodera stoff",
+    "replacement": "brodert stoff",
+    "type": "grammar",
+    "reason": "«Brodera» er infinitiv; partisippet i inkjekjønn eintal heiter «brodert»."
+   },
+   {
+    "verseId": 7,
+    "quote": "darikmar",
+    "replacement": "darikar",
+    "type": "grammar",
+    "reason": "«Darikmar» finst ikkje; mynten heiter «darik», i fleirtal «darikar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "Herren Gud.»",
+    "replacement": "Herren Gud.",
+    "type": "grammar",
+    "reason": "Hermeteiknet blir lukka for tidleg; talen til David held fram til og med vers 5."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "onyks-steinar",
+    "replacement": "onykssteinar",
+    "type": "grammar",
+    "reason": "Samansetjinga skal skrivast i eitt ord utan bindestrek."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "brodera stoff",
+    "replacement": "brodert stoff",
+    "type": "grammar",
+    "reason": "Partisippet av «brodere» er «brodert», ikkje «brodera»."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "til Herren?",
+    "replacement": "til Herren?»",
+    "type": "grammar",
+    "reason": "Sluttteiknet for talen til David manglar; talen sluttar her."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "darikmar",
+    "replacement": "darikar",
+    "type": "grammar",
+    "reason": "«Darikmar» finst ikkje; mynten heiter «darik», i fleirtal «darikar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "gjorde Salomo stor",
+    "replacement": "gjorde Salomo overlag stor",
+    "type": "error",
+    "reason": "Forsterkinga «overlag» (hebraisk למעלה) er utelaten."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    3
+   ],
+   "verse": "Kong David sa til heile forsamlinga: «Salomo, son min, er den einaste Gud har valt ut. Han er ung og urøynd, og oppgåva er stor, for dette byggverket er ikkje for eit menneske, men for Herren Gud.",
+   "type": "grammar",
+   "reason": "Sluttteiknet etter «men for Herren Gud.» stod for tidleg. Talen til David held fram til og med vers 5.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    4,
+    6
+   ],
+   "verse": "Av all mi kraft har eg gjort førebuingar til huset åt Gud min: gull til det som skal vera av gull, sølv til det som skal vera av sølv, bronse til det som skal vera av bronse, jern til det som skal vera av jern, og tre til det som skal vera av tre. Dessutan onyks-steinar og innfatningssteinar, svarte steinar og brodert stoff, alle slag dyre steinar og marmor i store mengder.",
+   "type": "grammar",
+   "reason": "I «brodera stoff» stod infinitiven «brodera» der det skal vera partisipp. I inkjekjønn eintal heiter det «brodert stoff».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    7
+   ],
+   "verse": "gull til det som skal vera av gull, og sølv til det som skal vera av sølv, og til alt arbeid som handverkarane skal gjera. Kven vil i dag fylla handa si med gåver til Herren?»",
+   "type": "grammar",
+   "reason": "Sluttteiknet mangla etter «med gåver til Herren?». Talen til David, som tek til i vers 1, sluttar her.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Til tenesta i Guds hus gav dei fem tusen talentar gull og ti tusen darikar, ti tusen talentar sølv, atten tusen talentar bronse og hundre tusen talentar jern.",
+   "type": "grammar",
+   "reason": "«Darikmar» er ei feilskriving. Mynten heiter «darik», i fleirtal «darikar».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    10
+   ],
+   "verse": "Herren gjorde Salomo overlag stor i augo til heile Israel og gav han ein kongeleg herlegdom som ingen konge i Israel hadde hatt før han.",
+   "type": "error",
+   "reason": "«Gjorde Salomo stor» utelét forsterkinga i grunnteksten, som seier at Herren gjorde Salomo overlag stor.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 1: «han som Gud har utvalgt» → «den eneste Gud har utvalgt»: «Den eneste» (hebraisk אחד) er utelatt.",
+  "nb 2: «broderarbeid» → «broderiarbeid»: «Broderarbeid» er feil orddannelse; sammensetningen lages av «broderi».",
+  "nn 2: «onyks-steinar» → «onykssteinar»: Samansetjinga skal skrivast i eitt ord utan bindestrek."
+ ],
+ "appliedAt": "2026-12-28T14:52:45.404Z",
+ "appliedSignature": "3440331e60d11dc0"
+}

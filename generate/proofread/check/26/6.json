@@ -1,0 +1,141 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:35:39.196Z",
+ "signature": "88259c81115c8a11",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 14,
+    "quote": "Ribla",
+    "replacement": "Dibla",
+    "type": "error",
+    "reason": "Grunnteksten har navnet Dibla (דִּבְלָתָה) med dalet, mens «Ribla» bygger på en tekstrettelse og ikke på den hebraiske teksten som er oppgitt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "horea",
+    "replacement": "hora",
+    "type": "grammar",
+    "reason": "Feil bøying: preteritum av «hora» er «hora», ikkje «horea»."
+   },
+   {
+    "verseId": 9,
+    "quote": "alle styggedomar sine",
+    "replacement": "alle styggedomane sine",
+    "type": "grammar",
+    "reason": "Substantivet må stå i bunden form framfor etterstilt eigedomsord."
+   },
+   {
+    "verseId": 11,
+    "quote": "alle dei vonde styggedomar",
+    "replacement": "alle dei vonde styggedomane",
+    "type": "grammar",
+    "reason": "Nynorsk krev dobbel bestemming: etter «dei vonde» må substantivet stå i bunden form."
+   },
+   {
+    "verseId": 14,
+    "quote": "ein audn",
+    "replacement": "ei audn",
+    "type": "grammar",
+    "reason": "«Audn» er hokjønn og skal ha artikkelen «ei»."
+   },
+   {
+    "verseId": 14,
+    "quote": "Ribla",
+    "replacement": "Dibla",
+    "type": "error",
+    "reason": "Grunnteksten her har namnet Dibla (דִּבְלָתָה); «Ribla» er ei utbreidd tekstretting, ikkje det som står i teksten."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "horea",
+    "replacement": "hora",
+    "type": "grammar",
+    "reason": "Feil bøying: preteritum av a-verbet «hora» er «hora» på nynorsk, ikke «horea»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "alle dei vonde styggedomar",
+    "replacement": "alle dei vonde styggedomane",
+    "type": "grammar",
+    "reason": "Nynorsk krever dobbel bestemmelse etter «dei» + adjektiv, så substantivet må stå i bestemt form."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "fjellryggar",
+    "replacement": "fjelltoppar",
+    "type": "error",
+    "reason": "Grunnteksten har «fjellenes hoder», altså fjelltoppene, ikke fjellrygger."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "ein audn",
+    "replacement": "ei audn",
+    "type": "grammar",
+    "reason": "«Audn» er hunkjønn på nynorsk og skal ha artikkelen «ei»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    2,
+    3,
+    4
+   ],
+   "verse": "Dei av dykk som slepp unna, skal minnast meg mellom folkeslaga der dei er førte i fangenskap. For eg har knust det utrue hjarta deira som vende seg bort frå meg, og auga deira som hora etter avgudane. Då skal dei vemjast ved seg sjølve for alt det vonde dei har gjort, for alle styggedomane sine.",
+   "type": "grammar",
+   "reason": "«Horea» er ikkje ei gyldig form; fortidsforma av «hora» er «hora». I «alle styggedomar sine» må substantivet stå i bunden form framfor «sine».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Så seier Herren Gud: Slå handa i handa og stamp med foten og rop: Ve! – over alle dei vonde styggedomane i Israels hus. For av sverd, hungersnaud og pest skal dei falla.",
+   "type": "grammar",
+   "reason": "I «alle dei vonde styggedomar» stod substantivet i ubunden form. Etter «dei vonde» krev nynorsk bunden form: «styggedomane».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    7
+   ],
+   "verse": "Då skal de kjenna at eg er Herren – når dei drepne ligg midt mellom avgudane, rundt om altara deira, på kvar høg haug, på alle fjelltoppar, under kvart grønt tre og under kvar lauvrik eik, på kvar stad der dei ofra velluktande røykjelse til alle avgudane sine.",
+   "type": "error",
+   "reason": "Grunnteksten talar om «hovuda» på fjella, det vil seia fjelltoppane. «Fjellryggar» er noko anna enn toppar.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    8,
+    10
+   ],
+   "verse": "Eg skal retta ut handa mi mot dei og gjera landet til ei audn og ei øydemark, frå ørkenen til Ribla, overalt der dei bur. Då skal dei kjenna at eg er Herren.",
+   "type": "grammar",
+   "reason": "«Ein audn» hadde feil kjønn. «Audn» er ikkje hankjønn, men kan vera hokjønn, og då heiter det «ei audn».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 14: «Ribla» → «Dibla»: Grunnteksten har navnet Dibla (דִּבְלָתָה) med dalet, mens «Ribla» bygger på en tekstrettelse og ikke på den hebraiske teksten som er oppgitt.",
+  "nn 14: «Ribla» → «Dibla»: Grunnteksten her har namnet Dibla (דִּבְלָתָה); «Ribla» er ei utbreidd tekstretting, ikkje det som står i teksten."
+ ],
+ "appliedAt": "2026-12-28T15:35:39.197Z",
+ "appliedSignature": "cfa57c549dbea1d5"
+}

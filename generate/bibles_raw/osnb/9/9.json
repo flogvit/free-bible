@@ -3,13 +3,20 @@
     "bookId": 9,
     "chapterId": 9,
     "verseId": 1,
-    "text": "Det var en mann fra Benjamin som het Kisj, sønn av Abiel, sønn av Seror, sønn av Bekorat, sønn av Afiak, en benjaminitt. Han var en mektig mann.",
+    "text": "Det var en mann fra Benjamin som het Kisj, sønn av Abiel, sønn av Seror, sønn av Bekorat, sønn av Afiah, en benjaminitt. Han var en mektig mann.",
     "versions": [
       {
         "text": "Det var en mann fra Benjamin som het Kisj, sønn av Abiel, sønn av Seror, sønn av Bekorat, sønn av Afiak, sønn av en benjaminitt. Han var en mektig mann.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Det hebraiske 'ben-ish yemini' betyr 'sønn av en benjaminitt' eller rettere 'en benjaminittisk mann'. Uttrykket modifiserer Kisj (eller hele slektslinjen), ikke at Afiak var sønn av en anonym benjaminitt. Formuleringen 'sønn av Afiak, sønn av en benjaminitt' er litt forvirrende. Alternativt kan 'en benjaminitt' leses som en apposisjon til hele slektslinjen. Men dette er en mindre tolkningssak."
+      },
+      {
+        "text": "Det var en mann fra Benjamin som het Kisj, sønn av Abiel, sønn av Seror, sønn av Bekorat, sønn av Afiak, en benjaminitt. Han var en mektig mann.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Navnet var feil gjengitt som «Afiak». Den hebraiske formen ender på en h-lyd, som i Noah og Terah, og navnet skal være «Afiah».",
+        "alternative": false
       }
     ]
   },
@@ -123,7 +130,16 @@
     "bookId": 9,
     "chapterId": 9,
     "verseId": 15,
-    "text": "Herren hadde åpenbart for Samuel dagen før Saul kom og sagt:"
+    "text": "Herren hadde åpenbart dette for Samuel dagen før Saul kom, og sagt:",
+    "versions": [
+      {
+        "text": "Herren hadde åpenbart for Samuel dagen før Saul kom og sagt:",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «hadde åpenbart for Samuel» manglet verbet et objekt, og det manglet komma etter leddsetningen «før Saul kom».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 9,
@@ -153,17 +169,33 @@
     "bookId": 9,
     "chapterId": 9,
     "verseId": 19,
-    "text": "Samuel svarte Saul og sa: «Jeg er seeren. Gå foran meg opp til offerhøyden, for i dag skal dere spise med meg. I morgen tidlig skal jeg sende deg av sted, og alt som er i ditt hjerte, skal jeg fortelle deg.»"
+    "text": "Samuel svarte Saul og sa: «Jeg er seeren. Gå foran meg opp til offerhøyden, for i dag skal dere spise med meg. I morgen tidlig skal jeg sende deg av sted, og alt som er i ditt hjerte, skal jeg fortelle deg.",
+    "versions": [
+      {
+        "text": "Samuel svarte Saul og sa: «Jeg er seeren. Gå foran meg opp til offerhøyden, for i dag skal dere spise med meg. I morgen tidlig skal jeg sende deg av sted, og alt som er i ditt hjerte, skal jeg fortelle deg.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Anførselstegnet ble lukket for tidlig etter «skal jeg fortelle deg.». Samuels tale fortsetter i vers 20.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 9,
     "chapterId": 9,
     "verseId": 20,
-    "text": "Når det gjelder eselhoppene som kom bort for deg for tre dager siden, skal du ikke bekymre deg for dem, for de er funnet. Og hvem tilhører alt det dyrebare i Israel? Er det ikke deg og hele din fars hus?",
+    "text": "Når det gjelder eselhoppene som kom bort for deg for tre dager siden, skal du ikke bekymre deg for dem, for de er funnet. Og hvem tilhører alt det dyrebare i Israel? Er det ikke deg og hele din fars hus?»",
     "versions": [
       {
         "text": "Og eselene som kom bort for deg for tre dager siden, skal du ikke bekymre deg for, for de er funnet. Og hvem tilhører alt det dyrebare i Israel? Er det ikke deg og hele din fars hus?",
         "explanation": "Det hebraiske 'ha'atonot' (הָאֲתֹנ֞וֹת) refererer spesifikt til hunnesel/eselhopper, som i vers 3. Konsistens i oversettelsen er viktig. Også 'Når det gjelder' gir bedre flyt enn det brå 'Og eselene'."
+      },
+      {
+        "text": "Når det gjelder eselhoppene som kom bort for deg for tre dager siden, skal du ikke bekymre deg for dem, for de er funnet. Og hvem tilhører alt det dyrebare i Israel? Er det ikke deg og hele din fars hus?",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det manglet avsluttende anførselstegn etter «hele din fars hus?», der Samuels tale fra vers 19 slutter.",
+        "alternative": false
       }
     ]
   },

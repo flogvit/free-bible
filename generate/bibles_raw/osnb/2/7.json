@@ -127,13 +127,20 @@
     "bookId": 2,
     "chapterId": 7,
     "verseId": 16,
-    "text": "Si til ham: 'Herren, hebreernes Gud, har sendt meg til deg og sagt: La mitt folk dra, så de kan tjene meg i ørkenen! Men du har ikke villet høre til nå.'",
+    "text": "Si til ham: 'Herren, hebreernes Gud, har sendt meg til deg og sagt: La mitt folk dra, så de kan tjene meg i ørkenen! Men du har ikke villet høre til nå.",
     "versions": [
       {
         "text": "Si til ham: Herren, hebreernes Gud, har sendt meg til deg med dette budskapet: La mitt folk dra, så de kan tjene meg i ørkenen! Men du har ikke villet høre til nå.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'לֵאמֹר' betyr 'og sagt' eller 'med dette budskapet'. Begge fungerer, men direkte tale bør markeres med anførselstegn for klarhet, siden dette er Moses' ord til farao."
+      },
+      {
+        "text": "Si til ham: 'Herren, hebreernes Gud, har sendt meg til deg og sagt: La mitt folk dra, så de kan tjene meg i ørkenen! Men du har ikke villet høre til nå.'",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det indre sitatet ble avsluttet for tidlig, etter «høre til nå.'». Budskapet til farao fortsetter gjennom vers 17 og 18.",
+        "alternative": false
       }
     ]
   },
@@ -153,7 +160,16 @@
     "bookId": 2,
     "chapterId": 7,
     "verseId": 18,
-    "text": "Fisken i Nilen skal dø, og elven skal stinke. Egypterne vil ikke kunne drikke vann fra Nilen.»"
+    "text": "Fisken i Nilen skal dø, og elven skal stinke. Egypterne vil ikke kunne drikke vann fra Nilen.'»",
+    "versions": [
+      {
+        "text": "Fisken i Nilen skal dø, og elven skal stinke. Egypterne vil ikke kunne drikke vann fra Nilen.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Etter «drikke vann fra Nilen.» manglet det indre sluttegnet. Budskapet til farao, som begynner i vers 16, slutter først her.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 2,

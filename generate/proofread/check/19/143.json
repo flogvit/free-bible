@@ -1,0 +1,63 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:14:10.226Z",
+ "signature": "c859ddbef1581ade",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "di truskap",
+    "replacement": "din truskap",
+    "type": "grammar",
+    "reason": "«Truskap» er hankjønn på nynorsk, så eiendomsordet skal være «din»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "som lever er",
+    "replacement": "som lever, er",
+    "type": "grammar",
+    "reason": "Det mangler komma etter den innskutte relativsetningen «som lever»."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "dei gamle dagar",
+    "replacement": "dei gamle dagane",
+    "type": "grammar",
+    "reason": "Etter «dei» + adjektiv krever nynorsk bestemt form av substantivet (dobbel bestemming)."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    1
+   ],
+   "verse": "Ein salme av David. Herre, høyr bøna mi! Lyd til mine audmjuke rop! Svar meg i din truskap, i di rettferd!",
+   "type": "grammar",
+   "reason": "«Truskap» er hankjønn på nynorsk, så «di truskap» hadde feil kjønn på eigedomsordet. Det skal vera «din truskap».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    2
+   ],
+   "verse": "Gå ikkje i rette med tenaren din, for ingen som lever, er rettferdig framfor deg.",
+   "type": "grammar",
+   "reason": "Det mangla komma etter den innskotne leddsetninga «som lever» i «ingen som lever er rettferdig».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 5: «dei gamle dagar» → «dei gamle dagane»: Etter «dei» + adjektiv krever nynorsk bestemt form av substantivet (dobbel bestemming)."
+ ],
+ "appliedAt": "2026-12-28T15:14:10.227Z",
+ "appliedSignature": "091e3be717a527e0"
+}

@@ -39,13 +39,20 @@
     "bookId": 43,
     "chapterId": 14,
     "verseId": 7,
-    "text": "If you had known me, you would have known my Father also. From now on you do know him, and you have seen him.",
+    "text": "If you had known me, you would have known my Father also. From now on you do know him, and you have seen him.\"",
     "versions": [
       {
         "text": "If you have come to know me, you will know my Father as well. From now on you do know him, and you have seen him.\"",
         "type": "error",
         "severity": "minor",
         "explanation": "The base Greek text here uses the pluperfect with ἄν, forming a contrary-to-fact condition (\"If you had known me, you would have known my Father also\"), which also sets up the contrast with \"From now on...\" The present translation follows a different manuscript reading. Consider aligning with the base text, or adding a footnote noting the variant."
+      },
+      {
+        "text": "If you had known me, you would have known my Father also. From now on you do know him, and you have seen him.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Jesus' speech that opens in verse 6 ends with \"you have seen him.\", before Philip speaks in verse 8, but the closing quotation mark was missing.",
+        "alternative": false
       }
     ],
     "checked": {
@@ -180,7 +187,16 @@
     "bookId": 43,
     "chapterId": 14,
     "verseId": 25,
-    "text": "\"I have told you these things while I am still with you."
+    "text": "I have told you these things while I am still with you.",
+    "versions": [
+      {
+        "text": "\"I have told you these things while I am still with you.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "The speech that opens in verse 23 is still going on, so the second opening quotation mark before \"I have told you\" did not belong there.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,

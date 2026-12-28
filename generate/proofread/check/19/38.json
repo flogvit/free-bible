@@ -1,0 +1,79 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:07:04.624Z",
+ "signature": "7ab297eb545eb8c3",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 9,
+    "quote": "mitt hjertets uro",
+    "replacement": "mitt hjertes uro",
+    "type": "grammar",
+    "reason": "Etter foranstilt eiendomsord skal substantivet stå i ubestemt form genitiv: «mitt hjertes», ikke «mitt hjertets»."
+   },
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "mitt hjertets uro",
+    "replacement": "mitt hjertes uro",
+    "type": "grammar",
+    "reason": "Etter foranstilt eiendomsord skal substantivet stå i ubestemt form: «mitt hjertes», ikke «mitt hjertets»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 17,
+    "quote": "skryter dei mot meg",
+    "replacement": "skryt dei mot meg",
+    "type": "grammar",
+    "reason": "«Skryta» er eit sterkt verb på nynorsk og heiter «skryt» i presens; «skryter» er bokmål."
+   },
+   {
+    "verseId": 19,
+    "quote": "vedkjenner mi misgjerning",
+    "replacement": "vedkjenner meg mi misgjerning",
+    "type": "grammar",
+    "reason": "Verbet er refleksivt, «vedkjenna seg», og pronomenet «meg» manglar."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "eg vedkjenner mi misgjerning",
+    "replacement": "eg vedkjenner meg mi misgjerning",
+    "type": "grammar",
+    "reason": "Verbet «vedkjenna» er refleksivt på nynorsk («vedkjenna seg noko»), og refleksivpronomenet «meg» mangler."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 9,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Jeg er nummen og fullstendig knust, jeg stønner høyt fra mitt hjertes uro.",
+   "type": "grammar",
+   "reason": "Det sto «mitt hjertets uro». Etter et foranstilt eiendomsord skal substantivet stå i ubestemt form: «mitt hjertes uro».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "For eg vedkjenner meg mi misgjerning, eg er full av uro over mi synd.",
+   "type": "grammar",
+   "reason": "Det stod «eg vedkjenner mi misgjerning». Verbet er refleksivt, «vedkjenna seg noko», og pronomenet «meg» mangla.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 17: «skryter dei mot meg» → «skryt dei mot meg»: «Skryta» er eit sterkt verb på nynorsk og heiter «skryt» i presens; «skryter» er bokmål."
+ ],
+ "appliedAt": "2026-12-28T15:07:04.648Z",
+ "appliedSignature": "3211a42ed39edc9e"
+}

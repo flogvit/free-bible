@@ -57,13 +57,20 @@
     "bookId": 26,
     "chapterId": 1,
     "verseId": 10,
-    "text": "Andleta deira såg slik ut: Alle fire hadde eit menneskeandlet framme, eit løveandlet på høgre sida, eit okseandlet på venstre sida og eit ørneandlet bak.",
+    "text": "Andleta deira såg slik ut: Alle fire hadde eit menneskeandlet, eit løveandlet på høgre sida, eit okseandlet på venstre sida og eit ørneandlet.",
     "versions": [
       {
         "text": "Andleta deira såg slik ut: Alle fire hadde eit menneskeandlet framme, eit løveandlet på høgre side, eit okseandlet på venstre side og eit ørneandlet bak.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "The Hebrew uses directional terms (el-hayamin, mehassmol) which mean 'to the right' and 'from the left'. While 'på høgre side' is acceptable, 'på høgre sida' is more natural nynorsk with the definite form. However, this is a very minor stylistic point and the current version is also acceptable."
+      },
+      {
+        "text": "Andleta deira såg slik ut: Alle fire hadde eit menneskeandlet framme, eit løveandlet på høgre sida, eit okseandlet på venstre sida og eit ørneandlet bak.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Orda «framme» og «bak» var lagde til. Grunnteksten seier berre kvar løveandletet og okseandletet var, ikkje kvar menneskeandletet og ørneandletet var.",
+        "alternative": true
       }
     ]
   },
@@ -171,19 +178,46 @@
     "bookId": 26,
     "chapterId": 1,
     "verseId": 25,
-    "text": "Det kom ein lyd frå kvelvinga over hovuda deira. Når dei stansa, let dei vengene siga ned."
+    "text": "Det kom ein lyd ovanfrå, over kvelvinga som var over hovuda deira. Når dei stansa, let dei vengene siga ned.",
+    "versions": [
+      {
+        "text": "Det kom ein lyd frå kvelvinga over hovuda deira. Når dei stansa, let dei vengene siga ned.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Frå kvelvinga» sa at lyden kom frå sjølve kvelvinga. Grunnteksten seier at han kom ovanfrå, over kvelvinga.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 26,
     "chapterId": 1,
     "verseId": 26,
-    "text": "Over kvelvinga som var over hovuda deira, var det noko som likna ein trone av safirstein. Og på det som likna ein trone, sat ein som såg ut som eit menneske, høgt der oppe."
+    "text": "Over kvelvinga som var over hovuda deira, var det noko som likna ei trone av safirstein. Og på det som likna ei trone, sat ein som såg ut som eit menneske, høgt der oppe.",
+    "versions": [
+      {
+        "text": "Over kvelvinga som var over hovuda deira, var det noko som likna ein trone av safirstein. Og på det som likna ein trone, sat ein som såg ut som eit menneske, høgt der oppe.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Trone» er hokjønn på nynorsk. Difor skal det heite «ei trone», ikkje «ein trone».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 26,
     "chapterId": 1,
     "verseId": 27,
-    "text": "Eg såg noko som likna skinande metall, som eld omslutta av glans rundt omkring, frå det som såg ut som hoftene og oppover. Og frå det som såg ut som hoftene og nedover, såg eg noko som likna eld med ein stråleglans rundt omkring."
+    "text": "Eg såg noko som likna skinande metall, omslutta av eld rundt omkring, frå det som såg ut som hoftene og oppover. Og frå det som såg ut som hoftene og nedover, såg eg noko som likna eld med ein stråleglans rundt omkring.",
+    "versions": [
+      {
+        "text": "Eg såg noko som likna skinande metall, som eld omslutta av glans rundt omkring, frå det som såg ut som hoftene og oppover. Og frå det som såg ut som hoftene og nedover, såg eg noko som likna eld med ein stråleglans rundt omkring.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "I «som eld omslutta av glans» var «glans» lagt til. Grunnteksten nemner berre eld her, og glansen kjem først i slutten av verset.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 26,

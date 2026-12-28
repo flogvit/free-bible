@@ -1,0 +1,122 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:21:41.259Z",
+ "signature": "91964d7d423a5610",
+ "findings": {
+  "en": [
+   {
+    "verseId": 17,
+    "quote": "\"Leave us alone! What can the Almighty do to us?\"",
+    "replacement": "'Leave us alone! What can the Almighty do to us?'",
+    "type": "grammar",
+    "reason": "This is a quotation inside Eliphaz's ongoing speech, so it needs single quotation marks."
+   },
+   {
+    "verseId": 20,
+    "quote": "\"Surely our adversaries are wiped out, and fire has devoured what they left behind.\"",
+    "replacement": "'Surely our adversaries are wiped out, and fire has devoured what they left behind.'",
+    "type": "grammar",
+    "reason": "This is a quotation inside Eliphaz's ongoing speech, so it needs single quotation marks."
+   },
+   {
+    "verseId": 29,
+    "quote": "\"Lift them up!\"",
+    "replacement": "'Lift them up!'",
+    "type": "grammar",
+    "reason": "This is a quotation inside Eliphaz's ongoing speech, so it needs single quotation marks."
+   },
+   {
+    "verseId": 30,
+    "quote": "he will be set free.",
+    "replacement": "he will be set free.\"",
+    "type": "grammar",
+    "reason": "Eliphaz's speech, opened in verse 2, ends here but is never closed with a quotation mark."
+   },
+   {
+    "verseId": 17,
+    "quote": "\"Leave us alone! What can the Almighty do to us?\"",
+    "replacement": "'Leave us alone! What can the Almighty do to us?'",
+    "type": "grammar",
+    "reason": "A quotation inside Eliphaz's speech, which opened in verse 2 and is still running, needs single quotation marks.",
+    "text": "en"
+   },
+   {
+    "verseId": 20,
+    "quote": "\"Surely our adversaries are wiped out, and fire has devoured what they left behind.\"",
+    "replacement": "'Surely our adversaries are wiped out, and fire has devoured what they left behind.'",
+    "type": "grammar",
+    "reason": "The words of the innocent are quoted inside Eliphaz's speech and need single quotation marks.",
+    "text": "en"
+   },
+   {
+    "verseId": 29,
+    "quote": "\"Lift them up!\"",
+    "replacement": "'Lift them up!'",
+    "type": "grammar",
+    "reason": "A quotation inside Eliphaz's ongoing speech needs single quotation marks.",
+    "text": "en"
+   },
+   {
+    "verseId": 30,
+    "quote": "he will be set free.",
+    "replacement": "he will be set free.\"",
+    "type": "grammar",
+    "reason": "Eliphaz's speech, opened in verse 2, ends here but is never closed with a quotation mark.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 17,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "They said to God, 'Leave us alone! What can the Almighty do to us?'",
+   "type": "grammar",
+   "reason": "The words \"Leave us alone! What can the Almighty do to us?\" are quoted inside Eliphaz's speech, which is still open from verse 2, so they need single quotation marks, as in verses 13–14.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 20,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "'Surely our adversaries are wiped out, and fire has devoured what they left behind.'",
+   "type": "grammar",
+   "reason": "The words of the innocent, \"Surely our adversaries are wiped out, and fire has devoured what they left behind,\" are quoted inside Eliphaz's speech and need single quotation marks, not double.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 29,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "When others are brought low, you will say, 'Lift them up!' and he will save the downcast.",
+   "type": "grammar",
+   "reason": "The words \"Lift them up!\" are quoted inside Eliphaz's ongoing speech and need single quotation marks, not double.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 30,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "He will deliver even the guilty; by the cleanness of your hands he will be set free.\"",
+   "type": "grammar",
+   "reason": "Eliphaz's speech opens in verse 2 and ends here with \"he will be set free.\", but the closing quotation mark was missing.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:21:41.260Z",
+ "appliedSignature": "e6a5e16282915df3"
+}

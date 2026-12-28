@@ -1,0 +1,61 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:04:27.503Z",
+ "signature": "9c3960ae046738d6",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 23,
+    "quote": "dere: At Herren",
+    "replacement": "dere: at Herren",
+    "type": "grammar",
+    "reason": "Etter kolon skal det være liten forbokstav når det følger en leddsetning og ikke en helsetning eller et sitat."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 14,
+    "quote": "for han?",
+    "replacement": "for han,",
+    "type": "grammar",
+    "reason": "Spørsmålet held fram i vers 15 («men at det er …»), så spørjeteiknet her kløyver setninga; det skal vera komma."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "for han?",
+    "replacement": "for han,",
+    "type": "grammar",
+    "reason": "Spørsmålet held fram i vers 15 («men at det er ei ære …?»), så spørjeteiknet skal ikkje stå her; det skal vera komma."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 23,
+   "confirmed": [
+    1
+   ],
+   "verse": "For jeg mottok fra Herren det jeg også overleverte til dere: at Herren Jesus, den natten han ble forrådt, tok et brød,",
+   "type": "grammar",
+   "reason": "Det sto «dere: At Herren» med stor forbokstav, men etter kolonet følger en leddsetning («at Herren Jesus … tok et brød»), ikke en helsetning eller et sitat. Da skal det være liten forbokstav.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Lærer ikkje sjølve naturen dykk at om ein mann har langt hår, er det ei vanære for han,",
+   "type": "grammar",
+   "reason": "Det stod «for han?» med spørjeteikn, men spørsmålet held fram i vers 15 («men at det er ei ære …?») og sluttar fyrst der. Difor skal det vera komma her.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:04:27.504Z",
+ "appliedSignature": "f57bf15883401157"
+}

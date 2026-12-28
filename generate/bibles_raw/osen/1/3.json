@@ -87,13 +87,20 @@
     "bookId": 1,
     "chapterId": 3,
     "verseId": 4,
-    "text": "The serpent said to the woman, \"You will certainly not die.\"",
+    "text": "The serpent said to the woman, \"You will certainly not die.",
     "versions": [
       {
         "text": "\"You will not die,\" the serpent said to the woman.",
         "type": "error",
         "severity": "minor",
         "explanation": "The Hebrew uses the emphatic infinitive absolute (לֹא־מוֹת תְּמֻתוּן), a deliberate echo and contradiction of the earlier warning; rendering it simply as \"You will not die\" loses that emphasis. Placing the speech attribution first also reads more naturally aloud and leads smoothly into the continued speech in the next verse."
+      },
+      {
+        "text": "The serpent said to the woman, \"You will certainly not die.\"",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "The serpent's speech continues into verse 5, so the closing quotation mark after \"die.\" came too early.",
+        "alternative": false
       }
     ],
     "footnotes": [
@@ -126,7 +133,7 @@
     "bookId": 1,
     "chapterId": 3,
     "verseId": 5,
-    "text": "\"For God knows that on the day you eat from it your eyes will be opened, and you will be like God, knowing good and evil.\"",
+    "text": "For God knows that on the day you eat from it your eyes will be opened, and you will be like God, knowing good and evil.\"",
     "footnotes": [
       {
         "text": "The Hebrew opens with כִּי (\"for, because\"), continuing the serpent's speech from the previous verse, so the rendering keeps it as a single flowing argument rather than starting a new thought. \"On the day you eat\" translates the idiom בְּיוֹם אֲכָלְכֶם literally; the phrase commonly means simply \"when\" or \"as soon as,\" and some renderings say \"when you eat.\" The literal wording is retained here because it echoes the identical phrase in the warning of 2:17 and lets the reader hear the serpent twisting God's own words. The Hebrew joins the clauses with a simple \"and\" (\"and your eyes will be opened, and you will be...\"); the first \"and\" is left untranslated for smoother English rhythm. כֵּאלֹהִים could be rendered \"like God,\" \"like a god,\" \"like gods,\" or \"like divine beings\"; \"like God\" is chosen for consistency with the narrative's use of אֱלֹהִים for the Creator throughout these chapters, though the ambiguity is genuine.",
@@ -143,6 +150,15 @@
       {
         "text": "In the wider ancient Near East, wisdom and the knowledge of good and evil were regularly portrayed as marks of divinity, and stories of humans reaching for immortality or divine knowledge and losing it were widespread. Serpents in that world were ambiguous figures, associated with wisdom, healing, fertility, and chaos alike. The narrative uses these familiar associations but sharply reworks them: the serpent is not a god or a rival deity but a creature of the field, and the boundary it invites the humans to cross is a moral one set by their Creator.",
         "source": "historisk"
+      }
+    ],
+    "versions": [
+      {
+        "text": "\"For God knows that on the day you eat from it your eyes will be opened, and you will be like God, knowing good and evil.\"",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "The serpent's speech is already open from verse 4, so the new opening quotation mark before \"For God knows\" was wrong.",
+        "alternative": false
       }
     ]
   },

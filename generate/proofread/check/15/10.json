@@ -1,0 +1,72 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:57:16.593Z",
+ "signature": "dac8d1ed8c75396d",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 31,
+    "quote": "Simon",
+    "replacement": "Simeon",
+    "type": "error",
+    "reason": "Det hebraiske navnet Sjim'on gjengis som Simeon i Det gamle testamentet, ikke med den nytestamentlige formen Simon."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "Vedkjenn no for Herren",
+    "replacement": "Vedkjenn no synda for Herren",
+    "type": "grammar",
+    "reason": "Verbet «vedkjenna» er transitivt og manglar objekt; det må seiast kva dei skal vedkjenna."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "ei stor mengd",
+    "replacement": "ei svært stor mengd",
+    "type": "error",
+    "reason": "Forsterkinga «svært» (hebraisk me'od) er utelaten; grunnteksten seier «ei svært stor forsamling»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "stod fram i denne saka",
+    "replacement": "sette seg imot dette",
+    "type": "error",
+    "reason": "Det hebraiske uttrykket «amad al» tyder her å stå imot, og «berre» viser at desse mennene var unntaket som gjekk imot framlegget."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    2
+   ],
+   "verse": "Medan Esra bad og vedkjende syndene, gråtande og kastande seg ned framfor Guds hus, samla det seg ei svært stor mengd frå Israel kring han, både menn, kvinner og born. Folket gret sårt.",
+   "type": "error",
+   "reason": "«ei stor mengd» utelét forsterkinga i grunnteksten, som seier at mengda var svært stor.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    3
+   ],
+   "verse": "Vedkjenn no synda for Herren, Gud åt fedrane dykkar, og gjer det han vil. Skil dykk frå folka i landet og frå dei framande kvinnene.»",
+   "type": "grammar",
+   "reason": "«Vedkjenn no for Herren» mangla objekt, for verbet «vedkjenna» krev at det blir sagt kva ein vedkjenner. Her er det synda, slik som i vers 1.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 31: «Simon» → «Simeon»: Det hebraiske navnet Sjim'on gjengis som Simeon i Det gamle testamentet, ikke med den nytestamentlige formen Simon.",
+  "nn 15: «stod fram i denne saka» → «sette seg imot dette»: Det hebraiske uttrykket «amad al» tyder her å stå imot, og «berre» viser at desse mennene var unntaket som gjekk imot framlegget."
+ ],
+ "appliedAt": "2026-12-28T14:57:16.596Z",
+ "appliedSignature": "740c6d2379da4fa0"
+}

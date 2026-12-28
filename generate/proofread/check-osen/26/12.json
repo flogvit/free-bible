@@ -1,0 +1,32 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:30:15.824Z",
+ "signature": "18478edec50062fa",
+ "findings": {
+  "en": [
+   {
+    "verseId": 10,
+    "quote": "who are there with him",
+    "replacement": "who are among them",
+    "type": "error",
+    "reason": "The Hebrew בְתוֹכָם has a plural suffix, \"among them,\" so the singular \"with him\" pointing to the prince changes the pronoun.",
+    "text": "en"
+   },
+   {
+    "verseId": 19,
+    "quote": "in Jerusalem and in the land of Israel",
+    "replacement": "in Jerusalem, in the land of Israel",
+    "type": "error",
+    "reason": "The Hebrew has no \"and\"; it speaks of the inhabitants of Jerusalem in the land of Israel, not of two separate groups.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [],
+ "refused": [
+  "en 10: «who are there with him» → «who are among them»: The Hebrew בְתוֹכָם has a plural suffix, \"among them,\" so the singular \"with him\" pointing to the prince changes the pronoun.",
+  "en 19: «in Jerusalem and in the land of Israel» → «in Jerusalem, in the land of Israel»: The Hebrew has no \"and\"; it speaks of the inhabitants of Jerusalem in the land of Israel, not of two separate groups."
+ ],
+ "appliedAt": "2026-12-28T16:30:15.825Z",
+ "appliedSignature": "18478edec50062fa"
+}

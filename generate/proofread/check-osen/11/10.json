@@ -1,0 +1,193 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:17:10.137Z",
+ "signature": "7bfda7d33c6f1b2e",
+ "findings": {
+  "en": [
+   {
+    "verseId": 6,
+    "quote": "was true.\"",
+    "replacement": "was true.",
+    "type": "grammar",
+    "reason": "The queen's speech continues through verse 9, so the quotation must not close here."
+   },
+   {
+    "verseId": 7,
+    "quote": "\"But I did not",
+    "replacement": "But I did not",
+    "type": "grammar",
+    "reason": "The speech is already open from verse 6, so it must not be opened again here."
+   },
+   {
+    "verseId": 7,
+    "quote": "the report I heard.\"",
+    "replacement": "the report I heard.",
+    "type": "grammar",
+    "reason": "The queen's speech continues in verse 8, so the quotation must not close here."
+   },
+   {
+    "verseId": 8,
+    "quote": "\"How fortunate are your people!",
+    "replacement": "How fortunate are your people!",
+    "type": "grammar",
+    "reason": "The speech is already open from verse 6, so it must not be opened again here."
+   },
+   {
+    "verseId": 8,
+    "quote": "hear your wisdom!\"",
+    "replacement": "hear your wisdom!",
+    "type": "grammar",
+    "reason": "The queen's speech continues in verse 9, so the quotation must not close here."
+   },
+   {
+    "verseId": 9,
+    "quote": "\"Blessed be",
+    "replacement": "Blessed be",
+    "type": "grammar",
+    "reason": "The speech is already open from verse 6, so it must not be opened again here."
+   },
+   {
+    "verseId": 16,
+    "quote": "six hundred shekels of gold went into each shield",
+    "replacement": "with six hundred shekels of gold going into each shield",
+    "type": "grammar",
+    "reason": "An independent clause is joined to the sentence with only a comma, which makes a comma splice."
+   },
+   {
+    "verseId": 6,
+    "quote": "was true.\"",
+    "replacement": "was true.",
+    "type": "grammar",
+    "reason": "The queen's speech continues through verse 9, so the quotation must not close here.",
+    "text": "en"
+   },
+   {
+    "verseId": 7,
+    "quote": "\"But I did",
+    "replacement": "But I did",
+    "type": "grammar",
+    "reason": "The speech that began in verse 6 is still running, so no new opening quotation mark belongs here.",
+    "text": "en"
+   },
+   {
+    "verseId": 7,
+    "quote": "the report I heard.\"",
+    "replacement": "the report I heard.",
+    "type": "grammar",
+    "reason": "The queen's speech continues in verse 8, so the quotation must not close here.",
+    "text": "en"
+   },
+   {
+    "verseId": 8,
+    "quote": "\"How fortunate are",
+    "replacement": "How fortunate are",
+    "type": "grammar",
+    "reason": "The same speech is still running, so no new opening quotation mark belongs here.",
+    "text": "en"
+   },
+   {
+    "verseId": 8,
+    "quote": "hear your wisdom!\"",
+    "replacement": "hear your wisdom!",
+    "type": "grammar",
+    "reason": "The queen's speech continues in verse 9, so the quotation must not close here.",
+    "text": "en"
+   },
+   {
+    "verseId": 9,
+    "quote": "\"Blessed",
+    "replacement": "Blessed",
+    "type": "grammar",
+    "reason": "The same speech is still running and closes only at the end of this verse, so no new opening quotation mark belongs here.",
+    "text": "en"
+   },
+   {
+    "verseId": 16,
+    "quote": "six hundred shekels of gold went into each shield",
+    "replacement": "with six hundred shekels of gold going into each shield",
+    "type": "grammar",
+    "reason": "Two independent clauses are joined only by a comma, which is a comma splice.",
+    "text": "en"
+   },
+   {
+    "verseId": 26,
+    "quote": "chariots and horses",
+    "replacement": "chariots and horsemen",
+    "type": "error",
+    "reason": "The Hebrew parashim means horsemen here, as the same word is rendered later in the verse, not horses.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 6,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "She said to the king, \"The report I heard in my own country about your accomplishments and your wisdom was true.",
+   "type": "grammar",
+   "reason": "The queen's speech runs through verse 9, so the closing quotation mark after \"was true.\" came too early.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 7,
+   "confirmed": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "verse": "But I did not believe it until I came and saw it with my own eyes. And in fact, I was not told the half of it! Your wisdom and your prosperity go far beyond the report I heard.",
+   "type": "grammar",
+   "reason": "The queen's speech opens in verse 6 and closes in verse 9, so the quotation marks before \"But I did not\" and after \"the report I heard.\" did not belong here.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 8,
+   "confirmed": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "verse": "How fortunate are your people! How fortunate these servants of yours, who stand before you continually and hear your wisdom!",
+   "type": "grammar",
+   "reason": "The queen's speech opens in verse 6 and closes in verse 9, so the quotation marks before \"How fortunate are\" and after \"hear your wisdom!\" did not belong here.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 9,
+   "confirmed": [
+    11,
+    12
+   ],
+   "verse": "Blessed be the LORD your God, who has delighted in you and set you on the throne of Israel. Because the LORD loves Israel forever, he has made you king to administer justice and righteousness.\"",
+   "type": "grammar",
+   "reason": "The speech has been open since verse 6 and closes at the end of this verse, so the opening quotation mark before \"Blessed be\" did not belong here.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 16,
+   "confirmed": [
+    13,
+    14
+   ],
+   "verse": "King Solomon made two hundred large shields of hammered gold, with six hundred shekels of gold going into each shield,",
+   "type": "grammar",
+   "reason": "The clause \"six hundred shekels of gold went into each shield\" was joined to the sentence by a comma alone, which is a comma splice.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 26: «chariots and horses» → «chariots and horsemen»: The Hebrew parashim means horsemen here, as the same word is rendered later in the verse, not horses."
+ ],
+ "appliedAt": "2026-12-28T16:17:10.138Z",
+ "appliedSignature": "aca8f2e5c5d32c0c"
+}

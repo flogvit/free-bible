@@ -1,0 +1,239 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:29:31.515Z",
+ "signature": "bd224df8b7b628b2",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 1,
+    "quote": "gir deg til eiendom",
+    "replacement": "har gitt deg til eiendom",
+    "type": "error",
+    "reason": "Verbet «natan» står i perfektum: Herren har gitt landet, ikke «gir»."
+   },
+   {
+    "verseId": 15,
+    "quote": "Herren din Gud gir deg",
+    "replacement": "Herren din Gud har gitt deg",
+    "type": "error",
+    "reason": "Verbet «natan» står i perfektum: velsignelsen Herren har gitt, ikke «gir»."
+   },
+   {
+    "verseId": 25,
+    "quote": "deg og barna dine vel etter deg",
+    "replacement": "deg og barna dine etter deg vel",
+    "type": "grammar",
+    "reason": "«Etter deg» hører til «barna dine», men er feilplassert etter «vel», slik at setningen blir meningsløs."
+   },
+   {
+    "verseId": 28,
+    "quote": "deg og barna dine vel etter deg til evig tid",
+    "replacement": "deg og barna dine etter deg vel til evig tid",
+    "type": "grammar",
+    "reason": "«Etter deg» hører til «barna dine», men er feilplassert etter «vel», slik at setningen blir meningsløs."
+   },
+   {
+    "verseId": 29,
+    "quote": "utrydder de folkene",
+    "replacement": "utrydder foran deg de folkene",
+    "type": "error",
+    "reason": "«Foran deg» (mippanekha) i grunnteksten er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "gir deg til eiendom",
+    "replacement": "har gitt deg til eiendom",
+    "type": "error",
+    "reason": "Grunnteksten har perfektum (נָתַן, «har gitt»), ikke presens."
+   },
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "gir deg",
+    "replacement": "har gitt deg",
+    "type": "error",
+    "reason": "Grunnteksten har perfektum (נָתַן, «har gitt»), ikke presens."
+   },
+   {
+    "text": "nb",
+    "verseId": 25,
+    "quote": "barna dine vel etter deg",
+    "replacement": "barna dine etter deg vel",
+    "type": "grammar",
+    "reason": "«etter deg» hører til «barna dine» og er feilplassert etter «vel»."
+   },
+   {
+    "text": "nb",
+    "verseId": 28,
+    "quote": "barna dine vel etter deg",
+    "replacement": "barna dine etter deg vel",
+    "type": "grammar",
+    "reason": "«etter deg» hører til «barna dine» og er feilplassert etter «vel»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "gjev deg til eige",
+    "replacement": "har gjeve deg til eige",
+    "type": "error",
+    "reason": "Grunnteksten har perfektum (נָתַן, «har gjeve»), ikkje presens."
+   },
+   {
+    "verseId": 3,
+    "quote": "gudebilete deira",
+    "replacement": "gudebileta deira",
+    "type": "grammar",
+    "reason": "Framfor etterstilt eigedomsord må substantivet stå i bunden form fleirtal: «gudebileta»."
+   },
+   {
+    "verseId": 6,
+    "quote": "tiendane",
+    "replacement": "tiendene",
+    "type": "grammar",
+    "reason": "«Tiend» er hokjønn (jf. «tienda» i vers 17) og heiter «tiendene» i bunden form fleirtal."
+   },
+   {
+    "verseId": 11,
+    "quote": "dit skal de føra alt",
+    "replacement": "føra alt",
+    "type": "grammar",
+    "reason": "Setninga har dobbelt «skal de» («då skal de til den staden …, dit skal de føra»), så setningsbygnaden bryt saman."
+   },
+   {
+    "verseId": 11,
+    "quote": "tiendane",
+    "replacement": "tiendene",
+    "type": "grammar",
+    "reason": "«Tiend» er hokjønn (jf. «tienda» i vers 17) og heiter «tiendene» i bunden form fleirtal."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "gjev deg til eige",
+    "replacement": "har gjeve deg til eige",
+    "type": "error",
+    "reason": "Grunnteksten har perfektum (נָתַן, «har gjeve»), ikke presens."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "gudebilete deira",
+    "replacement": "gudebileta deira",
+    "type": "grammar",
+    "reason": "Etterstilt eiendomsord krever bestemt form flertall: «gudebileta deira»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "namnet sitt, dit skal de føra alt",
+    "replacement": "namnet sitt, føra alt",
+    "type": "grammar",
+    "reason": "Setningen har dobbelt «skal de» («då skal de til den staden …, dit skal de føra»), så setningsbygningen brytes."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "gløymer",
+    "replacement": "sviktar",
+    "type": "error",
+    "reason": "Verbet עזב betyr å forlate eller svikte, ikke å glemme."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 25,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Spis det ikke, så det kan gå deg og barna dine etter deg vel, når du gjør det som er rett i Herrens øyne.",
+   "type": "grammar",
+   "reason": "I «gå deg og barna dine vel etter deg» sto «etter deg» på feil plass. Ordene hører til «barna dine» og er flyttet dit.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 28,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Ta vare på og hør alle disse ordene jeg befaler deg, så det kan gå deg og barna dine etter deg vel til evig tid, når du gjør det som er godt og rett i Herrens, din Guds øyne.",
+   "type": "grammar",
+   "reason": "I «gå deg og barna dine vel etter deg» sto «etter deg» på feil plass. Ordene hører til «barna dine» og er flyttet dit.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 29,
+   "confirmed": [
+    9
+   ],
+   "verse": "Når Herren din Gud utrydder foran deg de folkene du kommer til for å ta i eie, og du tar deres plass og bosetter deg i landet deres,",
+   "type": "error",
+   "reason": "«utrydder de folkene» utelot ordene «foran deg», som står i den hebraiske teksten.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    12,
+    13
+   ],
+   "verse": "De skal riva ned altara deira, knusa steinstøttene deira, brenna opp Asjera-stolpane deira og hogga ned gudebileta deira. De skal utsletta namna deira frå den staden.",
+   "type": "grammar",
+   "reason": "«gudebilete deira» hadde ubunden form. Framfor eit etterstilt eigedomsord skal substantivet stå i bunden form: «gudebileta deira».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    14
+   ],
+   "verse": "Dit skal de føra brennoffera og slaktoffera dykkar, tiendene og gåvene frå hendene dykkar, lovnadsoffera og dei frivillige offera dykkar, og dei førstefødde av storfeet og småfeet dykkar.",
+   "type": "grammar",
+   "reason": "«tiendane» var feil bøying. «Tiend» er hokjønn og heiter «tiendene» i bunden form fleirtal.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    16
+   ],
+   "verse": "då skal de til den staden Herren dykkar Gud vel ut til bustad for namnet sitt, dit skal de føra alt eg byd dykk: brennoffera og slaktoffera dykkar, tiendene og gåvene frå hendene dykkar, og det beste av lovnadsoffera de lovar Herren.",
+   "type": "grammar",
+   "reason": "«tiendane» var feil bøying. «Tiend» er hokjønn og heiter «tiendene» i bunden form fleirtal.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    18
+   ],
+   "verse": "Ta deg i vare så du ikkje sviktar levitten så lenge du lever i landet ditt.",
+   "type": "error",
+   "reason": "«gløymer» gav att eit anna ord enn det som står i den hebraiske teksten. Verbet der tyder å forlata eller svikta, ikkje å gløyma.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 1: «gir deg til eiendom» → «har gitt deg til eiendom»: Verbet «natan» står i perfektum: Herren har gitt landet, ikke «gir».",
+  "nb 1: «gir deg til eiendom» → «har gitt deg til eiendom»: Grunnteksten har perfektum (נָתַן, «har gitt»), ikke presens.",
+  "nb 15: «Herren din Gud gir deg» → «Herren din Gud har gitt deg»: Verbet «natan» står i perfektum: velsignelsen Herren har gitt, ikke «gir».",
+  "nb 15: «gir deg» → «har gitt deg»: Grunnteksten har perfektum (נָתַן, «har gitt»), ikke presens.",
+  "nn 1: «gjev deg til eige» → «har gjeve deg til eige»: Grunnteksten har perfektum (נָתַן, «har gjeve»), ikkje presens.",
+  "nn 1: «gjev deg til eige» → «har gjeve deg til eige»: Grunnteksten har perfektum (נָתַן, «har gjeve»), ikke presens.",
+  "nn 11: «dit skal de føra alt» → «føra alt»: Setninga har dobbelt «skal de» («då skal de til den staden …, dit skal de føra»), så setningsbygnaden bryt saman.",
+  "nn 11: «namnet sitt, dit skal de føra alt» → «namnet sitt, føra alt»: Setningen har dobbelt «skal de» («då skal de til den staden …, dit skal de føra»), så setningsbygningen brytes."
+ ],
+ "appliedAt": "2026-12-28T14:29:31.516Z",
+ "appliedSignature": "599140a315e15112"
+}

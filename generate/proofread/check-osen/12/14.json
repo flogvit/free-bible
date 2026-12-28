@@ -1,0 +1,78 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:18:06.012Z",
+ "signature": "311a047278544a03",
+ "findings": {
+  "en": [
+   {
+    "verseId": 28,
+    "quote": "Damascus and Hamath for Israel",
+    "replacement": "Damascus and Hamath, which had belonged to Judah, for Israel",
+    "type": "error",
+    "reason": "The reference to Judah (לִיהוּדָה) in the original is omitted."
+   },
+   {
+    "verseId": 28,
+    "quote": "recovered Damascus and Hamath for Israel",
+    "replacement": "restored Damascus and Hamath to Judah in Israel",
+    "type": "error",
+    "reason": "The Hebrew says \"to Judah in Israel\" (לִיהוּדָה בְּיִשְׂרָאֵל), but the translation leaves out Judah.",
+    "text": "en"
+   },
+   {
+    "verseId": 1,
+    "quote": "Joash son of Joahaz",
+    "replacement": "Jehoash son of Jehoahaz",
+    "type": "error",
+    "reason": "The same king of Israel and his father are called Jehoash and Jehoahaz in verses 8-17, so the names are spelled in two ways, although the Hebrew itself also varies.",
+    "text": "en"
+   },
+   {
+    "verseId": 13,
+    "quote": "son of Jehoash",
+    "replacement": "son of Joash",
+    "type": "error",
+    "reason": "Amaziah's father is called Joash in verses 1, 3, 17 and 23, so the same person is spelled in two ways and is confused with Jehoash of Israel in this verse, although the Hebrew itself also varies.",
+    "text": "en"
+   },
+   {
+    "verseId": 23,
+    "quote": "Jeroboam son of Joash",
+    "replacement": "Jeroboam son of Jehoash",
+    "type": "error",
+    "reason": "Jeroboam's father is called Jehoash in verses 8-17, so the same king is spelled in two ways and is confused with Joash of Judah in this verse, although the Hebrew itself also varies.",
+    "text": "en"
+   },
+   {
+    "verseId": 27,
+    "quote": "Jeroboam son of Joash",
+    "replacement": "Jeroboam son of Jehoash",
+    "type": "error",
+    "reason": "Jeroboam's father is called Jehoash in verses 8-17, so the same king is spelled in two ways, although the Hebrew itself also varies.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 28,
+   "confirmed": [
+    5
+   ],
+   "verse": "As for the rest of the acts of Jeroboam, all that he did and his valor in battle, and how he recovered Damascus and Hamath, which had belonged to Judah, for Israel, are they not written in the Book of the Chronicles of the Kings of Israel?",
+   "type": "error",
+   "reason": "The old wording, \"recovered Damascus and Hamath for Israel,\" left out Judah, which the Hebrew names here. The verse now says that these cities \"had belonged to Judah.\"",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 1: «Joash son of Joahaz» → «Jehoash son of Jehoahaz»: The same king of Israel and his father are called Jehoash and Jehoahaz in verses 8-17, so the names are spelled in two ways, although the Hebrew itself also varies.",
+  "en 13: «son of Jehoash» → «son of Joash»: Amaziah's father is called Joash in verses 1, 3, 17 and 23, so the same person is spelled in two ways and is confused with Jehoash of Israel in this verse, although the Hebrew itself also varies.",
+  "en 23: «Jeroboam son of Joash» → «Jeroboam son of Jehoash»: Jeroboam's father is called Jehoash in verses 8-17, so the same king is spelled in two ways and is confused with Joash of Judah in this verse, although the Hebrew itself also varies.",
+  "en 27: «Jeroboam son of Joash» → «Jeroboam son of Jehoash»: Jeroboam's father is called Jehoash in verses 8-17, so the same king is spelled in two ways, although the Hebrew itself also varies.",
+  "en 28: «recovered Damascus and Hamath for Israel» → «restored Damascus and Hamath to Judah in Israel»: The Hebrew says \"to Judah in Israel\" (לִיהוּדָה בְּיִשְׂרָאֵל), but the translation leaves out Judah."
+ ],
+ "appliedAt": "2026-12-28T16:18:06.013Z",
+ "appliedSignature": "25c9e78065d48233"
+}

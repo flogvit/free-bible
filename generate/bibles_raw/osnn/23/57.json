@@ -15,7 +15,16 @@
     "bookId": 23,
     "chapterId": 57,
     "verseId": 2,
-    "text": "Han går inn til fred. Dei som har vandra rett fram, får kvila på sine leier."
+    "text": "Han går inn til fred. Dei som har vandra rett fram, får kvila på sine leie.",
+    "versions": [
+      {
+        "text": "Han går inn til fred. Dei som har vandra rett fram, får kvila på sine leier.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«sine leier» hadde bokmålsbøying. «Leie» i tydinga kvilestad er inkjekjønn og heiter «leie» i ubunden form fleirtal på nynorsk.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 23,
@@ -71,7 +80,7 @@
     "bookId": 23,
     "chapterId": 57,
     "verseId": 8,
-    "text": "Bak døra og dørstolpen har du sett opp dine minneteikn. Du har forlate meg og avdekt deg, stege opp og gjort leiet ditt breitt. Du har gjort pakt med dei, du elska å liggja hos dei, du skoda etter deira symbol.",
+    "text": "Bak døra og dørstolpen har du sett opp dine minneteikn. Du har forlate meg og avdekt deg, stige opp og gjort leiet ditt breitt. Du har gjort pakt med dei, du elska å liggja hos dei, du skoda etter deira symbol.",
     "versions": [
       {
         "text": "Bak døra og dørstolpen har du sett opp dine minneteikn. Du har forlate meg og avdekt deg, stige opp og gjort leiet ditt breitt. Du har gjort pakt med dei, du elska å liggja hos dei, du såg deira nakenskap.",
@@ -82,6 +91,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'Stige opp' bør vera 'stege opp' (perfektum partisipp av 'stiga') for å vera grammatisk korrekt i denne konteksten der det handlar om fullført handling."
+      },
+      {
+        "text": "Bak døra og dørstolpen har du sett opp dine minneteikn. Du har forlate meg og avdekt deg, stege opp og gjort leiet ditt breitt. Du har gjort pakt med dei, du elska å liggja hos dei, du skoda etter deira symbol.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«stege opp» var feil bøying. Perfektum partisipp av «stiga» er «stige» på nynorsk.",
+        "alternative": false
       }
     ]
   },
@@ -163,13 +179,20 @@
     "bookId": 23,
     "chapterId": 57,
     "verseId": 17,
-    "text": "På grunn av hans syndige grådighet vart eg vreid og slo han. Eg løynde meg og var harm, men han heldt fram på sin eigenviljuge veg.",
+    "text": "På grunn av hans syndige grådigheit vart eg vreid og slo han. Eg løynde meg og var harm, men han heldt fram på sin eigenviljuge veg.",
     "versions": [
       {
         "text": "På grunn av den syndige vinnesjuka hans vart eg vreid og slo han. Eg løynde meg og var harm, men han heldt fram på sin eigenviljuge veg.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "בִּצְעוֹ betyr 'grådighet' eller 'vinnesjuke'. 'Vinnesjuke' er forståeleg, men 'grådighet' er meir tilgjengeleg i moderne nynorsk. Dessutan er 'den syndige vinnesjuka hans' litt klønete – 'hans syndige grådighet' flyt betre."
+      },
+      {
+        "text": "På grunn av hans syndige grådighet vart eg vreid og slo han. Eg løynde meg og var harm, men han heldt fram på sin eigenviljuge veg.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«grådighet» er bokmål. På nynorsk er endinga «-heit», altså «grådigheit».",
+        "alternative": false
       }
     ]
   },
@@ -189,7 +212,16 @@
     "bookId": 23,
     "chapterId": 57,
     "verseId": 20,
-    "text": "Men dei ugudelege er som det opprørte havet, som ikkje kan vera stilt. Bølgjene deira kastar opp gjørme og slam."
+    "text": "Men dei ugudelege er som det opprørte havet, som ikkje kan vera stilt. Bølgjene kastar opp gjørme og slam.",
+    "versions": [
+      {
+        "text": "Men dei ugudelege er som det opprørte havet, som ikkje kan vera stilt. Bølgjene deira kastar opp gjørme og slam.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Bølgjene deira» viste til dei ugudelege. I grunnteksten er det vatnet i havet som kastar opp gjørme og slam.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 23,

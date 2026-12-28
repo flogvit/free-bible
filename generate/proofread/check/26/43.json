@@ -1,0 +1,142 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:40:13.017Z",
+ "signature": "d658fa6afe1ac8c9",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 3,
+    "quote": "da han kom for å ødelegge byen",
+    "replacement": "da jeg kom for å ødelegge byen",
+    "type": "error",
+    "reason": "Grunnteksten har første person («da jeg kom», בְּבֹאִי), ikke «han»."
+   },
+   {
+    "verseId": 13,
+    "quote": "én spann",
+    "replacement": "ett spann",
+    "type": "grammar",
+    "reason": "«Spann» er intetkjønn, så tallordet må være «ett»."
+   },
+   {
+    "text": "nb",
+    "verseId": 3,
+    "quote": "da han kom for å ødelegge byen",
+    "replacement": "da jeg kom for å ødelegge byen",
+    "type": "error",
+    "reason": "Grunnteksten har første person (בְּבֹאִי, «da jeg kom»), ikke «han»."
+   },
+   {
+    "text": "nb",
+    "verseId": 13,
+    "quote": "én spann",
+    "replacement": "ett spann",
+    "type": "grammar",
+    "reason": "«Spann» som lengdemål er intetkjønn på bokmål."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "synene",
+    "replacement": "syna",
+    "type": "grammar",
+    "reason": "«Syn» er brukt som inkjekjønn i verset («det synet»), og bunden form fleirtal av inkjekjønnsordet er «syna», ikkje «synene»."
+   },
+   {
+    "verseId": 13,
+    "quote": "ein handbreidd",
+    "replacement": "ei handbreidd",
+    "type": "grammar",
+    "reason": "«Breidd» og «handbreidd» er hokjønn på nynorsk, så artikkelen skal vera «ei»."
+   },
+   {
+    "verseId": 27,
+    "quote": "fredsoffer på altaret",
+    "replacement": "fredsoffera dykkar på altaret",
+    "type": "error",
+    "reason": "Grunnteksten har eigedomssuffiks også her («fredsoffera dykkar»), men omsetjinga har utelate det og sett ordet i ubunden form."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "ved deira død",
+    "replacement": "på offerhaugane sine",
+    "type": "error",
+    "reason": "Grunnteksten har בָּמוֹתָם, «offerhaugane deira», ikke «ved deira død»."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "ein handbreidd",
+    "replacement": "ei handbreidd",
+    "type": "grammar",
+    "reason": "«Breidd» er hunkjønn på nynorsk, så artikkelen skal være «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "brennoffera dykkar og fredsoffer",
+    "replacement": "brennoffera og fredsoffera dykkar",
+    "type": "error",
+    "reason": "Grunnteksten har «fredsoffera dykkar» med eiendomsform, men eieren mangler ved «fredsoffer»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 13,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Dette er alterets mål i alen – en alen er en vanlig alen og en håndsbredd: Bunnen er én alen høy og én alen bred. Kanten rundt er ett spann. Dette er alterets fot.",
+   "type": "grammar",
+   "reason": "Det sto «én spann», men «spann» er intetkjønn, så det skal hete «ett spann».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    5
+   ],
+   "verse": "Synet eg såg var likt det synet eg hadde sett då eg kom for å øydeleggja byen, og syna var som det synet eg såg ved elva Kebar. Då fall eg ned på mitt andlet.",
+   "type": "grammar",
+   "reason": "Det stod «synene», som er hokjønnsform, medan verset elles har inkjekjønn: «det synet». Bunden form fleirtal i inkjekjønn er «syna».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Dette er måla til altaret i alen – kvar alen er ei vanleg alen og ei handbreidd: Grunnrenna skal vera ei alen djup og ei alen brei, og kanten rundt randa skal vera eitt spann. Dette er sokkelen til altaret.",
+   "type": "grammar",
+   "reason": "Det stod «ein handbreidd», men «breidd» er hokjønn, så det skal heita «ei handbreidd».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 27,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Når desse dagane er til ende, skal prestane frå den åttande dagen og framover ofra brennoffera og fredsoffera dykkar på altaret. Då vil eg ha velbehag i dykk, seier Herren Gud.",
+   "type": "error",
+   "reason": "Det stod «brennoffera dykkar og fredsoffer», så berre brennoffera vart kalla folket sine. Grunnteksten seier «dykkar» om både brennoffera og fredsoffera.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 3: «da han kom for å ødelegge byen» → «da jeg kom for å ødelegge byen»: Grunnteksten har første person («da jeg kom», בְּבֹאִי), ikke «han».",
+  "nb 3: «da han kom for å ødelegge byen» → «da jeg kom for å ødelegge byen»: Grunnteksten har første person (בְּבֹאִי, «da jeg kom»), ikke «han».",
+  "nn 7: «ved deira død» → «på offerhaugane sine»: Grunnteksten har בָּמוֹתָם, «offerhaugane deira», ikke «ved deira død»."
+ ],
+ "appliedAt": "2026-12-28T15:40:13.028Z",
+ "appliedSignature": "f9cb3cf86ece8c27"
+}

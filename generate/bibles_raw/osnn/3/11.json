@@ -27,13 +27,20 @@
     "bookId": 3,
     "chapterId": 11,
     "verseId": 5,
-    "text": "Klippe-grevlingen, for han tygg drøv, men har ikkje kløyvde klauver. Han er urein for dykk.",
+    "text": "Klippegrevlingen, for han tygg drøv, men har ikkje kløyvde klauver. Han er urein for dykk.",
     "versions": [
       {
         "text": "Klippen, for han tygg drøv, men har ikkje kløyvde klauver. Han er urein for dykk.",
         "type": "error",
         "severity": "major",
         "explanation": "Det hebraiske ordet שָׁפָן (shafan) refererer til klippe-grevlingen (Procavia capensis), ikkje berre 'klippen'. 'Klippen' er ikkje eit dyrenamn på norsk og gir ikkje meining i konteksten. Dei fleste norske omsetjingar brukar 'klippe-grevling' eller 'fjellgrevling'."
+      },
+      {
+        "text": "Klippe-grevlingen, for han tygg drøv, men har ikkje kløyvde klauver. Han er urein for dykk.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Klippe-grevlingen» var skrive med bindestrek utan grunn; samansetjinga skal skrivast i eitt ord.",
+        "alternative": false
       }
     ]
   },
@@ -83,19 +90,35 @@
     "bookId": 3,
     "chapterId": 11,
     "verseId": 13,
-    "text": "Desse fuglane skal de avsky, dei skal ikkje etast, dei er avskyelege: Ørna, lammegripen og havørna,"
+    "text": "Desse fuglane skal de avsky, dei skal ikkje etast, dei er avskyelege: Ørna, lammegribben og havørna,",
+    "versions": [
+      {
+        "text": "Desse fuglane skal de avsky, dei skal ikkje etast, dei er avskyelege: Ørna, lammegripen og havørna,",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«lammegripen» var feil form; fuglen heiter «gribb», medan «grip» er eit fabeldyr.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 3,
     "chapterId": 11,
     "verseId": 14,
-    "text": "Glenta og dei ulike artane av falkar,",
+    "text": "glenta og dei ulike artane av falkar,",
     "versions": [
       {
         "text": "Glenta og dei ulike artane av glenter,",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske ordet דָּאָה og אַיָּה er to ulike fuglenamn. Å omsetja begge som 'glente/glenter' mister distinksjonen i originalen. אַיָּה vert vanlegvis identifisert som ein type falk eller glente (ein annan art). Ei betre løysing er å skilja dei to."
+      },
+      {
+        "text": "Glenta og dei ulike artane av falkar,",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Glenta» hadde stor forbokstav midt i ei oppramsing som held fram etter komma i vers 13.",
+        "alternative": false
       }
     ]
   },
@@ -121,17 +144,33 @@
     "bookId": 3,
     "chapterId": 11,
     "verseId": 18,
-    "text": "tornugle, pelikan og åtselgripen,"
+    "text": "tornugle, pelikan og åtselgribben,",
+    "versions": [
+      {
+        "text": "tornugle, pelikan og åtselgripen,",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«åtselgripen» var feil form; fuglen heiter «åtselgribb», medan «grip» er eit fabeldyr.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 3,
     "chapterId": 11,
     "verseId": 19,
-    "text": "Storken, dei ulike artane av hegrar, hærfuglen og flaggermusa.",
+    "text": "storken, dei ulike artane av hegrar, hærfuglen og flaggermusa.",
     "versions": [
       {
         "text": "storken, dei ulike artane av hegrar, hærfuglen og flaggermusa.",
         "explanation": "For konsistens med dei andre versa i fuglelista (v. 13-18) bør verset starta med stor bokstav på første ord."
+      },
+      {
+        "text": "Storken, dei ulike artane av hegrar, hærfuglen og flaggermusa.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Storken» hadde stor forbokstav midt i ei oppramsing som held fram etter komma i vers 18.",
+        "alternative": false
       }
     ]
   },
@@ -151,11 +190,18 @@
     "bookId": 3,
     "chapterId": 11,
     "verseId": 22,
-    "text": "Av dei kan de eta desse: Dei ulike artane av vandregrashopper, dei ulike artane av solam-gresshopper, dei ulike artane av hargol-gresshopper og dei ulike artane av hagab-gresshopper.",
+    "text": "Av dei kan de eta desse: Dei ulike artane av vandregrashopper, dei ulike artane av solam-grashopper, dei ulike artane av hargol-grashopper og dei ulike artane av hagab-grashopper.",
     "versions": [
       {
         "text": "Av dei kan de eta desse: Dei ulike artane av grashopper, dei ulike artane av solam-grashopper, dei ulike artane av hargol-grashopper og dei ulike artane av hagab-grashopper.",
         "explanation": "På nynorsk skriv ein 'gresshoppe' (med dobbel-s), ikkje 'grashoppe'. Dette er ein ortografisk feil som bør rettast for korrekt nynorsk."
+      },
+      {
+        "text": "Av dei kan de eta desse: Dei ulike artane av vandregrashopper, dei ulike artane av solam-gresshopper, dei ulike artane av hargol-gresshopper og dei ulike artane av hagab-gresshopper.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«gresshopper» i «solam-gresshopper», «hargol-gresshopper» og «hagab-gresshopper» er bokmål; på nynorsk heiter det «grashopper», slik det alt stod i «vandregrashopper».",
+        "alternative": false
       }
     ]
   },
@@ -199,13 +245,20 @@
     "bookId": 3,
     "chapterId": 11,
     "verseId": 29,
-    "text": "Dette er dei ureine mellom småkrypa som krabbar på jorda: Muldvarpen, musa og dei ulike artane av tornhaleøgler,",
+    "text": "Dette er dei ureine mellom småkrypa som krabbar på jorda: Moldvarpen, musa og dei ulike artane av tornhaleøgler,",
     "versions": [
       {
         "text": "Dette er dei ureine mellom småkrypa som krabbar på jorda: Muldvarpen, musa og dei ulike artane av firfisler,",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske ordet צָב (tsav) vert vanlegvis identifisert som ei stor øgle (tornhaleøgle/uromastyx), ikkje ei vanleg firfisle. 'Firfisle' er for generelt. Mange omsetjingar brukar 'tornhaleøgle' eller 'stor øgle'. Alternativt kan ein behalde 'øgle' som eit meir generelt ord."
+      },
+      {
+        "text": "Dette er dei ureine mellom småkrypa som krabbar på jorda: Muldvarpen, musa og dei ulike artane av tornhaleøgler,",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Muldvarpen» er bokmål; på nynorsk heiter dyret «moldvarp».",
+        "alternative": false
       }
     ]
   },
@@ -213,11 +266,18 @@
     "bookId": 3,
     "chapterId": 11,
     "verseId": 30,
-    "text": "Gekkoen, varanen, stålormen, sandøgla og kameleonen.",
+    "text": "gekkoen, varanen, stålormen, sandøgla og kameleonen.",
     "versions": [
       {
         "text": "gekkoen, varanen, stålormen, sandøgla og kameleonen.",
         "explanation": "For konsistens med vers 29 som startar med stor bokstav, bør også vers 30 starta med stor bokstav sidan det er ei fortsetjing av lista."
+      },
+      {
+        "text": "Gekkoen, varanen, stålormen, sandøgla og kameleonen.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Gekkoen» hadde stor forbokstav midt i ei oppramsing som held fram etter komma i vers 29.",
+        "alternative": false
       }
     ]
   },
@@ -231,7 +291,16 @@
     "bookId": 3,
     "chapterId": 11,
     "verseId": 32,
-    "text": "Alt som eitt av dei døde dyra fell på, vert ureint, anten det er eit trereiskap, klede, skinn eller sekk – kva reiskap det enn er som ein brukar til arbeid. Det skal leggjast i vatn og vera ureint til kvelden, så vert det reint."
+    "text": "Alt som eitt av dei døde dyra fell på, vert ureint, anten det er ein trereiskap, klede, skinn eller sekk – kva reiskap det enn er som ein brukar til arbeid. Det skal leggjast i vatn og vera ureint til kvelden, så vert det reint.",
+    "versions": [
+      {
+        "text": "Alt som eitt av dei døde dyra fell på, vert ureint, anten det er eit trereiskap, klede, skinn eller sekk – kva reiskap det enn er som ein brukar til arbeid. Det skal leggjast i vatn og vera ureint til kvelden, så vert det reint.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«eit trereiskap» hadde feil kjønn; «reiskap» er hankjønn på nynorsk, så det heiter «ein trereiskap».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 3,
@@ -249,13 +318,20 @@
     "bookId": 3,
     "chapterId": 11,
     "verseId": 35,
-    "text": "Alt som åtselet deira fell på, vert ureint. Ein omn eller eit dobbelt kokekar skal slåast i stykke. Dei er ureine og skal vera ureine for dykk.",
+    "text": "Alt som noko av åtselet deira fell på, vert ureint. Ein omn eller eit dobbelt kokekar skal slåast i stykke. Dei er ureine og skal vera ureine for dykk.",
     "versions": [
       {
         "text": "Alt som åtselet deira fell på, vert ureint. Om det er ein omn eller ei kokeplate, skal dei rivast ned. Dei er ureine og skal vera ureine for dykk.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske כִירַיִם er eit dobbelt kokekar eller kokeomn, ikkje ei 'kokeplate'. Og verbet יֻתָּץ tyder 'skal rivast ned / slåast i stykke' – omsetjinga 'rivast ned' er greitt for ein omn, men for eit kokekar passar 'slåast i stykke' betre."
+      },
+      {
+        "text": "Alt som åtselet deira fell på, vert ureint. Ein omn eller eit dobbelt kokekar skal slåast i stykke. Dei er ureine og skal vera ureine for dykk.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Alt som åtselet deira fell på» utelét «noko av». Grunnteksten seier at alt vert ureint om berre ein del av åtselet fell på det.",
+        "alternative": false
       }
     ]
   },

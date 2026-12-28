@@ -1,0 +1,178 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:46:22.722Z",
+ "signature": "b4b67b2c8bc2543e",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 38,
+    "quote": "med aske over øynene",
+    "replacement": "med et bind over øynene",
+    "type": "error",
+    "reason": "Det hebraiske ordet אֲפֵר betyr bind, ikke aske (אֵפֶר), og vers 41 forutsetter at han tar et bind bort fra øynene."
+   },
+   {
+    "text": "nb",
+    "verseId": 38,
+    "quote": "med aske over øynene",
+    "replacement": "med et bind over øynene",
+    "type": "error",
+    "reason": "Det hebraiske אֲפֵר betyr bind, ikke aske (אֵפֶר), og vers 41 har riktig «bindet»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 10,
+    "quote": "ei handfull",
+    "replacement": "ein handfull",
+    "type": "grammar",
+    "reason": "«Handfull» er hankjønn i nynorsk, så artikkelen skal vera «ein»."
+   },
+   {
+    "verseId": 29,
+    "quote": "aramaiske",
+    "replacement": "arameiske",
+    "type": "grammar",
+    "reason": "Feilstaving: adjektivet heiter «arameisk» på norsk."
+   },
+   {
+    "verseId": 35,
+    "quote": "Herren ord",
+    "replacement": "Herrens ord",
+    "type": "grammar",
+    "reason": "Genitivs-s manglar i «Herrens ord»."
+   },
+   {
+    "verseId": 36,
+    "quote": "Herren røyst",
+    "replacement": "Herrens røyst",
+    "type": "grammar",
+    "reason": "Genitivs-s manglar i «Herrens røyst»."
+   },
+   {
+    "verseId": 38,
+    "quote": "med oske over auga",
+    "replacement": "med eit bind over auga",
+    "type": "error",
+    "reason": "Grunnteksten har אֲפֵר (bind, hovudband), ikkje אֵפֶר (oske)."
+   },
+   {
+    "verseId": 41,
+    "quote": "tok osken bort",
+    "replacement": "tok bindet bort",
+    "type": "error",
+    "reason": "Grunnteksten har אֲפֵר (bind, hovudband), ikkje אֵפֶר (oske)."
+   },
+   {
+    "text": "nn",
+    "verseId": 35,
+    "quote": "etter Herren ord",
+    "replacement": "etter Herrens ord",
+    "type": "grammar",
+    "reason": "Genitivs-s manglar: det skal heita «Herrens ord»."
+   },
+   {
+    "text": "nn",
+    "verseId": 36,
+    "quote": "på Herren røyst",
+    "replacement": "på Herrens røyst",
+    "type": "grammar",
+    "reason": "Genitivs-s manglar: det skal heita «Herrens røyst»."
+   },
+   {
+    "text": "nn",
+    "verseId": 38,
+    "quote": "med oske over auga",
+    "replacement": "med eit bind over auga",
+    "type": "error",
+    "reason": "Det hebraiske אֲפֵר tyder bind, ikkje oske (אֵפֶר)."
+   },
+   {
+    "text": "nn",
+    "verseId": 41,
+    "quote": "tok osken bort",
+    "replacement": "tok bindet bort",
+    "type": "error",
+    "reason": "Det hebraiske אֲפֵר tyder bind, ikkje oske; profeten tek bort bindet for auga."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 38,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Profeten gikk og stilte seg på veien for å vente på kongen. Han hadde forkledd seg med et bind over øynene.",
+   "type": "error",
+   "reason": "«Med aske over øynene» var feil: Det hebraiske ordet betyr «bind», ikke «aske», som er et annet ord med lignende skrivemåte. I vers 41 tar profeten bort nettopp dette bindet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 29,
+   "confirmed": [
+    4
+   ],
+   "verse": "Dei låg i leir mot kvarandre i sju dagar. På den sjuande dagen tok striden til, og israelittane slo ned hundre tusen arameiske fotfolk på éin dag.",
+   "type": "grammar",
+   "reason": "«Aramaiske» var feil skrive. Adjektivet heiter «arameisk», i fleirtal «arameiske».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 35,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Ein av profetlærlingane sa til ein annan etter Herrens ord: «Slå meg!» Men mannen nekta å slå han.",
+   "type": "grammar",
+   "reason": "Genitivs-s mangla i «Herren ord». Det skal heita «Herrens ord».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 36,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Då sa han til han: «Fordi du ikkje høyrde på Herrens røyst, skal ei løve slå deg ned når du går frå meg.» Og då han gjekk frå han, kom ei løve og slo han ned.",
+   "type": "grammar",
+   "reason": "Genitivs-s mangla i «Herren røyst». Det skal heita «Herrens røyst».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 38,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Profeten gjekk og stilte seg ved vegen for å venta på kongen. Han hadde kamuflert seg med eit bind over auga.",
+   "type": "error",
+   "reason": "«Med oske over auga» var feil: Det hebraiske ordet tyder «bind», ikkje «oske», som er eit anna ord med liknande skrivemåte.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 41,
+   "confirmed": [
+    11,
+    12
+   ],
+   "verse": "Då skunda han seg og tok bindet bort frå auga. Kongen av Israel kjende han att som ein av profetane.",
+   "type": "error",
+   "reason": "«Tok osken bort» var feil: Det hebraiske ordet tyder «bind», ikkje «oske». Profeten tok bort bindet han hadde over auga.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 10: «ei handfull» → «ein handfull»: «Handfull» er hankjønn i nynorsk, så artikkelen skal vera «ein»."
+ ],
+ "appliedAt": "2026-12-28T14:46:22.723Z",
+ "appliedSignature": "a94f769538e793ca"
+}

@@ -1,0 +1,125 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:30:01.836Z",
+ "signature": "f0e17ef42c0831c1",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 19,
+    "quote": "fly for deg",
+    "replacement": "flykte for deg",
+    "type": "grammar",
+    "reason": "«Fly» i betydningen «rømme» er foreldet og blir ved høytlesning forstått som å fly i luften; det heter «flykte» i dagens bokmål."
+   },
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "beleirer en by for å erobre den",
+    "replacement": "beleirer en by og kjemper mot den for å erobre den",
+    "type": "error",
+    "reason": "Leddet «לְהִלָּחֵם עָלֶיהָ» (kjempe mot den) er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 20,
+    "quote": "beleiringsverker",
+    "replacement": "beleiringsverk",
+    "type": "grammar",
+    "reason": "«Verk» er inkjekjønn og har ikkje ending i ubunden form fleirtal på nynorsk: fleire verk."
+   },
+   {
+    "verseId": 12,
+    "quote": "beleire",
+    "replacement": "beleira",
+    "type": "grammar",
+    "reason": "Teksten har elles gjennomført a-infinitiv (føra, tala, byggja), så e-infinitiven her bryt med kravet om einsarta infinitivsending."
+   },
+   {
+    "verseId": 19,
+    "quote": "skulle beleire",
+    "replacement": "skulle beleira",
+    "type": "grammar",
+    "reason": "Teksten har elles gjennomført a-infinitiv (hogga, eta, øydeleggja), så e-infinitiven her bryt med kravet om einsarta infinitivsending."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "beleire han",
+    "replacement": "beleira han",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv gjennomført (tala, kjempa, gjera), så e-infinitiven «beleire» bryter med den valgte bøyningen."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "beleire det",
+    "replacement": "beleira det",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv gjennomført (øydeleggja, hogga, eta), så e-infinitiven «beleire» bryter med den valgte bøyningen."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "beleiringsverker",
+    "replacement": "beleiringsverk",
+    "type": "grammar",
+    "reason": "«Verk» er intetkjønn og har ingen endelse i ubestemt flertall på nynorsk."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    2
+   ],
+   "verse": "Når du i lang tid beleirer en by og kjemper mot den for å erobre den, skal du ikke ødelegge trærne ved å svinge øksen mot dem. Du kan spise av dem, men du skal ikke felle dem. For er vel treet på marken et menneske, at det skulle fly for deg under beleiringen?",
+   "type": "error",
+   "reason": "«Beleirer en by for å erobre den» utelot et ledd i grunnteksten, som også sier at man kjemper mot byen.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Men om byen ikkje vil ha fred med deg og går til krig mot deg, skal du beleira han.",
+   "type": "grammar",
+   "reason": "«Beleire» hadde e-infinitiv, medan teksten elles bruker a-infinitiv, som i «føra» og «tala».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Når du beleirar ein by i lang tid og kjempar mot han for å ta han, skal du ikkje øydeleggja trea ved å hogga i dei med øks. Du kan eta av dei, men du skal ikkje hogga dei ned. For er vel treet på marka eit menneske, så du skulle beleira det?",
+   "type": "grammar",
+   "reason": "«Beleire» hadde e-infinitiv, medan verset elles bruker a-infinitiv, som i «øydeleggja», «hogga» og «eta».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Berre tre som du veit ikkje ber frukt til mat, kan du øydeleggja og hogga ned. Du kan byggja beleiringsverk mot byen som fører krig mot deg, til han fell.",
+   "type": "grammar",
+   "reason": "«Beleiringsverker» hadde feil fleirtalsform. «Verk» er inkjekjønn og har inga ending i ubunden form fleirtal på nynorsk.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 19: «fly for deg» → «flykte for deg»: «Fly» i betydningen «rømme» er foreldet og blir ved høytlesning forstått som å fly i luften; det heter «flykte» i dagens bokmål."
+ ],
+ "appliedAt": "2026-12-28T14:30:01.837Z",
+ "appliedSignature": "377f43bb3fbb2278"
+}

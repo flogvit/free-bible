@@ -169,13 +169,20 @@
     "bookId": 41,
     "chapterId": 10,
     "verseId": 19,
-    "text": "Du kjenner budene: Du skal ikke slå i hjel, du skal ikke bryte ekteskapet, du skal ikke stjele, du skal ikke vitne falskt, du skal ikke rane noen, hedre din far og din mor.»",
+    "text": "Du kjenner budene: Du skal ikke slå i hjel, du skal ikke bryte ekteskapet, du skal ikke stjele, du skal ikke vitne falskt, du skal ikke bedra noen, hedre din far og din mor.»",
     "versions": [
       {
         "text": "Du kjenner budene: Du skal ikke slå i hjel, du skal ikke bryte ekteskapet, du skal ikke stjele, du skal ikke vitne falskt, du skal ikke bedra noen, hedre din far og din mor.»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'Ἀποστερήσῃς' betyr å berøve, frarøve eller holde tilbake det som tilhører en annen – sterkere enn bare 'bedra'. 'Rane noen' fanger bedre betydningen av å frarøve noen noe, og skiller dette budet tydeligere fra 'stjele' og 'vitne falskt'."
+      },
+      {
+        "text": "Du kjenner budene: Du skal ikke slå i hjel, du skal ikke bryte ekteskapet, du skal ikke stjele, du skal ikke vitne falskt, du skal ikke rane noen, hedre din far og din mor.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Rane noen» betyr å ta noe med vold eller trusler. Det greske ordet betyr å bedra noen eller holde tilbake det de har krav på.",
+        "alternative": false
       }
     ]
   },
@@ -384,7 +391,16 @@
     "bookId": 41,
     "chapterId": 10,
     "verseId": 44,
-    "text": "Og den som vil være først blant dere, skal være alles slave."
+    "text": "og den som vil være først blant dere, skal være alles slave.",
+    "versions": [
+      {
+        "text": "Og den som vil være først blant dere, skal være alles slave.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Vers 43 slutter med komma, og setningen fortsetter i vers 44. Derfor var stor forbokstav i «Og» feil.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 41,

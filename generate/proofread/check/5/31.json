@@ -1,0 +1,210 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:31:27.881Z",
+ "signature": "f1deee3308bc4dd5",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 2,
+    "quote": "denne Jordan.»",
+    "replacement": "denne Jordan.",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for talen til Moses fortsetter til og med vers 6."
+   },
+   {
+    "verseId": 6,
+    "quote": "ikke forlate deg.",
+    "replacement": "ikke forlate deg.»",
+    "type": "grammar",
+    "reason": "Talen til Moses som begynner i vers 2, slutter her, men det avsluttende anførselstegnet mangler."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "for Herrens andlet",
+    "replacement": "for andletet til Herren din Gud",
+    "type": "error",
+    "reason": "«Din Gud» (אֱלֹהֶיךָ) i grunnteksten er utelate."
+   },
+   {
+    "verseId": 17,
+    "quote": "fordi Gud ikkje er",
+    "replacement": "fordi vår Gud ikkje er",
+    "type": "error",
+    "reason": "Eigedomsordet i «min Gud» (אֱלֹהַי) er utelate; folket talar om sin eigen Gud."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "som Herren lova fedrane",
+    "replacement": "som Herren med eid lova fedrane",
+    "type": "error",
+    "reason": "Grunnteksten har «svor» (נשבע), men eden er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "i eige.»",
+    "replacement": "i eige.",
+    "type": "grammar",
+    "reason": "Sitatet lukkes for tidlig, for Moses' tale til Josva fortsetter i vers 8."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "mist ikkje motet!",
+    "replacement": "mist ikkje motet!»",
+    "type": "grammar",
+    "reason": "Moses' tale til Josva slutter her, så sluttanførselstegnet hører hjemme i dette verset."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "for Herrens andlet",
+    "replacement": "for andletet til Herren din Gud",
+    "type": "error",
+    "reason": "«Din Gud» (אלהיך) er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "fordi Gud ikkje",
+    "replacement": "fordi vår Gud ikkje",
+    "type": "error",
+    "reason": "Grunnteksten har «min Gud» (אלהי), men eiendomsordet er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "eg lova fedrane",
+    "replacement": "eg med eid lova fedrane",
+    "type": "error",
+    "reason": "Grunnteksten har «svor» (נשבעתי), men eden er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "eg lova dei",
+    "replacement": "eg har lova med eid",
+    "type": "error",
+    "reason": "Grunnteksten har bare «svor»; eden er utelatt og «dei» er lagt til."
+   },
+   {
+    "text": "nn",
+    "verseId": 23,
+    "quote": "eg lova dei",
+    "replacement": "eg med eid lova dei",
+    "type": "error",
+    "reason": "Grunnteksten har «svor» (נשבעתי), men eden er utelatt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 2,
+   "confirmed": [
+    1
+   ],
+   "verse": "Han sa til dem: «Jeg er i dag hundre og tjue år gammel. Jeg kan ikke lenger dra ut og inn, og Herren har sagt til meg: Du skal ikke gå over denne Jordan.",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «denne Jordan.» lukket talen for tidlig. Moses taler videre til og med vers 6.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 6,
+   "confirmed": [
+    2
+   ],
+   "verse": "Vær sterke og modige! Frykt ikke og vær ikke redde for dem, for Herren din Gud går selv med deg. Han skal ikke slippe deg og ikke forlate deg.»",
+   "type": "grammar",
+   "reason": "Talen som Moses begynner i vers 2, slutter her, men det manglet anførselstegn etter «ikke forlate deg.»",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Så kalla Moses på Josva og sa til han framfor heile Israel: «Ver sterk og modig! For du skal føra dette folket inn i det landet som Herren med eid lova fedrane deira å gje dei, og du skal la dei ta det i eige.",
+   "type": "error",
+   "reason": "Grunnteksten seier at Herren svor, men «som Herren lova fedrane deira» hadde ikkje med eiden. Hermeteiknet etter «i eige.» lukka dessutan talen for tidleg, for han held fram i vers 8.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    5
+   ],
+   "verse": "Herren sjølv går føre deg. Han skal vera med deg. Han skal ikkje sleppa deg og ikkje forlata deg. Ver ikkje redd og mist ikkje motet!»",
+   "type": "grammar",
+   "reason": "Talen til Josva, som tek til i vers 7, sluttar her, men det mangla hermeteikn etter «mist ikkje motet!»",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "når heile Israel kjem for å syna seg for andletet til Herren din Gud på den staden han vel ut, skal du lesa opp denne lova for heile Israel så dei høyrer henne.",
+   "type": "error",
+   "reason": "Grunnteksten har «Herren din Gud», men «for Herrens andlet» utelét orda «din Gud».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Den dagen skal vreiden min loga mot dei. Eg skal forlata dei og løyna andletet mitt for dei. Dei skal verta fortærte, og mange ulukker og trengsler skal råka dei. Då skal dei seia: 'Er det ikkje fordi vår Gud ikkje er midt iblant oss at desse ulukkene har råka oss?'",
+   "type": "error",
+   "reason": "I grunnteksten talar folket om sin eigen Gud, «min Gud», men «fordi Gud ikkje er midt iblant oss» utelét eigedomsordet. Det er no «vår Gud», slik at det høver med «oss».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    10
+   ],
+   "verse": "For når eg fører dei inn i det landet eg med eid lova fedrane deira, eit land som fløymer av mjølk og honning, og dei et seg mette og feite, då skal dei venda seg til andre gudar og tena dei. Dei skal forakta meg og bryta mi pakt.",
+   "type": "error",
+   "reason": "Grunnteksten seier at Herren svor, men «eg lova fedrane deira» hadde ikkje med eiden.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    11
+   ],
+   "verse": "Og når mange ulukker og trengsler råkar dei, skal denne songen vitna mot dei, for han skal ikkje verta gløymd i munnen til etterkomarane deira. For eg kjenner den tilbøyelegheita dei har alt no, før eg fører dei inn i det landet eg har lova med eid.»",
+   "type": "error",
+   "reason": "Grunnteksten har berre «som eg svor». «Eg lova dei» hadde ikkje med eiden og la til «dei».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 23,
+   "confirmed": [
+    12
+   ],
+   "verse": "Og han gav Josva, son til Nun, dette påbodet: «Ver sterk og modig! For du skal føra israelittane inn i det landet eg med eid lova dei, og eg skal vera med deg.»",
+   "type": "error",
+   "reason": "Grunnteksten seier at Herren svor, men «eg lova dei» hadde ikkje med eiden.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:31:27.882Z",
+ "appliedSignature": "9810a79a3dbd450a"
+}

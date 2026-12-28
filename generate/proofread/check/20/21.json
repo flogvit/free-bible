@@ -1,0 +1,90 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:17:10.755Z",
+ "signature": "ce6faf9ff73cbf83",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "vasstraumer",
+    "replacement": "vasstraumar",
+    "type": "grammar",
+    "reason": "«Straum» er hankjønn og får fleirtal på -ar i nynorsk: straumar, ikkje «straumer»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "vasstraumer",
+    "replacement": "vasstraumar",
+    "type": "grammar",
+    "reason": "«Straum» er hankjønn og heter «straumar» i ubestemt flertall på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "flygande dis – ei dødsfelle",
+    "replacement": "flygande dis for dei som søkjer døden",
+    "type": "error",
+    "reason": "Grunnteksten har «de som søker døden» (מְבַקְשֵׁי־מָוֶת), ikke «dødsfelle»."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "døderiket",
+    "replacement": "dødsriket",
+    "type": "grammar",
+    "reason": "Ordet skrives «dødsrike» med s-fuge, ikke «døderike»."
+   },
+   {
+    "text": "nn",
+    "verseId": 29,
+    "quote": "frekkt",
+    "replacement": "frekt",
+    "type": "grammar",
+    "reason": "Intetkjønn av «frekk» skrives «frekt» med én k."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Hjarta til kongen er som vasstraumar i Herrens hand; han leier det dit han vil.",
+   "type": "grammar",
+   "reason": "«Straum» er hankjønn og får fleirtal på -ar i nynorsk. Forma «vasstraumer» var difor feil bøygd.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    4
+   ],
+   "verse": "Den som villar seg bort frå visdommens veg, skal kvila i dødsriket.",
+   "type": "grammar",
+   "reason": "Det faste ordet heiter «dødsrike», med s mellom ledda. «Døderiket» var ikkje rett skrivemåte.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 29,
+   "confirmed": [
+    5
+   ],
+   "verse": "Den ugudelege set opp eit frekt andlet, men den rettferdige tenkjer gjennom vegen sin.",
+   "type": "grammar",
+   "reason": "Inkjekjønn av «frekk» blir skrive «frekt», med éin k. «Frekkt» var ein skrivefeil.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 6: «flygande dis – ei dødsfelle» → «flygande dis for dei som søkjer døden»: Grunnteksten har «de som søker døden» (מְבַקְשֵׁי־מָוֶת), ikke «dødsfelle»."
+ ],
+ "appliedAt": "2026-12-28T15:17:10.758Z",
+ "appliedSignature": "bd3c5af7e59bdf2d"
+}

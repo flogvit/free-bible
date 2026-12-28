@@ -1,0 +1,97 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:17:08.740Z",
+ "signature": "1db12ebe43ac30c8",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 18,
+    "quote": "så de alltid er klare",
+    "replacement": "så de alle sammen er klare",
+    "type": "error",
+    "reason": "Grunnteksten har «yachdav» (alle sammen, samlet), ikke «alltid»."
+   },
+   {
+    "verseId": 27,
+    "quote": "ta sengen din under deg",
+    "replacement": "ta sengen din bort under deg",
+    "type": "grammar",
+    "reason": "Ordet «bort» mangler, så uttrykket for å ta sengen vekk fra under noen blir ufullstendig."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 15,
+    "quote": "tuktens stav",
+    "replacement": "tuktestaven",
+    "type": "grammar",
+    "reason": "«Tukt» er hokjønn i nynorsk (tukta), så hankjønnsgenitiven «tuktens» er ei bokmålsform."
+   },
+   {
+    "verseId": 22,
+    "quote": "undertrykkj ikkje",
+    "replacement": "undertrykk ikkje",
+    "type": "grammar",
+    "reason": "Imperativ av «undertrykkja» er «undertrykk», utan j."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "undertrykkj ikkje",
+    "replacement": "undertrykk ikkje",
+    "type": "grammar",
+    "reason": "Imperativ av «undertrykkja» heter «undertrykk» på nynorsk, uten j."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 18,
+   "confirmed": [
+    1
+   ],
+   "verse": "For det er herlig at du bevarer dem i ditt indre, så de alle sammen er klare på dine lepper.",
+   "type": "error",
+   "reason": "«Alltid» står ikke i grunnteksten. Det hebraiske ordet betyr «sammen, alle som én» og sier at alle ordene skal være klare på leppene, ikke at de er det til enhver tid.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 27,
+   "confirmed": [
+    2
+   ],
+   "verse": "Hvis du ikke har noe å betale med, hvorfor skal de ta sengen din bort under deg?",
+   "type": "grammar",
+   "reason": "I «ta sengen din under deg» manglet ordet «bort», så uttrykket var ufullstendig. Meningen er at sengen blir tatt vekk under den som ligger der.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    3
+   ],
+   "verse": "Dårskap sit fast i hjarta til eit barn, men tuktestaven driv han langt bort.",
+   "type": "grammar",
+   "reason": "«Tuktens» i «tuktens stav» er ei bokmålsform. «Tukt» er hokjønn på nynorsk og heiter «tukta» i bunden form.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Rana ikkje den fattige fordi han er fattig, og undertrykk ikkje den hjelpelause i porten.",
+   "type": "grammar",
+   "reason": "«Undertrykkj» er feil bøying. Imperativ av «undertrykkja» heiter «undertrykk», utan j.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:17:08.743Z",
+ "appliedSignature": "bece7267a1ef765f"
+}

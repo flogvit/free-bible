@@ -1,0 +1,97 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:14:22.347Z",
+ "signature": "7c7d8edbc8e9fc4c",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 23,
+    "quote": "Simon",
+    "replacement": "Simeon",
+    "type": "error",
+    "reason": "Feil navneform: Jakobs og Leas sønn heter Simeon på norsk, mens Simon er navnet på andre personer i Bibelen."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "ein redsle",
+    "replacement": "ei redsle",
+    "type": "grammar",
+    "reason": "«Redsle» er hokjønn på nynorsk, så artikkelen skal vera «ei»."
+   },
+   {
+    "verseId": 8,
+    "quote": "Dei kalla han Gråte-eika",
+    "replacement": "Dei kalla henne Gråte-eika",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «eika», som er hokjønn, og skal vera «henne» (eller «ho»), ikkje «han»."
+   },
+   {
+    "verseId": 14,
+    "quote": "Han aust drikkoffer",
+    "replacement": "Han auste drikkoffer",
+    "type": "grammar",
+    "reason": "Preteritum av «ausa» er «auste»; «aust» er perfektum partisipp."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "Dei kalla han",
+    "replacement": "Dei kalla henne",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «eika», som er hokjønn, og må derfor vere «henne», ikkje «han»."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "Han aust drikkoffer",
+    "replacement": "Han auste drikkoffer",
+    "type": "grammar",
+    "reason": "Preteritum av «ausa» er «auste»; «aust» er perfektum partisipp."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    2
+   ],
+   "verse": "Så braut dei opp, og ei redsle frå Gud kom over byane rundt omkring, så ingen forfølgde Jakobs søner.",
+   "type": "grammar",
+   "reason": "Det stod «ein redsle», men «redsle» er hokjønn og skal ha artikkelen «ei».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Debora, amma til Rebekka, døydde og vart gravlagd nedanfor Betel, under eika. Dei kalla henne Gråte-eika.",
+   "type": "grammar",
+   "reason": "Det stod «Dei kalla han», men pronomenet viser til «eika», som er hokjønn, og skal då vera «henne».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Jakob reiste ei steinstøtte på staden der Gud hadde tala med han. Han auste drikkoffer over henne og helte olje på henne.",
+   "type": "grammar",
+   "reason": "Det stod «Han aust drikkoffer», men «aust» er perfektum partisipp. Preteritum av «ausa» er «auste».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 23: «Simon» → «Simeon»: Feil navneform: Jakobs og Leas sønn heter Simeon på norsk, mens Simon er navnet på andre personer i Bibelen."
+ ],
+ "appliedAt": "2026-12-28T14:14:22.348Z",
+ "appliedSignature": "aa327c6f8153b91a"
+}

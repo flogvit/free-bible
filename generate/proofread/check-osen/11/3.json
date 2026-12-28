@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:16:45.135Z",
+ "signature": "7e4dafaad278b228",
+ "findings": {
+  "en": [
+   {
+    "verseId": 10,
+    "quote": "the LORD",
+    "replacement": "the Lord",
+    "type": "error",
+    "reason": "The Hebrew here reads Adonai, not the divine name, so it should be \"the Lord,\" as in verse 15."
+   },
+   {
+    "verseId": 10,
+    "quote": "the LORD",
+    "replacement": "the Lord",
+    "type": "error",
+    "reason": "The Hebrew here reads Adonai, not the divine name, so it must be \"the Lord\" rather than \"the LORD\".",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 10,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "It pleased the Lord that Solomon had asked for this.",
+   "type": "error",
+   "reason": "The old wording \"the LORD\" signals the divine name, but the Hebrew here has the title Adonai, \"the Lord,\" as in verse 15.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:16:45.136Z",
+ "appliedSignature": "63680440d4770ebf"
+}

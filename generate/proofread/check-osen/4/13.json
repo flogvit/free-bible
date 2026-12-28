@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:11:40.157Z",
+ "signature": "8db57861f388b2c0",
+ "findings": {
+  "en": [
+   {
+    "verseId": 33,
+    "quote": "so we seemed to them.",
+    "replacement": "so we seemed to them.\"",
+    "type": "grammar",
+    "reason": "The scouts' speech that opens in verse 32 ends here but is never closed with a quotation mark."
+   },
+   {
+    "verseId": 26,
+    "quote": "gave their report to the whole assembly",
+    "replacement": "gave their report to them and to the whole assembly",
+    "type": "error",
+    "reason": "The Hebrew says they reported \"to them and to the whole assembly\"; the words \"to them\" (Moses and Aaron) are omitted.",
+    "text": "en"
+   },
+   {
+    "verseId": 33,
+    "quote": "and so we seemed to them.",
+    "replacement": "and so we seemed to them.\"",
+    "type": "grammar",
+    "reason": "The speech that opens in verse 32 ends here, but the closing quotation mark is missing.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 26,
+   "confirmed": [
+    1
+   ],
+   "verse": "They came back to Moses and Aaron and the whole congregation of Israel in the Wilderness of Paran, at Kadesh. There they gave their report to them and to the whole assembly and showed them the fruit of the land.",
+   "type": "error",
+   "reason": "The Hebrew says the scouts reported \"to them and to the whole assembly.\" The old wording, \"gave their report to the whole assembly,\" left out \"to them,\" that is, Moses and Aaron.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 33,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "We even saw the Nephilim there—the descendants of Anak come from the Nephilim. In our own eyes we seemed like grasshoppers, and so we seemed to them.\"",
+   "type": "grammar",
+   "reason": "The scouts' speech that opens in verse 32 ends with \"and so we seemed to them.\" but the closing quotation mark was missing.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:11:40.161Z",
+ "appliedSignature": "75bed33fd4502af9"
+}

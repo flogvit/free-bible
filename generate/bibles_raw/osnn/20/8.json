@@ -27,11 +27,18 @@
     "bookId": 20,
     "chapterId": 8,
     "verseId": 5,
-    "text": "Lær klokskap, de uerfarne, og de dårlege, få vit!",
+    "text": "Lær klokskap, de uerfarne, og de dårar, få vit!",
     "versions": [
       {
         "text": "Lær klokskap, de uerfarne, og de dårlege, få forstand!",
         "explanation": "Det hebraiske 'לֵב' (lev) tyder bokstavleg 'hjarte' men blir ofte brukt om forstand/vit. 'Vit' er meir idiomatisk på nynorsk enn 'forstand' i denne samanhengen."
+      },
+      {
+        "text": "Lær klokskap, de uerfarne, og de dårlege, få vit!",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten talar til dårar, altså uforstandige menneske. «de dårlege» tyder i dag helst dei som er ringe eller sjuke, og gav difor feil meining.",
+        "alternative": false
       }
     ]
   },
@@ -129,7 +136,16 @@
     "bookId": 20,
     "chapterId": 8,
     "verseId": 17,
-    "text": "Eg elskar dei som elskar meg, og dei som søkjer meg ivrigt, finn meg."
+    "text": "Eg elskar dei som elskar meg, og dei som søkjer meg ivrig, finn meg.",
+    "versions": [
+      {
+        "text": "Eg elskar dei som elskar meg, og dei som søkjer meg ivrigt, finn meg.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Forma «ivrigt» finst ikkje på nynorsk. Adjektiv på -ig får ikkje -t, så det heiter «ivrig».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 20,
@@ -159,7 +175,7 @@
     "bookId": 20,
     "chapterId": 8,
     "verseId": 22,
-    "text": "Herren skapte meg ved byrjinga av si ferd, den første av hans gjerningar i gamal tid.",
+    "text": "Herren skapte meg ved byrjinga av si ferd, den første av sine gjerningar i gamal tid.",
     "versions": [
       {
         "text": "HERREN eigde meg som det første i si ferd, før hans gjerningar i gamal tid.",
@@ -170,6 +186,13 @@
         "type": "theological",
         "severity": "major",
         "explanation": "Det hebraiske 'רֵאשִׁית דַּרְכּוֹ' tyder 'byrjinga av hans veg/ferd', ikkje 'det første i si ferd'. Preposisjonen manglar i omsettinga. Vidare er 'קֶדֶם מִפְעָלָיו מֵאָז' betre gjeve att som 'den første av hans gjerningar i gamal tid' – det understrekar at visdomen var den første gjerningen, ikkje berre noko som var 'før' gjerningane."
+      },
+      {
+        "text": "Herren skapte meg ved byrjinga av si ferd, den første av hans gjerningar i gamal tid.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«hans gjerningar» kunne forståast som gjerningane til ein annan. Eigaren er Herren, som er subjekt i setninga, og då skal det heita «sine gjerningar», slik som i «si ferd».",
+        "alternative": false
       }
     ]
   },

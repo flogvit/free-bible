@@ -1,0 +1,143 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:28:40.454Z",
+ "signature": "63e3fa12f66d2ce9",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 8,
+    "quote": "velfødte",
+    "replacement": "velfødde",
+    "type": "grammar",
+    "reason": "Adjektivet «velfødd» (velnært) heter «velfødde» i flertall; «velfødte» er bøyd som om det kom av «født»."
+   },
+   {
+    "verseId": 15,
+    "quote": "kjenner og ikke forstår hva de sier",
+    "replacement": "kjenner, og du forstår ikke hva de sier",
+    "type": "grammar",
+    "reason": "Sideordningen er ugrammatisk, for «hvis språk» kan ikke styre «ikke forstår hva de sier»; leddet trenger eget subjekt."
+   },
+   {
+    "verseId": 17,
+    "quote": "din småfe",
+    "replacement": "ditt småfe",
+    "type": "grammar",
+    "reason": "«Småfe» er intetkjønn og krever eiendomsordet «ditt»."
+   },
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "kjenner og ikke forstår hva de sier",
+    "replacement": "kjenner, og du forstår ikke hva de sier",
+    "type": "grammar",
+    "reason": "Leddet «ikke forstår hva de sier» kan ikke styres av «hvis språk»; setningen trenger eget subjekt."
+   },
+   {
+    "text": "nb",
+    "verseId": 17,
+    "quote": "din småfe",
+    "replacement": "ditt småfe",
+    "type": "grammar",
+    "reason": "«Småfe» er intetkjønn og krever «ditt»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 8,
+    "quote": "brunstuge",
+    "replacement": "brunstige",
+    "type": "grammar",
+    "reason": "Adjektivet heiter «brunstig» i nynorsk rettskriving, fleirtal «brunstige»."
+   },
+   {
+    "verseId": 17,
+    "quote": "Dei skal gjera dei befeste byane dine fattige, dei som du set di lit til, med sverd.",
+    "replacement": "Med sverd skal dei knusa dei befeste byane dine, dei som du set di lit til.",
+    "type": "error",
+    "reason": "Verbet ירשש tyder her å knusa eller leggja i grus, ikkje å gjera fattig, og det høver ikkje med «med sverd»."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "gjera dei befeste byane dine fattige",
+    "replacement": "øydeleggja dei befeste byane dine",
+    "type": "error",
+    "reason": "Det hebraiske verbet betyr å knuse eller legge i grus, ikke å gjøre fattig."
+   },
+   {
+    "text": "nn",
+    "verseId": 24,
+    "quote": "innhaustinga",
+    "replacement": "innhaustinga for oss",
+    "type": "error",
+    "reason": "«For oss» (לָנוּ) i grunnteksten er utelatt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 8,
+   "confirmed": [
+    1
+   ],
+   "verse": "De er som velfødde, ustyrlige hingster – hver av dem vrinsker etter sin nestes kone.",
+   "type": "grammar",
+   "reason": "«Velfødte» er feil bøyning. Adjektivet «velfødd» heter «velfødde» i flertall.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Se, jeg sender et folk fra det fjerne mot dere, Israels hus, sier Herren. Det er et sterkt folk, et eldgammelt folk, et folk hvis språk du ikke kjenner, og du forstår ikke hva de sier.",
+   "type": "grammar",
+   "reason": "I «hvis språk du ikke kjenner og ikke forstår hva de sier» hang ikke setningen sammen, for «hvis språk» kan ikke knyttes til «forstår hva de sier». Siste ledd har fått sitt eget subjekt.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 17,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "De skal fortære din avling og ditt brød, de skal fortære dine sønner og døtre, de skal fortære ditt småfe og storfe, de skal fortære din vinranke og ditt fikentre. Dine befestede byer som du stoler på, skal de ødelegge med sverd.",
+   "type": "grammar",
+   "reason": "«Din småfe» hadde feil kjønn. «Småfe» er intetkjønn og skal ha «ditt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    6
+   ],
+   "verse": "Dei er som velfôra, brunstige hestar; kvar og ein vrinskar etter kona til grannen sin.",
+   "type": "grammar",
+   "reason": "«Brunstuge» er ikkje ei gyldig form i nynorsk. Adjektivet heiter «brunstig», i fleirtal «brunstige».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 24,
+   "confirmed": [
+    9
+   ],
+   "verse": "Dei sa ikkje i hjartet sitt: Lat oss frykta Herren vår Gud, han som gjev regn, både tidlegregn og seinregn, i rett tid, han som for oss held fast på dei vekene som er sette for innhaustinga.",
+   "type": "error",
+   "reason": "I «han som held fast på dei vekene» mangla orda «for oss», som står i den hebraiske teksten. Det er for folket sitt Herren tek vare på haustvekene.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 17: «Dei skal gjera dei befeste byane dine fattige, dei som du set di lit til, med sverd.» → «Med sverd skal dei knusa dei befeste byane dine, dei som du set di lit til.»: Verbet ירשש tyder her å knusa eller leggja i grus, ikkje å gjera fattig, og det høver ikkje med «med sverd».",
+  "nn 17: «gjera dei befeste byane dine fattige» → «øydeleggja dei befeste byane dine»: Det hebraiske verbet betyr å knuse eller legge i grus, ikke å gjøre fattig."
+ ],
+ "appliedAt": "2026-12-28T15:28:40.456Z",
+ "appliedSignature": "87a755d10e608fcf"
+}

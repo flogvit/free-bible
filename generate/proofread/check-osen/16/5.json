@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:20:44.538Z",
+ "signature": "e82995ca99139723",
+ "findings": {
+  "en": [
+   {
+    "verseId": 5,
+    "quote": "belong to others.",
+    "replacement": "belong to others.\"",
+    "type": "grammar",
+    "reason": "The speech that opens in verse 4 ends here but is never closed with a quotation mark."
+   },
+   {
+    "verseId": 18,
+    "quote": "an abundant supply of wine",
+    "replacement": "an abundant supply of all kinds of wine",
+    "type": "error",
+    "reason": "The Hebrew says \"of every wine\" (בְּכָל־יַיִן), and the translation leaves out \"all kinds of.\""
+   },
+   {
+    "verseId": 5,
+    "quote": "belong to others.",
+    "replacement": "belong to others.\"",
+    "type": "grammar",
+    "reason": "The speech opened in verse 4 ends here, but the closing quotation mark is missing.",
+    "text": "en"
+   },
+   {
+    "verseId": 18,
+    "quote": "an abundant supply of wine",
+    "replacement": "an abundant supply of all kinds of wine",
+    "type": "error",
+    "reason": "The Hebrew says \"of every wine\" (בְּכָל־יַיִן), and the word for \"all kinds of\" has been left out.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 5,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Now our flesh is the same as the flesh of our brothers, our children the same as theirs, yet here we are forcing our sons and daughters into slavery. Some of our daughters have already been enslaved, and we are powerless to act, for our fields and vineyards belong to others.\"",
+   "type": "grammar",
+   "reason": "The speech that opens in verse 4 ends with \"belong to others.\" but had no closing quotation mark.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 18,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Each day one ox, six choice sheep, and poultry were prepared for me, and every ten days an abundant supply of all kinds of wine. Yet in spite of all this, I never demanded the food allotted to the governor, because the burden on this people was heavy.",
+   "type": "error",
+   "reason": "The old wording, \"an abundant supply of wine,\" left out a word in the Hebrew, which speaks of \"every wine,\" that is, all kinds of wine.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:20:44.550Z",
+ "appliedSignature": "20fe692234598692"
+}

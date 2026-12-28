@@ -1,0 +1,99 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:31:03.069Z",
+ "signature": "035ed2e82ebc0856",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 21,
+    "quote": "se plagene i dette landet og sykdommene Herren har lagt på det.",
+    "replacement": "si når de ser plagene i dette landet og sykdommene Herren har lagt på det:",
+    "type": "error",
+    "reason": "Hovedverbet «si» (וְאָמַר) er utelatt, så det går ikke frem at slekten og den fremmede taler."
+   },
+   {
+    "text": "nb",
+    "verseId": 18,
+    "quote": "slik legger det",
+    "replacement": "slik legger han det",
+    "type": "grammar",
+    "reason": "Subjektet mangler etter «slik», så «det vannede» feilaktig blir stående som den som legger øde."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 19,
+    "quote": "rykkja",
+    "replacement": "ryka",
+    "type": "grammar",
+    "reason": "Feil ord: «rykkja» tyder å nappa eller dra brått, medan grunnteksten har «ryka» (עשׁן), om vreide som ryk."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "slik legg det",
+    "replacement": "slik legg han det",
+    "type": "grammar",
+    "reason": "Subjektet manglar etter «slik», så «det vatna» feilaktig blir ståande som den som legg øyde."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "rykkja mot",
+    "replacement": "ryka mot",
+    "type": "error",
+    "reason": "Grunnteksten har «ryke» (gi røyk, יֶעְשַׁן), mens «rykkja» betyr å nappe eller rykke."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 18,
+   "confirmed": [
+    1
+   ],
+   "verse": "Når en slik hører ordene i denne eden, velsigner han seg selv i sitt hjerte og sier: «Det skal gå meg vel, selv om jeg følger mitt eget harde hjerte» – og slik legger han det vannede øde sammen med det tørre.",
+   "type": "grammar",
+   "reason": "I «slik legger det vannede øde» manglet subjektet, så det så ut som om «det vannede» var det som la øde. Det er mannen som gjør det, derfor «legger han det vannede øde».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 21,
+   "confirmed": [
+    2
+   ],
+   "verse": "Da skal den kommende slekt, barna deres som kommer etter dere, og den fremmede som kommer fra et fjernt land, si når de ser plagene i dette landet og sykdommene Herren har lagt på det:",
+   "type": "error",
+   "reason": "Den gamle teksten sa bare at de skal «se plagene», og utelot verbet «si», som står først i grunnteksten. Slekten og den fremmede både ser og taler, og ordene deres følger i neste vers.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    3
+   ],
+   "verse": "Om nokon høyrer orda i denne eiden og velsignar seg sjølv i hjarta og seier: «Det skal gå meg vel, sjølv om eg følgjer mitt eige stive hjarte» – og slik legg han det vatna øyde saman med det tørre.",
+   "type": "grammar",
+   "reason": "I «slik legg det vatna øyde» mangla subjektet, så det såg ut som om «det vatna» var det som la øyde. Det er mannen som gjer det, difor «legg han det vatna øyde».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Herren vil ikkje tilgje han. Nei, då skal vreiden og brennhugen til Herren ryka mot den mannen, og alle forbanningane som er skrivne i denne boka, skal leggja seg over han. Herren skal stryka ut namnet hans under himmelen.",
+   "type": "error",
+   "reason": "«Rykkja» tyder å nappa eller dra brått, men grunnteksten seier at vreiden skal «ryka», som røyk frå ein eld.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:31:03.071Z",
+ "appliedSignature": "090f13df1a8f3a12"
+}

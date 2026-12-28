@@ -1,0 +1,69 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:23:43.300Z",
+ "signature": "abdb3501d75b1904",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "gret bittert",
+    "replacement": "græt bittert",
+    "type": "grammar",
+    "reason": "Presens av «gråta» er «græt»; «gret» er preteritum og bryt med presensforma «ropar» i same setning."
+   },
+   {
+    "verseId": 15,
+    "quote": "blodstyrtingar",
+    "replacement": "blodsutgytingar",
+    "type": "error",
+    "reason": "«Blodstyrting» tyder kraftig bløding (medisinsk), medan grunnteksten talar om drap, altså blodsutgyting."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "gret bittert",
+    "replacement": "græt bittert",
+    "type": "grammar",
+    "reason": "Presens av «gråta» heiter «græt» på nynorsk; «gret» er preteritum og passar ikkje saman med presensforma «ropar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "blodstyrtingar",
+    "replacement": "blodsutgyting",
+    "type": "error",
+    "reason": "«Blodstyrting» tyder kraftig bløding (sjukdom), medan grunnteksten talar om blodsutgyting, altså drap."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Sjå, heltane deira ropar ute, fredssendeboda græt bittert.",
+   "type": "grammar",
+   "reason": "«gret» er preteritum og passar ikkje saman med presensforma «ropar» i same setning. Presens av «gråta» er «græt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Den som lever rettferdig og talar det som er rett, som avviser vinning frå utpressing, som held hendene sine tilbake frå bestikkingar, som lukkar øyra for planar om blodsutgyting og lèt att auga for det vonde –",
+   "type": "error",
+   "reason": "«blodstyrtingar» tyder kraftige blødingar, som ved sjukdom. Grunnteksten talar om å utøysa blod, altså drap, og det heiter «blodsutgyting».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:23:43.301Z",
+ "appliedSignature": "5570ac860d9856e7"
+}

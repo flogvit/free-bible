@@ -1,0 +1,123 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:01:27.783Z",
+ "signature": "70348a25bc1a8b2d",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 1,
+    "quote": "full av uro",
+    "replacement": "fullt av uro",
+    "type": "grammar",
+    "reason": "Adjektivet må stå i intetkjønn fordi subjektet er «et menneske»."
+   },
+   {
+    "verseId": 15,
+    "quote": "Du ville lengtet",
+    "replacement": "Du ville lengte",
+    "type": "grammar",
+    "reason": "Etter «ville» skal det stå infinitiv her, parallelt med «ville kalle» og «ville svare»."
+   },
+   {
+    "verseId": 16,
+    "quote": "ville du da ikke lenger vokte på min synd?",
+    "replacement": "du ville ikke vokte på min synd.",
+    "type": "error",
+    "reason": "Grunnteksten har en nektende utsagnssetning uten «lenger», men oversettelsen gjør den til et spørsmål og legger til «lenger»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "er full av uro",
+    "replacement": "er fullt av uro",
+    "type": "grammar",
+    "reason": "Adjektivet må stå i inkjekjønn fordi subjektet er «eit menneske»."
+   },
+   {
+    "verseId": 18,
+    "quote": "ein klippe",
+    "replacement": "ei klippe",
+    "type": "grammar",
+    "reason": "«Klippe» er hokjønn i nynorsk, så artikkelen skal vere «ei»."
+   },
+   {
+    "verseId": 19,
+    "quote": "skyler bort",
+    "replacement": "skyl bort",
+    "type": "grammar",
+    "reason": "Presens av «skylje» er «skyl»; «skyler» kjem av «skyle», som tyder å dekkje til."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "skyler bort",
+    "replacement": "skyl bort",
+    "type": "grammar",
+    "reason": "«Skyler» er presens av «skyle» (dekkje til); presens av «skylje» (vaske bort) er «skyl»."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "leva att",
+    "replacement": "leve att",
+    "type": "grammar",
+    "reason": "A-infinitiv er blandet med e-infinitiv; teksten ellers har e-infinitiv (vere, svare, halde), og nynorsknormen krever konsekvent bruk."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1
+   ],
+   "verse": "Et menneske, født av kvinne, lever bare kort tid og er fullt av uro.",
+   "type": "grammar",
+   "reason": "«Full av uro» viser til «et menneske», som er intetkjønn. Adjektivet må derfor hete «fullt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    4
+   ],
+   "verse": "Eit menneske, fødd av ei kvinne, lever berre ei kort tid og er fullt av uro.",
+   "type": "grammar",
+   "reason": "«Full av uro» viser til «eit menneske», som er inkjekjønn. Adjektivet må difor heite «fullt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    6
+   ],
+   "verse": "Men som eit fjell fell saman og smuldrar, og som ei klippe blir flytta frå staden sin,",
+   "type": "grammar",
+   "reason": "«Ein klippe» hadde feil kjønn. «Klippe» er hokjønn på nynorsk og skal ha artikkelen «ei».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "som vatn sliper ned stein, og flaumvatn skyl bort molda på jorda – slik gjer du mennesket si von til inkjes.",
+   "type": "grammar",
+   "reason": "«Skyler» er presens av «skyle», som tyder å dekkje til. Her er meininga å vaske bort, og presens av «skylje» er «skyl».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 15: «Du ville lengtet» → «Du ville lengte»: Etter «ville» skal det stå infinitiv her, parallelt med «ville kalle» og «ville svare».",
+  "nb 16: «ville du da ikke lenger vokte på min synd?» → «du ville ikke vokte på min synd.»: Grunnteksten har en nektende utsagnssetning uten «lenger», men oversettelsen gjør den til et spørsmål og legger til «lenger».",
+  "nn 14: «leva att» → «leve att»: A-infinitiv er blandet med e-infinitiv; teksten ellers har e-infinitiv (vere, svare, halde), og nynorsknormen krever konsekvent bruk."
+ ],
+ "appliedAt": "2026-12-28T15:01:27.784Z",
+ "appliedSignature": "f441ff21684cb1d5"
+}

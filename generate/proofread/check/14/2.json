@@ -1,0 +1,114 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:52:27.440Z",
+ "signature": "e89f434e5a66c3a7",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 9,
+    "quote": "kor hvete",
+    "replacement": "kor tresket hvete",
+    "type": "error",
+    "reason": "Ordet מַכּוֹת («slått», dvs. tresket), som beskriver hveten, er utelatt i oversettelsen."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "åttitusen",
+    "replacement": "åtti tusen",
+    "type": "grammar",
+    "reason": "Talet skal skrivast i to ord, slik som «sytti tusen» i same verset."
+   },
+   {
+    "verseId": 9,
+    "quote": "tømmerhoggararane",
+    "replacement": "tømmerhoggarane",
+    "type": "grammar",
+    "reason": "Feilstaving med ei staving for mykje; bunden form fleirtal av «tømmerhoggar» er «tømmerhoggarane»."
+   },
+   {
+    "verseId": 9,
+    "quote": "kor kveite",
+    "replacement": "kor treska kveite",
+    "type": "error",
+    "reason": "Ordet מַכּוֹת («slått, treska»), som skildrar kveiten, er utelate."
+   },
+   {
+    "verseId": 17,
+    "quote": "åttitusen",
+    "replacement": "åtti tusen",
+    "type": "grammar",
+    "reason": "Talet skal skrivast i to ord, slik som «sytti tusen» i same verset."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "åttitusen",
+    "replacement": "åtti tusen",
+    "type": "grammar",
+    "reason": "Talordet skal skrives i to ord, «åtti tusen», slik som «sytti tusen» i samme vers."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "åttitusen",
+    "replacement": "åtti tusen",
+    "type": "grammar",
+    "reason": "Talordet skal skrives i to ord, «åtti tusen», slik som «sytti tusen» i samme vers."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 9,
+   "confirmed": [
+    1
+   ],
+   "verse": "Se, til tømmerhoggerne som feller trærne, gir jeg dine tjenere tjue tusen kor tresket hvete, tjue tusen kor bygg, tjue tusen bat vin og tjue tusen bat olje.»",
+   "type": "error",
+   "reason": "«kor hvete» utelot et ord i grunnteksten som beskriver hveten: den er «slått», det vil si tresket.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Salomo talde opp sytti tusen berarar og åtti tusen steinhoggarar i fjellet, og tre tusen og seks hundre oppsynsmenn over dei.",
+   "type": "grammar",
+   "reason": "«åttitusen» var skrive i eitt ord. Talet skal skrivast i to ord, slik som «sytti tusen» i same verset.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Sjå, eg gjev tenarane dine, tømmerhoggarane som fell trea, tjue tusen kor treskt kveite, tjue tusen kor bygg, tjue tusen bat vin og tjue tusen bat olje.»",
+   "type": "error",
+   "reason": "«kor kveite» utelét eit ord i grunnteksten som skildrar kveiten: han er «slått», det vil seia treskt. «tømmerhoggararane» var dessutan feilskrive for «tømmerhoggarane».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Av dei gjorde han sytti tusen til berarar og åtti tusen til steinhoggarar i fjellet, og tre tusen og seks hundre til oppsynsmenn som skulle halda folket i arbeid.",
+   "type": "grammar",
+   "reason": "«åttitusen» var skrive i eitt ord. Talet skal skrivast i to ord, slik som «sytti tusen» i same verset.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:52:27.441Z",
+ "appliedSignature": "5117ac51ab08ed35"
+}

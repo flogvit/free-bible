@@ -1,0 +1,77 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:08:43.531Z",
+ "signature": "1933ca26b1ea4750",
+ "findings": {
+  "en": [
+   {
+    "verseId": 4,
+    "quote": "bury my dead",
+    "replacement": "bury my dead out of my sight",
+    "type": "error",
+    "reason": "The Hebrew word מִלְּפָנָי (\"from before me, out of my sight\") is left out."
+   },
+   {
+    "verseId": 8,
+    "quote": "bury my dead",
+    "replacement": "bury my dead out of my sight",
+    "type": "error",
+    "reason": "The Hebrew word מִלְּפָנַי (\"from before me, out of my sight\") is left out."
+   },
+   {
+    "verseId": 10,
+    "quote": "he answered Abraham",
+    "replacement": "Ephron the Hittite answered Abraham",
+    "type": "error",
+    "reason": "The original names the speaker as \"Ephron the Hittite,\" and the designation \"the Hittite\" is left out."
+   },
+   {
+    "verseId": 10,
+    "quote": "and he answered Abraham",
+    "replacement": "and Ephron the Hittite answered Abraham",
+    "type": "error",
+    "reason": "The original names the speaker as \"Ephron the Hittite,\" and the designation \"the Hittite\" has been left out.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 4,
+   "confirmed": [
+    1
+   ],
+   "verse": "\"I am a stranger and a sojourner among you. Give me a burial site among you, so that I may bury my dead out of my sight.\"",
+   "type": "error",
+   "reason": "The old wording, \"bury my dead,\" left out the Hebrew word that means \"from before me.\" The verse now reads \"bury my dead out of my sight.\"",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 8,
+   "confirmed": [
+    2
+   ],
+   "verse": "and he said to them, \"If you are willing that I should bury my dead out of my sight, then hear me and plead for me with Ephron son of Zohar,",
+   "type": "error",
+   "reason": "The old wording, \"bury my dead,\" left out the Hebrew word that means \"from before me.\" The verse now reads \"bury my dead out of my sight,\" as in verse 4.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 10,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Now Ephron was sitting among the Hittites, and Ephron the Hittite answered Abraham in the hearing of the Hittites, all who came to the gate of his city:",
+   "type": "error",
+   "reason": "The old wording, \"he answered Abraham,\" left out the name and title the Hebrew gives the speaker here: \"Ephron the Hittite.\"",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:08:43.532Z",
+ "appliedSignature": "474334979a8e2acf"
+}

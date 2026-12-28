@@ -1,0 +1,82 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:09:37.803Z",
+ "signature": "6f4349783f20b04b",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 28,
+    "quote": "satt min tilflukt til",
+    "replacement": "tatt min tilflukt til",
+    "type": "grammar",
+    "reason": "Uttrykket heter «ta sin tilflukt til»; «sette sin tilflukt til» er en sammenblanding med «sette sin lit til»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 20,
+    "quote": "når du reiser deg i byen",
+    "replacement": "når du reiser deg",
+    "type": "error",
+    "reason": "«i byen» er feil: בָּעִיר er her ei samandregen verbform («når du vaknar/reiser deg»), som alt er omsett med «når du reiser deg», så ordet er omsett to gonger og ein by er lagd til."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "tala slik,» då",
+    "replacement": "tala slik», då",
+    "type": "grammar",
+    "reason": "Kommaet skal stå etter det avsluttende hermetegnet, ikke foran det."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "når du reiser deg i byen",
+    "replacement": "når du vaknar",
+    "type": "error",
+    "reason": "Det ene ordet בָּעִיר er gjengitt to ganger, både som «reiser deg» og «i byen»; her betyr det «når du våkner», parallelt med drømmen man våkner fra."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 28,
+   "confirmed": [
+    1
+   ],
+   "verse": "Men for meg er det godt å være nær Gud. Jeg har tatt min tilflukt til Herren Gud, for å forkynne alle dine gjerninger.",
+   "type": "grammar",
+   "reason": "Det sto «satt min tilflukt til», men det faste uttrykket er «ta sin tilflukt til». Den gamle ordlyden blandet det sammen med «sette sin lit til».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    2
+   ],
+   "verse": "Hadde eg sagt: «Eg vil tala slik», då hadde eg svike ætta av borna dine.",
+   "type": "grammar",
+   "reason": "Kommaet stod innanfor hermeteiknet i «tala slik,». Det høyrer til heile setninga og skal stå etter det avsluttande hermeteiknet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    3
+   ],
+   "verse": "Som ein draum når ein vaknar, slik foraktar du, Herre, biletet av dei når du reiser deg.",
+   "type": "error",
+   "reason": "Det stod «når du reiser deg i byen», men då er eitt hebraisk ord omsett to gonger. Ordet tyder her «når du vaknar» eller «når du reiser deg», og «i byen» var lagt til.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 20: «når du reiser deg i byen» → «når du vaknar»: Det ene ordet בָּעִיר er gjengitt to ganger, både som «reiser deg» og «i byen»; her betyr det «når du våkner», parallelt med drømmen man våkner fra."
+ ],
+ "appliedAt": "2026-12-28T15:09:37.806Z",
+ "appliedSignature": "b95905ec3d7fbe7d"
+}

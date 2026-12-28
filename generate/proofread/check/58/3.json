@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:10:16.039Z",
+ "signature": "a8e38e6e519cdbab",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 13,
+    "quote": "blir forherdas",
+    "replacement": "blir forherda",
+    "type": "grammar",
+    "reason": "«Forherdas» er inga gyldig form; etter «blir» skal det stå perfektum partisipp «forherda»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "i heile huset hans",
+    "replacement": "i huset hans",
+    "type": "error",
+    "reason": "«Heile» er lagt til; grunnteksten har berre ἐν τῷ οἴκῳ αὐτοῦ i dette verset."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "blir forherdas ved",
+    "replacement": "blir forherda ved",
+    "type": "grammar",
+    "reason": "«Forherdas» er inga gyldig form; etter «blir» skal det stå perfektum partisipp «forherda»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Men oppmuntra kvarandre kvar dag, så lenge det heiter «i dag», så ingen av dykk blir forherda ved synda sitt svik.",
+   "type": "grammar",
+   "reason": "«Blir forherdas» var feil bøying. Etter «blir» skal det stå perfektum partisipp, «forherda».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 2: «i heile huset hans» → «i huset hans»: «Heile» er lagt til; grunnteksten har berre ἐν τῷ οἴκῳ αὐτοῦ i dette verset."
+ ],
+ "appliedAt": "2026-12-28T16:10:16.045Z",
+ "appliedSignature": "b0f196bfa3cc2fed"
+}

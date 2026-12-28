@@ -1,0 +1,50 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:35:31.745Z",
+ "signature": "f940656e026fe28c",
+ "findings": {
+  "en": [
+   {
+    "verseId": 3,
+    "quote": "the body of the Lord Jesus",
+    "replacement": "the body",
+    "type": "error",
+    "reason": "The supplied Greek text reads only \"the body\"; \"of the Lord Jesus\" is an addition found in other manuscripts but not in this original."
+   },
+   {
+    "verseId": 20,
+    "quote": "and how our chief priests",
+    "replacement": "and our chief priests",
+    "type": "grammar",
+    "reason": "After the full sentence \"He was a prophet…\" in verse 19, the clause \"and how…\" has nothing to depend on, so the sentence is ungrammatical."
+   },
+   {
+    "verseId": 3,
+    "quote": "the body of the Lord Jesus",
+    "replacement": "the body",
+    "type": "error",
+    "reason": "The words \"of the Lord Jesus\" are added; the original given here reads only \"they did not find the body.\"",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 20,
+   "confirmed": [
+    3
+   ],
+   "verse": "and our chief priests and rulers handed him over to be sentenced to death, and crucified him.",
+   "type": "grammar",
+   "reason": "After the full sentence \"He was a prophet\" in verse 19, the words \"and how our chief priests\" had nothing to depend on. Without \"how\" the sentence continues correctly.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 3: «the body of the Lord Jesus» → «the body»: The supplied Greek text reads only \"the body\"; \"of the Lord Jesus\" is an addition found in other manuscripts but not in this original.",
+  "en 3: «the body of the Lord Jesus» → «the body»: The words \"of the Lord Jesus\" are added; the original given here reads only \"they did not find the body.\""
+ ],
+ "appliedAt": "2026-12-28T16:35:31.746Z",
+ "appliedSignature": "66c228acd6177f58"
+}

@@ -1,0 +1,103 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:26:08.789Z",
+ "signature": "90f21be88fd236ea",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 14,
+    "quote": "forferdet over ham",
+    "replacement": "forferdet over deg",
+    "type": "error",
+    "reason": "Grunnteksten har 2. person, «over deg» (עָלֶיךָ), ikke 3. person «over ham»."
+   },
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "forferdet over ham",
+    "replacement": "forferdet over deg",
+    "type": "error",
+    "reason": "Grunnteksten har andre person, עָלֶיךָ «over deg», ikke «over ham»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "godt bodskap",
+    "replacement": "god bodskap",
+    "type": "grammar",
+    "reason": "«Bodskap» er hankjønn på nynorsk, så adjektivet skal vera «god», ikkje «godt»."
+   },
+   {
+    "verseId": 10,
+    "quote": "har bert sin heilage arm",
+    "replacement": "har blotta sin heilage arm",
+    "type": "grammar",
+    "reason": "«Bert» er ikkje ei gangbar partisippform i dag av verbet som tyder å gjera berr; «blotta» er korrekt."
+   },
+   {
+    "verseId": 10,
+    "quote": "har sett frelsa",
+    "replacement": "skal sjå frelsa",
+    "type": "error",
+    "reason": "Verbforma וְרָאוּ (perfektum med waw) peikar framover, «skal sjå», ikkje «har sett»."
+   },
+   {
+    "verseId": 14,
+    "quote": "forferda over han",
+    "replacement": "forferda over deg",
+    "type": "error",
+    "reason": "Grunnteksten har andre person, עָלֶיךָ «over deg», ikkje «over han»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "har bert sin",
+    "replacement": "har berra sin",
+    "type": "grammar",
+    "reason": "Verbet «berre» (gjøre bar) er et a-verb på nynorsk, så perfektum partisipp heter «berra», ikke «bert»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "har sett frelsa",
+    "replacement": "skal sjå frelsa",
+    "type": "error",
+    "reason": "Grunnteksten har wᵉqatal (וְרָאוּ) med framtidig betydning, «skal se», ikke fullført fortid."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "forferda over han",
+    "replacement": "forferda over deg",
+    "type": "error",
+    "reason": "Grunnteksten har andre person, עָלֶיךָ «over deg», ikke «over han»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    6
+   ],
+   "verse": "Herren har berra sin heilage arm for augo på alle folkeslag, og alle endar av jorda har sett frelsa frå vår Gud.",
+   "type": "grammar",
+   "reason": "«Har bert» var feil bøying: Verbet «berre» (gjera berr) heiter «har berra» i perfektum. «Bert» er berre inkjekjønnsforma av adjektivet «berr».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 14: «forferdet over ham» → «forferdet over deg»: Grunnteksten har 2. person, «over deg» (עָלֶיךָ), ikke 3. person «over ham».",
+  "nb 14: «forferdet over ham» → «forferdet over deg»: Grunnteksten har andre person, עָלֶיךָ «over deg», ikke «over ham».",
+  "nn 7: «godt bodskap» → «god bodskap»: «Bodskap» er hankjønn på nynorsk, så adjektivet skal vera «god», ikkje «godt».",
+  "nn 10: «har bert sin heilage arm» → «har blotta sin heilage arm»: «Bert» er ikkje ei gangbar partisippform i dag av verbet som tyder å gjera berr; «blotta» er korrekt.",
+  "nn 10: «har sett frelsa» → «skal sjå frelsa»: Verbforma וְרָאוּ (perfektum med waw) peikar framover, «skal sjå», ikkje «har sett».",
+  "nn 10: «har sett frelsa» → «skal sjå frelsa»: Grunnteksten har wᵉqatal (וְרָאוּ) med framtidig betydning, «skal se», ikke fullført fortid.",
+  "nn 14: «forferda over han» → «forferda over deg»: Grunnteksten har andre person, עָלֶיךָ «over deg», ikkje «over han».",
+  "nn 14: «forferda over han» → «forferda over deg»: Grunnteksten har andre person, עָלֶיךָ «over deg», ikke «over han»."
+ ],
+ "appliedAt": "2026-12-28T15:26:08.791Z",
+ "appliedSignature": "35b42d1d4ce8a160"
+}

@@ -1,0 +1,171 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:18:29.177Z",
+ "signature": "d522fadd2cb20fc2",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 6,
+    "quote": "for meg.» Dette er de ordene du skal tale til Israels barn.",
+    "replacement": "for meg. Dette er de ordene du skal tale til Israels barn.»",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig; siste setning er fortsatt Herrens tale til Moses."
+   },
+   {
+    "verseId": 13,
+    "quote": "værerhornet",
+    "replacement": "værhornet",
+    "type": "grammar",
+    "reason": "«Værerhornet» er feil sammensetning; ordet dannes av «vær» og «horn» og heter «værhornet»."
+   },
+   {
+    "text": "nb",
+    "verseId": 6,
+    "quote": "for meg.» Dette er de ordene du skal tale til Israels barn.",
+    "replacement": "for meg. Dette er de ordene du skal tale til Israels barn.»",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig; den siste setningen er fortsatt Herrens tale til Moses."
+   },
+   {
+    "text": "nb",
+    "verseId": 10,
+    "quote": "hellige dem",
+    "replacement": "hellig dem",
+    "type": "grammar",
+    "reason": "Imperativ av «å hellige» er «hellig» på bokmål."
+   },
+   {
+    "text": "nb",
+    "verseId": 13,
+    "quote": "værerhornet",
+    "replacement": "værhornet",
+    "type": "grammar",
+    "reason": "«Værerhornet» er feilstavet; sammensetningen av «vær» og «horn» heter «værhorn»."
+   },
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "rede i tre dager",
+    "replacement": "rede til den tredje dagen",
+    "type": "error",
+    "reason": "Folket skal være klare til den tredje dagen, jf. vers 11, ikke holde seg klare i tre dager."
+   },
+   {
+    "text": "nb",
+    "verseId": 23,
+    "quote": "du advarte oss selv",
+    "replacement": "du selv advarte oss",
+    "type": "error",
+    "reason": "«Selv» hører til «du» i grunnteksten, men er plassert slik at det knyttes til «oss»."
+   },
+   {
+    "text": "nb",
+    "verseId": 23,
+    "quote": "hellige det",
+    "replacement": "hellig det",
+    "type": "grammar",
+    "reason": "Imperativ av «å hellige» er «hellig» på bokmål."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 13,
+    "quote": "skotast",
+    "replacement": "skytast",
+    "type": "grammar",
+    "reason": "Infinitiv passiv av «skyta» heiter «skytast»; «skotast» er ei forma som ikkje finst."
+   },
+   {
+    "verseId": 13,
+    "quote": "men det skal steinast",
+    "replacement": "men den som gjer det, skal steinast",
+    "type": "error",
+    "reason": "«Det» viser her attende til fjellet, så det høyrest ut som om fjellet skal steinast, medan grunnteksten gjeld den som rører ved det."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "røra ved det, men det skal steinast",
+    "replacement": "røra ved han, men han skal steinast",
+    "type": "error",
+    "reason": "«Det» viser her til fjellet, men grunnteksten taler om den som har rørt ved fjellet."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "skotast ned",
+    "replacement": "skytast ned",
+    "type": "grammar",
+    "reason": "Passiv infinitiv av «skyta» heter «skytast», ikke «skotast»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 6,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Dere skal være et presterike og et hellig folk for meg. Dette er de ordene du skal tale til Israels barn.»",
+   "type": "grammar",
+   "reason": "Anførselstegnet ble lukket for tidlig, etter «for meg.» Setningen «Dette er de ordene du skal tale til Israels barn» er fortsatt Herrens tale til Moses.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 10,
+   "confirmed": [
+    3
+   ],
+   "verse": "Herren sa til Moses: «Gå til folket og hellig dem i dag og i morgen, og la dem vaske klærne sine.",
+   "type": "grammar",
+   "reason": "«hellige dem» hadde feil verbform. Etter «Gå» kreves imperativ, og imperativ av «å hellige» er «hellig».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 13,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Ingen hånd skal røre ved den, men den skal steines eller skytes ned. Enten det er dyr eller menneske, skal det ikke leve. Først når værhornet lyder langtonet, kan de gå opp på fjellet.»",
+   "type": "grammar",
+   "reason": "«værerhornet» var feil dannet. Sammensetningen av «vær» og «horn» heter «værhorn».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 23,
+   "confirmed": [
+    8
+   ],
+   "verse": "Moses sa til Herren: «Folket kan ikke gå opp på Sinai-fjellet, for du advarte oss selv og sa: Sett grenser rundt fjellet og hellig det.»",
+   "type": "grammar",
+   "reason": "«hellige det» hadde feil verbform. Etter «Sett grenser» kreves imperativ, og imperativ av «å hellige» er «hellig».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    9,
+    10,
+    12
+   ],
+   "verse": "Inga hand skal røra ved det, men den som gjer det, skal steinast eller skytast ned. Anten det er dyr eller menneske, skal det ikkje leva. Først når bukkehornet ljomar, kan dei gå opp på fjellet.»",
+   "type": "error",
+   "reason": "I «men det skal steinast» viste «det» attende til fjellet, medan grunnteksten seier at den som rører ved fjellet, skal steinast. «skotast» er heller ikkje ei form av «skyta»; det heiter «skytast».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 15: «rede i tre dager» → «rede til den tredje dagen»: Folket skal være klare til den tredje dagen, jf. vers 11, ikke holde seg klare i tre dager.",
+  "nb 23: «du advarte oss selv» → «du selv advarte oss»: «Selv» hører til «du» i grunnteksten, men er plassert slik at det knyttes til «oss».",
+  "nn 13: «røra ved det, men det skal steinast» → «røra ved han, men han skal steinast»: «Det» viser her til fjellet, men grunnteksten taler om den som har rørt ved fjellet."
+ ],
+ "appliedAt": "2026-12-28T14:18:29.178Z",
+ "appliedSignature": "93edea08d57033ff"
+}

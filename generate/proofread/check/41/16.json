@@ -1,0 +1,105 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:53:28.420Z",
+ "signature": "e73f97384dfd0eb5",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "oljar",
+    "replacement": "oljer",
+    "type": "grammar",
+    "reason": "«Olje» er hokjønn på nynorsk og heiter «oljer» i fleirtal."
+   },
+   {
+    "verseId": 2,
+    "quote": "Tidleg om morgonen",
+    "replacement": "Svært tidleg om morgonen",
+    "type": "error",
+    "reason": "Grunnteksten har λίαν πρωΐ, «svært tidleg», men «svært» er utelate."
+   },
+   {
+    "verseId": 12,
+    "quote": "ei anna skapnad",
+    "replacement": "ein annan skapnad",
+    "type": "grammar",
+    "reason": "«Skapnad» er hankjønn, så det må heita «ein annan»."
+   },
+   {
+    "verseId": 14,
+    "quote": "vantrua og hardhjarta deira",
+    "replacement": "vantrua og dei harde hjarta deira",
+    "type": "grammar",
+    "reason": "«Hardhjarta» er eit adjektiv og kan ikkje brukast som substantiv her."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "Tidleg om morgonen",
+    "replacement": "Svært tidleg om morgonen",
+    "type": "error",
+    "reason": "Gradsordet λίαν («svært») i grunnteksten er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "ei anna skapnad",
+    "replacement": "ein annan skapnad",
+    "type": "grammar",
+    "reason": "«Skapnad» er hankjønn på nynorsk, så det skal hete «ein annan»."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "vantrua og hardhjarta deira",
+    "replacement": "vantrua og dei harde hjarta deira",
+    "type": "grammar",
+    "reason": "«Hardhjarta» er et adjektiv og kan ikke brukes som substantiv her."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Svært tidleg om morgonen den første dagen i veka kom dei til grava, just då sola rann.",
+   "type": "error",
+   "reason": "Grunnteksten seier «svært tidleg» (λίαν πρωΐ), men den gamle teksten hadde berre «Tidleg om morgonen» og utelét «svært».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Sidan synte han seg i ein annan skapnad for to av dei medan dei var på veg ut på landet.",
+   "type": "grammar",
+   "reason": "«Skapnad» er hankjønn, så «ei anna skapnad» var feil kjønn. Det heiter «ein annan skapnad».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Til slutt synte han seg for dei elleve medan dei sat til bords. Han refsa dei for vantrua og dei harde hjarta deira, fordi dei ikkje hadde trudd dei som hadde sett han etter at han hadde stått opp.",
+   "type": "grammar",
+   "reason": "«Hardhjarta» er eit adjektiv og kan ikkje stå som substantiv, slik det gjorde i «vantrua og hardhjarta deira».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 1: «oljar» → «oljer»: «Olje» er hokjønn på nynorsk og heiter «oljer» i fleirtal."
+ ],
+ "appliedAt": "2026-12-28T15:53:28.422Z",
+ "appliedSignature": "221a9b4055b3ff36"
+}

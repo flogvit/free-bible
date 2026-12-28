@@ -1,0 +1,61 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:35:32.120Z",
+ "signature": "e55c2c514494f666",
+ "findings": {
+  "en": [
+   {
+    "verseId": 34,
+    "quote": "the Chosen One of God.",
+    "replacement": "the Chosen One of God.\"",
+    "type": "grammar",
+    "reason": "John's speech, opened in verse 32, ends here but the closing double quotation mark is missing."
+   },
+   {
+    "verseId": 39,
+    "quote": "the tenth hour—four in the afternoon.",
+    "replacement": "the tenth hour.",
+    "type": "error",
+    "reason": "The Greek says only \"about the tenth hour\"; the explanation \"four in the afternoon\" is added and sounds like John's own words.",
+    "text": "en"
+   },
+   {
+    "verseId": 50,
+    "quote": "far greater things",
+    "replacement": "greater things",
+    "type": "error",
+    "reason": "The Greek has only the plain comparative \"greater than these\"; the intensifier \"far\" is added.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 34,
+   "confirmed": [
+    1
+   ],
+   "verse": "And I have seen it, and I have testified that this is the Chosen One of God.\"",
+   "type": "grammar",
+   "reason": "John's speech, which opens in verse 32, ends with \"the Chosen One of God.\" but the closing quotation mark was missing.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 50,
+   "confirmed": [
+    3
+   ],
+   "verse": "Jesus answered him, \"You believe because I told you I saw you under the fig tree? You will see greater things than that.\"",
+   "type": "error",
+   "reason": "The old wording said \"far greater things,\" but the Greek says only \"greater things\"; the word \"far\" was added.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 39: «the tenth hour—four in the afternoon.» → «the tenth hour.»: The Greek says only \"about the tenth hour\"; the explanation \"four in the afternoon\" is added and sounds like John's own words."
+ ],
+ "appliedAt": "2026-12-28T16:35:32.122Z",
+ "appliedSignature": "857048add603f17e"
+}

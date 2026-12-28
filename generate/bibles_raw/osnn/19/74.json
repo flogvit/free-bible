@@ -3,7 +3,16 @@
     "bookId": 19,
     "chapterId": 74,
     "verseId": 1,
-    "text": "Ein læresalme av Asaf. Kvifor, Gud, har du støytt oss bort for alltid? Kvifor ryker vreiden din mot sauene på beitet ditt?"
+    "text": "Ein læresalme av Asaf. Kvifor, Gud, har du støytt oss bort for alltid? Kvifor ryk vreiden din mot sauene på beitet ditt?",
+    "versions": [
+      {
+        "text": "Ein læresalme av Asaf. Kvifor, Gud, har du støytt oss bort for alltid? Kvifor ryker vreiden din mot sauene på beitet ditt?",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«ryker» er ikkje ei nynorsk form. Verbet «ryke» heiter «ryk» i presens.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -147,13 +156,20 @@
     "bookId": 19,
     "chapterId": 74,
     "verseId": 18,
-    "text": "Kom i hug dette: Fienden spottar, Herre, og eit dårlegt folk vanærar namnet ditt.",
+    "text": "Kom i hug dette: Fienden spottar, Herre, og eit folk av dårar vanærar namnet ditt.",
     "versions": [
       {
         "text": "Kom i hug dette: Fienden spottar Herren, eit dårlegt folk vanærar namnet ditt.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "I originalen er יְהוָה (Herren/HERREN) vokativ – salmisten tiltalar Gud direkte: 'Fienden spottar, Herre'. Det er ikkje at fienden spottar 'Herren' i tredje person, for resten av salmen er direkte tiltale til Gud."
+      },
+      {
+        "text": "Kom i hug dette: Fienden spottar, Herre, og eit dårlegt folk vanærar namnet ditt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«dårlegt» er feil bøygd, for adjektiv på -leg får ikkje -t i inkjekjønn. «Eit dårlegt folk» gav dessutan feil meining: Grunnteksten talar om eit folk som er dåraktig, med same ordet som er omsett med «dåren» i vers 22.",
+        "alternative": false
       }
     ]
   },

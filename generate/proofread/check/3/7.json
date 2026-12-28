@@ -1,0 +1,127 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:21:39.469Z",
+ "signature": "e9ba88cc48bf5e0c",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 11,
+    "quote": "fredofferet",
+    "replacement": "fredsofferet",
+    "type": "grammar",
+    "reason": "Skrivefeil: Ordet heter «fredsoffer» med binde-s, slik det står ellers i kapitlet."
+   },
+   {
+    "verseId": 18,
+    "quote": "skal den som bar det fram, ikke få velbehag",
+    "replacement": "skal den som bar det fram, ikke bli godtatt",
+    "type": "error",
+    "reason": "«Få velbehag» betyr å selv føle nytelse, mens grunnteksten sier at den som ofrer, ikke blir godtatt av Gud."
+   },
+   {
+    "text": "nb",
+    "verseId": 11,
+    "quote": "fredofferet",
+    "replacement": "fredsofferet",
+    "type": "grammar",
+    "reason": "Sammensetningen skal ha binde-s, «fredsofferet», slik den er skrevet i resten av kapitlet."
+   },
+   {
+    "text": "nb",
+    "verseId": 18,
+    "quote": "ikke få velbehag",
+    "replacement": "ikke finne velbehag",
+    "type": "error",
+    "reason": "Grunnteksten sier at den som bar det fram, ikke blir godtatt av Gud, mens «få velbehag» betyr at han selv ikke får nytelse."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 35,
+    "quote": "den salva delen",
+    "replacement": "salvingsdelen",
+    "type": "error",
+    "reason": "Det er ikkje delen som er salva; det hebraiske ordet nemner den delen som Aron og sønene får i kraft av salvinga."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "sprengar",
+    "replacement": "sprenger",
+    "type": "grammar",
+    "reason": "Verbet «sprenge/sprengje» er et e-verb og heter «sprenger» eller «sprengjer» i presens, ikke «sprengar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "takkofferet",
+    "replacement": "takkofferet og fredofferet",
+    "type": "error",
+    "reason": "Fredofferet (שְׁלָמָיו) er utelatt, selv om det står i grunnteksten."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 11,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Dette er loven om fredsofferet som bæres fram for Herren.",
+   "type": "grammar",
+   "reason": "«fredofferet» manglet binde-s. Ordet heter «fredsofferet», slik det er skrevet ellers i kapitlet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 18,
+   "confirmed": [
+    3
+   ],
+   "verse": "Hvis noe av kjøttet fra fredsofferet blir spist på den tredje dagen, skal den som bar det fram, ikke bli godtatt. Det skal ikke regnes ham til gode. Det er avskyelig, og den som spiser av det, må bære sin skyld.",
+   "type": "error",
+   "reason": "«ikke få velbehag» sa at den som ofret, ikke selv skulle føle glede. Grunnteksten sier at han ikke blir godtatt av Gud.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    5
+   ],
+   "verse": "Av dette skal han bera fram éi av kvar type offergåve som ei løftegåve til Herren. Det skal tilhøyra den presten som sprenger blodet av fredofferet.",
+   "type": "grammar",
+   "reason": "«sprengar» er ikkje ei presensform av verbet. Det heiter «sprenger».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    6
+   ],
+   "verse": "Kjøtet av takkofferet, som er eit fredoffer, skal etast same dagen som det blir bore fram. Ingenting skal liggja att til morgonen.",
+   "type": "error",
+   "reason": "«Kjøtet av takkofferet» utelét ordet for fredoffer, som står i grunnteksten. Takkofferet er der nemnt som eit slag fredoffer.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 35,
+   "confirmed": [
+    7
+   ],
+   "verse": "Dette er salvingsdelen til Aron og sønene hans av Herrens eldoffer, frå den dagen dei vart førte fram til å gjera presteteneste for Herren.",
+   "type": "error",
+   "reason": "«den salva delen» sa at sjølve delen var salva. Grunnteksten talar om den delen Aron og sønene hans får fordi dei er salva.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 18: «ikke få velbehag» → «ikke finne velbehag»: Grunnteksten sier at den som bar det fram, ikke blir godtatt av Gud, mens «få velbehag» betyr at han selv ikke får nytelse."
+ ],
+ "appliedAt": "2026-12-28T14:21:39.471Z",
+ "appliedSignature": "eea441534fb3958d"
+}

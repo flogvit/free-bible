@@ -1,0 +1,61 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:44:50.785Z",
+ "signature": "6afc2f39e4854bb5",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "ei steinkorn",
+    "replacement": "eit steinkorn",
+    "type": "grammar",
+    "reason": "«Steinkorn» er inkjekjønn (eit korn), så artikkelen må vera «eit»."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "ei steinkorn",
+    "replacement": "eit steinkorn",
+    "type": "grammar",
+    "reason": "«Steinkorn» er inkjekjønn, så artikkelen skal være «eit»."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "ho stig som Nilen",
+    "replacement": "heile jorda stig som Nilen",
+    "type": "error",
+    "reason": "Grunntekstens «hele den» (כֻּלָּהּ) er utelatt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    1
+   ],
+   "verse": "Herren Gud Sebaot, han som rører ved jorda så ho smeltar og alle som bur på henne, sørgjer – heile jorda stig som Nilen og søkk som elva i Egypt.",
+   "type": "error",
+   "reason": "«ho stig som Nilen» utelét ordet «heile», som står i grunnteksten: Det er heile jorda som stig og søkk.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "For sjå, eg gjev påbod og skal sikta Israels hus mellom alle folkeslaga, slik ein siktar med ei sikt, men ikkje eit steinkorn skal falla til jorda.",
+   "type": "grammar",
+   "reason": "«ei steinkorn» hadde feil kjønn på artikkelen. «Korn» er inkjekjønn, så det skal heita «eit steinkorn».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:44:50.789Z",
+ "appliedSignature": "835ccc2cdb865eef"
+}

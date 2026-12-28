@@ -44,7 +44,16 @@
     "bookId": 43,
     "chapterId": 16,
     "verseId": 6,
-    "text": "Instead, because I have said these things, grief has filled your hearts."
+    "text": "Instead, because I have said these things to you, grief has filled your hearts.",
+    "versions": [
+      {
+        "text": "Instead, because I have said these things, grief has filled your hearts.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The old wording \"I have said these things\" left out \"to you,\" which the Greek states.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -104,13 +113,20 @@
     "bookId": 43,
     "chapterId": 16,
     "verseId": 16,
-    "text": "A little while, and you will no longer see me; and again a little while, and you will see me.",
+    "text": "A little while, and you will no longer see me; and again a little while, and you will see me.\"",
     "versions": [
       {
         "text": "\"A little while, and you will no longer see me; and again a little while, and you will see me.\"",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Quotation marks are used inconsistently: the speech opened in verse 1 is never closed, yet verse 16 opens and closes a fresh quotation within the same continuous discourse. Removing the marks here keeps the punctuation consistent for reading aloud."
+      },
+      {
+        "text": "A little while, and you will no longer see me; and again a little while, and you will see me.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Jesus' speech ends with \"and you will see me,\" but the closing quotation mark was missing.",
+        "alternative": false
       }
     ],
     "checked": {
@@ -169,7 +185,16 @@
     "bookId": 43,
     "chapterId": 16,
     "verseId": 25,
-    "text": "\"I have spoken to you of these things in figures of speech. The hour is coming when I will no longer speak to you in figures, but will tell you plainly about the Father."
+    "text": "I have spoken to you of these things in figures of speech. The hour is coming when I will no longer speak to you in figures, but will tell you plainly about the Father.",
+    "versions": [
+      {
+        "text": "\"I have spoken to you of these things in figures of speech. The hour is coming when I will no longer speak to you in figures, but will tell you plainly about the Father.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "The speech that opens in verse 19 is still going on here, so the new opening quotation mark before \"I have spoken\" was wrong.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -222,7 +247,16 @@
     "bookId": 43,
     "chapterId": 16,
     "verseId": 30,
-    "text": "Now we know that you know everything, and that no one needs to question you. Because of this we believe that you came from God.\""
+    "text": "Now we know that you know everything, and that you do not need anyone to question you. Because of this we believe that you came from God.\"",
+    "versions": [
+      {
+        "text": "Now we know that you know everything, and that no one needs to question you. Because of this we believe that you came from God.\"",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The old wording \"no one needs to question you\" spoke of the need of other people. In the Greek it is Jesus who has no need: \"you do not need anyone to question you.\"",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,

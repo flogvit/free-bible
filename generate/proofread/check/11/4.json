@@ -1,0 +1,79 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:43:35.597Z",
+ "signature": "a18cc75a4f0bd054",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 13,
+    "quote": "Jairs leirer, som tilhørte Manasse, i Gilead",
+    "replacement": "leirene til Jair, Manasses sønn, i Gilead",
+    "type": "error",
+    "reason": "Grunnteksten sier at Jair var sønn av Manasse (בן־מנשה), ikke at leirene tilhørte Manasse."
+   },
+   {
+    "verseId": 9,
+    "quote": "Elon og Bet-Hanan",
+    "replacement": "Elon-Bet-Hanan",
+    "type": "error",
+    "reason": "Grunnteksten har ikke noe «og» her; Elon-Bet-Hanan er ett stedsnavn, ikke to byer."
+   },
+   {
+    "text": "nb",
+    "verseId": 13,
+    "quote": "Jairs leirer, som tilhørte Manasse, i Gilead",
+    "replacement": "leirene til Jair, sønn av Manasse, i Gilead",
+    "type": "error",
+    "reason": "Grunnteksten sier at Jair var sønn av Manasse, ikke at leirene tilhørte Manasse."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 13,
+    "quote": "Jairs landsbyar, som høyrde til Manasse-ætta i Gilead",
+    "replacement": "landsbyane til Jair, son til Manasse, i Gilead",
+    "type": "error",
+    "reason": "Grunnteksten seier at Jair var son til Manasse, men omsetjinga utelèt dette og seier i staden at landsbyane høyrde til Manasse-ætta."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "Jairs landsbyar, som høyrde til Manasse-ætta i Gilead",
+    "replacement": "landsbyane til Jair, son til Manasse, i Gilead",
+    "type": "error",
+    "reason": "Grunnteksten sier at Jair var sønn av Manasse, ikke at landsbyene hørte til Manasse-ætten."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 13,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Ben-Geber i Ramot-Gilead. Han hadde leirene til Jair, sønn av Manasse, i Gilead. Han hadde også Argob-området i Basan, seksti store byer med murer og bronseportslåer.",
+   "type": "error",
+   "reason": "Den gamle teksten sa «Jairs leirer, som tilhørte Manasse», som om det var leirene som hørte til Manasse. Grunnteksten sier at Jair var sønn av Manasse.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Ben-Geber i Ramot-Gilead. Han hadde landsbyane til Jair, son til Manasse, i Gilead. Han hadde også Argob-området i Basan, seksti store byar med mur og koparbom.",
+   "type": "error",
+   "reason": "Den gamle teksten sa «Jairs landsbyar, som høyrde til Manasse-ætta», som om det var landsbyane som høyrde til Manasse. Grunnteksten seier at Jair var son til Manasse.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 9: «Elon og Bet-Hanan» → «Elon-Bet-Hanan»: Grunnteksten har ikke noe «og» her; Elon-Bet-Hanan er ett stedsnavn, ikke to byer."
+ ],
+ "appliedAt": "2026-12-28T14:43:35.600Z",
+ "appliedSignature": "20940c48c2d36d94"
+}

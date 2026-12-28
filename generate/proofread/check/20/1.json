@@ -1,0 +1,88 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:14:57.001Z",
+ "signature": "1f32ffcea465e8bf",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 7,
+    "quote": "visdom og tukt forakter dårer",
+    "replacement": "dårer forakter visdom og tukt",
+    "type": "error",
+    "reason": "Ordstillingen gjør at setningen naturlig høres som at visdom og tukt forakter dårene, mens det i grunnteksten er dårene som forakter visdom og tukt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "si lærdom",
+    "replacement": "sin lærdom",
+    "type": "grammar",
+    "reason": "«Lærdom» er hankjønn, så eigedomsordet skal vera «sin», ikkje «si»."
+   },
+   {
+    "verseId": 32,
+    "quote": "sin fråfall",
+    "replacement": "sitt fråfall",
+    "type": "grammar",
+    "reason": "«Fråfall» er inkjekjønn, så eigedomsordet skal vera «sitt», ikkje «sin»."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "si lærdom",
+    "replacement": "sin lærdom",
+    "type": "grammar",
+    "reason": "«Lærdom» er hankjønn på nynorsk, så eiendomsordet skal være «sin»."
+   },
+   {
+    "text": "nn",
+    "verseId": 32,
+    "quote": "sin fråfall",
+    "replacement": "sitt fråfall",
+    "type": "grammar",
+    "reason": "«Fråfall» er intetkjønn, så eiendomsordet skal være «sitt»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 7,
+   "confirmed": [
+    1
+   ],
+   "verse": "Frykt for Herren er begynnelsen til kunnskap; dårer forakter visdom og tukt.",
+   "type": "error",
+   "reason": "Ordstillingen i «visdom og tukt forakter dårer» gjorde at det hørtes ut som om visdom og tukt forakter dårene. I grunnteksten er det dårene som forakter visdom og tukt.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Den vise skal høyra og auka sin lærdom, og den forstandige skal vinna kloke råd,",
+   "type": "grammar",
+   "reason": "«Lærdom» er hankjønn, så det skal heita «sin lærdom», ikkje «si lærdom».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 32,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "For dei uvitande sitt fråfall skal drepa dei, og dårane si sorgløyse skal øydeleggja dei.",
+   "type": "grammar",
+   "reason": "«Fråfall» er inkjekjønn, så det skal heita «sitt fråfall», ikkje «sin fråfall».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:14:57.003Z",
+ "appliedSignature": "c675d39a8e5988d1"
+}

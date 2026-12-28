@@ -1,0 +1,42 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:18:08.998Z",
+ "signature": "1a5c4d4191448f6c",
+ "findings": {
+  "en": [
+   {
+    "verseId": 30,
+    "quote": "the men of Hamath made Ashima,",
+    "replacement": "and the men of Hamath made Ashima.",
+    "type": "grammar",
+    "reason": "The verse ends with a comma although the next verse begins a new sentence with a capital letter, so the list needs a closing \"and\" and a period."
+   },
+   {
+    "verseId": 31,
+    "quote": "The Avvites",
+    "replacement": "the Avvites",
+    "type": "grammar",
+    "reason": "Verse 30 ends with a comma and the list continues in this verse, so the article must not be capitalized in the middle of the sentence.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 30,
+   "confirmed": [
+    1
+   ],
+   "verse": "The men of Babylon made Succoth Benoth, the men of Cuth made Nergal, and the men of Hamath made Ashima.",
+   "type": "grammar",
+   "reason": "The verse ended with a comma, \"the men of Hamath made Ashima,\" although the next verse begins a new sentence with a capital letter. The list now closes with \"and\" and a period.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 31: «The Avvites» → «the Avvites»: Verse 30 ends with a comma and the list continues in this verse, so the article must not be capitalized in the middle of the sentence."
+ ],
+ "appliedAt": "2026-12-28T16:18:08.999Z",
+ "appliedSignature": "360bb732a0d6762a"
+}

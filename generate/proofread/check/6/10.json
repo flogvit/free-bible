@@ -1,0 +1,81 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:32:34.778Z",
+ "signature": "d82643c0ccc58eb6",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 18,
+    "quote": "vokte den",
+    "replacement": "vokte dem",
+    "type": "error",
+    "reason": "Grunnteksten har flertall (לְשָׁמְרָם, «vokte dem»): det er kongene som skal voktes, ikke hulen."
+   },
+   {
+    "text": "nb",
+    "verseId": 18,
+    "quote": "vokte den",
+    "replacement": "vokte dem",
+    "type": "error",
+    "reason": "Grunnteksten har לְשָׁמְרָם, «vokte dem», altså kongene og ikke hulen."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "vart han svært redd",
+    "replacement": "vart dei svært redde",
+    "type": "error",
+    "reason": "Grunnteksten har fleirtal (וַיִּירְאוּ, «dei vart redde»), ikkje berre kongen."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "på ein heil dag",
+    "replacement": "på nesten ein heil dag",
+    "type": "error",
+    "reason": "Grunnteksten har כְּיוֹם תָּמִים, «om lag / nesten ein heil dag»; atterhaldet er utelate."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 18,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Josva sa: «Rull store steiner foran inngangen til hulen og sett menn til å vokte dem.",
+   "type": "error",
+   "reason": "Det sto «vokte den», altså hulen. Grunnteksten har flertall, «vokte dem», og sikter til de fem kongene.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    3
+   ],
+   "verse": "vart han og folket hans svært redde. For Gibeon var ein stor by, som ein av kongebyane, og større enn Ai, og alle mennene der var krigarar.",
+   "type": "error",
+   "reason": "Det stod «vart han svært redd», som om berre kongen vart redd. Grunnteksten har fleirtal, «dei vart svært redde», og det gjeld både kongen og folket hans.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    4
+   ],
+   "verse": "Og sola stod stille, og månen stansa til folket hadde teke hemn over fiendane sine. Er ikkje dette skrive i Jasjar-boka? Sola stod midt på himmelen og hasta ikkje med å gå ned på om lag ein heil dag.",
+   "type": "error",
+   "reason": "Det stod «på ein heil dag», som ei nøyaktig tid. Grunnteksten seier «om lag ein heil dag», og dette atterhaldet var utelate.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:32:34.779Z",
+ "appliedSignature": "747d1e745b94c967"
+}

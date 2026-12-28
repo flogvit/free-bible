@@ -85,13 +85,20 @@
     "bookId": 19,
     "chapterId": 54,
     "verseId": 9,
-    "text": "For frå all naud har han berga meg, og mitt auge har sett med velvilje på mine fiendar.",
+    "text": "For frå all naud har han berga meg, og mitt auge har sett på mine fiendar.",
     "versions": [
       {
         "text": "For han har berga meg frå all naud, og mitt auge har sett på mine fiendar.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Omsettinga er akseptabel, men 'mitt auge har sett på mine fiendar' er litt tvetydig. Det hebraiske uttrykket רָאֲתָה עֵינִי (ra'atah 'eni) i kontekst betyr at auget har sett (med tilfredsstilling) på fiendane, dvs. sett at dei vart overvunne. Den noverande omsettinga er likevel grei og formidlar meininga."
+      },
+      {
+        "text": "For frå all naud har han berga meg, og mitt auge har sett med velvilje på mine fiendar.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Med velvilje» står ikkje i grunnteksten og snudde meininga. Der står det berre at auget har sett på fiendane, og tanken er at dei er overvunne.",
+        "alternative": false
       }
     ]
   }

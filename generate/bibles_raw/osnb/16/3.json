@@ -29,7 +29,16 @@
     "bookId": 16,
     "chapterId": 3,
     "verseId": 4,
-    "text": "Ved siden av dem arbeidet Meremot, sønn av Uria, sønn av Hakkos. Ved siden av ham arbeidet Mesjullam, sønn av Berekja, sønn av Mesjesabel. Ved siden av ham arbeidet Sadok, sønn av Baana."
+    "text": "Ved siden av dem arbeidet Meremot, sønn av Uria, sønn av Hakkos. Ved siden av dem arbeidet Mesjullam, sønn av Berekja, sønn av Mesjesabel. Ved siden av dem arbeidet Sadok, sønn av Baana.",
+    "versions": [
+      {
+        "text": "Ved siden av dem arbeidet Meremot, sønn av Uria, sønn av Hakkos. Ved siden av ham arbeidet Mesjullam, sønn av Berekja, sønn av Mesjesabel. Ved siden av ham arbeidet Sadok, sønn av Baana.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Det sto «Ved siden av ham» om både Mesjullam og Sadok, men grunnteksten har flertall alle tre stedene i verset: «ved siden av dem».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 16,
@@ -47,13 +56,20 @@
     "bookId": 16,
     "chapterId": 3,
     "verseId": 7,
-    "text": "Ved siden av dem arbeidet gibeonittene Melatja og meronottitten Jadon, sammen med mennene fra Gibeon og Mispa, som hørte under setet til stattholderen i provinsen bortenfor Elven.",
+    "text": "Ved siden av dem arbeidet gibeonitten Melatja og meronotitten Jadon, sammen med mennene fra Gibeon og Mispa, som hørte under setet til stattholderen i provinsen bortenfor Elven.",
     "versions": [
       {
         "text": "Ved siden av dem arbeidet gibeonittene Melatja og meronottitten Jadon, sammen med mennene fra Gibeon og Mispa, som hørte under stattholderen i provinsen vest for Eufrat.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "לכסא (lekisse) betyr 'til tronen/setet til' og refererer til jurisdiksjonsområdet. 'Vest for Eufrat' er en tolkning; den hebraiske frasen עבר הנהר betyr bokstavelig 'på den andre siden av elven' og er et standarduttrykk for provinsen. Oversettelsen er akseptabel men 'bortenfor Elven' er mer presis."
+      },
+      {
+        "text": "Ved siden av dem arbeidet gibeonittene Melatja og meronottitten Jadon, sammen med mennene fra Gibeon og Mispa, som hørte under setet til stattholderen i provinsen bortenfor Elven.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Flertallsformen «gibeonittene» sto til én mann, Melatja; grunnteksten har entall. «meronottitten» var feilstavet, for ordet er laget av stedsnavnet Meronot og har én t foran -itt.",
+        "alternative": false
       }
     ]
   },
@@ -81,7 +97,16 @@
     "bookId": 16,
     "chapterId": 3,
     "verseId": 10,
-    "text": "Ved siden av ham arbeidet Jedaja, sønn av Harumaf, rett overfor sitt eget hus. Ved siden av ham arbeidet Hattusj, sønn av Hasjabnja."
+    "text": "Ved siden av dem arbeidet Jedaja, sønn av Harumaf, rett overfor sitt eget hus. Ved siden av ham arbeidet Hattusj, sønn av Hasjabnja.",
+    "versions": [
+      {
+        "text": "Ved siden av ham arbeidet Jedaja, sønn av Harumaf, rett overfor sitt eget hus. Ved siden av ham arbeidet Hattusj, sønn av Hasjabnja.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Det sto «Ved siden av ham arbeidet Jedaja», men grunnteksten har flertall her: «ved siden av dem».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 16,
@@ -153,13 +178,20 @@
     "bookId": 16,
     "chapterId": 3,
     "verseId": 22,
-    "text": "Etter ham arbeidet prestene som bodde i Jordansletten.",
+    "text": "Etter ham arbeidet prestene som bodde på Jordansletten.",
     "versions": [
       {
         "text": "Etter ham arbeidet prestene som bodde i Jordan-sletten.",
         "type": "error",
         "severity": "minor",
         "explanation": "'Jordansletten' er normalt skrevet som ett sammensatt ord på norsk, ikke 'Jordan-sletten' med bindestrek."
+      },
+      {
+        "text": "Etter ham arbeidet prestene som bodde i Jordansletten.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det sto «i Jordansletten», men på norsk heter det å bo «på» en slette.",
+        "alternative": false
       }
     ]
   },

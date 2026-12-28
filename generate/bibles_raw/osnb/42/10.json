@@ -51,7 +51,7 @@
     "bookId": 42,
     "chapterId": 10,
     "verseId": 9,
-    "text": "Helbred de syke der, og si til dem: «Guds rike er kommet nær til dere.»»",
+    "text": "Helbred de syke der, og si til dem: «Guds rike er kommet nær til dere.»",
     "versions": [
       {
         "text": "Helbred de syke der, og si til dem: Guds rike er kommet nær til dere.",
@@ -62,6 +62,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "This verse contains a quote within a quote (Jesus speaking, then telling them what to say). The inner quote has its own quotation marks, but since the outer speech from verse 2 onwards uses «», the nesting may need review. However, this is a very minor formatting consideration and the current version is acceptable as-is. Skipping this."
+      },
+      {
+        "text": "Helbred de syke der, og si til dem: «Guds rike er kommet nær til dere.»»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det sto to avsluttende anførselstegn etter «nær til dere.»», slik at Jesu tale ble lukket for tidlig. Talen fortsetter til og med vers 16.",
+        "alternative": false
       }
     ]
   },
@@ -125,7 +132,16 @@
     "bookId": 42,
     "chapterId": 10,
     "verseId": 16,
-    "text": "Den som hører dere, hører meg, og den som forkaster dere, forkaster meg. Men den som forkaster meg, forkaster ham som har sendt meg."
+    "text": "Den som hører dere, hører meg, og den som forkaster dere, forkaster meg. Men den som forkaster meg, forkaster ham som har sendt meg.»",
+    "versions": [
+      {
+        "text": "Den som hører dere, hører meg, og den som forkaster dere, forkaster meg. Men den som forkaster meg, forkaster ham som har sendt meg.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Jesu tale, som åpner i vers 2, slutter her, men det manglet et avsluttende anførselstegn etter «sendt meg.»",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,

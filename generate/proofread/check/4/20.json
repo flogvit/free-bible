@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:25:48.179Z",
+ "signature": "9cb863e1212155a1",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 14,
+    "quote": "bodbærarar",
+    "replacement": "bodberarar",
+    "type": "grammar",
+    "reason": "Nynorsk skriv «bodberar» (av «bera»); «-bærar» er bokmålsprega og ikkje rett nynorsk form."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "tok staven framfor Herrens åsyn",
+    "replacement": "tok staven frå plassen sin framfor Herrens åsyn",
+    "type": "error",
+    "reason": "Grunnteksten seier at Moses tok staven bort «frå» staden framfor Herren (מִלִּפְנֵי), men «frå» manglar, så det ser ut som han berre tok han medan han stod der."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    1
+   ],
+   "verse": "Moses tok staven frå Herrens åsyn, slik Herren hadde befalt han.",
+   "type": "error",
+   "reason": "Grunnteksten seier at Moses tok staven bort frå staden framfor Herren. «Tok staven framfor Herrens åsyn» mangla «frå» og sa berre kvar han stod då han tok staven.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    2
+   ],
+   "verse": "Moses sende bodberarar frå Kadesj til kongen i Edom: «Så seier bror din Israel: Du kjenner alle dei lidingane som har råka oss.",
+   "type": "grammar",
+   "reason": "«Bodbærarar» er ikkje rett nynorsk. Ordet kjem av «bera» og heiter «bodberar», i fleirtal «bodberarar».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:25:48.184Z",
+ "appliedSignature": "ff1c7523ca725231"
+}

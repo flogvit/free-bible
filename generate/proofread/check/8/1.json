@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:06:27.086Z",
+ "signature": "1f16dc232dc6eb15",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 20,
+    "quote": "gjort livet bittert",
+    "replacement": "gjort livet svært bittert",
+    "type": "error",
+    "reason": "Forsterkinga «מְאֹד» (svært, mykje) i grunnteksten er utelaten."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "gjera det same med meg og meir til",
+    "replacement": "gjera så med meg og meir til",
+    "type": "error",
+    "reason": "Grunnteksten har eidsformelen «slik gjere Herren med meg og endå meir»; «det same» legg til ei samanlikning som ikkje står der."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "gjort livet bittert",
+    "replacement": "gjort livet svært bittert",
+    "type": "error",
+    "reason": "Forsterkinga «svært» (מְאֹד) i grunnteksten er utelaten."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Ho sa til dei: «Kall meg ikkje Noomi, kall meg Mara, for Den Allmektige har gjort livet svært bittert for meg.",
+   "type": "error",
+   "reason": "I «gjort livet bittert» mangla forsterkinga som står i grunnteksten (hebraisk «me'od», 'svært'). No står det «svært bittert».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 17: «gjera det same med meg og meir til» → «gjera så med meg og meir til»: Grunnteksten har eidsformelen «slik gjere Herren med meg og endå meir»; «det same» legg til ei samanlikning som ikkje står der."
+ ],
+ "appliedAt": "2026-12-28T14:09:49.643Z",
+ "appliedSignature": "86cdd1a0ffdc8d34"
+}

@@ -1,0 +1,136 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:31:38.595Z",
+ "signature": "7cf1cbf1bea219fd",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 17,
+    "quote": "folkeslagene, helt",
+    "replacement": "folkeslagene, alle sammen, helt",
+    "type": "error",
+    "reason": "Ordet for «alle sammen» (yachdav) i grunnteksten er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 17,
+    "quote": "stangast han folka ned",
+    "replacement": "stangar han folka ned",
+    "type": "grammar",
+    "reason": "«Stangast» er resiprok st-form (stanga kvarandre) og kan ikkje ta objekt; her trengst presens «stangar»."
+   },
+   {
+    "verseId": 26,
+    "quote": "i sin velde",
+    "replacement": "i sitt velde",
+    "type": "grammar",
+    "reason": "«Velde» er inkjekjønn, så eigedomsordet skal vera «sitt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "Alle dine heilage",
+    "replacement": "Alle hans heilage",
+    "type": "error",
+    "reason": "Grunnteksten har «hans hellige» (tredje person), ikke «dine»."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "stangast",
+    "replacement": "stangar",
+    "type": "grammar",
+    "reason": "S-forma «stangast» er gjensidig og kan ikke ta objekt; her kreves presens «stangar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "ei løveunge",
+    "replacement": "ein løveunge",
+    "type": "grammar",
+    "reason": "«Unge» er hankjønn på nynorsk, så artikkelen skal være «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "slåane",
+    "replacement": "slåene",
+    "type": "grammar",
+    "reason": "«Slå» (stengsel) er hunkjønn og heter «slåene» i bestemt form flertall."
+   },
+   {
+    "text": "nn",
+    "verseId": 26,
+    "quote": "i sin velde",
+    "replacement": "i sitt velde",
+    "type": "grammar",
+    "reason": "«Velde» er intetkjønn, så eiendomsordet skal være «sitt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "Han driv fienden bort framfor deg og seier",
+    "replacement": "Han dreiv fienden bort framfor deg og sa",
+    "type": "error",
+    "reason": "Grunnteksten har fortid («drev bort» og «sa»), ikke presens."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 17,
+   "confirmed": [
+    1
+   ],
+   "verse": "Som den førstefødte okse er han herlig, hans horn er som villoksens horn. Med dem stanger han folkeslagene, alle sammen, helt til jordens ender. Slik er Efraims titusener, slik er Manasses tusener.",
+   "type": "error",
+   "reason": "I «stanger han folkeslagene, helt til jordens ender» manglet det hebraiske ordet for «alle sammen» (yachdav). Det er nå tatt med.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Som den fyrstefødde oksen er hans herlegdom, og horna hans er som horn av villokse. Med dei stangar han folka ned, alle til endane av jorda. Slik er Efraims titusental, slik er Manasses tusental.",
+   "type": "grammar",
+   "reason": "«Stangast» tyder å stanga kvarandre og kan ikkje ha objekt. I «stangast han folka ned» må det difor heita «stangar».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    5
+   ],
+   "verse": "Om Dan sa han: Dan er ein løveunge som spring fram frå Basan.",
+   "type": "grammar",
+   "reason": "«Løveunge» er hankjønn, så «ei løveunge» var feil. Det skal heita «ein løveunge».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    6
+   ],
+   "verse": "Av jern og bronse er slåene dine, og styrken din skal vara så lenge du lever.",
+   "type": "grammar",
+   "reason": "«Slåane» er feil bøying. «Slå» (stengsel) er hokjønn og heiter «slåene» i bunden form fleirtal.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 3: «Alle dine heilage» → «Alle hans heilage»: Grunnteksten har «hans hellige» (tredje person), ikke «dine».",
+  "nn 26: «i sin velde» → «i sitt velde»: «Velde» er inkjekjønn, så eigedomsordet skal vera «sitt».",
+  "nn 26: «i sin velde» → «i sitt velde»: «Velde» er intetkjønn, så eiendomsordet skal være «sitt».",
+  "nn 27: «Han driv fienden bort framfor deg og seier» → «Han dreiv fienden bort framfor deg og sa»: Grunnteksten har fortid («drev bort» og «sa»), ikke presens."
+ ],
+ "appliedAt": "2026-12-28T14:31:38.599Z",
+ "appliedSignature": "2270292ba09f9068"
+}

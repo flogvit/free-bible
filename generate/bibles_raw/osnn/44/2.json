@@ -111,7 +111,7 @@
     "bookId": 44,
     "chapterId": 2,
     "verseId": 17,
-    "text": "'I dei siste dagane, seier Gud, vil eg ausa ut av Anden min over alt kjøt. Sønene og døtrene dykkar skal profetera, dei unge mennene dykkar skal sjå syner, og dei eldste mellom dykk skal drøyma draumar.'",
+    "text": "'I dei siste dagane, seier Gud, vil eg ausa ut av Anden min over alt kjøt. Sønene og døtrene dykkar skal profetera, dei unge mennene dykkar skal sjå syner, og dei eldste mellom dykk skal drøyma draumar.",
     "versions": [
       {
         "text": "'I dei siste dagane, seier Gud, vil eg ausa ut av Anden min over alt kjøt. Sønene og døtrene dykkar skal profetera, dei unge mennene dykkar skal sjå syner, og dei gamle mellom dykk skal ha draumar.",
@@ -122,6 +122,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "Verset manglar avsluttande hermeteikn (apostrof) for sitatet som byrjar i dette verset. Sitatet frå Joel held fram over fleire vers, men den innleiande apostrofen i byrjinga av vers 17 krev ei avslutning. Sjå vers 21 der avsluttande apostrof er sett – dette er korrekt. Ingen endring naudsynt her ved nærare ettersyn."
+      },
+      {
+        "text": "'I dei siste dagane, seier Gud, vil eg ausa ut av Anden min over alt kjøt. Sønene og døtrene dykkar skal profetera, dei unge mennene dykkar skal sjå syner, og dei eldste mellom dykk skal drøyma draumar.'",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Sluttteiknet etter «drøyma draumar.'» stod feil. Sitatet frå Joel held fram og vert først avslutta i vers 21.",
+        "alternative": false
       }
     ]
   },
@@ -213,7 +220,16 @@
     "bookId": 44,
     "chapterId": 2,
     "verseId": 30,
-    "text": "Men han var ein profet og visste at Gud med eid hadde lova å setja ein av etterkomarane hans på trona hans."
+    "text": "Men han var ein profet og visste at Gud med eid hadde lova han å setja ein av etterkomarane hans på trona hans.",
+    "versions": [
+      {
+        "text": "Men han var ein profet og visste at Gud med eid hadde lova å setja ein av etterkomarane hans på trona hans.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«hadde lova å setja» utelét kven lovnaden vart gjeven til. Grunnteksten seier at Gud svor eiden til David sjølv: «lova han».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 44,

@@ -107,13 +107,20 @@
     "bookId": 3,
     "chapterId": 7,
     "verseId": 14,
-    "text": "Av dette skal han bera fram éi av kvar type offergåve som ei løftegåve til Herren. Det skal tilhøyra den presten som sprengar blodet av fredofferet.",
+    "text": "Av dette skal han bera fram éi av kvar type offergåve som ei løftegåve til Herren. Det skal tilhøyra den presten som sprenger blodet av fredofferet.",
     "versions": [
       {
         "text": "Av dette skal han bera fram éin del av kvar offergåve som ei gåve til Herren. Det skal tilhøyra den presten som sprengar blodet av fredofferet.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske אֶחָד מִכָּל־קָרְבָּן tyder 'éi av kvar offergåve' (dvs. éi av kvart slag), ikkje 'éin del av kvar'. Dessutan er תְּרוּמָה (terumah) eit spesifikt omgrep som tyder 'løftegåve/avløftingsgåve', ikkje berre 'gåve'."
+      },
+      {
+        "text": "Av dette skal han bera fram éi av kvar type offergåve som ei løftegåve til Herren. Det skal tilhøyra den presten som sprengar blodet av fredofferet.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«sprengar» er ikkje ei presensform av verbet. Det heiter «sprenger».",
+        "alternative": false
       }
     ]
   },
@@ -121,7 +128,16 @@
     "bookId": 3,
     "chapterId": 7,
     "verseId": 15,
-    "text": "Kjøtet av takkofferet skal etast same dagen som det blir bore fram. Ingenting skal liggja att til morgonen."
+    "text": "Kjøtet av takkofferet, som er eit fredoffer, skal etast same dagen som det blir bore fram. Ingenting skal liggja att til morgonen.",
+    "versions": [
+      {
+        "text": "Kjøtet av takkofferet skal etast same dagen som det blir bore fram. Ingenting skal liggja att til morgonen.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Kjøtet av takkofferet» utelét ordet for fredoffer, som står i grunnteksten. Takkofferet er der nemnt som eit slag fredoffer.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 3,
@@ -259,13 +275,20 @@
     "bookId": 3,
     "chapterId": 7,
     "verseId": 35,
-    "text": "Dette er den salva delen til Aron og sønene hans av Herrens eldoffer, frå den dagen dei vart førte fram til å gjera presteteneste for Herren.",
+    "text": "Dette er salvingsdelen til Aron og sønene hans av Herrens eldoffer, frå den dagen dei vart førte fram til å gjera presteteneste for Herren.",
     "versions": [
       {
         "text": "Dette er den delen av Herrens eldoffer som tilhøyrer Aron og sønene hans, frå den dagen dei vart førte fram til å gjera presteteneste for Herren.",
         "type": "error",
         "severity": "major",
         "explanation": "Det hebraiske מִשְׁחַת (mishchat) kjem frå rota משׁח ('salva') og tyder 'den salva delen' eller 'den delen som er knytt til salvinga'. Omsetjinga droppar denne viktige referansen til salving, som er sentral i teksten."
+      },
+      {
+        "text": "Dette er den salva delen til Aron og sønene hans av Herrens eldoffer, frå den dagen dei vart førte fram til å gjera presteteneste for Herren.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«den salva delen» sa at sjølve delen var salva. Grunnteksten talar om den delen Aron og sønene hans får fordi dei er salva.",
+        "alternative": false
       }
     ]
   },

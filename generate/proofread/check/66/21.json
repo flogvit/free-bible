@@ -1,0 +1,98 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:16:09.158Z",
+ "signature": "b9d75368bec3e51a",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 19,
+    "quote": "kalkedon",
+    "replacement": "kalsedon",
+    "type": "grammar",
+    "reason": "Feil skrivemåte: edelsteinen heter «kalsedon» på bokmål, mens «Kalkedon» er navnet på en by."
+   },
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "kalkedon",
+    "replacement": "kalsedon",
+    "type": "grammar",
+    "reason": "Edelsteinen skrives «kalsedon» i dagens bokmål."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "Glansen hennar",
+    "replacement": "Glansen hans",
+    "type": "grammar",
+    "reason": "«Byen» er hankjønn, så eigedomsordet må vera «hans», ikkje «hennar»."
+   },
+   {
+    "verseId": 14,
+    "quote": "stod namna",
+    "replacement": "stod dei tolv namna",
+    "type": "error",
+    "reason": "Talordet «tolv» framfor «namna» (δώδεκα ὀνόματα) er utelate."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "Glansen hennar",
+    "replacement": "Glansen frå byen",
+    "type": "grammar",
+    "reason": "«Byen» er hankjønn på nynorsk, så «hennar» har feil kjønn; «hans» ville her kunne misforstås som Guds."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "alnar",
+    "replacement": "alner",
+    "type": "grammar",
+    "reason": "Flertall av «alen» er «alner» på nynorsk, ikke «alnar»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Grunnsteinene i byens mur var prydet med alle slags edelstener: Den første grunnsteinen var jaspis, den andre safir, den tredje kalsedon, den fjerde smaragd,",
+   "type": "grammar",
+   "reason": "Edelsteinen var skrevet «kalkedon», men heter «kalsedon» på bokmål.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    4
+   ],
+   "verse": "Byen hadde Guds herlegdom. Glansen frå byen var lik den dyraste edelstein, som ein krystallklår jaspisstein.",
+   "type": "grammar",
+   "reason": "«Glansen hennar» viste til «byen», som er hankjønn, så «hennar» hadde feil kjønn. «Glansen frå byen» gjer det klårt at det er byen som strålar.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    6
+   ],
+   "verse": "Han målte muren til hundre og førtifire alner etter menneskeleg mål, som òg er engelens mål.",
+   "type": "grammar",
+   "reason": "«alnar» er feil bøying. «Alen» er hokjønn og heiter «alner» i fleirtal på nynorsk.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 11: «Glansen hennar» → «Glansen hans»: «Byen» er hankjønn, så eigedomsordet må vera «hans», ikkje «hennar».",
+  "nn 14: «stod namna» → «stod dei tolv namna»: Talordet «tolv» framfor «namna» (δώδεκα ὀνόματα) er utelate."
+ ],
+ "appliedAt": "2026-12-28T16:16:09.182Z",
+ "appliedSignature": "b4c53dc4576be78c"
+}

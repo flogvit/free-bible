@@ -1,0 +1,42 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:40:50.076Z",
+ "signature": "1a21ab288f44cd59",
+ "findings": {
+  "en": [
+   {
+    "verseId": 16,
+    "quote": "\"I, Jesus, have sent",
+    "replacement": "I, Jesus, have sent",
+    "type": "grammar",
+    "reason": "The speech opened in verse 12 is never closed before this second opening quotation mark, so the marks are unbalanced within one continuous speech."
+   },
+   {
+    "verseId": 13,
+    "quote": "the Beginning and the End.",
+    "replacement": "the Beginning and the End.\"",
+    "type": "grammar",
+    "reason": "The speech opened in verse 12 is never closed before a new speech opens in verse 16, so a closing quotation mark is missing here.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 16,
+   "confirmed": [
+    2
+   ],
+   "verse": "I, Jesus, have sent my angel to testify to you about these things for the churches. I am the Root and the Offspring of David, the bright Morning Star.\"",
+   "type": "grammar",
+   "reason": "The speech that opens in verse 12 (\"See, I am coming soon\") runs on through verse 16, so the second opening quotation mark before \"I, Jesus, have sent\" was one too many. The speech now opens once and closes once.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 13: «the Beginning and the End.» → «the Beginning and the End.\"»: The speech opened in verse 12 is never closed before a new speech opens in verse 16, so a closing quotation mark is missing here."
+ ],
+ "appliedAt": "2026-12-28T16:40:50.076Z",
+ "appliedSignature": "b7c3343b72ba3501"
+}

@@ -171,11 +171,18 @@
     "bookId": 19,
     "chapterId": 89,
     "verseId": 23,
-    "text": "Ingen fiende skal krevja gjeld av han, og ingen urettferdig son skal plaga han.",
+    "text": "Ingen fiende skal krevja gjeld av han, og ingen urettferdig skal plaga han.",
     "versions": [
       {
         "text": "Ingen fiende skal lura han, og ingen urettferdig mann skal kua han.",
         "explanation": "Verbet 'יַשִּׁא' (frå נשא) i denne konteksten tyder 'krevja gjeld/tribute' meir enn 'lura'. Og 'בֶן־עַוְלָה' er bokstavleg 'urettferds son' (ikkje berre 'urettferdig mann'). Verbet 'יְעַנֶּנּוּ' tyder 'plaga/undertrykkja', som er sterkare enn 'kua'."
+      },
+      {
+        "text": "Ingen fiende skal krevja gjeld av han, og ingen urettferdig son skal plaga han.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Det stod «ingen urettferdig son», som om det var tale om ein son. Det hebraiske uttrykket «son av urett» tyder eit urettferdig menneske.",
+        "alternative": false
       }
     ]
   },
@@ -207,7 +214,16 @@
     "bookId": 19,
     "chapterId": 89,
     "verseId": 28,
-    "text": "Ja, eg vil gjera han til førstefødde, den høgste mellom kongane på jorda."
+    "text": "Ja, eg vil gjera han til den førstefødde, den høgste mellom kongane på jorda.",
+    "versions": [
+      {
+        "text": "Ja, eg vil gjera han til førstefødde, den høgste mellom kongane på jorda.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det stod «til førstefødde» utan artikkel. Den bundne forma «førstefødde» i eintal krev «den» framfor seg.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -291,7 +307,16 @@
     "bookId": 19,
     "chapterId": 89,
     "verseId": 42,
-    "text": "Alle som går forbi på vegen, plyndrar han. Han er vorte til spott for grannane sine."
+    "text": "Alle som går forbi på vegen, plyndrar han. Han er vorten til spott for grannane sine.",
+    "versions": [
+      {
+        "text": "Alle som går forbi på vegen, plyndrar han. Han er vorte til spott for grannane sine.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det stod «Han er vorte», men «vorte» er inkjekjønnsform etter «er». Når subjektet er «han», skal det heita «vorten».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 19,

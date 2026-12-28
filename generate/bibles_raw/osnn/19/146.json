@@ -37,7 +37,7 @@
     "bookId": 19,
     "chapterId": 146,
     "verseId": 4,
-    "text": "Når anda fer ut, vender mennesket attende til jorda si. Den dagen går alle tankane deira til grunne.",
+    "text": "Når anda fer ut, vender mennesket attende til jorda si. Den dagen går alle tankane hans til grunne.",
     "versions": [
       {
         "text": "Når anda fer ut, vender han attende til jorda si. Den dagen går alle planane hans til grunne.",
@@ -48,6 +48,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "The Hebrew עֶשְׁתֹּנֹתָיו (eshtonotav) means 'thoughts/intentions' rather than 'plans'. 'Tankane' (thoughts) is a more accurate rendering. The word refers to the thoughts and considerations that cease at death, not necessarily structured plans."
+      },
+      {
+        "text": "Når anda fer ut, vender mennesket attende til jorda si. Den dagen går alle tankane deira til grunne.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«tankane deira» stod i fleirtal, men viser til eintalsordet «mennesket». Grunnteksten har òg eintal: «tankane hans».",
+        "alternative": false
       }
     ]
   },
@@ -61,11 +68,18 @@
     "bookId": 19,
     "chapterId": 146,
     "verseId": 6,
-    "text": "Han som skapte himmel og jord, havet og alt som er i det, han som held truskap for alltid.",
+    "text": "Han som skapte himmel og jord, havet og alt som er i dei, han som held truskap for alltid.",
     "versions": [
       {
         "text": "Han som skapte himmel og jord, havet og alt som er i dei, han som held truskap for alltid.",
         "explanation": "The pronoun 'dei' (them) should be 'det' (it) since the immediate antecedent is 'havet' (the sea, neuter singular). The Hebrew בָּם refers back to 'the sea and all that is in it'."
+      },
+      {
+        "text": "Han som skapte himmel og jord, havet og alt som er i det, han som held truskap for alltid.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«alt som er i det» viste berre til havet. Grunnteksten har fleirtal, «i dei», og femner om himmel, jord og hav.",
+        "alternative": false
       }
     ]
   },

@@ -1,0 +1,63 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:13:58.854Z",
+ "signature": "c1a53a97010787b2",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 28,
+    "quote": "Set opp løna di for meg",
+    "replacement": "Fastset løna di",
+    "type": "error",
+    "reason": "«Setja opp løna» tyder å auka løna, medan grunnteksten seier at Jakob skal fastsetja kva løna skal vera."
+   },
+   {
+    "text": "nn",
+    "verseId": 30,
+    "quote": "kvar eg gjekk",
+    "replacement": "overalt der eg gjekk",
+    "type": "grammar",
+    "reason": "«Kvar» kan ikkje stå åleine som relativt stadadverb her; det må heita «overalt der» eller «kvar eg så»."
+   },
+   {
+    "text": "nn",
+    "verseId": 40,
+    "quote": "sin eigen flokk",
+    "replacement": "sine eigne flokkar",
+    "type": "error",
+    "reason": "Grunnteksten har fleirtal (flokkar), og eintal samsvarar heller ikkje med «dei» seinare i setninga."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 28,
+   "confirmed": [
+    1
+   ],
+   "verse": "Og han sa: «Fastset løna di, så skal eg gje deg henne.»",
+   "type": "error",
+   "reason": "«Set opp løna di» vert lett forstått som at løna skal aukast. Grunnteksten seier at Jakob sjølv skal fastsetja kva løna skal vera.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 40,
+   "confirmed": [
+    3
+   ],
+   "verse": "Jakob skilde ut lamma og lét dyra sjå mot dei stripete og alle dei mørke i flokken til Laban. Han heldt sine eigne flokkar for seg sjølv og blanda dei ikkje med dyra til Laban.",
+   "type": "error",
+   "reason": "«Sin eigen flokk» stod i eintal, men grunnteksten har fleirtal, «flokkar». Eintalet passa heller ikkje med «dei» i «blanda dei ikkje».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 30: «kvar eg gjekk» → «overalt der eg gjekk»: «Kvar» kan ikkje stå åleine som relativt stadadverb her; det må heita «overalt der» eller «kvar eg så»."
+ ],
+ "appliedAt": "2026-12-28T14:13:58.858Z",
+ "appliedSignature": "113afa3b5b4c0e18"
+}

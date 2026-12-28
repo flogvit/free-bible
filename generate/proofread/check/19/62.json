@@ -1,0 +1,88 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:08:54.324Z",
+ "signature": "7cd06927c48f5600",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 10,
+    "quote": "enn et pust",
+    "replacement": "enn en pust",
+    "type": "grammar",
+    "reason": "Substantivet «pust» har hankjønn tidligere i samme vers («en pust»), så artikkelen «et» gir kjønnsblanding."
+   },
+   {
+    "verseId": 12,
+    "quote": "At makten",
+    "replacement": "at makten",
+    "type": "grammar",
+    "reason": "Etter kolon skal det være liten forbokstav når det følger en leddsetning og ikke en hel setning."
+   },
+   {
+    "text": "nb",
+    "verseId": 10,
+    "quote": "enn et pust",
+    "replacement": "enn en pust",
+    "type": "grammar",
+    "reason": "«Pust» står som hankjønn («en pust») først i verset og som intetkjønn her; samme ord må ha samme kjønn."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "fåfengt von",
+    "replacement": "fåfengd von",
+    "type": "grammar",
+    "reason": "«Von» er hokjønn, så adjektivet skal ikkje stå i inkjekjønnsforma «fåfengt», men heite «fåfengd»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "fåfengt von",
+    "replacement": "fåfengd von",
+    "type": "grammar",
+    "reason": "«Von» er hunkjønn, så adjektivet skal ha formen «fåfengd», ikke intetkjønnsformen «fåfengt»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 10,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Bare en pust er menneskers barn, en løgn er fornemme menns sønner. På vektskålen stiger de opp, de er lettere enn en pust, alle sammen.",
+   "type": "grammar",
+   "reason": "«Pust» sto både som hankjønn («en pust») og som intetkjønn («et pust») i samme vers. Nå er ordet hankjønn begge steder.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    3
+   ],
+   "verse": "Én gang har Gud talt, to ganger har jeg hørt det: at makten tilhører Gud.",
+   "type": "grammar",
+   "reason": "«At makten tilhører Gud» er en leddsetning og ikke en hel setning, og skal derfor ha liten forbokstav etter kolon.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Set ikkje lit til utpressing, og bygg ikkje fåfengd von på ran. Når rikdom veks, fest ikkje hjartet til han.",
+   "type": "grammar",
+   "reason": "«Von» er hokjønn, men adjektivet stod i inkjekjønn: «fåfengt von». Rett form er «fåfengd von».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:08:54.326Z",
+ "appliedSignature": "231fc10399430ab9"
+}

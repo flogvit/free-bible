@@ -1,0 +1,58 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:25:13.134Z",
+ "signature": "1a470f924b6437ec",
+ "findings": {
+  "en": [
+   {
+    "verseId": 5,
+    "quote": "The righteous hates",
+    "replacement": "The righteous hate",
+    "type": "grammar",
+    "reason": "\"The righteous\" used as a noun takes a plural verb in current standard American English, as in verse 21 (\"the righteous are rewarded\")."
+   },
+   {
+    "verseId": 5,
+    "quote": "the wicked brings on himself",
+    "replacement": "the wicked bring on themselves",
+    "type": "grammar",
+    "reason": "\"The wicked\" used as a noun is plural in current standard American English and needs a plural verb and pronoun."
+   },
+   {
+    "verseId": 25,
+    "quote": "The righteous eats his fill",
+    "replacement": "The righteous eat their fill",
+    "type": "grammar",
+    "reason": "\"The righteous\" used as a noun is plural in current standard American English and needs a plural verb and pronoun, as in verse 21."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 5,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "The righteous hate falsehood, but the wicked bring on themselves stench and shame.",
+   "type": "grammar",
+   "reason": "\"The righteous\" and \"the wicked\" used as nouns for people are plural in standard American English, so \"hates\" and \"brings on himself\" did not agree with them.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 25,
+   "confirmed": [
+    3
+   ],
+   "verse": "The righteous eat their fill, but the belly of the wicked goes hungry.",
+   "type": "grammar",
+   "reason": "\"The righteous\" used as a noun for people is plural in standard American English, so \"eats his fill\" did not agree with it.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:25:13.135Z",
+ "appliedSignature": "86cf574f887b7458"
+}

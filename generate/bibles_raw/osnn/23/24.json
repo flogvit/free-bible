@@ -9,13 +9,20 @@
     "bookId": 23,
     "chapterId": 24,
     "verseId": 2,
-    "text": "Det går folket som presten, tenaren som herren hans, tenestejenta som frua hennar, kjøparen som seljaren, långivaren som låntagaren, den som driv inn gjeld, som den som skuldar.",
+    "text": "Det går folket som presten, tenaren som herren hans, tenestejenta som frua hennar, kjøparen som seljaren, långivaren som låntakaren, den som driv inn gjeld, som den som skuldar.",
     "versions": [
       {
         "text": "Det går folket som presten, tenaren som herren hans, tenestejenta som frua hennar, kjøparen som seljaren, långivaren som låntagaren, kreditoren som skyldnaren.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Verset har tre par med økonomiske relasjonar. Dei to siste para i hebraisk er: (1) מַלְוֶה/לֹוֶה = långivar/låntakar og (2) נֹשֶׁה/אֲשֶׁר נֹשֶׁא בוֹ = den som driv inn gjeld / den som skuldar. Omsetjinga brukar 'kreditor/skyldnar' som er svært nært 'långivar/låntakar'. Ei tydelegare differensiering gjev betre att det hebraiske poenget med ulike roller."
+      },
+      {
+        "text": "Det går folket som presten, tenaren som herren hans, tenestejenta som frua hennar, kjøparen som seljaren, långivaren som låntagaren, den som driv inn gjeld, som den som skuldar.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Låntagaren» er ikkje ei nynorsk form. På nynorsk heiter det «låntakaren».",
+        "alternative": false
       }
     ]
   },
@@ -171,12 +178,30 @@
     "bookId": 23,
     "chapterId": 24,
     "verseId": 22,
-    "text": "Dei skal samlast som fangar i ei brønn og stengjast inne i fengsel, og etter mange dagar skal dei få sin dom."
+    "text": "Dei skal samlast som fangar i ein brønn og stengjast inne i fengsel, og etter mange dagar skal dei få sin dom.",
+    "versions": [
+      {
+        "text": "Dei skal samlast som fangar i ei brønn og stengjast inne i fengsel, og etter mange dagar skal dei få sin dom.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Brønn» er hankjønn, så «ei brønn» var feil. Det heiter «ein brønn».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 23,
     "chapterId": 24,
     "verseId": 23,
-    "text": "Månen skal blygjast og sola skjemmast, for Herren over hærskarane skal vera konge på Sion-fjellet og i Jerusalem, og framfor dei eldste skal det vera herlegdom."
+    "text": "Månen skal blygjast og sola skjemmast, for Herren over hærskarane skal vera konge på Sion-fjellet og i Jerusalem, og framfor dei eldste hans skal det vera herlegdom.",
+    "versions": [
+      {
+        "text": "Månen skal blygjast og sola skjemmast, for Herren over hærskarane skal vera konge på Sion-fjellet og i Jerusalem, og framfor dei eldste skal det vera herlegdom.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten seier «hans eldste», altså Herrens eigne eldste. «Dei eldste» utelét «hans».",
+        "alternative": false
+      }
+    ]
   }
 ]

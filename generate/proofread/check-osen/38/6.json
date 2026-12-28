@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:33:06.230Z",
+ "signature": "cc7b9002f2d8b5e1",
+ "findings": {
+  "en": [
+   {
+    "verseId": 6,
+    "quote": "land of the south.",
+    "replacement": "land of the south.\"",
+    "type": "grammar",
+    "reason": "The angel's speech opened in verse 5 is never closed, although verse 7 returns to narration and opens a new speech."
+   },
+   {
+    "verseId": 6,
+    "quote": "the land of the south.",
+    "replacement": "the land of the south.\"",
+    "type": "grammar",
+    "reason": "The angel's speech opened in verse 5 is never closed, although verse 7 returns to narration.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 6,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "The chariot with the black horses goes toward the land of the north, the white ones go out after them, and the dappled ones go toward the land of the south.\"",
+   "type": "grammar",
+   "reason": "The angel's speech that opens in verse 5 was never closed, although verse 7 returns to narration. A closing quotation mark was missing after \"the land of the south.\"",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:33:06.235Z",
+ "appliedSignature": "8beaf0c7a24b5d7d"
+}

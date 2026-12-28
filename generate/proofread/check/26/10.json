@@ -1,0 +1,124 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:36:03.465Z",
+ "signature": "895e24e7d7491bf4",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 1,
+    "quote": "se – over hodene",
+    "replacement": "se – på hvelvingen over hodene",
+    "type": "error",
+    "reason": "Hvelvingen (הָרָקִיעַ) som var over hodene på kjerubene, er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "over hodene på kjerubene",
+    "replacement": "på hvelvingen over hodene på kjerubene",
+    "type": "error",
+    "reason": "«Hvelvingen» (הָרָקִיעַ) i grunnteksten er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "over hovudet til kjerubane",
+    "replacement": "på kvelvingen over hovudet til kjerubane",
+    "type": "error",
+    "reason": "«Kvelvingen» (הָרָקִיעַ) i grunnteksten er utelaten i omsetjinga."
+   },
+   {
+    "verseId": 1,
+    "quote": "ein trone",
+    "replacement": "ei trone",
+    "type": "grammar",
+    "reason": "«Trone» er hokjønn på nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "verseId": 14,
+    "quote": "andletet til ein okse",
+    "replacement": "andletet til ein kjerub",
+    "type": "error",
+    "reason": "Grunnteksten har «kjerub» (הַכְּרוּב), ikkje «okse»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "over hovudet til kjerubane",
+    "replacement": "på kvelvinga over hovudet til kjerubane",
+    "type": "error",
+    "reason": "«Kvelvinga» (הָרָקִיעַ) i grunnteksten er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "ein okse",
+    "replacement": "ein kjerub",
+    "type": "error",
+    "reason": "Grunnteksten har «kjerub» (הַכְּרוּב), ikke «okse»."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "medan eg såg på, og hjula følgde med dei.",
+    "replacement": "medan eg såg på. Då dei drog ut, følgde hjula med dei.",
+    "type": "error",
+    "reason": "Leddet «da de dro ut» (בְּצֵאתָם) er utelatt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Jeg så, og se – på hvelvingen over hodene på kjerubene var det noe som lignet en safirstein, som en trone å se til, synlig over dem.",
+   "type": "error",
+   "reason": "Den gamle teksten hadde bare «over hodene på kjerubene» og utelot hvelvingen, som grunnteksten nevner uttrykkelig.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    3,
+    4,
+    5
+   ],
+   "verse": "Eg såg, og sjå, på kvelvinga over hovudet til kjerubane var det noko som likna ein safirstein, forma som ei trone, synleg over dei.",
+   "type": "error",
+   "reason": "Den gamle teksten hadde berre «over hovudet til kjerubane» og utelet kvelvinga, som grunnteksten nemner uttrykkeleg. «Ein trone» er òg retta, for «trone» er hokjønn på nynorsk.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Kvart vesen hadde fire andlet: Det første var andletet til ein kjerub, det andre var andletet til eit menneske, det tredje var andletet til ei løve, og det fjerde var andletet til ein ørn.",
+   "type": "error",
+   "reason": "Den gamle teksten hadde «andletet til ein okse», men grunnteksten seier «kjerub» her. Oksen høyrer til skildringa i kapittel 1.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    8
+   ],
+   "verse": "Kjerubane lyfte vengjene sine og steig opp frå jorda medan eg såg på. Då dei drog ut, følgde hjula med dei. Dei stansa ved opninga til den austre porten til Herrens hus, og herlegdomen til Israels Gud var over dei.",
+   "type": "error",
+   "reason": "Den gamle teksten hadde «medan eg såg på, og hjula følgde med dei» og utelet at dette hende då kjerubane drog ut, slik grunnteksten seier.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:36:03.467Z",
+ "appliedSignature": "52140fd142fe5761"
+}

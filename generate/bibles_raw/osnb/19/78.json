@@ -135,13 +135,31 @@
     "bookId": 19,
     "chapterId": 78,
     "verseId": 19,
-    "text": "De talte mot Gud og sa: «Kan Gud dekke bord i ørkenen?»"
+    "text": "De talte mot Gud og sa: «Kan Gud dekke bord i ørkenen?",
+    "versions": [
+      {
+        "text": "De talte mot Gud og sa: «Kan Gud dekke bord i ørkenen?»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Talen fortsetter i vers 20, men anførselstegnet ble lukket allerede etter «ørkenen?». Sitatet skal først lukkes i slutten av vers 20.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 19,
     "chapterId": 78,
     "verseId": 20,
-    "text": "«Se, han slo på klippen så vannet fløt og bekkene strømmet. Men kan han også gi brød? Kan han skaffe kjøtt til sitt folk?»"
+    "text": "Se, han slo på klippen så vannet fløt og bekkene strømmet. Men kan han også gi brød? Kan han skaffe kjøtt til sitt folk?»",
+    "versions": [
+      {
+        "text": "«Se, han slo på klippen så vannet fløt og bekkene strømmet. Men kan han også gi brød? Kan han skaffe kjøtt til sitt folk?»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Verset fortsetter talen fra vers 19, men sitatet ble åpnet på nytt foran «Se, han». Den samme talen skal bare åpnes én gang.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -303,13 +321,20 @@
     "bookId": 19,
     "chapterId": 78,
     "verseId": 46,
-    "text": "Han ga gnageren deres grøde og gresshoppene frukten av deres arbeid.",
+    "text": "Han ga larvene deres grøde og gresshoppene frukten av deres arbeid.",
     "versions": [
       {
         "text": "Han ga gresshoppene deres grøde og gresshoppsvermene frukten av deres arbeid.",
         "type": "error",
         "severity": "minor",
         "explanation": "חָסִיל og אַרְבֶּה er to forskjellige typer insekter/skadedyr. חָסִיל er ofte oversatt som 'gnager' eller 'gresshoppelarve' – et annet skadedyr enn אַרְבֶּה (gresshoppe). Å oversette begge som 'gresshopper' visker ut distinksjonen i originalteksten."
+      },
+      {
+        "text": "Han ga gnageren deres grøde og gresshoppene frukten av deres arbeid.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Gnageren» forstås i dag som et pattedyr, som mus eller rotte. Det hebraiske ordet betegner et insekt som eter opp avlingen, en gresshoppe eller larve.",
+        "alternative": false
       }
     ]
   },

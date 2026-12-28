@@ -1,0 +1,123 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:11:49.482Z",
+ "signature": "f0c7e66daf7f3edf",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "uthaldenheit",
+    "replacement": "uthald",
+    "type": "grammar",
+    "reason": "«Uthaldenheit» er laga etter bokmål «utholdenhet»; på nynorsk heiter det «uthald»."
+   },
+   {
+    "verseId": 13,
+    "quote": "går or led",
+    "replacement": "går or ledd",
+    "type": "grammar",
+    "reason": "Substantivet for kroppsledd skal skrivast «ledd», ikkje «led»."
+   },
+   {
+    "verseId": 16,
+    "quote": "vanhellig",
+    "replacement": "vanheilag",
+    "type": "grammar",
+    "reason": "«Vanhellig» er bokmål; på nynorsk heiter det «vanheilag»."
+   },
+   {
+    "verseId": 22,
+    "quote": "utallige",
+    "replacement": "utallege",
+    "type": "grammar",
+    "reason": "«Utallige» er bokmål; på nynorsk endar ordet på -leg, fleirtal «utallege»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "uthaldenheit",
+    "replacement": "uthald",
+    "type": "grammar",
+    "reason": "«Uthaldenheit» er laga etter bokmål «utholdenhet»; det nynorske ordet er «uthald»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "som med born",
+    "replacement": "som med søner",
+    "type": "error",
+    "reason": "Grunnteksten har υἱοῖς, «søner», og resten av avsnittet byggjer på ordet «son»."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "utan det",
+    "replacement": "utan henne",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «helging», som er hokjønn, og skal ikkje stå i inkjekjønn."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "vanhellig",
+    "replacement": "vanheilag",
+    "type": "grammar",
+    "reason": "«Vanhellig» er bokmål; på nynorsk heiter det «vanheilag»."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "utallige",
+    "replacement": "utallege",
+    "type": "grammar",
+    "reason": "«Utallige» er bokmålsforma; på nynorsk heiter det «utallege»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Sidan vi då har ei så stor sky av vitne rundt oss, lat oss leggja av alt som tyngjer og synda som så lett fangar oss, og med uthald springa det løpet som ligg framfor oss.",
+   "type": "grammar",
+   "reason": "«Uthaldenheit» er laga etter bokmål «utholdenhet» og er ikkje eit nynorsk ord. Det heiter «uthald».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Sjå til at ingen er ein horkar eller vanheilag som Esau, som for eit einaste måltid selde førstefødselsretten sin.",
+   "type": "grammar",
+   "reason": "«Vanhellig» er bokmål. På nynorsk heiter det «vanheilag».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Men de har kome til Sion-fjellet og den levande Guds by, det himmelske Jerusalem, og til tallause englar i høgtidssamling,",
+   "type": "grammar",
+   "reason": "«Utallige» er ei bokmålsform. Ho er bytt ut med det nynorske ordet «tallause», som tyder det same.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 7: «som med born» → «som med søner»: Grunnteksten har υἱοῖς, «søner», og resten av avsnittet byggjer på ordet «son».",
+  "nn 13: «går or led» → «går or ledd»: Substantivet for kroppsledd skal skrivast «ledd», ikkje «led».",
+  "nn 14: «utan det» → «utan henne»: Pronomenet viser til «helging», som er hokjønn, og skal ikkje stå i inkjekjønn."
+ ],
+ "appliedAt": "2026-12-28T16:11:49.485Z",
+ "appliedSignature": "c6ae9f22a6213714"
+}

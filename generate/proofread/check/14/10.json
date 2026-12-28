@@ -1,0 +1,97 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:53:44.723Z",
+ "signature": "1f47c6ae84dc9dbf",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 9,
+    "quote": "Hva råder dere meg til å svare",
+    "replacement": "Hva råder dere til at vi skal svare",
+    "type": "error",
+    "reason": "Grunnteksten har flertall, «vi skal svare» (וְנָשִׁיב), der Rehabeam regner de unge med, men oversettelsen har entall «meg»."
+   },
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "råder dere meg til",
+    "replacement": "råder dere oss til",
+    "type": "error",
+    "reason": "Grunnteksten har flertall, «at vi skal svare» (נָשִׁיב), der kongen regner de unge med, i motsetning til vers 6."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 10,
+    "quote": "Lillefingeren",
+    "replacement": "Litlefingeren",
+    "type": "grammar",
+    "reason": "«Lillefinger» er bokmål; på nynorsk heiter det «litlefinger» (eller «veslefinger»)."
+   },
+   {
+    "verseId": 14,
+    "quote": "Eg har gjort åket dykkar tungt",
+    "replacement": "Eg skal gjera åket dykkar tungt",
+    "type": "error",
+    "reason": "Feil tid: hebraisk אַכְבִּיד er framtid («eg skal gjera tungt»), ikkje noko kongen alt har gjort."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "gjev de meg til svar",
+    "replacement": "gjev de oss til svar",
+    "type": "error",
+    "reason": "Grunnteksten har flertall, «at vi skal svare» (נָשִׁיב), der kongen regner de unge med, i motsetning til vers 6."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "hoftene til far min.'",
+    "replacement": "hoftene til far min.",
+    "type": "grammar",
+    "reason": "Det indre sitatet fortsetter i vers 11 og lukkes der, så det indre sitattegnet skal ikke stå her."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "Eg har gjort åket dykkar tungt",
+    "replacement": "Eg vil gjera åket dykkar tungt",
+    "type": "error",
+    "reason": "Feil tid: grunnteksten har «jeg vil gjøre tungt» (אַכְבִּיד), ikke fortid."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Dei unge mennene som hadde vakse opp saman med han, svara: «Så skal du seia til folket som sa til deg: 'Far din gjorde åket vårt tungt, men du må letta det for oss.' Sei til dei: 'Litlefingeren min er tjukkare enn hoftene til far min.",
+   "type": "grammar",
+   "reason": "«Lillefingeren» er bokmål; på nynorsk heiter det «litlefingeren». Hermeteiknet etter «far min.» er teke bort, for talen held fram i vers 11 og blir avslutta der.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Han tala til dei etter rådet frå dei unge og sa: «Eg skal gjera åket dykkar tungt, og eg skal leggja endå meir til det. Far min refsa dykk med sveper, men eg skal refsa dykk med skorpionar.»",
+   "type": "error",
+   "reason": "«Eg har gjort åket dykkar tungt» sette handlinga i fortida, som om kongen alt hadde gjort det. Grunnteksten har framtid: Kongen trugar med det han skal gjera.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 9: «Hva råder dere meg til å svare» → «Hva råder dere til at vi skal svare»: Grunnteksten har flertall, «vi skal svare» (וְנָשִׁיב), der Rehabeam regner de unge med, men oversettelsen har entall «meg».",
+  "nb 9: «råder dere meg til» → «råder dere oss til»: Grunnteksten har flertall, «at vi skal svare» (נָשִׁיב), der kongen regner de unge med, i motsetning til vers 6.",
+  "nn 9: «gjev de meg til svar» → «gjev de oss til svar»: Grunnteksten har flertall, «at vi skal svare» (נָשִׁיב), der kongen regner de unge med, i motsetning til vers 6."
+ ],
+ "appliedAt": "2026-12-28T14:53:44.724Z",
+ "appliedSignature": "52a86e0bb5cdd189"
+}

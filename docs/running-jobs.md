@@ -261,6 +261,34 @@ where they belong rather than here:
   `docs/supporting-material.md`. Cross references come last in its
   order on purpose: more than ten thousand files, and it runs for days.
 
+### Checking osnb, osnn and osen on the subscription
+
+`generate/check-text.ts` checks both Norwegian texts against the source and corrects them, and the
+English with `--text osen` (records in `proofread/check-osen/`; osnb should be checked first, since it
+stands beside the English as a witness). It
+runs on the owner's Claude subscription through `claude -p`, so it costs no API money.
+
+1. **The word bank, once.** Norsk Ordbank from Språkbanken, unpacked into
+   `~/.cache/flogvit-ordbank/nob` and `/nno` (another place: `ORDBANK_DIR`):
+   `https://www.nb.no/sbfil/leksikalske_databaser/ordbank/20220201_norsk_ordbank_nob_2005.tar.gz`
+   and `…/20220201_norsk_ordbank_nno_2012.tar.gz`.
+2. **Read one book first:** `bun generate/check-text.ts --book 8 --dry-run`, then
+   `generate/proofread/check/8/*.json`. `rulings` is what will be written, `refused` what will not.
+3. **Run:** `bun generate/check-text.ts --book 1-39`. It writes the corrections into osnb, osnn
+   and osmain; the old reading and the reason go to `versions`.
+4. **It stops by itself** (exit 75) when 75 % of the subscription's week is used, so the owner is
+   not locked out of his own work; `--max-week` moves that. The same command goes on where it
+   stopped. A chapter whose text has not changed since is skipped.
+5. **Before the text is pushed:** `bun run test`, and `cd kvn && bun run test`.
+
+`held` in the log is a correction that would break something (a footnote mark, a quotation that no
+longer closes, a verse much shorter or longer). Read it in the chapter's file and correct by hand.
+
+Why three readings and a ruling: see the trial in `generate/eval/proofread/trial.ts` (`--report`
+prints it; `SET=ot` for the Old Testament chapters). Reading each text alone and the two side by
+side finds different errors, and about one report in four is wrong, mostly about nynorsk forms that
+are in fact allowed.
+
 ### Matthew Henry into bokmål
 
 `generate/commentary.ts` runs until the commentary is done or the month's money

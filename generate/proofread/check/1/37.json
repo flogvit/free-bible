@@ -1,0 +1,62 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:14:25.803Z",
+ "signature": "83ae17c959d3133c",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 2,
+    "quote": "medhustruer",
+    "replacement": "hustruer",
+    "type": "error",
+    "reason": "Grunnteksten har det vanlige ordet for hustruer (נְשֵׁי), ikke ordet for medhustruer (פילגש)."
+   },
+   {
+    "text": "nb",
+    "verseId": 2,
+    "quote": "farens medhustruer",
+    "replacement": "farens koner",
+    "type": "error",
+    "reason": "Grunnteksten har «nesjê aviv», «hans fars koner», ikke ordet for medhustruer."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 25,
+    "quote": "ei karavane",
+    "replacement": "ein karavane",
+    "type": "grammar",
+    "reason": "«Karavane» er hankjønn i nynorsk, så artikkelen skal vera «ein»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 2,
+   "confirmed": [
+    1
+   ],
+   "verse": "Dette er Jakobs slektshistorie. Josef var sytten år gammel og gjette småfeet sammen med brødrene sine. Som ung gutt var han med sønnene til Bilha og Silpa, farens hustruer. Og Josef kom til faren med onde rykter om dem.",
+   "type": "error",
+   "reason": "Det sto «farens medhustruer», men grunnteksten bruker her det vanlige ordet for hustruer, ikke ordet for medhustruer.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    3
+   ],
+   "verse": "Så sette dei seg til å eta. Då dei såg opp, fekk dei auge på ein karavane av ismaelittar som kom frå Gilead. Kamelane deira bar krydder, balsam og ladanum, og dei var på veg ned til Egypt.",
+   "type": "grammar",
+   "reason": "Det stod «ei karavane», men «karavane» er hankjønn på nynorsk, så det skal heita «ein karavane».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 2: «farens medhustruer» → «farens koner»: Grunnteksten har «nesjê aviv», «hans fars koner», ikke ordet for medhustruer."
+ ],
+ "appliedAt": "2026-12-28T14:14:25.804Z",
+ "appliedSignature": "88f4bf735ba0928e"
+}

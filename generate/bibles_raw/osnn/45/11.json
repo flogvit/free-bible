@@ -205,11 +205,18 @@
     "bookId": 45,
     "chapterId": 11,
     "verseId": 26,
-    "text": "Og slik skal heile Israel bli frelst, som det står skrive: «Frå Sion skal friaren koma, han skal venda gudløysa bort frå Jakob.»",
+    "text": "Og slik skal heile Israel bli frelst, som det står skrive: «Frå Sion skal frigjeraren koma, han skal venda gudløysa bort frå Jakob.»",
     "versions": [
       {
         "text": "Og slik skal heile Israel bli frelst, som det står skrive: «Frå Sion skal friaren koma, han skal venda ugudelege bort frå Jakob.»",
         "explanation": "Originalen har 'ἀσεβείας' (gudløyse/ugudelege handlingar), ikkje 'ugudelege' (personar). 'Gudløysa' er meir presis og følgjer substantivforma i grunnteksten."
+      },
+      {
+        "text": "Og slik skal heile Israel bli frelst, som det står skrive: «Frå Sion skal friaren koma, han skal venda gudløysa bort frå Jakob.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Friaren» blir forstått som ein som frir til nokon. Grunnteksten talar om han som bergar og set fri, altså «frigjeraren».",
+        "alternative": false
       }
     ]
   },
@@ -253,7 +260,16 @@
     "bookId": 45,
     "chapterId": 11,
     "verseId": 32,
-    "text": "For Gud har innestengd alle i ulydnad, så han kunne miskunna alle."
+    "text": "For Gud har innestengt alle i ulydnad, så han kunne miskunna alle.",
+    "versions": [
+      {
+        "text": "For Gud har innestengd alle i ulydnad, så han kunne miskunna alle.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Etter «har» skal verbet stå i supinum, «innestengt». «Innestengd» er forma for hankjønn og hokjønn av partisippet.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 45,

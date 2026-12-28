@@ -1,0 +1,170 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:24:48.118Z",
+ "signature": "e65a2995b1fb9ef1",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 6,
+    "quote": "Levi stamme",
+    "replacement": "Levis stamme",
+    "type": "grammar",
+    "reason": "Genitivs-s mangler; på moderne bokmål heter det «Levis stamme»."
+   },
+   {
+    "verseId": 39,
+    "quote": "Moses mønstret",
+    "replacement": "Moses og Aron mønstret",
+    "type": "error",
+    "reason": "Aron er utelatt; grunnteksten sier at både Moses og Aron mønstret levittene."
+   },
+   {
+    "verseId": 39,
+    "quote": "tjue-to",
+    "replacement": "tjueto",
+    "type": "grammar",
+    "reason": "Tallordet «tjueto» skrives i ett ord uten bindestrek."
+   },
+   {
+    "text": "nb",
+    "verseId": 39,
+    "quote": "som Moses mønstret",
+    "replacement": "som Moses og Aron mønstret",
+    "type": "error",
+    "reason": "Aron er utelatt; grunnteksten har «Moses og Aron»."
+   },
+   {
+    "text": "nb",
+    "verseId": 39,
+    "quote": "tjue-to",
+    "replacement": "tjueto",
+    "type": "grammar",
+    "reason": "Tallordet skrives i ett ord uten bindestrek: «tjueto»."
+   },
+   {
+    "text": "nb",
+    "verseId": 49,
+    "quote": "utover de som",
+    "replacement": "utover dem som",
+    "type": "grammar",
+    "reason": "Etter preposisjonen «utover» skal pronomenet ha objektsformen «dem»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 12,
+    "quote": "morsskøytet",
+    "replacement": "morslivet",
+    "type": "grammar",
+    "reason": "«Morsskøytet» er ikkje eit ord i offisiell nynorsk; det rette er «morslivet»."
+   },
+   {
+    "verseId": 41,
+    "quote": "alt førstefødde fe",
+    "replacement": "alt førstefødt fe",
+    "type": "grammar",
+    "reason": "«Fe» er inkjekjønn eintal i ubunden form, så adjektivet skal ha forma «førstefødt», ikkje «førstefødde»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "frå den dagen Herren tala",
+    "replacement": "den gongen Herren tala",
+    "type": "error",
+    "reason": "Grunnteksten seier «den dagen/den gongen Herren tala», ikkje «frå den dagen»."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "det Israels born treng,",
+    "replacement": "pliktene til Israels born,",
+    "type": "error",
+    "reason": "Grunnteksten talar om pliktene til israelittane, ikkje om det dei treng."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "morsskøytet",
+    "replacement": "morslivet",
+    "type": "grammar",
+    "reason": "«Morsskøytet» er ikkje eit gyldig nynorsk ord; det heiter «morslivet»."
+   },
+   {
+    "text": "nn",
+    "verseId": 41,
+    "quote": "alt førstefødde fe",
+    "replacement": "alt førstefødt fe",
+    "type": "grammar",
+    "reason": "«Fe» er inkjekjønn, så adjektivet skal ha forma «førstefødt» etter «alt»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 39,
+   "confirmed": [
+    3,
+    5
+   ],
+   "verse": "Alle de mønstrede levittene som Moses mønstret etter Herrens ord, etter deres slekter – alle av mannkjønn fra én måned og oppover – talte tjueto tusen.",
+   "type": "grammar",
+   "reason": "Tallordet var skrevet «tjue-to» med bindestrek. Det skal skrives i ett ord: «tjueto».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 49,
+   "confirmed": [
+    6
+   ],
+   "verse": "Moses tok imot løsepengene fra dem som var i overskudd utover dem som var løst ut ved levittene.",
+   "type": "grammar",
+   "reason": "Det stod «utover de som». Etter preposisjonen «utover» skal pronomenet ha objektsformen «dem», slik som i «fra dem som» tidligere i verset.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    7
+   ],
+   "verse": "Dette er slektshistoria til Aron og Moses, den gongen Herren tala til Moses på Sinai-fjellet.",
+   "type": "error",
+   "reason": "Det stod «frå den dagen Herren tala», som om slektshistoria tok til den dagen. Grunnteksten seier berre at dette var den gongen Herren tala til Moses.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "«Sjå, eg har teke levittane ut frå Israels born i staden for alle førstefødde som opnar morslivet blant Israels born. Levittane skal høyra meg til.",
+   "type": "grammar",
+   "reason": "«Morsskøytet» er ikkje eit nynorsk ord. Det rette ordet er «morslivet».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 41,
+   "confirmed": [
+    11,
+    12
+   ],
+   "verse": "Du skal ta levittane til meg – eg er Herren – i staden for alle førstefødde blant Israels born, og buskapen til levittane i staden for alt førstefødt fe blant Israels born.»",
+   "type": "grammar",
+   "reason": "Det stod «alt førstefødde fe». «Fe» er inkjekjønn eintal, og etter «alt» skal adjektivet ha forma «førstefødt».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 6: «Levi stamme» → «Levis stamme»: Genitivs-s mangler; på moderne bokmål heter det «Levis stamme».",
+  "nb 39: «Moses mønstret» → «Moses og Aron mønstret»: Aron er utelatt; grunnteksten sier at både Moses og Aron mønstret levittene.",
+  "nb 39: «som Moses mønstret» → «som Moses og Aron mønstret»: Aron er utelatt; grunnteksten har «Moses og Aron».",
+  "nn 8: «det Israels born treng,» → «pliktene til Israels born,»: Grunnteksten talar om pliktene til israelittane, ikkje om det dei treng."
+ ],
+ "appliedAt": "2026-12-28T14:24:48.120Z",
+ "appliedSignature": "078c80149beac93e"
+}

@@ -1,0 +1,70 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:15:14.798Z",
+ "signature": "8552b734e850a44f",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 21,
+    "quote": "ligger åpent for",
+    "replacement": "ligger åpne for",
+    "type": "grammar",
+    "reason": "Adjektivet skal samsvarsbøyes med flertallsordet «veier»: «åpne», ikke «åpent»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "er oppbrukt",
+    "replacement": "er oppbrukte",
+    "type": "grammar",
+    "reason": "Subjektet «kroppen og kjøtet ditt» er fleirtal, så partisippet må ha fleirtalsforma «oppbrukte»."
+   },
+   {
+    "verseId": 19,
+    "quote": "meta deg",
+    "replacement": "metta deg",
+    "type": "grammar",
+    "reason": "Skrivefeil: verbet som tyder å gjera mett, heiter «metta», medan «meta» tyder å vurdera eller måla."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "er oppbrukt",
+    "replacement": "er oppbrukte",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvarsbøyast i fleirtal etter det samansette subjektet «kroppen og kjøtet ditt»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Og du vil stønna til slutt, når kroppen og kjøtet ditt er oppbrukte.",
+   "type": "grammar",
+   "reason": "«Er oppbrukt» stod i eintal, men subjektet «kroppen og kjøtet ditt» er fleirtal. Då skal partisippet ha fleirtalsforma «oppbrukte».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    4
+   ],
+   "verse": "Ei elskverdig hind, ei yndig gemse – lat brysta hennar metta deg til alle tider, lat kjærleiken hennar alltid fylla deg med glede.",
+   "type": "grammar",
+   "reason": "«Meta deg» var ein skrivefeil. Verbet som tyder å gjera mett, heiter «metta».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 21: «ligger åpent for» → «ligger åpne for»: Adjektivet skal samsvarsbøyes med flertallsordet «veier»: «åpne», ikke «åpent»."
+ ],
+ "appliedAt": "2026-12-28T15:15:14.799Z",
+ "appliedSignature": "267a06c8a894347f"
+}

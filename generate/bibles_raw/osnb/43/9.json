@@ -45,11 +45,18 @@
     "bookId": 43,
     "chapterId": 9,
     "verseId": 6,
-    "text": "Da han hadde sagt dette, spyttet han på jorden og laget leire av spyttet. Så smurte han leiren på øynene hans.",
+    "text": "Da han hadde sagt dette, spyttet han på jorden og laget leire av spyttet. Så smurte han leiren på øynene hans",
     "versions": [
       {
         "text": "Da han hadde sagt dette, spyttet han på jorden og laget leire av spyttet. Så smurte han leiren på øynene hans",
         "explanation": "Mangler punktum på slutten av verset."
+      },
+      {
+        "text": "Da han hadde sagt dette, spyttet han på jorden og laget leire av spyttet. Så smurte han leiren på øynene hans.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det sto punktum etter «øynene hans.», men setningen fortsetter i vers 7 med «og sa til ham». Punktumet er derfor fjernet.",
+        "alternative": false
       }
     ]
   },
@@ -319,13 +326,20 @@
     "bookId": 43,
     "chapterId": 9,
     "verseId": 40,
-    "text": "Noen av fariseerne som var sammen med ham, hørte dette og sa til ham: «Er vel ikke vi også blinde?»",
+    "text": "Noen av fariseerne som var sammen med ham, hørte dette og sa til ham: «Vi er vel ikke blinde, vi også?»",
     "versions": [
       {
         "text": "Noen av fariseerne som var sammen med ham, hørte dette og sa til ham: «Er kanskje vi også blinde?»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske 'Μὴ καὶ ἡμεῖς τυφλοί ἐσμεν;' bruker 'μή' som i et spørsmål forventer et negativt svar - fariseerne forventer svaret 'nei'. 'Er kanskje vi også blinde?' er nøytralt, mens 'Er vel ikke vi også blinde?' (eller 'Vi er vel ikke blinde?') bedre fanger forventningen om et negativt svar."
+      },
+      {
+        "text": "Noen av fariseerne som var sammen med ham, hørte dette og sa til ham: «Er vel ikke vi også blinde?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Det greske spørsmålet venter nei som svar. «Er vel ikke vi også blinde?» hadde uklar ordstilling og kunne forstås som om fariseerne mente at også de var blinde.",
+        "alternative": false
       }
     ]
   },

@@ -1,0 +1,69 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:15:02.450Z",
+ "signature": "4b69ae07ec743816",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "eit guteborn",
+    "replacement": "eit gutebarn",
+    "type": "grammar",
+    "reason": "«Born» er fleirtalsform; i eintal heiter det «eit gutebarn», slik det òg står i vers 13."
+   },
+   {
+    "verseId": 11,
+    "quote": "vitnemålet deira",
+    "replacement": "vitnemålet sitt",
+    "type": "grammar",
+    "reason": "Eigaren er subjektet «dei» i same setning, så det må stå refleksivt eigedomsord: «sitt»."
+   },
+   {
+    "verseId": 15,
+    "quote": "ein elv",
+    "replacement": "ei elv",
+    "type": "grammar",
+    "reason": "«Elv» er hokjønn på nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "vitnemålet deira",
+    "replacement": "vitnemålet sitt",
+    "type": "grammar",
+    "reason": "Eigaren er subjektet «dei» i same setning, så det må vera refleksivt eigedomsord i inkjekjønn («sitt»); «deira» viser til nokon andre."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    1
+   ],
+   "verse": "Ho fødde ein son, eit gutebarn, som skal styra alle folkeslag med jernstav. Og barnet vart rykt bort til Gud og til trona hans.",
+   "type": "grammar",
+   "reason": "«Eit guteborn» var feil bøying: «guteborn» er fleirtal, medan eintal heiter «eit gutebarn».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Dei har sigra over han ved blodet frå Lammet og ved ordet i vitnemålet sitt. Dei elska ikkje livet sitt, ikkje eingong til døden.",
+   "type": "grammar",
+   "reason": "I «vitnemålet deira» viste «deira» til nokon andre enn subjektet «dei». Vitnemålet er deira eige, og då skal det heita «vitnemålet sitt».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 15: «ein elv» → «ei elv»: «Elv» er hokjønn på nynorsk og skal ha artikkelen «ei»."
+ ],
+ "appliedAt": "2026-12-28T16:15:02.473Z",
+ "appliedSignature": "af8cac4d0a8f3005"
+}

@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:13:12.654Z",
+ "signature": "364ccdddabecae0b",
+ "findings": {
+  "en": [
+   {
+    "verseId": 12,
+    "quote": "will open his good storehouse",
+    "replacement": "will open for you his good storehouse",
+    "type": "error",
+    "reason": "The Hebrew לְךָ (\"for you\") is left out of the translation.",
+    "text": "en"
+   },
+   {
+    "verseId": 43,
+    "quote": "will rise higher and higher",
+    "replacement": "will rise above you higher and higher",
+    "type": "error",
+    "reason": "The Hebrew עָלֶיךָ (\"above you\") is left out, so the text no longer says over whom the foreigner rises.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 12,
+   "confirmed": [
+    1
+   ],
+   "verse": "The LORD will open for you his good storehouse, the heavens, to give rain to your land in its season and to bless all the work of your hands. You will lend to many nations but borrow from none.",
+   "type": "error",
+   "reason": "The old wording, \"will open his good storehouse,\" left out the Hebrew word meaning \"for you.\" The verse says that the LORD opens the heavens for his people.",
+   "oldDefensible": true
+  },
+  {
+   "text": "en",
+   "verseId": 43,
+   "confirmed": [
+    2
+   ],
+   "verse": "The foreigner living among you will rise above you, higher and higher, while you sink lower and lower.",
+   "type": "error",
+   "reason": "The old wording, \"will rise higher and higher,\" left out the Hebrew word meaning \"above you.\" The verse says that the foreigner will rise above Israel itself.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:13:12.657Z",
+ "appliedSignature": "cf9c761a726387ee"
+}

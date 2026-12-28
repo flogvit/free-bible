@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:14:36.013Z",
+ "signature": "8bcd7a048543ce50",
+ "findings": {
+  "en": [
+   {
+    "verseId": 31,
+    "quote": "burnt offering.",
+    "replacement": "burnt offering.\"",
+    "type": "grammar",
+    "reason": "Jephthah's vow, opened in verse 30, ends here but the closing quotation mark is missing."
+   },
+   {
+    "verseId": 36,
+    "quote": "your enemies, the Ammonites.",
+    "replacement": "your enemies, the Ammonites.\"",
+    "type": "grammar",
+    "reason": "The daughter's speech ends here but the closing quotation mark is missing, since verse 37 begins with narration and a new speech."
+   },
+   {
+    "verseId": 31,
+    "quote": "burnt offering.",
+    "replacement": "burnt offering.\"",
+    "type": "grammar",
+    "reason": "Jephthah's vow, opened in verse 30, ends here, but the closing quotation mark is missing.",
+    "text": "en"
+   },
+   {
+    "verseId": 36,
+    "quote": "the Ammonites.",
+    "replacement": "the Ammonites.\"",
+    "type": "grammar",
+    "reason": "The daughter's speech ends here, before the narration resumes in verse 37, but the closing quotation mark is missing.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 31,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "then whoever comes out of the doors of my house to meet me when I return safely from the Ammonites shall belong to the LORD, and I will offer him up as a burnt offering.\"",
+   "type": "grammar",
+   "reason": "Jephthah's vow, which opens in verse 30, ends with \"burnt offering.\" but the closing quotation mark was missing.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 36,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "She said to him, \"My father, you have opened your mouth to the LORD. Do to me as you have vowed, now that the LORD has avenged you on your enemies, the Ammonites.\"",
+   "type": "grammar",
+   "reason": "The daughter's speech ends with \"the Ammonites.\" but the closing quotation mark was missing; verse 37 returns to narration and opens a new speech.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:14:36.015Z",
+ "appliedSignature": "728c393b1deebd45"
+}

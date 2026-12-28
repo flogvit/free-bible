@@ -1,0 +1,107 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:59:10.347Z",
+ "signature": "052108474ce7296f",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 6,
+    "quote": "trettiannet",
+    "replacement": "trettiandre",
+    "type": "grammar",
+    "reason": "Ordenstallet heter «trettiandre» i dagens bokmål; «trettiannet» er ikke en korrekt form."
+   },
+   {
+    "text": "nb",
+    "verseId": 6,
+    "quote": "trettiannet",
+    "replacement": "trettiandre",
+    "type": "grammar",
+    "reason": "Ordenstallet heter «trettiandre» på bokmål; «trettiannet» er ikke en gyldig form."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 22,
+    "quote": "din store miskunn",
+    "replacement": "di store miskunn",
+    "type": "grammar",
+    "reason": "«Miskunn» er hokjønn på nynorsk, så eigedomsordet skal vera «di», ikkje «din»."
+   },
+   {
+    "verseId": 29,
+    "quote": "for det dei har gjort mot prestedømet",
+    "replacement": "for at dei har vanhelga prestedømet",
+    "type": "error",
+    "reason": "Grunnteksten seier at dei har gjort prestedømet ureint (גָּאֳלֵי), men denne meininga er borte i det nøytrale «det dei har gjort mot»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "leste dei på esla",
+    "replacement": "lessa dei på esla",
+    "type": "grammar",
+    "reason": "Fortid av «lessa» (leggja lass på) heiter «lessa»; «leste» er feil form og bokmålspreteritum av «lese»."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "etter din store miskunn",
+    "replacement": "etter di store miskunn",
+    "type": "grammar",
+    "reason": "«Miskunn» er hokjønn, så eigedomsordet skal vera «di»."
+   },
+   {
+    "text": "nn",
+    "verseId": 29,
+    "quote": "for det dei har gjort mot prestedømet",
+    "replacement": "fordi dei har vanhelga prestedømet",
+    "type": "error",
+    "reason": "Grunnteksten seier at dei har vanhelga (gjort ureint) prestedømet; denne meininga er borte i omsetjinga."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 6,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Mens alt dette skjedde, var jeg ikke i Jerusalem. For i det trettiandre året av Artaxerxes, kongen av Babel, hadde jeg reist til kongen. Etter en tid ba jeg kongen om tillatelse til å reise tilbake.",
+   "type": "grammar",
+   "reason": "«Trettiannet» er ikke en riktig form av ordenstallet. Det heter «det trettiandre året».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Så sa eg til levittane at dei skulle reinsa seg og koma og vakta portane for å halda sabbatsdagen heilag. Kom meg i hug for dette òg, min Gud, og ver meg nådig etter di store miskunn.",
+   "type": "grammar",
+   "reason": "«Miskunn» er eit hokjønnsord, så «din store miskunn» var feil. Det skal heita «di store miskunn».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 29,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Kom dei i hug, min Gud, fordi dei har vanhelga prestedømet og pakta for prestane og levittane.",
+   "type": "error",
+   "reason": "Grunnteksten seier at dei har vanhelga prestedømet, altså gjort det ureint. Det kom ikkje fram i «for det dei har gjort mot prestedømet».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 15: «leste dei på esla» → «lessa dei på esla»: Fortid av «lessa» (leggja lass på) heiter «lessa»; «leste» er feil form og bokmålspreteritum av «lese»."
+ ],
+ "appliedAt": "2026-12-28T14:59:10.348Z",
+ "appliedSignature": "b15e503386bf725c"
+}

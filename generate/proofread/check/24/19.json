@@ -1,0 +1,78 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:29:58.858Z",
+ "signature": "9f873f480a90aef1",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 8,
+    "quote": "plagene hennar",
+    "replacement": "plagene hans",
+    "type": "grammar",
+    "reason": "«Byen» er hankjønn, så eigedomsordet skal vera «hans», ikkje «hennar»."
+   },
+   {
+    "verseId": 14,
+    "quote": "profetere",
+    "replacement": "profetera",
+    "type": "grammar",
+    "reason": "Teksten nyttar a-infinitiv elles (gjera, brenna, falla, knusa), så e-infinitiven «profetere» bryt med kravet om konsekvent infinitivsending."
+   },
+   {
+    "verseId": 15,
+    "quote": "mot henne",
+    "replacement": "mot han",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «byen», som er hankjønn, og skal vera «han», ikkje «henne»."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "plagene hennar",
+    "replacement": "plagene hans",
+    "type": "grammar",
+    "reason": "«Byen» er hankjønn på nynorsk, så eigedomsordet skal vere «hans», ikkje «hennar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "tala mot henne",
+    "replacement": "tala mot han",
+    "type": "grammar",
+    "reason": "«Byen» er hankjønn på nynorsk, så pronomenet skal vere «han», ikkje «henne»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Eg vil gjera denne byen til ei øydemark og til spott. Alle som går forbi, skal fasa og blåsa av alle plagene hans.",
+   "type": "grammar",
+   "reason": "«Plagene hennar» viste til «denne byen», men «by» er hankjønn på nynorsk. Eigedomsordet skal difor vera «hans».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Så seier Herren over hærskarane, Israels Gud: Sjå, eg fører over denne byen og alle byane omkring all den ulukka eg har tala mot han, fordi dei har gjort nakkane sine stive og nektar å høyra orda mine.",
+   "type": "grammar",
+   "reason": "«Mot henne» viste til «denne byen», men «by» er hankjønn på nynorsk. Pronomenet skal difor vera «han».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 14: «profetere» → «profetera»: Teksten nyttar a-infinitiv elles (gjera, brenna, falla, knusa), så e-infinitiven «profetere» bryt med kravet om konsekvent infinitivsending."
+ ],
+ "appliedAt": "2026-12-28T15:29:58.859Z",
+ "appliedSignature": "1e4fcdf3e32e19e6"
+}

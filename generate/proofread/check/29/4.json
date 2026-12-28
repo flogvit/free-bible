@@ -1,0 +1,117 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:43:04.879Z",
+ "signature": "bac4bab7d24b3899",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 8,
+    "quote": "ved Judas barns hånd",
+    "replacement": "i Judas barns hånd",
+    "type": "error",
+    "reason": "Hebraisk «makhar bejad» betyr å selge i noens hånd, altså til Judas barn; «ved» gjør dem til mellommenn for salget i stedet for kjøpere."
+   },
+   {
+    "text": "nb",
+    "verseId": 6,
+    "quote": "fra sitt område",
+    "replacement": "fra deres område",
+    "type": "grammar",
+    "reason": "Refleksivt «sitt» kan ikke vise til objektet «dem» når subjektet er «dere»; det må hete «deres»."
+   },
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "ved Judas barns hånd",
+    "replacement": "til Judas barn",
+    "type": "error",
+    "reason": "Hebraisk «makar bejad» betyr å selge i hendene på noen; Judas barn er kjøperne, ikke redskapet for salget."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "og om folket mitt",
+    "replacement": "Og om folket mitt",
+    "type": "grammar",
+    "reason": "Vers 2 sluttar med punktum, så den nye setninga må ha stor forbokstav."
+   },
+   {
+    "verseId": 9,
+    "quote": "Vigsel dykk",
+    "replacement": "Vigsla dykk",
+    "type": "grammar",
+    "reason": "«Vigsel» er eit substantiv; imperativ av verbet «vigsla» er «vigsla»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "og om folket mitt",
+    "replacement": "Og om folket mitt",
+    "type": "grammar",
+    "reason": "Vers 2 sluttar med punktum, så den nye setninga må ha stor forbokstav."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "Vekkj krigarane",
+    "replacement": "Vekk krigarane",
+    "type": "grammar",
+    "reason": "Imperativ av «vekkja» er «vekk», utan j."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 6,
+   "confirmed": [
+    1
+   ],
+   "verse": "Judas barn og Jerusalems barn har dere solgt til grekerne for å drive dem langt bort fra deres område.",
+   "type": "grammar",
+   "reason": "«Sitt» i «fra sitt område» kan ikke vise tilbake til «dem» når subjektet er «dere». Det er området til Judas og Jerusalems barn det gjelder, og da heter det «deres».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 8,
+   "confirmed": [
+    3
+   ],
+   "verse": "Jeg vil selge deres sønner og døtre til Judas barn, og de skal selge dem til sabeerne, til et folk langt borte. For Herren har talt.",
+   "type": "error",
+   "reason": "«Ved Judas barns hånd» gjorde Judas barn til mellommenn for salget. Det hebraiske uttrykket betyr å selge i hendene på noen, altså til Judas barn, som så selger videre til sabeerne.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Og om folket mitt kasta dei lodd. Dei gav ein gut for ei skjøkje og selde ei jente for vin, og så drakk dei.",
+   "type": "grammar",
+   "reason": "Verset tok til med liten forbokstav i «og om folket mitt», endå verset før sluttar med punktum. Ei ny setning skal ha stor forbokstav.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Rop dette ut mellom folkeslaga: Vigsla dykk til krig! Vekk krigarane! Lat alle stridsmenn stiga fram og dra opp!",
+   "type": "grammar",
+   "reason": "«Vigsel» er eit substantiv; imperativ av verbet «vigsla» heiter «vigsla». «Vekkj» er heller inga rett form, for imperativ av «vekkja» heiter «vekk».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 8: «ved Judas barns hånd» → «i Judas barns hånd»: Hebraisk «makhar bejad» betyr å selge i noens hånd, altså til Judas barn; «ved» gjør dem til mellommenn for salget i stedet for kjøpere."
+ ],
+ "appliedAt": "2026-12-28T15:43:04.886Z",
+ "appliedSignature": "4edeee8a24ff1a1b"
+}

@@ -1,0 +1,98 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:59:52.951Z",
+ "signature": "f0f6f31c7beab33c",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 12,
+    "quote": "Hva er ditt ønske?",
+    "replacement": "Hva mer ønsker du?",
+    "type": "error",
+    "reason": "Ordet «עוד» («mer», «ytterligere») i kongens andre spørsmål er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 22,
+    "quote": "da de sender gaver til hverandre og gir gaver til de fattige",
+    "replacement": "da de skulle sende gaver til hverandre og gi gaver til de fattige",
+    "type": "grammar",
+    "reason": "Presens «sender» og «gir» bryter med fortidsformen «skulle gjøre» i samme setning."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "førstane",
+    "replacement": "fyrstane",
+    "type": "grammar",
+    "reason": "Substantivet for ein høg herre heiter «fyrste» på nynorsk, i bunden form fleirtal «fyrstane»; «førstane» er feilstava."
+   },
+   {
+    "verseId": 10,
+    "quote": "fienden til jødane.",
+    "replacement": "fienden til jødane, drap dei.",
+    "type": "error",
+    "reason": "Verbet הָרָגוּ («drap dei») er utelate, slik at namnelista i vers 7–10 står utan verb og det ikkje går fram at sønene vart drepne."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "førstane",
+    "replacement": "fyrstane",
+    "type": "grammar",
+    "reason": "Substantivet for en hersker heter «fyrste» på nynorsk; «førstane» er feil form og leses som «de første»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "Parsjandata",
+    "replacement": "Dei drap òg Parsjandata",
+    "type": "error",
+    "reason": "Verbet «drepte» (הָרָגוּ i vers 10) mangler, så navnelisten i vers 7–10 står uten verb og sier ikke at Hamans sønner ble drept."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    1
+   ],
+   "verse": "Kongen sa til dronning Ester: «I borgen Susan har jødene drept og utryddet fem hundre menn og Hamans ti sønner. Hva har de da ikke gjort i resten av kongens provinser! Hva er nå din bønn? Den skal bli innfridd. Hva mer ønsker du? Det skal bli oppfylt.»",
+   "type": "error",
+   "reason": "«Hva er ditt ønske?» utelot det hebraiske ordet for «mer» eller «ytterligere». Kongen spør hva Ester ønsker i tillegg til det som alt er gjort.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 22,
+   "confirmed": [
+    2
+   ],
+   "verse": "som de dagene da jødene fikk ro fra sine fiender, og den måneden da deres sorg ble vendt til glede og deres sørgetid til høytid. De skulle gjøre disse dagene til dager med fest og glede, da de skulle sende gaver til hverandre og gi gaver til de fattige.",
+   "type": "grammar",
+   "reason": "Presens i «da de sender gaver til hverandre og gir gaver til de fattige» brøt med fortidsformen «skulle gjøre» i samme setning. Gavene hører med til det jødene ble pålagt å gjøre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    5
+   ],
+   "verse": "Dei drap òg Parsjandata, Dalfon og Aspata,",
+   "type": "error",
+   "reason": "Namnelista som tok til med «Parsjandata, Dalfon og Aspata», stod utan verb, så det gjekk ikkje fram at sønene til Haman vart drepne. Grunnteksten har verbet «drap» i vers 10, og det høyrer til heile lista.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 3: «førstane» → «fyrstane»: Substantivet for ein høg herre heiter «fyrste» på nynorsk, i bunden form fleirtal «fyrstane»; «førstane» er feilstava.",
+  "nn 3: «førstane» → «fyrstane»: Substantivet for en hersker heter «fyrste» på nynorsk; «førstane» er feil form og leses som «de første».",
+  "nn 10: «fienden til jødane.» → «fienden til jødane, drap dei.»: Verbet הָרָגוּ («drap dei») er utelate, slik at namnelista i vers 7–10 står utan verb og det ikkje går fram at sønene vart drepne."
+ ],
+ "appliedAt": "2026-12-28T14:59:52.954Z",
+ "appliedSignature": "6a4c4053a88995d5"
+}

@@ -1,0 +1,148 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:05:01.901Z",
+ "signature": "aa3d29837f391bea",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 10,
+    "quote": "han bergar oss",
+    "replacement": "han skal berga oss",
+    "type": "error",
+    "reason": "Grunnteksten har futurum (ῥύσεται, «skal berga»), ikkje presens."
+   },
+   {
+    "verseId": 11,
+    "quote": "kan stigast takk",
+    "replacement": "kan stiga takk",
+    "type": "grammar",
+    "reason": "«Stiga» er intransitivt og kan ikkje stå i s-passiv her; det skal vera infinitiven «stiga»."
+   },
+   {
+    "verseId": 12,
+    "quote": "har ferda oss i verda",
+    "replacement": "har oppført oss i verda",
+    "type": "grammar",
+    "reason": "«Ferda seg» er ikkje rett uttrykk for å te seg eller leva; ἀνεστράφημεν tyder «har oppført oss»."
+   },
+   {
+    "verseId": 15,
+    "quote": "denne tillit",
+    "replacement": "denne tilliten",
+    "type": "grammar",
+    "reason": "Etter «denne» skal substantivet stå i bunden form på nynorsk."
+   },
+   {
+    "verseId": 15,
+    "quote": "ei glede til",
+    "replacement": "ein nåde til",
+    "type": "error",
+    "reason": "Grunnteksten har χάριν (nåde), ikkje χαράν (glede)."
+   },
+   {
+    "verseId": 23,
+    "quote": "ikkje kom til Korint",
+    "replacement": "ikkje kom attende til Korint",
+    "type": "error",
+    "reason": "οὐκέτι («ikkje meir, ikkje igjen») er berre attgjeve med «ikkje», så det ser ut som om Paulus aldri hadde vore i Korint."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "han bergar oss.",
+    "replacement": "han vil berga oss.",
+    "type": "error",
+    "reason": "Grunnteksten har futurum (ῥύσεται, «vil berga»), men omsetjinga har presens."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "kan stigast takk",
+    "replacement": "kan stiga takk",
+    "type": "grammar",
+    "reason": "«Stigast» er feil form; etter «kan» skal det stå vanleg infinitiv, «stiga»."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "har ferda oss i verda",
+    "replacement": "har ferdast i verda",
+    "type": "grammar",
+    "reason": "Verbet for å ferdast er «ferdast», ikkje «ferda seg»; perfektum er «har ferdast»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "denne tillit ville",
+    "replacement": "denne tilliten ville",
+    "type": "grammar",
+    "reason": "Etter «denne» skal substantivet stå i bunden form på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "ei glede til",
+    "replacement": "nåde ein gong til",
+    "type": "error",
+    "reason": "Grunnteksten har χάριν (nåde), ikkje χαράν (glede)."
+   },
+   {
+    "text": "nn",
+    "verseId": 23,
+    "quote": "ikkje kom til Korint",
+    "replacement": "ikkje kom attende til Korint",
+    "type": "error",
+    "reason": "Οὐκέτι («ikkje meir, ikkje igjen») er ikkje attgjeve, så det ser ut som Paulus aldri kom til Korint."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "når de òg hjelper oss med bøn, så det frå mange andlet kan stiga takk for oss for den nådegåva vi har fått gjennom mange.",
+   "type": "grammar",
+   "reason": "«Kan stigast takk» var feil, for «stiga» er eit intransitivt verb og kan ikkje stå i passiv her. Etter «kan» skal det stå «stiga».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    7,
+    9
+   ],
+   "verse": "Med denne tilliten ville eg først koma til dykk, så de kunne få ei glede til.",
+   "type": "grammar",
+   "reason": "«Denne tillit» hadde substantivet i ubunden form. Etter «denne» skal det på nynorsk stå bunden form: «denne tilliten».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 23,
+   "confirmed": [
+    11,
+    12
+   ],
+   "verse": "Men eg kallar Gud til vitne over mi sjel: Det var for å skåna dykk at eg ikkje kom attende til Korint.",
+   "type": "error",
+   "reason": "Grunnteksten har «ikkje meir, ikkje igjen» (οὐκέτι), men «ikkje kom til Korint» gav berre att «ikkje». Då kunne det høyrast ut som om Paulus aldri hadde vore i Korint.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 10: «han bergar oss» → «han skal berga oss»: Grunnteksten har futurum (ῥύσεται, «skal berga»), ikkje presens.",
+  "nn 10: «han bergar oss.» → «han vil berga oss.»: Grunnteksten har futurum (ῥύσεται, «vil berga»), men omsetjinga har presens.",
+  "nn 12: «har ferda oss i verda» → «har oppført oss i verda»: «Ferda seg» er ikkje rett uttrykk for å te seg eller leva; ἀνεστράφημεν tyder «har oppført oss».",
+  "nn 12: «har ferda oss i verda» → «har ferdast i verda»: Verbet for å ferdast er «ferdast», ikkje «ferda seg»; perfektum er «har ferdast».",
+  "nn 15: «ei glede til» → «ein nåde til»: Grunnteksten har χάριν (nåde), ikkje χαράν (glede).",
+  "nn 15: «ei glede til» → «nåde ein gong til»: Grunnteksten har χάριν (nåde), ikkje χαράν (glede)."
+ ],
+ "appliedAt": "2026-12-28T16:05:01.903Z",
+ "appliedSignature": "b603bfdd52cd6598"
+}

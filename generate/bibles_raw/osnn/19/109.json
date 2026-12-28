@@ -23,7 +23,16 @@
     "bookId": 19,
     "chapterId": 109,
     "verseId": 3,
-    "text": "Hatefulle ord omgjev meg, og dei åtakar meg utan grunn."
+    "text": "Hatefulle ord omgjev meg, og dei går til åtak på meg utan grunn.",
+    "versions": [
+      {
+        "text": "Hatefulle ord omgjev meg, og dei åtakar meg utan grunn.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det stod «dei åtakar meg», men «åtakar» er eit substantiv (ein som går til åtak) og ikkje ei verbform. På nynorsk heiter det «går til åtak på».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -113,11 +122,18 @@
     "bookId": 19,
     "chapterId": 109,
     "verseId": 14,
-    "text": "Lat fedranes misgjerning verta hugsa for Herren, og lat ikkje synda til mor hans verta utsletta.",
+    "text": "Lat misgjerninga til fedrane hans verta hugsa for Herren, og lat ikkje synda til mor hans verta utsletta.",
     "versions": [
       {
         "text": "Lat fedranes misgjerning verta hugsa hos HERREN, og lat ikkje synda til mor hans verta utsletta.",
         "explanation": "Det hebraiske 'אֶל־יְהוָה' betyr 'for HERREN' eller 'framfor HERREN' - at misgjerninga skal koma i hug for Gud, ikkje at ho vert hugsa 'hos' han. 'For' gjev betre norsk og klarare teologisk meining."
+      },
+      {
+        "text": "Lat fedranes misgjerning verta hugsa for Herren, og lat ikkje synda til mor hans verta utsletta.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Det stod «fedranes misgjerning», utan å seia kven sine fedrar det gjeld. Grunnteksten har «fedrane hans», på same måte som «mor hans» seinare i verset.",
+        "alternative": true
       }
     ]
   },

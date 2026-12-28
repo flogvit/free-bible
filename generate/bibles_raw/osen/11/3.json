@@ -57,13 +57,20 @@
     "bookId": 11,
     "chapterId": 3,
     "verseId": 10,
-    "text": "It pleased the LORD that Solomon had asked for this.",
+    "text": "It pleased the Lord that Solomon had asked for this.",
     "versions": [
       {
         "text": "It pleased the Lord that Solomon had asked for this.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "The divine name is rendered \"the LORD\" elsewhere in the chapter (vv. 1–7) but \"the Lord\" here and in verse 15, creating an inconsistency in the printed text; unify the form unless the distinction is deliberate."
+      },
+      {
+        "text": "It pleased the LORD that Solomon had asked for this.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The old wording \"the LORD\" signals the divine name, but the Hebrew here has the title Adonai, \"the Lord,\" as in verse 15.",
+        "alternative": false
       }
     ]
   },

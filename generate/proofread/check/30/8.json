@@ -1,0 +1,91 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:44:58.701Z",
+ "signature": "ab8ae3dbe5a65ab5",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 8,
+    "quote": "bor i den",
+    "replacement": "bor på den",
+    "type": "grammar",
+    "reason": "Feil preposisjon: Man bor «på» jorden, ikke «i» den."
+   },
+   {
+    "text": "nb",
+    "verseId": 10,
+    "quote": "skallet",
+    "replacement": "skallete",
+    "type": "grammar",
+    "reason": "Adjektivet må stå i flertall etter «alle hoder»."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "sommerfrukt",
+    "replacement": "sommarfrukt",
+    "type": "grammar",
+    "reason": "«Sommer» er bokmålsform; på nynorsk heter det «sommar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "liggja lik",
+    "replacement": "liggja mange lik",
+    "type": "error",
+    "reason": "Grunnteksten har «rav» (mange lik), men mengden er utelatt i oversettelsen."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 8,
+   "confirmed": [
+    1
+   ],
+   "verse": "Skal ikke jorden skjelve på grunn av dette, og alle som bor på den sørge? Hele landet skal heve seg som Nilen, kastes opp og synke ned igjen som Egypts Nil.",
+   "type": "grammar",
+   "reason": "Det sto «bor i den» om jorden. På norsk bor man på jorden, ikke i den.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 10,
+   "confirmed": [
+    2
+   ],
+   "verse": "«Jeg skal gjøre deres høytider til sorg og alle deres sanger til klagesang. Jeg skal legge sekkestoff om alle hofter og gjøre alle hoder skallete. Jeg skal gjøre sorgen som når man sørger over en eneste sønn, og enden på det hele som en bitter dag.»",
+   "type": "grammar",
+   "reason": "Det sto «alle hoder skallet», med adjektivet i entall. Etter «alle hoder» må det stå i flertall: «skallete».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    3
+   ],
+   "verse": "Dette synte Herren Gud meg: Og sjå, ein korg med sommarfrukt.",
+   "type": "grammar",
+   "reason": "Det stod «sommerfrukt», som er bokmålsform. På nynorsk heiter det «sommar», og difor «sommarfrukt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    4
+   ],
+   "verse": "Den dagen skal songane i tempelet bli til klagerop, seier Herren Gud. Det skal liggja mange lik overalt. Kast dei ut i stille!",
+   "type": "error",
+   "reason": "Det stod berre «liggja lik overalt». Grunnteksten seier uttrykkjeleg at lika er mange, og det var utelate.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:44:58.710Z",
+ "appliedSignature": "d96180b2fab55d7c"
+}

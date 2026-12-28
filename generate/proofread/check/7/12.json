@@ -1,0 +1,126 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:35:32.355Z",
+ "signature": "7357a7ab75bc8c65",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 4,
+    "quote": "rømninger",
+    "replacement": "rømlinger",
+    "type": "grammar",
+    "reason": "Feil ord: «rømning» betyr selve flukten, mens en person som har rømt, heter «rømling»."
+   },
+   {
+    "verseId": 7,
+    "quote": "sin by i Gilead",
+    "replacement": "en av byene i Gilead",
+    "type": "error",
+    "reason": "Den hebraiske teksten har «i Gileads byer», uten noe eiendomsord; «sin by» følger ikke grunnteksten her."
+   },
+   {
+    "verseId": 15,
+    "quote": "fjellland",
+    "replacement": "fjelland",
+    "type": "grammar",
+    "reason": "Skrivefeil: tre like konsonanter på rad forkortes til to i sammensetninger, altså «fjelland»."
+   },
+   {
+    "text": "nb",
+    "verseId": 4,
+    "quote": "rømninger",
+    "replacement": "rømlinger",
+    "type": "grammar",
+    "reason": "Feil ord: «rømning» betyr flukt, mens en person som har rømt, heter «rømling»."
+   },
+   {
+    "text": "nb",
+    "verseId": 7,
+    "quote": "i sin by i Gilead",
+    "replacement": "i en av byene i Gilead",
+    "type": "error",
+    "reason": "Grunnteksten har «i Gileads byer» i flertall og uten eiendomsord, ikke «sin by»."
+   },
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "fjellland",
+    "replacement": "fjelland",
+    "type": "grammar",
+    "reason": "Feilstaving: tre like konsonanter forkortes til to i sammensetningen, altså «fjelland»."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "frå handa deira.»",
+    "replacement": "frå handa deira.",
+    "type": "grammar",
+    "reason": "Sitatteiknet blir lukka for tidleg; talen til Jefta held fram i vers 3."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "for å føra krig mot meg?",
+    "replacement": "for å føra krig mot meg?»",
+    "type": "grammar",
+    "reason": "Sluttsitatteiknet manglar; talen til Jefta sluttar her."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 4,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Jefta samlet alle Gileads menn og kjempet mot Efraim. Gileads menn slo Efraim, for efraimittene hadde sagt: «Dere gileaditter er bare rømlinger fra Efraim, midt i Efraim og Manasse!»",
+   "type": "grammar",
+   "reason": "«Rømninger» betyr selve det å rømme, ikke personer. De som har rømt, heter «rømlinger».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Så døde Abdon, sønn av Hillel fra Piraton, og ble gravlagt i Piraton i Efraims land, i amalekittenes fjelland.",
+   "type": "grammar",
+   "reason": "«Fjellland» var feil stavet. Tre like konsonanter på rad skrives som to i sammensetninger, altså «fjelland».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    7
+   ],
+   "verse": "Jefta svara dei: «Eg og folket mitt var i hard strid med ammonittane. Eg kalla på dykk, men de kom ikkje og berga meg frå handa deira.",
+   "type": "grammar",
+   "reason": "Sitatteiknet etter «frå handa deira.» lukka talen for tidleg. Jefta held fram med å tala i vers 3.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    8
+   ],
+   "verse": "Då eg såg at de ikkje kom til unnsetning, sette eg livet mitt på spel og drog over mot ammonittane, og Herren gav dei i mi hand. Kvifor har de då kome opp til meg i dag for å føra krig mot meg?»",
+   "type": "grammar",
+   "reason": "Sluttsitatteiknet mangla etter «føra krig mot meg?». Talen til Jefta, som tek til i vers 2, sluttar her.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 7: «sin by i Gilead» → «en av byene i Gilead»: Den hebraiske teksten har «i Gileads byer», uten noe eiendomsord; «sin by» følger ikke grunnteksten her.",
+  "nb 7: «i sin by i Gilead» → «i en av byene i Gilead»: Grunnteksten har «i Gileads byer» i flertall og uten eiendomsord, ikke «sin by»."
+ ],
+ "appliedAt": "2026-12-28T14:35:32.362Z",
+ "appliedSignature": "e1c549dc1389c70c"
+}

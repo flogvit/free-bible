@@ -269,13 +269,20 @@
     "bookId": 11,
     "chapterId": 20,
     "verseId": 38,
-    "text": "Profeten gikk og stilte seg på veien for å vente på kongen. Han hadde forkledd seg med aske over øynene.",
+    "text": "Profeten gikk og stilte seg på veien for å vente på kongen. Han hadde forkledd seg med et bind over øynene.",
     "versions": [
       {
         "text": "Profeten gikk og stilte seg på veien for å vente på kongen. Han hadde forkledd seg med et bind over øynene.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske אֲפֵר betyr 'aske' eller 'hodebind/bandasje'. I vers 41 brukes אֲפֵר igjen der det fjernes fra øynene. Oversettelsen 'bind' er mulig men mister forbindelsen til det hebraiske ordet. 'Aske' (eller 'et askebelagt bind') er mer bokstavelig trofast."
+      },
+      {
+        "text": "Profeten gikk og stilte seg på veien for å vente på kongen. Han hadde forkledd seg med aske over øynene.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Med aske over øynene» var feil: Det hebraiske ordet betyr «bind», ikke «aske», som er et annet ord med lignende skrivemåte. I vers 41 tar profeten bort nettopp dette bindet.",
+        "alternative": false
       }
     ]
   },

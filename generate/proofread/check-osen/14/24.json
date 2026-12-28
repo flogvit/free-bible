@@ -1,0 +1,32 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:20:01.630Z",
+ "signature": "047d8c73f48dfad3",
+ "findings": {
+  "en": [
+   {
+    "verseId": 22,
+    "quote": "Jehoiada his father had shown him",
+    "replacement": "Zechariah's father Jehoiada had shown him",
+    "type": "error",
+    "reason": "The pronoun \"his\" points to King Joash and makes Jehoiada the king's father, but in the original he is the father of the murdered Zechariah."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 22,
+   "confirmed": [
+    1
+   ],
+   "verse": "King Joash did not remember the kindness that Zechariah's father Jehoiada had shown him, but killed Jehoiada's son. As he lay dying he said, \"May the LORD see this and call you to account.\"",
+   "type": "error",
+   "reason": "The old wording \"Jehoiada his father\" made Jehoiada sound like the father of King Joash. He was the father of Zechariah, the man who was killed.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:20:01.631Z",
+ "appliedSignature": "2e44924b634a621a"
+}

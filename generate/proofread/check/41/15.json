@@ -1,0 +1,86 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:53:28.575Z",
+ "signature": "d04ae1d51eb65ad6",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 15,
+    "quote": "let Jesus piskast",
+    "replacement": "fekk Jesus piska",
+    "type": "grammar",
+    "reason": "Passiv infinitiv på -ast skal i nynorsk stå etter modalverb, ikkje etter «lata»."
+   },
+   {
+    "verseId": 17,
+    "quote": "ein purpurkappe",
+    "replacement": "ei purpurkappe",
+    "type": "grammar",
+    "reason": "«Kappe» er hokjønn i nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "verseId": 17,
+    "quote": "ein tornekrone",
+    "replacement": "ei tornekrone",
+    "type": "grammar",
+    "reason": "«Krone» er hokjønn i nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "verseId": 23,
+    "quote": "tok ikkje imot det",
+    "replacement": "tok ikkje imot vinen",
+    "type": "grammar",
+    "reason": "«Vin» er hankjønn, så «det» viser tilbake med feil kjønn."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "ein purpurkappe",
+    "replacement": "ei purpurkappe",
+    "type": "grammar",
+    "reason": "«Kappe» er hokjønn på nynorsk (jf. «purpurkappa» i vers 20), så artikkelen skal være «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "ein tornekrone",
+    "replacement": "ei tornekrone",
+    "type": "grammar",
+    "reason": "«Krone» er hokjønn på nynorsk, så artikkelen skal være «ei»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    1
+   ],
+   "verse": "Pilatus ville gjera folkemengda til lags og gav dei Barabbas fri. Og han fekk Jesus piska og overgav han til å bli krossfest.",
+   "type": "grammar",
+   "reason": "«let Jesus piskast» var feil bøygd: Passiv infinitiv på -ast står i nynorsk etter modalverb, ikkje etter «lata». Det heiter «fekk Jesus piska».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "verse": "Dei kledde han i ei purpurkappe og sette på han ei tornekrone som dei hadde fletta.",
+   "type": "grammar",
+   "reason": "«ein purpurkappe» og «ein tornekrone» hadde feil kjønn. Både «kappe» og «krone» er hokjønnsord i nynorsk og skal ha «ei», jf. «purpurkappa» i vers 20.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 23: «tok ikkje imot det» → «tok ikkje imot vinen»: «Vin» er hankjønn, så «det» viser tilbake med feil kjønn."
+ ],
+ "appliedAt": "2026-12-28T15:53:28.577Z",
+ "appliedSignature": "8786bd1226c17e6e"
+}

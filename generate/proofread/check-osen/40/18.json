@@ -1,0 +1,149 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:33:56.360Z",
+ "signature": "43dd7d6023cba375",
+ "findings": {
+  "en": [
+   {
+    "verseId": 26,
+    "quote": "\"Be patient with me, and I will pay you everything.\"",
+    "replacement": "'Be patient with me, and I will pay you everything.'",
+    "type": "grammar",
+    "reason": "The servant's words are a speech inside Jesus' speech (verses 22-35) and need single quotation marks."
+   },
+   {
+    "verseId": 28,
+    "quote": "\"Pay me what you owe!\"",
+    "replacement": "'Pay me what you owe!'",
+    "type": "grammar",
+    "reason": "This is a speech inside Jesus' ongoing speech and needs single quotation marks."
+   },
+   {
+    "verseId": 29,
+    "quote": "\"Be patient with me, and I will pay you.\"",
+    "replacement": "'Be patient with me, and I will pay you.'",
+    "type": "grammar",
+    "reason": "This is a speech inside Jesus' ongoing speech and needs single quotation marks."
+   },
+   {
+    "verseId": 32,
+    "quote": "\"You wicked servant!",
+    "replacement": "'You wicked servant!",
+    "type": "grammar",
+    "reason": "The master's speech is nested inside Jesus' speech and must open with a single quotation mark."
+   },
+   {
+    "verseId": 33,
+    "quote": "mercy on you?\"",
+    "replacement": "mercy on you?'",
+    "type": "grammar",
+    "reason": "The master's nested speech must close with a single quotation mark, since Jesus' own speech continues to verse 35."
+   },
+   {
+    "verseId": 26,
+    "quote": "\"Be patient with me, and I will pay you everything.\"",
+    "replacement": "'Be patient with me, and I will pay you everything.'",
+    "type": "grammar",
+    "reason": "The servant's words stand inside Jesus' speech, which runs from verse 22 to verse 35, so they need single quotation marks.",
+    "text": "en"
+   },
+   {
+    "verseId": 28,
+    "quote": "\"Pay me what you owe!\"",
+    "replacement": "'Pay me what you owe!'",
+    "type": "grammar",
+    "reason": "This is a speech inside Jesus' ongoing speech, so it needs single quotation marks.",
+    "text": "en"
+   },
+   {
+    "verseId": 29,
+    "quote": "\"Be patient with me, and I will pay you.\"",
+    "replacement": "'Be patient with me, and I will pay you.'",
+    "type": "grammar",
+    "reason": "This is a speech inside Jesus' ongoing speech, so it needs single quotation marks.",
+    "text": "en"
+   },
+   {
+    "verseId": 32,
+    "quote": "\"You wicked servant!",
+    "replacement": "'You wicked servant!",
+    "type": "grammar",
+    "reason": "The master's words are a speech inside Jesus' ongoing speech, so they must open with a single quotation mark.",
+    "text": "en"
+   },
+   {
+    "verseId": 33,
+    "quote": "mercy on you?\"",
+    "replacement": "mercy on you?'",
+    "type": "grammar",
+    "reason": "The master's speech, nested inside Jesus' speech, must close with a single quotation mark.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 26,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "So the servant fell to his knees before him and pleaded, 'Be patient with me, and I will pay you everything.'",
+   "type": "grammar",
+   "reason": "The servant's words \"Be patient with me, and I will pay you everything.\" stand inside Jesus' speech, which runs from verse 22 to verse 35. They had double quotation marks where single ones are needed.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 28,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "But when that servant went out, he found one of his fellow servants who owed him a hundred denarii. He grabbed him and began to choke him, saying, 'Pay me what you owe!'",
+   "type": "grammar",
+   "reason": "The words \"Pay me what you owe!\" are a quotation inside Jesus' speech, which runs from verse 22 to verse 35. They had double quotation marks where single ones are needed.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 29,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "His fellow servant fell down and begged him, 'Be patient with me, and I will pay you.'",
+   "type": "grammar",
+   "reason": "The words \"Be patient with me, and I will pay you.\" are a quotation inside Jesus' speech, which runs from verse 22 to verse 35. They had double quotation marks where single ones are needed.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 32,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Then the master summoned him and said, 'You wicked servant! I canceled that whole debt of yours because you begged me.",
+   "type": "grammar",
+   "reason": "The master's words, beginning \"You wicked servant!\", are a quotation inside Jesus' speech. They opened with a double quotation mark where a single one is needed.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 33,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Shouldn't you have had mercy on your fellow servant, just as I had mercy on you?'",
+   "type": "grammar",
+   "reason": "The master's words end at \"just as I had mercy on you?\", but Jesus' own speech continues to verse 35. The double quotation mark here wrongly closed Jesus' speech; a single one is needed.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:33:56.361Z",
+ "appliedSignature": "3c15651e48737d16"
+}

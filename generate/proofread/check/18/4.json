@@ -1,0 +1,115 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:00:08.589Z",
+ "signature": "910971206943bd94",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 19,
+    "quote": "et møll",
+    "replacement": "en møll",
+    "type": "grammar",
+    "reason": "«Møll» er hankjønn i bokmål og skal ha artikkelen «en», ikke «et»."
+   },
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "et møll",
+    "replacement": "en møll",
+    "type": "grammar",
+    "reason": "«Møll» er hankjønn på bokmål, så artikkelen skal være «en»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 12,
+    "quote": "ein kviskring",
+    "replacement": "ei kviskring",
+    "type": "grammar",
+    "reason": "«Kviskring» er hokjønn i nynorsk, så artikkelen skal vera «ei»."
+   },
+   {
+    "verseId": 16,
+    "quote": "Ei skodesyn",
+    "replacement": "Ein skapnad",
+    "type": "grammar",
+    "reason": "«Skodesyn» er ikkje eit etablert nynorsk ord; det hebraiske ordet tyder skapnad eller form."
+   },
+   {
+    "verseId": 19,
+    "quote": "eit møll",
+    "replacement": "ein møll",
+    "type": "grammar",
+    "reason": "«Møll» er hankjønn i nynorsk, så artikkelen skal vera «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "ein kviskring",
+    "replacement": "ei kviskring",
+    "type": "grammar",
+    "reason": "«Kviskring» er hunkjønn på nynorsk, så artikkelen skal være «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "Ei skodesyn",
+    "replacement": "Ein skapnad",
+    "type": "grammar",
+    "reason": "«Skodesyn» er ikke et etablert nynorsk ord; grunnteksten har «skikkelse, form»."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "eit møll",
+    "replacement": "ein møll",
+    "type": "grammar",
+    "reason": "«Møll» er hankjønn på nynorsk, så artikkelen skal være «ein»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Hvor mye mer da de som bor i hus av leire, de som har sitt fundament i støvet! De knuses som foran en møll.",
+   "type": "grammar",
+   "reason": "«Møll» er hankjønn i bokmål. Derfor var artikkelen feil i «et møll»; det skal være «en møll».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Eit ord kom løynt til meg, og øyret mitt fanga opp ei kviskring av det.",
+   "type": "grammar",
+   "reason": "«Kviskring» er hokjønn i nynorsk. Difor var artikkelen feil i «ein kviskring»; det skal vera «ei kviskring».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Kor mykje meir då dei som bur i leirhus, dei som har grunnvollen sin i støv! Dei blir knuste lettare enn ein møll.",
+   "type": "grammar",
+   "reason": "«Møll» er hankjønn i nynorsk. Difor var artikkelen feil i «eit møll»; det skal vera «ein møll».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 16: «Ei skodesyn» → «Ein skapnad»: «Skodesyn» er ikkje eit etablert nynorsk ord; det hebraiske ordet tyder skapnad eller form.",
+  "nn 16: «Ei skodesyn» → «Ein skapnad»: «Skodesyn» er ikke et etablert nynorsk ord; grunnteksten har «skikkelse, form»."
+ ],
+ "appliedAt": "2026-12-28T15:00:08.602Z",
+ "appliedSignature": "07e22a05d5da6626"
+}

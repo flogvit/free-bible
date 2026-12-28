@@ -1,0 +1,135 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:32:30.121Z",
+ "signature": "96dcbc257de54c63",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 4,
+    "quote": "Egypt, alle krigsmennene",
+    "replacement": "Egypt, alle av hankjønn, alle krigsmennene",
+    "type": "error",
+    "reason": "Leddet «av hankjønn» (הַזְּכָרִים) i grunnteksten er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 4,
+    "quote": "alle krigsmennene",
+    "replacement": "alle av hankjønn, alle krigsmennene",
+    "type": "error",
+    "reason": "Leddet «hannkjønn/mennene» (הַזְּכָרִים) i grunnteksten er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 4,
+    "quote": "alle stridsmennene",
+    "replacement": "alle av hankjønn, alle stridsmennene",
+    "type": "error",
+    "reason": "Leddet «hazzekharim» (dei av hankjønn) i grunnteksten er utelate."
+   },
+   {
+    "verseId": 8,
+    "quote": "lekte",
+    "replacement": "lækte",
+    "type": "grammar",
+    "reason": "Feil skrivemåte: partisippet av «lækje» heiter «lækt/lækte» på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "alle stridsmennene",
+    "replacement": "alle av hankjønn, alle stridsmennene",
+    "type": "error",
+    "reason": "Leddet «hankjønn/mennene» (הַזְּכָרִים) i grunnteksten er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "var omskorne",
+    "replacement": "var omskore",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvare med «folket», som er inkjekjønn eintal, slik det også står i vers 8."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "var døde",
+    "replacement": "hadde døydd",
+    "type": "grammar",
+    "reason": "Fleirtalsforma «døde» samsvarer ikke med subjektet «heile folket», som er inkjekjønn eintal."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "hadde lyda",
+    "replacement": "hadde lydt",
+    "type": "grammar",
+    "reason": "Perfektum partisipp av «lyde» er «lydt» på nynorsk, ikke «lyda»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "borna deira",
+    "replacement": "sønene deira",
+    "type": "error",
+    "reason": "Grunnteksten taler om sønnene som ble omskåret, ikke om barna generelt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 4,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Grunnen til at Josva omskar dem, var denne: Hele folket som dro ut fra Egypt, alle mennene, alle krigsmennene, døde i ørkenen underveis etter at de hadde dratt ut fra Egypt.",
+   "type": "error",
+   "reason": "Grunnteksten har to ledd, «mennene» og «alle krigsmennene», men den gamle teksten hadde bare «alle krigsmennene». Leddet om mennene er nå tatt med.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 4,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Grunnen til at Josva omskar dei, var denne: Alt folket som hadde drege ut frå Egypt, alle mennene, alle stridsmennene, døydde i øydemarka på vegen etter at dei drog ut frå Egypt.",
+   "type": "error",
+   "reason": "Grunnteksten har to ledd, «mennene» og «alle stridsmennene», men den gamle teksten hadde berre «alle stridsmennene». Leddet om mennene er no teke med.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    7
+   ],
+   "verse": "For i førti år vandra israelittane i øydemarka, til heile folket av stridsmenn som hadde drege ut frå Egypt, var døde, fordi dei ikkje hadde lydt Herrens røyst. Herren hadde svore at han ikkje ville la dei sjå det landet han hadde lova fedrane deira å gje oss, eit land som fløymer av mjølk og honning.",
+   "type": "grammar",
+   "reason": "«hadde lyda» var feil bøying, for «lyda» er berre infinitiv. Perfektum partisipp av «lyde» heiter «lydt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    8
+   ],
+   "verse": "Men sønene deira, som han hadde reist opp i staden for dei, dei omskar Josva, for dei var uomskorne, sidan dei ikkje hadde vorte omskorne på vegen.",
+   "type": "error",
+   "reason": "«borna deira» var for vidt. Det hebraiske ordet tyder her «sønene», for det er dei som vart omskorne.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [
+  "nn 5: «var omskorne» → «var omskore»: Partisippet skal samsvare med «folket», som er inkjekjønn eintal, slik det også står i vers 8.",
+  "nn 6: «var døde» → «hadde døydd»: Fleirtalsforma «døde» samsvarer ikke med subjektet «heile folket», som er inkjekjønn eintal.",
+  "nn 8: «lekte» → «lækte»: Feil skrivemåte: partisippet av «lækje» heiter «lækt/lækte» på nynorsk."
+ ],
+ "appliedAt": "2026-12-28T14:32:30.122Z",
+ "appliedSignature": "3d503482cba248c7"
+}

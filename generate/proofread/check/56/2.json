@@ -1,0 +1,71 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:09:50.227Z",
+ "signature": "d87b3cf602af6ccf",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 12,
+    "quote": "Ho oppsedar",
+    "replacement": "Han oppsedar",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «nåde» i vers 11, som er hankjønn på nynorsk, og må difor vera «han»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "læra det som er godt",
+    "replacement": "læra bort det som er godt",
+    "type": "error",
+    "reason": "Grunnteksten seier at kvinnene skal vera lærarar i det gode, men «læra det som er godt» blir oppfatta som at dei sjølve skal læra det."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "gode husstellarar",
+    "replacement": "arbeidsame i heimen",
+    "type": "grammar",
+    "reason": "«Husstellarar» er ikkje eit etablert nynorsk ord, og «gode» er lagt til her, sidan ἀγαθάς alt er omsett med «godhjarta»."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "Ho oppsedar",
+    "replacement": "Han oppsedar",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «nåde», som er hankjønn på nynorsk, og må difor vera «han»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    1
+   ],
+   "verse": "Likeeins skal dei eldre kvinnene oppføra seg slik det sømer seg for heilage, ikkje fara med sladder og ikkje vera slavar av mykje vin, men læra bort det som er godt.",
+   "type": "error",
+   "reason": "«Læra det som er godt» blir naturleg forstått som at kvinnene sjølve skal læra det gode. Grunnteksten seier at dei skal vera lærarar i det gode, altså læra det bort til andre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Han oppsedar oss til å seia nei til gudløysa og dei verdslege lystene, og leva sindig, rettferdig og gudfryktig i den noverande verda,",
+   "type": "grammar",
+   "reason": "«Ho oppsedar» viste til «nåde» i vers 11, men «nåde» er hankjønn på nynorsk. Pronomenet må difor vera «han».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 5: «gode husstellarar» → «arbeidsame i heimen»: «Husstellarar» er ikkje eit etablert nynorsk ord, og «gode» er lagt til her, sidan ἀγαθάς alt er omsett med «godhjarta»."
+ ],
+ "appliedAt": "2026-12-28T16:09:50.230Z",
+ "appliedSignature": "1834635fe47c493d"
+}

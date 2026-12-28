@@ -47,11 +47,18 @@
     "bookId": 23,
     "chapterId": 6,
     "verseId": 6,
-    "text": "Da fløy en av serafene til meg med en glødende kul i hånden, som han hadde tatt fra alteret med en tang.",
+    "text": "Da fløy en av serafene til meg med et glødende kull i hånden, som han hadde tatt fra alteret med en tang.",
     "versions": [
       {
         "text": "Da fløy en av serafene til meg med en glødende kull i hånden, som han hadde tatt fra alteret med en tang.",
         "explanation": "På norsk bokmål er 'kul' (et glødende stykke) entall, mens 'kull' refererer til brensel generelt eller et dyrekull. En enkelt glødende bit bør være 'kul'."
+      },
+      {
+        "text": "Da fløy en av serafene til meg med en glødende kul i hånden, som han hadde tatt fra alteret med en tang.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«En glødende kul» var feil, for «kul» betyr bule eller hevelse. Grunnteksten taler om et glødende kull fra alteret.",
+        "alternative": false
       }
     ]
   },
@@ -59,7 +66,16 @@
     "bookId": 23,
     "chapterId": 6,
     "verseId": 7,
-    "text": "Han rørte ved munnen min og sa: «Se, denne har rørt ved leppene dine. Din skyld er tatt bort, og din synd er sonet.»"
+    "text": "Han rørte ved munnen min og sa: «Se, dette har rørt ved leppene dine. Din skyld er tatt bort, og din synd er sonet.»",
+    "versions": [
+      {
+        "text": "Han rørte ved munnen min og sa: «Se, denne har rørt ved leppene dine. Din skyld er tatt bort, og din synd er sonet.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Denne har rørt» hadde feil kjønn. Ordet viser til kullet i vers 6, som er intetkjønn, og skal derfor være «dette».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 23,
@@ -71,11 +87,18 @@
     "bookId": 23,
     "chapterId": 6,
     "verseId": 9,
-    "text": "Han sa: «Gå og si til dette folket: 'Hør, ja hør, men forstå ikke! Se, ja se, men erkjenn ikke!'»",
+    "text": "Han sa: «Gå og si til dette folket: 'Hør, ja hør, men forstå ikke! Se, ja se, men erkjenn ikke!'",
     "versions": [
       {
         "text": "Han sa: «Gå og si til dette folket: 'Hør og hør, men forstå ikke! Se og se, men erkjenn ikke!'",
         "explanation": "Den hebraiske infinitivus absolutus-konstruksjonen (שִׁמְעוּ שָׁמוֹעַ) uttrykker intensivering, best gjengitt med 'Hør, ja hør' for bedre muntlig flyt. Mangler også avsluttende anførselstegn for ytre sitat."
+      },
+      {
+        "text": "Han sa: «Gå og si til dette folket: 'Hør, ja hør, men forstå ikke! Se, ja se, men erkjenn ikke!'»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Anførselstegnet etter «erkjenn ikke!'» lukket Herrens tale for tidlig. Talen fortsetter i vers 10 og avsluttes der.",
+        "alternative": false
       }
     ]
   },
@@ -83,7 +106,7 @@
     "bookId": 23,
     "chapterId": 6,
     "verseId": 10,
-    "text": "Gjør dette folkets hjerte sløvt, gjør ørene deres tunghørte og stryk øynene deres igjen, så de ikke ser med øynene, ikke hører med ørene og ikke forstår med hjertet, vender om og blir helbredet.",
+    "text": "Gjør dette folkets hjerte sløvt, gjør ørene deres tunghørte og stryk øynene deres igjen, så de ikke ser med øynene, ikke hører med ørene og ikke forstår med hjertet, vender om og blir helbredet.»",
     "versions": [
       {
         "text": "Gjør dette folkets hjerte sløvt, gjør ørene deres tunghørte og klin øynene deres igjen, så de ikke ser med øynene, ikke hører med ørene og ikke forstår med hjertet, slik at de vender om og blir helbredet.",
@@ -94,6 +117,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske פֶּן uttrykker en negativ hensikt: 'for at de ikke ... skal se ... høre ... forstå ... vende om og bli helbredet.' Hele kjeden inkludert 'vender om og blir helbredet' er det som skal forhindres. Med 'slik at de vender om og blir helbredet' virker det som om omvendelse er hensikten, mens poenget er at de IKKE skal kunne vende om. Å fjerne 'slik at' og la hele rekken stå under 'så de ikke' gjengir dette bedre."
+      },
+      {
+        "text": "Gjør dette folkets hjerte sløvt, gjør ørene deres tunghørte og stryk øynene deres igjen, så de ikke ser med øynene, ikke hører med ørene og ikke forstår med hjertet, vender om og blir helbredet.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det manglet et avsluttende anførselstegn etter «blir helbredet.» Herrens tale, som begynner i vers 9, slutter her.",
+        "alternative": false
       }
     ]
   },

@@ -1,0 +1,42 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:11:44.704Z",
+ "signature": "6eea75b01b178cf5",
+ "findings": {
+  "en": [
+   {
+    "verseId": 40,
+    "quote": "So that you will remember",
+    "replacement": "This is so that you will remember",
+    "type": "grammar",
+    "reason": "The verse is a subordinate clause standing alone as a sentence, since verse 39 ends with a period and no main clause follows."
+   },
+   {
+    "verseId": 40,
+    "quote": "So that you will remember",
+    "replacement": "In this way you will remember",
+    "type": "grammar",
+    "reason": "Verse 39 ends with a period, so this \"So that\" clause stands alone as a sentence fragment with no main clause.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 40,
+   "confirmed": [
+    1
+   ],
+   "verse": "This is so that you will remember and keep all my commands and be holy to your God.",
+   "type": "grammar",
+   "reason": "The old wording, \"So that you will remember and keep all my commands,\" was a dependent clause standing alone as a sentence, because verse 39 ends with a period. \"This is so that\" makes it a complete sentence and keeps the sense of purpose.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 40: «So that you will remember» → «In this way you will remember»: Verse 39 ends with a period, so this \"So that\" clause stands alone as a sentence fragment with no main clause."
+ ],
+ "appliedAt": "2026-12-28T16:11:44.705Z",
+ "appliedSignature": "bbfc0b32ce95f71b"
+}

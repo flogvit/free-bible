@@ -103,7 +103,16 @@
     "bookId": 4,
     "chapterId": 35,
     "verseId": 15,
-    "text": "For israelittene, for innflytteren og for den som bor blant dere, skal disse seks byene være tilfluktssteder, så enhver som slår i hjel et menneske ved et uhell, kan flykte dit."
+    "text": "For israelittene, for innflytteren og for den som bor blant dem, skal disse seks byene være tilfluktssteder, så enhver som slår i hjel et menneske ved et uhell, kan flykte dit.",
+    "versions": [
+      {
+        "text": "For israelittene, for innflytteren og for den som bor blant dere, skal disse seks byene være tilfluktssteder, så enhver som slår i hjel et menneske ved et uhell, kan flykte dit.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Det stod «blant dere», men den hebraiske teksten har tredje person, «blant dem», det vil si blant israelittene.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 4,
@@ -127,11 +136,18 @@
     "bookId": 4,
     "chapterId": 35,
     "verseId": 18,
-    "text": "Eller hvis han slår noen i hjel med et tredskap som kan drepe, er han en morder. Morderen skal dø.",
+    "text": "Eller hvis han slår noen i hjel med et treredskap som kan drepe, er han en morder. Morderen skal dø.",
     "versions": [
       {
         "text": "Eller hvis han slår noen i hjel med et trestykke som er stort nok til å drepe, er han en morder. Morderen skal dø.",
         "explanation": "Det hebraiske 'כְלִי עֵץ־יָד' (keli ets-yad) betyr 'håndredskap av tre' - altså et tredskap man holder i hånden. 'Trestykke' er for vagt. 'Som kan drepe' gir bedre flyt enn 'som er stort nok til å drepe'."
+      },
+      {
+        "text": "Eller hvis han slår noen i hjel med et tredskap som kan drepe, er han en morder. Morderen skal dø.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«tredskap» var en skrivefeil. Ordet er satt sammen av «tre» og «redskap» og skrives «treredskap».",
+        "alternative": false
       }
     ]
   },
@@ -223,13 +239,20 @@
     "bookId": 4,
     "chapterId": 35,
     "verseId": 32,
-    "text": "Dere skal heller ikke ta imot løsepenger for en som har flyktet til sin tilfluktsbye, så han kan vende tilbake og bo i landet før presten dør.",
+    "text": "Dere skal heller ikke ta imot løsepenger for en som har flyktet til sin tilfluktsby, så han kan vende tilbake og bo i landet før presten dør.",
     "versions": [
       {
         "text": "Dere skal heller ikke ta imot løsepenger for en som har flyktet til tilfluktsbyen, så han kan vende tilbake og bo i landet før presten dør.",
         "type": "error",
         "severity": "minor",
         "explanation": "Det hebraiske עִיר מִקְלָטוֹ har possessivt suffiks ('sin tilfluktsbye'), som presiserer at det er drapsmannens spesifikke tilfluktsbye. Men dette er en svært liten nyanse og den nåværende versjonen er forståelig."
+      },
+      {
+        "text": "Dere skal heller ikke ta imot løsepenger for en som har flyktet til sin tilfluktsbye, så han kan vende tilbake og bo i landet før presten dør.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«tilfluktsbye» var en skrivefeil. Ubestemt form entall er «tilfluktsby», uten -e.",
+        "alternative": false
       }
     ]
   },

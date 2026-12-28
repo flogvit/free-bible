@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:12:30.894Z",
+ "signature": "3a62d179b73368f5",
+ "findings": {
+  "en": [
+   {
+    "verseId": 39,
+    "quote": "whom you said would be taken",
+    "replacement": "who you said would be taken",
+    "type": "grammar",
+    "reason": "The pronoun is the subject of \"would be taken,\" so the subject form \"who\" is required, not \"whom.\"",
+    "text": "en"
+   },
+   {
+    "verseId": 42,
+    "quote": "Do not go up and do not fight, for I am not among you, or you will be struck down before your enemies.\"",
+    "replacement": "'Do not go up and do not fight, for I am not among you, or you will be struck down before your enemies.'\"",
+    "type": "grammar",
+    "reason": "The message Moses is told to deliver is a speech inside a speech and lacks the required single quotation marks.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 39,
+   "confirmed": [
+    1
+   ],
+   "verse": "And your little ones, who you said would be taken as plunder, your children who do not yet know good from bad—they shall enter it. To them I will give it, and they will take possession of it.",
+   "type": "grammar",
+   "reason": "The old wording had \"whom you said would be taken,\" but the pronoun is the subject of \"would be taken,\" so it must be \"who.\"",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 42,
+   "confirmed": [
+    2
+   ],
+   "verse": "But the LORD said to me, \"Tell them: 'Do not go up and do not fight, for I am not among you, or you will be struck down before your enemies.'\"",
+   "type": "grammar",
+   "reason": "The message Moses is to deliver, beginning \"Do not go up,\" is a speech within the LORD's speech, but it had no quotation marks of its own. Single quotation marks now open and close it, as in verse 28.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:12:30.895Z",
+ "appliedSignature": "60feec23e7f4c267"
+}

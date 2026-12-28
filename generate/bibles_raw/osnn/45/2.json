@@ -39,13 +39,20 @@
     "bookId": 45,
     "chapterId": 2,
     "verseId": 6,
-    "text": "Han skal gje kvar ein att etter gjerningane sine.",
+    "text": "Han skal gje kvar ein att etter gjerningane hans.",
     "versions": [
       {
         "text": "Han skal gje kvar einskild att etter gjerningane sine.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'Kvar einskild' er litt tungt; 'kvar ein' er meir naturleg nynorsk og like presist for ἑκάστῳ."
+      },
+      {
+        "text": "Han skal gje kvar ein att etter gjerningane sine.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«gjerningane sine» viste tilbake til subjektet «Han», altså Gud. Det er gjerningane til kvar einskild det gjeld, og då skal det stå «gjerningane hans».",
+        "alternative": false
       }
     ]
   },
@@ -219,13 +226,20 @@
     "bookId": 45,
     "chapterId": 2,
     "verseId": 26,
-    "text": "Om då den uomskorne held boda i lova, skal ikkje då førehuden hans reknast som omskjering?",
+    "text": "Om då den uomskorne held boda i lova, skal ikkje då førehuda hans reknast som omskjering?",
     "versions": [
       {
         "text": "Om då den uomskorne held det rettferdige i lova, skal ikkje då førehuden hans reknast som omskjering?",
         "type": "error",
         "severity": "major",
         "explanation": "Gresk 'τὰ δικαιώματα τοῦ νόμου' betyr 'lovboda' eller 'rettskrava i lova', ikkje 'det rettferdige i lova'. δικαιώματα er fleirtal og refererer til dei konkrete boda/forskriftene i lova."
+      },
+      {
+        "text": "Om då den uomskorne held boda i lova, skal ikkje då førehuden hans reknast som omskjering?",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«førehuden» hadde hankjønnsending. «Hud» er hokjønn på nynorsk, så bunden form er «førehuda».",
+        "alternative": false
       }
     ]
   },

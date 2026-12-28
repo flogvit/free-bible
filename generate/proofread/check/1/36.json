@@ -1,0 +1,90 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:14:24.375Z",
+ "signature": "e61e94b24894e61b",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 34,
+    "quote": "temanitenes",
+    "replacement": "temanittenes",
+    "type": "grammar",
+    "reason": "Feilstaving: folkenavn på -itt skrives med dobbel t, som «hetitten», «horittenes» og «midjanittene»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "som var dotter til hevitten Sibon",
+    "replacement": "som var son til hevitten Sibon",
+    "type": "error",
+    "reason": "Ana er ein mann og son til Sibon (v. 24), så «som var dotter til» gjev han feil kjønn; det er Oholibama som er kvinneleg etterkomar av Sibon."
+   },
+   {
+    "verseId": 14,
+    "quote": "dotterdotter til Sibon",
+    "replacement": "sonedotter til Sibon",
+    "type": "error",
+    "reason": "Ana er son til Sibon (v. 24), så Oholibama er sonedotter, ikkje dotterdotter, til Sibon."
+   },
+   {
+    "text": "nn",
+    "verseId": 34,
+    "quote": "temanitane",
+    "replacement": "temanittane",
+    "type": "grammar",
+    "reason": "Feilstaving: folkenavn på -itt skrives med dobbel t, som «horittane» og «edomittane»."
+   },
+   {
+    "text": "nn",
+    "verseId": 35,
+    "quote": "midjanitane",
+    "replacement": "midjanittane",
+    "type": "grammar",
+    "reason": "Feilstaving: folkenavn på -itt skrives med dobbel t, som «horittane» og «israelittane»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 34,
+   "confirmed": [
+    1
+   ],
+   "verse": "Jobab døde, og Husjam fra temanittenes land ble konge etter ham.",
+   "type": "grammar",
+   "reason": "«temanitenes» var feilstavet. Folkenavn på -itt skrives med dobbel t foran endelsen, slik som «horittenes» og «midjanittene» i samme kapittel.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 34,
+   "confirmed": [
+    4
+   ],
+   "verse": "Då Jobab døydde, vart Husjam frå landet til temanittane konge etter han.",
+   "type": "grammar",
+   "reason": "«temanitane» var feilstava. Folkenamn på -itt skal ha dobbel t framfor endinga, slik som «horittane» og «edomittane» i same kapittelet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 35,
+   "confirmed": [
+    5
+   ],
+   "verse": "Då Husjam døydde, vart Hadad, son til Bedad, konge etter han. Det var han som slo midjanittane på Moab-sletta. Byen hans heitte Avit.",
+   "type": "grammar",
+   "reason": "«midjanitane» var feilstava. Folkenamn på -itt skal ha dobbel t framfor endinga, slik som «horittane» og «israelittane» i same kapittelet.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 2: «som var dotter til hevitten Sibon» → «som var son til hevitten Sibon»: Ana er ein mann og son til Sibon (v. 24), så «som var dotter til» gjev han feil kjønn; det er Oholibama som er kvinneleg etterkomar av Sibon.",
+  "nn 14: «dotterdotter til Sibon» → «sonedotter til Sibon»: Ana er son til Sibon (v. 24), så Oholibama er sonedotter, ikkje dotterdotter, til Sibon."
+ ],
+ "appliedAt": "2026-12-28T14:14:24.378Z",
+ "appliedSignature": "7255069f185ef319"
+}

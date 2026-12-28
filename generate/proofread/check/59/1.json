@@ -1,0 +1,158 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:11:50.668Z",
+ "signature": "0545a47653e44215",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "ustabil i alt",
+    "replacement": "ustabilt i alt",
+    "type": "grammar",
+    "reason": "Adjektivet står til «et menneske», som er intetkjønn, og må ha formen «ustabilt»."
+   },
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "rask til å høre, sen til å tale og sen til vrede",
+    "replacement": "raskt til å høre, sent til å tale og sent til vrede",
+    "type": "grammar",
+    "reason": "Adjektivene må samsvare med «hvert menneske», som er intetkjønn."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "klandre",
+    "replacement": "klandra",
+    "type": "grammar",
+    "reason": "E-infinitiv i ein tekst som elles har a-infinitiv (mangla, fullføra, rosa); rettskrivinga krev konsekvent infinitivsending."
+   },
+   {
+    "verseId": 6,
+    "quote": "tvile",
+    "replacement": "tvila",
+    "type": "grammar",
+    "reason": "E-infinitiv i ein tekst som elles har a-infinitiv; rettskrivinga krev konsekvent infinitivsending."
+   },
+   {
+    "verseId": 10,
+    "quote": "ei blome",
+    "replacement": "ein blome",
+    "type": "grammar",
+    "reason": "«Blome» er hankjønn på nynorsk (jf. «blomen» i vers 11)."
+   },
+   {
+    "verseId": 16,
+    "quote": "føre vill",
+    "replacement": "føra vill",
+    "type": "grammar",
+    "reason": "E-infinitiv i ein tekst som elles har a-infinitiv; rettskrivinga krev konsekvent infinitivsending."
+   },
+   {
+    "verseId": 18,
+    "quote": "ein førstegrøde",
+    "replacement": "ei førstegrøde",
+    "type": "grammar",
+    "reason": "«Førstegrøde» er hokjønn på nynorsk."
+   },
+   {
+    "verseId": 19,
+    "quote": "snar til å høyra, sein til å tala og sein til å bli sint",
+    "replacement": "snart til å høyra, seint til å tala og seint til å bli sint",
+    "type": "grammar",
+    "reason": "Adjektiva skal stå i inkjekjønn etter subjektet «kvart menneske»."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "utan å klandre",
+    "replacement": "utan å klandra",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv (mangla, fullføra, frelsa), og e-infinitiv her bryter kravet om konsekvent infinitivsending."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "utan å tvile",
+    "replacement": "utan å tvila",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv (mangla, fullføra, frelsa), og e-infinitiv her bryter kravet om konsekvent infinitivsending."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "ei blome",
+    "replacement": "ein blome",
+    "type": "grammar",
+    "reason": "«Blome» er hankjønn på nynorsk, jf. «blomen» i vers 11."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "som er lova til dei som elskar han",
+    "replacement": "som Gud har lova dei som elskar han",
+    "type": "error",
+    "reason": "Grunnteksten har aktivt «han har lovet»; passivformen utelater den som lover, så «han» ikke viser til noen."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "snar til å høyra, sein til å tala og sein til å bli sint",
+    "replacement": "snart til å høyra, seint til å tala og seint til å bli sint",
+    "type": "grammar",
+    "reason": "Adjektivene må samsvare med «kvart menneske», som er intetkjønn."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 8,
+   "confirmed": [
+    1
+   ],
+   "verse": "et menneske med delt sinn, ustabilt i alt han gjør.",
+   "type": "grammar",
+   "reason": "«ustabil» står til «et menneske», som er intetkjønn. Adjektivet må derfor ha formen «ustabilt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Og den rike skal rosa seg av si fornedring, for han skal forgå som ein blome på marka.",
+   "type": "grammar",
+   "reason": "I «ei blome» stod hokjønnsartikkelen til eit hankjønnsord. «Blome» er hankjønn og heiter «ein blome», jf. «blomen» i vers 11.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    11
+   ],
+   "verse": "Etter sin eigen vilje fødde han oss ved sanningsordet, så vi skulle vera ei førstegrøde av det han har skapt.",
+   "type": "grammar",
+   "reason": "I «ein førstegrøde» stod hankjønnsartikkelen til eit hokjønnsord. «Førstegrøde» er hokjønn og skal ha «ei».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 19: «rask til å høre, sen til å tale og sen til vrede» → «raskt til å høre, sent til å tale og sent til vrede»: Adjektivene må samsvare med «hvert menneske», som er intetkjønn.",
+  "nn 5: «klandre» → «klandra»: E-infinitiv i ein tekst som elles har a-infinitiv (mangla, fullføra, rosa); rettskrivinga krev konsekvent infinitivsending.",
+  "nn 5: «utan å klandre» → «utan å klandra»: Teksten bruker a-infinitiv (mangla, fullføra, frelsa), og e-infinitiv her bryter kravet om konsekvent infinitivsending.",
+  "nn 6: «tvile» → «tvila»: E-infinitiv i ein tekst som elles har a-infinitiv; rettskrivinga krev konsekvent infinitivsending.",
+  "nn 6: «utan å tvile» → «utan å tvila»: Teksten bruker a-infinitiv (mangla, fullføra, frelsa), og e-infinitiv her bryter kravet om konsekvent infinitivsending.",
+  "nn 12: «som er lova til dei som elskar han» → «som Gud har lova dei som elskar han»: Grunnteksten har aktivt «han har lovet»; passivformen utelater den som lover, så «han» ikke viser til noen.",
+  "nn 16: «føre vill» → «føra vill»: E-infinitiv i ein tekst som elles har a-infinitiv; rettskrivinga krev konsekvent infinitivsending.",
+  "nn 19: «snar til å høyra, sein til å tala og sein til å bli sint» → «snart til å høyra, seint til å tala og seint til å bli sint»: Adjektiva skal stå i inkjekjønn etter subjektet «kvart menneske».",
+  "nn 19: «snar til å høyra, sein til å tala og sein til å bli sint» → «snart til å høyra, seint til å tala og seint til å bli sint»: Adjektivene må samsvare med «kvart menneske», som er intetkjønn."
+ ],
+ "appliedAt": "2026-12-28T16:11:50.670Z",
+ "appliedSignature": "a017d0f32f06c2af"
+}

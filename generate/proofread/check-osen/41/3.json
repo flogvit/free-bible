@@ -1,0 +1,42 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:34:11.627Z",
+ "signature": "29b4678bb7f45e33",
+ "findings": {
+  "en": [
+   {
+    "verseId": 8,
+    "quote": "Sidon, a great multitude",
+    "replacement": "Sidon. A great multitude",
+    "type": "grammar",
+    "reason": "Comma splice: the sentence begun in verse 7 (\"They came also from Judea, and from Jerusalem...\") already has its subject and verb, so \"a great multitude came to him\" must start a new sentence."
+   },
+   {
+    "verseId": 7,
+    "quote": "They came also from Judea,",
+    "replacement": "Also from Judea,",
+    "type": "grammar",
+    "reason": "The sentence runs on into verse 8, where \"a great multitude came to him\" is a second main clause, so \"They came\" creates a comma splice with a doubled subject and verb.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 7,
+   "confirmed": [
+    1
+   ],
+   "verse": "Jesus withdrew with his disciples to the sea, and a great crowd from Galilee followed him. Also from Judea,",
+   "type": "grammar",
+   "reason": "The sentence continues into verse 8, where \"a great multitude came to him\" already supplies the subject and verb. The words \"They came also from Judea\" therefore joined two full sentences with only a comma.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 8: «Sidon, a great multitude» → «Sidon. A great multitude»: Comma splice: the sentence begun in verse 7 (\"They came also from Judea, and from Jerusalem...\") already has its subject and verb, so \"a great multitude came to him\" must start a new sentence."
+ ],
+ "appliedAt": "2026-12-28T16:34:11.628Z",
+ "appliedSignature": "82cd582535583626"
+}

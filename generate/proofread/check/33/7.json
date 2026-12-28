@@ -1,0 +1,107 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:45:50.930Z",
+ "signature": "1add34417a182ee6",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 4,
+    "quote": "din straffens dag",
+    "replacement": "dagen for din straff",
+    "type": "grammar",
+    "reason": "Etter et foranstilt eiendomsord kan ikke substantivet stå i bestemt form, så «din straffens dag» er ugrammatisk."
+   },
+   {
+    "text": "nb",
+    "verseId": 4,
+    "quote": "din straffens dag",
+    "replacement": "din straffedag",
+    "type": "grammar",
+    "reason": "«Din straffens dag» er ugrammatisk, fordi eiendomsordet ikke kan stå foran en bestemt genitiv på denne måten."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "inga tidleg fiken",
+    "replacement": "ingen tidleg fiken",
+    "type": "grammar",
+    "reason": "«Fiken» er hankjønn på nynorsk, så det skal heita «ingen», ikkje «inga»."
+   },
+   {
+    "verseId": 5,
+    "quote": "fortrueleg",
+    "replacement": "fortruleg",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet heiter «fortruleg» på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "inga tidleg fiken",
+    "replacement": "ingen tidleg fiken",
+    "type": "grammar",
+    "reason": "«Fiken» er hankjønn på nynorsk, så det skal være «ingen», ikke «inga»."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "fortrueleg",
+    "replacement": "fortruleg",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet skrives «fortruleg» på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "alle syndene våre",
+    "replacement": "alle syndene deira",
+    "type": "error",
+    "reason": "Grunnteksten har «deres synder» (3. person flertall), ikke «våre synder»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 4,
+   "confirmed": [
+    1
+   ],
+   "verse": "Den beste av dem er som en tornebusk, den mest rettskafne verre enn en tornehekk. Dagen for dine vektere kommer, dagen for din straff. Nå skal forvirring ramme dem.",
+   "type": "grammar",
+   "reason": "«din straffens dag» var ugrammatisk, for etter «din» kan ikke substantivet stå i bestemt form («straffens»). Det er rettet til «dagen for din straff».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Ve meg! For eg er som når frukta er hausta om sommaren, som når druene er sanka etter innhaustinga. Det finst ikkje ein drueklase å eta, ingen tidleg fiken som eg lengtar etter.",
+   "type": "grammar",
+   "reason": "«inga tidleg fiken» hadde feil kjønn. «Fiken» er hankjønn, og då heiter det «ingen».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Lit ikkje på ein ven, set ikkje di tru til ein fortruleg. Vakta orda dine for henne som ligg i famnen din.",
+   "type": "grammar",
+   "reason": "«fortrueleg» var ei feilstaving. Ordet heiter «fortruleg» på nynorsk.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 4: «din straffens dag» → «din straffedag»: «Din straffens dag» er ugrammatisk, fordi eiendomsordet ikke kan stå foran en bestemt genitiv på denne måten.",
+  "nn 19: «alle syndene våre» → «alle syndene deira»: Grunnteksten har «deres synder» (3. person flertall), ikke «våre synder»."
+ ],
+ "appliedAt": "2026-12-28T15:45:50.931Z",
+ "appliedSignature": "420a27e6de1bab7b"
+}

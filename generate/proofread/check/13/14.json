@@ -1,0 +1,115 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:50:58.574Z",
+ "signature": "35b6d8f1eea0be17",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 7,
+    "quote": "Beljada",
+    "replacement": "Beeljada",
+    "type": "error",
+    "reason": "Navnet er feil gjengitt: hebraisk בְּעֶלְיָדָע (Be'eljada) har en stavelse som mangler her."
+   },
+   {
+    "verseId": 14,
+    "quote": "står.»",
+    "replacement": "står.",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for Guds tale fortsetter uavbrutt i vers 15."
+   },
+   {
+    "verseId": 15,
+    "quote": "«Når",
+    "replacement": "Når",
+    "type": "grammar",
+    "reason": "Anførselstegnet åpnes på nytt midt i den samme talen, som begynte i vers 14."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "bodbærarar",
+    "replacement": "bodberarar",
+    "type": "grammar",
+    "reason": "«Bærar» er bokmålsprega form; på nynorsk heiter det «berar», altså «bodberarar»."
+   },
+   {
+    "verseId": 12,
+    "quote": "lét att gudane sine der",
+    "replacement": "lét gudane sine vera att der",
+    "type": "error",
+    "reason": "«Lata att» tyder å stengja, medan grunnteksten seier at dei forlét gudane sine der."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "bodbærarar",
+    "replacement": "bodberarar",
+    "type": "grammar",
+    "reason": "«Bodbærar» er laga etter bokmål «budbærer»; nynorskforma er «bodberar», av verbet «bera»."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "lét att gudane sine der",
+    "replacement": "lét gudane sine liggja att der",
+    "type": "error",
+    "reason": "«Lata att» tyder å lukka, medan grunnteksten seier at dei lét gudane bli liggjande att der."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    2
+   ],
+   "verse": "David spurte Gud på nytt, og Gud sa til ham: «Du skal ikke dra rett opp etter dem. Drei av fra dem og kom mot dem fra den siden der bakatrærne står.",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «bakatrærne står.» lukket Guds tale for tidlig. Talen fortsetter uten avbrudd i vers 15 og lukkes først der.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    3
+   ],
+   "verse": "Når du hører lyden av marsjering i toppene på bakatrærne, da skal du rykke ut til kamp, for da har Gud dratt ut foran deg for å slå filisternes hær.»",
+   "type": "grammar",
+   "reason": "Anførselstegnet foran «Når du hører» åpnet talen på nytt, enda det er den samme talen som begynte i vers 14.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Huram, kongen i Tyrus, sende bodberarar til David, og med dei sedertre, murarmeistrar og tømrarmeistrar for å byggja eit hus for han.",
+   "type": "grammar",
+   "reason": "«Bodbærarar» er laga etter bokmål «budbærer». På nynorsk heiter det «bodberar», av verbet «bera».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    7
+   ],
+   "verse": "Dei lét gudane sine liggja att der, og David sa at dei skulle brennast opp med eld.",
+   "type": "error",
+   "reason": "«Lét att gudane sine» tyder eigentleg at dei stengde eller lukka gudane. Grunnteksten seier at dei forlét gudane sine og lét dei liggja att der.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 7: «Beljada» → «Beeljada»: Navnet er feil gjengitt: hebraisk בְּעֶלְיָדָע (Be'eljada) har en stavelse som mangler her.",
+  "nn 12: «lét att gudane sine der» → «lét gudane sine vera att der»: «Lata att» tyder å stengja, medan grunnteksten seier at dei forlét gudane sine der."
+ ],
+ "appliedAt": "2026-12-28T14:50:58.575Z",
+ "appliedSignature": "e911eaad16188490"
+}

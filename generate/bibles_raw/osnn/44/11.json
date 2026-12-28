@@ -42,13 +42,20 @@
     "bookId": 44,
     "chapterId": 11,
     "verseId": 5,
-    "text": "Eg var i byen Jaffa og bad, og i ei openberring såg eg eit syn: Noko som likna eit stort linklede, halde i dei fire hjørna, kom ned frå himmelen og nådde heilt bort til meg.",
+    "text": "Eg var i byen Jaffa og bad, og i ekstase såg eg eit syn: Noko som likna eit stort linklede, halde i dei fire hjørna, kom ned frå himmelen og nådde heilt bort til meg.",
     "versions": [
       {
         "text": "«Eg var i byen Jaffa og bad, og i ei openberring såg eg eit syn: Noko som likna eit stort linklede kom ned, halde i dei fire hjørna, og det vart senka ned frå himmelen og kom heilt bort til meg.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Setninga er noko tung og repetitiv med 'kom ned' og 'vart senka ned'. Grunnteksten skildrar eitt objekt som vert senka ned (καθιεμένην) frå himmelen i fire hjørne og som kom (ἦλθεν) heilt bort til han. Ei omformulering gjev betre flyt."
+      },
+      {
+        "text": "Eg var i byen Jaffa og bad, og i ei openberring såg eg eit syn: Noko som likna eit stort linklede, halde i dei fire hjørna, kom ned frå himmelen og nådde heilt bort til meg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«I ei openberring» gav att noko anna enn grunnteksten. Det greske ordet ékstasis fortel om tilstanden Peter var i då han såg synet, ikkje om ei openberring.",
+        "alternative": false
       }
     ]
   },
@@ -125,7 +132,16 @@
     "bookId": 44,
     "chapterId": 11,
     "verseId": 14,
-    "text": "Han skal tala ord til deg som du og heile ditt hus skal verta frelst ved.'"
+    "text": "Han skal tala ord til deg som du og heile ditt hus skal verta frelste ved.'",
+    "versions": [
+      {
+        "text": "Han skal tala ord til deg som du og heile ditt hus skal verta frelst ved.'",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Frelst» stod i eintal, men subjektet «du og heile ditt hus» er fleirtal. Etter «verta» skal det då heita «frelste».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 44,
@@ -217,7 +233,16 @@
     "bookId": 44,
     "chapterId": 11,
     "verseId": 24,
-    "text": "For han var ein god mann, full av Den Heilage Ande og tru. Og ei stor mengd menneske vart lagt til Herren."
+    "text": "For han var ein god mann, full av Den Heilage Ande og tru. Og ei stor mengd menneske vart lagd til Herren.",
+    "versions": [
+      {
+        "text": "For han var ein god mann, full av Den Heilage Ande og tru. Og ei stor mengd menneske vart lagt til Herren.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Lagt» er inkjekjønn, men «ei stor mengd» er hokjønn. Då skal det heita «vart lagd til».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 44,
@@ -241,7 +266,16 @@
     "bookId": 44,
     "chapterId": 11,
     "verseId": 28,
-    "text": "Ein av dei, som heitte Agabus, stod opp og varsla ved Anden at det skulle koma ein stor hungersnaud over heile verda. Den kom under keisar Klaudius."
+    "text": "Ein av dei, som heitte Agabus, stod opp og varsla ved Anden at det skulle koma ei stor hungersnaud over heile verda. Den kom under keisar Klaudius.",
+    "versions": [
+      {
+        "text": "Ein av dei, som heitte Agabus, stod opp og varsla ved Anden at det skulle koma ein stor hungersnaud over heile verda. Den kom under keisar Klaudius.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Ein stor hungersnaud» hadde feil kjønn. «Hungersnaud» er hokjønn på nynorsk og skal ha artikkelen «ei».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 44,

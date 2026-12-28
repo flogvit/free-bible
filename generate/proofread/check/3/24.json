@@ -1,0 +1,145 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:23:38.966Z",
+ "signature": "22211edbe931b287",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 3,
+    "quote": "for Herrens ansikt",
+    "replacement": "for Herrens ansikt til alle tider",
+    "type": "error",
+    "reason": "Ordet «tamid» (alltid, til alle tider) i grunnteksten er utelatt, selv om det er gjengitt i vers 2, 4 og 8."
+   },
+   {
+    "text": "nb",
+    "verseId": 3,
+    "quote": "stelle den",
+    "replacement": "alltid stelle den",
+    "type": "error",
+    "reason": "Ordet «tamid» (alltid, bestandig) i grunnteksten er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "skal Aron stella lampa",
+    "replacement": "skal Aron alltid stella lampa",
+    "type": "error",
+    "reason": "Ordet «alltid» (תָּמִיד) i grunnteksten er utelate, sjølv om det er omsett i vers 2 og 4."
+   },
+   {
+    "verseId": 8,
+    "quote": "skal han leggja det fram",
+    "replacement": "skal han alltid leggja det fram",
+    "type": "error",
+    "reason": "Ordet «alltid» (תָּמִיד) i grunnteksten er utelate; «kvar sabbatsdag» attgjev berre det doble «på sabbatsdagen»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "stella lampa",
+    "replacement": "alltid stella lampa",
+    "type": "error",
+    "reason": "Ordet «tamid» (alltid) i grunnteksten er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "ei evig ordning",
+    "replacement": "ei evig ordning for dykk",
+    "type": "error",
+    "reason": "Tiltalen «dykk/dykkar» i «ledoroteikhem» (for deres slekter) er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "skal han leggja",
+    "replacement": "skal han alltid leggja",
+    "type": "error",
+    "reason": "Ordet «tamid» (alltid) i grunnteksten er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "bannar Gud",
+    "replacement": "bannar sin Gud",
+    "type": "error",
+    "reason": "Grunnteksten har «sin Gud» (elohav), men eiendomsordet er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "skamfarer",
+    "replacement": "skamferer",
+    "type": "grammar",
+    "reason": "Feil verbform: verbet heter «skamfera» og har presens «skamferer»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 3,
+   "confirmed": [
+    2
+   ],
+   "verse": "Utenfor forhenget for vitnesbyrdet, i møteteltet, skal Aron alltid stelle den fra kveld til morgen for Herrens ansikt. Det skal være en evig forskrift for dere gjennom alle slekter.",
+   "type": "error",
+   "reason": "I «skal Aron stelle den» manglet ordet «alltid», som står i grunnteksten (tamid).",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    3,
+    4,
+    5
+   ],
+   "verse": "Utanfor forhenget framfor vitnemålet i møteteltet skal Aron alltid stella lampa frå kveld til morgon for Herrens andlet. Det skal vera ei evig ordning for dykk gjennom alle ætter.",
+   "type": "error",
+   "reason": "I «skal Aron stella lampa» mangla ordet «alltid» (tamid), og i «ei evig ordning gjennom alle ætter» mangla tiltalen «dykk», som ligg i grunnteksten («ættene dykkar»).",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Kvar sabbatsdag skal han leggja det fram for Herrens andlet, til alle tider. Det skal vera ei evig pakt frå israelittane si side.",
+   "type": "error",
+   "reason": "«Kvar sabbatsdag skal han leggja det fram for Herrens andlet» gav att sabbatsdagane, men utelét ordet for «alltid, til alle tider» (tamid) i grunnteksten.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    8
+   ],
+   "verse": "Til israelittane skal du seia: Kvar den som bannar sin Gud, skal bera si synd.",
+   "type": "error",
+   "reason": "Grunnteksten seier «sin Gud», men i «bannar Gud» var eigedomsordet utelate.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    9
+   ],
+   "verse": "Når nokon skamferer landsmannen sin, skal det gjerast mot han som han sjølv har gjort:",
+   "type": "grammar",
+   "reason": "Forma «skamfarer» finst ikkje i nynorsk. Verbet «skamfera» heiter «skamferer» i presens.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 3: «for Herrens ansikt» → «for Herrens ansikt til alle tider»: Ordet «tamid» (alltid, til alle tider) i grunnteksten er utelatt, selv om det er gjengitt i vers 2, 4 og 8."
+ ],
+ "appliedAt": "2026-12-28T14:23:38.967Z",
+ "appliedSignature": "ce1c62f5a3d1c723"
+}

@@ -1,0 +1,72 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:08:15.105Z",
+ "signature": "edaf4b7052150fb9",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "tyven bryter inn",
+    "replacement": "tyven bryter seg inn",
+    "type": "grammar",
+    "reason": "Refleksivet mangler: om innbrudd heter det «bryte seg inn», mens «bryte inn» betyr å avbryte."
+   },
+   {
+    "text": "nb",
+    "verseId": 4,
+    "quote": "slutter å røre",
+    "replacement": "slutter å fyre",
+    "type": "error",
+    "reason": "Grunnteksten sier at bakeren slutter å holde ilden i gang, men «røre» uten objekt forstås som å røre i deigen."
+   },
+   {
+    "text": "nb",
+    "verseId": 6,
+    "quote": "For deres hjerte er som en ovn",
+    "replacement": "For de kommer nær med sitt hjerte som en ovn",
+    "type": "error",
+    "reason": "Verbet «kommer nær» (קֵרְבוּ) er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "vert fyrstane sjuke",
+    "replacement": "vart fyrstane sjuke",
+    "type": "error",
+    "reason": "Feil tid: grunnteksten har perfektum (fortid), og neste setning står i preteritum («rekte»)."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "den frekke tunga deira",
+    "replacement": "den frekke tunga si",
+    "type": "grammar",
+    "reason": "Tungen tilhører subjektet «fyrstane», så det refleksive eiendomsordet «si» må brukes."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 4,
+   "confirmed": [
+    2
+   ],
+   "verse": "Alle er de ekteskapsbrytere, lik en ovn som bakeren har fyrt opp. Han slutter å fyre fra deigen er eltet til den er hevet.",
+   "type": "error",
+   "reason": "«Slutter å røre» ble forstått som å røre i deigen. Grunnteksten sikter til ilden i ovnen, som bakeren lar være å fyre opp under mens deigen hever.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 1: «tyven bryter inn» → «tyven bryter seg inn»: Refleksivet mangler: om innbrudd heter det «bryte seg inn», mens «bryte inn» betyr å avbryte.",
+  "nb 6: «For deres hjerte er som en ovn» → «For de kommer nær med sitt hjerte som en ovn»: Verbet «kommer nær» (קֵרְבוּ) er utelatt.",
+  "nn 5: «vert fyrstane sjuke» → «vart fyrstane sjuke»: Feil tid: grunnteksten har perfektum (fortid), og neste setning står i preteritum («rekte»).",
+  "nn 16: «den frekke tunga deira» → «den frekke tunga si»: Tungen tilhører subjektet «fyrstane», så det refleksive eiendomsordet «si» må brukes."
+ ],
+ "appliedAt": "2026-12-28T14:09:55.575Z",
+ "appliedSignature": "a7630de48ca42a4d"
+}

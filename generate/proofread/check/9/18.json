@@ -1,0 +1,126 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:38:41.524Z",
+ "signature": "bedca792c445e3f4",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 25,
+    "quote": "felle David for filistrenes hånd",
+    "replacement": "felle David ved filistrenes hånd",
+    "type": "grammar",
+    "reason": "Feil preposisjon: det heter «falle for», men «felle noen ved» noens hånd."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 25,
+    "quote": "hundre førhud av",
+    "replacement": "hundre førhuder av",
+    "type": "grammar",
+    "reason": "Etter talordet «hundre» må substantivet stå i fleirtal: førhuder."
+   },
+   {
+    "verseId": 26,
+    "quote": "Og dagane var enno ikkje ute,",
+    "replacement": "Og før dagane var ute,",
+    "type": "grammar",
+    "reason": "Setninga heng ikkje saman med framhaldet «drog David ut» i vers 27; det trengst ei leddsetning med «før»."
+   },
+   {
+    "verseId": 27,
+    "quote": "førhuda deira",
+    "replacement": "førhudene deira",
+    "type": "grammar",
+    "reason": "Ordet må stå i fleirtal, for det er to hundre førhuder og pronomenet «dei» viser tilbake til dei."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "Kvinnene song for kvarandre",
+    "replacement": "Kvinnene dansa og song for kvarandre",
+    "type": "error",
+    "reason": "Grunnteksten seier at kvinnene dansa/leika (הַֽמְשַׂחֲקוֹת), og dette leddet manglar."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "hundre førhud",
+    "replacement": "hundre førhuder",
+    "type": "grammar",
+    "reason": "«Førhud» er hokjønn og heiter «førhuder» i ubunden form fleirtal."
+   },
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "førhuda deira",
+    "replacement": "førhudene deira",
+    "type": "grammar",
+    "reason": "Grunnteksten har fleirtal, og «dei» viser tilbake til ordet, så det må stå i bunden form fleirtal."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 25,
+   "confirmed": [
+    1
+   ],
+   "verse": "Da sa Saul: «Si dette til David: 'Kongen ønsker ingen brudepris, bare hundre forhuder av filistere, for å ta hevn over kongens fiender.'» Men Saul regnet med å felle David ved filistrenes hånd.",
+   "type": "grammar",
+   "reason": "«felle David for filistrenes hånd» hadde feil preposisjon. Man faller for noens hånd, men feller noen ved noens hånd.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    2
+   ],
+   "verse": "Kvinnene dansa og song for kvarandre og sa: «Saul har slege sine tusen, og David sine titusen.»",
+   "type": "error",
+   "reason": "«Kvinnene song for kvarandre» utelét at kvinnene òg dansa, som grunnteksten seier med eit eige ord.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Saul sa: «Sei dette til David: 'Kongen ynskjer inga brudegåve, berre hundre førhuder av filistarane, for å ta hemn over fiendane til kongen.'» Saul tenkte å få David til å falla for filistarane.",
+   "type": "grammar",
+   "reason": "«hundre førhud» hadde substantivet i eintal. Etter «hundre» må det stå i fleirtal: «førhuder».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 26,
+   "confirmed": [
+    5
+   ],
+   "verse": "Då tenarane fortalde David desse orda, tykte David godt om å verta svigerson til kongen. Og før dagane var ute,",
+   "type": "grammar",
+   "reason": "«Og dagane var enno ikkje ute,» hang ikkje saman med framhaldet «drog David ut» i vers 27. Det trengst ei leddsetning med «før».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 27,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "drog David ut med mennene sine og slo to hundre filistarar. David kom med førhudene deira og la dei fram for kongen i fullt tal, så han kunne verta svigerson til kongen. Då gav Saul han Mikal, dotter si, til kone.",
+   "type": "grammar",
+   "reason": "«førhuda deira» stod i eintal, men det er tale om to hundre, og «dei» viser tilbake til ordet. Det må heita «førhudene».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:38:41.526Z",
+ "appliedSignature": "32344ce2746ef858"
+}

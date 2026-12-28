@@ -53,7 +53,16 @@
     "bookId": 26,
     "chapterId": 47,
     "verseId": 7,
-    "text": "Då eg kom tilbake, såg eg at det stod svært mange tre på begge sider av elvebredda."
+    "text": "Då eg kom tilbake, såg eg at det stod svært mange tre på elvebredda, på begge sider.",
+    "versions": [
+      {
+        "text": "Då eg kom tilbake, såg eg at det stod svært mange tre på begge sider av elvebredda.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«på begge sider av elvebredda» sa at trea stod på kvar side av sjølve bredda. Grunnteksten seier at dei stod på elvebredda, på begge sider av elva.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 26,
@@ -103,13 +112,20 @@
     "bookId": 26,
     "chapterId": 47,
     "verseId": 11,
-    "text": "Men dei grunne tjønene og myrområda skal ikkje bli friske; dei er gjevne over til salt.",
+    "text": "Men dei grunne tjørnene og myrområda skal ikkje bli friske; dei er gjevne over til salt.",
     "versions": [
       {
         "text": "Men myrområda og sumpane skal ikkje bli friske; dei skal leggjast ut til salt.",
         "type": "error",
         "severity": "major",
         "explanation": "Det hebraiske בִּצֹּאתָיו (bitsotav) tyder 'sumpane/myrområda' og גְבָאָיו (geva'av) tyder 'grunne tjøner/dammar'. Omsetjinga bruker 'myrområda og sumpane' men manglar distinksjonen mellom dei to orda. I tillegg er נִתָּנוּ (nittanu) perfektum passiv ('er gjevne'), ikkje 'skal leggjast ut'."
+      },
+      {
+        "text": "Men dei grunne tjønene og myrområda skal ikkje bli friske; dei er gjevne over til salt.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«tjønene» er ei feilstaving. Ordet er «tjørn», i bunden form fleirtal «tjørnene».",
+        "alternative": false
       }
     ]
   },

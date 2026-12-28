@@ -1,0 +1,137 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:28:03.036Z",
+ "signature": "6a39b06a6d05c149",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 17,
+    "quote": "sitt onde og harde hjertes stahet",
+    "replacement": "sitt onde hjertes stahet",
+    "type": "error",
+    "reason": "«og harde» er lagt til; grunnteksten har bare «deres onde hjertes stahet»."
+   },
+   {
+    "text": "nb",
+    "verseId": 2,
+    "quote": "Løft blikket",
+    "replacement": "«Løft blikket",
+    "type": "grammar",
+    "reason": "Herrens tale fortsetter i vers 2–5, men anførselstegnet ble lukket i vers 1 og er ikke åpnet igjen."
+   },
+   {
+    "text": "nb",
+    "verseId": 4,
+    "quote": "«Min far, du er min ungdoms venn»?",
+    "replacement": "'Min far, du er min ungdoms venn'?",
+    "type": "grammar",
+    "reason": "Sitat inne i Herrens tale skal ha enkle anførselstegn, slik som i vers 16 og 19."
+   },
+   {
+    "text": "nb",
+    "verseId": 5,
+    "quote": "«Vil han være vred for alltid? Vil han holde på vreden til evig tid?»",
+    "replacement": "'Vil han være vred for alltid? Vil han holde på vreden til evig tid?'",
+    "type": "grammar",
+    "reason": "Sitat inne i Herrens tale skal ha enkle anførselstegn, slik som i vers 16 og 19."
+   },
+   {
+    "text": "nb",
+    "verseId": 5,
+    "quote": "fått det til.",
+    "replacement": "fått det til.»",
+    "type": "grammar",
+    "reason": "Herrens tale slutter her, før fortellingen i vers 6, og anførselstegnet må lukkes."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 16,
+    "quote": "nokon ny",
+    "replacement": "noka ny",
+    "type": "grammar",
+    "reason": "Ordet viser til «paktkiste», som er hokjønn (ho), og då må det heita «noka ny»."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "Du er min ungdoms ven!'",
+    "replacement": "Du er min ungdoms ven'?",
+    "type": "grammar",
+    "reason": "Heile setninga er eit spørsmål (הֲלוֹא), men spørjeteiknet manglar."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 2,
+   "confirmed": [
+    1
+   ],
+   "verse": "«Løft blikket mot de nakne høydene og se! Hvor er det du ikke har latt deg ligge med? Ved veiene satt du for dem, som en araber i ørkenen. Du har vanhelliget landet med din utukt og ondskap.",
+   "type": "grammar",
+   "reason": "Herrens tale fortsetter fra vers 2 til vers 5, men anførselstegnet ble lukket i vers 1 og ikke åpnet igjen foran «Løft blikket».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 4,
+   "confirmed": [
+    2
+   ],
+   "verse": "Har du ikke nettopp ropt til meg: 'Min far, du er min ungdoms venn'?",
+   "type": "grammar",
+   "reason": "Ordene «Min far, du er min ungdoms venn» er et sitat inne i Herrens tale og skal ha enkle anførselstegn, slik som i vers 16 og 19.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 5,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "'Vil han være vred for alltid? Vil han holde på vreden til evig tid?' Se, slik har du talt, men du har gjort det onde og fått det til.»",
+   "type": "grammar",
+   "reason": "Ordene «Vil han være vred for alltid? Vil han holde på vreden til evig tid?» er et sitat inne i Herrens tale og skal ha enkle anførselstegn. Herrens tale slutter med «fått det til.», men anførselstegnet var ikke lukket.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 17,
+   "confirmed": [
+    5
+   ],
+   "verse": "På den tiden skal Jerusalem kalles Herrens trone, og alle folkeslag skal samles der, til Herrens navn i Jerusalem. De skal ikke lenger følge sitt onde hjertes stahet.",
+   "type": "error",
+   "reason": "I «sitt onde og harde hjertes stahet» var «og harde» lagt til. Grunnteksten kaller bare hjertet ondt, og hardheten er alt uttrykt med «stahet».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 4,
+   "confirmed": [
+    6
+   ],
+   "verse": "Har du ikkje nettopp no ropa til meg: 'Far min! Du er min ungdoms ven'?",
+   "type": "grammar",
+   "reason": "Heile setninga «Har du ikkje nettopp no ropa til meg» er eit spørsmål, men ho slutta med «ven!'» utan spørjeteikn.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    7
+   ],
+   "verse": "Når de aukar i tal og vert fruktbare i landet i dei dagane, seier Herren, då skal dei ikkje lenger seia: 'Herrens paktkiste!' Ho skal ikkje koma dei i hugen, dei skal ikkje minnast henne eller sakna henne, og det skal ikkje lagast noka ny.",
+   "type": "grammar",
+   "reason": "«nokon ny» er hankjønn, men viser til «paktkiste», som er hokjønn og vert omtala som «ho» og «henne» i same verset. Då må det heita «noka ny».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:28:03.037Z",
+ "appliedSignature": "e2a473498f1f7ad7"
+}

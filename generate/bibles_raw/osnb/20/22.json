@@ -135,7 +135,7 @@
     "bookId": 20,
     "chapterId": 22,
     "verseId": 18,
-    "text": "For det er herlig at du bevarer dem i ditt indre, så de alltid er klare på dine lepper.",
+    "text": "For det er herlig at du bevarer dem i ditt indre, så de alle sammen er klare på dine lepper.",
     "versions": [
       {
         "text": "For det er godt om du bevarer dem i ditt indre, så de alle er klare på dine lepper.",
@@ -146,6 +146,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "נָעִים (na'im) betyr 'herlig/behagelig/liflig', ikke bare 'godt' (som ville vært טוֹב). 'Herlig' gjengir den mer poetiske kvaliteten i ordet bedre."
+      },
+      {
+        "text": "For det er herlig at du bevarer dem i ditt indre, så de alltid er klare på dine lepper.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Alltid» står ikke i grunnteksten. Det hebraiske ordet betyr «sammen, alle som én» og sier at alle ordene skal være klare på leppene, ikke at de er det til enhver tid.",
+        "alternative": false
       }
     ]
   },
@@ -229,7 +236,16 @@
     "bookId": 20,
     "chapterId": 22,
     "verseId": 27,
-    "text": "Hvis du ikke har noe å betale med, hvorfor skal de ta sengen din under deg?"
+    "text": "Hvis du ikke har noe å betale med, hvorfor skal de ta sengen din bort under deg?",
+    "versions": [
+      {
+        "text": "Hvis du ikke har noe å betale med, hvorfor skal de ta sengen din under deg?",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «ta sengen din under deg» manglet ordet «bort», så uttrykket var ufullstendig. Meningen er at sengen blir tatt vekk under den som ligger der.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 20,

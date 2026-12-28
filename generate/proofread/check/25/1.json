@@ -1,0 +1,118 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:34:15.593Z",
+ "signature": "a1b968dec44a51bd",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "eg er vorte forakta",
+    "replacement": "eg er vorten forakta",
+    "type": "grammar",
+    "reason": "Etter «er» skal partisippet av «verta» samsvarsbøyast med subjektet: «er vorten», ikkje «er vorte»."
+   },
+   {
+    "verseId": 16,
+    "quote": "Auga mitt, auga mitt renn",
+    "replacement": "Auget mitt, auget mitt renn",
+    "type": "grammar",
+    "reason": "Bunden form eintal av «auge» er «auget»; «auga» er fleirtal og høver ikkje med «mitt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "ein smerte som min, ein smerte Herren",
+    "replacement": "ei smerte som mi, ei smerte Herren",
+    "type": "grammar",
+    "reason": "«Smerte» er hokjønn på nynorsk, så artikkelen og eigedomsordet må vera «ei» og «mi»."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "min smerte",
+    "replacement": "mi smerte",
+    "type": "grammar",
+    "reason": "«Smerte» er hokjønn på nynorsk, så eigedomsordet må vera «mi»."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "Innvollane",
+    "replacement": "Innvolane",
+    "type": "grammar",
+    "reason": "Ordet heiter «innvol» på nynorsk, med éin l; «innvoll» er bokmålsforma."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "gjer sverdet barnlaus",
+    "replacement": "gjer sverdet folk barnlause",
+    "type": "grammar",
+    "reason": "Objektet manglar, så «barnlaus» ser ut til å gjelda sverdet; det må heita «folk barnlause» med adjektivet i fleirtal."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    1
+   ],
+   "verse": "Heile folket hennar sukkar og leitar etter brød. Dei gav skattane sine for mat for å halda seg i live. Sjå, Herre, og sjå på meg, for eg er vorten forakta.",
+   "type": "grammar",
+   "reason": "I «eg er vorte forakta» mangla partisippet samsvarsbøying. Etter «er» skal det heita «vorten» når subjektet er «eg».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    2
+   ],
+   "verse": "Gjeld ikkje dette dykk, alle de som går forbi på vegen? Sjå og sjå om det finst ei smerte som mi, ei smerte Herren lét meg lida på sin brennande vreidesdag.",
+   "type": "grammar",
+   "reason": "«Smerte» er hokjønn på nynorsk, men stod med hankjønnsformer i «ein smerte som min, ein smerte». Det skal heita «ei smerte» og «mi».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    3
+   ],
+   "verse": "For dette græt eg. Auget mitt, auget mitt renn med vatn! For trøystaren som kunne gjeva meg livsmot att, er langt borte frå meg. Borna mine er øydelagde, for fienden har sigra.",
+   "type": "grammar",
+   "reason": "I «Auga mitt, auga mitt» stod fleirtalsforma «auga» saman med eintalsordet «mitt». Bunden form eintal er «auget».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    4
+   ],
+   "verse": "Herren er rettferdig, for eg har sett meg opp mot ordet hans. Høyr, alle folk, og sjå mi smerte! Jomfruene mine og dei unge mennene mine har gått i fangenskap.",
+   "type": "grammar",
+   "reason": "«Smerte» er hokjønn på nynorsk, så «min smerte» hadde feil kjønn på eigedomsordet. Det skal heita «mi smerte».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    5
+   ],
+   "verse": "Sjå, Herre, kor stor nauda mi er! Innvolane mine vrid seg, hjartet mitt snur seg i meg, for eg har vore gjenstridig. Ute gjer sverdet barnlaus, inne er det som døden.",
+   "type": "grammar",
+   "reason": "«Innvollane» var skrive med dobbel l etter bokmål. På nynorsk heiter ordet «innvol», i bunden form fleirtal «innvolane».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 20: «gjer sverdet barnlaus» → «gjer sverdet folk barnlause»: Objektet manglar, så «barnlaus» ser ut til å gjelda sverdet; det må heita «folk barnlause» med adjektivet i fleirtal."
+ ],
+ "appliedAt": "2026-12-28T15:34:15.594Z",
+ "appliedSignature": "19b91cbf03cf3ab3"
+}

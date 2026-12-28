@@ -1,0 +1,98 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:36:23.230Z",
+ "signature": "d1821017900018c6",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 7,
+    "quote": "vil selv svare ham på min måte",
+    "replacement": "vil selv svare ham",
+    "type": "error",
+    "reason": "«På min måte» er et tillegg; det hebraiske «bi» betyr at Herren svarer selv, og det er alt gjengitt med «selv»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "vil sjølv svara han som han fortener",
+    "replacement": "vil sjølv svara han",
+    "type": "error",
+    "reason": "«som han fortener» er eit tillegg; grunnteksten seier berre at Herren sjølv vil svara han."
+   },
+   {
+    "verseId": 13,
+    "quote": "brødstaven deira",
+    "replacement": "brødstaven i landet",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «eit land» (eintal, inkjekjønn; hebraisk «lah»), så fleirtalsforma «deira» er feil."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "det som får dei til å snubla",
+    "replacement": "det som får dei til å snubla i synd",
+    "type": "error",
+    "reason": "Ordet for synd/skuld (עֲוֺנָם) i «snublesteinen til synda deira» er utelate, men er med i vers 4 og 7."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "vil sjølv svara han som han fortener",
+    "replacement": "vil sjølv svara han",
+    "type": "error",
+    "reason": "«Som han fortener» er lagt til; grunnteksten seier berre at Herren sjølv vil svara (בִּי)."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "brødstaven deira",
+    "replacement": "brødstaven i landet",
+    "type": "grammar",
+    "reason": "«Deira» er fleirtal, men viser til «eit land», som er eintal (hebraisk לָהּ)."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    2
+   ],
+   "verse": "Menneske, desse mennene har late avgudane sine ta plass i hjarta sitt og har sett det som får dei til å snubla i synd, rett framfor andletet sitt. Skulle eg verkeleg la dei spørja meg til råds?",
+   "type": "error",
+   "reason": "«Det som får dei til å snubla» utelét ordet for synd, som står i grunnteksten: «snublesteinen til synda deira». Synda er nemnd i same uttrykket i vers 4 og 7.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "For kvar einaste ein av Israels hus eller av framande som bur i Israel, som skil seg frå meg og let avgudane sine ta plass i hjarta sitt og set det som får han til å synda framfor andletet sitt, og så kjem til profeten for å spørja meg til råds – eg, Herren, vil sjølv svara han.",
+   "type": "error",
+   "reason": "«Som han fortener» var eit tillegg som ikkje står i grunnteksten. Der står det berre at Herren sjølv vil svara han.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Menneske, når eit land syndar mot meg og er trulaust, då vil eg retta ut handa mi mot det og bryta brødstaven i landet. Eg vil senda hungersnaud over det og rydda ut både folk og fe.",
+   "type": "grammar",
+   "reason": "I «brødstaven deira» stod «deira» i fleirtal, men ordet viser til «eit land», som er eintal og elles er omtala som «det» i verset.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 7: «vil selv svare ham på min måte» → «vil selv svare ham»: «På min måte» er et tillegg; det hebraiske «bi» betyr at Herren svarer selv, og det er alt gjengitt med «selv»."
+ ],
+ "appliedAt": "2026-12-28T15:36:23.231Z",
+ "appliedSignature": "c8217117382a87c7"
+}

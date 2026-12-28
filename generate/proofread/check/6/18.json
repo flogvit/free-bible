@@ -1,0 +1,116 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:33:38.683Z",
+ "signature": "609d2159292bd86e",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 17,
+    "quote": "Bohan, Rubens sønns stein",
+    "replacement": "Bohans, Rubens sønns, stein",
+    "type": "grammar",
+    "reason": "Genitiv-s mangler på «Bohan», slik at det leses som om grensen gikk til Bohan og ikke til Bohans stein."
+   },
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "svingte mot vest, sørover,",
+    "replacement": "svingte sørover på vestsiden,",
+    "type": "error",
+    "reason": "Grunnteksten sier at grensen på vestsiden svinger sørover, ikke at den svinger mot vest."
+   },
+   {
+    "text": "nb",
+    "verseId": 17,
+    "quote": "Bohan, Rubens sønns stein",
+    "replacement": "steinen til Bohan, Rubens sønn",
+    "type": "grammar",
+    "reason": "Genitiven er feil bygd, slik at grensen ser ut til å gå ned til Bohan selv og ikke til steinen hans."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 17,
+    "quote": "Bohans stein, Bohans son av Ruben",
+    "replacement": "steinen til Bohan, son til Ruben",
+    "type": "error",
+    "reason": "Grunnteksten seier at Bohan er son til Ruben, men omsetjinga talar om «Bohans son» og snur slektskapen."
+   },
+   {
+    "verseId": 17,
+    "quote": "Adummim-kliva",
+    "replacement": "Adummim-kleiva",
+    "type": "grammar",
+    "reason": "Ordet for ein bratt bakke eller stig heiter «kleiv», bunden form «kleiva», på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "ovanfor Hinnoms son sin dal",
+    "replacement": "rett imot Hinnoms son sin dal",
+    "type": "error",
+    "reason": "Grunnteksten sier at fjellet ligger midt imot dalen, mens «ovanfor» betyr høyere oppe enn."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "Bohans stein, Bohans son av Ruben",
+    "replacement": "steinen til Bohan, son til Ruben",
+    "type": "error",
+    "reason": "Bohan er selv Rubens sønn, men teksten taler om en sønn av Bohan."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "Adummim-kliva",
+    "replacement": "Adummim-kleiva",
+    "type": "grammar",
+    "reason": "Ordet for en bratt bakke eller bergvei heter «kleiv» på nynorsk, i bestemt form «kleiva»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    1
+   ],
+   "verse": "Så dreide grensen og svingte sørover på vestsiden, fra fjellet som ligger sør for Bet-Horon, og endte ved Kirjat-Ba'al – det er Kirjat-Jearim – en by som tilhører Judas barn. Dette var vestsiden.",
+   "type": "error",
+   "reason": "«Svingte mot vest, sørover» ga to himmelretninger som motsier hverandre. Grunnteksten sier at grensen på vestsiden svinger sørover.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 17,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Så bøyde den nordover og gikk til En-Sjemesj, videre til Gelilot, som ligger overfor Adummim-passet, og ned til steinen til Bohan, Rubens sønn.",
+   "type": "grammar",
+   "reason": "I «ned til Bohan, Rubens sønns stein» var genitiven feil bygd, slik at grensen så ut til å gå ned til Bohan selv. Den går ned til steinen hans.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    5,
+    7
+   ],
+   "verse": "Ho bøygde nordover og gjekk til En-Sjemesj, deretter til Gelilot, som ligg rett imot Adummim-kliva. Så gjekk ho ned til steinen til Bohan, son til Ruben.",
+   "type": "error",
+   "reason": "«Bohans stein, Bohans son av Ruben» tala om ein son av Bohan. Grunnteksten seier at Bohan sjølv er son til Ruben.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 16: «ovanfor Hinnoms son sin dal» → «rett imot Hinnoms son sin dal»: Grunnteksten sier at fjellet ligger midt imot dalen, mens «ovanfor» betyr høyere oppe enn.",
+  "nn 17: «Adummim-kliva» → «Adummim-kleiva»: Ordet for ein bratt bakke eller stig heiter «kleiv», bunden form «kleiva», på nynorsk.",
+  "nn 17: «Adummim-kliva» → «Adummim-kleiva»: Ordet for en bratt bakke eller bergvei heter «kleiv» på nynorsk, i bestemt form «kleiva»."
+ ],
+ "appliedAt": "2026-12-28T14:33:38.685Z",
+ "appliedSignature": "176113e7812ec4c2"
+}

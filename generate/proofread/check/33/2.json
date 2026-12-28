@@ -1,0 +1,88 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:45:24.074Z",
+ "signature": "cf571724424b6930",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 9,
+    "quote": "deres trygge hjem",
+    "replacement": "hjemmene de er så glad i",
+    "type": "error",
+    "reason": "Grunnteksten har «taʿanug» (fryd, glede), altså hjemmet de har sin glede i; «trygge» er en annen betydning som ikke står der."
+   },
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "deres trygge hjem",
+    "replacement": "deres kjære hjem",
+    "type": "error",
+    "reason": "Grunnteksten har «taanug» (glede, lyst), altså hjemmene de er glade i, ikke trygge hjem."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 4,
+    "quote": "ei klagesong",
+    "replacement": "ein klagesong",
+    "type": "grammar",
+    "reason": "«Song» og dermed «klagesong» er hankjønn på nynorsk, så artikkelen skal vera «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "ei klagesong",
+    "replacement": "ein klagesong",
+    "type": "grammar",
+    "reason": "«Song» og dermed «klagesong» er hankjønn på nynorsk, så artikkelen skal være «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "'Det er ute med oss!",
+    "replacement": "«Det er ute med oss!",
+    "type": "grammar",
+    "reason": "Sitatet åpner med enkelt rett anførselstegn i stedet for norsk «, som ellers brukes i kapitlet."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "åkrane våre.'",
+    "replacement": "åkrane våre.»",
+    "type": "grammar",
+    "reason": "Sitatet lukkes med enkelt rett anførselstegn i stedet for norsk », som ellers brukes i kapitlet."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 9,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Mitt folks kvinner driver dere ut fra deres kjære hjem. Fra deres barn tar dere min prakt for alltid.",
+   "type": "error",
+   "reason": "«deres trygge hjem» sa noe annet enn grunnteksten. Det hebraiske ordet betyr glede eller fryd, altså hjemmene kvinnene er glade i, og sier ikke noe om trygghet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 4,
+   "confirmed": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "verse": "Den dagen skal dei setja fram eit spottord om dykk og stemma i ein klagesong: «Det er ute med oss! Vi er heilt øydelagde! Han byter bort landet til folket mitt. Korleis tek han det frå meg! Til dei fråfalne deler han ut åkrane våre.»",
+   "type": "grammar",
+   "reason": "«ei klagesong» hadde feil kjønn, for «klagesong» er hankjønn og skal ha «ein». Sitatet stod dessutan mellom enkle, rette hermeteikn ('…') i staden for «…», som resten av kapittelet bruker.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:45:24.076Z",
+ "appliedSignature": "3da899192ef893b4"
+}

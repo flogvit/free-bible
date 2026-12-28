@@ -1,0 +1,143 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:24:27.032Z",
+ "signature": "1ada530c47e82bbe",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 23,
+    "quote": "Mønster alle",
+    "replacement": "Mønstre alle",
+    "type": "grammar",
+    "reason": "Imperativ av verbet «mønstre» heter «mønstre» eller «mønstr» i bokmål; «mønster» er substantivet."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "høyrer til henne",
+    "replacement": "høyrer til han",
+    "type": "grammar",
+    "reason": "«Lysestaken» er hankjønn og skal visast til med «han», ikkje «henne»."
+   },
+   {
+    "verseId": 10,
+    "quote": "leggja henne",
+    "replacement": "leggja han",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «lysestaken», som er hankjønn, og skal vera «han»."
+   },
+   {
+    "verseId": 14,
+    "quote": "ildpannene",
+    "replacement": "eldpannene",
+    "type": "grammar",
+    "reason": "«Ild» er bokmål; på nynorsk heiter det «eld»."
+   },
+   {
+    "verseId": 20,
+    "quote": "eit augeblink",
+    "replacement": "ein augeblink",
+    "type": "grammar",
+    "reason": "«Augeblink» er hankjønn og skal ha artikkelen «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "høyrer til henne",
+    "replacement": "høyrer til han",
+    "type": "grammar",
+    "reason": "«Lysestaken» er hankjønn på nynorsk og må visast til med «han», ikkje «henne»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "leggja henne",
+    "replacement": "leggja han",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «lysestaken» i vers 9, som er hankjønn, og skal vera «han»."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "leggja det på berestonga",
+    "replacement": "leggja dei på berestonga",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «reiskapane» (fleirtal) og må vera «dei», slik det er tidlegare i setninga."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "eit augeblink",
+    "replacement": "ein augeblink",
+    "type": "grammar",
+    "reason": "«Augeblink» er hankjønn på nynorsk og skal ha artikkelen «ein»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 23,
+   "confirmed": [
+    1
+   ],
+   "verse": "fra tretti år og oppover til femti år. Mønstre alle som er skikket til tjeneste, til å gjøre arbeid i møteteltet.",
+   "type": "grammar",
+   "reason": "«Mønster» er et substantiv. Imperativ av verbet «mønstre» heter «mønstre».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Så skal dei ta eit blått klede og dekkja til lysestaken og lampene, ljostengene, kolpannene og alle oljekara som høyrer til han.",
+   "type": "grammar",
+   "reason": "«Lysestaken» er hankjønn, så «henne» var feil pronomen. Det skal vera «han».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Dei skal leggja han med alt som høyrer til i eit dekke av finare skinn og leggja det på ei berestong.",
+   "type": "grammar",
+   "reason": "Pronomenet «henne» viser til «lysestaken» i vers 9, som er hankjønn. Det skal vera «han».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    7
+   ],
+   "verse": "På det skal dei leggja alle reiskapane som vert brukte i tenesta ved altaret: eldpannene, gaflane, skuflene og skålene – alle reiskapane til altaret. Over det skal dei breia eit dekke av finare skinn og setja berestengene på plass.",
+   "type": "grammar",
+   "reason": "«Ildpannene» hadde bokmålsforma «ild». På nynorsk heiter det «eld», og ordet vert «eldpannene».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Men dei må ikkje gå inn og sjå dei heilage tinga, ikkje eingong ein augeblink, for då skal dei døy.»",
+   "type": "grammar",
+   "reason": "«Augeblink» er hankjønn, så «eit augeblink» hadde feil artikkel. Det skal vera «ein augeblink».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 12: «leggja det på berestonga» → «leggja dei på berestonga»: Pronomenet viser til «reiskapane» (fleirtal) og må vera «dei», slik det er tidlegare i setninga."
+ ],
+ "appliedAt": "2026-12-28T14:24:27.042Z",
+ "appliedSignature": "188f5e5e7259e02f"
+}

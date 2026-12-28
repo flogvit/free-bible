@@ -115,13 +115,20 @@
     "bookId": 41,
     "chapterId": 6,
     "verseId": 17,
-    "text": "For Herodes hadde sjølv sendt folk for å gripa Johannes og kasta han i fengsel på grunn av Herodias, kona til Filip, bror sin, fordi han hadde gift seg med henne.",
+    "text": "For Herodes hadde sjølv sendt folk for å gripa Johannes og lagt han i lenkjer i fengsel på grunn av Herodias, kona til Filip, bror sin, fordi han hadde gift seg med henne.",
     "versions": [
       {
         "text": "For Herodes hadde sjølv sendt folk for å gripa Johannes og kasta han i fengsel på grunn av Herodias, kona til Filip, bror hans, som Herodes hadde gift seg med.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "'Bror hans' is ambiguous in Norwegian – it could refer to Johannes's brother. Since it is Herodes's brother, 'bror sin' (reflexive possessive) is more correct in nynorsk. Also, 'ὅτι αὐτὴν ἐγάμησεν' is a causal clause ('because he had married her'), better rendered with 'fordi han hadde gift seg med henne' rather than a relative clause."
+      },
+      {
+        "text": "For Herodes hadde sjølv sendt folk for å gripa Johannes og kasta han i fengsel på grunn av Herodias, kona til Filip, bror sin, fordi han hadde gift seg med henne.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Kasta han i fengsel» utelét at Johannes vart bunden. Grunnteksten har ἔδησεν, «batt», og difor står det no «lagt han i lenkjer i fengsel».",
+        "alternative": false
       }
     ]
   },
@@ -141,13 +148,20 @@
     "bookId": 41,
     "chapterId": 6,
     "verseId": 20,
-    "text": "For Herodes var redd Johannes, fordi han visste at han var ein rettferdig og heilag mann, og han verna han. Når han høyrde på han, vart han rådvill, men han høyrde likevel gjerne på han.",
+    "text": "For Herodes var redd Johannes, fordi han visste at han var ein rettferdig og heilag mann, og han verna han. Når han høyrde på han, vart han svært rådvill, men han høyrde likevel gjerne på han.",
     "versions": [
       {
         "text": "For Herodes var redd Johannes, fordi han visste at han var ein rettferdig og heilag mann, og han verna han. Når han høyrde på han, vart han uroleg, men han høyrde likevel gjerne på han.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "The Greek 'ἠπόρει' means 'was perplexed/at a loss' rather than 'uroleg' (uneasy/anxious). 'Rådvill' (perplexed, at a loss) is a more accurate translation of the Greek word."
+      },
+      {
+        "text": "For Herodes var redd Johannes, fordi han visste at han var ein rettferdig og heilag mann, og han verna han. Når han høyrde på han, vart han rådvill, men han høyrde likevel gjerne på han.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Vart han rådvill» utelét ordet πολλά i grunnteksten, som her forsterkar kor rådvill Herodes vart. Difor står det no «svært rådvill».",
+        "alternative": false
       }
     ]
   },
@@ -191,7 +205,16 @@
     "bookId": 41,
     "chapterId": 6,
     "verseId": 27,
-    "text": "Straks sende kongen ein livvakt og gav han ordre om å henta hovudet hans. Han gjekk og hogg hovudet av han i fengselet."
+    "text": "Straks sende kongen ei livvakt og gav han ordre om å henta hovudet hans. Han gjekk og hogg hovudet av han i fengselet.",
+    "versions": [
+      {
+        "text": "Straks sende kongen ein livvakt og gav han ordre om å henta hovudet hans. Han gjekk og hogg hovudet av han i fengselet.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Ein livvakt» hadde feil kjønn. «Livvakt» er hokjønn på nynorsk og skal ha artikkelen «ei».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 41,
@@ -241,7 +264,16 @@
     "bookId": 41,
     "chapterId": 6,
     "verseId": 34,
-    "text": "Då han steig i land, såg han ein stor folkemengd. Han fekk inderleg medkjensle med dei, for dei var som sauer utan gjetar. Og han tok til å undervisa dei om mange ting."
+    "text": "Då han steig i land, såg han ei stor folkemengd. Han fekk inderleg medkjensle med dei, for dei var som sauer utan gjetar. Og han tok til å undervisa dei om mange ting.",
+    "versions": [
+      {
+        "text": "Då han steig i land, såg han ein stor folkemengd. Han fekk inderleg medkjensle med dei, for dei var som sauer utan gjetar. Og han tok til å undervisa dei om mange ting.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Ein stor folkemengd» hadde feil kjønn. «Folkemengd» er hokjønn på nynorsk og skal ha artikkelen «ei».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 41,

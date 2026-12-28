@@ -15,13 +15,20 @@
     "bookId": 26,
     "chapterId": 43,
     "verseId": 3,
-    "text": "Synet eg såg var likt det synet eg hadde sett då eg kom for å øydeleggja byen, og synene var som det synet eg såg ved elva Kebar. Då fall eg ned på mitt andlet.",
+    "text": "Synet eg såg var likt det synet eg hadde sett då eg kom for å øydeleggja byen, og syna var som det synet eg såg ved elva Kebar. Då fall eg ned på mitt andlet.",
     "versions": [
       {
         "text": "Synet eg såg var likt det synet eg hadde sett då han kom for å øydeleggja byen, og synene var som det synet eg såg ved elva Kebar. Då fall eg ned på mitt andlet.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske בְּבֹאִי er 'då eg kom' (1. person), ikkje 'då han kom'. Det er Esekiel som kom (med bodskap om øydelegging), ikkje Gud direkte."
+      },
+      {
+        "text": "Synet eg såg var likt det synet eg hadde sett då eg kom for å øydeleggja byen, og synene var som det synet eg såg ved elva Kebar. Då fall eg ned på mitt andlet.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det stod «synene», som er hokjønnsform, medan verset elles har inkjekjønn: «det synet». Bunden form fleirtal i inkjekjønn er «syna».",
+        "alternative": false
       }
     ]
   },
@@ -95,13 +102,20 @@
     "bookId": 26,
     "chapterId": 43,
     "verseId": 13,
-    "text": "Dette er måla til altaret i alen – kvar alen er ei vanleg alen og ein handbreidd: Grunnrenna skal vera ei alen djup og ei alen brei, og kanten rundt randa skal vera eitt spann. Dette er sokkelen til altaret.",
+    "text": "Dette er måla til altaret i alen – kvar alen er ei vanleg alen og ei handbreidd: Grunnrenna skal vera ei alen djup og ei alen brei, og kanten rundt randa skal vera eitt spann. Dette er sokkelen til altaret.",
     "versions": [
       {
         "text": "og kanten rundt randa skal vera eitt spann. Dette er sokkelen til altaret.",
         "type": "error",
         "severity": "major",
         "explanation": "Den noverande omsetjinga manglar den første delen av verset, som gjev informasjon om måla til altaret, kva alen som vert brukt (ei alen og ein handbreidd), og grunnrenna si djupn og breidd."
+      },
+      {
+        "text": "Dette er måla til altaret i alen – kvar alen er ei vanleg alen og ein handbreidd: Grunnrenna skal vera ei alen djup og ei alen brei, og kanten rundt randa skal vera eitt spann. Dette er sokkelen til altaret.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det stod «ein handbreidd», men «breidd» er hokjønn, så det skal heita «ei handbreidd».",
+        "alternative": false
       }
     ]
   },
@@ -187,13 +201,20 @@
     "bookId": 26,
     "chapterId": 43,
     "verseId": 27,
-    "text": "Når desse dagane er til ende, skal prestane frå den åttande dagen og framover ofra brennoffera dykkar og fredsoffer på altaret. Då vil eg ha velbehag i dykk, seier Herren Gud.",
+    "text": "Når desse dagane er til ende, skal prestane frå den åttande dagen og framover ofra brennoffera og fredsoffera dykkar på altaret. Då vil eg ha velbehag i dykk, seier Herren Gud.",
     "versions": [
       {
         "text": "Når desse dagane er til ende, skal prestane frå den åttande dagen og framover ofra brennoffera dykkar og takkoffer på altaret. Då vil eg ha velbehag i dykk, seier Herren Gud.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske שַׁלְמֵיכֶם (sjalmekhem) tyder 'fredsoffer' (eller 'måltidsoffer'), ikkje 'takkoffer'. Takkoffer (תּוֹדָה) er ein spesifikk underkategori av fredsofferet. 'Fredsoffer' er meir presist."
+      },
+      {
+        "text": "Når desse dagane er til ende, skal prestane frå den åttande dagen og framover ofra brennoffera dykkar og fredsoffer på altaret. Då vil eg ha velbehag i dykk, seier Herren Gud.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Det stod «brennoffera dykkar og fredsoffer», så berre brennoffera vart kalla folket sine. Grunnteksten seier «dykkar» om både brennoffera og fredsoffera.",
+        "alternative": false
       }
     ]
   }

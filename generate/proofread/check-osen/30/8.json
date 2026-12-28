@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:32:08.557Z",
+ "signature": "5e0a1ea367d84103",
+ "findings": {
+  "en": [
+   {
+    "verseId": 8,
+    "quote": "\"Will not",
+    "replacement": "Will not",
+    "type": "grammar",
+    "reason": "The speech opened in verse 7 is still open, so a second opening quotation mark here is wrong."
+   },
+   {
+    "verseId": 8,
+    "quote": "\"Will not the land",
+    "replacement": "Will not the land",
+    "type": "grammar",
+    "reason": "The LORD's speech opened in verse 7 is never closed there, so a second opening quotation mark here reopens a speech that is still running.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 8,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Will not the land tremble for this, and everyone who lives in it mourn? The whole land will rise like the Nile, churn and sink again like the river of Egypt.\"",
+   "type": "grammar",
+   "reason": "The LORD's speech that opens in verse 7 is still running here, so the second opening quotation mark before \"Will not the land\" was wrong. The speech now opens once in verse 7 and closes once at the end of verse 8.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:32:08.558Z",
+ "appliedSignature": "1c104f63aa515123"
+}

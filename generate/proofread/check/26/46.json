@@ -1,0 +1,132 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:40:34.057Z",
+ "signature": "99c48dc3cd1049b5",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 19,
+    "quote": "kammerne",
+    "replacement": "kamrene",
+    "type": "grammar",
+    "reason": "Bestemt form flertall av intetkjønnsordet «kammer» er «kamrene» i bokmål, ikke «kammerne»."
+   },
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "kammerne",
+    "replacement": "kamrene",
+    "type": "grammar",
+    "reason": "Bestemt form flertall av «kammer» er «kamrene» (eller «kamra») på bokmål, ikke «kammerne»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 23,
+    "quote": "ei steinmur",
+    "replacement": "ein steinmur",
+    "type": "grammar",
+    "reason": "«Mur» er hankjønn på nynorsk, så artikkelen skal vera «ein»."
+   },
+   {
+    "verseId": 4,
+    "quote": "feillaus ver",
+    "replacement": "feillaus vêr",
+    "type": "grammar",
+    "reason": "Ordet for hannsau skal skrivast «vêr» med cirkumfleks, slik teksten sjølv gjer i «vêren» i vers 5."
+   },
+   {
+    "verseId": 6,
+    "quote": "ein ver",
+    "replacement": "ein vêr",
+    "type": "grammar",
+    "reason": "Ordet for hannsau skal skrivast «vêr» med cirkumfleks, slik teksten sjølv gjer i «vêren» i vers 7."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "ein feillaus ver",
+    "replacement": "ein feillaus vêr",
+    "type": "grammar",
+    "reason": "Hannsauen heiter «vêr» på nynorsk, slik òg vers 5 har «vêren»; «ver» er eit anna ord."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "ein ver",
+    "replacement": "ein vêr",
+    "type": "grammar",
+    "reason": "Hannsauen heiter «vêr» på nynorsk, slik òg vers 7 har «vêren»; «ver» er eit anna ord."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "skal det høyra tenaren til",
+    "replacement": "skal ho høyra tenaren til",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «ei gåve», som er hokjønn, og må vera «ho»."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "Då skal det gå tilbake",
+    "replacement": "Då skal ho gå tilbake",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «ei gåve», som er hokjønn, og må vera «ho»."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "Berre arven til sønene hans skal vera deira.",
+    "replacement": "Arven hans skal berre sønene hans få ha.",
+    "type": "error",
+    "reason": "Grunnteksten seier at arven til fyrsten berre skal tilhøyra sønene hans, ikkje at sønene berre skal ha sin eigen arv."
+   },
+   {
+    "text": "nn",
+    "verseId": 23,
+    "quote": "ei steinmur",
+    "replacement": "ein steinmur",
+    "type": "grammar",
+    "reason": "«Mur» er hankjønn, så artikkelen må vera «ein»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Så førte han meg gjennom inngangen ved siden av porten til de hellige kamrene som tilhører prestene, de som vender mot nord. Og se, der var det et sted helt mot vest.",
+   "type": "grammar",
+   "reason": "Bestemt form flertall av «kammer» heter «kamrene» på bokmål. Formen «kammerne» finnes ikke.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 23,
+   "confirmed": [
+    10,
+    11
+   ],
+   "verse": "Det var ein steinmur rundt i alle fire, og det var bygd kokestadar nedst ved murane rundt omkring.",
+   "type": "grammar",
+   "reason": "«Steinmur» er hankjønn, så «ei steinmur» hadde feil artikkel. Det skal heita «ein steinmur».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 4: «feillaus ver» → «feillaus vêr»: Ordet for hannsau skal skrivast «vêr» med cirkumfleks, slik teksten sjølv gjer i «vêren» i vers 5.",
+  "nn 4: «ein feillaus ver» → «ein feillaus vêr»: Hannsauen heiter «vêr» på nynorsk, slik òg vers 5 har «vêren»; «ver» er eit anna ord.",
+  "nn 6: «ein ver» → «ein vêr»: Ordet for hannsau skal skrivast «vêr» med cirkumfleks, slik teksten sjølv gjer i «vêren» i vers 7.",
+  "nn 6: «ein ver» → «ein vêr»: Hannsauen heiter «vêr» på nynorsk, slik òg vers 7 har «vêren»; «ver» er eit anna ord.",
+  "nn 17: «skal det høyra tenaren til» → «skal ho høyra tenaren til»: Pronomenet viser til «ei gåve», som er hokjønn, og må vera «ho».",
+  "nn 17: «Då skal det gå tilbake» → «Då skal ho gå tilbake»: Pronomenet viser til «ei gåve», som er hokjønn, og må vera «ho».",
+  "nn 17: «Berre arven til sønene hans skal vera deira.» → «Arven hans skal berre sønene hans få ha.»: Grunnteksten seier at arven til fyrsten berre skal tilhøyra sønene hans, ikkje at sønene berre skal ha sin eigen arv."
+ ],
+ "appliedAt": "2026-12-28T15:40:34.060Z",
+ "appliedSignature": "bb3224bae9b817bb"
+}

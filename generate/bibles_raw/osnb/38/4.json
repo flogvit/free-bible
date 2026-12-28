@@ -27,7 +27,16 @@
     "bookId": 38,
     "chapterId": 4,
     "verseId": 3,
-    "text": "Ved siden av den står to oliventrær, ett på høyre side av skålen og ett på venstre side."
+    "text": "«Ved siden av den står to oliventrær, ett på høyre side av skålen og ett på venstre side.»",
+    "versions": [
+      {
+        "text": "Ved siden av den står to oliventrær, ett på høyre side av skålen og ett på venstre side.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Verset hører til profetens svar til engelen fra vers 2, men «Ved siden av den står to oliventrær …» sto uten anførselstegn og ble lest som fortellerens ord.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 38,
@@ -45,13 +54,20 @@
     "bookId": 38,
     "chapterId": 4,
     "verseId": 6,
-    "text": "Da svarte han og sa til meg: «Dette er Herrens ord til Serubabel: Ikke ved makt og ikke ved kraft, men ved min Ånd, sier Herren, hærskarenes Gud.»",
+    "text": "Da svarte han og sa til meg: «Dette er Herrens ord til Serubabel: Ikke ved makt og ikke ved kraft, men ved min Ånd, sier Herren over hærskarene.»",
     "versions": [
       {
         "text": "Da svarte han og sa til meg: «Dette er Herrens ord til Serubabel: Ikke ved makt og ikke ved kraft, men ved min Ånd, sier Herren over hærskarene.»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'יְהוָה צְבָאוֹת' kan oversettes som 'Herren over hærskarene' (som i v.9) eller 'Herren, hærskarenes Gud', men oversettelsen er konsekvent med v.9. Imidlertid er 'Ånd' med stor forbokstav et tolkningsvalg – hebraisk 'ruach' betyr 'ånd/vind/pust'. Gitt at dette er en akseptabel kristen oversettelsestradisjon, er dette bare en mindre observasjon. Nåværende oversettelse er akseptabel."
+      },
+      {
+        "text": "Da svarte han og sa til meg: «Dette er Herrens ord til Serubabel: Ikke ved makt og ikke ved kraft, men ved min Ånd, sier Herren, hærskarenes Gud.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "I «Herren, hærskarenes Gud» var ordet «Gud» lagt til; grunnteksten har bare «Herren Sebaot». Vers 9 gjengir det samme uttrykket med «Herren over hærskarene».",
+        "alternative": true
       }
     ]
   },
@@ -107,11 +123,18 @@
     "bookId": 38,
     "chapterId": 4,
     "verseId": 12,
-    "text": "Jeg spurte ham igjen: «Hva betyr de to olivenaksene som tømmer gullolje fra seg gjennom de to gullrørene?»",
+    "text": "Jeg spurte ham igjen: «Hva betyr de to olivengrenene som tømmer gullolje fra seg gjennom de to gullrørene?»",
     "versions": [
       {
         "text": "Jeg spurte ham igjen: «Hva betyr de to olivengrenene som tømmer gullolje fra seg gjennom de to gullrørene?»",
         "explanation": "Det hebraiske 'שִׁבֳּלֵי' betyr 'aks' eller 'klasar' - det refererer til de fruktbærende delene/klasene på oliventrærne, ikke grenene generelt. 'Olivenklaser' eller 'olivenaks' ville vært mer presist."
+      },
+      {
+        "text": "Jeg spurte ham igjen: «Hva betyr de to olivenaksene som tømmer gullolje fra seg gjennom de to gullrørene?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Olivenaksene» ga feil mening, for oliventrær har ikke aks. Det hebraiske ordet kan bety aks, men sikter her til grener på oliventrærne.",
+        "alternative": false
       }
     ]
   },

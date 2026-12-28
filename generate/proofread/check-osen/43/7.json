@@ -1,0 +1,69 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:35:49.320Z",
+ "signature": "1f849bf2dcb5b7ac",
+ "findings": {
+  "en": [
+   {
+    "verseId": 4,
+    "quote": "show yourself to the world.",
+    "replacement": "show yourself to the world.\"",
+    "type": "grammar",
+    "reason": "The brothers' speech that opens in verse 3 ends here, but the closing quotation mark is missing before the narration in verse 5."
+   },
+   {
+    "verseId": 22,
+    "quote": "Moses gave you circumcision",
+    "replacement": "For this reason Moses gave you circumcision",
+    "type": "error",
+    "reason": "The opening connective \"διὰ τοῦτο\" (\"for this reason\") is left out of the translation."
+   },
+   {
+    "verseId": 3,
+    "quote": "so that your disciples can see",
+    "replacement": "so that your disciples also can see",
+    "type": "error",
+    "reason": "The Greek καί (\"also\") before \"your disciples\" is left out.",
+    "text": "en"
+   },
+   {
+    "verseId": 22,
+    "quote": "Moses gave you circumcision",
+    "replacement": "For this reason Moses gave you circumcision",
+    "type": "error",
+    "reason": "The opening διὰ τοῦτο (\"for this reason\") is left out, so the link in Jesus' argument is lost.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 3,
+   "confirmed": [
+    1
+   ],
+   "verse": "so his brothers said to him, \"Leave here and go to Judea, so that your disciples also can see the works you are doing.",
+   "type": "error",
+   "reason": "The old wording \"so that your disciples can see\" left out the Greek word for \"also\" before \"your disciples.\"",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 4,
+   "confirmed": [
+    2
+   ],
+   "verse": "For no one acts in secret while wanting to be known in public. If you are doing these things, show yourself to the world.\"",
+   "type": "grammar",
+   "reason": "The brothers' speech that opens in verse 3 ends with \"show yourself to the world,\" but the closing quotation mark was missing.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 22: «Moses gave you circumcision» → «For this reason Moses gave you circumcision»: The opening connective \"διὰ τοῦτο\" (\"for this reason\") is left out of the translation.",
+  "en 22: «Moses gave you circumcision» → «For this reason Moses gave you circumcision»: The opening διὰ τοῦτο (\"for this reason\") is left out, so the link in Jesus' argument is lost."
+ ],
+ "appliedAt": "2026-12-28T16:35:49.321Z",
+ "appliedSignature": "d120e9b4758645cc"
+}

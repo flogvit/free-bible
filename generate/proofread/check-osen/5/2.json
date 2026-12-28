@@ -1,0 +1,50 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:12:33.615Z",
+ "signature": "1c7bc3267fd16d1f",
+ "findings": {
+  "en": [
+   {
+    "verseId": 9,
+    "quote": "any of his land",
+    "replacement": "any of their land",
+    "type": "grammar",
+    "reason": "Moab is referred to as \"them\" and \"their\" in the same sentence, so the singular \"his\" breaks pronoun agreement."
+   },
+   {
+    "verseId": 37,
+    "quote": "hill country — nothing that",
+    "replacement": "hill country, nor any place that",
+    "type": "grammar",
+    "reason": "\"Nothing\" after \"you did not go near\" creates a double negative, and the spaced dash does not match the unspaced dashes used elsewhere in the chapter."
+   },
+   {
+    "verseId": 9,
+    "quote": "any of his land",
+    "replacement": "any of their land",
+    "type": "grammar",
+    "reason": "Moab is referred to as \"them\" earlier in the same sentence, so the singular \"his\" breaks pronoun agreement and leaves the owner of the land unclear.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 9,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "And the LORD said to me, \"Do not harass Moab or engage them in battle, for I will not give you any of their land as a possession, since I have given Ar to the descendants of Lot as their possession.\"",
+   "type": "grammar",
+   "reason": "The sentence called Moab \"them\" and then switched to \"his land.\" The pronouns now agree: \"any of their land.\"",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 37: «hill country — nothing that» → «hill country, nor any place that»: \"Nothing\" after \"you did not go near\" creates a double negative, and the spaced dash does not match the unspaced dashes used elsewhere in the chapter."
+ ],
+ "appliedAt": "2026-12-28T16:12:33.617Z",
+ "appliedSignature": "7ee2c37dbebeccad"
+}

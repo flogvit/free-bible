@@ -1,0 +1,89 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:51:21.635Z",
+ "signature": "a9c4ad31ad8dbc5d",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 40,
+    "quote": "på brennofferalteret, morgen og kveld",
+    "replacement": "på brennofferalteret til enhver tid, morgen og kveld",
+    "type": "error",
+    "reason": "Ordet תָּמִיד («stadig, til enhver tid») i grunnteksten er utelatt i oversettelsen."
+   },
+   {
+    "text": "nb",
+    "verseId": 40,
+    "quote": "brennofferalteret,",
+    "replacement": "brennofferalteret til enhver tid,",
+    "type": "error",
+    "reason": "Ordet תמיד («stadig, til enhver tid») er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "ein daddelkake",
+    "replacement": "ei daddelkake",
+    "type": "grammar",
+    "reason": "«Kake» er hokjønn på nynorsk, så artikkelen skal vera «ei», slik som i «ei rosinkake»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "ein daddelkake",
+    "replacement": "ei daddelkake",
+    "type": "grammar",
+    "reason": "«Kake» er hokjønn på nynorsk, så artikkelen skal vere «ei», slik som i «ei rosinkake»."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "Han stadfeste det",
+    "replacement": "Han stadfeste henne",
+    "type": "grammar",
+    "reason": "Pronomenet viser til pakta (hokjønn, òg i grunnteksten) og skal vere «henne», ikkje «det»."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "til eit anna",
+    "replacement": "til eit anna folk",
+    "type": "error",
+    "reason": "Grunnteksten har «til et annet folk» (עם אחר), men «folk» mangler, så det blir «et annet rike»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 40,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "for å bære fram brennoffer for Herren på brennofferalteret til enhver tid, morgen og kveld, og gjøre alt som er skrevet i Herrens lov, den han ga Israel som påbud.",
+   "type": "error",
+   "reason": "Den gamle teksten «på brennofferalteret, morgen og kveld» utelot det hebraiske ordet tamid, «stadig, til enhver tid». Det er nå tatt med, med samme uttrykk som i vers 37.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Han delte ut til kvar einaste israelitt, både mann og kvinne, eit brød, ei daddelkake og ei rosinkake.",
+   "type": "grammar",
+   "reason": "I «ein daddelkake» stod det hankjønnsartikkel, men «kake» er hokjønn på nynorsk. Det skal vera «ei daddelkake», slik som «ei rosinkake» i same verset.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 17: «Han stadfeste det» → «Han stadfeste henne»: Pronomenet viser til pakta (hokjønn, òg i grunnteksten) og skal vere «henne», ikkje «det».",
+  "nn 20: «til eit anna» → «til eit anna folk»: Grunnteksten har «til et annet folk» (עם אחר), men «folk» mangler, så det blir «et annet rike»."
+ ],
+ "appliedAt": "2026-12-28T14:51:21.636Z",
+ "appliedSignature": "484110113a1b5625"
+}

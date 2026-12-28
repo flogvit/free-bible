@@ -1,0 +1,136 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:55:36.462Z",
+ "signature": "8e2b3c3d2ba4c779",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 11,
+    "quote": "hadde en vanmaktsånd",
+    "replacement": "hadde hatt en vanmaktsånd",
+    "type": "grammar",
+    "reason": "Tilstanden hadde vart i atten år og varte fortsatt, så norsk krever pluskvamperfektum «hadde hatt»."
+   },
+   {
+    "verseId": 34,
+    "quote": "sitt kulle",
+    "replacement": "sitt kull",
+    "type": "grammar",
+    "reason": "Substantivet heter «kull» i ubestemt form entall; «kulle» er feil form."
+   },
+   {
+    "text": "nb",
+    "verseId": 11,
+    "quote": "som hadde en vanmaktsånd",
+    "replacement": "som hadde hatt en vanmaktsånd",
+    "type": "error",
+    "reason": "Feil tid: tilstanden hadde vart i atten år og varte fortsatt, så det må stå «hadde hatt»."
+   },
+   {
+    "text": "nb",
+    "verseId": 34,
+    "quote": "sitt kulle",
+    "replacement": "sitt kull",
+    "type": "grammar",
+    "reason": "Feil form: ungeflokken heter «et kull», ikke «kulle»."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "galillearane",
+    "replacement": "galilearane",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet heter «galilear» på nynorsk, med én l i andre stavelse."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "desse galillearane",
+    "replacement": "desse galilearane",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet heter «galilear» på nynorsk, med én l i andre stavelse."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "andre galillearar",
+    "replacement": "andre galilearar",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet heter «galilear» på nynorsk, med én l i andre stavelse."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "kunne ikkje retta seg opp",
+    "replacement": "kunne slett ikkje retta seg opp",
+    "type": "error",
+    "reason": "Forsterkningen εἰς τὸ παντελές («i det hele tatt») er utelatt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 11,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Der var det en kvinne som hadde hatt en vanmaktsånd i atten år. Hun gikk krokbøyd og kunne på ingen måte rette seg opp.",
+   "type": "error",
+   "reason": "«hadde en vanmaktsånd i atten år» lød som om plagen var over. Den hadde vart i atten år og varte fortsatt, og da må det hete «hadde hatt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 34,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Jerusalem, Jerusalem, du som dreper profetene og steiner dem som er sendt til deg! Hvor ofte har jeg ikke villet samle barna dine, slik en høne samler sitt kull under vingene sine. Men dere ville ikke.",
+   "type": "grammar",
+   "reason": "«sitt kulle» var feil form. En flokk med kyllinger heter «et kull», så det skal stå «sitt kull».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    5
+   ],
+   "verse": "Akkurat då kom det nokre som fortalde han om dei galilearane som Pilatus hadde blanda blodet til med offera deira.",
+   "type": "grammar",
+   "reason": "«galillearane» var feilstava. Ordet heiter «galilear» og skal ha enkel l, altså «galilearane».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Jesus svara dei: «Trur de at desse galilearane var større syndarar enn alle andre galilearar, sidan dei leid dette?",
+   "type": "grammar",
+   "reason": "«galillearane» og «galillearar» var feilstava. Ordet heiter «galilear» og skal ha enkel l.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    8
+   ],
+   "verse": "Der var det ei kvinne som hadde hatt ei sjukdomsånd i atten år. Ho gjekk krokbøygd og kunne slett ikkje retta seg opp.",
+   "type": "error",
+   "reason": "«kunne ikkje retta seg opp» utelét forsterkinga i grunnteksten, som seier at ho ikkje kunne retta seg opp i det heile. No står det «slett ikkje».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:55:36.464Z",
+ "appliedSignature": "08b4d93f2af5c142"
+}

@@ -1,0 +1,32 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:40:06.697Z",
+ "signature": "c9dba22cf447c0a5",
+ "findings": {
+  "en": [
+   {
+    "verseId": 15,
+    "quote": "the wisdom given to him.",
+    "replacement": "the wisdom given to him,",
+    "type": "grammar",
+    "reason": "The sentence continues in verse 16 (\"as he does also…\"), so the period wrongly ends it and leaves verse 16 as a lowercase fragment."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 15,
+   "confirmed": [
+    1
+   ],
+   "verse": "And regard the patience of our Lord as salvation, just as our dear brother Paul also wrote to you with the wisdom given to him,",
+   "type": "grammar",
+   "reason": "The period after \"the wisdom given to him.\" wrongly ended the sentence, which continues in verse 16 with \"as he does also in all his letters.\" A comma now joins the two verses.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:40:06.703Z",
+ "appliedSignature": "612581d9855d13d8"
+}

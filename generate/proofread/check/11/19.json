@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:45:46.764Z",
+ "signature": "c822ca1301a86a7e",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "ein kake",
+    "replacement": "ei kake",
+    "type": "grammar",
+    "reason": "«Kake» er hokjønn i nynorsk, så artikkelen skal vera «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "ein kake baka",
+    "replacement": "ei kake baka",
+    "type": "grammar",
+    "reason": "«Kake» er hunkjønn på nynorsk, så artikkelen skal være «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "let tenaren",
+    "replacement": "lét tenaren",
+    "type": "grammar",
+    "reason": "Preteritum av «lata» skrives «lét» med aksent, slik også «forlét» er skrevet i vers 20."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Han såg seg omkring, og sjå, ved hovudet hans låg det ei kake baka på glødande steinar, og ei krukke med vatn. Han åt og drakk og la seg ned att.",
+   "type": "grammar",
+   "reason": "«Kake» er hokjønn på nynorsk, så «ein kake» hadde feil artikkel. Det skal vera «ei kake».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 3: «let tenaren» → «lét tenaren»: Preteritum av «lata» skrives «lét» med aksent, slik også «forlét» er skrevet i vers 20."
+ ],
+ "appliedAt": "2026-12-28T14:45:46.765Z",
+ "appliedSignature": "c9f47fcacaf1c0d1"
+}

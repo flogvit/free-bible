@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:24:24.813Z",
+ "signature": "6999e0d19a1152c3",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 14,
+    "quote": "ein lytelaus ver",
+    "replacement": "ein lytelaus vêr",
+    "type": "grammar",
+    "reason": "Hannsauen heiter «vêr» med cirkumfleks, slik det òg er skrive i «vêrlam» og i vers 17 og 19."
+   },
+   {
+    "verseId": 15,
+    "quote": "ein korg",
+    "replacement": "ei korg",
+    "type": "grammar",
+    "reason": "«Korg» er hokjønn i nynorsk og skal ha artikkelen «ei», jf. «korga» i vers 17 og 19."
+   },
+   {
+    "verseId": 20,
+    "quote": "sveiva",
+    "replacement": "svinga",
+    "type": "error",
+    "reason": "«Sveiva» tyder å dreia med ei sveiv; grunnteksten seier at presten skal svinga gåva som svingeoffer."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "ein lytelaus ver",
+    "replacement": "ein lytelaus vêr",
+    "type": "grammar",
+    "reason": "Hannsauen heter «vêr» på nynorsk, slik det også er skrevet i «vêrlam» og i vers 17 og 19."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "sveiva",
+    "replacement": "svinga",
+    "type": "error",
+    "reason": "«Sveiva» betyr å dreie rundt med sveiv; det hebraiske verbet betyr å svinge offeret fram, jf. «svingeoffer» i samme setning."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    3
+   ],
+   "verse": "og ei korg med usyra brød, kaker av fint mjøl blanda med olje og usyra flatbrød smurde med olje, og grødeoffera og drikkoffera som høyrer til.",
+   "type": "grammar",
+   "reason": "Det stod «ein korg», men «korg» er hokjønn på nynorsk og skal ha «ei», slik «korga» i vers 17 og 19 òg viser.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 14: «ein lytelaus ver» → «ein lytelaus vêr»: Hannsauen heiter «vêr» med cirkumfleks, slik det òg er skrive i «vêrlam» og i vers 17 og 19.",
+  "nn 14: «ein lytelaus ver» → «ein lytelaus vêr»: Hannsauen heter «vêr» på nynorsk, slik det også er skrevet i «vêrlam» og i vers 17 og 19.",
+  "nn 20: «sveiva» → «svinga»: «Sveiva» tyder å dreia med ei sveiv; grunnteksten seier at presten skal svinga gåva som svingeoffer.",
+  "nn 20: «sveiva» → «svinga»: «Sveiva» betyr å dreie rundt med sveiv; det hebraiske verbet betyr å svinge offeret fram, jf. «svingeoffer» i samme setning."
+ ],
+ "appliedAt": "2026-12-28T14:24:24.828Z",
+ "appliedSignature": "af934f35b11ea023"
+}

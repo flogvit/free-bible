@@ -1,0 +1,179 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:17:42.487Z",
+ "signature": "b9f153cbf8f2ce38",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 11,
+    "quote": "hold ikke tilbake!",
+    "replacement": "hold dem tilbake!",
+    "type": "error",
+    "reason": "Nektelsen snur meningen: grunnteksten ber om at de som vakler mot slaktingen, skal holdes tilbake fra den, ikke slippes av sted."
+   },
+   {
+    "verseId": 14,
+    "quote": "Slik er visdom for din sjel.",
+    "replacement": "Vit at slik er visdom for din sjel.",
+    "type": "error",
+    "reason": "Imperativen «kjenn/vit» (דְּעֶה) i grunnteksten er utelatt."
+   },
+   {
+    "verseId": 15,
+    "quote": "Legg ikke lur",
+    "replacement": "Ligg ikke på lur",
+    "type": "grammar",
+    "reason": "Det faste uttrykket heter «ligge på lur»; «legge lur» finnes ikke på bokmål."
+   },
+   {
+    "text": "nb",
+    "verseId": 11,
+    "quote": "hold ikke tilbake",
+    "replacement": "hold dem tilbake",
+    "type": "error",
+    "reason": "Setningen sier at man ikke skal holde tilbake dem som vakler mot slaktingen, altså det motsatte av grunnteksten, der de skal reddes."
+   },
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "Legg ikke lur",
+    "replacement": "Ligg ikke på lur",
+    "type": "grammar",
+    "reason": "Uttrykket heter «ligge på lur»; «legge lur» finnes ikke i bokmål."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "Misunna ikkje",
+    "replacement": "Misunn ikkje",
+    "type": "grammar",
+    "reason": "Verbet «misunna» er e-verb (misunner, misunte), så imperativ er «misunn», ikkje infinitivsforma «misunna»."
+   },
+   {
+    "verseId": 19,
+    "quote": "misunna ikkje",
+    "replacement": "misunn ikkje",
+    "type": "grammar",
+    "reason": "Verbet «misunna» er e-verb (misunner, misunte), så imperativ er «misunn», ikkje infinitivsforma «misunna»."
+   },
+   {
+    "verseId": 26,
+    "quote": "kyssjer",
+    "replacement": "kysser",
+    "type": "grammar",
+    "reason": "Presens av «kyssa» heiter «kysser» på nynorsk; «kyssjer» er ikkje ei gyldig form."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "ynskje ikkje",
+    "replacement": "ynsk ikkje",
+    "type": "grammar",
+    "reason": "Imperativ av «ynskja» (ynskjer, ynskte) er «ynsk», ikke infinitivsformen «ynskje»."
+   },
+   {
+    "text": "nn",
+    "verseId": 26,
+    "quote": "kyssjer",
+    "replacement": "kysser",
+    "type": "grammar",
+    "reason": "Presens av «kyssa» er «kysser»; «kyssjer» er ikke en gyldig form i nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "still åkeren",
+    "replacement": "stell åkeren",
+    "type": "grammar",
+    "reason": "Uttrykket heter «stella i stand», med imperativ «stell», ikke «still»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 11,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Redd dem som blir ført bort til døden! Dem som vakler mot slaktingen, hold dem tilbake!",
+   "type": "error",
+   "reason": "«Dem som vakler mot slaktingen, hold ikke tilbake» sa at de ikke skulle holdes tilbake fra slaktingen. Grunnteksten ber om det motsatte: at de skal reddes.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    3
+   ],
+   "verse": "Vit at slik er visdom for din sjel. Når du finner den, har du en fremtid, og ditt håp skal ikke bli avskåret.",
+   "type": "error",
+   "reason": "«Slik er visdom for din sjel» utelot oppfordringen «vit» eller «kjenn», som står i grunnteksten.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Ligg ikke på lur, du ugudelige, ved den rettferdiges bolig! Ødelegg ikke hans hvilested!",
+   "type": "grammar",
+   "reason": "«Legg ikke lur» er ikke et norsk uttrykk. Det heter «ligge på lur».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Misunn ikkje vonde menneske, og ynsk ikkje å vera saman med dei.",
+   "type": "grammar",
+   "reason": "«Misunna» og «ynskje» er infinitivsformer, men her trengst imperativ: «misunn» og «ynsk».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    8
+   ],
+   "verse": "Lat deg ikkje arga opp over dei vonde, og misunn ikkje dei ugudelege.",
+   "type": "grammar",
+   "reason": "«Misunna» er infinitiv, men her trengst imperativ: «misunn».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 26,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Den som gjev eit rett svar, kysser ein på leppene.",
+   "type": "grammar",
+   "reason": "«Kyssjer» er ikkje ei gyldig form på nynorsk. Presens av «kyssa» er «kysser».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 27,
+   "confirmed": [
+    11
+   ],
+   "verse": "Gjer arbeidet ditt ute ferdig og stell åkeren din i stand, så kan du etterpå byggja huset ditt.",
+   "type": "grammar",
+   "reason": "«Still åkeren din i stand» hadde feil verb. Uttrykket heter «stella i stand», med imperativen «stell».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:17:42.489Z",
+ "appliedSignature": "990ee62893edf9dd"
+}

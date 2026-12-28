@@ -79,13 +79,20 @@
     "bookId": 52,
     "chapterId": 2,
     "verseId": 10,
-    "text": "Dere er vitner, og det er Gud, på hvor hellig, rettferdig og uklanderlig vis vi levde blant dere som tror.",
+    "text": "Dere er vitner, og det er Gud, på hvor hellig, rettferdig og uklanderlig vi levde blant dere som tror.",
     "versions": [
       {
         "text": "Dere er vitner, og det er Gud, hvor hellig, rettferdig og uklanderlig vi opptrådte blant dere som tror.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "De greske ordene ὁσίως, δικαίως, ἀμέμπτως er adverb, ikke adjektiver. 'Hellig, rettferdig og uklanderlig' fungerer som adjektiver i den nåværende oversettelsen. 'På hvor hellig, rettferdig og uklanderlig vis vi levde' gjengir adverbformen mer presist. Alternativt kan man beholde adjektivene men la det stå som det er siden meningen er klar."
+      },
+      {
+        "text": "Dere er vitner, og det er Gud, på hvor hellig, rettferdig og uklanderlig vis vi levde blant dere som tror.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«på hvor hellig, rettferdig og uklanderlig vis vi levde» var ugrammatisk. Etter «hvor hellig, rettferdig og uklanderlig» skal ikke «vis» stå.",
+        "alternative": false
       }
     ]
   },
@@ -163,11 +170,18 @@
     "bookId": 52,
     "chapterId": 2,
     "verseId": 17,
-    "text": "Men vi, søsken, som for en kort tid ble revet bort fra dere – av ansikt, ikke av hjerte – lengtet enda mer etter å se ansiktet deres igjen.",
+    "text": "Men vi, søsken, som for en kort tid ble revet bort fra dere – av ansikt, ikke av hjerte – strevde enda mer, med stor lengsel, for å få se ansiktet deres igjen.",
     "versions": [
       {
         "text": "Men vi, søsken, som for en kort tid ble revet bort fra dere – i fysisk nærvær, ikke i hjertet – lengtet enda mer etter å se ansiktet deres igjen.",
         "explanation": "Den greske frasen προσώπῳ οὐ καρδίᾳ er mer bokstavelig 'av ansikt, ikke av hjerte'. 'Fysisk nærvær' er en tolkning, mens 'av ansikt' bevarer den bibelske idiomen bedre og er like forståelig."
+      },
+      {
+        "text": "Men vi, søsken, som for en kort tid ble revet bort fra dere – av ansikt, ikke av hjerte – lengtet enda mer etter å se ansiktet deres igjen.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten sier både at de strevde for å få se dem igjen, og at det skjedde «med stor lengsel». «lengtet enda mer etter å se» slo de to leddene sammen, så strevet falt ut.",
+        "alternative": false
       }
     ]
   },

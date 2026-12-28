@@ -45,13 +45,20 @@
     "bookId": 26,
     "chapterId": 23,
     "verseId": 6,
-    "text": "kledd i blått og purpur, stattholdere og hærførere, alle sammen vakre unge menn, ryttere til hest.",
+    "text": "kledd i blå purpur, stattholdere og hærførere, alle sammen vakre unge menn, ryttere til hest.",
     "versions": [
       {
         "text": "kledd i purpur, stattholdere og hærførere, alle sammen vakre unge menn, ryttere til hest.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "The Hebrew תְּכֵלֶת (tekhelet) refers to blue or violet-blue fabric, not purpur (purple). While there is overlap in the color range, 'blått' or 'blåfiolett' is more accurate for tekhelet."
+      },
+      {
+        "text": "kledd i blått og purpur, stattholdere og hærførere, alle sammen vakre unge menn, ryttere til hest.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«blått og purpur» gjorde én farge til to. Grunnteksten har bare ett ord, som betyr blå purpur.",
+        "alternative": false
       }
     ]
   },
@@ -83,7 +90,16 @@
     "bookId": 26,
     "chapterId": 23,
     "verseId": 11,
-    "text": "Hennes søster Oholiba så det, men drev sin begjær enda verre enn henne, og hennes hor overgikk søsterens."
+    "text": "Hennes søster Oholiba så det, men drev sitt begjær enda verre enn henne, og hennes hor overgikk søsterens.",
+    "versions": [
+      {
+        "text": "Hennes søster Oholiba så det, men drev sin begjær enda verre enn henne, og hennes hor overgikk søsterens.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«sin begjær» hadde feil kjønn. «Begjær» er intetkjønn, så det skal hete «sitt begjær».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 26,
@@ -285,7 +301,16 @@
     "bookId": 26,
     "chapterId": 23,
     "verseId": 42,
-    "text": "Lyden av en sorgløs mengde var der. Og menn fra den store hopen ble ført inn, sabéere fra ørkenen. De satte armbånd på kvinnenes armer og praktfulle kroner på deres hoder."
+    "text": "Lyden av en sorgløs mengde var der. Og menn fra den store hopen ble ført inn, sabeere fra ørkenen. De satte armbånd på kvinnenes armer og praktfulle kroner på deres hoder.",
+    "versions": [
+      {
+        "text": "Lyden av en sorgløs mengde var der. Og menn fra den store hopen ble ført inn, sabéere fra ørkenen. De satte armbånd på kvinnenes armer og praktfulle kroner på deres hoder.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«sabéere» var skrevet med aksent. Slike folkenavn skrives uten aksent på norsk, som «kaldeere» ellers i kapitlet.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 26,

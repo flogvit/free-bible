@@ -1,0 +1,112 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:10:31.512Z",
+ "signature": "a9924e2a07b5d2ce",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "det glade bodskapet",
+    "replacement": "den glade bodskapen",
+    "type": "grammar",
+    "reason": "«Bodskap» er hankjønn på nynorsk: den glade bodskapen."
+   },
+   {
+    "verseId": 3,
+    "quote": "min vreide",
+    "replacement": "mi vreide",
+    "type": "grammar",
+    "reason": "«Vreide» er hokjønn på nynorsk, så eigedomsordet skal vera «mi»."
+   },
+   {
+    "verseId": 6,
+    "quote": "det glade bodskapet",
+    "replacement": "den glade bodskapen",
+    "type": "grammar",
+    "reason": "«Bodskap» er hankjønn på nynorsk: den glade bodskapen."
+   },
+   {
+    "verseId": 7,
+    "quote": "hardt",
+    "replacement": "harde",
+    "type": "grammar",
+    "reason": "«Hjarta dykkar» er bunden form fleirtal (eintal er «hjartet»), så adjektivet må stå i fleirtal: harde."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "det glade bodskapet",
+    "replacement": "den glade bodskapen",
+    "type": "grammar",
+    "reason": "«Bodskap» er hankjønn på nynorsk: den glade bodskapen."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "sidan det ikkje vart foreina med tru hos dei som høyrde det",
+    "replacement": "sidan dei ikkje var foreina i tru med dei som høyrde",
+    "type": "error",
+    "reason": "Partisippet συγκεκερασμένους står i akkusativ flertall og viser til «dei» (ἐκείνους), ikke til ordet."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "min vreide",
+    "replacement": "mi vreide",
+    "type": "grammar",
+    "reason": "«Vreide» er hunkjønn på nynorsk og skal ha eiendomsordet «mi»."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "det glade bodskapet",
+    "replacement": "den glade bodskapen",
+    "type": "grammar",
+    "reason": "«Bodskap» er hankjønn på nynorsk: den glade bodskapen."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "hjarta dykkar hardt",
+    "replacement": "hjarta dykkar harde",
+    "type": "grammar",
+    "reason": "«Hjarta» er her bestemt form flertall (τὰς καρδίας), så adjektivet må stå i flertall: harde."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "inga skapning",
+    "replacement": "ingen skapning",
+    "type": "grammar",
+    "reason": "«Skapning» er hankjønn på nynorsk og skal ha «ingen»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    10
+   ],
+   "verse": "Og ingen skapning er løynd for hans augo. Alt ligg nakent og bert for augo til han som vi skal gjera rekneskap for.",
+   "type": "grammar",
+   "reason": "«Skapning» er hankjønn på nynorsk, så hokjønnsforma i «inga skapning» var feil. Det skal heita «ingen skapning».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 2: «det glade bodskapet» → «den glade bodskapen»: «Bodskap» er hankjønn på nynorsk: den glade bodskapen.",
+  "nn 2: «det glade bodskapet» → «den glade bodskapen»: «Bodskap» er hankjønn på nynorsk: den glade bodskapen.",
+  "nn 2: «sidan det ikkje vart foreina med tru hos dei som høyrde det» → «sidan dei ikkje var foreina i tru med dei som høyrde»: Partisippet συγκεκερασμένους står i akkusativ flertall og viser til «dei» (ἐκείνους), ikke til ordet.",
+  "nn 3: «min vreide» → «mi vreide»: «Vreide» er hokjønn på nynorsk, så eigedomsordet skal vera «mi».",
+  "nn 3: «min vreide» → «mi vreide»: «Vreide» er hunkjønn på nynorsk og skal ha eiendomsordet «mi».",
+  "nn 6: «det glade bodskapet» → «den glade bodskapen»: «Bodskap» er hankjønn på nynorsk: den glade bodskapen.",
+  "nn 6: «det glade bodskapet» → «den glade bodskapen»: «Bodskap» er hankjønn på nynorsk: den glade bodskapen.",
+  "nn 7: «hardt» → «harde»: «Hjarta dykkar» er bunden form fleirtal (eintal er «hjartet»), så adjektivet må stå i fleirtal: harde.",
+  "nn 7: «hjarta dykkar hardt» → «hjarta dykkar harde»: «Hjarta» er her bestemt form flertall (τὰς καρδίας), så adjektivet må stå i flertall: harde."
+ ],
+ "appliedAt": "2026-12-28T16:10:31.516Z",
+ "appliedSignature": "6a825113facd81cc"
+}

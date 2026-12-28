@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:08:09.930Z",
+ "signature": "27986a771a3540ca",
+ "findings": {
+  "en": [
+   {
+    "verseId": 4,
+    "quote": "die.\"",
+    "replacement": "die.",
+    "type": "grammar",
+    "reason": "The serpent's speech continues in verse 5, so the quotation must not close here."
+   },
+   {
+    "verseId": 5,
+    "quote": "\"For God knows",
+    "replacement": "For God knows",
+    "type": "grammar",
+    "reason": "The serpent's speech is already open from verse 4, so a new opening quotation mark is wrong here."
+   },
+   {
+    "verseId": 4,
+    "quote": "die.\"",
+    "replacement": "die.",
+    "type": "grammar",
+    "reason": "The serpent's speech continues in verse 5, so the quotation must not close here.",
+    "text": "en"
+   },
+   {
+    "verseId": 5,
+    "quote": "\"For God knows",
+    "replacement": "For God knows",
+    "type": "grammar",
+    "reason": "The serpent's speech from verse 4 is still running, so the quotation must not open again here.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 4,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "The serpent said to the woman, \"You will certainly not die.",
+   "type": "grammar",
+   "reason": "The serpent's speech continues into verse 5, so the closing quotation mark after \"die.\" came too early.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 5,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "For God knows that on the day you eat from it your eyes will be opened, and you will be like God, knowing good and evil.\"",
+   "type": "grammar",
+   "reason": "The serpent's speech is already open from verse 4, so the new opening quotation mark before \"For God knows\" was wrong.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:08:09.935Z",
+ "appliedSignature": "775f70ef72781307"
+}

@@ -1,0 +1,98 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:32:28.881Z",
+ "signature": "5b38f7f9446a2e8b",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "ta henne",
+    "replacement": "ta han",
+    "type": "grammar",
+    "reason": "«By» er hankjønn (ein by), så pronomenet for «denne byen» skal vera «han», ikkje «henne»."
+   },
+   {
+    "verseId": 18,
+    "quote": "brenna henne",
+    "replacement": "brenna han",
+    "type": "grammar",
+    "reason": "«By» er hankjønn (ein by), så pronomenet for «denne byen» skal vera «han», ikkje «henne»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "han skal ta henne",
+    "replacement": "han skal ta han",
+    "type": "grammar",
+    "reason": "«Byen» er hankjønn og skal visast til med «han», ikkje «henne»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "kjem du til å drepa meg.",
+    "replacement": "vil du ikkje då drepa meg?",
+    "type": "error",
+    "reason": "Grunnteksten har eit spørsmål (הֲלוֹא), men omsetjinga har gjort det om til ei utsegn."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "brenna henne med eld",
+    "replacement": "brenna han med eld",
+    "type": "grammar",
+    "reason": "«Byen» er hankjønn og skal visast til med «han», ikkje «henne»."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "Dine gode vener eggja deg opp og fekk overtaket på deg. Føtene dine sokk i gjørma, og dei vende seg bort.",
+    "replacement": "'Dine gode vener eggja deg opp og fekk overtaket på deg. Føtene dine sokk i gjørma, og dei vende seg bort.'",
+    "type": "grammar",
+    "reason": "Den direkte talen til kvinnene manglar hermeteikn, som elles er brukte ved sitat i sitatet (vers 25 og 26)."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Så seier Herren: Denne byen skal visseleg verta gjeven i hendene på hæren til Babel-kongen, og han skal ta byen.",
+   "type": "grammar",
+   "reason": "«By» er hankjønn, så «henne» i «han skal ta henne» var feil pronomen for «denne byen». Vi skriv «byen», så det ikkje vert uklårt kven «han» er.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Men om du ikkje går ut til leiarane til kongen av Babylon, skal denne byen verta gjeven i hendene på kaldearane. Dei skal brenna byen med eld, og du skal ikkje sleppa unna dei.»",
+   "type": "grammar",
+   "reason": "«By» er hankjønn, så «henne» i «brenna henne med eld» var feil pronomen for «denne byen». Vi skriv «byen», så ingen trur at det er tale om ein person.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    6
+   ],
+   "verse": "Sjå, alle kvinnene som er att i huset til Juda-kongen, skal førast ut til leiarane til Babel-kongen. Dei skal seia: 'Dine gode vener eggja deg opp og fekk overtaket på deg. Føtene dine sokk i gjørma, og dei vende seg bort.'",
+   "type": "grammar",
+   "reason": "Det kvinnene seier, frå «Dine gode vener» til «vende seg bort», mangla hermeteikn. Sitat inne i ein tale er elles merkte slik i kapittelet, som i vers 25 og 26.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 15: «kjem du til å drepa meg.» → «vil du ikkje då drepa meg?»: Grunnteksten har eit spørsmål (הֲלוֹא), men omsetjinga har gjort det om til ei utsegn."
+ ],
+ "appliedAt": "2026-12-28T15:32:28.882Z",
+ "appliedSignature": "bf174757ca096601"
+}

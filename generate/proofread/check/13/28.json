@@ -1,0 +1,134 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:52:27.208Z",
+ "signature": "3606b3de91aea260",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 17,
+    "quote": "sprengskålene",
+    "replacement": "stenkeskålene",
+    "type": "grammar",
+    "reason": "«Sprengskål» er ikke et etablert ord i dagens bokmål og leses som noe med sprengning; skålene er til å stenke med."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 15,
+    "quote": "gullampene deira, vekta for kvar lysestake og lampene hennar",
+    "replacement": "gullampene deira, vekta for kvar lysestake og lampene hans",
+    "type": "grammar",
+    "reason": "«Lysestake» er hankjønn, så eigedomsordet må vera «hans», ikkje «hennar»."
+   },
+   {
+    "verseId": 15,
+    "quote": "sølvlysestakane vekta for kvar lysestake og lampene hennar",
+    "replacement": "sølvlysestakane vekta for kvar lysestake og lampene hans",
+    "type": "grammar",
+    "reason": "«Lysestake» er hankjønn, så eigedomsordet må vera «hans», ikkje «hennar»."
+   },
+   {
+    "verseId": 20,
+    "quote": "mismod ikkje",
+    "replacement": "mist ikkje motet",
+    "type": "grammar",
+    "reason": "«Mismod» er eit substantiv og kan ikkje brukast som verb i imperativ."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "førebuingar til å byggja.»",
+    "replacement": "førebuingar til å byggja.",
+    "type": "grammar",
+    "reason": "Sitatet blir avsluttet for tidlig; Davids tale fortsetter til og med vers 10."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "gjer det!",
+    "replacement": "gjer det!»",
+    "type": "grammar",
+    "reason": "Sluttanførselstegnet mangler der Davids tale fra vers 2 slutter."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "lampene hennar, og",
+    "replacement": "lampene hans, og",
+    "type": "grammar",
+    "reason": "«Lysestake» er hankjønn på nynorsk, så eiendomsordet skal være «hans»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "lampene hennar, alt",
+    "replacement": "lampene hans, alt",
+    "type": "grammar",
+    "reason": "«Lysestake» er hankjønn på nynorsk, så eiendomsordet skal være «hans»."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "redd og mismod ikkje",
+    "replacement": "redd eller mismodig",
+    "type": "grammar",
+    "reason": "«Mismod» er et substantiv og kan ikke brukes som verb i imperativ."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    2
+   ],
+   "verse": "Kong David reiste seg og sa: «Høyr på meg, brørne mine og folket mitt! Eg hadde i hjartet mitt å byggja eit hus til kvilestad for Herrens paktkiste og til fotskammel for vår Gud, og eg gjorde førebuingar til å byggja.",
+   "type": "grammar",
+   "reason": "Sitatet vart avslutta for tidleg etter «førebuingar til å byggja.». Talen til David held fram til og med vers 10.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    3
+   ],
+   "verse": "Sjå no, Herren har valt deg til å byggja eit hus til heilagdom. Ver sterk og gjer det!»",
+   "type": "grammar",
+   "reason": "Sluttteiknet for sitatet mangla etter «gjer det!», der talen til David frå vers 2 sluttar.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "verse": "Han fastsette vekta for gullysestakane og gullampene deira, vekta for kvar lysestake og lampene hans, og for sølvlysestakane vekta for kvar lysestake og lampene hans, alt etter bruken av kvar lysestake.",
+   "type": "grammar",
+   "reason": "«Lysestake» er hankjønn, så det må heita «lampene hans», ikkje «lampene hennar».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    8
+   ],
+   "verse": "David sa til Salomo, son sin: «Ver sterk og modig, og gå i gang med arbeidet! Ver ikkje redd og mist ikkje motet, for Herren Gud, min Gud, er med deg. Han skal ikkje sleppa deg og ikkje forlata deg før alt arbeidet med tenesta i Herrens hus er fullført.",
+   "type": "grammar",
+   "reason": "«Mismod» er eit substantiv og kan ikkje brukast som verb, slik det stod i «mismod ikkje». Rett uttrykk er «mist ikkje motet».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 17: «sprengskålene» → «stenkeskålene»: «Sprengskål» er ikke et etablert ord i dagens bokmål og leses som noe med sprengning; skålene er til å stenke med.",
+  "nn 20: «redd og mismod ikkje» → «redd eller mismodig»: «Mismod» er et substantiv og kan ikke brukes som verb i imperativ."
+ ],
+ "appliedAt": "2026-12-28T14:52:27.211Z",
+ "appliedSignature": "6659a20dd88978e9"
+}

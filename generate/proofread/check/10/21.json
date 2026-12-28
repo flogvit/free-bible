@@ -1,0 +1,151 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:43:18.636Z",
+ "signature": "f1e263f4cd13b0f6",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 8,
+    "quote": "Merab",
+    "replacement": "Mikal",
+    "type": "error",
+    "reason": "Grunnteksten som er oppgitt, har navnet Mikal (מִיכַל); «Merab» følger en variant i enkelte håndskrifter og bør bare stå hvis det er et bevisst tekstkritisk valg."
+   },
+   {
+    "verseId": 10,
+    "quote": "bredte det ut",
+    "replacement": "bredte den ut",
+    "type": "grammar",
+    "reason": "«Sekkestrie» er hankjønn/hunkjønn i bokmål, så pronomenet skal være «den», ikke «det»."
+   },
+   {
+    "text": "nb",
+    "verseId": 10,
+    "quote": "bredte det ut",
+    "replacement": "bredte den ut",
+    "type": "grammar",
+    "reason": "«Sekkestrie» er hankjønn/hunkjønn, ikke intetkjønn, så pronomenet skal være «den»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 8,
+    "quote": "Merab",
+    "replacement": "Mikal",
+    "type": "error",
+    "reason": "Den hebraiske grunnteksten her har «Mikal»; «Merab» følgjer andre handskrifter og avvik frå originalen som er oppgitt."
+   },
+   {
+    "verseId": 9,
+    "quote": "skurdonnen",
+    "replacement": "skurdonna",
+    "type": "grammar",
+    "reason": "«Onn» er hokjønn på nynorsk, så bunden form er «skurdonna»."
+   },
+   {
+    "verseId": 10,
+    "quote": "skurdonnen",
+    "replacement": "skurdonna",
+    "type": "grammar",
+    "reason": "«Onn» er hokjønn på nynorsk, så bunden form er «skurdonna»."
+   },
+   {
+    "verseId": 20,
+    "quote": "stridslyndt",
+    "replacement": "stridslynd",
+    "type": "grammar",
+    "reason": "Adjektiv på «-lynd» heiter «stridslynd» i hankjønn på nynorsk; «-lyndt» er bokmålsform."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "Meholat",
+    "replacement": "Mehola",
+    "type": "error",
+    "reason": "Staden heiter Mehola; «Meholat» er laga av innbyggjarnemninga «meholatitt» og er ikkje eit stadnamn."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "skurdonnen",
+    "replacement": "skurdonna",
+    "type": "grammar",
+    "reason": "«Onn» er hokjønn i nynorsk, så bunden form er «skurdonna»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "skurdonnen",
+    "replacement": "skurdonna",
+    "type": "grammar",
+    "reason": "«Onn» er hokjønn i nynorsk, så bunden form er «skurdonna»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 10,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Rispa, Ajjas datter, tok sekkestrie og bredte den ut på klippen. Der holdt hun vakt fra innhøstingen begynte til regnet strømmet ned over dem fra himmelen. Hun lot ikke himmelens fugler slå seg ned på dem om dagen eller markens dyr om natten.",
+   "type": "grammar",
+   "reason": "«Sekkestrie» er hankjønn eller hunkjønn, ikke intetkjønn. Derfor var «bredte det ut» feil; det skal være «bredte den ut».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    5
+   ],
+   "verse": "Kongen tok dei to sønene til Rispa, dotter til Ajja, som ho hadde fødd til Saul: Armoni og Mefiboset, og dei fem sønene til Merab, dotter til Saul, som ho hadde fødd til Adriel, son til Barsillai frå Mehola.",
+   "type": "error",
+   "reason": "Staden heiter Mehola. «Meholat» i «frå Meholat» var laga av den hebraiske nemninga for ein mann frå Mehola og er ikkje eit stadnamn.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Han gav dei over i hendene på gibeonittane, og dei hengde dei opp på fjellet framfor Herren. Alle sju fall saman. Dei vart drepne i dei første dagane av skurdonna, då bygghausten tok til.",
+   "type": "grammar",
+   "reason": "«Skurdonn» er hokjønn på nynorsk. Den bundne forma er «skurdonna», ikkje «skurdonnen».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Rispa, dotter til Ajja, tok sekketøy og breidde det ut for seg på berget. Ho vakte over dei frå skurdonna tok til og til vatnet frå himmelen strøymde ned over dei. Ho lét ikkje fuglane under himmelen slå seg ned på dei om dagen, og ikkje villdyra om natta.",
+   "type": "grammar",
+   "reason": "«Skurdonn» er hokjønn på nynorsk. Den bundne forma er «skurdonna», ikkje «skurdonnen».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    10
+   ],
+   "verse": "Det var endå ein krig i Gat. Der var det ein stridslynd mann som hadde seks fingrar på kvar hand og seks tær på kvar fot, tjuefire i alt. Han var òg fødd av kjempane.",
+   "type": "grammar",
+   "reason": "«Mann» er hankjønn, og då heiter adjektivet «stridslynd». Forma «stridslyndt» i «ein stridslyndt mann» er inkjekjønn.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 8: «Merab» → «Mikal»: Grunnteksten som er oppgitt, har navnet Mikal (מִיכַל); «Merab» følger en variant i enkelte håndskrifter og bør bare stå hvis det er et bevisst tekstkritisk valg.",
+  "nn 8: «Merab» → «Mikal»: Den hebraiske grunnteksten her har «Mikal»; «Merab» følgjer andre handskrifter og avvik frå originalen som er oppgitt."
+ ],
+ "appliedAt": "2026-12-28T14:43:18.638Z",
+ "appliedSignature": "0a9be8b6de818978"
+}

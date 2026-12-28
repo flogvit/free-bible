@@ -1,0 +1,61 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:59:38.595Z",
+ "signature": "1ffebc6c27ada613",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "bli overgjeven til",
+    "replacement": "bli overgjevne til",
+    "type": "grammar",
+    "reason": "Partisippet må stå i fleirtal etter «bli», fordi subjektet er «klednaden og hesten»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "hendingane frå hans tid",
+    "replacement": "opptekningane over hendingane",
+    "type": "error",
+    "reason": "«frå hans tid» er lagt til; grunnteksten har berre «krønikene» (dagboksopptekningane) og avgrensar dei ikkje til tida til denne kongen."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "overgjeven",
+    "replacement": "overgjevne",
+    "type": "grammar",
+    "reason": "Partisippet skal stå i fleirtal etter «bli» fordi subjektet er «klednaden og hesten»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    1
+   ],
+   "verse": "Den natta kunne ikkje kongen sova. Han gav ordre om å henta krønikeboka der hendingane var skrivne ned, og dei vart lesne opp for kongen.",
+   "type": "error",
+   "reason": "«frå hans tid» avgrensa krønikeboka til tida til denne kongen. Grunnteksten seier berre at det var boka med dei nedskrivne hendingane, krønikene.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Lat klednaden og hesten bli overgjevne til ein av dei fremste stormennene til kongen. Dei skal kle mannen som kongen ønskjer å æra, og la han ri på hesten gjennom hovudgata i byen. Og dei skal ropa framfor han: 'Slik gjer ein med den mannen som kongen ønskjer å æra!'»",
+   "type": "grammar",
+   "reason": "«overgjeven» stod i eintal, men viser til både «klednaden og hesten» og skal difor stå i fleirtal: «overgjevne».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:59:38.608Z",
+ "appliedSignature": "846e6b17a81a5a43"
+}

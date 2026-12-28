@@ -1,0 +1,81 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:20:34.818Z",
+ "signature": "b7da4a3e859f1071",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 16,
+    "quote": "kråsen",
+    "replacement": "kroen",
+    "type": "error",
+    "reason": "Hebraisk «mur'a» er kroen (utvidelsen av spiserøret), mens «krås» er muskelmagen, altså et annet organ."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 10,
+    "quote": "sauene",
+    "replacement": "sauane",
+    "type": "grammar",
+    "reason": "«Sau» er hankjønn og heiter «sauane» i bunden form fleirtal på nynorsk; «sauene» er bokmål."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "inngangen av møteteltet",
+    "replacement": "inngangen til møteteltet",
+    "type": "grammar",
+    "reason": "Feil preposisjon: det heter «inngangen til», slik det også står i vers 5."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "dela det opp",
+    "replacement": "dela han opp",
+    "type": "grammar",
+    "reason": "Pronomenet viser til hannen (hankjønn), som er omtalt som «han» i vers 11, og må derfor være «han», ikke «det»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 16,
+   "confirmed": [
+    1
+   ],
+   "verse": "Han skal fjerne kroen med fjærene og kaste den ved siden av alteret, mot øst, der asken ligger.",
+   "type": "error",
+   "reason": "«Kråsen» er fuglens muskelmage, men det hebraiske ordet betyr kroen, utvidelsen av spiserøret der maten samles. Det er et annet organ.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    2
+   ],
+   "verse": "Om offeret hans er eit brennoffer av storfeet, skal han bera fram ein hann utan lyte. Han skal føra han fram til inngangen til møteteltet, så han kan verta velbehageleg for Herren.",
+   "type": "grammar",
+   "reason": "«Inngangen av møteteltet» hadde feil preposisjon. Det heiter «inngangen til», slik det òg står i vers 5.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    4
+   ],
+   "verse": "Han skal dela han opp i stykke med hovudet og feittet, og presten skal leggja dei på veden som ligg på elden på altaret.",
+   "type": "grammar",
+   "reason": "I «dela det opp» viste «det» til hannen, som er hankjønn og heiter «han» i vers 11. Slik det stod, kunne «det» lesast om blodet eller altaret.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 10: «sauene» → «sauane»: «Sau» er hankjønn og heiter «sauane» i bunden form fleirtal på nynorsk; «sauene» er bokmål."
+ ],
+ "appliedAt": "2026-12-28T14:20:34.819Z",
+ "appliedSignature": "a6d89c812802cefa"
+}

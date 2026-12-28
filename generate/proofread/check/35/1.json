@@ -1,0 +1,179 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:46:11.855Z",
+ "signature": "85a7ebae7e47e04d",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 9,
+    "quote": "vendt framover som østavinden, og",
+    "replacement": "vendt framover, og",
+    "type": "error",
+    "reason": "«Som østavinden» er lagt til: grunnteksten har bare ett ord (kadima, «framover/mot øst»), som her er oversatt to ganger."
+   },
+   {
+    "verseId": 15,
+    "quote": "i sitt not",
+    "replacement": "i sin not",
+    "type": "grammar",
+    "reason": "«Not» (fiskeredskap) er hankjønn/hunkjønn på bokmål, ikke intetkjønn, så eiendomsordet må være «sin»."
+   },
+   {
+    "verseId": 16,
+    "quote": "for sitt not",
+    "replacement": "for sin not",
+    "type": "grammar",
+    "reason": "«Not» (fiskeredskap) er hankjønn/hunkjønn på bokmål, ikke intetkjønn, så eiendomsordet må være «sin»."
+   },
+   {
+    "text": "nb",
+    "verseId": 12,
+    "quote": "min Hellige – vi skal ikke dø!",
+    "replacement": "min Hellige? Vi skal ikke dø!",
+    "type": "grammar",
+    "reason": "Spørsmålet «Er ikke du …» mangler spørsmålstegn og glir over i et utrop."
+   },
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "sitt not",
+    "replacement": "sin not",
+    "type": "grammar",
+    "reason": "«Not» (fiskeredskap) er hankjønn eller hunkjønn, ikke intetkjønn."
+   },
+   {
+    "text": "nb",
+    "verseId": 16,
+    "quote": "sitt not",
+    "replacement": "sin not",
+    "type": "grammar",
+    "reason": "«Not» (fiskeredskap) er hankjønn eller hunkjønn, ikke intetkjønn."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 8,
+    "quote": "sprengar fram",
+    "replacement": "sprenger fram",
+    "type": "grammar",
+    "reason": "Verbet «sprenge» har presens «sprenger», ikkje «sprengar»."
+   },
+   {
+    "verseId": 15,
+    "quote": "noten si",
+    "replacement": "nota si",
+    "type": "grammar",
+    "reason": "«Not» (fiskereiskap) er hokjønn på nynorsk og heiter «nota» i bunden form."
+   },
+   {
+    "verseId": 16,
+    "quote": "noten si",
+    "replacement": "nota si",
+    "type": "grammar",
+    "reason": "«Not» (fiskereiskap) er hokjønn på nynorsk og heiter «nota» i bunden form."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "sprengar fram",
+    "replacement": "sprengjer fram",
+    "type": "grammar",
+    "reason": "Verbet «sprengja» er e-verb på nynorsk og heter «sprengjer» i presens, ikke «sprengar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "noten si",
+    "replacement": "nota si",
+    "type": "grammar",
+    "reason": "«Not» er hunkjønn på nynorsk, så bestemt form er «nota»."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "noten si",
+    "replacement": "nota si",
+    "type": "grammar",
+    "reason": "«Not» er hunkjønn på nynorsk, så bestemt form er «nota»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    2
+   ],
+   "verse": "Er ikke du fra gammel tid, Herre, min Gud, min Hellige? Vi skal ikke dø! Herre, du har satt ham til dom, og du, vår klippe, har utpekt ham til tukt.",
+   "type": "grammar",
+   "reason": "Spørsmålet «Er ikke du fra gammel tid …» manglet spørsmålstegn og gled over i utropet «– vi skal ikke dø!». Nå avsluttes spørsmålet før utropet begynner.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Han drar dem alle opp med krok, fanger dem i sitt garn og samler dem i sin not. Derfor gleder han seg og jubler.",
+   "type": "grammar",
+   "reason": "Det stod «sitt not», men «not» (fiskeredskap) er hankjønn eller hunkjønn, ikke intetkjønn. Det skal være «sin not».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 16,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Derfor ofrer han til sitt garn og brenner røkelse for sin not, for ved dem blir hans del fet og maten hans rikelig.",
+   "type": "grammar",
+   "reason": "Det stod «sitt not», men «not» (fiskeredskap) er hankjønn eller hunkjønn, ikke intetkjønn. Det skal være «sin not».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    7
+   ],
+   "verse": "Hestane deira er snøggare enn leopardar og kvassare enn ulvar om kvelden. Ryttarane deira sprenger fram, dei kjem langvegsfrå og flyg som ein ørn som kastar seg over byttet.",
+   "type": "grammar",
+   "reason": "Det stod «sprengar fram», men «sprengar» er ikkje ei verbform. Verbet «sprenga» heiter «sprenger» i presens.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Han dreg dei alle opp med krok, fangar dei i garnet sitt og samlar dei i nota si. Difor frydar han seg og jublar.",
+   "type": "grammar",
+   "reason": "Det stod «noten si», men «not» (fiskereiskap) er hokjønn og heiter «nota» i bunden form. «Noten» høyrer til hankjønnsordet «note» og passar heller ikkje saman med «si».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    11,
+    12
+   ],
+   "verse": "Difor ofrar han til garnet sitt og brenner røykjelse for nota si, for ved dei vert hans del feit og maten hans rikeleg.",
+   "type": "grammar",
+   "reason": "Det stod «noten si», men «not» (fiskereiskap) er hokjønn og heiter «nota» i bunden form. «Noten» høyrer til hankjønnsordet «note» og passar heller ikkje saman med «si».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 9: «vendt framover som østavinden, og» → «vendt framover, og»: «Som østavinden» er lagt til: grunnteksten har bare ett ord (kadima, «framover/mot øst»), som her er oversatt to ganger.",
+  "nn 8: «sprengar fram» → «sprengjer fram»: Verbet «sprengja» er e-verb på nynorsk og heter «sprengjer» i presens, ikke «sprengar»."
+ ],
+ "appliedAt": "2026-12-28T15:46:12.000Z",
+ "appliedSignature": "ad173105b326dd6c"
+}

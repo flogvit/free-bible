@@ -41,11 +41,18 @@
     "bookId": 19,
     "chapterId": 39,
     "verseId": 5,
-    "text": "Herre, lat meg få vita mi ende og kor mange dagar eg har att, så eg kan skjøna kor skrøpeleg eg er.",
+    "text": "Herre, lat meg få vita min ende og kor mange dagar eg har att, så eg kan skjøna kor skrøpeleg eg er.",
     "versions": [
       {
         "text": "Herre, lat meg få vita mi ende og kor mange dagar eg har att, så eg kan skjøna kor forgjengelig eg er.",
         "explanation": "Det hebraiske 'חָדֵל' tyder 'skrøpeleg', 'veik' eller 'flyktig' snarare enn 'forgjengelig'. 'Skrøpeleg' fangar betre den menneskelege veikskapen som teksten peikar på."
+      },
+      {
+        "text": "Herre, lat meg få vita mi ende og kor mange dagar eg har att, så eg kan skjøna kor skrøpeleg eg er.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Mi ende» hadde feil kjønn. «Ende» er hankjønn, så det skal heita «min ende».",
+        "alternative": false
       }
     ]
   },
@@ -53,11 +60,18 @@
     "bookId": 19,
     "chapterId": 39,
     "verseId": 6,
-    "text": "Sjå, du har gjort dagane mine berre nokre handbreier lange, og livstida mi er som ingenting framfor deg. Sanneleg, kvart menneske er berre ein pust. Sela.",
+    "text": "Sjå, du har gjort dagane mine berre nokre handbreidder lange, og livstida mi er som ingenting framfor deg. Sanneleg, kvart menneske, kor støtt det enn står, er berre ein pust. Sela.",
     "versions": [
       {
         "text": "Sjå, du har gjeve dagane mine som handbreier, og livstida mi er som ingenting framfor deg. Sanneleg, kvart menneske er berre ein pust. Sela.",
         "explanation": "Originalen seier at dagane er målte i handbreier (ei lita lengdemål), ikkje at dei er 'gjevne som handbreier'. Omformuleringa gjer meininga tydelegare på norsk."
+      },
+      {
+        "text": "Sjå, du har gjort dagane mine berre nokre handbreier lange, og livstida mi er som ingenting framfor deg. Sanneleg, kvart menneske er berre ein pust. Sela.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Kvart menneske er berre ein pust» utelét det hebraiske ordet som seier at mennesket står, eller står støtt. «Handbreier» var dessutan feil form; ordet heiter «handbreidd», i fleirtal «handbreidder».",
+        "alternative": false
       }
     ]
   },
@@ -65,7 +79,7 @@
     "bookId": 19,
     "chapterId": 39,
     "verseId": 7,
-    "text": "Sanneleg, mennesket vandrar som ein skugge, sanneleg, dei strævar forgjeves. Dei samlar i hop, men veit ikkje kven som skal hausta det.",
+    "text": "Sanneleg, mennesket vandrar som ein skugge, sanneleg, dei strevar forgjeves. Dei samlar i hop, men veit ikkje kven som skal hausta det.",
     "versions": [
       {
         "text": "Sanneleg, mennesket vandrar som ein skugge, sanneleg, dei stimar rundt forgjeves. Dei samlar saman, men veit ikkje kven som skal få det.",
@@ -76,6 +90,13 @@
         "type": "error",
         "severity": "major",
         "explanation": "Den siste delen av verset 'יִצְבֹּר וְלֹא־יֵדַע מִי־אֹסְפָם' (dei samlar saman, men veit ikkje kven som får det) er utelaten i gjeldande omsetjing. Den førre versjonen hadde dette med, men vart fjerna – truleg utilsikta. Innhaldet er viktig for den teologiske poenget om livets forgjengelege natur. Formuleringa her er ny og skil seg frå den tidlegare versjonen."
+      },
+      {
+        "text": "Sanneleg, mennesket vandrar som ein skugge, sanneleg, dei strævar forgjeves. Dei samlar i hop, men veit ikkje kven som skal hausta det.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Strævar» var feil skrive. Verbet heiter «streva», og i notid «strevar».",
+        "alternative": false
       }
     ]
   },
@@ -115,13 +136,20 @@
     "bookId": 19,
     "chapterId": 39,
     "verseId": 12,
-    "text": "Når du tuktar eit menneske med refs for synd, lèt du det dei held kjært, smelta bort som av møll. Sanneleg, kvart menneske er berre ein pust. Sela.",
+    "text": "Når du tuktar eit menneske med refs for synd, lèt du det som det held kjært, smelta bort som av møll. Sanneleg, kvart menneske er berre ein pust. Sela.",
     "versions": [
       {
         "text": "Når du refsar mennesket med straff for synd, øydelegg du det dei held kjært, som møll gjer. Sanneleg, kvart menneske er berre ein pust. Sela.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske 'יִסַּרְתָּ' tyder 'tukta/oppdra' meir enn berre 'straffa'. Vidare seier 'וַתֶּמֶס כָּעָשׁ חֲמוּדוֹ' at det dei held kjært, smeltar bort (תֶּמֶס = smelta) som av møll (עָשׁ) – ikkje at Gud aktivt 'øydelegg' det. Biletet er meir av ei gradvis oppløysing."
+      },
+      {
+        "text": "Når du tuktar eit menneske med refs for synd, lèt du det dei held kjært, smelta bort som av møll. Sanneleg, kvart menneske er berre ein pust. Sela.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Det dei held kjært» hadde fleirtal, men pronomenet viser til «eit menneske» og må stå i eintal, slik det òg gjer i grunnteksten.",
+        "alternative": false
       }
     ]
   },

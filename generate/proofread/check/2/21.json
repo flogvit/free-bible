@@ -1,0 +1,141 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:18:33.405Z",
+ "signature": "55735aafce712112",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 26,
+    "quote": "slår auga ut",
+    "replacement": "slår auget ut",
+    "type": "grammar",
+    "reason": "Bunden form eintal av «auge» er «auget»; «auga» er fleirtal, medan grunnteksten har eintal."
+   },
+   {
+    "verseId": 26,
+    "quote": "vederlag for auga",
+    "replacement": "vederlag for auget",
+    "type": "grammar",
+    "reason": "Bunden form eintal av «auge» er «auget»; «auga» er fleirtal, medan grunnteksten har eintal."
+   },
+   {
+    "verseId": 29,
+    "quote": "vore vand med",
+    "replacement": "vore van med",
+    "type": "grammar",
+    "reason": "Adjektivet som tyder «ha for vane», heiter «van»; «vand» tyder kresen eller vanskeleg."
+   },
+   {
+    "verseId": 30,
+    "quote": "ei løysesum",
+    "replacement": "ein løysesum",
+    "type": "grammar",
+    "reason": "«Sum» er hankjønn, så artikkelen skal vera «ein»."
+   },
+   {
+    "verseId": 36,
+    "quote": "var vand med",
+    "replacement": "var van med",
+    "type": "grammar",
+    "reason": "Adjektivet som tyder «ha for vane», heiter «van»; «vand» tyder kresen eller vanskeleg."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "Om han reiser seg att",
+    "replacement": "om han reiser seg att",
+    "type": "grammar",
+    "reason": "Setningen fortsetter fra vers 18, som slutter med tankestrek, og skal derfor ha liten forbokstav."
+   },
+   {
+    "text": "nn",
+    "verseId": 26,
+    "quote": "slår auga ut",
+    "replacement": "slår auget ut",
+    "type": "grammar",
+    "reason": "Bestemt form entall av «auge» er «auget»; «auga» er flertall, mens grunnteksten har ett øye."
+   },
+   {
+    "text": "nn",
+    "verseId": 26,
+    "quote": "vederlag for auga",
+    "replacement": "vederlag for auget",
+    "type": "grammar",
+    "reason": "Bestemt form entall av «auge» er «auget»; «auga» er flertall."
+   },
+   {
+    "text": "nn",
+    "verseId": 37,
+    "quote": "eit lam",
+    "replacement": "eit småfe",
+    "type": "error",
+    "reason": "Hebraisk «seh» er et småfe (sau eller geit) uansett alder, ikke bare et lam."
+   },
+   {
+    "text": "nn",
+    "verseId": 37,
+    "quote": "fire lam for lammet",
+    "replacement": "fire småfe for småfeet",
+    "type": "error",
+    "reason": "Hebraisk «tson» og «seh» betyr småfe, ikke bare lam, så erstatningen blir snevret inn."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    1
+   ],
+   "verse": "om han reiser seg att og går ute med staven sin, då skal den som slo vera skuldfri. Han skal berre betala for tida han miste og sørgja for at han vert fullt lækt.",
+   "type": "grammar",
+   "reason": "Setninga held fram frå vers 18, som sluttar med tankestrek. Difor skal «Om» ha liten førebokstav.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 26,
+   "confirmed": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "verse": "Når ein mann slår auget ut på trælen sin eller trælkvinna si og øydelegg det, skal han la dei gå fri som vederlag for auget.",
+   "type": "grammar",
+   "reason": "«auga» er bunden form fleirtal, men verset talar om eitt auge. Bunden form eintal er «auget».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 30,
+   "confirmed": [
+    7
+   ],
+   "verse": "Om det vert pålagt han ein løysesum, skal han gje alt det som vert kravd av han som løysepeng for livet sitt.",
+   "type": "grammar",
+   "reason": "«løysesum» er hankjønn, så «ei løysesum» hadde feil artikkel. Det skal vera «ein løysesum».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 37,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Når ein mann stel ein okse eller eit småfe og slaktar det eller sel det, skal han betala fem oksar for oksen og fire småfe for småfeet.",
+   "type": "error",
+   "reason": "«eit lam» og «fire lam for lammet» var for snevert. Dei hebraiske orda gjeld småfe, både sauer og geiter, og ikkje berre unge dyr.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 29: «vore vand med» → «vore van med»: Adjektivet som tyder «ha for vane», heiter «van»; «vand» tyder kresen eller vanskeleg.",
+  "nn 36: «var vand med» → «var van med»: Adjektivet som tyder «ha for vane», heiter «van»; «vand» tyder kresen eller vanskeleg."
+ ],
+ "appliedAt": "2026-12-28T14:18:33.406Z",
+ "appliedSignature": "89cdda75c9375693"
+}

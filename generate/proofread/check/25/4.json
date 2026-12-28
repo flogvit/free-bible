@@ -1,0 +1,70 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:35:07.395Z",
+ "signature": "4cfb0da59655da2e",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 3,
+    "quote": "som struts i ørkenen",
+    "replacement": "som strutser i ørkenen",
+    "type": "grammar",
+    "reason": "Tellelig substantiv står i naken entallsform uten artikkel; grunnteksten har flertall, «strutser»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 14,
+    "quote": "så ingen kunne la vera å røra ved kleda deira",
+    "replacement": "så ingen kunne røra ved kleda deira",
+    "type": "error",
+    "reason": "Meininga er snudd: grunnteksten seier at ingen kunne røra ved kleda deira (jf. «Ikkje rør!» i v. 15), ikkje at ingen kunne unngå det."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "grufull",
+    "replacement": "grusam",
+    "type": "error",
+    "reason": "Grunnteksten seier at ho er vorten grusam (hard, hjartelaus) mot sine eigne, medan «grufull» tyder skrekkeleg, noko som vekkjer gru."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "på eit augneblink",
+    "replacement": "på ein augneblink",
+    "type": "grammar",
+    "reason": "«Augneblink» er hankjønn på nynorsk, så artikkelen skal vera «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "så ingen kunne la vera å røra ved kleda deira",
+    "replacement": "så ingen kunne røra ved kleda deira",
+    "type": "error",
+    "reason": "Meininga er snudd: grunnteksten seier at ingen kunne røra ved kleda, ikkje at ingen kunne la vera."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    3
+   ],
+   "verse": "Skulda til dottera av folket mitt er større enn synda til Sodoma, som vart omstyrta på ein augneblink, utan at menneskehand rørte henne.",
+   "type": "grammar",
+   "reason": "«Augneblink» er hankjønn på nynorsk, så «på eit augneblink» hadde feil kjønn på artikkelen. Det skal heita «på ein augneblink».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 3: «som struts i ørkenen» → «som strutser i ørkenen»: Tellelig substantiv står i naken entallsform uten artikkel; grunnteksten har flertall, «strutser».",
+  "nn 3: «grufull» → «grusam»: Grunnteksten seier at ho er vorten grusam (hard, hjartelaus) mot sine eigne, medan «grufull» tyder skrekkeleg, noko som vekkjer gru.",
+  "nn 14: «så ingen kunne la vera å røra ved kleda deira» → «så ingen kunne røra ved kleda deira»: Meininga er snudd: grunnteksten seier at ingen kunne røra ved kleda deira (jf. «Ikkje rør!» i v. 15), ikkje at ingen kunne unngå det.",
+  "nn 14: «så ingen kunne la vera å røra ved kleda deira» → «så ingen kunne røra ved kleda deira»: Meininga er snudd: grunnteksten seier at ingen kunne røra ved kleda, ikkje at ingen kunne la vera."
+ ],
+ "appliedAt": "2026-12-28T15:35:07.397Z",
+ "appliedSignature": "14ecc919e6d76e71"
+}

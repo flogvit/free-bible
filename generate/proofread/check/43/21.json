@@ -1,0 +1,70 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:58:25.105Z",
+ "signature": "d2b8669be20505b3",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 18,
+    "quote": "Sannelig, sannelig, jeg sier deg",
+    "replacement": "«Sannelig, sannelig, jeg sier deg",
+    "type": "grammar",
+    "reason": "Jesu direkte tale mangler innledende anførselstegn, siden sitatet i vers 17 er avsluttet."
+   },
+   {
+    "verseId": 18,
+    "quote": "dit du ikke vil.",
+    "replacement": "dit du ikke vil.»",
+    "type": "grammar",
+    "reason": "Jesu direkte tale slutter her, men avsluttende anførselstegn mangler."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "for å syne",
+    "replacement": "for å syna",
+    "type": "grammar",
+    "reason": "Infinitiv på -e bryt med a-infinitiven som er brukt elles i teksten (finna, binda, føra); normalen krev eitt gjennomført system."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "skulle ære Gud",
+    "replacement": "skulle æra Gud",
+    "type": "grammar",
+    "reason": "Infinitiv på -e bryt med a-infinitiven som er brukt elles i teksten; normalen krev eitt gjennomført system."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "skal forråde deg",
+    "replacement": "skal forråda deg",
+    "type": "grammar",
+    "reason": "Infinitiv på -e bryt med a-infinitiven som er brukt elles i teksten; normalen krev eitt gjennomført system."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 18,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "«Sannelig, sannelig, jeg sier deg: Da du var ung, kledde du deg selv og gikk dit du ville. Men når du blir gammel, skal du strekke ut hendene dine, og en annen skal binde deg og føre deg dit du ikke vil.»",
+   "type": "grammar",
+   "reason": "Jesu direkte tale manglet anførselstegn både foran «Sannelig, sannelig» og etter «dit du ikke vil.» Sitatet i vers 17 er avsluttet, så talen må åpnes og lukkes her.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 19: «for å syne» → «for å syna»: Infinitiv på -e bryt med a-infinitiven som er brukt elles i teksten (finna, binda, føra); normalen krev eitt gjennomført system.",
+  "nn 19: «skulle ære Gud» → «skulle æra Gud»: Infinitiv på -e bryt med a-infinitiven som er brukt elles i teksten; normalen krev eitt gjennomført system.",
+  "nn 20: «skal forråde deg» → «skal forråda deg»: Infinitiv på -e bryt med a-infinitiven som er brukt elles i teksten; normalen krev eitt gjennomført system."
+ ],
+ "appliedAt": "2026-12-28T15:58:25.110Z",
+ "appliedSignature": "4ce83cd360852025"
+}

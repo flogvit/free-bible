@@ -1,0 +1,77 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:37:34.416Z",
+ "signature": "d258e47b65ba1e49",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "styggedommane",
+    "replacement": "styggedomane",
+    "type": "grammar",
+    "reason": "Ord på -dom har enkel m i fleirtal på nynorsk: styggedomar, styggedomane."
+   },
+   {
+    "verseId": 13,
+    "quote": "den urette vinningen",
+    "replacement": "den urette vinninga",
+    "type": "grammar",
+    "reason": "«Vinning» er hokjønn på nynorsk og heiter «vinninga» i bunden form."
+   },
+   {
+    "verseId": 25,
+    "quote": "ein samansverjing",
+    "replacement": "ei samansverjing",
+    "type": "grammar",
+    "reason": "«Samansverjing» er hokjønn på nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "verseId": 25,
+    "quote": "skatter",
+    "replacement": "skattar",
+    "type": "grammar",
+    "reason": "«Skatt» er hankjønn og heiter «skattar» i fleirtal på nynorsk; «skatter» er bokmål."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "ein samansverjing",
+    "replacement": "ei samansverjing",
+    "type": "grammar",
+    "reason": "«Samansverjing» er hokjønn på nynorsk og skal ha artikkelen «ei»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    2
+   ],
+   "verse": "Sjå, eg slår hendene mine saman over den urette vinninga du har skaffa deg, og over blodet som har vore midt iblant deg.",
+   "type": "grammar",
+   "reason": "«Vinning» er hokjønn på nynorsk. Den bundne forma er «vinninga», ikkje «vinningen».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    3,
+    4,
+    5
+   ],
+   "verse": "Profetane hennar har smidd ei samansverjing midt iblant henne. Som ei brølande løve som riv i byte, har dei ete menneskeliv. Dei tek skattar og dyrbare ting, og dei har gjort mange til enkjer midt iblant henne.",
+   "type": "grammar",
+   "reason": "«Samansverjing» er hokjønn og skal ha «ei», ikkje «ein». Fleirtal av «skatt» er «skattar» på nynorsk, medan «skatter» er bokmål.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 2: «styggedommane» → «styggedomane»: Ord på -dom har enkel m i fleirtal på nynorsk: styggedomar, styggedomane."
+ ],
+ "appliedAt": "2026-12-28T15:37:34.417Z",
+ "appliedSignature": "7148f9bdcccfe296"
+}

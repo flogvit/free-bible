@@ -1,0 +1,178 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:33:24.723Z",
+ "signature": "9db54adec94eb4e0",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 3,
+    "quote": "sørover til Akrabbim-skaret",
+    "replacement": "sør for Akrabbim-skaret",
+    "type": "error",
+    "reason": "Grunnteksten sier at grensen gikk ut på sørsiden av Akrabbim-skaret, ikke sørover til det."
+   },
+   {
+    "verseId": 8,
+    "quote": "byrygg",
+    "replacement": "fjellrygg",
+    "type": "grammar",
+    "reason": "«Byrygg» er ikke et etablert norsk ord; grunnteksten sikter til jebusittenes fjellskråning eller fjellrygg."
+   },
+   {
+    "verseId": 43,
+    "quote": "Asjana",
+    "replacement": "Asjna",
+    "type": "error",
+    "reason": "Navnet er feilskrevet; det hebraiske navnet er det samme som i vers 33, der det gjengis «Asjna»."
+   },
+   {
+    "text": "nb",
+    "verseId": 3,
+    "quote": "sørover til Akrabbim-skaret",
+    "replacement": "ut sør for Akrabbim-skaret",
+    "type": "error",
+    "reason": "Grunnteksten sier at grensen gikk ut på sørsiden av Akrabbim-skaret, ikke sørover til det."
+   },
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "byrygg",
+    "replacement": "fjellrygg",
+    "type": "grammar",
+    "reason": "«Byrygg» er ikke et norsk ord; grunnteksten sikter til fjellryggen eller skråningen der jebusittene bodde."
+   },
+   {
+    "text": "nb",
+    "verseId": 43,
+    "quote": "Asjana",
+    "replacement": "Asjna",
+    "type": "error",
+    "reason": "Stedsnavnet er feilskrevet; grunnteksten har Asjna, samme navneform som i vers 33."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "sørover mot Akrabbim-skaret",
+    "replacement": "sør for Akrabbim-skaret",
+    "type": "error",
+    "reason": "Hebraisk «el-minnegev le-» tyder «sør for»; grensa går på sørsida av skaret, ikkje sørover mot det."
+   },
+   {
+    "verseId": 3,
+    "quote": "opp sørfrå mot Kadesj-Barnea",
+    "replacement": "opp sør for Kadesj-Barnea",
+    "type": "error",
+    "reason": "Hebraisk «minnegev le-» tyder «sør for» Kadesj-Barnea, ikkje «sørfrå mot»."
+   },
+   {
+    "verseId": 6,
+    "quote": "Bohan-steinen, son til Ruben",
+    "replacement": "steinen til Bohan, son til Ruben",
+    "type": "grammar",
+    "reason": "Apposisjonen «son til Ruben» viser her til steinen og ikkje til Bohan, så steinen vert kalla son til Ruben."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "sørover mot Akrabbim-skaret",
+    "replacement": "sør for Akrabbim-skaret",
+    "type": "error",
+    "reason": "Grunnteksten seier at grensa gjekk ut på sørsida av Akrabbim-skaret, ikkje sørover mot det."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "opp sørfrå mot Kadesj-Barnea",
+    "replacement": "opp sør for Kadesj-Barnea",
+    "type": "error",
+    "reason": "Grunnteksten seier at grensa gjekk opp sør for Kadesj-Barnea, ikkje sørfrå mot staden."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "Bohan-steinen, son til Ruben",
+    "replacement": "steinen åt Bohan, son til Ruben",
+    "type": "grammar",
+    "reason": "Apposisjonen «son til Ruben» viser grammatisk til steinen og ikkje til Bohan."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "dreiv bort dei tre",
+    "replacement": "dreiv bort derifrå dei tre",
+    "type": "error",
+    "reason": "«Derifrå» (מִשָּׁם) i grunnteksten er utelate."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 3,
+   "confirmed": [
+    2
+   ],
+   "verse": "Den gikk ut sør for Akrabbim-skaret, fortsatte til Sin, gikk opp sør for Kadesj-Barnea, passerte Hesron, gikk opp til Addar og bøyde av mot Karka.",
+   "type": "error",
+   "reason": "«Sørover til Akrabbim-skaret» sa at grensen gikk i retning sør fram til skaret. Grunnteksten sier at den gikk ut på sørsiden av skaret.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 43,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Jiftah, Asjna og Nesib,",
+   "type": "error",
+   "reason": "Stedsnavnet var feilskrevet som «Asjana». Grunnteksten har samme navneform som i vers 33, der det står «Asjna».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "verse": "Ho gjekk ut sør for Akrabbim-skaret, gjekk vidare til Sin, og opp sør for Kadesj-Barnea. Så gjekk ho forbi Hesron, opp til Addar og svinga mot Karka.",
+   "type": "error",
+   "reason": "«Sørover mot Akrabbim-skaret» og «sørfrå mot Kadesj-Barnea» gav feil retning. Grunnteksten seier at grensa gjekk på sørsida av begge stadene.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    12
+   ],
+   "verse": "Grensa gjekk opp til Bet-Hogla og forbi nordsida av Bet-Araba. Så gjekk grensa opp til steinen åt Bohan, son til Ruben.",
+   "type": "grammar",
+   "reason": "I «Bohan-steinen, son til Ruben» viste «son til Ruben» til steinen. Det er Bohan som er son til Ruben.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    13
+   ],
+   "verse": "Kaleb dreiv bort derifrå dei tre Anak-sønene: Sjesjai, Ahiman og Talmai, etterkomarar av Anak.",
+   "type": "error",
+   "reason": "I «dreiv bort dei tre Anak-sønene» mangla ordet «derifrå», som står i grunnteksten og viser til Hebron.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 3: «sørover til Akrabbim-skaret» → «sør for Akrabbim-skaret»: Grunnteksten sier at grensen gikk ut på sørsiden av Akrabbim-skaret, ikke sørover til det.",
+  "nb 8: «byrygg» → «fjellrygg»: «Byrygg» er ikke et etablert norsk ord; grunnteksten sikter til jebusittenes fjellskråning eller fjellrygg.",
+  "nb 8: «byrygg» → «fjellrygg»: «Byrygg» er ikke et norsk ord; grunnteksten sikter til fjellryggen eller skråningen der jebusittene bodde.",
+  "nn 6: «Bohan-steinen, son til Ruben» → «steinen til Bohan, son til Ruben»: Apposisjonen «son til Ruben» viser her til steinen og ikkje til Bohan, så steinen vert kalla son til Ruben."
+ ],
+ "appliedAt": "2026-12-28T14:33:24.724Z",
+ "appliedSignature": "ff98413aa58954e1"
+}

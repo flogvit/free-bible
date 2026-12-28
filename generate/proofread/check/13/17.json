@@ -1,0 +1,97 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:51:22.954Z",
+ "signature": "7b01022e0f2cae25",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 19,
+    "quote": "for tenaren din skuld",
+    "replacement": "for tenaren din si skuld",
+    "type": "grammar",
+    "reason": "Eigeforma manglar: det skal heita «for tenaren din si skuld»."
+   },
+   {
+    "verseId": 19,
+    "quote": "desse storverk",
+    "replacement": "desse storverka",
+    "type": "grammar",
+    "reason": "Etter «desse» skal substantivet stå i bunden form fleirtal: «storverka»."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "bu trygt",
+    "replacement": "bu på sin eigen stad",
+    "type": "error",
+    "reason": "Grunnteksten seier at folket skal bu på sin eigen stad; «trygt» er lagt til, og «på sin eigen stad» manglar."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "for tenaren din skuld",
+    "replacement": "for tenaren din si skuld",
+    "type": "grammar",
+    "reason": "Eigedomsordet «si» manglar i genitivsuttrykket «for tenaren din si skuld»."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "desse storverk",
+    "replacement": "desse storverka",
+    "type": "grammar",
+    "reason": "Etter «desse» skal substantivet stå i bunden form på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "Så må det no behaga deg",
+    "replacement": "No har det behaga deg",
+    "type": "error",
+    "reason": "Grunnteksten har ei utsegn i perfektum om at Gud har villa velsigna huset, ikkje eit ønske."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    1
+   ],
+   "verse": "Eg skal fastsetja ein stad for folket mitt Israel og planta dei der, så dei kan bu på sin eigen stad og ikkje bli uroa meir. Urettferdige menneske skal ikkje lenger plaga dei slik som før,",
+   "type": "error",
+   "reason": "Grunnteksten seier at folket skal bu på sin eigen stad. I «bu trygt» var «trygt» lagt til, og den eigne staden mangla.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "verse": "Herre, for tenaren din si skuld og etter din eigen vilje har du gjort alt dette store og kunngjort alle desse storverka.",
+   "type": "grammar",
+   "reason": "I «for tenaren din skuld» mangla eigedomsordet «si». I «desse storverk» skal substantivet stå i bunden form etter «desse»: «storverka».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 27,
+   "confirmed": [
+    6
+   ],
+   "verse": "No har du villa velsigna huset til tenaren din, så det står til evig tid framfor deg. For du, Herre, har velsigna det, og det skal vera velsigna til evig tid.»",
+   "type": "error",
+   "reason": "«Så må det no behaga deg å velsigna» gjorde utsegna til ei bøn. Grunnteksten seier her at Gud alt har villa velsigna huset.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:51:22.962Z",
+ "appliedSignature": "160b385de873eace"
+}

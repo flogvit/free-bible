@@ -1,0 +1,89 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:28:06.368Z",
+ "signature": "f6578691957e8bda",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 8,
+    "quote": "Vi tok veien gjennom Araba fra Elat",
+    "replacement": "Vi tok av fra veien gjennom Araba, fra Elat",
+    "type": "error",
+    "reason": "Grunnteksten sier at de dro bort fra Araba-veien (מִדֶּרֶךְ הָעֲרָבָה), ikke at de tok den."
+   },
+   {
+    "verseId": 14,
+    "quote": "døde ut",
+    "replacement": "dødd ut",
+    "type": "grammar",
+    "reason": "Etter «var» kreves perfektum partisipp av «dø ut», altså «dødd ut», ikke «døde ut»."
+   },
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "Vi tok veien gjennom Araba fra Elat",
+    "replacement": "Vi bøyde av fra veien gjennom Araba, fra Elat",
+    "type": "error",
+    "reason": "Grunnteksten sier at de dro bort fra Araba-veien (מִדֶּרֶךְ הָעֲרָבָה), ikke at de fulgte den."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 15,
+    "quote": "spreidde dei frå leiren",
+    "replacement": "rydda dei ut av leiren",
+    "type": "error",
+    "reason": "Hebraisk «lehummam» tyder her å gjera ende på dei så dei døyr ut (jf. v. 14 og 16), ikkje å spreia dei bort frå leiren."
+   },
+   {
+    "text": "nn",
+    "verseId": 24,
+    "quote": "amorittar-kongen",
+    "replacement": "amorittarkongen",
+    "type": "grammar",
+    "reason": "Samansetjing med vanleg substantiv skal skrivast i eitt ord utan bindestrek."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 8,
+   "confirmed": [
+    2
+   ],
+   "verse": "Så dro vi videre, bort fra våre brødre, Esaus etterkommere, som bor i Seir. Vi bøyde av fra veien gjennom Araba, fra Elat og Esjon-Geber, og vi vendte oss og dro gjennom Moabs ørken.",
+   "type": "error",
+   "reason": "«Vi tok veien gjennom Araba» sa at de fulgte Araba-veien. Grunnteksten sier at de dro bort fra den veien.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    3
+   ],
+   "verse": "Tiden fra vi dro fra Kadesj-Barnea til vi krysset Sered-bekken, var trettiåtte år. Da var hele generasjonen av stridsdyktige menn dødd ut fra leiren, slik Herren hadde sverget for dem.",
+   "type": "grammar",
+   "reason": "«var … døde ut» hadde feil verbform. Etter «var» skal det stå perfektum partisipp, «dødd ut».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 24,
+   "confirmed": [
+    5
+   ],
+   "verse": "«Bryt opp, dra av stad og kryss Arnon-dalen! Sjå, eg har gjeve Sihon, amorittarkongen i Hesjbon, og landet hans i di hand. Byrja å ta det i eige! Gå til strid mot han!",
+   "type": "grammar",
+   "reason": "«amorittar-kongen» var skrive med bindestrek. Ei samansetjing av to vanlege substantiv skal skrivast i eitt ord.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 8: «Vi tok veien gjennom Araba fra Elat» → «Vi tok av fra veien gjennom Araba, fra Elat»: Grunnteksten sier at de dro bort fra Araba-veien (מִדֶּרֶךְ הָעֲרָבָה), ikke at de tok den.",
+  "nn 15: «spreidde dei frå leiren» → «rydda dei ut av leiren»: Hebraisk «lehummam» tyder her å gjera ende på dei så dei døyr ut (jf. v. 14 og 16), ikkje å spreia dei bort frå leiren."
+ ],
+ "appliedAt": "2026-12-28T14:28:06.370Z",
+ "appliedSignature": "137f4fb12fae5f20"
+}

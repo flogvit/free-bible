@@ -41,13 +41,20 @@
     "bookId": 10,
     "chapterId": 4,
     "verseId": 6,
-    "text": "They came right inside the house while the wheat was being taken in, and they struck him in the belly. Then Rechab and his brother Baanah slipped away.",
+    "text": "They came right inside the house as if to get wheat, and they struck him in the belly. Then Rechab and his brother Baanah slipped away.",
     "versions": [
       {
         "text": "They came inside the house as though to fetch wheat, and they struck him in the belly. Then Rechab and his brother Baanah slipped away.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "The Hebrew does not contain a word of pretense (\"as though\"); לֹקְחֵי חִטִּים is a difficult phrase best rendered without importing a motive. A footnote noting the difficulty of the Hebrew here would also help the reader."
+      },
+      {
+        "text": "They came right inside the house while the wheat was being taken in, and they struck him in the belly. Then Rechab and his brother Baanah slipped away.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The old wording \"while the wheat was being taken in\" made the wheat a separate activity done by others. In the Hebrew, the men who enter the house are themselves the ones fetching wheat, which was their pretext for going in.",
+        "alternative": false
       }
     ]
   },

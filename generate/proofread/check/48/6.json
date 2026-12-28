@@ -1,0 +1,44 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:06:25.074Z",
+ "signature": "ec39c669e224e6bb",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 11,
+    "quote": "med så store",
+    "replacement": "med hvor store",
+    "type": "grammar",
+    "reason": "Den avhengige spørresetningen etter «Se» må innledes med «hvor», ikke «så»."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "oppfyll på den måten",
+    "replacement": "på den måten oppfyller de",
+    "type": "error",
+    "reason": "Grunnteksten har futurum (ἀναπληρώσετε), altså et utsagn om følgen av å bære byrdene, ikke en ny befaling."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 11,
+   "confirmed": [
+    1
+   ],
+   "verse": "Se med hvor store bokstaver jeg skriver til dere med min egen hånd!",
+   "type": "grammar",
+   "reason": "«Se med så store bokstaver jeg skriver» var ikke riktig norsk. Etter «Se» må den avhengige spørresetningen ha «hvor», ikke «så».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 2: «oppfyll på den måten» → «på den måten oppfyller de»: Grunnteksten har futurum (ἀναπληρώσετε), altså et utsagn om følgen av å bære byrdene, ikke en ny befaling."
+ ],
+ "appliedAt": "2026-12-28T16:06:25.078Z",
+ "appliedSignature": "ec0fdf0493c562c8"
+}

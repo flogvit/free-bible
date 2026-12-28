@@ -3,7 +3,7 @@
     "bookId": 5,
     "chapterId": 23,
     "verseId": 1,
-    "text": "Ein mann skal ikkje ta kona til far sin, og han skal ikkje avdekkja kappe til far sin.",
+    "text": "Ein mann skal ikkje ta kona til far sin, og han skal ikkje avdekkja kappa til far sin.",
     "versions": [
       {
         "text": "Ein mann skal ikkje ta far sin si kone, og han skal ikkje vanæra far sin si seng.",
@@ -14,6 +14,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Uttrykket 'far sin si kone' og 'far sin si kappe' er grammatisk tunge doble eigeformer på nynorsk. 'Kona til far sin' og 'kappe til far sin' er meir naturleg nynorsk og lettare å lesa."
+      },
+      {
+        "text": "Ein mann skal ikkje ta kona til far sin, og han skal ikkje avdekkja kappe til far sin.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«kappe til far sin» hadde substantivet i ubunden form. Framfor «til far sin» må det stå i bunden form: «kappa».",
+        "alternative": false
       }
     ]
   },
@@ -75,13 +82,20 @@
     "bookId": 5,
     "chapterId": 23,
     "verseId": 11,
-    "text": "Om det er ein mann blant dykk som er urein på grunn av utsæd om natta, skal han gå ut av leiren. Han skal ikkje koma inn i leiren.",
+    "text": "Om det er ein mann blant dykk som er urein på grunn av nattleg utløysing, skal han gå ut av leiren. Han skal ikkje koma inn i leiren.",
     "versions": [
       {
         "text": "Om det er ein mann blant dykk som er urein på grunn av noko som hende om natta, skal han gå ut av leiren. Han skal ikkje koma inn i leiren.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Det hebraiske 'מִקְּרֵה־לָיְלָה' (miqreh-laylah) refererer spesifikt til ufrivillig sædutløysing om natta (ein nattleg hending). 'Noko som hende om natta' er for vagt og kan misforståast. 'Utsæd om natta' er meir presist og framleis diskret."
+      },
+      {
+        "text": "Om det er ein mann blant dykk som er urein på grunn av utsæd om natta, skal han gå ut av leiren. Han skal ikkje koma inn i leiren.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«utsæd om natta» var feil ord, for «utsæd» tyder såkorn. Grunnteksten talar om noko som hender ein mann om natta, altså nattleg utløysing.",
+        "alternative": false
       }
     ]
   },
@@ -147,7 +161,7 @@
     "bookId": 5,
     "chapterId": 23,
     "verseId": 19,
-    "text": "Du skal ikkje bera løna til ei hore eller betalinga for ein hundemann inn i huset til Herren din Gud som gåve for nokon lovnad, for begge delar er avskyelege for Herren din Gud.",
+    "text": "Du skal ikkje bera løna til ei hore eller betalinga for ein hund inn i huset til Herren din Gud som gåve for nokon lovnad, for begge delar er avskyelege for Herren din Gud.",
     "versions": [
       {
         "text": "Du skal ikkje bera løna til ei hore eller prisen for ein hund inn i huset til Herren din Gud for noko lovnad, for begge delar er avskyelege for Herren din Gud.",
@@ -158,6 +172,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske 'לְכָל־נֶדֶר' betyr 'for nokon lovnad/noko lyfte', altså som betaling for eit løfte ein har gjeve. 'For noko lovnad' kan misforståast; 'som gåve for nokon lovnad' gjer meininga tydelegare."
+      },
+      {
+        "text": "Du skal ikkje bera løna til ei hore eller betalinga for ein hundemann inn i huset til Herren din Gud som gåve for nokon lovnad, for begge delar er avskyelege for Herren din Gud.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«ein hundemann» blir forstått som ein mann som held hundar, og det står ikkje i grunnteksten. Det hebraiske ordet tyder «hund».",
+        "alternative": false
       }
     ]
   },
@@ -183,11 +204,18 @@
     "bookId": 5,
     "chapterId": 23,
     "verseId": 22,
-    "text": "Når du gjev ein lovnad til Herren din Gud, skal du ikkje drøya med å oppfylla det, for Herren din Gud vil krevja det av deg, og det vil bli synd på deg.",
+    "text": "Når du gjev ein lovnad til Herren din Gud, skal du ikkje drøya med å oppfylla han, for Herren din Gud vil krevja det av deg, og det vil bli synd på deg.",
     "versions": [
       {
         "text": "Når du gjev eit lovnad til Herren din Gud, skal du ikkje drøya med å oppfylla det, for Herren din Gud vil krevja det av deg, og det vil bli synd på deg.",
         "explanation": "På nynorsk er 'lovnad' hankjønn (ein lovnad), ikkje inkjekjønn."
+      },
+      {
+        "text": "Når du gjev ein lovnad til Herren din Gud, skal du ikkje drøya med å oppfylla det, for Herren din Gud vil krevja det av deg, og det vil bli synd på deg.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «oppfylla det» viste «det» til «ein lovnad», som er hankjønn. Pronomenet må då vera «han».",
+        "alternative": false
       }
     ]
   },
