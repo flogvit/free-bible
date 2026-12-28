@@ -1,0 +1,71 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:22:57.315Z",
+ "signature": "eb0dcaebc2796856",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 27,
+    "quote": "ein spådomsånd",
+    "replacement": "ei spådomsånd",
+    "type": "grammar",
+    "reason": "«Ånd» er hokjønn på nynorsk, så artikkelen skal vera «ei», slik det òg står i «ei dødningånd» i same verset."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "Molok, ut frå folket deira",
+    "replacement": "Molok, frå folket deira",
+    "type": "grammar",
+    "reason": "Partikkelen «ut» står to gonger til same verb («rydda ut … ut frå»)."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "dødemanare",
+    "replacement": "dødemanarar",
+    "type": "grammar",
+    "reason": "Ubunden fleirtal av «dødemanar» heiter «dødemanarar» på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "ein spådomsånd",
+    "replacement": "ei spådomsånd",
+    "type": "grammar",
+    "reason": "«Ånd» er hokjønn på nynorsk, så artikkelen skal vera «ei», slik som i «ei dødningånd» i same verset."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    2
+   ],
+   "verse": "Den som vender seg til dødemanarar eller spådomsånder og driv hor med dei, mot han vil eg venda andletet mitt og rydda han ut or folket hans.",
+   "type": "grammar",
+   "reason": "«dødemanare» var feil bøying. Hankjønnsord på -ar får -arar i ubunden fleirtal på nynorsk, altså «dødemanarar».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 27,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Ein mann eller ei kvinne som har i seg ei dødningånd eller ei spådomsånd, skal døy. Dei skal steinast, blodet deira kjem over dei sjølve.",
+   "type": "grammar",
+   "reason": "«ein spådomsånd» hadde feil kjønn. «Ånd» er hokjønn på nynorsk, og same verset har alt «ei dødningånd».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 5: «Molok, ut frå folket deira» → «Molok, frå folket deira»: Partikkelen «ut» står to gonger til same verb («rydda ut … ut frå»)."
+ ],
+ "appliedAt": "2026-12-28T14:22:57.316Z",
+ "appliedSignature": "97b0c4f8e078895a"
+}

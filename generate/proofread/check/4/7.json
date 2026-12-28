@@ -1,0 +1,63 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:24:25.547Z",
+ "signature": "2454712ab57d91e8",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 3,
+    "quote": "én vogn for hver to høvdinger",
+    "replacement": "én vogn for to og to høvdinger",
+    "type": "grammar",
+    "reason": "«Hver» kan ikke stå foran «to» og et flertallsord; det heter «to og to høvdinger»."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "høyrde til.",
+    "replacement": "høyrde til. Han salva og helga dei.",
+    "type": "error",
+    "reason": "Den siste setningen i grunnteksten, «han salvet dem og helliget dem», mangler."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "Då kom hovdingane i Israel fram,",
+    "replacement": "Då bar hovdingane i Israel fram offergåver,",
+    "type": "error",
+    "reason": "Grunnteksten sier at høvdingene bar fram offergaver, ikke bare at de kom fram."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 3,
+   "confirmed": [
+    1
+   ],
+   "verse": "De førte sin offergave fram for Herrens ansikt: seks dekkede vogner og tolv okser, én vogn for to og to høvdinger og én okse for hver. De førte dem fram foran tabernaklet.",
+   "type": "grammar",
+   "reason": "«for hver to høvdinger» var ugrammatisk, for «hver» kan ikke stå foran «to» og et flertallsord. Det heter «to og to høvdinger».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    2
+   ],
+   "verse": "Den dagen Moses var ferdig med å reisa opp tabernaklet, salva han det og helga det med alt utstyret, og likeins altaret med alt som høyrde til. Han salva og helga dei.",
+   "type": "error",
+   "reason": "Verset slutta med «alt som høyrde til», så den siste setninga i grunnteksten, om at Moses salva og helga dei, var utelaten.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 2: «Då kom hovdingane i Israel fram,» → «Då bar hovdingane i Israel fram offergåver,»: Grunnteksten sier at høvdingene bar fram offergaver, ikke bare at de kom fram."
+ ],
+ "appliedAt": "2026-12-28T14:24:25.555Z",
+ "appliedSignature": "826e1335083e7452"
+}

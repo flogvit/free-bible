@@ -1,0 +1,179 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:11:41.766Z",
+ "signature": "88215baa335e8ab8",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 8,
+    "quote": "sønnene hans:",
+    "replacement": "sønnene hans, som var med ham:",
+    "type": "error",
+    "reason": "Leddet «som var med ham» (hebraisk אִתּוֹ) er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "sønnene hans:",
+    "replacement": "sønnene hans, som var med ham:",
+    "type": "error",
+    "reason": "Leddet «med ham» (אִתּוֹ) i grunnteksten er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 8,
+    "quote": "sønene hans",
+    "replacement": "sønene hans, som var med han",
+    "type": "error",
+    "reason": "Leddet «med han» (אִתּוֹ) i grunnteksten er utelate."
+   },
+   {
+    "verseId": 11,
+    "quote": "frå ei storflaum",
+    "replacement": "frå ein storflaum",
+    "type": "grammar",
+    "reason": "«Flaum» er hankjønn på nynorsk, så det heiter «ein storflaum»."
+   },
+   {
+    "verseId": 11,
+    "quote": "koma ei storflaum",
+    "replacement": "koma ein storflaum",
+    "type": "grammar",
+    "reason": "«Flaum» er hankjønn på nynorsk, så det heiter «ein storflaum»."
+   },
+   {
+    "verseId": 15,
+    "quote": "ei storflaum",
+    "replacement": "ein storflaum",
+    "type": "grammar",
+    "reason": "«Flaum» er hankjønn på nynorsk, så det heiter «ein storflaum»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "fyll jorda!»",
+    "replacement": "fyll jorda!",
+    "type": "grammar",
+    "reason": "Sitatet blir lukket for tidlig; Guds tale fortsetter til og med vers 7."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "talrike der!",
+    "replacement": "talrike der!»",
+    "type": "grammar",
+    "reason": "Avsluttende anførselstegn mangler; Guds tale som begynner i vers 1, slutter her."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "sønene hans:",
+    "replacement": "sønene hans, som var med han:",
+    "type": "error",
+    "reason": "Leddet «med han» (אִתּוֹ) i grunnteksten er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "frå ei storflaum",
+    "replacement": "frå ein storflaum",
+    "type": "grammar",
+    "reason": "«Flaum» er hankjønn på nynorsk, så artikkelen skal være «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "koma ei storflaum",
+    "replacement": "koma ein storflaum",
+    "type": "grammar",
+    "reason": "«Flaum» er hankjønn på nynorsk, så artikkelen skal være «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "ei storflaum",
+    "replacement": "ein storflaum",
+    "type": "grammar",
+    "reason": "«Flaum» er hankjønn på nynorsk, så artikkelen skal være «ein»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 8,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Gud sa til Noah og til sønnene hans, som var med ham:",
+   "type": "error",
+   "reason": "«til sønnene hans» utelot et ledd i grunnteksten: Det hebraiske אִתּוֹ sier at sønnene var «med ham».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    3
+   ],
+   "verse": "Gud velsigna Noah og sønene hans og sa til dei: «Ver fruktbare, bli mange og fyll jorda!",
+   "type": "grammar",
+   "reason": "Sitatet vart lukka for tidleg etter «fyll jorda!». Guds tale held fram til og med vers 7.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    4
+   ],
+   "verse": "Og de, ver fruktbare og bli mange! Vrimla på jorda og bli talrike der!»",
+   "type": "grammar",
+   "reason": "Det mangla hermeteikn etter «bli talrike der!». Guds tale, som tek til i vers 1, sluttar her.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Gud sa til Noah og sønene hans, som var med han:",
+   "type": "error",
+   "reason": "«sønene hans» utelét eit ledd i grunnteksten: Det hebraiske אִתּוֹ seier at sønene var «med han».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "verse": "Eg opprettar mi pakt med dykk: Aldri meir skal alt kjøt bli utrydda av vatnet frå ein storflaum, og aldri meir skal det koma ein storflaum som øydelegg jorda.»",
+   "type": "grammar",
+   "reason": "«ei storflaum» hadde feil kjønn begge stadene. «Flaum» er hankjønn på nynorsk, så det heiter «ein storflaum».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    11,
+    12
+   ],
+   "verse": "då vil eg minnast pakta mi mellom meg og dykk og kvar levande skapning av alt kjøt. Aldri meir skal vatnet bli til ein storflaum som øydelegg alt kjøt.",
+   "type": "grammar",
+   "reason": "«ei storflaum» hadde feil kjønn. «Flaum» er hankjønn på nynorsk, så det heiter «ein storflaum».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:11:41.769Z",
+ "appliedSignature": "42f25c605c5aa4db"
+}

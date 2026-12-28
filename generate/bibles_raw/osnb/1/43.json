@@ -49,13 +49,20 @@
     "bookId": 1,
     "chapterId": 43,
     "verseId": 6,
-    "text": "Israel sa: «Hvorfor har dere gjort dette mot meg og fortalt mannen at dere har en bror til?»",
+    "text": "Israel sa: «Hvorfor har dere gjort så ille mot meg og fortalt mannen at dere har en bror til?»",
     "versions": [
       {
         "text": "Israel sa: «Hvorfor har dere gjort meg så vondt og fortalt mannen at dere har en bror til?»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske הֲרֵעֹתֶם לִי betyr 'handlet ille mot meg' eller 'gjort dette onde mot meg'. 'Gjort meg så vondt' kan tolkes som emosjonell smerte, mens originalen handler mer om at de har handlet dårlig/skadelig mot ham. 'Gjort dette mot meg' er mer nøytralt og treffende."
+      },
+      {
+        "text": "Israel sa: «Hvorfor har dere gjort dette mot meg og fortalt mannen at dere har en bror til?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«gjort dette mot meg» utelot at Israel sier de har gjort ondt mot ham. Grunntekstens verb betyr «gjøre ille mot», og bebreidelsen er nå med.",
+        "alternative": false
       }
     ]
   },

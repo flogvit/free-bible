@@ -1,0 +1,97 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:27:41.898Z",
+ "signature": "525717c5a122ec5b",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 8,
+    "quote": "sin fedres arv",
+    "replacement": "sine fedres arv",
+    "type": "grammar",
+    "reason": "Eiendomsordet skal stå i flertall fordi det hører til flertallsordet «fedres»."
+   },
+   {
+    "verseId": 12,
+    "quote": "slektene til Manasses barn, Josefs sønn,",
+    "replacement": "slektene til barna til Manasse, Josefs sønn,",
+    "type": "grammar",
+    "reason": "Apposisjonen «Josefs sønn» knytter seg grammatisk til «barn» i stedet for til Manasse, som er den som var Josefs sønn."
+   },
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "sin fedres arv",
+    "replacement": "sine fedres arv",
+    "type": "grammar",
+    "reason": "Eiendomsordet må stå i flertall, «sine», fordi det hører til «fedres»."
+   },
+   {
+    "text": "nb",
+    "verseId": 12,
+    "quote": "Manasses barn, Josefs sønn,",
+    "replacement": "barna til Manasse, Josefs sønn,",
+    "type": "grammar",
+    "reason": "Apposisjonen «Josefs sønn» knytter seg grammatisk til «barn» i stedet for til Manasse."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "slektae",
+    "replacement": "slektene",
+    "type": "grammar",
+    "reason": "Skrivefeil: «slektae» finst ikkje; bunden form fleirtal av «slekt» er «slektene» (hebraisk fleirtal)."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "slektae",
+    "replacement": "slektene",
+    "type": "grammar",
+    "reason": "Skrivefeil: bestemt form flertall av «slekt» heter «slektene» på nynorsk."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 8,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Enhver datter som arver eiendom i en av Israels stammer, skal gifte seg med noen fra en slekt i sin fars stamme, slik at Israels barn kan arve sine fedres arv.",
+   "type": "grammar",
+   "reason": "I «sin fedres arv» sto eiendomsordet i entall. Det hører til flertallsordet «fedres» og skal derfor være «sine».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "De ble gift inn i slektene til barna til Manasse, Josefs sønn, og arven deres forble i deres fars slektsstamme.",
+   "type": "grammar",
+   "reason": "I «Manasses barn, Josefs sønn» knyttet «Josefs sønn» seg til «barn», men det er Manasse som var Josefs sønn.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Overhovuda for ættene i slekta til Gilead, son til Makir, son til Manasse, av slektene til Josefs søner, kom fram og tala framfor Moses og framfor hovdingane, overhovuda for ættene til Israels born.",
+   "type": "grammar",
+   "reason": "«slektae» var ein skrivefeil. Bunden form fleirtal av «slekt» er «slektene».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:27:41.899Z",
+ "appliedSignature": "8432bf778878b93e"
+}

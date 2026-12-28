@@ -1,0 +1,101 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:27:20.594Z",
+ "signature": "bcc121de94f84156",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 13,
+    "quote": "Alush",
+    "replacement": "Alusj",
+    "type": "grammar",
+    "reason": "Navnet har engelsk «sh»; norsk skrivemåte er «sj», som ellers i kapitlet (Hasjmona, Kadesj)."
+   },
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "Alush",
+    "replacement": "Alusj",
+    "type": "grammar",
+    "reason": "Navnet har engelsk «sh»; norsk skrivemåte er «sj», som ellers i kapitlet (Hasjmona, Kadesj)."
+   },
+   {
+    "text": "nb",
+    "verseId": 54,
+    "quote": "Den store stammen",
+    "replacement": "Den store slekten",
+    "type": "error",
+    "reason": "Grunnteksten viser her til slektene (misjpahot), ikke til stammene, som først nevnes til slutt i verset."
+   },
+   {
+    "text": "nb",
+    "verseId": 54,
+    "quote": "den lille stammen",
+    "replacement": "den lille slekten",
+    "type": "error",
+    "reason": "Grunnteksten viser her til slektene (misjpahot), ikke til stammene."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 54,
+    "quote": "Etter fedreættene",
+    "replacement": "Etter fedrestammene",
+    "type": "error",
+    "reason": "Grunnteksten har «mattot», altså stammene til fedrene, ikke ættene, som er nevnt tidligere i verset."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 13,
+   "confirmed": [
+    1
+   ],
+   "verse": "De brøt opp fra Dofka og slo leir i Alusj.",
+   "type": "grammar",
+   "reason": "Navnet sto med engelsk skrivemåte, «Alush». På norsk skrives lyden «sj», slik som i «Hasjmona» og «Kadesj» ellers i kapitlet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    2
+   ],
+   "verse": "De brøt opp fra Alusj og slo leir i Refidim, der det ikke var vann for folket å drikke.",
+   "type": "grammar",
+   "reason": "Navnet sto med engelsk skrivemåte, «Alush». På norsk skrives lyden «sj», slik som i «Hasjmona» og «Kadesj» ellers i kapitlet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 54,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Dere skal fordele landet ved loddkasting mellom slektene deres. Den store slekten skal dere gi en stor arvedel, og den lille slekten skal dere gi en liten arvedel. Hvor loddet faller for hver enkelt, der skal hans eiendom være. Etter fedrenes stammer skal dere få deres arv.",
+   "type": "error",
+   "reason": "Det sto «Den store stammen» og «den lille stammen», men grunnteksten taler her om slektene, som nettopp er nevnt. Stammene kommer først til slutt i verset.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 54,
+   "confirmed": [
+    5
+   ],
+   "verse": "De skal dela landet mellom dykk ved loddkasting etter ættene dykkar. Dei som er mange, skal de gje ein stor arv, og dei som er få, skal de gje ein liten arv. Der loddet fell for kvar enkelt, der skal arven hans vera. Etter fedrestammene skal de få arven dykkar.",
+   "type": "error",
+   "reason": "Det stod «Etter fedreættene», men grunnteksten har her ordet for stammar, ikkje ætter. Ættene er nemnde tidlegare i verset med eit anna ord.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:27:20.598Z",
+ "appliedSignature": "2a799619b2320013"
+}

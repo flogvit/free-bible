@@ -1,0 +1,61 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:17:17.210Z",
+ "signature": "1665c3f045e5705d",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 27,
+    "quote": "si vanlege lægje",
+    "replacement": "sitt vanlege lægje",
+    "type": "grammar",
+    "reason": "«Lægje» er inkjekjønn, så eigedomsordet skal vera «sitt», ikkje «si»."
+   },
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "si vanlege lægje",
+    "replacement": "sitt vanlege lægje",
+    "type": "grammar",
+    "reason": "«Lægje» er inkjekjønn, så eigedomsordet skal vera «sitt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "tenkje",
+    "replacement": "tenkja",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv (gjera, vinna, kjenna), og e-infinitiv kan ikkje blandast inn i same tekst."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "Lat oss flykte",
+    "replacement": "Lat oss flykta",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv (strida, tena, liggja), og e-infinitiv kan ikkje blandast inn i same tekst."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 27,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Moses rette handa ut over havet, og ved morgongry vende havet attende til sitt vanlege lægje. Egyptarane flykta rett mot det, og Herren skylte dei ned i havet.",
+   "type": "grammar",
+   "reason": "«Lægje» er inkjekjønn, så «si vanlege lægje» hadde feil kjønn på eigedomsordet. Det skal heita «sitt vanlege lægje».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 3: «tenkje» → «tenkja»: Teksten bruker a-infinitiv (gjera, vinna, kjenna), og e-infinitiv kan ikkje blandast inn i same tekst.",
+  "nn 25: «Lat oss flykte» → «Lat oss flykta»: Teksten bruker a-infinitiv (strida, tena, liggja), og e-infinitiv kan ikkje blandast inn i same tekst."
+ ],
+ "appliedAt": "2026-12-28T14:17:17.211Z",
+ "appliedSignature": "2f95d1a1f809837c"
+}

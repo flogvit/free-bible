@@ -1,0 +1,61 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:17:02.573Z",
+ "signature": "05a36e83a0f15511",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 2,
+    "quote": "nabovinne",
+    "replacement": "nabokvinne",
+    "type": "grammar",
+    "reason": "«Nabovinne» er ikke et ord i bokmål; det heter «nabokvinne»."
+   },
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "fullstendig.»",
+    "replacement": "fullstendig.",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for Herrens tale til Moses fortsetter i vers 2."
+   },
+   {
+    "text": "nb",
+    "verseId": 2,
+    "quote": "«Tal nå",
+    "replacement": "Tal nå",
+    "type": "grammar",
+    "reason": "Anførselstegnet åpner en ny replikk midt i Herrens tale, som begynte i vers 1."
+   }
+  ],
+  "nn": []
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1
+   ],
+   "verse": "Herren sa til Moses: «Enda én plage vil jeg la komme over farao og over Egypt. Deretter skal han la dere dra herfra. Og når han slipper dere, skal han drive dere ut herfra fullstendig.",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «fullstendig.» lukket Herrens tale for tidlig. Talen til Moses fortsetter i vers 2 og avsluttes der.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 2,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Tal nå til folket: Hver mann skal be sin nabo, og hver kvinne sin nabokvinne, om sølvgjenstander og gullgjenstander.»",
+   "type": "grammar",
+   "reason": "«nabovinne» er ikke et norsk ord; det heter «nabokvinne». Anførselstegnet foran «Tal nå» åpnet en ny replikk midt i Herrens tale, som begynte i vers 1.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:17:02.574Z",
+ "appliedSignature": "a6d0d139c440becc"
+}

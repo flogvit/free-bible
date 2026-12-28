@@ -1,0 +1,61 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:16:16.673Z",
+ "signature": "a2d6db8ce99000fb",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 22,
+    "quote": "son.'",
+    "replacement": "son.",
+    "type": "error",
+    "reason": "Sitatet til farao blir avslutta for tidleg; det held fram til slutten av vers 23, og slik det står, ser vers 23 ut til å vera retta til Moses."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "son.'",
+    "replacement": "son.",
+    "type": "grammar",
+    "reason": "Det indre sitatet blir lukket for tidlig; Herrens ord til farao fortsetter i vers 23, der sluttegnet står."
+   },
+   {
+    "text": "nn",
+    "verseId": 24,
+    "quote": "på ein rasteplass",
+    "replacement": "på ein overnattingsstad",
+    "type": "error",
+    "reason": "Det hebraiske «malon» betyr et sted der man overnatter, ikke en rasteplass."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Då skal du seia til farao: 'Så seier Herren: Israel er min førstefødde son.",
+   "type": "error",
+   "reason": "Sluttteiknet etter «son.'» avslutta bodskapen til farao for tidleg, så vers 23 såg ut til å vera retta til Moses. Sitatet held fram og blir avslutta i vers 23.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 24,
+   "confirmed": [
+    3
+   ],
+   "verse": "Undervegs, på ein stad der dei overnatta, kom Herren mot han og ville ta livet hans.",
+   "type": "error",
+   "reason": "«på ein rasteplass» seier berre at dei tok ein kvil. Det hebraiske ordet tyder ein stad der ein er natta over.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:16:16.678Z",
+ "appliedSignature": "cba5f84f294295fb"
+}

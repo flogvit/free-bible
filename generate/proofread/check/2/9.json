@@ -1,0 +1,81 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:16:55.563Z",
+ "signature": "4a8624cfcbe82f7b",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "ein tid",
+    "replacement": "ei tid",
+    "type": "grammar",
+    "reason": "«Tid» er hokjønn i nynorsk, så artikkelen skal vera «ei», ikkje «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "tenarane og feet sine",
+    "replacement": "tenarane sine og feet sitt",
+    "type": "grammar",
+    "reason": "«Feet» er inkjekjønn eintal og krev «sitt», ikkje «sine»."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "tenarane og feet sine",
+    "replacement": "tenarane sine og feet sitt",
+    "type": "grammar",
+    "reason": "«Feet» er inkjekjønn eintal og krev «sitt», ikkje «sine»."
+   },
+   {
+    "text": "nn",
+    "verseId": 31,
+    "quote": "stod i stengel",
+    "replacement": "stod i knopp",
+    "type": "error",
+    "reason": "Det hebraiske «giv'ol» tyder etter dei vanlege ordbøkene knopp, ikkje stengel, slik bokmålsteksten òg har det."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    1
+   ],
+   "verse": "Herren fastsette ei tid og sa: «I morgon skal Herren gjera dette i landet.»",
+   "type": "grammar",
+   "reason": "Det stod «ein tid», men «tid» er hokjønn i nynorsk og skal ha artikkelen «ei».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    2
+   ],
+   "verse": "Dei av tenarane til farao som frykta Herrens ord, fekk tenarane sine og feet sitt inn i husa.",
+   "type": "grammar",
+   "reason": "Det stod «tenarane og feet sine», men «feet» er inkjekjønn eintal og skal ha «sitt». Difor får kvart ord no sitt eige eigedomsord.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    3
+   ],
+   "verse": "Men dei som ikkje tok Herrens ord til hjarte, let tenarane sine og feet sitt bli ute på marka.",
+   "type": "grammar",
+   "reason": "Det stod «tenarane og feet sine», men «feet» er inkjekjønn eintal og skal ha «sitt». Difor får kvart ord no sitt eige eigedomsord.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 31: «stod i stengel» → «stod i knopp»: Det hebraiske «giv'ol» tyder etter dei vanlege ordbøkene knopp, ikkje stengel, slik bokmålsteksten òg har det."
+ ],
+ "appliedAt": "2026-12-28T14:16:55.565Z",
+ "appliedSignature": "65b263953b953194"
+}

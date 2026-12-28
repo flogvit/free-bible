@@ -1,0 +1,191 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:14:17.072Z",
+ "signature": "5a017a7a33291924",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 33,
+    "quote": "de to tjenestekvinners telt",
+    "replacement": "de to tjenestekvinnenes telt",
+    "type": "grammar",
+    "reason": "Etter «de to» skal substantivet stå i bestemt form flertall: «tjenestekvinnenes»."
+   },
+   {
+    "text": "nb",
+    "verseId": 53,
+    "quote": "deres fedres Gud",
+    "replacement": "deres fars Gud",
+    "type": "error",
+    "reason": "Grunnteksten har entall, «deres fars Gud», ikke flertall «fedres»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 10,
+    "quote": "parste seg",
+    "replacement": "para seg",
+    "type": "grammar",
+    "reason": "«Parste» finst ikkje; preteritum av «para» er «para»."
+   },
+   {
+    "verseId": 12,
+    "quote": "parrar seg",
+    "replacement": "parar seg",
+    "type": "grammar",
+    "reason": "Feilstaving: verbet heiter «para» med éin r, presens «parar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "parste",
+    "replacement": "para",
+    "type": "grammar",
+    "reason": "«Parste» finst ikkje; preteritum av «para seg» er «para»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "sauene",
+    "replacement": "sauane",
+    "type": "grammar",
+    "reason": "«Sau» er hankjønn i nynorsk og heiter «sauane» i bunden form fleirtal."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "parrar",
+    "replacement": "parar",
+    "type": "grammar",
+    "reason": "Feilstaving; presens av «para seg» er «parar» med éin r."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "sauene",
+    "replacement": "sauane",
+    "type": "grammar",
+    "reason": "«Sau» er hankjønn i nynorsk og heiter «sauane» i bunden form fleirtal."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "fødelandet ditt!»",
+    "replacement": "fødelandet ditt!'»",
+    "type": "grammar",
+    "reason": "Det indre sitatet som opnar i vers 12, manglar sluttteikn her."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "sauene",
+    "replacement": "sauane",
+    "type": "grammar",
+    "reason": "«Sau» er hankjønn i nynorsk og heiter «sauane» i bunden form fleirtal."
+   },
+   {
+    "text": "nn",
+    "verseId": 28,
+    "quote": "soneborna",
+    "replacement": "dotterborna",
+    "type": "error",
+    "reason": "«Soneborn» er borna til ein son, men her er det borna til døtrene hans Laban talar om."
+   },
+   {
+    "text": "nn",
+    "verseId": 36,
+    "quote": "ivrigt",
+    "replacement": "ivrig",
+    "type": "grammar",
+    "reason": "Adjektiv på -ig får ikkje -t i inkjekjønn eller som adverb."
+   },
+   {
+    "text": "nn",
+    "verseId": 38,
+    "quote": "Sauene",
+    "replacement": "Sauane",
+    "type": "grammar",
+    "reason": "«Sau» er hankjønn i nynorsk og heiter «sauane» i bunden form fleirtal."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 53,
+   "confirmed": [
+    2
+   ],
+   "verse": "Abrahams Gud og Nakors Gud – deres fars Gud – skal dømme mellom oss.» Og Jakob sverget ved ham som hans far Isak frykter.",
+   "type": "error",
+   "reason": "Det sto «deres fedres Gud» i flertall, men grunnteksten har entall: «deres fars Gud», altså guden til Abrahams og Nakors felles far.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "I paringstida lyfte eg blikket og såg i ein draum at bukkane som para seg med sauene, var stripete, flekkete og spraglete.",
+   "type": "grammar",
+   "reason": "Forma «parste» finst ikkje i nynorsk. Preteritum av «para seg» er «para seg».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Han sa: 'Lyft blikket og sjå at alle bukkane som parar seg med sauene, er stripete, flekkete og spraglete. For eg har sett alt det Laban gjer mot deg.",
+   "type": "grammar",
+   "reason": "«Parrar» var feil skrive. Verbet heiter «para» med éin r, og presens er «parar».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    9
+   ],
+   "verse": "Eg er Gud frå Betel, der du salva steinstøtta og gjorde ein lovnad til meg. Reis deg no, dra bort frå dette landet og vend attende til fødelandet ditt!'»",
+   "type": "grammar",
+   "reason": "Talen frå engelen, som opnar i vers 12, vart ikkje avslutta. Etter «fødelandet ditt!» mangla det indre sluttteiknet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 28,
+   "confirmed": [
+    11
+   ],
+   "verse": "Du lét meg ikkje eingong få kyssa dotterborna og døtrene mine. No har du handla dumt.",
+   "type": "error",
+   "reason": "«Soneborna» tyder borna til ein son, men Laban talar her om borna til døtrene sine, Lea og Rakel. Difor skal det stå «dotterborna».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 36,
+   "confirmed": [
+    12
+   ],
+   "verse": "Då vart Jakob sint og gjekk i rette med Laban. Jakob tok til orde og sa til Laban: «Kva er brotet mitt? Kva er synda mi, sidan du forfølgjer meg så ivrig?",
+   "type": "grammar",
+   "reason": "Forma «ivrigt» finst ikkje i nynorsk. Adjektiv på -ig får ikkje -t, så det heiter «ivrig».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 33: «de to tjenestekvinners telt» → «de to tjenestekvinnenes telt»: Etter «de to» skal substantivet stå i bestemt form flertall: «tjenestekvinnenes».",
+  "nn 10: «sauene» → «sauane»: «Sau» er hankjønn i nynorsk og heiter «sauane» i bunden form fleirtal.",
+  "nn 12: «sauene» → «sauane»: «Sau» er hankjønn i nynorsk og heiter «sauane» i bunden form fleirtal.",
+  "nn 19: «sauene» → «sauane»: «Sau» er hankjønn i nynorsk og heiter «sauane» i bunden form fleirtal.",
+  "nn 38: «Sauene» → «Sauane»: «Sau» er hankjønn i nynorsk og heiter «sauane» i bunden form fleirtal."
+ ],
+ "appliedAt": "2026-12-28T14:14:17.077Z",
+ "appliedSignature": "b64632eca1228a1e"
+}

@@ -127,13 +127,20 @@
     "bookId": 2,
     "chapterId": 32,
     "verseId": 17,
-    "text": "Da Josva hørte lyden av folkets jubling, sa han til Moses: «Det er krigslarm i leiren!»",
+    "text": "Da Josva hørte lyden av folket som ropte, sa han til Moses: «Det er krigslarm i leiren!»",
     "versions": [
       {
         "text": "Da Josva hørte lyden av folket som ropte, sa han til Moses: «Det er krigslarm i leiren!»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "בְּרֵעֹה betyr 'i sin jubling/rop' — det er et generelt uttrykk for høylytt lyd/jubling. 'Som ropte' er en akseptabel tolkning, men 'jubling' passer bedre kontekstuelt siden folket fester, og gir bedre kontrast til Josvas feiltolkning av lyden som krig."
+      },
+      {
+        "text": "Da Josva hørte lyden av folkets jubling, sa han til Moses: «Det er krigslarm i leiren!»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Folkets jubling» sa at folket jublet, men originalen sier bare at folket ropte og larmet. Jubel passer heller ikke med at Josva tror han hører krigslarm.",
+        "alternative": false
       }
     ]
   },
@@ -179,11 +186,18 @@
     "bookId": 2,
     "chapterId": 32,
     "verseId": 22,
-    "text": "Aron svarte: «La ikke min herres vrede flamme opp! Du vet selv hvordan dette folket er, at det ligger til det onde.",
+    "text": "Aron svarte: «La ikke min herres vrede flamme opp! Du vet selv hvordan dette folket er, at det ligger i det onde.",
     "versions": [
       {
         "text": "Aron svarte: «La ikke min herres vrede flamme opp! Du vet selv at dette folket er ondt.",
         "explanation": "Hebraisk בְרָע הוּא ('det er i/til ondt') beskriver mer en tilbøyelighet enn en permanent karakter. 'Ligger til det onde' formidler dette bedre enn bare 'er ondt'."
+      },
+      {
+        "text": "Aron svarte: «La ikke min herres vrede flamme opp! Du vet selv hvordan dette folket er, at det ligger til det onde.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Ligger til det onde» hadde feil preposisjon. Det faste uttrykket heter «ligge i det onde».",
+        "alternative": false
       }
     ]
   },

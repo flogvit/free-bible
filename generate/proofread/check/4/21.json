@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:26:01.384Z",
+ "signature": "e544172bc9499e35",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "førte du oss",
+    "replacement": "førte de oss",
+    "type": "error",
+    "reason": "Verbet i grunnteksten står i fleirtal (הֶעֱלִיתֻנוּ), for folket talar til både Gud og Moses, så pronomenet må vera «de», ikkje «du»."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "Kvifor førte du oss opp",
+    "replacement": "Kvifor førte de oss opp",
+    "type": "error",
+    "reason": "Verbet i grunnteksten står i flertall (heʿelitunu), for folket taler til både Gud og Moses, så det skal være «de», ikke «du»."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "utolmodige",
+    "replacement": "utolmodig",
+    "type": "grammar",
+    "reason": "Adjektivet skal samsvare med «folket», som er intetkjønn entall: «folket vart utolmodig»."
+   }
+  ]
+ },
+ "rulings": [],
+ "refused": [
+  "nn 4: «utolmodige» → «utolmodig»: Adjektivet skal samsvare med «folket», som er intetkjønn entall: «folket vart utolmodig».",
+  "nn 5: «førte du oss» → «førte de oss»: Verbet i grunnteksten står i fleirtal (הֶעֱלִיתֻנוּ), for folket talar til både Gud og Moses, så pronomenet må vera «de», ikkje «du».",
+  "nn 5: «Kvifor førte du oss opp» → «Kvifor førte de oss opp»: Verbet i grunnteksten står i flertall (heʿelitunu), for folket taler til både Gud og Moses, så det skal være «de», ikke «du»."
+ ],
+ "appliedAt": "2026-12-28T14:26:01.386Z",
+ "appliedSignature": "e544172bc9499e35"
+}

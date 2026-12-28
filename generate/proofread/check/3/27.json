@@ -1,0 +1,88 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:23:49.323Z",
+ "signature": "47e73e50d5cc2b5e",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 21,
+    "quote": "viet til ban",
+    "replacement": "viet til bann",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet heter «bann» med to n-er på bokmål."
+   },
+   {
+    "verseId": 28,
+    "quote": "viet til ban",
+    "replacement": "viet til bann",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet heter «bann» med to n-er på bokmål."
+   },
+   {
+    "verseId": 29,
+    "quote": "viet til ban",
+    "replacement": "viet til bann",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet heter «bann» med to n-er på bokmål."
+   },
+   {
+    "text": "nb",
+    "verseId": 28,
+    "quote": "noen vier til Herren",
+    "replacement": "noen vier til ban for Herren",
+    "type": "error",
+    "reason": "Grunnteksten taler om det som er lyst i bann (ḥerem), men «ban» er utelatt, slik at verset ser ut til å gjelde alt som helliges, også det som etter vers 16–19 kan løses inn."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 29,
+    "quote": "vigd til bann",
+    "replacement": "vigt til bann",
+    "type": "grammar",
+    "reason": "«Menneske» er inkjekjønn, så partisippet må stå i inkjekjønn: «vigt», ikkje «vigd»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 21,
+   "confirmed": [
+    1
+   ],
+   "verse": "Når åkeren blir frigitt i jubelåret, skal den være hellig for Herren, lik en åker som er viet til bann. Den skal tilhøre presten som hans eiendom.",
+   "type": "grammar",
+   "reason": "«viet til ban» var feilstavet. Substantivet heter «bann» med to n-er.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 28,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Men alt som noen vier til bann for Herren av det han eier, enten det er mennesker, dyr eller arvejord, skal ikke selges og ikke løses inn. Alt som er viet til bann, er høyhellig for Herren.",
+   "type": "error",
+   "reason": "«alt som noen vier til Herren» utelot at grunnteksten taler om det som er viet til bann, slik at verset så ut til å gjelde alle vigslede gaver, også dem som kan løses inn. Dessuten var «ban» feilstavet for «bann».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 29,
+   "confirmed": [
+    4
+   ],
+   "verse": "Ingen som er viet til bann blant mennesker, kan kjøpes fri. Vedkommende skal dø.",
+   "type": "grammar",
+   "reason": "«viet til ban» var feilstavet. Substantivet heter «bann» med to n-er.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 29: «vigd til bann» → «vigt til bann»: «Menneske» er inkjekjønn, så partisippet må stå i inkjekjønn: «vigt», ikkje «vigd»."
+ ],
+ "appliedAt": "2026-12-28T14:23:49.325Z",
+ "appliedSignature": "163db64117e6924e"
+}

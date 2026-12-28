@@ -9,7 +9,7 @@
     "bookId": 4,
     "chapterId": 17,
     "verseId": 2,
-    "text": "Si til presten Elasar, sønn av Aron, at han skal ta opp ildbollene fra branntomten og spre glørne langt bort, for de er blitt hellige.",
+    "text": "«Si til presten Elasar, sønn av Aron, at han skal ta opp ildbollene fra branntomten og spre glørne langt bort, for de er blitt hellige.",
     "versions": [
       {
         "text": "Si til Elasar, sønn av Aron, presten, at han skal ta opp ildbollene fra branntomten og spre glørne omkring, for de er blitt hellige.",
@@ -20,6 +20,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Hebraisk 'זְרֵה־הָלְאָה' betyr bokstavelig 'kast/spre bort/langt bort' – det handler om å fjerne ilden/glørne bort fra det hellige området, ikke å spre dem 'rundt omkring'. 'Langt bort' gjengir bedre retningsbetydningen i 'הָלְאָה'. Merk: versjon 1 hadde 'omkring', og endringen til 'rundt omkring' gikk ikke langt nok i å formidle retningselementet."
+      },
+      {
+        "text": "Si til presten Elasar, sønn av Aron, at han skal ta opp ildbollene fra branntomten og spre glørne langt bort, for de er blitt hellige.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Anførselstegnet som åpner Herrens tale, manglet foran «Si til presten Elasar».",
+        "alternative": false
       }
     ]
   },
@@ -27,19 +34,37 @@
     "bookId": 4,
     "chapterId": 17,
     "verseId": 3,
-    "text": "Ildbollene til disse synderne som mistet livet, skal hamres til plater som belegg for alteret. For de bar dem fram for Herrens ansikt, og de ble hellige. De skal være et tegn for Israels barn."
+    "text": "Ildbollene til disse synderne som mistet livet, skal hamres til plater som belegg for alteret. For de bar dem fram for Herrens ansikt, og de ble hellige. De skal være et tegn for Israels barn.»",
+    "versions": [
+      {
+        "text": "Ildbollene til disse synderne som mistet livet, skal hamres til plater som belegg for alteret. For de bar dem fram for Herrens ansikt, og de ble hellige. De skal være et tegn for Israels barn.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Herrens tale fra vers 2 slutter her, men anførselstegnet manglet etter «et tegn for Israels barn.»",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 4,
     "chapterId": 17,
     "verseId": 4,
-    "text": "Presten Elasar tok kopperbolene som de som var brent opp, hadde båret fram, og de ble hamret ut til belegg for alteret."
+    "text": "Presten Elasar tok kopperbollene som de som var brent opp, hadde båret fram, og de ble hamret ut til belegg for alteret.",
+    "versions": [
+      {
+        "text": "Presten Elasar tok kopperbolene som de som var brent opp, hadde båret fram, og de ble hamret ut til belegg for alteret.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«kopperbolene» var en skrivefeil. Ordet «bolle» har to l-er, også i «kopperbollene».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 4,
     "chapterId": 17,
     "verseId": 5,
-    "text": "Dette skulle være et minne for Israels barn, for at ingen fremmed som ikke er av Arons ætt, skulle tre fram og brenne røkelse for Herrens ansikt, og ikke bli som Korah og hans flokk, slik Herren hadde talt til ham ved Moses' hånd.",
+    "text": "Dette skulle være et minne for Israels barn, for at ingen fremmed som ikke er av Arons ætt, skulle tre fram og brenne røkelse for Herrens ansikt, og bli som Korah og hans flokk, slik Herren hadde talt til ham ved Moses' hånd.",
     "versions": [
       {
         "text": "Dette skulle være et minne for Israels barn, for at ingen fremmed som ikke er av Arons ætt, skulle tre fram og brenne røkelse for Herrens ansikt, og ikke lide samme skjebne som Korah og hans flokk, slik Herren hadde sagt ham gjennom Moses.",
@@ -50,6 +75,13 @@
         "type": "theological",
         "severity": "major",
         "explanation": "Hebraisk 'בְּיַד־מֹשֶׁה' betyr bokstavelig 'ved Moses' hånd'. 'Gjennom Moses' er akseptabelt, men 'לוֹ' (til ham) refererer tilbake til den fremmede/den uberettigede, og 'ved Moses' hånd' er en mer presis gjengivelse av den hebraiske idiomen. Dessuten er subjekt-objekt-forholdet uklart i nåværende versjon – hvem er 'ham'?"
+      },
+      {
+        "text": "Dette skulle være et minne for Israels barn, for at ingen fremmed som ikke er av Arons ætt, skulle tre fram og brenne røkelse for Herrens ansikt, og ikke bli som Korah og hans flokk, slik Herren hadde talt til ham ved Moses' hånd.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«ingen fremmed … skulle … ikke bli som Korah» hadde dobbel nektelse og sa det motsatte av det som er ment. Meningen er at ingen skal tre fram og lide samme skjebne som Korah.",
+        "alternative": false
       }
     ]
   },
@@ -161,7 +193,16 @@
     "bookId": 4,
     "chapterId": 17,
     "verseId": 20,
-    "text": "Den mannens stav som jeg velger, skal blomstre. Slik vil jeg bringe til taushet Israels barns klager som de retter mot dere.»"
+    "text": "Den mannens stav som jeg velger, skal blomstre. Slik vil jeg bringe til taushet Israels barns klager mot meg, klagene som de retter mot dere.»",
+    "versions": [
+      {
+        "text": "Den mannens stav som jeg velger, skal blomstre. Slik vil jeg bringe til taushet Israels barns klager som de retter mot dere.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Israels barns klager som de retter mot dere» utelot et ledd i grunnteksten. Der sier Herren at klagene også rammer ham selv.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 4,
@@ -185,13 +226,20 @@
     "bookId": 4,
     "chapterId": 17,
     "verseId": 23,
-    "text": "Dagen etter gikk Moses inn i vitnesbyrdets telt, og se, Arons stav, den for Levis hus, hadde sprunget ut, satt blomster og båret modne mandler.",
+    "text": "Dagen etter gikk Moses inn i vitnesbyrdets telt, og se, Arons stav, den for Levis hus, hadde sprunget ut, satt knopper, slått ut i blomst og båret modne mandler.",
     "versions": [
       {
         "text": "Dagen etter gikk Moses inn i vitnesbyrdets telt, og se, Arons stav, den for Levis hus, hadde skutt knopper og satt blomster og båret modne mandler.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Hebraisk 'פָּרַח' betyr 'blomstre/springe ut', og 'וַיֹּצֵא פֶרַח' betyr 'den skjøt fram knopper/blomster'. 'Skutt knopper' er en rimelig tolkning, men 'sprunget ut' fanger bedre den hebraiske ideen om blomstring. De tre stadiene i hebraisk er: blomstring (פרח), blomster (ציץ), og frukt (שקדים)."
+      },
+      {
+        "text": "Dagen etter gikk Moses inn i vitnesbyrdets telt, og se, Arons stav, den for Levis hus, hadde sprunget ut, satt blomster og båret modne mandler.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«sprunget ut, satt blomster og båret modne mandler» hadde bare tre ledd. Grunnteksten har fire: Staven spirte, satte knopper, blomstret og bar mandler.",
+        "alternative": false
       }
     ]
   },

@@ -1,0 +1,70 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:11:35.449Z",
+ "signature": "83886e87f3c260da",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "i nebben",
+    "replacement": "i nebbet",
+    "type": "grammar",
+    "reason": "«Nebb» er inkjekjønn i nynorsk, så bunden form er «nebbet»."
+   },
+   {
+    "verseId": 21,
+    "quote": "slik eg har gjort.»",
+    "replacement": "slik eg har gjort.",
+    "type": "grammar",
+    "reason": "Sluttteiknet for sitatet står for tidleg, for Herrens tale held fram og blir først avslutta i vers 22."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "«Før ut",
+    "replacement": "Før ut",
+    "type": "grammar",
+    "reason": "Sitatet ble åpnet i vers 16 og er ikke avsluttet der, så det skal ikke åpnes på nytt i vers 17."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "slik eg har gjort.»",
+    "replacement": "slik eg har gjort.",
+    "type": "grammar",
+    "reason": "Herrens tale fortsetter i vers 22 og avsluttes der, så sitatet skal ikke lukkes i vers 21."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    2
+   ],
+   "verse": "Før ut med deg alle levande skapningar som er hos deg, alt kjøt: fuglar, husdyr og alt kryp som krabbar på jorda, så dei kan myldra på jorda og vera fruktbare og bli mange på jorda.»",
+   "type": "grammar",
+   "reason": "Guds tale opnar i vers 16 og held fram her. Hermeteiknet framfor «Før ut» opna den same talen ein gong til og er teke bort.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Herren kjende den søte dufta, og Herren sa i sitt hjarte: «Eg vil aldri meir forbanna jorda på grunn av mennesket, for tankane i menneskehjarta er vonde frå ungdomen av. Eg vil aldri meir slå i hel alt som lever, slik eg har gjort.",
+   "type": "grammar",
+   "reason": "Herrens tale held fram og sluttar først i vers 22. Hermeteiknet etter «slik eg har gjort.» avslutta talen for tidleg og er teke bort.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 11: «i nebben» → «i nebbet»: «Nebb» er inkjekjønn i nynorsk, så bunden form er «nebbet»."
+ ],
+ "appliedAt": "2026-12-28T14:11:35.451Z",
+ "appliedSignature": "c366d72f8b8725ec"
+}

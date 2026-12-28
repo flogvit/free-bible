@@ -1,0 +1,143 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:14:51.176Z",
+ "signature": "881e1cc89fb15e98",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 21,
+    "quote": "Her har ikke vært noen tempelkvinne",
+    "replacement": "Her har det ikke vært noen tempelkvinne",
+    "type": "grammar",
+    "reason": "Det formelle subjektet «det» mangler i presenteringssetningen."
+   },
+   {
+    "verseId": 25,
+    "quote": "Kjenn etter hvem",
+    "replacement": "Se etter hvem",
+    "type": "error",
+    "reason": "«Kjenne etter» betyr å føle etter, mens hebraisk «hakker-na» ber ham se nøye på tingene og gjenkjenne dem."
+   },
+   {
+    "verseId": 27,
+    "quote": "Da tiden kom for henne å føde",
+    "replacement": "Da tiden kom for henne til å føde",
+    "type": "grammar",
+    "reason": "Preposisjonen «til» mangler foran infinitiven etter «tiden kom»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 24,
+    "quote": "Omlag",
+    "replacement": "Om lag",
+    "type": "grammar",
+    "reason": "«Om lag» skal skrivast i to ord etter gjeldande nynorskrettskriving."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "den førstefødde son sin",
+    "replacement": "den førstefødde sonen sin",
+    "type": "grammar",
+    "reason": "Etter «den» og adjektiv i bestemt form må substantivet også stå i bestemt form: «sonen»."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "svigerdottera si",
+    "replacement": "svigerdottera hans",
+    "type": "grammar",
+    "reason": "Refleksivt «si» kan ikke vise tilbake til «han» i hovedsetningen når subjektet i leddsetningen er «det»."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "nokon tempeltenestkvinna",
+    "replacement": "noka tempeltenestkvinne",
+    "type": "grammar",
+    "reason": "Substantivet er hunkjønn og ubestemt her, så det skal hete «noka» og «-kvinne», ikke bestemt form «-kvinna»."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "nokon tempeltenestkvinna",
+    "replacement": "noka tempeltenestkvinne",
+    "type": "grammar",
+    "reason": "Substantivet er hunkjønn og ubestemt her, så det skal hete «noka» og «-kvinne», ikke bestemt form «-kvinna»."
+   },
+   {
+    "text": "nn",
+    "verseId": 24,
+    "quote": "Omlag",
+    "replacement": "Om lag",
+    "type": "grammar",
+    "reason": "«Om lag» skrives i to ord i offisiell nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 24,
+    "quote": "no er ho med barn",
+    "replacement": "no er ho med barn ved hor",
+    "type": "error",
+    "reason": "Leddet לִזְנוּנִים («ved hor») om svangerskapet er utelatt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 25,
+   "confirmed": [
+    2
+   ],
+   "verse": "Da hun ble ført ut, sendte hun bud til svigerfaren og sa: «Den mannen som eier disse tingene, har gjort meg med barn.» Og hun sa: «Se etter hvem dette seglet, denne snoren og denne staven tilhører.»",
+   "type": "error",
+   "reason": "«Kjenn etter» betyr å føle etter. Den hebraiske teksten ber Juda se på tingene og kjenne dem igjen, derfor «Se etter».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    5
+   ],
+   "verse": "Han gjekk bort til henne ved vegen og sa: «Lat meg få liggja med deg.» Han visste ikkje at det var svigerdottera hans. Ho sa: «Kva gjev du meg om du får liggja med meg?»",
+   "type": "grammar",
+   "reason": "I «at det var svigerdottera si» er «det» subjektet i leddsetninga, og då kan ikkje «si» visa tilbake til Juda. Det skal vera «hans».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    6
+   ],
+   "verse": "Han spurde folk på staden: «Kvar er tempeltenestkvinna som sat ved Enajim, attmed vegen?» Dei svara: «Her har ikkje vore noka tempeltenestkvinne.»",
+   "type": "grammar",
+   "reason": "«nokon tempeltenestkvinna» blanda hankjønnsforma «nokon» med eit hokjønnsord i bunden form. Ordet er ubunde her, så det skal vera «noka tempeltenestkvinne».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    7
+   ],
+   "verse": "Han kom attende til Juda og sa: «Eg fann henne ikkje. Folka på staden sa at det ikkje har vore noka tempeltenestkvinne der.»",
+   "type": "grammar",
+   "reason": "«nokon tempeltenestkvinna» blanda hankjønnsforma «nokon» med eit hokjønnsord i bunden form. Ordet er ubunde her, så det skal vera «noka tempeltenestkvinne».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 21: «Her har ikke vært noen tempelkvinne» → «Her har det ikke vært noen tempelkvinne»: Det formelle subjektet «det» mangler i presenteringssetningen.",
+  "nb 27: «Da tiden kom for henne å føde» → «Da tiden kom for henne til å føde»: Preposisjonen «til» mangler foran infinitiven etter «tiden kom».",
+  "nn 6: «den førstefødde son sin» → «den førstefødde sonen sin»: Etter «den» og adjektiv i bestemt form må substantivet også stå i bestemt form: «sonen».",
+  "nn 24: «Omlag» → «Om lag»: «Om lag» skal skrivast i to ord etter gjeldande nynorskrettskriving.",
+  "nn 24: «Omlag» → «Om lag»: «Om lag» skrives i to ord i offisiell nynorsk.",
+  "nn 24: «no er ho med barn» → «no er ho med barn ved hor»: Leddet לִזְנוּנִים («ved hor») om svangerskapet er utelatt."
+ ],
+ "appliedAt": "2026-12-28T14:14:51.193Z",
+ "appliedSignature": "0f7f02194b1e183b"
+}

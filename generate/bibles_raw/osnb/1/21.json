@@ -63,13 +63,20 @@
     "bookId": 1,
     "chapterId": 21,
     "verseId": 7,
-    "text": "Og hun sa: «Hvem ville trodd at Sara skulle amme barn for Abraham? For jeg har født ham en sønn på hans gamle dager.»",
+    "text": "Og hun sa: «Hvem ville ha sagt til Abraham at Sara skulle amme barn? For jeg har født ham en sønn på hans gamle dager.»",
     "versions": [
       {
         "text": "Og hun sa: «Hvem kunne sagt til Abraham at Sara skulle amme barn? For jeg har født ham en sønn på hans gamle dager.»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske מִי מִלֵּל לְאַבְרָהָם er et retorisk utrop: 'Hvem ville ha sagt/trodd overfor Abraham'. 'Hvem kunne sagt til Abraham at Sara skulle...' er grammatisk mulig men litt stivt. 'Hvem ville trodd' fanger det retoriske uttrykket bedre på idiomatisk norsk."
+      },
+      {
+        "text": "Og hun sa: «Hvem ville trodd at Sara skulle amme barn for Abraham? For jeg har født ham en sønn på hans gamle dager.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten sier «sagt til Abraham», ikke «trodd». I «amme barn for Abraham» var Abraham dessuten blitt den hun ammer for, mens han i grunnteksten er den det tales til.",
+        "alternative": false
       }
     ]
   },
@@ -151,13 +158,20 @@
     "bookId": 1,
     "chapterId": 21,
     "verseId": 16,
-    "text": "Så gikk hun og satte seg et stykke unna, omtrent et bueskyts lengde borte, for hun sa: «La meg slippe å se barnet dø.» Hun satt der borte, løftet røsten og gråt.",
+    "text": "Så gikk hun og satte seg et stykke unna, omtrent et bueskudds lengde borte, for hun sa: «La meg slippe å se barnet dø.» Hun satt der borte, løftet røsten og gråt.",
     "versions": [
       {
         "text": "Så gikk hun og satte seg et stykke unna, omtrent et bueskyts lengde borte, for hun sa: «Jeg orker ikke se på at gutten dør.» Hun satt der borte, løftet røsten og gråt.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske אַל־אֶרְאֶה er en kohortativ/ønskende form: 'la meg ikke se' – altså en bønn/ønske, ikke en konstatering av hva hun orker. Dessuten bruker originalen הַיֶּלֶד (barnet/gutten), som her kan oversettes 'barnet' for variasjon siden 'gutten' brukes ellers."
+      },
+      {
+        "text": "Så gikk hun og satte seg et stykke unna, omtrent et bueskyts lengde borte, for hun sa: «La meg slippe å se barnet dø.» Hun satt der borte, løftet røsten og gråt.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Bueskyts» var feil ordform. Avstanden en pil når, heter «bueskudd», i genitiv «bueskudds».",
+        "alternative": false
       }
     ]
   },
@@ -269,7 +283,16 @@
     "bookId": 1,
     "chapterId": 21,
     "verseId": 30,
-    "text": "Han svarte: «Disse syv søyene skal du ta imot fra min hånd, så det kan være et vitne på at jeg har gravd denne brønnen.»"
+    "text": "Han svarte: «Disse syv søyene skal du ta imot fra min hånd, så det kan være et vitne for meg på at jeg har gravd denne brønnen.»",
+    "versions": [
+      {
+        "text": "Han svarte: «Disse syv søyene skal du ta imot fra min hånd, så det kan være et vitne på at jeg har gravd denne brønnen.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten sier at dette skal være et vitne «for meg», altså for Abraham. Det manglet i «et vitne på at».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 1,

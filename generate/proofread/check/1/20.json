@@ -1,0 +1,53 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:12:30.745Z",
+ "signature": "f62dbcbd61586107",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 13,
+    "quote": "Vis meg denne velvilje: Overalt hvor vi kommer, si om meg at jeg er din bror.»",
+    "replacement": "'Vis meg denne velvilje: Overalt hvor vi kommer, si om meg at jeg er din bror.'»",
+    "type": "grammar",
+    "reason": "Det mangler indre anførselstegn rundt det Abraham sa til Sara, slik de er brukt i vers 5."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "for kona mi skuld",
+    "replacement": "for kona mi si skuld",
+    "type": "grammar",
+    "reason": "Genitivsmarkeringa manglar: det skal heita «for kona mi si skuld»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "for kona mi skuld",
+    "replacement": "for kona mi si skuld",
+    "type": "grammar",
+    "reason": "Eigeforma manglar: det må heita «for kona mi si skuld», med garpegenitiven «si»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 13,
+   "confirmed": [
+    1
+   ],
+   "verse": "Da Gud lot meg vandre omkring borte fra min fars hus, sa jeg til henne: 'Vis meg denne velvilje: Overalt hvor vi kommer, si om meg at jeg er din bror.'»",
+   "type": "grammar",
+   "reason": "Abrahams ord til Sara, «Vis meg denne velvilje: … at jeg er din bror», sto uten indre anførselstegn. Slike tegn brukes ellers om sitat i sitat, som i vers 5.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 11: «for kona mi skuld» → «for kona mi si skuld»: Genitivsmarkeringa manglar: det skal heita «for kona mi si skuld».",
+  "nn 11: «for kona mi skuld» → «for kona mi si skuld»: Eigeforma manglar: det må heita «for kona mi si skuld», med garpegenitiven «si»."
+ ],
+ "appliedAt": "2026-12-28T14:12:30.754Z",
+ "appliedSignature": "53c1bf77a1778715"
+}

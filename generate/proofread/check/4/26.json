@@ -1,0 +1,163 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:26:40.794Z",
+ "signature": "cf8197b5016f61cf",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 7,
+    "quote": "førtitretusen",
+    "replacement": "førtitre tusen",
+    "type": "grammar",
+    "reason": "«Tusen» skal skrives som eget ord etter tallordet: «førtitre tusen»."
+   },
+   {
+    "verseId": 18,
+    "quote": "førtitusen",
+    "replacement": "førti tusen",
+    "type": "grammar",
+    "reason": "«Tusen» skal skrives som eget ord etter tallordet: «førti tusen»."
+   },
+   {
+    "verseId": 27,
+    "quote": "sekstitusen",
+    "replacement": "seksti tusen",
+    "type": "grammar",
+    "reason": "«Tusen» skal skrives som eget ord etter tallordet: «seksti tusen»."
+   },
+   {
+    "text": "nb",
+    "verseId": 7,
+    "quote": "førtitretusen",
+    "replacement": "førtitre tusen",
+    "type": "grammar",
+    "reason": "«Tusen» skrives som eget ord etter tallordet, slik det også er gjort i resten av kapitlet."
+   },
+   {
+    "text": "nb",
+    "verseId": 18,
+    "quote": "førtitusen",
+    "replacement": "førti tusen",
+    "type": "grammar",
+    "reason": "«Tusen» skrives som eget ord etter tallordet: førti tusen."
+   },
+   {
+    "text": "nb",
+    "verseId": 27,
+    "quote": "sekstitusen",
+    "replacement": "seksti tusen",
+    "type": "grammar",
+    "reason": "«Tusen» skrives som eget ord etter tallordet: seksti tusen."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "Ruben var førstefødde son til Israel.",
+    "replacement": "Ruben var den førstefødde sonen til Israel.",
+    "type": "grammar",
+    "reason": "Den bundne forma «førstefødde» kan ikkje stå til det ubundne «son» utan bestemmarord; det skal heite «den førstefødde sonen»."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "den same Datan og Abiram",
+    "replacement": "dei same Datan og Abiram",
+    "type": "grammar",
+    "reason": "Bestemmerordet må stå i flertall fordi det viser til to personer."
+   },
+   {
+    "text": "nn",
+    "verseId": 40,
+    "quote": "naamanittane",
+    "replacement": "naamittane",
+    "type": "error",
+    "reason": "Slektsnavnet i originalen er הנעמי, «naamittane», uten -n- fra Naaman."
+   },
+   {
+    "text": "nn",
+    "verseId": 62,
+    "quote": "alle menn frå",
+    "replacement": "alle av hankjønn frå",
+    "type": "error",
+    "reason": "Originalen har זכר, «hankjønn», og det gjelder også spedbarn fra én måned, ikke voksne menn."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 7,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Dette var rubenittenes slekter. De som ble mønstret, var førtitre tusen syv hundre og tretti.",
+   "type": "grammar",
+   "reason": "«førtitretusen» var skrevet i ett ord. «Tusen» skal stå som eget ord etter tallordet, slik det gjør ellers i kapitlet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 18,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Dette var slektene til Gads sønner. De som ble mønstret, var førti tusen fem hundre.",
+   "type": "grammar",
+   "reason": "«førtitusen» var skrevet i ett ord. «Tusen» skal stå som eget ord etter tallordet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 27,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Dette var sebulonittenes slekter. De som ble mønstret, var seksti tusen fem hundre.",
+   "type": "grammar",
+   "reason": "«sekstitusen» var skrevet i ett ord. «Tusen» skal stå som eget ord etter tallordet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    7
+   ],
+   "verse": "Ruben var den førstefødde sonen til Israel. Rubens søner var: Hanok, stamfar til hanokittane, Pallu, stamfar til palluittane,",
+   "type": "grammar",
+   "reason": "I «førstefødde son» stod den bundne forma «førstefødde» til det ubundne «son». Det skal heite «den førstefødde sonen».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    8
+   ],
+   "verse": "Sønene til Eliab var Nemuel, Datan og Abiram. Det var dei same Datan og Abiram, dei utkalla i lyden, som sette seg opp mot Moses og Aron saman med Korahs flokk då dei gjorde opprør mot Herren.",
+   "type": "grammar",
+   "reason": "«den same Datan og Abiram» hadde eintal om to personar. Det skal vere fleirtal: «dei same».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 62,
+   "confirmed": [
+    10
+   ],
+   "verse": "Dei som vart talde av dei, var 23 000, alle gutar og menn frå éin månad og oppover. Dei vart ikkje talde saman med dei andre israelittane, for dei fekk ikkje arv mellom Israels søner.",
+   "type": "error",
+   "reason": "«alle menn frå éin månad» høver ikkje, for eit spedbarn er ikkje ein mann. Grunnteksten talar om alle av mannkjønn, både gutar og menn.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 40: «naamanittane» → «naamittane»: Slektsnavnet i originalen er הנעמי, «naamittane», uten -n- fra Naaman."
+ ],
+ "appliedAt": "2026-12-28T14:26:40.798Z",
+ "appliedSignature": "55279de8afd81682"
+}

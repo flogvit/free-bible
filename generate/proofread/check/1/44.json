@@ -1,0 +1,83 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:15:07.970Z",
+ "signature": "7422efa5fe8019d1",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 4,
+    "quote": "ut av byen før Josef sa",
+    "replacement": "ut av byen og var ikke langt unna, da Josef sa",
+    "type": "error",
+    "reason": "Leddet «לֹא הִרְחִיקוּ» (de var ikke kommet langt) er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "øvst i sekken hans.»",
+    "replacement": "øvst i sekken hans.",
+    "type": "grammar",
+    "reason": "Sitatet blir avsluttet for tidlig; Josefs tale fortsetter i vers 2."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "«Og legg begeret",
+    "replacement": "Og legg begeret",
+    "type": "grammar",
+    "reason": "Nytt anførselstegn midt i samme replikk; talen startet i vers 1 og er ikke avbrutt."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "ein gut fødd",
+    "replacement": "ein ung gut fødd",
+    "type": "error",
+    "reason": "Adjektivet «קָטָן» (liten/ung) om gutten er utelatt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    2
+   ],
+   "verse": "Josef gav ordre til hovmeisteren sin: «Fyll sekkane til mennene med så mykje mat dei kan bera, og legg pengane til kvar av dei øvst i sekken hans.",
+   "type": "grammar",
+   "reason": "Sitatet vart avslutta etter «øvst i sekken hans.», men Josef held fram med å tala i vers 2. Sluttteiknet er difor teke bort.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    3
+   ],
+   "verse": "Og legg begeret mitt, sølvbegeret, øvst i sekken til den yngste, saman med pengane for kornet hans.» Og han gjorde som Josef sa.",
+   "type": "grammar",
+   "reason": "Det stod eit nytt hermeteikn føre «Og legg begeret mitt», endå det er same talen som tok til i vers 1.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    4
+   ],
+   "verse": "Vi svara herren vår: 'Vi har ein gammal far og ein ung gut fødd på hans gamle dagar. Broren hans er død, og han er den einaste att etter mor si. Far hans elskar han høgt.'",
+   "type": "error",
+   "reason": "Den hebraiske teksten seier at guten er liten eller ung, men dette ordet mangla i «ein gut fødd på hans gamle dagar».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 4: «ut av byen før Josef sa» → «ut av byen og var ikke langt unna, da Josef sa»: Leddet «לֹא הִרְחִיקוּ» (de var ikke kommet langt) er utelatt."
+ ],
+ "appliedAt": "2026-12-28T14:15:07.976Z",
+ "appliedSignature": "4f985032880fb82a"
+}

@@ -1,0 +1,100 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:16:45.695Z",
+ "signature": "c01ca3ee497092b4",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 20,
+    "quote": "Aron som sto",
+    "replacement": "Aron, som sto",
+    "type": "grammar",
+    "reason": "Det mangler komma foran en unødvendig (ikke-restriktiv) relativsetning etter egennavn."
+   },
+   {
+    "text": "nb",
+    "verseId": 20,
+    "quote": "Aron som sto",
+    "replacement": "Aron, som sto",
+    "type": "grammar",
+    "reason": "Det mangler komma foran den unødvendige relativsetningen etter egennavnene."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "slavedrivarane",
+    "replacement": "slavedrivarane over folket",
+    "type": "error",
+    "reason": "«Over folket» (בָּעָם) i grunnteksten er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "finna det",
+    "replacement": "finna han",
+    "type": "grammar",
+    "reason": "«Halm» er hankjønn på nynorsk, så pronomenet skal være «han»."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "Dei sa:",
+    "replacement": "Det vart sagt:",
+    "type": "error",
+    "reason": "«Dei» viser her til oppsynsmennene, slik at de som blir slått, ser ut til å stille spørsmålet som blir rettet til dem."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "det er du som syndar mot ditt eige folk",
+    "replacement": "det er folket ditt som har skulda",
+    "type": "error",
+    "reason": "Den hebraiske teksten legger synden på faraos folk, ikke på farao som synder mot folket sitt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 20,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Da de kom ut fra farao, møtte de Moses og Aron, som sto og ventet på dem.",
+   "type": "grammar",
+   "reason": "I «Moses og Aron som sto og ventet» manglet komma foran «som». Leddsetningen gir bare en tilleggsopplysning om de to navngitte mennene, og da skal det være komma.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    3
+   ],
+   "verse": "Same dagen gav farao ordre til slavedrivarane og oppsynsmennene over folket og sa:",
+   "type": "error",
+   "reason": "I «slavedrivarane og oppsynsmennene» mangla orda «over folket», som står i den hebraiske teksten.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    5
+   ],
+   "verse": "Oppsynsmennene for israelittane, som faraos slavedrivarar hadde sett over dei, vart slåtte. Det vart sagt: «Kvifor har de ikkje fullført den fastsette mengda murstein i går og i dag, slik som før?»",
+   "type": "error",
+   "reason": "«Dei sa» viste til oppsynsmennene, så det såg ut som dei som vart slåtte, sjølve stilte spørsmålet. I grunnteksten er spørsmålet retta til dei.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 11: «finna det» → «finna han»: «Halm» er hankjønn på nynorsk, så pronomenet skal være «han».",
+  "nn 16: «det er du som syndar mot ditt eige folk» → «det er folket ditt som har skulda»: Den hebraiske teksten legger synden på faraos folk, ikke på farao som synder mot folket sitt."
+ ],
+ "appliedAt": "2026-12-28T14:16:45.696Z",
+ "appliedSignature": "21edb8014ad60d4e"
+}

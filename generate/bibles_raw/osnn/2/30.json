@@ -9,11 +9,18 @@
     "bookId": 2,
     "chapterId": 30,
     "verseId": 2,
-    "text": "Det skal vera ei alen langt og ei alen breitt, altså firkanta, og to alnar høgt. Horna skal vera i eitt med altaret.",
+    "text": "Det skal vera ei alen langt og ei alen breitt, altså firkanta, og to alner høgt. Horna skal vera i eitt med altaret.",
     "versions": [
       {
         "text": "Det skal vera ei alen langt og ei alen breitt, altså firkanта, og to alnar høgt. Horna skal vera i eitt med altaret.",
         "explanation": "Skrivefeil: 'firkanта' inneheld kyrilliske bokstavar og bør vera 'firkanta'."
+      },
+      {
+        "text": "Det skal vera ei alen langt og ei alen breitt, altså firkanta, og to alnar høgt. Horna skal vera i eitt med altaret.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«alnar» var feil bøying. «Alen» er hokjønn («ei alen») og heiter «alner» i fleirtal.",
+        "alternative": false
       }
     ]
   },
@@ -51,11 +58,18 @@
     "bookId": 2,
     "chapterId": 30,
     "verseId": 8,
-    "text": "Og når Aron tenner lampene i skumringa, skal han brenna røykjelse. Det skal vera eit stadig røykjelseoffer for Herrens andlet gjennom alle slekter.",
+    "text": "Og når Aron tenner lampene i skumringa, skal han brenna røykjelse. Det skal vera eit stadig røykjelsesoffer for Herrens andlet gjennom alle slekter.",
     "versions": [
       {
         "text": "Og når Aron tenner lampene i skumringa, skal han brenna røykjelse. Det skal vera ei stadig røykjelseoffer for Herrens andlet gjennom alle slekter.",
         "explanation": "Grammatisk feil: 'røykjelseoffer' er inkjekjønn, så det skal vera 'eit stadig røykjelseoffer', ikkje 'ei stadig røykjelseoffer'."
+      },
+      {
+        "text": "Og når Aron tenner lampene i skumringa, skal han brenna røykjelse. Det skal vera eit stadig røykjelseoffer for Herrens andlet gjennom alle slekter.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«røykjelseoffer» mangla binde-s. Samansetjingar med «røykjelse» skal ha -s-, slik som «røykjelsesaltaret» i vers 27.",
+        "alternative": false
       }
     ]
   },
@@ -157,13 +171,20 @@
     "bookId": 2,
     "chapterId": 30,
     "verseId": 20,
-    "text": "Når dei går inn i møteteltet, skal dei vaska seg med vatn så dei ikkje døyr, eller når dei går fram til altaret for å gjera teneste og brenna ildoffer for Herren.",
+    "text": "Når dei går inn i møteteltet, skal dei vaska seg med vatn så dei ikkje døyr, eller når dei går fram til altaret for å gjera teneste og brenna eldoffer for Herren.",
     "versions": [
       {
         "text": "Når dei går inn i møteteltet, skal dei vaska seg med vatn så dei ikkje døyr. Det same gjeld når dei går fram til altaret for å gjera teneste og brenna ildoffer for Herren.",
         "type": "error",
         "severity": "major",
         "explanation": "Originalteksten brukar 'אוֹ' (eller) som bind dei to situasjonane saman i éin setning – dei skal vaska seg anten dei går inn i teltet eller når dei nærmar seg altaret. 'Det same gjeld' er ei parafrasering som bryt flyten og gjer det til ei sjølvstendig setning. Ei nærare omsetting held det som éi utsegn."
+      },
+      {
+        "text": "Når dei går inn i møteteltet, skal dei vaska seg med vatn så dei ikkje døyr, eller når dei går fram til altaret for å gjera teneste og brenna ildoffer for Herren.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«ildoffer» var bokmålsform. På nynorsk heiter det «eld», og difor «eldoffer».",
+        "alternative": false
       }
     ]
   },
@@ -195,11 +216,18 @@
     "bookId": 2,
     "chapterId": 30,
     "verseId": 25,
-    "text": "Av dette skal du laga ei heilag salvingsolje, ei krydderblanding laga slik ein salvemaker gjer det. Det skal vera ei heilag salvingsolje.",
+    "text": "Av dette skal du laga ei heilag salvingsolje, ei krydderblanding laga slik ein salvemakar gjer det. Det skal vera ei heilag salvingsolje.",
     "versions": [
       {
         "text": "Av dette skal du laga ei heilag salvingsolje, ei krydderblandinг laga slik ein salvemaker gjer det. Det skal vera ei heilag salvingsolje.",
         "explanation": "Skrivefeil: 'krydderblandinг' inneheld ein kyrillisk bokstav og bør vera 'krydderblanding'."
+      },
+      {
+        "text": "Av dette skal du laga ei heilag salvingsolje, ei krydderblanding laga slik ein salvemaker gjer det. Det skal vera ei heilag salvingsolje.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«salvemaker» var bokmålsform. På nynorsk endar ordet på «-makar»: «salvemakar».",
+        "alternative": false
       }
     ]
   },
@@ -219,7 +247,16 @@
     "bookId": 2,
     "chapterId": 30,
     "verseId": 28,
-    "text": "brennofferaltaret med alt utstyret, og koparfatet med foten."
+    "text": "brennofferaltaret med alt utstyret, og karet med foten.",
+    "versions": [
+      {
+        "text": "brennofferaltaret med alt utstyret, og koparfatet med foten.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«koparfatet» la til eit materiale som grunnteksten ikkje nemner her, og høvde ikkje med «bronsekar» i vers 18, som er same karet. Grunnteksten har berre «karet».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 2,
@@ -275,7 +312,16 @@
     "bookId": 2,
     "chapterId": 30,
     "verseId": 35,
-    "text": "Du skal laga røykjelse av det, ei krydderblanding laga slik ein salvemaker gjer det, salta, rein og heilag."
+    "text": "Du skal laga røykjelse av det, ei krydderblanding laga slik ein salvemakar gjer det, salta, rein og heilag.",
+    "versions": [
+      {
+        "text": "Du skal laga røykjelse av det, ei krydderblanding laga slik ein salvemaker gjer det, salta, rein og heilag.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«salvemaker» var bokmålsform. På nynorsk endar ordet på «-makar»: «salvemakar».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 2,

@@ -27,13 +27,20 @@
     "bookId": 3,
     "chapterId": 13,
     "verseId": 4,
-    "text": "Men dersom den lyse flekken på huda ikkje ser ut til å gå djupare enn huda, og håret ikkje har vorte kvitt, skal presten halda han innestengt i sju dagar.",
+    "text": "Men dersom den lyse flekken på huda er kvit, men ikkje ser ut til å gå djupare enn huda, og håret ikkje har vorte kvitt, skal presten halda han innestengd i sju dagar.",
     "versions": [
       {
         "text": "Men dersom den lyse flekken på huda ikkje ser ut til å gå djupare enn huda, og håret ikkje har vorte kvitt, skal presten halda den sjuke innestengt i sju dagar.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Originalen seier ikkje at vedkomande er sjuk – det er nettopp det som er under vurdering. 'Den sjuke' legg til ein karakteristikk som ikkje finst i originalteksten. 'Han' er meir nøytralt og korrekt."
+      },
+      {
+        "text": "Men dersom den lyse flekken på huda ikkje ser ut til å gå djupare enn huda, og håret ikkje har vorte kvitt, skal presten halda han innestengt i sju dagar.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Den lyse flekken på huda ikkje ser ut» utelét at grunnteksten seier at flekken er kvit. «Innestengt» er inkjekjønn og skal rette seg etter «han»: «innestengd».",
+        "alternative": false
       }
     ]
   },
@@ -41,7 +48,16 @@
     "bookId": 3,
     "chapterId": 13,
     "verseId": 5,
-    "text": "På den sjuande dagen skal presten undersøkja han. Dersom flekken ser ut til å vera uendra og ikkje har spreidd seg på huda, skal presten halda han innestengt i sju dagar til."
+    "text": "På den sjuande dagen skal presten undersøkja han. Dersom flekken ser ut til å vera uendra og ikkje har spreidd seg på huda, skal presten halda han innestengd i sju dagar til.",
+    "versions": [
+      {
+        "text": "På den sjuande dagen skal presten undersøkja han. Dersom flekken ser ut til å vera uendra og ikkje har spreidd seg på huda, skal presten halda han innestengt i sju dagar til.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Innestengt» er inkjekjønn, men ordet står til «han» og skal ha hankjønnsforma «innestengd».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 3,
@@ -77,7 +93,16 @@
     "bookId": 3,
     "chapterId": 13,
     "verseId": 11,
-    "text": "er det ein langvarig spedalsk sjukdom i huda. Presten skal erklæra han urein. Han treng ikkje halda han innestengt, for han er urein."
+    "text": "er det ein langvarig spedalsk sjukdom i huda. Presten skal erklæra han urein. Han treng ikkje halda han innestengd, for han er urein.",
+    "versions": [
+      {
+        "text": "er det ein langvarig spedalsk sjukdom i huda. Presten skal erklæra han urein. Han treng ikkje halda han innestengt, for han er urein.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Innestengt» er inkjekjønn, men ordet står til «han» og skal ha hankjønnsforma «innestengd».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 3,
@@ -107,13 +132,20 @@
     "bookId": 3,
     "chapterId": 13,
     "verseId": 16,
-    "text": "Men om det friske kjøtet vert borte og vert kvitt att, skal han gå til presten.",
+    "text": "Men om det friske kjøtet endrar seg og vert kvitt att, skal han gå til presten.",
     "versions": [
       {
         "text": "Men om det friske kjøtet vert borte att og vert kvitt, skal han gå til presten.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske uttrykket 'yashuv...ve-nehpakh le-lavan' tyder at det friske kjøtet vender tilbake til å verta kvitt. 'Att' bør stå ved 'kvitt' (som skildrar tilbakevending til kvitt), ikkje ved 'borte'."
+      },
+      {
+        "text": "Men om det friske kjøtet vert borte og vert kvitt att, skal han gå til presten.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Vert borte» står ikkje i grunnteksten, som seier at kjøtet endrar seg og vert kvitt. Det som er borte, kan heller ikkje verta kvitt att.",
+        "alternative": false
       }
     ]
   },
@@ -145,7 +177,16 @@
     "bookId": 3,
     "chapterId": 13,
     "verseId": 21,
-    "text": "Men dersom presten ser at det ikkje er kvitt hår der, og at flekken ikkje går djupare enn huda, men er blass, skal presten halda han innestengt i sju dagar."
+    "text": "Men dersom presten ser at det ikkje er kvitt hår der, og at flekken ikkje går djupare enn huda, men er blass, skal presten halda han innestengd i sju dagar.",
+    "versions": [
+      {
+        "text": "Men dersom presten ser at det ikkje er kvitt hår der, og at flekken ikkje går djupare enn huda, men er blass, skal presten halda han innestengt i sju dagar.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Innestengt» er inkjekjønn, men ordet står til «han» og skal ha hankjønnsforma «innestengd».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 3,
@@ -183,7 +224,16 @@
     "bookId": 3,
     "chapterId": 13,
     "verseId": 26,
-    "text": "Men dersom presten ser at det ikkje er kvitt hår på flekken, og at han ikkje går djupare enn huda, men er blass, skal presten halda han innestengt i sju dagar."
+    "text": "Men dersom presten ser at det ikkje er kvitt hår på flekken, og at han ikkje går djupare enn huda, men er blass, skal presten halda han innestengd i sju dagar.",
+    "versions": [
+      {
+        "text": "Men dersom presten ser at det ikkje er kvitt hår på flekken, og at han ikkje går djupare enn huda, men er blass, skal presten halda han innestengt i sju dagar.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Innestengt» er inkjekjønn, men ordet står til «han» og skal ha hankjønnsforma «innestengd».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 3,
@@ -221,7 +271,16 @@
     "bookId": 3,
     "chapterId": 13,
     "verseId": 31,
-    "text": "Men dersom presten ser at flekken med skurv ikkje går djupare enn huda, og det ikkje er svart hår der, skal presten halda den sjuke innestengt i sju dagar."
+    "text": "Men dersom presten ser at flekken med skurv ikkje går djupare enn huda, og det ikkje er svart hår der, skal presten halda den sjuke innestengd i sju dagar.",
+    "versions": [
+      {
+        "text": "Men dersom presten ser at flekken med skurv ikkje går djupare enn huda, og det ikkje er svart hår der, skal presten halda den sjuke innestengt i sju dagar.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Innestengt» er inkjekjønn, men ordet står til «den sjuke» og skal ha forma «innestengd».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 3,
@@ -233,7 +292,16 @@
     "bookId": 3,
     "chapterId": 13,
     "verseId": 33,
-    "text": "skal han raka seg, men ikkje raka der skurven er. Presten skal halda han innestengt i sju dagar til."
+    "text": "skal han raka seg, men ikkje raka der skurven er. Presten skal halda han innestengd i sju dagar til.",
+    "versions": [
+      {
+        "text": "skal han raka seg, men ikkje raka der skurven er. Presten skal halda han innestengt i sju dagar til.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Innestengt» er inkjekjønn, men ordet står til «han» og skal ha hankjønnsforma «innestengd».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 3,
@@ -263,7 +331,16 @@
     "bookId": 3,
     "chapterId": 13,
     "verseId": 38,
-    "text": "Når ein mann eller ei kvinne har lyse flekkar på huda,"
+    "text": "Når ein mann eller ei kvinne har lyse, kvite flekkar på huda,",
+    "versions": [
+      {
+        "text": "Når ein mann eller ei kvinne har lyse flekkar på huda,",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Lyse flekkar» utelét at grunnteksten uttrykkeleg seier at flekkane er kvite.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 3,
@@ -399,7 +476,16 @@
     "bookId": 3,
     "chapterId": 13,
     "verseId": 56,
-    "text": "Men dersom presten ser at flekken har vorte blassare etter vaskinga, skal han riva det ut av klesplagget, lêret, renninga eller innslaget."
+    "text": "Men dersom presten ser at flekken har vorte blassare etter vaskinga, skal han riva flekken ut av klesplagget, lêret, renninga eller innslaget.",
+    "versions": [
+      {
+        "text": "Men dersom presten ser at flekken har vorte blassare etter vaskinga, skal han riva det ut av klesplagget, lêret, renninga eller innslaget.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «riva det ut» viste «det» til hankjønnsordet «flekken» og hadde dermed feil kjønn. No står «flekken» i staden, så det er klart kva som skal rivast ut.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 3,

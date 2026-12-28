@@ -1,0 +1,72 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:15:11.662Z",
+ "signature": "d822af8a83949587",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 6,
+    "quote": "gjort dette mot meg",
+    "replacement": "gjort så ille mot meg",
+    "type": "error",
+    "reason": "Grunnteksten har verbet «gjøre ondt/ille mot» (הֲרֵעֹתֶם), men oversettelsen sier bare «gjort dette» og utelater at de har voldt ham vondt."
+   },
+   {
+    "text": "nb",
+    "verseId": 6,
+    "quote": "gjort dette mot meg",
+    "replacement": "gjort så ille mot meg",
+    "type": "error",
+    "reason": "Grunnteksten sier «gjort ondt mot meg» (הֲרֵעֹתֶם); det onde er falt ut, så bebreidelsen mangler."
+   },
+   {
+    "text": "nb",
+    "verseId": 27,
+    "quote": "Har det gått godt med",
+    "replacement": "Står det bra til med",
+    "type": "error",
+    "reason": "Josef spør hvordan faren har det nå, ikke hvordan det har gått; tiden er endret fra nåtid til fortid."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 29,
+    "quote": "son til mor hans",
+    "replacement": "son til mor si",
+    "type": "grammar",
+    "reason": "Eigaren er subjektet (Josef), så det må vera refleksivt eigedomsord, slik som i «bror sin»; «mor» er hokjønn og gjev «si»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 6,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Israel sa: «Hvorfor har dere gjort så ille mot meg og fortalt mannen at dere har en bror til?»",
+   "type": "error",
+   "reason": "«gjort dette mot meg» utelot at Israel sier de har gjort ondt mot ham. Grunntekstens verb betyr «gjøre ille mot», og bebreidelsen er nå med.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 29,
+   "confirmed": [
+    4
+   ],
+   "verse": "Då han såg opp og fekk auge på Benjamin, bror sin, son til mor si, sa han: «Er dette den yngste broren dykkar som de fortalde meg om?» Og han sa: «Måtte Gud vera deg nådig, son min.»",
+   "type": "grammar",
+   "reason": "I «son til mor hans» viser eigedomsordet til Josef, som er subjektet i setninga. Då skal det heita «mor si», slik det alt står «bror sin» i same setninga.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 27: «Har det gått godt med» → «Står det bra til med»: Josef spør hvordan faren har det nå, ikke hvordan det har gått; tiden er endret fra nåtid til fortid."
+ ],
+ "appliedAt": "2026-12-28T14:15:11.670Z",
+ "appliedSignature": "dd28278f27c7807b"
+}

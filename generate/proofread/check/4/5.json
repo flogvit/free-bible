@@ -1,0 +1,207 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:24:37.665Z",
+ "signature": "1b2cb05aadce60e3",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "vedkjenna synda si",
+    "replacement": "vedkjenna seg synda dei har gjort",
+    "type": "grammar",
+    "reason": "Verbet er refleksivt på nynorsk (vedkjenna seg), og leddet «som dei har gjort» i grunnteksten manglar."
+   },
+   {
+    "verseId": 14,
+    "quote": "ei åndsgiving av sjalusi",
+    "replacement": "ei ånd av sjalusi",
+    "type": "error",
+    "reason": "«Åndsgiving» er ikkje eit nynorsk ord; hebraisk «ruach» tyder her «ånd»."
+   },
+   {
+    "verseId": 15,
+    "quote": "bygg-mjøl",
+    "replacement": "byggmjøl",
+    "type": "grammar",
+    "reason": "Samansetninga skal skrivast i eitt ord utan bindestrek."
+   },
+   {
+    "verseId": 25,
+    "quote": "sveipa offeret",
+    "replacement": "svinga offeret",
+    "type": "error",
+    "reason": "Hebraisk «henif» tyder å svinga offeret fram og tilbake, medan «sveipa» helst tyder å svøpa inn eller feia."
+   },
+   {
+    "verseId": 30,
+    "quote": "ei åndsgiving av sjalusi",
+    "replacement": "ei ånd av sjalusi",
+    "type": "error",
+    "reason": "«Åndsgiving» er ikkje eit nynorsk ord; hebraisk «ruach» tyder her «ånd»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "vedkjenna synda si",
+    "replacement": "vedkjenna seg synda dei har gjort",
+    "type": "error",
+    "reason": "Leddet «som dei har gjort» i grunnteksten manglar, og verbet heiter «vedkjenna seg»."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "ei åndsgiving av sjalusi",
+    "replacement": "ei ånd av sjalusi",
+    "type": "error",
+    "reason": "«Åndsgiving» er eit oppdikta ord; grunnteksten har «ånd av sjalusi»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "bygg-mjøl",
+    "replacement": "byggmjøl",
+    "type": "grammar",
+    "reason": "Samansetjinga skal skrivast i eitt ord utan bindestrek."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "sjalusioofferet",
+    "replacement": "sjalusiofferet",
+    "type": "grammar",
+    "reason": "Skrivefeil med dobbel o."
+   },
+   {
+    "text": "nn",
+    "verseId": 24,
+    "quote": "som fører forbanning",
+    "replacement": "som fører med seg forbanning",
+    "type": "grammar",
+    "reason": "«Med seg» manglar i det faste uttrykket «føra med seg»."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "sveipa",
+    "replacement": "svinga",
+    "type": "error",
+    "reason": "«Sveipa» tyder å svøpa eller feia, medan grunnteksten seier at offeret skal svingast framfor Herren."
+   },
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "og ho har vorte urein",
+    "replacement": "og om ho har vorte urein",
+    "type": "error",
+    "reason": "Vilkåret «om» i grunnteksten manglar, så det vert framstilt som gjeve at ho er urein."
+   },
+   {
+    "text": "nn",
+    "verseId": 30,
+    "quote": "ei åndsgiving av sjalusi",
+    "replacement": "ei ånd av sjalusi",
+    "type": "error",
+    "reason": "«Åndsgiving» er eit oppdikta ord; grunnteksten har «ånd av sjalusi»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Dei skal vedkjenna seg synda dei har gjort. Den som har gjort urett, skal gje full erstatning og leggja til ein femtedel og gje det til den han har synda mot.",
+   "type": "error",
+   "reason": "I «vedkjenna synda si» mangla «seg», for verbet heiter «vedkjenna seg». Leddet «som dei har gjort» i grunnteksten var òg utelate.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "og det kjem over han ei ånd av sjalusi så han vert sjalu på kona si, anten ho verkeleg har vorte urein, eller ho ikkje har vorte urein,",
+   "type": "error",
+   "reason": "«Åndsgiving» er ikkje eit vanleg norsk ord og gjev feil meining. Grunnteksten har «ånd av sjalusi».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "då skal mannen føra kona si til presten. Han skal ta med eit offer for henne: ein tiandedel efa byggmjøl. Han skal ikkje hella olje over det eller leggja røykjelse på det, for det er eit sjalusioffer, eit minneoffer som kallar skuld til minne.",
+   "type": "grammar",
+   "reason": "«Bygg-mjøl» var skrive med bindestrek. Ordet skal skrivast samanhengande: «byggmjøl».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    7
+   ],
+   "verse": "Presten skal stilla kvinna framfor Herren og løysa opp håret hennar. Han skal leggja minneofferet i hendene hennar, det er sjalusiofferet. I handa si skal presten halda det bitre vatnet som fører med seg forbanning.",
+   "type": "grammar",
+   "reason": "«Sjalusioofferet» var ein skrivefeil med ein o for mykje. Rett form er «sjalusiofferet», som i vers 25.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 24,
+   "confirmed": [
+    8
+   ],
+   "verse": "Så skal han la kvinna drikka det bitre vatnet som fører med seg forbanning, og vatnet som fører med seg forbanning, skal gå inn i henne og verta bittert.",
+   "type": "grammar",
+   "reason": "I «vatnet som fører forbanning» var «med seg» falle ut. Uttrykket heiter «føra med seg», som tidlegare i same verset.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Presten skal ta sjalusiofferet frå handa til kvinna, svinga offeret framfor Herren og bera det fram til altaret.",
+   "type": "error",
+   "reason": "«Sveipa offeret» vert helst forstått som å svøpa det inn eller feia. Grunnteksten seier at presten skal svinga offeret framfor Herren.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 27,
+   "confirmed": [
+    11
+   ],
+   "verse": "Når han har late henne drikka vatnet, og om ho har vorte urein og vore utru mot mannen sin, då skal vatnet som fører med seg forbanning, gå inn i henne og verta bittert. Magen hennar skal svulma opp og hofta hennar visna, og kvinna skal verta til ei forbanning blant folket sitt.",
+   "type": "error",
+   "reason": "I «og ho har vorte urein» mangla vilkåret «om», som står i grunnteksten. Då kunne det høyrast ut som om skulda alt var gjeven.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 30,
+   "confirmed": [
+    12,
+    13
+   ],
+   "verse": "eller når det kjem ei ånd av sjalusi over ein mann så han vert sjalu på kona si. Han skal stilla kvinna framfor Herren, og presten skal gjera med henne alt som denne lova seier.",
+   "type": "error",
+   "reason": "«Åndsgiving» er ikkje eit vanleg norsk ord og gjev feil meining. Grunnteksten har «ånd av sjalusi».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:24:37.666Z",
+ "appliedSignature": "afe48472264eb23c"
+}

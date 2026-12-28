@@ -1,0 +1,109 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:19:42.485Z",
+ "signature": "162a095251d6e8a0",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 11,
+    "quote": "Herren sin Gud og sa",
+    "replacement": "Herren, sin Gud, og sa",
+    "type": "grammar",
+    "reason": "Apposisjonen «sin Gud» må ha komma foran og bak; uten komma leses «Herren sin Gud» som en eiendomskonstruksjon."
+   },
+   {
+    "verseId": 22,
+    "quote": "at det ligger til det onde",
+    "replacement": "at det er vendt mot det onde",
+    "type": "grammar",
+    "reason": "«Ligge til det onde» er ikke et gyldig norsk uttrykk; meningen er at folket er ondt eller vendt mot det onde."
+   },
+   {
+    "text": "nb",
+    "verseId": 17,
+    "quote": "lyden av folkets jubling",
+    "replacement": "lyden av folket som ropte",
+    "type": "error",
+    "reason": "Originalen sier at folket ropte eller larmet, ikke at de jublet, og jubel passer ikke med at Josva tror det er krig."
+   },
+   {
+    "text": "nb",
+    "verseId": 22,
+    "quote": "ligger til det onde",
+    "replacement": "ligger i det onde",
+    "type": "grammar",
+    "reason": "Feil preposisjon: uttrykket heter «ligge i det onde», ikke «ligge til det onde»."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "som du svor ved deg sjølv og sa til dei:",
+    "replacement": "som du svor til ved deg sjølv då du sa til dei:",
+    "type": "grammar",
+    "reason": "Relativsetninga heng ikkje saman: «til» manglar etter «svor» (originalen har «svor til dei»), og «dei» tek opp att «som» i same leddsetning."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "ligg til det vonde",
+    "replacement": "ligg i det vonde",
+    "type": "grammar",
+    "reason": "Feil preposisjon: uttrykket heiter «liggja i det vonde», ikkje «liggja til det vonde»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 17,
+   "confirmed": [
+    2
+   ],
+   "verse": "Da Josva hørte lyden av folket som ropte, sa han til Moses: «Det er krigslarm i leiren!»",
+   "type": "error",
+   "reason": "«Folkets jubling» sa at folket jublet, men originalen sier bare at folket ropte og larmet. Jubel passer heller ikke med at Josva tror han hører krigslarm.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 22,
+   "confirmed": [
+    4
+   ],
+   "verse": "Aron svarte: «La ikke min herres vrede flamme opp! Du vet selv hvordan dette folket er, at det ligger i det onde.",
+   "type": "grammar",
+   "reason": "«Ligger til det onde» hadde feil preposisjon. Det faste uttrykket heter «ligge i det onde».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    5
+   ],
+   "verse": "Hugs Abraham, Isak og Israel, tenarane dine, som du svor til ved deg sjølv då du sa til dei: 'Eg vil gjera etterkomarane dykkar talrike som stjernene på himmelen, og heile dette landet som eg har lova, vil eg gje til etterkomarane dykkar, og dei skal eiga det for alltid.'»",
+   "type": "grammar",
+   "reason": "I «som du svor ved deg sjølv og sa til dei» mangla «til» etter «svor», og «dei» tok opp att «som» i same leddsetning, så setninga hang ikkje saman.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    6
+   ],
+   "verse": "Aron svara: «Lat ikkje vreiden din loga, herre! Du veit sjølv korleis dette folket er, at det ligg i det vonde.",
+   "type": "grammar",
+   "reason": "«Ligg til det vonde» hadde feil preposisjon. Det faste uttrykket heiter «liggja i det vonde».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 11: «Herren sin Gud og sa» → «Herren, sin Gud, og sa»: Apposisjonen «sin Gud» må ha komma foran og bak; uten komma leses «Herren sin Gud» som en eiendomskonstruksjon.",
+  "nb 22: «at det ligger til det onde» → «at det er vendt mot det onde»: «Ligge til det onde» er ikke et gyldig norsk uttrykk; meningen er at folket er ondt eller vendt mot det onde."
+ ],
+ "appliedAt": "2026-12-28T14:19:42.487Z",
+ "appliedSignature": "96c465cb20861607"
+}

@@ -1,0 +1,107 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:16:39.813Z",
+ "signature": "611f68338a4180ec",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 6,
+    "quote": "vår Gud.»",
+    "replacement": "vår Gud.",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for Moses' tale fortsetter uavbrutt i vers 7."
+   },
+   {
+    "verseId": 7,
+    "quote": "«Froskene",
+    "replacement": "Froskene",
+    "type": "grammar",
+    "reason": "Anførselstegnet åpnes på nytt midt i Moses' tale, som begynte i vers 6."
+   },
+   {
+    "text": "nb",
+    "verseId": 6,
+    "quote": "vår Gud.»",
+    "replacement": "vår Gud.",
+    "type": "grammar",
+    "reason": "Sitatet avsluttes for tidlig, for Moses' tale fortsetter uavbrutt i vers 7."
+   },
+   {
+    "text": "nb",
+    "verseId": 7,
+    "quote": "«Froskene",
+    "replacement": "Froskene",
+    "type": "grammar",
+    "reason": "Sitatet åpnes på nytt midt i Moses' tale, som begynte i vers 6."
+   },
+   {
+    "text": "nb",
+    "verseId": 23,
+    "quote": "slik han har sagt til oss",
+    "replacement": "slik han sier til oss",
+    "type": "error",
+    "reason": "Grunnteksten har imperfektum (יֹאמַר), altså det Herren sier eller vil si, ikke noe han allerede har sagt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 10,
+    "quote": "ei fæl stank",
+    "replacement": "ein fæl stank",
+    "type": "grammar",
+    "reason": "«Stank» er hankjønn på nynorsk, så artikkelen skal vera «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "ei fæl stank",
+    "replacement": "ein fæl stank",
+    "type": "grammar",
+    "reason": "«Stank» er hankjønn på nynorsk og skal ha artikkelen «ein»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 6,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Han svarte: «I morgen.» Da sa Moses: «Det skal skje som du sier, så du kan vite at det ikke finnes noen som Herren, vår Gud.",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «vår Gud.» lukket talen for tidlig. Moses taler videre i vers 7, og sitatet skal først avsluttes der.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 7,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Froskene skal vike fra deg og husene dine, fra tjenerne dine og folket ditt. Bare i Nilen skal de bli igjen.»",
+   "type": "grammar",
+   "reason": "Anførselstegnet foran «Froskene» åpnet sitatet på nytt midt i Moses' tale. Talen begynner i vers 6 og fortsetter uten avbrudd.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Dei samla dei saman i store haugar, og det vart ein fæl stank over landet.",
+   "type": "grammar",
+   "reason": "Det stod «ei fæl stank», men «stank» er hankjønn på nynorsk og skal ha artikkelen «ein».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 23: «slik han har sagt til oss» → «slik han sier til oss»: Grunnteksten har imperfektum (יֹאמַר), altså det Herren sier eller vil si, ikke noe han allerede har sagt."
+ ],
+ "appliedAt": "2026-12-28T14:16:39.814Z",
+ "appliedSignature": "694e82eb4614e21f"
+}

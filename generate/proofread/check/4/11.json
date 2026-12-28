@@ -1,0 +1,183 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:25:22.711Z",
+ "signature": "58e7b2dbcff1ddbe",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 1,
+    "quote": "Folket klaget og det lød",
+    "replacement": "Folket klaget, og det lød",
+    "type": "grammar",
+    "reason": "Det mangler komma mellom to helsetninger som er bundet sammen med «og»."
+   },
+   {
+    "verseId": 4,
+    "quote": "begynte å gråte og sa",
+    "replacement": "begynte å gråte igjen og sa",
+    "type": "error",
+    "reason": "Det hebraiske «vajjasjuvu» (igjen, på nytt) er utelatt; israelittene gråt på nytt."
+   },
+   {
+    "text": "nb",
+    "verseId": 4,
+    "quote": "begynte å gråte",
+    "replacement": "begynte igjen å gråte",
+    "type": "error",
+    "reason": "«Igjen» mangler: grunnteksten har וַיָּשֻׁבוּ וַיִּבְכּוּ, «de gråt på nytt»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 31,
+    "quote": "ein dagsreise",
+    "replacement": "ei dagsreise",
+    "type": "grammar",
+    "reason": "«Reise» er hokjønn i nynorsk, så artikkelen skal vera «ei», ikkje «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "tok òg til å gråta",
+    "replacement": "tok òg til å gråta på nytt",
+    "type": "error",
+    "reason": "«På nytt» mangler: grunnteksten har וַיָּשֻׁבוּ וַיִּבְכּוּ, «de gråt igjen»."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "eta?»",
+    "replacement": "eta?",
+    "type": "grammar",
+    "reason": "Sitatet lukkes for tidlig, for folkets tale fortsetter til og med vers 6."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "berre manna.",
+    "replacement": "berre manna.»",
+    "type": "grammar",
+    "reason": "Avsluttende anførselstegn mangler der folkets tale slutter."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "på meg?»",
+    "replacement": "på meg?",
+    "type": "grammar",
+    "reason": "Sitatet lukkes for tidlig, for Moses' tale fortsetter til og med vers 15."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "ei fostermor",
+    "replacement": "ein fosterfar",
+    "type": "error",
+    "reason": "Feil kjønn: הָאֹמֵן er hankjønn og betyr fosterfar eller pleier, ikke fostermor."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "ulukke!",
+    "replacement": "ulukke!»",
+    "type": "grammar",
+    "reason": "Avsluttende anførselstegn mangler der Moses' tale slutter."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1
+   ],
+   "verse": "Folket klaget, og det lød ondt i Herrens ører. Da Herren hørte det, ble hans vrede opptent, og Herrens ild brøt ut blant dem og fortærte utkanten av leiren.",
+   "type": "grammar",
+   "reason": "Det manglet komma mellom de to helsetningene i «Folket klaget og det lød ondt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 4,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Blandingsfolket som var iblant dem, ble grepet av begjær, og også Israels barn begynte å gråte igjen og sa: «Hvem kan gi oss kjøtt å spise?",
+   "type": "error",
+   "reason": "«Begynte å gråte» utelot at de gråt på nytt. Den hebraiske teksten sier at israelittene gråt igjen.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 4,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Blandingsfolket som var mellom dei, fekk sterkt begjær, og israelittane tok òg til å gråta på nytt og sa: «Kven kan gje oss kjøt å eta?",
+   "type": "error",
+   "reason": "«Tok òg til å gråta» utelét at dei gret på nytt, slik den hebraiske teksten seier. Hermeteiknet etter «eta?» stod for tidleg, for folket talar vidare til og med vers 6.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    6
+   ],
+   "verse": "Men no er sjela vår uttørka. Det finst ingenting, vi ser berre manna.»",
+   "type": "grammar",
+   "reason": "Det mangla hermeteikn etter «berre manna.», der talen til folket sluttar.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    7
+   ],
+   "verse": "Moses sa til Herren: «Kvifor har du handla så vondt mot tenaren din? Kvifor har eg ikkje funne nåde for augo dine, sidan du legg børa med heile dette folket på meg?",
+   "type": "grammar",
+   "reason": "Hermeteiknet etter «på meg?» stod for tidleg, for Moses talar vidare til og med vers 15.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    8
+   ],
+   "verse": "Var det eg som vart med barn med heile dette folket? Var det eg som fødde det? For du seier til meg: Ber det ved barmen din, slik ein fosterfar ber eit diebarn, til det landet du lova fedrane deira med eid.",
+   "type": "error",
+   "reason": "«Ei fostermor» var feil, for det hebraiske ordet er hankjønn og tyder fosterfar.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    9
+   ],
+   "verse": "Om du vil fara slik med meg, så drep meg heller med ein gong, om eg har funne nåde for augo dine. Lat meg sleppa å sjå mi eiga ulukke!»",
+   "type": "grammar",
+   "reason": "Det mangla hermeteikn etter «mi eiga ulukke!», der talen til Moses sluttar.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 31,
+   "confirmed": [
+    10
+   ],
+   "verse": "Då fór ein vind ut frå Herren og dreiv vaktlar inn frå havet. Han let dei falla ned over leiren, ei dagsreise på kvar side, rundt heile leiren, og dei låg to alner høgt over marka.",
+   "type": "grammar",
+   "reason": "«Ein dagsreise» hadde feil kjønn. «Dagsreise» er hokjønn på nynorsk og skal ha «ei».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:25:22.712Z",
+ "appliedSignature": "dff9a49b261bfe8f"
+}

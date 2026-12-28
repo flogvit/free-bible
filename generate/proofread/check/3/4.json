@@ -1,0 +1,99 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:21:16.004Z",
+ "signature": "b2449edbfcf62419",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 13,
+    "quote": "Herrens bud som ikke skal gjøres",
+    "replacement": "Herrens bud, noe som ikke skal gjøres",
+    "type": "error",
+    "reason": "Setningen sier at budene ikke skal gjøres, mens grunnteksten mener det som budene forbyr."
+   },
+   {
+    "text": "nb",
+    "verseId": 23,
+    "quote": "når synden han",
+    "replacement": "eller synden han",
+    "type": "error",
+    "reason": "Grunnteksten har «eller» (או), et alternativ til vers 22, ikke «når»."
+   },
+   {
+    "text": "nb",
+    "verseId": 28,
+    "quote": "når synden han",
+    "replacement": "eller synden han",
+    "type": "error",
+    "reason": "Grunnteksten har «eller» (או), et alternativ til vers 27, ikke «når»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 22,
+    "quote": "frå Herren sin Gud",
+    "replacement": "frå Herren, sin Gud,",
+    "type": "error",
+    "reason": "Utan komma tyder «Herren sin Gud» «Guden til Herren», medan grunnteksten seier «Herren, hans Gud»."
+   },
+   {
+    "verseId": 35,
+    "quote": "ildoffer",
+    "replacement": "eldoffer",
+    "type": "grammar",
+    "reason": "«Ild» er bokmål; på nynorsk heiter det «eld», altså «eldoffer»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "røykjelsesaltaret som står",
+    "replacement": "røykjelsesaltaret med velluktande røykjelse, som står",
+    "type": "error",
+    "reason": "Grunnteksten har «den velluktende røkelsen» (קטרת הסמים); leddet «velluktende» er utelatt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 13,
+   "confirmed": [
+    1
+   ],
+   "verse": "Hvis hele Israels menighet synder av vanvare og saken er skjult for forsamlingens øyne, og de gjør noe mot et av Herrens bud, noe som ikke skal gjøres, så de pådrar seg skyld –",
+   "type": "error",
+   "reason": "«Herrens bud som ikke skal gjøres» kunne forstås som at selve budene ikke skal holdes. Meningen er at de gjør noe som Herrens bud forbyr, slik det også står i vers 22 og 27.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    4
+   ],
+   "verse": "Presten skal stryka noko av blodet på horna på røykjelsesaltaret med den velluktande røykjelsen, som står framfor Herren i møteteltet. Resten av blodet frå oksen skal han hella ut ved foten av brennofferaltaret, som står ved inngangen til møteteltet.",
+   "type": "error",
+   "reason": "Grunnteksten talar om altaret for «den velluktande røykjelsen», men den gamle teksten hadde berre «røykjelsesaltaret». Ordet om at røykjelsen er velluktande, var utelate.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 35,
+   "confirmed": [
+    6
+   ],
+   "verse": "Alt feittet skal han ta bort, slik feittet blir teke bort frå lammet til fredsoffer. Presten skal brenna det på altaret saman med Herrens eldoffer. Slik skal presten gjera soning for han for synda han har gjort, og han skal få tilgjeving.»",
+   "type": "grammar",
+   "reason": "«ildoffer» er laga av bokmålsordet «ild». På nynorsk heiter det «eld», som i vers 12, og difor «eldoffer».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 23: «når synden han» → «eller synden han»: Grunnteksten har «eller» (או), et alternativ til vers 22, ikke «når».",
+  "nb 28: «når synden han» → «eller synden han»: Grunnteksten har «eller» (או), et alternativ til vers 27, ikke «når».",
+  "nn 22: «frå Herren sin Gud» → «frå Herren, sin Gud,»: Utan komma tyder «Herren sin Gud» «Guden til Herren», medan grunnteksten seier «Herren, hans Gud»."
+ ],
+ "appliedAt": "2026-12-28T14:21:16.009Z",
+ "appliedSignature": "53638d54690da76c"
+}

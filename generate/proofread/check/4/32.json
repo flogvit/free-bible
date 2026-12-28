@@ -1,0 +1,160 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:27:43.079Z",
+ "signature": "5f390e7e26394f72",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 12,
+    "quote": "kenissitten",
+    "replacement": "kenisitten",
+    "type": "grammar",
+    "reason": "Feilstavet folkenavn; den etablerte norske formen er «kenisitten» med én s."
+   },
+   {
+    "verseId": 17,
+    "quote": "væpne oss og gå",
+    "replacement": "væpne oss i hast og gå",
+    "type": "error",
+    "reason": "Det hebraiske ordet חֻשִׁים («i hast, skyndsomt») er utelatt."
+   },
+   {
+    "verseId": 28,
+    "quote": "overhodene for stammene i Israel",
+    "replacement": "overhodene for familiene i Israels stammer",
+    "type": "error",
+    "reason": "Ordet אֲבוֹת («fedrene», det vil si familiene) er utelatt; det gjelder familieoverhodene i stammene, ikke stammeoverhodene."
+   },
+   {
+    "verseId": 33,
+    "quote": "halvparten av Manasses stamme, Josefs sønn",
+    "replacement": "halve stammen til Manasse, Josefs sønn",
+    "type": "grammar",
+    "reason": "Apposisjonen «Josefs sønn» knytter seg grammatisk til «stamme» i stedet for til Manasse."
+   },
+   {
+    "verseId": 39,
+    "quote": "Makirs barn, Manasses sønn, dro",
+    "replacement": "Barna til Makir, Manasses sønn, dro",
+    "type": "grammar",
+    "reason": "Apposisjonen «Manasses sønn» knytter seg grammatisk til «barn» i stedet for til Makir."
+   },
+   {
+    "text": "nb",
+    "verseId": 12,
+    "quote": "kenissitten",
+    "replacement": "kenisitten",
+    "type": "grammar",
+    "reason": "Folkenavnet er feilstavet; det skrives med én s i midten: kenisitten."
+   },
+   {
+    "text": "nb",
+    "verseId": 17,
+    "quote": "væpne oss og gå",
+    "replacement": "væpne oss i hast og gå",
+    "type": "error",
+    "reason": "Ordet חֻשִׁים («i hast») er utelatt; nynorskteksten har det med."
+   },
+   {
+    "text": "nb",
+    "verseId": 28,
+    "quote": "overhodene for stammene i Israel",
+    "replacement": "overhodene for slektene i Israels stammer",
+    "type": "error",
+    "reason": "Leddet אֲבוֹת (fedrehusene, slektene) er utelatt; det gjelder overhodene for slektene i stammene, ikke stammeoverhodene."
+   },
+   {
+    "text": "nb",
+    "verseId": 39,
+    "quote": "Makirs barn, Manasses sønn, dro",
+    "replacement": "Barna til Makir, sønn av Manasse, dro",
+    "type": "grammar",
+    "reason": "Apposisjonen «Manasses sønn» knytter seg til «barn» i stedet for til Makir, så setningen får feil samsvar."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 39,
+    "quote": "amorearane",
+    "replacement": "amorittane",
+    "type": "error",
+    "reason": "Same folkenamn (הָאֱמֹרִי) er omsett med «amorittar-» i vers 33, så «amorearane» høyrest ut som eit anna folk."
+   },
+   {
+    "text": "nn",
+    "verseId": 39,
+    "quote": "amorearane",
+    "replacement": "amorittane",
+    "type": "error",
+    "reason": "Folkenamnet er feil; הָאֱמֹרִי er amorittane, slik òg vers 33 har «amorittarkongen»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Unntaket er kenisitten Kaleb, sønn av Jefunne, og Josva, sønn av Nun, for de fulgte Herren helt.»",
+   "type": "grammar",
+   "reason": "Folkenavnet var feilstavet «kenissitten». Den etablerte norske formen er «kenisitten», med én s i midten.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 28,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Moses ga påbud om dem til presten Elasar, Josva, sønn av Nun, og overhodene for slektene i Israels stammer.",
+   "type": "error",
+   "reason": "«Overhodene for stammene i Israel» utelot det hebraiske ordet for fedrene, det vil si fedrehusene eller slektene. Det gjelder overhodene for slektene i stammene, ikke stammenes egne overhoder.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 33,
+   "confirmed": [
+    7
+   ],
+   "verse": "Moses ga dem – Gads barn, Rubens barn og halvparten av stammen til Manasse, Josefs sønn – riket til Sihon, amorittenes konge, og riket til Og, kongen i Basan: landet med byene og områdene rundt byene i landet.",
+   "type": "grammar",
+   "reason": "I «Manasses stamme, Josefs sønn» knyttet «Josefs sønn» seg til stammen i stedet for til Manasse. Nå står tillegget rett etter navnet det hører til.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 39,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Barna til Makir, sønn av Manasse, dro til Gilead og inntok det, og de drev ut amorittene som bodde der.",
+   "type": "grammar",
+   "reason": "I «Makirs barn, Manasses sønn, dro» knyttet «Manasses sønn» seg til barna i stedet for til Makir. Det er Makir som er sønn av Manasse.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 39,
+   "confirmed": [
+    10,
+    11
+   ],
+   "verse": "Sønene til Makir, son til Manasse, gjekk til Gilead og tok det, og dei dreiv ut amorittane som budde der.",
+   "type": "error",
+   "reason": "«Amorearane» er ikkje det vanlege norske namnet på dette folket og høyrdest ut som eit anna folk enn i vers 33, der det står «amorittarkongen». Det er same folkenamnet på hebraisk, og det heiter «amorittane».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 17: «væpne oss og gå» → «væpne oss i hast og gå»: Det hebraiske ordet חֻשִׁים («i hast, skyndsomt») er utelatt.",
+  "nb 17: «væpne oss og gå» → «væpne oss i hast og gå»: Ordet חֻשִׁים («i hast») er utelatt; nynorskteksten har det med."
+ ],
+ "appliedAt": "2026-12-28T14:27:43.085Z",
+ "appliedSignature": "60e48066568d7e1f"
+}

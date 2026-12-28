@@ -1,0 +1,88 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:13:20.709Z",
+ "signature": "bfa43f7170c86aab",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 22,
+    "quote": "en gull-nesering",
+    "replacement": "en nesering av gull",
+    "type": "grammar",
+    "reason": "Vanlige sammensetninger skrives ikke med bindestrek; det heter «gullnesering» eller «nesering av gull»."
+   },
+   {
+    "verseId": 31,
+    "quote": "klart og det er plass",
+    "replacement": "klart, og det er plass",
+    "type": "grammar",
+    "reason": "Det mangler komma mellom to helsetninger som er bundet sammen med «og»."
+   },
+   {
+    "text": "nb",
+    "verseId": 22,
+    "quote": "gull-nesering",
+    "replacement": "gullnesering",
+    "type": "grammar",
+    "reason": "Sammensetningen skrives i ett ord uten bindestrek."
+   },
+   {
+    "text": "nb",
+    "verseId": 22,
+    "quote": "to armringer",
+    "replacement": "to armringer til armene hennes",
+    "type": "error",
+    "reason": "Leddet «עַל־יָדֶיהָ» (til hendene/armene hennes) er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 33,
+    "quote": "Dei sa: «Tal!»",
+    "replacement": "Laban sa: «Tal!»",
+    "type": "error",
+    "reason": "Grunnteksten har eintal (וַיֹּאמֶר, «han sa»), altså Laban, ikkje fleirtal «dei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 33,
+    "quote": "Dei sa",
+    "replacement": "Han sa",
+    "type": "error",
+    "reason": "Grunnteksten har eintal, «וַיֹּאמֶר» (han sa), ikkje fleirtal."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 22,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Da kamelene var ferdige med å drikke, tok mannen frem en gullnesering som veide en halv sekel, og to armringer av gull til armene hennes, som veide ti sekel.",
+   "type": "error",
+   "reason": "«to armringer av gull» utelot at ringene var til armene hennes, slik grunnteksten sier. «gull-nesering» skal dessuten skrives i ett ord uten bindestrek.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 31,
+   "confirmed": [
+    4
+   ],
+   "verse": "Han sa: «Kom inn, du som er velsignet av Herren! Hvorfor står du her ute? Jeg har gjort huset klart, og det er plass til kamelene.»",
+   "type": "grammar",
+   "reason": "I «klart og det er plass» manglet kommaet mellom to helsetninger som er bundet sammen med «og».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 22: «en gull-nesering» → «en nesering av gull»: Vanlige sammensetninger skrives ikke med bindestrek; det heter «gullnesering» eller «nesering av gull».",
+  "nn 33: «Dei sa: «Tal!»» → «Laban sa: «Tal!»»: Grunnteksten har eintal (וַיֹּאמֶר, «han sa»), altså Laban, ikkje fleirtal «dei».",
+  "nn 33: «Dei sa» → «Han sa»: Grunnteksten har eintal, «וַיֹּאמֶר» (han sa), ikkje fleirtal."
+ ],
+ "appliedAt": "2026-12-28T14:13:20.718Z",
+ "appliedSignature": "f390eef0cce29ba0"
+}

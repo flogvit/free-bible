@@ -1,0 +1,189 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:23:09.599Z",
+ "signature": "360cb0b09eeaece9",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 27,
+    "quote": "innvollene",
+    "replacement": "tarminnholdet",
+    "type": "error",
+    "reason": "Hebraisk «peresj» betyr møkk eller tarminnhold, ikke innvoller, som heter «qerev»."
+   },
+   {
+    "text": "nb",
+    "verseId": 13,
+    "quote": "røkelseskyen",
+    "replacement": "røkelsesskyen",
+    "type": "grammar",
+    "reason": "Sammensetningen skal ha binde-s foran «skyen»: «røkelsesskyen»."
+   },
+   {
+    "text": "nb",
+    "verseId": 27,
+    "quote": "innvollene",
+    "replacement": "møkka",
+    "type": "error",
+    "reason": "Hebraisk «peresh» betyr møkk eller tarminnhold, ikke innvoller."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "geitebukka",
+    "replacement": "geitebukkane",
+    "type": "grammar",
+    "reason": "«Bukk» er hankjønn og heiter «bukkane» i bunden form fleirtal, ikkje «bukka»."
+   },
+   {
+    "verseId": 21,
+    "quote": "vedkjenna over han",
+    "replacement": "vedkjenna seg over han",
+    "type": "grammar",
+    "reason": "Verbet «vedkjenna» er refleksivt og må ha «seg»."
+   },
+   {
+    "verseId": 22,
+    "quote": "eit aude land",
+    "replacement": "eit audt land",
+    "type": "grammar",
+    "reason": "Adjektivet «aud» skal ha inkjekjønnsforma «audt» etter «eit»."
+   },
+   {
+    "verseId": 31,
+    "quote": "ein høgtidskvile",
+    "replacement": "ei høgtidskvile",
+    "type": "grammar",
+    "reason": "«Kvile» er hokjønn på nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "geitebukka",
+    "replacement": "geitebukkane",
+    "type": "grammar",
+    "reason": "«Bukk» er hankjønn, så bestemt form flertall er «geitebukkane»."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "vedkjenna over han",
+    "replacement": "sanna over han",
+    "type": "grammar",
+    "reason": "«Vedkjenna» er refleksivt på nynorsk og kan ikke stå uten «seg»; «sanna» er rett verb for å bekjenne synder."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "eit aude land",
+    "replacement": "eit audt land",
+    "type": "grammar",
+    "reason": "Adjektivet «aud» skal ha intetkjønnsformen «audt» i ubestemt form entall."
+   },
+   {
+    "text": "nn",
+    "verseId": 28,
+    "quote": "brenn dei",
+    "replacement": "brenner dei",
+    "type": "grammar",
+    "reason": "Med objekt er «brenne» et svakt verb med presens «brenner»; «brenn» er den intransitive formen."
+   },
+   {
+    "text": "nn",
+    "verseId": 31,
+    "quote": "ein høgtidskvile",
+    "replacement": "ein sabbat, ei høgtidskvile",
+    "type": "error",
+    "reason": "Ordet «sabbat» i grunnteksten er utelatt, og «kvile» er hunkjønn og skal ha «ei»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 13,
+   "confirmed": [
+    1
+   ],
+   "verse": "Han skal legge røkelsen på ilden for Herrens ansikt, slik at røkelsesskyen skjuler nådestolen som er over vitnesbyrdet, så han ikke skal dø.",
+   "type": "grammar",
+   "reason": "«røkelseskyen» manglet binde-s. Ord på -else får s i sammensetninger, og foran «skyen» blir det to s-er: «røkelsesskyen».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 27,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Syndofferoksen og syndofferbukken, hvis blod ble båret inn i helligdommen for å gjøre soning, skal føres utenfor leiren. Der skal de brenne opp huden, kjøttet og møkka med ild.",
+   "type": "error",
+   "reason": "«innvollene» sa noe annet enn grunnteksten. Det hebraiske ordet «peresj» betyr møkk, det som er inne i tarmene, ikke selve innvollene.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Så skal han ta dei to geitebukkane og stilla dei fram for Herrens andlet ved inngangen til møteteltet.",
+   "type": "grammar",
+   "reason": "«geitebukka» var feil bøying. «Bukk» er hankjønn og heiter «bukkane» i bunden form fleirtal.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Aron skal leggja begge hendene sine på hovudet til den levande bukken og sanna over han all misgjerning og alle lovbrot og alle synder som Israels born har gjort. Han skal leggja dei på hovudet til bukken og senda han ut i øydemarka med ein mann som er utpeikt til det.",
+   "type": "grammar",
+   "reason": "«vedkjenna over han» var feil, for «vedkjenna» må ha «seg» på nynorsk. «Sanna» er det rette og enklaste ordet for å vedgå synder.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Bukken skal bera all misgjerning deira med seg til eit audt land. Han skal sleppa bukken laus i øydemarka.",
+   "type": "grammar",
+   "reason": "«eit aude land» hadde feil form av adjektivet. Etter «eit» skal «aud» ha inkjekjønnsforma «audt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 28,
+   "confirmed": [
+    10
+   ],
+   "verse": "Den som brenner dei, skal vaska kleda sine og bada kroppen i vatn. Etterpå kan han koma inn i leiren.",
+   "type": "grammar",
+   "reason": "«brenn dei» hadde feil presensform. Når nokon brenner noko, er verbet svakt og heiter «brenner»; «brenn» høyrer til det som sjølv står i brann.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 31,
+   "confirmed": [
+    11,
+    12
+   ],
+   "verse": "Det skal vera ein sabbat, ei høgtidskvile for dykk, og de skal fasta. Det er ei evig ordning.",
+   "type": "error",
+   "reason": "«ein høgtidskvile» utelét ordet «sabbat», som står i grunnteksten. I tillegg er «kvile» hokjønn og skal ha «ei».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:23:09.601Z",
+ "appliedSignature": "25b5a906f8f6f46e"
+}

@@ -1,0 +1,50 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:18:08.019Z",
+ "signature": "aa8864c4cbac8353",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 4,
+    "quote": "éin for kvar",
+    "replacement": "éi for kvar",
+    "type": "grammar",
+    "reason": "«Støtte» (steinstøtte) er hokjønn, så talordet må vera «éi», ikkje «éin»."
+   },
+   {
+    "verseId": 6,
+    "quote": "skvetta han",
+    "replacement": "skvette han",
+    "type": "grammar",
+    "reason": "Det transitive verbet «skvetta» er e-verb og heiter «skvette» i preteritum."
+   },
+   {
+    "verseId": 8,
+    "quote": "skvetta det",
+    "replacement": "skvette det",
+    "type": "grammar",
+    "reason": "Det transitive verbet «skvetta» er e-verb og heiter «skvette» i preteritum."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 4,
+   "confirmed": [
+    1
+   ],
+   "verse": "Moses skreiv ned alle orda frå Herren. Tidleg om morgonen bygde han eit altar nedanfor fjellet og reiste tolv steinstøtter, éi for kvar av dei tolv stammane i Israel.",
+   "type": "grammar",
+   "reason": "«Steinstøtte» er hokjønn, men teksten hadde hankjønnsforma «éin for kvar». Det rette er «éi for kvar».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 6: «skvetta han» → «skvette han»: Det transitive verbet «skvetta» er e-verb og heiter «skvette» i preteritum.",
+  "nn 8: «skvetta det» → «skvette det»: Det transitive verbet «skvetta» er e-verb og heiter «skvette» i preteritum."
+ ],
+ "appliedAt": "2026-12-28T14:18:08.020Z",
+ "appliedSignature": "ffae1d06e34c5256"
+}

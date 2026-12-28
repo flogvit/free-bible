@@ -1,0 +1,96 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:14:07.115Z",
+ "signature": "67e24c4a85e22ce5",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 21,
+    "quote": "lysa på meg",
+    "replacement": "ta vel imot meg",
+    "type": "error",
+    "reason": "Hebraisk «lyfta andletet mitt» tyder å ta nådig imot nokon; «lysa på meg» gjev ikkje denne meininga."
+   },
+   {
+    "verseId": 23,
+    "quote": "vadestedet",
+    "replacement": "vadestaden",
+    "type": "grammar",
+    "reason": "«Vadestedet» er bokmål; på nynorsk heiter det «vadestad», hankjønn, i bunden form «vadestaden»."
+   },
+   {
+    "verseId": 26,
+    "quote": "brota",
+    "replacement": "braut",
+    "type": "grammar",
+    "reason": "«Brota» er ikkje ei gyldig preteritumsform; det sterke verbet «bryta» heiter «braut» i preteritum."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "lysa på meg",
+    "replacement": "ta vel imot meg",
+    "type": "error",
+    "reason": "Grunnteksten «løfte ansiktet mitt» betyr å ta nådig imot, ikke å lyse på noen."
+   },
+   {
+    "text": "nn",
+    "verseId": 23,
+    "quote": "vadestedet",
+    "replacement": "vadestaden",
+    "type": "grammar",
+    "reason": "«Vadestedet» er bokmål; på nynorsk heter det «vadestaden»."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "tok til å bryta med han",
+    "replacement": "braut med han",
+    "type": "error",
+    "reason": "Grunnteksten sier at mannen kjempet med ham helt til daggry, ikke at han begynte å gjøre det."
+   },
+   {
+    "text": "nn",
+    "verseId": 26,
+    "quote": "medan dei brota",
+    "replacement": "medan dei braut",
+    "type": "grammar",
+    "reason": "Preteritum av det sterke verbet «bryta» er «braut»; «brota» er feil bøyning."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "De skal òg seia: 'Sjå, tenaren din Jakob kjem etter oss.'» For han tenkte: «Eg vil mildna andletet hans med gåva som går føre meg. Når eg så ser andletet hans, vil han kanskje ta vel imot meg.»",
+   "type": "error",
+   "reason": "«Lysa på meg» gav feil meining. Grunnteksten har uttrykket «lyfta andletet mitt», som tyder å ta vel imot nokon.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 23,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Same natta stod han opp og tok med seg dei to konene sine, dei to tenestejentene og dei elleve borna sine, og gjekk over vadestaden ved Jabbok.",
+   "type": "grammar",
+   "reason": "«Vadestedet» er bokmål. På nynorsk heiter det «vadestaden».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 25: «tok til å bryta med han» → «braut med han»: Grunnteksten sier at mannen kjempet med ham helt til daggry, ikke at han begynte å gjøre det.",
+  "nn 26: «brota» → «braut»: «Brota» er ikkje ei gyldig preteritumsform; det sterke verbet «bryta» heiter «braut» i preteritum.",
+  "nn 26: «medan dei brota» → «medan dei braut»: Preteritum av det sterke verbet «bryta» er «braut»; «brota» er feil bøyning."
+ ],
+ "appliedAt": "2026-12-28T14:14:07.120Z",
+ "appliedSignature": "79743efc59ddaf6d"
+}

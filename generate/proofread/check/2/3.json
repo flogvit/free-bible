@@ -1,0 +1,81 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:16:13.676Z",
+ "signature": "227f9697f4efba36",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "fra dette landet",
+    "replacement": "fra det landet",
+    "type": "error",
+    "reason": "Grunnteksten har «det landet» (hahi) om Egypt, og Gud taler ved Horeb, ikke i Egypt."
+   },
+   {
+    "text": "nb",
+    "verseId": 22,
+    "quote": "dem som bor i hennes hus",
+    "replacement": "kvinnen som bor i hennes hus",
+    "type": "error",
+    "reason": "Grunnteksten har hunkjønn entall (garat), altså én kvinne som bor i huset, ikke flere personer."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 15,
+    "quote": "slik skal eg minnast frå slekt til slekt",
+    "replacement": "slik skal dei minnast meg frå slekt til slekt",
+    "type": "error",
+    "reason": "«Eg skal minnast» tyder «eg skal hugsa», så Gud blir den som minnest, medan grunnteksten seier at det er Gud som skal bli minnest."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "slik skal eg minnast",
+    "replacement": "slik skal dei minnast meg",
+    "type": "error",
+    "reason": "«Minnast» tyder sjølv «hugsa», så setninga seier at Gud skal hugsa, ikkje at han skal bli hugsa."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 8,
+   "confirmed": [
+    1
+   ],
+   "verse": "Jeg har steget ned for å fri dem fra egypternes hånd og føre dem opp fra det landet til et godt og vidstrakt land, et land som flyter av melk og honning – til kanaaneernes, hetittenes, amorittenes, perisittenes, hevittenes og jebusittenes land.",
+   "type": "error",
+   "reason": "«Fra dette landet» ga inntrykk av at Gud talte i Egypt, men han taler ved Horeb. Grunnteksten har «det landet» om Egypt.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 22,
+   "confirmed": [
+    2
+   ],
+   "verse": "Hver kvinne skal be sin nabokvinne og kvinnen som bor i hennes hus, om sølvgjenstander, gullgjenstander og klær. Dem skal dere legge på sønnene og døtrene deres. Slik skal dere plyndre egypterne.»",
+   "type": "error",
+   "reason": "«Dem som bor i hennes hus» sa at det gjaldt alle i huset. Grunnteksten har hunkjønn entall og taler om en kvinne som bor der.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Gud sa vidare til Moses: «Slik skal du seia til israelittane: Herren, Gud til fedrane dykkar, Abrahams Gud, Isaks Gud og Jakobs Gud, har sendt meg til dykk. Dette er namnet mitt til evig tid, og slik skal dei minnast meg frå slekt til slekt.",
+   "type": "error",
+   "reason": "«Slik skal eg minnast» tyder at det er Gud som skal hugsa. Grunnteksten seier at det er Gud som skal bli hugsa, frå slekt til slekt.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:16:13.680Z",
+ "appliedSignature": "cdfbba248f9278eb"
+}

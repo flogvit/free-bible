@@ -1,0 +1,152 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:16:05.894Z",
+ "signature": "2825bb626aea7e5e",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 11,
+    "quote": "sin eselføll",
+    "replacement": "sitt eselføll",
+    "type": "grammar",
+    "reason": "«Føll» er intetkjønn, så eiendomsordet må være «sitt», ikke «sin»."
+   },
+   {
+    "text": "nb",
+    "verseId": 11,
+    "quote": "sin eselføll",
+    "replacement": "sitt eselføll",
+    "type": "grammar",
+    "reason": "«Føll» er intetkjønn, så eiendomsordet skal være «sitt»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "den førstefødde",
+    "replacement": "min førstefødde",
+    "type": "error",
+    "reason": "Eigedomsordet i grunnteksten (בְּכֹרִי, «min førstefødde») er utelate."
+   },
+   {
+    "verseId": 10,
+    "quote": "herskerstaven",
+    "replacement": "herskarstaven",
+    "type": "grammar",
+    "reason": "«Hersker» er bokmål; på nynorsk heiter det «herskar»."
+   },
+   {
+    "verseId": 11,
+    "quote": "eselfolet",
+    "replacement": "eselfolen",
+    "type": "grammar",
+    "reason": "«Fole» er hankjønn på nynorsk, så bunden form er «folen»."
+   },
+   {
+    "verseId": 32,
+    "quote": "vart kjøpt frå",
+    "replacement": "vart kjøpte frå",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvarsbøyast i fleirtal etter «vart» når subjektet er «marka og hòla»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "den førstefødde",
+    "replacement": "min førstefødde",
+    "type": "error",
+    "reason": "Eiendomsordet mangler: grunnteksten har «min førstefødte» (בְּכֹרִי)."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "mi manndomsstyrke",
+    "replacement": "min manndomsstyrke",
+    "type": "grammar",
+    "reason": "«Styrke» er hankjønn på nynorsk, så eiendomsordet skal være «min»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "eselfolet",
+    "replacement": "eselfolen",
+    "type": "grammar",
+    "reason": "«Fole» er hankjønn på nynorsk, så bestemt form er «folen», ikke «folet»."
+   },
+   {
+    "text": "nn",
+    "verseId": 32,
+    "quote": "vart kjøpt",
+    "replacement": "vart kjøpte",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvarsbøyes i flertall etter «vart» når subjektet er «marka og hòla»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 11,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Han binder sitt esel til vintreet, sitt eselføll til den edle ranke. Han vasker sin kledning i vin, sin kappe i druers blod.",
+   "type": "grammar",
+   "reason": "Det sto «sin eselføll», men «føll» er intetkjønn. Derfor skal det være «sitt eselføll».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Ruben, du er min førstefødde, mi kraft og den første frukta av mi manndomsstyrke, fremst i ære og fremst i makt.",
+   "type": "error",
+   "reason": "Det stod «den førstefødde», men grunnteksten har «min førstefødde». Eigedomsordet var utelate.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    6
+   ],
+   "verse": "Kongestaven skal ikkje vika frå Juda, herskarstaven ikkje frå føtene hans, til Sjilo kjem, og folka skal lyda han.",
+   "type": "grammar",
+   "reason": "Det stod «herskerstaven», men «hersker» er bokmål. På nynorsk heiter det «herskar», og då «herskarstaven».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Han bind eselet sitt til vintreet og eselfolen til den edle ranken. Han vaskar kleda sine i vin og kappa si i druveblod.",
+   "type": "grammar",
+   "reason": "Det stod «eselfolet», men «fole» er hankjønn. Bunden form er «eselfolen».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 32,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Marka og hòla der vart kjøpte frå hetittane.»",
+   "type": "grammar",
+   "reason": "Det stod «vart kjøpt», men subjektet «Marka og hòla» er fleirtal. På nynorsk skal partisippet då bøyast: «vart kjøpte».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 3: «mi manndomsstyrke» → «min manndomsstyrke»: «Styrke» er hankjønn på nynorsk, så eiendomsordet skal være «min»."
+ ],
+ "appliedAt": "2026-12-28T14:16:05.895Z",
+ "appliedSignature": "4ee89a79e12ceb84"
+}

@@ -1,0 +1,63 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:15:41.064Z",
+ "signature": "e91aa75cdc744107",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 12,
+    "quote": "alt etter hvor mange de var",
+    "replacement": "alt etter hvor mange barn de hadde",
+    "type": "error",
+    "reason": "Grunnteksten sier «etter barna» (לְפִי הַטָּף), men barna er utelatt i oversettelsen."
+   },
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "som fremmed er hundre",
+    "replacement": "som fremmed, er hundre",
+    "type": "grammar",
+    "reason": "Det mangler komma etter den innskutte leddsetningen «jeg har levd som fremmed»."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "tallrike",
+    "replacement": "talrike",
+    "type": "grammar",
+    "reason": "«Tallrik» er bokmål; på nynorsk heter det «talrik», av «tal»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 9,
+   "confirmed": [
+    1
+   ],
+   "verse": "Jakob svarte farao: «Årene jeg har levd som fremmed, er hundre og tretti. Få og harde har mine leveår vært, og de når ikke opp til mine fedres leveår i deres utlendighet.»",
+   "type": "grammar",
+   "reason": "Det manglet komma etter leddsetningen i «Årene jeg har levd som fremmed er hundre og tretti». Det skal være komma etter en innskutt leddsetning.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 27,
+   "confirmed": [
+    3
+   ],
+   "verse": "Israel vart buande i Egypt-landet, i Gosen-området. Dei slo seg ned der, var fruktbare og vart svært talrike.",
+   "type": "grammar",
+   "reason": "«Tallrike» er bokmålsform. På nynorsk heiter det «talrike», av «tal».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 12: «alt etter hvor mange de var» → «alt etter hvor mange barn de hadde»: Grunnteksten sier «etter barna» (לְפִי הַטָּף), men barna er utelatt i oversettelsen."
+ ],
+ "appliedAt": "2026-12-28T14:15:41.071Z",
+ "appliedSignature": "70ed966168cd21a3"
+}

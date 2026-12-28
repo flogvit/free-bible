@@ -1,0 +1,107 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:18:26.081Z",
+ "signature": "dc328fb8080d50ef",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 5,
+    "quote": "kornskjul",
+    "replacement": "kornstakker",
+    "type": "grammar",
+    "reason": "«Kornskjul» er ikke et norsk ord for oppstablet korn; grunnteksten har «gadisj», altså kornstakker."
+   },
+   {
+    "text": "nb",
+    "verseId": 5,
+    "quote": "kornskjul",
+    "replacement": "kornstakker",
+    "type": "error",
+    "reason": "«Kornskjul» er ikke et etablert ord og gir feil mening; grunnteksten har oppstablet korn (kornstakk)."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "stålne",
+    "replacement": "stolne",
+    "type": "grammar",
+    "reason": "Feilstaving: partisippet av «stela» er «stolen», i bunden form «det stolne»."
+   },
+   {
+    "verseId": 25,
+    "quote": "skal du gje han den tilbake",
+    "replacement": "skal du gje ho tilbake til han",
+    "type": "grammar",
+    "reason": "«Kappa» er hokjønn og skal visast til med «ho», ikkje «den»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "det stålne",
+    "replacement": "det stolne",
+    "type": "grammar",
+    "reason": "Partisippet av «stela» heiter «stolen/stole/stolne»; «stålne» er feilstava."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "skal du gje han den tilbake",
+    "replacement": "skal du gje ho tilbake til han",
+    "type": "grammar",
+    "reason": "«Kappa» er hokjønn og skal visast til med «ho», ikkje «den»."
+   },
+   {
+    "text": "nn",
+    "verseId": 30,
+    "quote": "dyr som er rive i hel",
+    "replacement": "dyr som er rivne i hel",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvarsbøyast i fleirtal etter «dyr»: «rivne»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 5,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Når ild bryter ut og sprer seg til tornekratt, og kornstakker eller korn på rot eller hele åkeren går opp i flammer, skal den som startet brannen, betale full erstatning.",
+   "type": "error",
+   "reason": "«Kornskjul» er ikke et etablert norsk ord og kan forstås som et skjul for korn. Grunnteksten taler om høstet korn som er stablet opp, altså «kornstakker».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Om det stolne verkeleg vert funne hos han, anten det er okse, esel eller sau, og dyret framleis lever, skal han betala dobbelt tilbake.",
+   "type": "grammar",
+   "reason": "«Stålne» var feilstava. Partisippet av «stela» heiter «stolen», og i bunden form «det stolne».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 30,
+   "confirmed": [
+    7
+   ],
+   "verse": "De skal vera eit heilagt folk for meg. Kjøt frå dyr som er rivne i hel på marka, skal de ikkje eta. De skal kasta det til hundane.",
+   "type": "grammar",
+   "reason": "I «dyr som er rive i hel» stod partisippet i eintal, men «dyr» er fleirtal her. Då skal det heita «rivne».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 25: «skal du gje han den tilbake» → «skal du gje ho tilbake til han»: «Kappa» er hokjønn og skal visast til med «ho», ikkje «den».",
+  "nn 25: «skal du gje han den tilbake» → «skal du gje ho tilbake til han»: «Kappa» er hokjønn og skal visast til med «ho», ikkje «den»."
+ ],
+ "appliedAt": "2026-12-28T14:18:26.082Z",
+ "appliedSignature": "57fb0fa2c0654c80"
+}

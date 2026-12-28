@@ -1,0 +1,213 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:23:43.109Z",
+ "signature": "afdfc2b278f4f445",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "ein høghelg",
+    "replacement": "ei høghelg",
+    "type": "grammar",
+    "reason": "«Høghelg» er hokjønn på nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "verseId": 13,
+    "quote": "ein vellukt",
+    "replacement": "ei vellukt",
+    "type": "grammar",
+    "reason": "«Vellukt» er hokjønn på nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "verseId": 18,
+    "quote": "ein vellukt",
+    "replacement": "ei vellukt",
+    "type": "grammar",
+    "reason": "«Vellukt» er hokjønn på nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "verseId": 32,
+    "quote": "ein høghelg",
+    "replacement": "ei høghelg",
+    "type": "grammar",
+    "reason": "«Høghelg» er hokjønn på nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "verseId": 32,
+    "quote": "Den niande dagen i månaden, frå kveld til kveld",
+    "replacement": "Om kvelden den niande dagen i månaden, frå kveld til kveld",
+    "type": "error",
+    "reason": "Tidsleddet «om kvelden» (בָּעֶרֶב) er utelate, så det kjem ikkje fram at sabbaten tek til om kvelden den niande."
+   },
+   {
+    "verseId": 38,
+    "quote": "alle frivillige offera",
+    "replacement": "alle dei frivillige offera",
+    "type": "grammar",
+    "reason": "Bestemt form med adjektiv framfor substantivet krev artikkelen «dei»."
+   },
+   {
+    "verseId": 41,
+    "quote": "skal de feira han",
+    "replacement": "skal de feira ho",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «høgtida», som er hokjønn, og skal vera «ho»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "ein høghelg",
+    "replacement": "ei høghelg",
+    "type": "grammar",
+    "reason": "«Høghelg» er hokjønn på nynorsk (ei helg), så artikkelen skal være «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "ein vellukt",
+    "replacement": "ei vellukt",
+    "type": "grammar",
+    "reason": "«Vellukt» er hokjønn på nynorsk (ei lukt), så artikkelen skal være «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "bar fram sveipofferet",
+    "replacement": "ber fram kornbandet til sveipeofferet",
+    "type": "error",
+    "reason": "Fortid er feil i en forskrift om framtiden, kornbåndet (עֹמֶר) er utelatt, og ordet heter «sveipeoffer» ellers i kapittelet."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "ein vellukt",
+    "replacement": "ei vellukt",
+    "type": "grammar",
+    "reason": "«Vellukt» er hokjønn på nynorsk (ei lukt), så artikkelen skal være «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 32,
+    "quote": "ein høghelg",
+    "replacement": "ei høghelg",
+    "type": "grammar",
+    "reason": "«Høghelg» er hokjønn på nynorsk (ei helg), så artikkelen skal være «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 32,
+    "quote": "i månaden, frå",
+    "replacement": "i månaden, om kvelden, frå",
+    "type": "error",
+    "reason": "Tidsangivelsen «om kvelden» (בָּעֶרֶב) er utelatt, så det ikke går fram at hvilen begynner om kvelden den niende dagen."
+   },
+   {
+    "text": "nn",
+    "verseId": 38,
+    "quote": "alle frivillige offera",
+    "replacement": "alle dei frivillige offera",
+    "type": "grammar",
+    "reason": "Bestemt substantiv med adjektiv foran krever bestemmerordet «dei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 41,
+    "quote": "skal de feira han",
+    "replacement": "skal de feira ho",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «høgtida», som er hokjønn, og skal være «ho»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "I seks dagar kan arbeid gjerast, men den sjuande dagen er ei høghelg med kviledag, ei heilag samling. Då skal de ikkje gjera noko arbeid. Det er ein sabbat for Herren, kvar de enn bur.",
+   "type": "grammar",
+   "reason": "«Høghelg» er hokjønn, slik «helg» er det. Difor var «ein høghelg» feil; det heiter «ei høghelg».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Grødeofferet som høyrer til, skal vera to tiandedelar efa fint mjøl blanda med olje, eit eldoffer for Herren til ei vellukt som gjev hugnad. Drikkofferet skal vera ein fjerdedel hin vin.",
+   "type": "grammar",
+   "reason": "«Vellukt» er hokjønn. Difor var «ein vellukt» feil; det heiter «ei vellukt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    5
+   ],
+   "verse": "Frå dagen etter sabbaten, frå den dagen de ber fram kornbandet som sveipeoffer, skal de telja sju fulle veker.",
+   "type": "error",
+   "reason": "«Bar fram sveipofferet» nemnde ikkje kornbandet, som står i grunnteksten. Fortidsforma «bar» høvde heller ikkje i ei forskrift om det som skal koma, og ordet heiter «sveipeoffer» elles i kapittelet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Saman med brøda skal de bera fram sju årsgamle lam utan feil, ein ung okse og to vêrar. Dei skal vera brennoffer for Herren, saman med grødeoffer og drikkoffer – eit eldoffer til ei vellukt som gjev Herren hugnad.",
+   "type": "grammar",
+   "reason": "«Vellukt» er hokjønn. Difor var «ein vellukt» feil; det heiter «ei vellukt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 32,
+   "confirmed": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "verse": "Det skal vera ei høghelg med kviledag for dykk, og de skal fasta. Om kvelden den niande dagen i månaden, frå kveld til kveld, skal de halda sabbaten dykkar.»",
+   "type": "error",
+   "reason": "«Den niande dagen i månaden, frå kveld til kveld» utelét orda «om kvelden», som står i grunnteksten og viser at kvila tek til om kvelden den niande dagen. «Ein høghelg» er òg retta til «ei høghelg», for ordet er hokjønn.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 38,
+   "confirmed": [
+    12,
+    13
+   ],
+   "verse": "Dette kjem i tillegg til Herrens sabbatar, og i tillegg til gåvene dykkar, alle lovnadene dykkar og alle dei frivillige offera de gjev til Herren.",
+   "type": "grammar",
+   "reason": "I «alle frivillige offera» mangla ordet «dei». Når eit substantiv i bunden form har adjektiv framfor seg, heiter det «alle dei frivillige offera».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 41,
+   "confirmed": [
+    14,
+    15
+   ],
+   "verse": "De skal feira denne høgtida for Herren i sju dagar kvart år. Det er ei evig forskrift for alle ætter. I den sjuande månaden skal de feira ho.",
+   "type": "grammar",
+   "reason": "«Han» i «skal de feira han» viser til «denne høgtida», som er hokjønn. Pronomenet skal difor vera «ho».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:23:43.119Z",
+ "appliedSignature": "0964c3cd30552983"
+}

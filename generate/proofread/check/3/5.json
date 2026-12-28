@@ -1,0 +1,207 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:21:40.575Z",
+ "signature": "8f87409aa4703c5a",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 22,
+    "quote": "sverge falsk om",
+    "replacement": "sverge falskt om",
+    "type": "grammar",
+    "reason": "Adjektivet «falsk» brukt som adverb skal ha intetkjønnsformen «falskt»."
+   },
+   {
+    "verseId": 24,
+    "quote": "sverget falsk om",
+    "replacement": "sverget falskt om",
+    "type": "grammar",
+    "reason": "Adjektivet «falsk» brukt som adverb skal ha intetkjønnsformen «falskt»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "får vite om",
+    "replacement": "får vita om",
+    "type": "grammar",
+    "reason": "Teksten nyttar a-infinitiv gjennomført (jf. «utan å vita» i vers 15), så e-infinitiven «vite» bryt med kravet om einskapleg infinitivsending."
+   },
+   {
+    "verseId": 4,
+    "quote": "får vite om",
+    "replacement": "får vita om",
+    "type": "grammar",
+    "reason": "Teksten nyttar a-infinitiv gjennomført (jf. «utan å vita» i vers 15), så e-infinitiven «vite» bryt med kravet om einskapleg infinitivsending."
+   },
+   {
+    "verseId": 5,
+    "quote": "vedkjenna det",
+    "replacement": "vedkjenna seg det",
+    "type": "grammar",
+    "reason": "Verbet er refleksivt og heiter «vedkjenna seg»; pronomenet «seg» manglar."
+   },
+   {
+    "verseId": 12,
+    "quote": "ildoffer",
+    "replacement": "eldoffer",
+    "type": "grammar",
+    "reason": "«Ild» er bokmål; på nynorsk heiter det «eld», altså «eldoffer»."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "skal han vedkjenna det",
+    "replacement": "skal han vedkjenna seg det",
+    "type": "grammar",
+    "reason": "Verbet «vedkjenna» er refleksivt og må ha «seg»."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "offeret sitt",
+    "replacement": "skuldofferet sitt",
+    "type": "error",
+    "reason": "Grunnteksten har «asjam», skuldoffer, som i vers 15 og 25, ikke bare «offer»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "som offer for synda si",
+    "replacement": "som skuldoffer for synda si",
+    "type": "error",
+    "reason": "Grunnteksten har «asjam», skuldoffer, men skuldleddet er falt ut."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "Herrens ildoffer",
+    "replacement": "Herrens eldoffer",
+    "type": "grammar",
+    "reason": "«Ild» er bokmål; på nynorsk heter det «eld», altså «eldoffer»."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "vurdert som skuldoffer",
+    "replacement": "etter di verdsetjing, som skuldoffer",
+    "type": "error",
+    "reason": "Grunnteksten sier at væren skal være etter «din verdsetting»; «vurdert som skuldoffer» gir en annen mening."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "lyga for naboen sin",
+    "replacement": "lyga for nesten sin",
+    "type": "error",
+    "reason": "Det hebraiske «amit» betyr neste eller landsmann, ikke nabo."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "utnytta naboen sin",
+    "replacement": "utnytta nesten sin",
+    "type": "error",
+    "reason": "Det hebraiske «amit» betyr neste eller landsmann, ikke nabo."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "vurdert som skuldoffer",
+    "replacement": "etter di verdsetjing, som skuldoffer",
+    "type": "error",
+    "reason": "Grunnteksten sier at væren skal være etter «din verdsetting»; «vurdert som skuldoffer» gir en annen mening."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Når han er skuldig i ein av desse tinga, skal han vedkjenna seg det han har synda med.",
+   "type": "grammar",
+   "reason": "Det heiter «vedkjenna seg» noko. I «skal han vedkjenna det» mangla ordet «seg».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    7
+   ],
+   "verse": "Han skal føra fram skuldofferet sitt til Herren for synda si, eit hodyr frå småfeet, anten eit lam eller ei geit, som syndoffer. Presten skal gjera soning for han for synda hans.",
+   "type": "error",
+   "reason": "Grunnteksten har ordet for skuldoffer, det same som i vers 15 og 25. «Offeret sitt» fekk ikkje fram at offeret gjeld skuld.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    8
+   ],
+   "verse": "Dersom han ikkje har råd til eit lam, skal han føra fram til Herren som skuldoffer for synda si to turtelduver eller to unge duer – éi til syndoffer og éi til brennoffer.",
+   "type": "error",
+   "reason": "Grunnteksten har ordet for skuldoffer, det same som i vers 15 og 25. «Som offer for synda si» fekk ikkje fram at offeret gjeld skuld.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Han skal føra det til presten, og presten skal ta ein handfull av det som minneoffer og brenna det på altaret, oppå Herrens eldoffer. Det er eit syndoffer.",
+   "type": "grammar",
+   "reason": "«Ildoffer» er laga av bokmålsordet «ild». På nynorsk heiter det «eld», og dermed «eldoffer».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    11
+   ],
+   "verse": "Han skal føra ein feilfri ver frå småfeet til presten, etter di verdsetjing, som skuldoffer. Presten skal gjera soning for han for den synda han gjorde i vanvare utan å vita det, og han skal få tilgjeving.",
+   "type": "error",
+   "reason": "Grunnteksten seier at verdien av veren skal fastsetjast «etter di verdsetjing». «Vurdert som skuldoffer» tyder at veren blir rekna for å vera eit skuldoffer, og det er noko anna.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    12,
+    13
+   ],
+   "verse": "Når nokon syndar og er utru mot Herren ved å lyga for nesten sin om noko som er sett i forvaring, eller om eit handslag, eller om ran, eller ved å utnytta nesten sin,",
+   "type": "error",
+   "reason": "Det hebraiske ordet tyder neste eller landsmann, altså kvart medmenneske i folket. «Naboen sin» avgrensa bodet til den som bur i nærleiken.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    14
+   ],
+   "verse": "Han skal føra skuldofferet sitt til Herren: ein feilfri ver frå småfeet, etter di verdsetjing, som skuldoffer til presten.",
+   "type": "error",
+   "reason": "Grunnteksten seier at verdien av veren skal fastsetjast «etter di verdsetjing». «Vurdert som skuldoffer» tyder at veren blir rekna for å vera eit skuldoffer, og det er noko anna.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 22: «sverge falsk om» → «sverge falskt om»: Adjektivet «falsk» brukt som adverb skal ha intetkjønnsformen «falskt».",
+  "nb 24: «sverget falsk om» → «sverget falskt om»: Adjektivet «falsk» brukt som adverb skal ha intetkjønnsformen «falskt».",
+  "nn 3: «får vite om» → «får vita om»: Teksten nyttar a-infinitiv gjennomført (jf. «utan å vita» i vers 15), så e-infinitiven «vite» bryt med kravet om einskapleg infinitivsending.",
+  "nn 4: «får vite om» → «får vita om»: Teksten nyttar a-infinitiv gjennomført (jf. «utan å vita» i vers 15), så e-infinitiven «vite» bryt med kravet om einskapleg infinitivsending."
+ ],
+ "appliedAt": "2026-12-28T14:21:40.583Z",
+ "appliedSignature": "d228791fdfa5938b"
+}

@@ -1,0 +1,71 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:11:03.165Z",
+ "signature": "6ce6849ea1e769e3",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 15,
+    "quote": "Den som dreper Kain, skal hevnes sjufold.",
+    "replacement": "Om noen dreper Kain, skal Kain hevnes sjufold.",
+    "type": "error",
+    "reason": "Setningen sier at drapsmannen skal hevnes, mens meningen er at drapet på Kain skal hevnes sjufold (jf. vers 24)."
+   },
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "Kain sa til sin bror Abel: «La oss gå ut på marken.» Og da",
+    "replacement": "Kain sa noe til sin bror Abel. Og da",
+    "type": "error",
+    "reason": "Replikken «La oss gå ut på marken» står ikke i den hebraiske grunnteksten, men er lagt til etter andre tekstvitner."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 15,
+    "quote": "den som drep Kain, skal hemnast sjudobbelt",
+    "replacement": "om nokon drep Kain, skal Kain hemnast sjudobbelt",
+    "type": "error",
+    "reason": "Setninga seier at drapsmannen skal hemnast, men i grunnteksten er det Kain som skal hemnast (jf. v. 24)."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "«Nei, den som drep Kain",
+    "replacement": "«Derfor: Den som drep Kain",
+    "type": "error",
+    "reason": "Grunnteksten har לָכֵן, «derfor», ikke «nei», som følger en annen lesemåte."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    2
+   ],
+   "verse": "Herren sa til ham: «Derfor: Om noen dreper Kain, skal Kain hevnes sjufold.» Og Herren satte et merke på Kain, så ingen som møtte ham, skulle slå ham i hjel.",
+   "type": "error",
+   "reason": "«Den som dreper Kain, skal hevnes sjufold» sa at det er drapsmannen som skal hevnes. Meningen er at Kain skal hevnes sjufold om noen dreper ham, slik også vers 24 sier.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    3
+   ],
+   "verse": "Herren sa til han: «Nei, om nokon drep Kain, skal Kain hemnast sjudobbelt.» Og Herren sette eit merke på Kain, så ingen som møtte han, skulle slå han i hel.",
+   "type": "error",
+   "reason": "«den som drep Kain, skal hemnast sjudobbelt» sa at det er drapsmannen som skal hemnast. Meininga er at Kain skal hemnast sjudobbelt om nokon drep han, slik også vers 24 seier.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 8: «Kain sa til sin bror Abel: «La oss gå ut på marken.» Og da» → «Kain sa noe til sin bror Abel. Og da»: Replikken «La oss gå ut på marken» står ikke i den hebraiske grunnteksten, men er lagt til etter andre tekstvitner.",
+  "nn 15: ««Nei, den som drep Kain» → ««Derfor: Den som drep Kain»: Grunnteksten har לָכֵן, «derfor», ikke «nei», som følger en annen lesemåte."
+ ],
+ "appliedAt": "2026-12-28T14:11:03.177Z",
+ "appliedSignature": "2a026605386456bd"
+}

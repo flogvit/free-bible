@@ -1,0 +1,69 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:12:02.478Z",
+ "signature": "045dbb75db2d5c99",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "nauda di.»",
+    "replacement": "nauda di.",
+    "type": "grammar",
+    "reason": "Talen til engelen held fram i vers 12, så sluttteiknet for sitatet skal ikkje stå her."
+   },
+   {
+    "verseId": 12,
+    "quote": "brørne sine.",
+    "replacement": "brørne sine.»",
+    "type": "grammar",
+    "reason": "Verset høyrer til talen til engelen, og sitatet skal avsluttast her og ikkje i vers 11."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "i nauda di.»",
+    "replacement": "i nauda di.",
+    "type": "grammar",
+    "reason": "Hermeteiknet lukkar for tidleg; talen til engelen held fram i vers 12."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "alle brørne sine.",
+    "replacement": "alle brørne sine.»",
+    "type": "grammar",
+    "reason": "Sluttteiknet for talen til engelen manglar; talen endar her, ikkje i vers 11."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Herrens engel sa til henne: «Sjå, du er med barn og skal føda ein son. Du skal kalla han Ismael, for Herren har høyrt deg i nauda di.",
+   "type": "grammar",
+   "reason": "Sitatet vart avslutta etter «i nauda di.», men talen til engelen held fram i vers 12. Sluttteiknet er difor flytt dit.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Han skal vera som eit villesel mellom menneske. Handa hans skal vera mot alle, og alle hender skal vera mot han. Han skal bu andsynes alle brørne sine.»",
+   "type": "grammar",
+   "reason": "Verset høyrer til talen til engelen frå vers 11, men sluttteiknet mangla etter «alle brørne sine.». Talen endar her.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:12:02.482Z",
+ "appliedSignature": "d2787f632acad4f0"
+}

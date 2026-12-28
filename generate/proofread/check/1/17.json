@@ -1,0 +1,63 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:12:22.493Z",
+ "signature": "3b61a4c3c8b3a258",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 12,
+    "quote": "alle av hankjønn",
+    "replacement": "enhver av hankjønn",
+    "type": "grammar",
+    "reason": "Flertallsordet «alle» samsvarer ikke med entallsformene «gammel» og «han» i samme setning."
+   },
+   {
+    "text": "nb",
+    "verseId": 12,
+    "quote": "alle av hankjønn",
+    "replacement": "hver gutt",
+    "type": "grammar",
+    "reason": "Flertallsordet «alle» samsvarer ikke med entallsformene «gammel» og «han» i samme setning."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "Kvart guteborn",
+    "replacement": "Alle av hankjønn",
+    "type": "error",
+    "reason": "Grunnteksten sier «alt av hankjønn» (kol-zakar), også voksne menn, mens «guteborn» snevrer det inn til barn."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    2
+   ],
+   "verse": "Åtte dager gammel skal hver gutt hos dere omskjæres, i alle slekter, enten han er født i huset eller kjøpt for penger fra en fremmed, en som ikke er av din ætt.",
+   "type": "grammar",
+   "reason": "Flertallsordet «alle» i «alle av hankjønn» passet ikke sammen med entallsformene «gammel» og «han» i samme setning. «Hver gutt» gir entall hele veien.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    3
+   ],
+   "verse": "Dette er mi pakt som de skal halda, mellom meg og dykk og etterkomarane dine: Kvar mann og gut mellom dykk skal omskjerast.",
+   "type": "error",
+   "reason": "«Kvart guteborn» snevra påbodet inn til born. Grunnteksten seier «alt av hankjønn», og det gjeld vaksne menn òg, slik Abraham sjølv og mennene i huset hans vart omskorne.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 12: «alle av hankjønn» → «enhver av hankjønn»: Flertallsordet «alle» samsvarer ikke med entallsformene «gammel» og «han» i samme setning."
+ ],
+ "appliedAt": "2026-12-28T14:12:22.506Z",
+ "appliedSignature": "1db01aa102dabb78"
+}

@@ -1,0 +1,107 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:11:21.995Z",
+ "signature": "16ce0cc2fe0ff3d1",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 2,
+    "quote": "sitt verk",
+    "replacement": "sitt verk, som han hadde gjort",
+    "type": "error",
+    "reason": "Leddsetningen «som han hadde gjort» (אֲשֶׁר עָשָׂה) etter det første «verk» er utelatt; den står to ganger i grunnteksten."
+   },
+   {
+    "text": "nb",
+    "verseId": 2,
+    "quote": "verk",
+    "replacement": "verk som han hadde gjort",
+    "type": "error",
+    "reason": "Leddsetningen «som han hadde gjort» (אֲשֶׁר עָשָׂה) etter det første «verk» er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 5,
+    "quote": "ingen busk på marken",
+    "replacement": "ingen busk på marken på jorden",
+    "type": "error",
+    "reason": "Leddet «på jorden» (בָאָרֶץ) i den første setningen er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 17,
+    "quote": "vissleg",
+    "replacement": "visseleg",
+    "type": "grammar",
+    "reason": "Feil skrivemåte: adverbet heiter «visseleg» på nynorsk."
+   },
+   {
+    "verseId": 25,
+    "quote": "skamde",
+    "replacement": "skamma",
+    "type": "grammar",
+    "reason": "Feil bøying: «skamma seg» er eit a-verb og heiter «skamma» i preteritum."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "skamde",
+    "replacement": "skamma",
+    "type": "grammar",
+    "reason": "«Skamme seg» er a-verb i nynorsk og heter «skamma» i preteritum; «skamde» er ikke en offisiell form."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "På den sjuende dagen fullførte Gud sitt verk, som han hadde gjort. Han hvilte på den sjuende dagen fra alt det arbeidet han hadde gjort.",
+   "type": "error",
+   "reason": "Grunnteksten sier to ganger at dette er arbeidet Gud «hadde gjort». Den gamle teksten hadde bare «fullførte Gud sitt verk» og utelot leddet første gang.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 5,
+   "confirmed": [
+    3
+   ],
+   "verse": "Ennå fantes ingen markens busk på jorden, og ingen urt på marken hadde spiret, for Herren Gud hadde ikke latt det regne på jorden, og det var ikke noe menneske til å dyrke jorden.",
+   "type": "error",
+   "reason": "Grunnteksten sier at det ennå ikke fantes noen markens busk «på jorden». Den gamle teksten, «ingen busk på marken», utelot dette leddet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    4
+   ],
+   "verse": "Men av treet til kunnskap om godt og vondt skal du ikkje eta, for den dagen du et av det, skal du visseleg døy.»",
+   "type": "grammar",
+   "reason": "«vissleg» var feil skrivemåte. Adverbet heiter «visseleg» på nynorsk.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Dei var begge nakne, mennesket og kona hans, og dei skamma seg ikkje.",
+   "type": "grammar",
+   "reason": "«skamde» er ikkje ei gyldig form på nynorsk. Verbet «skamma seg» heiter «skamma» i preteritum.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:11:22.020Z",
+ "appliedSignature": "110bd2d2e1970122"
+}
