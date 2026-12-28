@@ -105,6 +105,42 @@ the text and pinned in `tests/psalm-titles.test.ts`:
   KJV came out one verse short. They are gone, and the osmain verses that still
   repeated the added verse's text (18:50, 64:10, 68:35, 81:16, 140:13) are trimmed.
 
+### The right part of a verse, both ways
+
+Found when text was moved between translations verse by verse and compared with
+the words there (own → osmain → osnb and back). Pinned in `tests/ukvn-parts.test.ts`:
+every osnb verse is found again in all 13 translations of `MAPPING_META`.
+
+The mapper read two things in the mapping files wrongly:
+
+- `20:1a → 20,1` with `20:1 → 20,2` beside it means that 20,2 is the SECOND part.
+  It was read as the whole verse. 758 mappings have the pattern.
+- `12:5 → 12,4` with `order: 1` and no `order: 0` means that 12,4 holds osmain
+  12:4 and 12:5. Only 12:5 was read.
+
+And these rows pointed at the wrong verse:
+
+- Ps 54 in osnb and 109 others: the title is two verses, but the rows had only the
+  second of them and the text. osmain 54:1 is therefore three parts, not two: the
+  17 translations without titles have part c, and about 100 with nine verses, which
+  had no rows for the psalm at all, have them now.
+- Ps 13, 51 and 60 in `dnb1978_nb`, `nb88_nb`, `nb94_nn`, `norwegian1938`,
+  `norwegian_bgo`: one verse out, as #164 fixed for Bibelselskapet's newer editions.
+- osnb and those like it (90 and 78 mappings): Ex 21:36 and 1 Chr 12:40 were
+  divided, though the second half has a verse of its own in osmain. osnb, osnn:
+  Neh 7:72 and 2 Cor 13:13 lacked their own verse.
+- 80 mappings with 40 verses in Neh 10 (`hebrew` and `wlc` among them): 10:1
+  is osmain 9:38, and pointed at 10:40.
+- The Norwegian editions: Gen 43:1, Num 25:19, 1 Sam 20:43, Neh 7:68–73, Isa 64:1.
+  1 Sam 9:9–11 was rotated in all but `dnb2011_nb`, Rom 9 shuffled in `dnb2024_*`.
+- `english_kj`: a psalm without its title is the last part of osmain verse 1, not
+  the whole of it (Ps 60 already said so). 2 Cor 13:12–14, Phil 1:16–17.
+- `norwegian1921`: 80 chapters had the KJV's rows though the text has the Hebrew
+  numbering. Each chapter now has the rows its text agrees with.
+
+Not in osmain: Neh 7:68 (the horses and mules) of the translations with 73 verses.
+It lands on 7:68 together with 7:69.
+
 ## 2. Errors in the translations' source data
 
 These **cannot** be fixed with mapping entries. They carry `derived.dataWarning`

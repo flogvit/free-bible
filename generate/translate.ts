@@ -111,7 +111,7 @@ const CONTENT_DIRS: Record<string, DirConfig> = {
     // personfiler hadde dermed referansefelt som ikke kunne slås opp. father,
     // mother og spouse sto i lista og var derfor uskadd — det er forskjellen som
     // avslørte det.
-    'persons': {ext: '.json', keepKeys: ['id', 'era', 'source', 'father', 'mother', 'spouse', 'date', 'relatedPersons', 'siblings', 'children']},
+    'persons': {ext: '.json', keepKeys: ['id', 'kind', 'members', 'era', 'source', 'father', 'mother', 'spouse', 'date', 'relatedPersons', 'siblings', 'children']},
     'number_symbolism': {ext: '.json', keepKeys: ['id', 'source', 'date']},
     'prophecies': {ext: '.json', keepKeys: ['id', 'category']},
     // Både ord og forklaring skal oversettes, derfor tom keepKeys.
