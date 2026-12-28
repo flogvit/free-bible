@@ -21,7 +21,16 @@
     "bookId": 16,
     "chapterId": 2,
     "verseId": 2,
-    "text": "Då sa kongen til meg: «Kvifor ser du så trist ut? Du er ikkje sjuk. Dette må vera sorg i hjartet.» Då vart eg svært redd."
+    "text": "Då sa kongen til meg: «Kvifor ser du så trist ut når du ikkje er sjuk? Dette kan ikkje vera anna enn sorg i hjartet.» Då vart eg svært redd.",
+    "versions": [
+      {
+        "text": "Då sa kongen til meg: «Kvifor ser du så trist ut? Du er ikkje sjuk. Dette må vera sorg i hjartet.» Då vart eg svært redd.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«kan ikkje vera anna enn sorg i hjartet» gjev att den utelukkande konstruksjonen אין זה כי־אם, og «når du ikkje er sjuk» bind omstendesetninga til spørsmålet, medan «Dette må vera» er flatare.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 16,
@@ -141,7 +150,7 @@
     "bookId": 16,
     "chapterId": 2,
     "verseId": 13,
-    "text": "Eg drog ut om natta gjennom Dalporten, mot Dragekjelda og til Møkkporten. Eg granska murbresjane i Jerusalem, og portane som var fortærte av eld.",
+    "text": "Eg drog ut om natta gjennom Dalporten, mot Dragekjelda og til Møkkporten. Eg granska murane i Jerusalem, som var brotne ned, og portane, som var øydelagde av eld.",
     "versions": [
       {
         "text": "Eg drog ut om natta gjennom Dalporten, forbi Dragekjelda og til Møkkporten. Eg granska murane i Jerusalem som var rivne ned, og portane som var fortærte av eld.",
@@ -152,6 +161,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske וְאֶל־פְּנֵי (ve-el-pnei) betyr 'og mot / i retning av', ikkje nødvendigvis 'forbi'. Det indikerer at han gjekk i retning av Dragekjelda, ikkje at han passerte ho. 'Mot' er meir presist enn 'forbi'."
+      },
+      {
+        "text": "Eg drog ut om natta gjennom Dalporten, mot Dragekjelda og til Møkkporten. Eg granska murbresjane i Jerusalem, og portane som var fortærte av eld.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten seier at han granska murane, som var nedbrotne, slik «murane i Jerusalem, som var brotne ned» har det, medan «murbresjane» flyttar objektet frå murane til hola i dei.",
+        "alternative": false
       }
     ]
   },

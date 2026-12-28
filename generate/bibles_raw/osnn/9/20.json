@@ -133,13 +133,20 @@
     "bookId": 9,
     "chapterId": 20,
     "verseId": 20,
-    "text": "«Eg skal skyta tre piler mot den eine sida, som om eg sikta mot eit mål.»",
+    "text": "«Og eg skal skyta tre piler ved sida av steinen, som om eg skaut på blink.»",
     "versions": [
       {
         "text": "«Eg skal skyta tre piler til sides, som om eg sikta mot eit mål.»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske צִדָּה betyr 'mot (den eine) sida', ikkje 'til sides' i tydinga 'til sida/bort'. 'Til sides' kan gje inntrykk av at han bommer med vilje, men poenget er at han skyt i ei retning (mot ein side)."
+      },
+      {
+        "text": "«Eg skal skyta tre piler mot den eine sida, som om eg sikta mot eit mål.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«ved sida av steinen» gjev att retninga i צִדָּה klårt med steinen som tilvising, medan «mot den eine sida» heng i lufta.",
+        "alternative": true
       }
     ]
   },
@@ -159,7 +166,16 @@
     "bookId": 9,
     "chapterId": 20,
     "verseId": 23,
-    "text": "«Og det vi har tala om, eg og du, sjå, Herren er vitne mellom meg og deg til evig tid.»"
+    "text": "«Og det vi har tala om, eg og du – sjå, Herren er mellom meg og deg til evig tid.»",
+    "versions": [
+      {
+        "text": "«Og det vi har tala om, eg og du, sjå, Herren er vitne mellom meg og deg til evig tid.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«er vitne» er lagt til, for den hebraiske teksten seier berre «Herren er mellom meg og deg».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 9,

@@ -42,7 +42,16 @@
     "bookId": 20,
     "chapterId": 24,
     "verseId": 5,
-    "text": "Ein vis mann er sterk, og ein mann med kunnskap aukar si kraft."
+    "text": "Ein vis mann er sterk, og ein mann med kunnskap aukar krafta si.",
+    "versions": [
+      {
+        "text": "Ein vis mann er sterk, og ein mann med kunnskap aukar si kraft.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Meininga er den same, men «krafta si» med etterstilt eigedomsord er meir naturleg nynorsk enn «si kraft».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 20,
@@ -116,13 +125,20 @@
     "bookId": 20,
     "chapterId": 24,
     "verseId": 13,
-    "text": "Et honning, son min, for det er godt, og honningkake er søt for ganen din.",
+    "text": "Et honning, son min, for det er godt, og honning frå vokskaka er søt for ganen din.",
     "versions": [
       {
         "text": "Et honning, son min, for han er god, og honningkake er søt for ganen din.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'Honning' er inkjekjønn (nøytrum) på nynorsk, så det bør vera 'det er godt', ikkje 'han er god'."
+      },
+      {
+        "text": "Et honning, son min, for det er godt, og honningkake er søt for ganen din.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Honning frå vokskaka» råkar det hebraiske ordet for rennande honning, medan «honningkake» flyttar meininga til ei kake.",
+        "alternative": false
       }
     ]
   },

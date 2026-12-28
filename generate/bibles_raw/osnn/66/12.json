@@ -39,7 +39,7 @@
     "bookId": 66,
     "chapterId": 12,
     "verseId": 5,
-    "text": "Ho fødde ein son, eit gutebarn, som skal styra alle folkeslag med jernstav. Og barnet vart rykt bort til Gud og til trona hans.",
+    "text": "Ho fødde ein son, eit gutebarn, som skal styra alle folkeslag med jernstav. Og barnet hennar vart rykt bort til Gud og til trona hans.",
     "versions": [
       {
         "text": "Ho fødde ein son, eit guteborn, som ein gong skal styra alle folkeslag med jernstav. Barnet hennar vart rykt opp til Gud og til trona hans.",
@@ -56,6 +56,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "«Eit guteborn» var feil bøying: «guteborn» er fleirtal, medan eintal heiter «eit gutebarn».",
+        "alternative": false
+      },
+      {
+        "text": "Ho fødde ein son, eit gutebarn, som skal styra alle folkeslag med jernstav. Og barnet vart rykt bort til Gud og til trona hans.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«barnet hennar» gjev att αὐτῆς i τὸ τέκνον αὐτῆς, medan «barnet» åleine mistar eigarforma.",
         "alternative": false
       }
     ]
@@ -84,7 +91,16 @@
     "bookId": 66,
     "chapterId": 12,
     "verseId": 8,
-    "text": "men dei var ikkje sterke nok, og det fanst ikkje lenger plass for dei i himmelen."
+    "text": "men draken var ikkje sterk nok, og det fanst ikkje lenger nokon plass for dei i himmelen.",
+    "versions": [
+      {
+        "text": "men dei var ikkje sterke nok, og det fanst ikkje lenger plass for dei i himmelen.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Verbet ἴσχυσεν står i eintal, så «draken var ikkje sterk nok» er rett, medan «dei var ikkje sterke nok» gjer det om til fleirtal.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 66,

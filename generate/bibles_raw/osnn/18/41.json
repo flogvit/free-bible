@@ -98,7 +98,7 @@
     "bookId": 18,
     "chapterId": 41,
     "verseId": 12,
-    "text": "Frå nasebora hans stig det røyk, som frå ei gryte som vert blåsen over siveld.",
+    "text": "Frå nasebora hans kjem det røyk, som frå ei gryte i kok og siv som brenn.",
     "versions": [
       {
         "text": "Frå nasebora hans stig det røyk, som frå ein kokande gryte over siveld.",
@@ -116,6 +116,13 @@
         "severity": "minor",
         "explanation": "Det stod «ein gryte», men «gryte» er hokjønn og skal ha artikkelen «ei».",
         "alternative": false
+      },
+      {
+        "text": "Frå nasebora hans stig det røyk, som frå ei gryte som vert blåsen over siveld.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«ei gryte i kok og siv som brenn» er naturleg og held på «og» i grunnteksten, medan «ei gryte som vert blåsen over siveld» er klossete og uklart.",
+        "alternative": true
       }
     ]
   },
@@ -261,6 +268,15 @@
     "bookId": 18,
     "chapterId": 41,
     "verseId": 26,
-    "text": "Han ser ned på alt som er høgt; han er konge over alle stolte dyr."
+    "text": "Han ser rett på alt som er høgt; han er konge over alle stolte dyr.",
+    "versions": [
+      {
+        "text": "Han ser ned på alt som er høgt; han er konge over alle stolte dyr.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten seier berre at han ser alt høgt, og «ser rett på» ligg nær dette, medan «ser ned på» legg til forakt eller ei høgare stilling.",
+        "alternative": false
+      }
+    ]
   }
 ]

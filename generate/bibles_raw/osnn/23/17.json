@@ -3,13 +3,20 @@
     "bookId": 23,
     "chapterId": 17,
     "verseId": 1,
-    "text": "Bodskap om Damaskus: Sjå, Damaskus skal takast bort frå å vera ein by, det skal verta ein falleferdig ruinhaug.",
+    "text": "Bodskap om Damaskus: Sjå, Damaskus skal ikkje lenger vera ein by, men verta ein ruinhaug.",
     "versions": [
       {
         "text": "Bodskap om Damaskus: Sjå, Damaskus skal takast bort frå å vera ein by, det skal verta ein falleferdige ruinhaug.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Grammatisk feil: 'ein falleferdige' bør vera 'ein falleferdig' – adjektivet skal stå i ubestemt form eintal etter ubestemt artikkel 'ein'."
+      },
+      {
+        "text": "Bodskap om Damaskus: Sjå, Damaskus skal takast bort frå å vera ein by, det skal verta ein falleferdig ruinhaug.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«skal ikkje lenger vera ein by, men verta ein ruinhaug» gjev meininga klårt, medan «takast bort frå å vera ein by» er klossete og «falleferdig» tyder at noko er i ferd med å falla, ikkje at det alt ligg i grus.",
+        "alternative": false
       }
     ]
   },
@@ -53,11 +60,18 @@
     "bookId": 23,
     "chapterId": 17,
     "verseId": 7,
-    "text": "På den dagen skal mennesket venda seg til sin skapar, og auga hans skal sjå på Israels Heilage.",
+    "text": "På den dagen skal mennesket venda seg til skaparen sin, og auga hans skal sjå mot Israels Heilage.",
     "versions": [
       {
         "text": "På den dagen skal mennesket venda seg til sin skapar, og auga deira skal sjå på Israels Heilage.",
         "explanation": "Subjektet er 'mennesket' (eintal: הָאָדָ֖ם), så pronomenet bør vera 'hans' (eintal), ikkje 'deira' (fleirtal). Det hebraiske 'וְעֵינָיו' (ve'einav) er 'auga hans' med eintalssuffiks."
+      },
+      {
+        "text": "På den dagen skal mennesket venda seg til sin skapar, og auga hans skal sjå på Israels Heilage.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«skaparen sin» er meir naturleg nynorsk enn «sin skapar», og «sjå mot» høver betre til det hebraiske «el» (vende blikket mot) enn «sjå på».",
+        "alternative": true
       }
     ]
   },

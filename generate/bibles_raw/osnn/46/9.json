@@ -27,11 +27,18 @@
     "bookId": 46,
     "chapterId": 9,
     "verseId": 5,
-    "text": "Har vi ikkje rett til å ha med oss ei truande kone, slik som dei andre apostlane og brørne til Herren og Kefas?",
+    "text": "Har vi ikkje rett til å ha med oss ei kone som er ei syster i trua, slik som dei andre apostlane, Herrens brør og Kefas?",
     "versions": [
       {
         "text": "Har vi ikkje rett til å ha med oss ei truande syster som kone, slik som dei andre apostlane og brørne til Herren og Kefas?",
         "explanation": "Det greske 'ἀδελφὴν γυναῖκα' betyr ei truande kone (ei syster i trua som kone). 'Ei truande syster som kone' er litt omstendelig. 'Ei truande kone' formidlar same meining meir naturleg for munnleg opplesing."
+      },
+      {
+        "text": "Har vi ikkje rett til å ha med oss ei truande kone, slik som dei andre apostlane og brørne til Herren og Kefas?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«ei syster i trua» gjev att ἀδελφήν, medan «truande» berre forklarer ordet og misser systerbiletet.",
+        "alternative": false
       }
     ]
   },
@@ -59,7 +66,16 @@
     "bookId": 46,
     "chapterId": 9,
     "verseId": 8,
-    "text": "Seier eg dette berre ut frå menneskeleg tankegang? Seier ikkje lova det same?"
+    "text": "Seier eg dette berre ut frå menneskeleg tankegang? Eller seier ikkje også lova det same?",
+    "versions": [
+      {
+        "text": "Seier eg dette berre ut frå menneskeleg tankegang? Seier ikkje lova det same?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Eller seier ikkje også lova» gjev att både ἢ og καί, medan «Seier ikkje lova» utelèt begge.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 46,
@@ -83,13 +99,20 @@
     "bookId": 46,
     "chapterId": 9,
     "verseId": 11,
-    "text": "Når vi har sådd åndelege ting hos dykk, er det då for mykje at vi haustar materielle gode frå dykk?",
+    "text": "Når vi har sådd åndelege gode hos dykk, er det då for mykje om vi haustar materielle gode frå dykk?",
     "versions": [
       {
         "text": "Når vi har sådd åndelege ting hos dykk, er det då for mykje om vi haustar materielle gode frå dykk?",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'Om vi haustar' er ein kondisjonal konstruksjon, men det greske θερίσομεν (futurum indikativ) er meir direkte: 'at vi haustar'. 'At' gir ei naturlegare og meir direkte setning enn 'om'."
+      },
+      {
+        "text": "Når vi har sådd åndelege ting hos dykk, er det då for mykje at vi haustar materielle gode frå dykk?",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«om vi haustar» svarar til εἰ, og «åndelege gode» står i klår parallell til «materielle gode», medan «at» og «ting» er veikare.",
+        "alternative": true
       }
     ]
   },
@@ -140,7 +163,16 @@
     "bookId": 46,
     "chapterId": 9,
     "verseId": 16,
-    "text": "For om eg forkynner evangeliet, har eg ikkje noko å rosa meg av. Det er ein tvang som ligg på meg. Ve meg om eg ikkje forkynner evangeliet!"
+    "text": "For om eg forkynner evangeliet, har eg ikkje noko å rosa meg av, for det ligg ein tvang på meg. Ve meg om eg ikkje forkynner evangeliet!",
+    "versions": [
+      {
+        "text": "For om eg forkynner evangeliet, har eg ikkje noko å rosa meg av. Det er ein tvang som ligg på meg. Ve meg om eg ikkje forkynner evangeliet!",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«for det ligg ein tvang på meg» gjev att grunngjevinga i γάρ, medan «Det er ein tvang som ligg på meg» misser henne.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 46,
@@ -164,13 +196,31 @@
     "bookId": 46,
     "chapterId": 9,
     "verseId": 19,
-    "text": "For endå eg er fri frå alle, har eg gjort meg til tenar for alle, så eg kan vinna så mange som mogleg."
+    "text": "For endå eg er fri frå alle, har eg gjort meg sjølv til slave for alle, så eg kan vinna så mange som mogleg.",
+    "versions": [
+      {
+        "text": "For endå eg er fri frå alle, har eg gjort meg til tenar for alle, så eg kan vinna så mange som mogleg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«slave» gjev att ἐδούλωσα og motsetnaden til «fri», medan «tenar» veikjer biletet.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 46,
     "chapterId": 9,
     "verseId": 20,
-    "text": "For jødane har eg vorte som ein jøde, så eg kan vinna jødar. For dei som er under lova, har eg vorte som ein under lova, endå eg sjølv ikkje er under lova, så eg kan vinna dei som er under lova."
+    "text": "Og for jødane har eg vorte som ein jøde, så eg kan vinna jødar. For dei som er under lova, har eg vorte som ein under lova, endå eg sjølv ikkje er under lova, så eg kan vinna dei som er under lova.",
+    "versions": [
+      {
+        "text": "For jødane har eg vorte som ein jøde, så eg kan vinna jødar. For dei som er under lova, har eg vorte som ein under lova, endå eg sjølv ikkje er under lova, så eg kan vinna dei som er under lova.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Og for jødane» har med det innleiande καί, som manglar i «For jødane»; resten er likt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 46,

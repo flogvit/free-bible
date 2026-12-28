@@ -64,7 +64,16 @@
     "bookId": 11,
     "chapterId": 19,
     "verseId": 8,
-    "text": "Då stod han opp og åt og drakk. Og med kraft frå denne maten gjekk han førti dagar og førti netter til Horeb, Guds fjell."
+    "text": "Då stod han opp og åt og drakk. Med krafta frå denne maten gjekk han førti dagar og førti netter, heilt til Guds fjell, Horeb.",
+    "versions": [
+      {
+        "text": "Då stod han opp og åt og drakk. Og med kraft frå denne maten gjekk han førti dagar og førti netter til Horeb, Guds fjell.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«til Horeb, Guds fjell» og «heilt til Guds fjell, Horeb» gjev same meining, og skilnaden i ordstilling og i «kraft»/«krafta» er liten.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 11,
@@ -140,7 +149,16 @@
     "bookId": 11,
     "chapterId": 19,
     "verseId": 16,
-    "text": "Jehu, son til Nimsji, skal du salva til konge over Israel. Og Elisja, son til Sjafat frå Abel-Mehola, skal du salva til profet etter deg."
+    "text": "Jehu, son til Nimsji, skal du salva til konge over Israel. Og Elisja, son til Sjafat frå Abel-Mehola, skal du salva til profet i staden for deg.",
+    "versions": [
+      {
+        "text": "Jehu, son til Nimsji, skal du salva til konge over Israel. Og Elisja, son til Sjafat frå Abel-Mehola, skal du salva til profet etter deg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«i staden for deg» gjev att תַּחְתֶּיךָ presist, medan «etter deg» gjer avløysinga om til ei rekkjefølgje i tid.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 11,
@@ -164,13 +182,20 @@
     "bookId": 11,
     "chapterId": 19,
     "verseId": 20,
-    "text": "Då forlét han oksane og sprang etter Elia og sa: «Lat meg få kyssa far min og mor mi farvel, så vil eg følgja deg.» Han svara: «Gå heim att, for kva har eg gjort med deg?»",
+    "text": "Då forlét han oksane, sprang etter Elia og sa: «Lat meg få kyssa far min og mor mi, så vil eg følgja deg.» Han svara: «Gå, vend attende, for kva har eg gjort med deg?»",
     "versions": [
       {
         "text": "Då forlét han oksane og sprang etter Elia og sa: «Lat meg få kyssa far min og mor mi farvel, så vil eg følgja deg.» Han svara: «Gå tilbake, for kva har eg gjort med deg?»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske לֵךְ שׁוּב tyder 'gå attende/heim att', ikkje 'gå tilbake'. Sidan 'vend attende' vart valt i vers 15 for שׁוּב, kan 'Gå heim att' fungera her for å unngå stilbrot med det meir moderne 'tilbake'."
+      },
+      {
+        "text": "Då forlét han oksane og sprang etter Elia og sa: «Lat meg få kyssa far min og mor mi farvel, så vil eg følgja deg.» Han svara: «Gå heim att, for kva har eg gjort med deg?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Gå, vend attende» følgjer dei to imperativane לֵךְ שׁוּב, medan «farvel» og «heim» er tillegg som ikkje står i grunnteksten.",
+        "alternative": false
       }
     ]
   },

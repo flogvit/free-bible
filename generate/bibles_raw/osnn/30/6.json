@@ -65,7 +65,16 @@
     "bookId": 30,
     "chapterId": 6,
     "verseId": 6,
-    "text": "Dei drikk vin av offerskåler og salvar seg med den finaste olje, men dei sørgjer ikkje over Josefs fall."
+    "text": "Dei drikk vin av offerskåler og salvar seg med den finaste olja, men dei sørgjer ikkje over Josefs fall.",
+    "versions": [
+      {
+        "text": "Dei drikk vin av offerskåler og salvar seg med den finaste olje, men dei sørgjer ikkje over Josefs fall.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Meininga er lik, men «den finaste olja» har rett bunden form på nynorsk, medan «den finaste olje» manglar henne.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 30,
@@ -77,13 +86,20 @@
     "bookId": 30,
     "chapterId": 6,
     "verseId": 8,
-    "text": "Herren Gud har svore ved seg sjølv, seier Herren, allhærs Gud: Eg avskyr Jakobs stoltheit og hatar borgene hans. Eg skal gje byen over og alt som er i han.",
+    "text": "Herren Gud har svore ved seg sjølv, seier Herren, allhærs Gud: Eg avskyr Jakobs stoltheit og hatar borgene hans. Eg skal overgje byen og alt som er i han.",
     "versions": [
       {
         "text": "Herren Gud har svore ved seg sjølv, seier Herren, allhærs Gud: Eg avskyr Jakobs stoltheit og hatar slotta hans. Eg skal gje opp byen og alt som er i han.",
         "type": "error",
         "severity": "major",
         "explanation": "'Armenotav' (אַרְמְנֹתָיו) tyder 'borgene/palassa hans', ikkje 'slotta'. 'Slott' er meir bokmålsprega. 'Borger' eller 'palass' er meir presist. I tillegg tyder 'vehisgartí' (וְהִסְגַּרְתִּי) 'overlevera/utlevera', ikkje 'gje opp'. Gud skal overlevera byen til fienden."
+      },
+      {
+        "text": "Herren Gud har svore ved seg sjølv, seier Herren, allhærs Gud: Eg avskyr Jakobs stoltheit og hatar borgene hans. Eg skal gje byen over og alt som er i han.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Overgje byen og alt som er i han» held objektet samla og er klart, medan «gje byen over og alt som er i han» er klønete kløyvd.",
+        "alternative": true
       }
     ]
   },
@@ -111,13 +127,20 @@
     "bookId": 30,
     "chapterId": 6,
     "verseId": 11,
-    "text": "For sjå, Herren gjev påbod, og det store huset skal slåast i småbitar, og det vesle huset i fliser.",
+    "text": "For sjå, Herren gjev påbod, og han skal slå det store huset i småbitar og det vesle huset i fliser.",
     "versions": [
       {
         "text": "For sjå, Herren gjev påbod, og det store huset skal slåast i småbitar, og det vesle huset i flisar.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "«flisar» var feil bøying. «Flis» er hokjønn og heiter «fliser» i ubunden form fleirtal.",
+        "alternative": false
+      },
+      {
+        "text": "For sjå, Herren gjev påbod, og det store huset skal slåast i småbitar, og det vesle huset i fliser.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Hebraisk har aktivt verb med Herren som den som slår, og «han skal slå» tek vare på det, medan «skal slåast» mistar den handlande og dessutan kan lesast som å sloss.",
         "alternative": false
       }
     ]

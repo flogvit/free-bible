@@ -119,13 +119,20 @@
     "bookId": 14,
     "chapterId": 3,
     "verseId": 11,
-    "text": "Vengene på kjerubane var tjue alner til saman. Den eine vengen på den eine kjeruben var fem alner og rørte ved veggen i huset, og den andre vengen var fem alner og rørte ved vengen til den andre kjeruben.",
+    "text": "Vengene på kjerubane var tjue alner lange til saman. Den eine vengen på den eine kjeruben var fem alner og rørte ved veggen i huset, og den andre vengen var fem alner og rørte ved vengen til den andre kjeruben.",
     "versions": [
       {
         "text": "Vengene på kjerubane var tjue alnar til saman. Den eine vengen på den eine kjeruben var fem alnar og rørte ved veggen i huset, og den andre vengen var fem alnar og rørte ved vengen til den andre kjeruben.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "«Alnar» var feil bøying. «Alen» er hokjønn og heiter «alner» i fleirtal.",
+        "alternative": false
+      },
+      {
+        "text": "Vengene på kjerubane var tjue alner til saman. Den eine vengen på den eine kjeruben var fem alner og rørte ved veggen i huset, og den andre vengen var fem alner og rørte ved vengen til den andre kjeruben.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«tjue alner lange til saman» får med lengda i אָרְכָּם, medan «tjue alner til saman» ikkje seier kva mål det gjeld.",
         "alternative": false
       }
     ]
@@ -134,7 +141,7 @@
     "bookId": 14,
     "chapterId": 3,
     "verseId": 12,
-    "text": "Og vengen på den andre kjeruben var fem alner og rørte ved veggen i huset, og den andre vengen var fem alner og møtte vengen til den første kjeruben.",
+    "text": "Den eine vengen på den andre kjeruben var fem alner og rørte ved veggen i huset, og den andre vengen var fem alner og låg inntil vengen til den første kjeruben.",
     "versions": [
       {
         "text": "Og vengen på den andre kjeruben var fem alnar og rørte ved veggen i huset, og den andre vengen var fem alnar og møtte vengen til den andre kjeruben.",
@@ -142,6 +149,13 @@
         "severity": "major",
         "explanation": "Verset handlar om den andre kjeruben, så «møtte vengen til den andre kjeruben» sa at han møtte sin eigen veng; det er vengen til den første han møter. «Alnar» var òg feil bøying for «alner».",
         "alternative": false
+      },
+      {
+        "text": "Og vengen på den andre kjeruben var fem alner og rørte ved veggen i huset, og den andre vengen var fem alner og møtte vengen til den første kjeruben.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«låg inntil» gjev att den varige kontakten i דְּבֵקָה, medan «møtte» er veikare, og «Den eine vengen» heng betre saman med «den andre vengen» enn berre «vengen».",
+        "alternative": true
       }
     ]
   },
@@ -197,11 +211,18 @@
     "bookId": 14,
     "chapterId": 3,
     "verseId": 16,
-    "text": "Han laga kjeder som i det inste rommet og sette dei på toppen av søylene, og han laga hundre granateple og festa dei på kjedene.",
+    "text": "Han laga kjeder i det inste rommet og sette dei på toppen av søylene, og han laga hundre granateple og festa dei til kjedene.",
     "versions": [
       {
         "text": "Han laga kjeder og sette dei på toppen av søylene, og han laga hundre granateple og festa dei på kjedene.",
         "explanation": "The Hebrew בַּדְּבִיר (baddebir) refers to 'in/like the inner sanctuary' or 'as in the inner room'. This detail is missing in the current translation. The phrase indicates the chains were made in a style similar to those in the inner sanctuary."
+      },
+      {
+        "text": "Han laga kjeder som i det inste rommet og sette dei på toppen av søylene, og han laga hundre granateple og festa dei på kjedene.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«kjeder i det inste rommet» følgjer בַּדְּבִיר, medan «som i det inste rommet» legg til ei samanlikning som ikkje står i grunnteksten.",
+        "alternative": false
       }
     ]
   },

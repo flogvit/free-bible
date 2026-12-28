@@ -9,7 +9,16 @@
     "bookId": 40,
     "chapterId": 26,
     "verseId": 2,
-    "text": "«De veit at om to dagar er det påske, og Menneskesonen skal gjevast over til å verta krossfest.»"
+    "text": "«De veit at om to dagar er det påske, og Menneskesonen skal gjevast over for å verta krossfest.»",
+    "versions": [
+      {
+        "text": "«De veit at om to dagar er det påske, og Menneskesonen skal gjevast over til å verta krossfest.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«for å verta krossfest» gjev føremålet i εἰς τό på naturleg nynorsk, medan «gjevast over til å verta» er tungt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -47,11 +56,18 @@
     "bookId": 40,
     "chapterId": 26,
     "verseId": 7,
-    "text": "kom det ei kvinne bort til han med ei alabastkrukke med dyr salve, og ho helte ho ut over hovudet hans medan han låg til bords.",
+    "text": "kom det ei kvinne bort til han med ei alabastkrukke med dyr salve, og ho helte salven ut over hovudet hans medan han låg til bords.",
     "versions": [
       {
         "text": "kom det ei kvinne bort til han med ei alabastkrukke med dyr salve, og ho helte henne ut over hovudet hans medan han låg til bords.",
         "explanation": "I nynorsk bør pronomenet for 'salven' (hokjønn) vera 'ho' i objektsform, ikkje 'henne' som er reservert for personar."
+      },
+      {
+        "text": "kom det ei kvinne bort til han med ei alabastkrukke med dyr salve, og ho helte ho ut over hovudet hans medan han låg til bords.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«ho helte salven ut» er klart, medan «ho helte ho ut» er klossete og forvirrande med to ulike «ho».",
+        "alternative": true
       }
     ]
   },
@@ -65,13 +81,20 @@
     "bookId": 40,
     "chapterId": 26,
     "verseId": 9,
-    "text": "Denne salven kunne vore seld for mykje pengar og gjeven til dei fattige.»",
+    "text": "Denne salven kunne jo vore seld for mykje, og pengane gjevne til dei fattige.»",
     "versions": [
       {
         "text": "Denne salven kunne vore seld for mykje pengar og gjeve til dei fattige.»",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Det stod «gjeve», som er inkjekjønn. Ordet høyrer til hankjønnsordet «salven», slik «seld» gjer, og skal vera «gjeven».",
+        "alternative": false
+      },
+      {
+        "text": "Denne salven kunne vore seld for mykje pengar og gjeven til dei fattige.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«jo» tek vare på γάρ, og «pengane gjevne til dei fattige» hindrar at det ser ut som salven sjølv skulle gjevast bort.",
         "alternative": false
       }
     ]
@@ -80,7 +103,16 @@
     "bookId": 40,
     "chapterId": 26,
     "verseId": 10,
-    "text": "Men Jesus visste det og sa til dei: «Kvifor plagar de kvinna? Ho har gjort ei god gjerning mot meg."
+    "text": "Men Jesus merka det og sa til dei: «Kvifor plagar de kvinna? Ho har jo gjort ei god gjerning mot meg.",
+    "versions": [
+      {
+        "text": "Men Jesus visste det og sa til dei: «Kvifor plagar de kvinna? Ho har gjort ei god gjerning mot meg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«merka det» gjev att at Jesus vart klar over det (γνούς), og «jo» tek med γάρ, medan «visste det» forskyv tydinga.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -136,13 +168,31 @@
     "bookId": 40,
     "chapterId": 26,
     "verseId": 18,
-    "text": "Han sa: «Gå inn i byen til ein viss mann og sei til han: 'Meisteren seier: Tida mi er nær. Hos deg vil eg halda påskemåltid med læresveinane mine.'»"
+    "text": "Han sa: «Gå inn i byen til den og den og sei til han: 'Meisteren seier: Tida mi er nær. Hos deg vil eg halda påskemåltid med læresveinane mine.'»",
+    "versions": [
+      {
+        "text": "Han sa: «Gå inn i byen til ein viss mann og sei til han: 'Meisteren seier: Tida mi er nær. Hos deg vil eg halda påskemåltid med læresveinane mine.'»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«den og den» svarar nøyaktig til τὸν δεῖνα, der namnet er utelate, medan «ein viss mann» er vagare.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
     "chapterId": 26,
     "verseId": 19,
-    "text": "Læresveinane gjorde som Jesus hadde sagt, og gjorde i stand påskemåltidet."
+    "text": "Læresveinane gjorde som Jesus hadde pålagt dei, og gjorde i stand påskemåltidet.",
+    "versions": [
+      {
+        "text": "Læresveinane gjorde som Jesus hadde sagt, og gjorde i stand påskemåltidet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«hadde pålagt dei» gjev att både påbodet i συνέταξεν og αὐτοῖς, medan «hadde sagt» er veikare og manglar «dei».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -180,7 +230,16 @@
     "bookId": 40,
     "chapterId": 26,
     "verseId": 24,
-    "text": "Menneskesonen går bort, slik det står skrive om han. Men ve det mennesket som svik Menneskesonen! Det hadde vore betre for det mennesket om han aldri var fødd.»"
+    "text": "Menneskesonen går bort, slik det står skrive om han. Men ve det mennesket som svik Menneskesonen! Det hadde vore betre for det mennesket om det aldri var født.»",
+    "versions": [
+      {
+        "text": "Menneskesonen går bort, slik det står skrive om han. Men ve det mennesket som svik Menneskesonen! Det hadde vore betre for det mennesket om han aldri var fødd.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«det mennesket om det aldri var født» har rett samsvar, medan «han» bryt med «det mennesket» og kan visa til Menneskesonen.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -206,7 +265,16 @@
     "bookId": 40,
     "chapterId": 26,
     "verseId": 27,
-    "text": "Og han tok ein kalk, takka, gav dei og sa: «Drikk alle av han!"
+    "text": "Og han tok ein kalk, takka, gav han til dei og sa: «Drikk av han, alle saman!",
+    "versions": [
+      {
+        "text": "Og han tok ein kalk, takka, gav dei og sa: «Drikk alle av han!",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«gav han til dei» har det objektet norsk treng, medan «gav dei og sa» verkar ufullstendig.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -254,7 +322,16 @@
     "bookId": 40,
     "chapterId": 26,
     "verseId": 34,
-    "text": "Jesus sa til han: «Sanneleg seier eg deg: I denne natta, før hanen gjel, skal du fornekta meg tre gonger.»"
+    "text": "Jesus sa til han: «Sanneleg seier eg deg: I natt, før hanen gjel, skal du fornekta meg tre gonger.»",
+    "versions": [
+      {
+        "text": "Jesus sa til han: «Sanneleg seier eg deg: I denne natta, før hanen gjel, skal du fornekta meg tre gonger.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«I natt» er den naturlege måten å seia ἐν ταύτῃ τῇ νυκτί på, medan «I denne natta» er stivt og omsett ord for ord.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -272,13 +349,31 @@
     "bookId": 40,
     "chapterId": 26,
     "verseId": 37,
-    "text": "Han tok med seg Peter og dei to Sebedeus-sønene, og han tok til å kjenna sorg og uro."
+    "text": "Han tok med seg Peter og dei to Sebedeus-sønene, og han tok til å kjenna sorg og angst.",
+    "versions": [
+      {
+        "text": "Han tok med seg Peter og dei to Sebedeus-sønene, og han tok til å kjenna sorg og uro.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«angst» treffer den sterke naudi i ἀδημονεῖν betre enn det veikare «uro».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
     "chapterId": 26,
     "verseId": 38,
-    "text": "Då sa han til dei: «Sjela mi er sorgtyngd til døden. Ver her og vak med meg!»"
+    "text": "Då sa han til dei: «Sjela mi er full av sorg, like til døden. Bli her og vak med meg!»",
+    "versions": [
+      {
+        "text": "Då sa han til dei: «Sjela mi er sorgtyngd til døden. Ver her og vak med meg!»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Bli her» gjev att μείνατε meir presist enn «Ver her», og «full av sorg, like til døden» er klarare enn «sorgtyngd til døden».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -338,7 +433,16 @@
     "bookId": 40,
     "chapterId": 26,
     "verseId": 45,
-    "text": "Så kom han til læresveinane og sa til dei: «Søv de enno og kviler? Sjå, timen er komen, og Menneskesonen skal gjevast over i hendene på syndarar."
+    "text": "Så kom han til læresveinane og sa til dei: «Søv og kviler de enno? Sjå, timen er nær, og Menneskesonen skal gjevast over i hendene på syndarar.",
+    "versions": [
+      {
+        "text": "Så kom han til læresveinane og sa til dei: «Søv de enno og kviler? Sjå, timen er komen, og Menneskesonen skal gjevast over i hendene på syndarar.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«timen er nær» svarar til ἤγγικεν, medan «timen er komen» går lenger enn grunnteksten.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -394,7 +498,16 @@
     "bookId": 40,
     "chapterId": 26,
     "verseId": 53,
-    "text": "Eller trur du ikkje eg kan be Far min, og han ville straks senda meg meir enn tolv legionar med englar?"
+    "text": "Eller trur du ikkje at eg kan be Far min, og at han straks vil senda meg meir enn tolv legionar med englar?",
+    "versions": [
+      {
+        "text": "Eller trur du ikkje eg kan be Far min, og han ville straks senda meg meir enn tolv legionar med englar?",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«og at han straks vil senda» bind setninga rett saman og held på futurum, medan «og han ville straks senda» heng laust.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -438,17 +551,33 @@
     "bookId": 40,
     "chapterId": 26,
     "verseId": 59,
-    "text": "Overprestane og heile Rådet leita etter falske vitnemål mot Jesus for å kunna døma han til døden."
+    "text": "Overprestane og heile Rådet leita etter falske vitnemål mot Jesus for å få han drepen.",
+    "versions": [
+      {
+        "text": "Overprestane og heile Rådet leita etter falske vitnemål mot Jesus for å kunna døma han til døden.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«få han drepen» gjev att θανατώσωσιν, medan «døma han til døden» gjer drap om til domfelling.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
     "chapterId": 26,
     "verseId": 60,
-    "text": "Men dei fann ikkje noko, endå mange falske vitne steig fram. Til sist kom det to fram",
+    "text": "Men dei fann ikkje noko, endå mange falske vitne kom fram. Til sist kom det to fram",
     "versions": [
       {
         "text": "Men dei fann ikkje noko, endå mange falske vitne steig fram. Til slutt kom det to fram",
         "explanation": "'Til sist' er meir naturleg nynorsk enn 'til slutt' og flyt betre ved munnleg lesing."
+      },
+      {
+        "text": "Men dei fann ikkje noko, endå mange falske vitne steig fram. Til sist kom det to fram",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«kom fram» og «steig fram» er like dekkjande for προσελθόντων.",
+        "alternative": true
       }
     ]
   },
@@ -462,7 +591,16 @@
     "bookId": 40,
     "chapterId": 26,
     "verseId": 62,
-    "text": "Då reiste øvstepresten seg og sa til han: «Svarar du ikkje? Kva er det desse vitnar mot deg?»"
+    "text": "Då reiste øvstepresten seg og sa til han: «Svarar du ikkje noko? Kva er det desse vitnar mot deg?»",
+    "versions": [
+      {
+        "text": "Då reiste øvstepresten seg og sa til han: «Svarar du ikkje? Kva er det desse vitnar mot deg?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«ikkje noko» tek med objektet οὐδέν, som fell bort i «Svarar du ikkje?».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -488,7 +626,16 @@
     "bookId": 40,
     "chapterId": 26,
     "verseId": 65,
-    "text": "Då reiv øvstepresten sund kleda sine og sa: «Han har spotta Gud! Kva skal vi med fleire vitne? No har de høyrt gudsspottinga."
+    "text": "Då reiv øvstepresten sund kleda sine og sa: «Han har spotta Gud! Kva skal vi med fleire vitne? Sjå, no har de høyrt gudsspottinga.",
+    "versions": [
+      {
+        "text": "Då reiv øvstepresten sund kleda sine og sa: «Han har spotta Gud! Kva skal vi med fleire vitne? No har de høyrt gudsspottinga.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Sjå, no har de høyrt» tek med ἴδε, som manglar i «No har de høyrt».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -506,7 +653,16 @@
     "bookId": 40,
     "chapterId": 26,
     "verseId": 68,
-    "text": "og sa: «No kan du profetere for oss, Messias! Kven var det som slo deg?»"
+    "text": "og sa: «Profeter for oss, Messias! Kven var det som slo deg?»",
+    "versions": [
+      {
+        "text": "og sa: «No kan du profetere for oss, Messias! Kven var det som slo deg?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Profeter for oss» er bydeform som προφήτευσον, medan «No kan du profetere» legg til «no kan du» og mjukar opp påbodet.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -524,7 +680,16 @@
     "bookId": 40,
     "chapterId": 26,
     "verseId": 71,
-    "text": "Då han gjekk ut i porten, fekk ei anna jente auge på han og sa til dei som stod der: «Han var med Jesus frå Nasaret.»"
+    "text": "Då han gjekk ut i porten, fekk ei anna jente auge på han og sa til dei som var der: «Denne mannen var med Jesus frå Nasaret.»",
+    "versions": [
+      {
+        "text": "Då han gjekk ut i porten, fekk ei anna jente auge på han og sa til dei som stod der: «Han var med Jesus frå Nasaret.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Denne mannen» gjev att det peikande οὗτος, og «var der» legg ikkje til noko slik «stod der» gjer.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,

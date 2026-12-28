@@ -45,7 +45,16 @@
     "bookId": 59,
     "chapterId": 1,
     "verseId": 6,
-    "text": "Men han må be i tru, utan å tvile. For den som tvilar, liknar ei bølgje på havet som blir driven og kasta hit og dit av vinden."
+    "text": "Men han må be i tru, utan å tvila. For den som tvilar, liknar ei havbølgje som blir driven og kasta av vinden.",
+    "versions": [
+      {
+        "text": "Men han må be i tru, utan å tvile. For den som tvilar, liknar ei bølgje på havet som blir driven og kasta hit og dit av vinden.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Endringa er rett, men ei relativsetning gjer det klart at det er bølgja som blir driven, og flyt betre.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 59,
@@ -118,11 +127,18 @@
     "bookId": 59,
     "chapterId": 1,
     "verseId": 12,
-    "text": "Sæl er den som held ut i prøvinga. For når han har stått sin prøve, skal han få livsens krans, som er lova til dei som elskar han.",
+    "text": "Sæl er den som held ut i prøving. For når han har stått si prøve, skal han få livsens krans, som Gud har lova dei som elskar han.",
     "versions": [
       {
         "text": "Sæl er den som held ut i prøvinga. For når han har stått sin prøve, skal han få livsens krans, som Gud har lova dei som elskar han.",
         "explanation": "Grunnteksten seier ikkje eksplisitt 'Gud' som subjekt for lovnaden. Å utelate subjektet eller bruke passiv ('er lova') er meir i tråd med originalen, sjølv om meininga er klar."
+      },
+      {
+        "text": "Sæl er den som held ut i prøvinga. For når han har stått sin prøve, skal han få livsens krans, som er lova til dei som elskar han.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«som Gud har lova» held på det aktive ἐπηγγείλατο, medan «er lova» mistar den som lovar, og «sin prøve» har feil kjønn for «si prøve».",
+        "alternative": false
       }
     ]
   },
@@ -142,7 +158,16 @@
     "bookId": 59,
     "chapterId": 1,
     "verseId": 15,
-    "text": "Når så begjæret har vorte svangert, føder det synd. Og når synda er fullmogen, føder ho død."
+    "text": "Så blir begjæret svangert og føder synd. Og når synda er fullvaksen, føder ho død.",
+    "versions": [
+      {
+        "text": "Når så begjæret har vorte svangert, føder det synd. Og når synda er fullmogen, føder ho død.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «fullmogen» og «fullvaksen» dekkjer ἀποτελεσθεῖσα, og biletet av svangerskap og fødsel er heilt i begge.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 59,
@@ -166,13 +191,20 @@
     "bookId": 59,
     "chapterId": 1,
     "verseId": 18,
-    "text": "Etter sin eigen vilje fødde han oss ved sanningsordet, så vi skulle vera ei førstegrøde av det han har skapt.",
+    "text": "Fordi han ville det, fødde han oss ved sanningsordet, så vi skulle vera som ei førstegrøde av det han har skapt.",
     "versions": [
       {
         "text": "Etter sin eigen vilje fødde han oss ved sanningsordet, så vi skulle vera ein førstegrøde av det han har skapt.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "I «ein førstegrøde» stod hankjønnsartikkelen til eit hokjønnsord. «Førstegrøde» er hokjønn og skal ha «ei».",
+        "alternative": false
+      },
+      {
+        "text": "Etter sin eigen vilje fødde han oss ved sanningsordet, så vi skulle vera ei førstegrøde av det han har skapt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«som ei førstegrøde» får med atterhaldet i ἀπαρχήν τινα, som fell bort i «vera ei førstegrøde».",
         "alternative": false
       }
     ]
@@ -181,13 +213,20 @@
     "bookId": 59,
     "chapterId": 1,
     "verseId": 19,
-    "text": "Det veit de, mine kjære brør: Kvart menneske skal vera snar til å høyra, sein til å tala og sein til å bli sint.",
+    "text": "Det veit de, mine kjære sysken. Men kvar og ein skal vera snar til å høyra, sein til å tala, sein til å bli sint.",
     "versions": [
       {
         "text": "De veit dette, mine kjære brør: Kvart menneske skal vera snar til å høyra, sein til å tala og sein til å bli sint.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'De veit dette' er akseptabelt, men 'Det veit de' er meir naturleg nynorsk ordstilling med framflyttinga av objektet for å markera ein overgang. Det gjev òg betre flyt."
+      },
+      {
+        "text": "Det veit de, mine kjære brør: Kvart menneske skal vera snar til å høyra, sein til å tala og sein til å bli sint.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Men kvar og ein» gjev att δέ og ei ny oppmoding, medan kolonet i «brør: Kvart menneske» gjer oppmodinga til innhaldet i det dei veit.",
+        "alternative": false
       }
     ]
   },
@@ -195,7 +234,16 @@
     "bookId": 59,
     "chapterId": 1,
     "verseId": 20,
-    "text": "For sinne hos eit menneske fører ikkje til det som er rett for Gud."
+    "text": "For menneskeleg sinne skaper ikkje det som er rett for Gud.",
+    "versions": [
+      {
+        "text": "For sinne hos eit menneske fører ikkje til det som er rett for Gud.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«skaper ikkje» ligg nærare ἐργάζεται enn «fører ikkje til», og «menneskeleg sinne» er mindre tungt enn «sinne hos eit menneske».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 59,
@@ -213,7 +261,16 @@
     "bookId": 59,
     "chapterId": 1,
     "verseId": 22,
-    "text": "Men ver slike som gjer etter ordet, ikkje berre høyrer det – då lurer de dykk sjølve."
+    "text": "Men de må gjera etter ordet og ikkje berre høyra det, elles narrar de dykk sjølve.",
+    "versions": [
+      {
+        "text": "Men ver slike som gjer etter ordet, ikkje berre høyrer det – då lurer de dykk sjølve.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«elles narrar de dykk sjølve» knyter sjølvbedraget klart til det berre å høyra, medan «– då lurer de» er uklart og oppstykka.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 59,
@@ -225,7 +282,16 @@
     "bookId": 59,
     "chapterId": 1,
     "verseId": 24,
-    "text": "Han ser på seg sjølv, går sin veg og gløymer straks korleis han såg ut."
+    "text": "For han ser på seg sjølv, går derifrå og gløymer straks korleis han såg ut.",
+    "versions": [
+      {
+        "text": "Han ser på seg sjølv, går sin veg og gløymer straks korleis han såg ut.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For han ser på seg sjølv» tek med γάρ, som manglar i «Han ser på seg sjølv».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 59,
@@ -249,6 +315,15 @@
     "bookId": 59,
     "chapterId": 1,
     "verseId": 27,
-    "text": "Ein rein og feilfri religion for Gud, vår Far, er dette: å sjå til enkjer og foreldrelause born i nauda deira, og å halda seg sjølv uflekka av verda."
+    "text": "Ein rein og plettfri religion for han som er Gud og Far, er dette: å ta seg av foreldrelause og enkjer i nauda deira, og å halda seg sjølv uflekka av verda.",
+    "versions": [
+      {
+        "text": "Ein rein og feilfri religion for Gud, vår Far, er dette: å sjå til enkjer og foreldrelause born i nauda deira, og å halda seg sjølv uflekka av verda.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«han som er Gud og Far» og «foreldrelause og enkjer» følgjer grunnteksten, medan «vår Far» legg til «vår» og «enkjer og foreldrelause born» snur rekkjefølgja.",
+        "alternative": false
+      }
+    ]
   }
 ]

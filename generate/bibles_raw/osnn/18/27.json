@@ -47,7 +47,16 @@
     "bookId": 18,
     "chapterId": 27,
     "verseId": 6,
-    "text": "Eg held fast på mi rettferd og slepper henne ikkje. Hjartet mitt klandrar meg ikkje for nokon av mine dagar."
+    "text": "Eg held fast på mi rettferd og slepper henne ikkje. Hjartet mitt klandrar meg ikkje for nokon av dagane mine.",
+    "versions": [
+      {
+        "text": "Eg held fast på mi rettferd og slepper henne ikkje. Hjartet mitt klandrar meg ikkje for nokon av mine dagar.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Meininga er den same, men «nokon av dagane mine» er meir naturleg nynorsk enn «nokon av mine dagar», som set eigedomsordet føre utan at det er trykk på det.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -86,7 +95,16 @@
     "bookId": 18,
     "chapterId": 27,
     "verseId": 10,
-    "text": "Kan han gleda seg i Den Allmektige? Kan han kalla på Gud til kvar tid?"
+    "text": "Vil han gleda seg i Den Allmektige og kalla på Gud til kvar tid?",
+    "versions": [
+      {
+        "text": "Kan han gleda seg i Den Allmektige? Kan han kalla på Gud til kvar tid?",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Den hebraiske imperfektumsforma kan gjevast att både med «Vil han» og «Kan han», og eitt eller to spørsmål endrar ikkje meininga.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -167,7 +185,7 @@
     "bookId": 18,
     "chapterId": 27,
     "verseId": 19,
-    "text": "Han legg seg rik, men vert ikkje samla til gravferd. Han opnar auga, og alt er borte.",
+    "text": "Rik legg han seg, men han vert ikkje samla til sine. Han opnar auga, og så er han ikkje meir.",
     "versions": [
       {
         "text": "Han legg seg rik, men det vert ikkje samla inn. Han opnar auga, og det er borte.",
@@ -184,6 +202,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "Forma «gravferds» i «til gravferds» finst ikkje i nynorsk. Det heiter «til gravferd».",
+        "alternative": false
+      },
+      {
+        "text": "Han legg seg rik, men vert ikkje samla til gravferd. Han opnar auga, og alt er borte.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«så er han ikkje meir» følgjer eintalssuffikset i וְאֵינֶנּוּ, medan «alt er borte» byter ut subjektet med noko som ikkje står i teksten.",
         "alternative": false
       }
     ]

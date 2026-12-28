@@ -69,17 +69,33 @@
     "bookId": 11,
     "chapterId": 17,
     "verseId": 9,
-    "text": "«Stå opp og gå til Sarepta, som høyrer til Sidon, og bu der. Eg har bode ei enkje der å syta for mat til deg.»"
+    "text": "«Gjer deg klar og gå til Sarepta, som høyrer til Sidon, og bu der. Eg har bode ei enkje der å syta for mat til deg.»",
+    "versions": [
+      {
+        "text": "«Stå opp og gå til Sarepta, som høyrer til Sidon, og bu der. Eg har bode ei enkje der å syta for mat til deg.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Gjer deg klar og gå» er naturleg nynorsk for קום לך, medan «Stå opp og gå» er ei ordrett etterlikning som lett blir forstått som å koma seg or senga.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 11,
     "chapterId": 17,
     "verseId": 10,
-    "text": "Han stod opp og gjekk til Sarepta. Då han kom til byporten, fekk han sjå ei enkje som sanka ved. Han ropa til henne og sa: «Hent litt vatn til meg i ei skål, så eg kan drikka.»",
+    "text": "Han gjorde seg klar og gjekk til Sarepta. Då han kom til byporten, fekk han sjå ei enkje som sanka ved. Han ropa til henne og sa: «Ver så snill, hent litt vatn til meg i ei skål, så eg kan drikka.»",
     "versions": [
       {
         "text": "Han stod opp og gjekk til Sarepta. Då han kom til byporten, fekk han sjå ei enkje som sanka ved. Han ropa til henne og sa: «Ver så snill og hent litt vatn til meg i ei krukke, så eg kan drikka.»",
         "explanation": "Det hebraiske 'כְּלִי' (keli) er eit generelt ord for kar eller behaldar. 'Skål' passar betre enn 'krukke' for noko å drikka av. Dessutan er 'Ver så snill' eit tillegg; hebraisk har berre den høflege partikkelen 'נָא' (na) som ikkje treng så lang omsetjing."
+      },
+      {
+        "text": "Han stod opp og gjekk til Sarepta. Då han kom til byporten, fekk han sjå ei enkje som sanka ved. Han ropa til henne og sa: «Hent litt vatn til meg i ei skål, så eg kan drikka.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Ver så snill, hent litt vatn» får med den høflege bøna i נא, medan berre «Hent litt vatn» gjer henne til ein naken ordre.",
+        "alternative": false
       }
     ]
   },
@@ -87,7 +103,16 @@
     "bookId": 11,
     "chapterId": 17,
     "verseId": 11,
-    "text": "Då ho gjekk for å henta det, ropa han etter henne og sa: «Ta med eit stykke brød til meg òg!»"
+    "text": "Då ho gjekk for å henta det, ropa han etter henne og sa: «Ver så snill, ta òg med eit stykke brød til meg i handa di.»",
+    "versions": [
+      {
+        "text": "Då ho gjekk for å henta det, ropa han etter henne og sa: «Ta med eit stykke brød til meg òg!»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Ver så snill» og «i handa di» gjev att נא og בידך, som begge manglar i «Ta med eit stykke brød til meg òg!».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 11,
@@ -124,7 +149,16 @@
     "bookId": 11,
     "chapterId": 17,
     "verseId": 15,
-    "text": "Ho gjekk og gjorde som Elia hadde sagt. Og både ho og han og heile huslyden hennar hadde mat i lang tid."
+    "text": "Ho gjekk og gjorde som Elia hadde sagt. Og dei hadde mat i lang tid, ho og han og huslyden hennar.",
+    "versions": [
+      {
+        "text": "Ho gjekk og gjorde som Elia hadde sagt. Og både ho og han og heile huslyden hennar hadde mat i lang tid.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«ho og han og huslyden hennar» følgjer grunnteksten, medan «heile huslyden hennar» legg til eit «heile» som ikkje står der.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 11,

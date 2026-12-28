@@ -143,7 +143,7 @@
     "bookId": 3,
     "chapterId": 8,
     "verseId": 18,
-    "text": "Så førte han fram brennoffervêren, og Aron og sønene hans la hendene på hovudet til vêren.",
+    "text": "Så førte han fram vêren til brennofferet, og Aron og sønene hans la hendene på hovudet til vêren.",
     "versions": [
       {
         "text": "Så førte han fram brennofferveren, og Aron og sønene hans la hendene på hovudet til vêren.",
@@ -151,6 +151,13 @@
         "severity": "minor",
         "explanation": "«brennofferveren» var skrive utan cirkumfleks. Ordet for hannsau er «vêr», slik det står elles i verset.",
         "alternative": false
+      },
+      {
+        "text": "Så førte han fram brennoffervêren, og Aron og sønene hans la hendene på hovudet til vêren.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«brennoffervêren» og «vêren til brennofferet» gjev att den hebraiske genitivsambindinga like godt, og begge er god nynorsk.",
+        "alternative": true
       }
     ]
   },
@@ -292,13 +299,20 @@
     "bookId": 3,
     "chapterId": 8,
     "verseId": 30,
-    "text": "Moses tok noko av salvingsoljen og av blodet som var på altaret, og skvette på Aron og kleda hans og på sønene hans og kleda deira. Slik helga han Aron og kleda hans og sønene hans og kleda deira.",
+    "text": "Moses tok noko av salvingsoljen og av blodet som var på altaret, og skvette det på Aron og kleda hans, og på sønene hans og kleda deira. Slik helga han Aron og kleda hans, og saman med han sønene hans og kleda deira.",
     "versions": [
       {
         "text": "Moses tok noko av salvingsoljen og av blodet som var på altaret, og skvetta på Aron og kleda hans og på sønene hans og kleda deira. Slik helga han Aron og kleda hans og sønene hans og kleda deira.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "«skvetta» er ikkje ei preteritumsform. Preteritum av verbet er «skvette».",
+        "alternative": false
+      },
+      {
+        "text": "Moses tok noko av salvingsoljen og av blodet som var på altaret, og skvette på Aron og kleda hans og på sønene hans og kleda deira. Slik helga han Aron og kleda hans og sønene hans og kleda deira.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«saman med han» tek vare på det hebraiske «ittó», som fell heilt bort i «Aron og kleda hans og sønene hans og kleda deira».",
         "alternative": false
       }
     ]
@@ -307,7 +321,16 @@
     "bookId": 3,
     "chapterId": 8,
     "verseId": 31,
-    "text": "Moses sa til Aron og sønene hans: «Kok kjøtet ved inngangen til møteteltet og et det der saman med brødet som er i innsetjingskorga, slik eg har fått påbod om: Aron og sønene hans skal eta det."
+    "text": "Moses sa til Aron og sønene hans: «Kok kjøtet ved inngangen til møteteltet og et det der saman med brødet som er i innsetjingskorga, slik eg har påbode: Aron og sønene hans skal eta det.",
+    "versions": [
+      {
+        "text": "Moses sa til Aron og sønene hans: «Kok kjøtet ved inngangen til møteteltet og et det der saman med brødet som er i innsetjingskorga, slik eg har fått påbod om: Aron og sønene hans skal eta det.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Den hebraiske teksten har aktiv form, «eg har påbode», medan «eg har fått påbod om» gjer verbet passivt og flyttar meininga.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 3,
@@ -331,7 +354,16 @@
     "bookId": 3,
     "chapterId": 8,
     "verseId": 34,
-    "text": "Det som er gjort i dag, har Herren påbode for å gjera soning for dykk."
+    "text": "Det som er gjort i dag, har Herren påbode skal gjerast til soning for dykk.",
+    "versions": [
+      {
+        "text": "Det som er gjort i dag, har Herren påbode for å gjera soning for dykk.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«påbode skal gjerast til soning» får med det hebraiske «å gjera» som innhaldet i påbodet, medan «påbode for å gjera soning» utelet det.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 3,

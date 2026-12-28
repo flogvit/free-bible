@@ -85,13 +85,20 @@
     "bookId": 18,
     "chapterId": 7,
     "verseId": 10,
-    "text": "Han kjem aldri meir attende til huset sitt, og staden hans kjenner han ikkje meir.",
+    "text": "Han kjem aldri meir attende til huset sitt, og staden hans kjennest ikkje meir ved han.",
     "versions": [
       {
         "text": "Han kjem aldri meir attende til huset sitt, og staden hans kjenner han ikkje att lenger.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Subjektet i andre ledd er מְקֹמוֹ (staden hans) – det er staden som ikkje lenger kjenner att personen, ikkje personen som ikkje kjenner att staden. Den noverande omsetjinga er grammatisk tvitydig. 'Staden hans kjenner han ikkje meir' er litt tydelegare, men framleis tvetydig. Meininga er: 'staden hans kjenner han ikkje att lenger' – dvs. plassen der han budde vil ikkje lenger kjenna han att."
+      },
+      {
+        "text": "Han kjem aldri meir attende til huset sitt, og staden hans kjenner han ikkje meir.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«staden hans kjenner han ikkje meir» kan lesast som at det er mannen som ikkje kjenner staden, medan «kjennest ikkje meir ved han» eintydig gjer staden til subjekt, slik som i hebraisk.",
+        "alternative": true
       }
     ]
   },
@@ -152,7 +159,16 @@
     "bookId": 18,
     "chapterId": 7,
     "verseId": 16,
-    "text": "Eg er motlaus, eg vil ikkje leva for alltid. Lat meg vera, for dagane mine er berre ein pust."
+    "text": "Eg har fått nok, eg vil ikkje leva for alltid. Lat meg vera, for dagane mine er ein pust.",
+    "versions": [
+      {
+        "text": "Eg er motlaus, eg vil ikkje leva for alltid. Lat meg vera, for dagane mine er berre ein pust.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "מָאַסְתִּי er avvising og avsmak, som «Eg har fått nok» dekkjer, medan «Eg er motlaus» gjer det til mismot og «berre» er lagt til.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -199,7 +215,16 @@
     "bookId": 18,
     "chapterId": 7,
     "verseId": 20,
-    "text": "Har eg synda, kva har eg gjort mot deg, du som vaktar menneska? Kvifor har du gjort meg til skotmål for deg, så eg er ei bør for meg sjølv?"
+    "text": "Har eg synda, kva gjer eg mot deg med det, du som vaktar menneska? Kvifor har du gjort meg til skotmål for deg, så eg har vorte ei bør for meg sjølv?",
+    "versions": [
+      {
+        "text": "Har eg synda, kva har eg gjort mot deg, du som vaktar menneska? Kvifor har du gjort meg til skotmål for deg, så eg er ei bør for meg sjølv?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Innhaldet er rett, men «skotmål» og «har vorte» høver betre med stilen og ordbruken elles i boka.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 18,

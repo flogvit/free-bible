@@ -30,7 +30,16 @@
     "bookId": 28,
     "chapterId": 5,
     "verseId": 3,
-    "text": "Eg kjenner Efraim, og Israel er ikkje løynt for meg. For no har du drive hor, Efraim, og Israel har gjort seg urein."
+    "text": "Eg kjenner Efraim, og Israel er ikkje løynd for meg. For no har du drive hor, Efraim, og Israel har gjort seg urein.",
+    "versions": [
+      {
+        "text": "Eg kjenner Efraim, og Israel er ikkje løynt for meg. For no har du drive hor, Efraim, og Israel har gjort seg urein.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Løynd» er rett samsvarsbøying, men «har gjort seg urein» bør stå fordi same uttrykket kjem att i 6:10.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 28,
@@ -50,11 +59,18 @@
     "bookId": 28,
     "chapterId": 5,
     "verseId": 5,
-    "text": "Israels hovmod vitnar mot dei. Israel og Efraim skal snubla i si skuld, og Juda skal òg snubla med dei.",
+    "text": "Israels hovmod vitnar mot dei. Israel og Efraim skal snubla i skulda si, og Juda skal òg snubla med dei.",
     "versions": [
       {
         "text": "Israels hovmod vitnar mot han. Israel og Efraim skal snubla i si skuld, og Juda skal òg snubla med dei.",
         "explanation": "Sidan subjektet er Israel (og seinare Efraim og Juda), bør pronomenet vera 'dei' for å reflektera at hovmodet vitnar mot dei sjølve, ikkje ein enkeltperson."
+      },
+      {
+        "text": "Israels hovmod vitnar mot dei. Israel og Efraim skal snubla i si skuld, og Juda skal òg snubla med dei.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Einaste skilnaden er «skulda si» mot «si skuld», og båe er rett nynorsk med same meining.",
+        "alternative": true
       }
     ]
   },
@@ -161,13 +177,20 @@
     "bookId": 28,
     "chapterId": 5,
     "verseId": 15,
-    "text": "Eg vil gå bort og venda attende til staden min, til dei vedkjenner seg skulda si og søkjer mitt andlet. I nauda si skal dei leita etter meg.",
+    "text": "Eg vil gå attende til staden min, til dei vedkjenner seg skulda si og søkjer andletet mitt. I nauda si skal dei leita ivrig etter meg.",
     "versions": [
       {
         "text": "Eg vil gå bort og venda attende til staden min, til dei vedkjenner skulda si og søkjer mitt andlet. I nauda si skal dei leita etter meg.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "I «vedkjenner skulda si» mangla «seg». Verbet er refleksivt: «vedkjenna seg» noko.",
+        "alternative": false
+      },
+      {
+        "text": "Eg vil gå bort og venda attende til staden min, til dei vedkjenner seg skulda si og søkjer mitt andlet. I nauda si skal dei leita etter meg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«leita ivrig etter meg» får med det intense i יְשַׁחֲרֻנְנִי, som går tapt i berre «leita etter meg», og «gå attende» dekkjer båe rørsleverba.",
         "alternative": false
       }
     ]

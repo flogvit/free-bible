@@ -189,25 +189,50 @@
     "bookId": 18,
     "chapterId": 30,
     "verseId": 19,
-    "text": "Han har kasta meg ned i søla, og eg har vorte lik støv og oske."
+    "text": "Han har kasta meg i søla, og eg har vorte som støv og oske.",
+    "versions": [
+      {
+        "text": "Han har kasta meg ned i søla, og eg har vorte lik støv og oske.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Kasta meg ned i søla» og «kasta meg i søla», «lik støv» og «som støv» gjev same meining og er like god nynorsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 18,
     "chapterId": 30,
     "verseId": 20,
-    "text": "Eg ropar til deg, men du svarar meg ikkje. Eg står fram, men du berre stirar på meg."
+    "text": "Eg ropar til deg om hjelp, men du svarar meg ikkje. Eg står der, men du berre stirar på meg.",
+    "versions": [
+      {
+        "text": "Eg ropar til deg, men du svarar meg ikkje. Eg står fram, men du berre stirar på meg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Ropar til deg om hjelp» får fram heile שִׁוַּע, og «står der» svarar til עָמַדְתִּי, medan «står fram» forskyv meininga til å tre fram.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 18,
     "chapterId": 30,
     "verseId": 21,
-    "text": "Du har vorte grusom mot meg, med di sterke hand motarbeider du meg.",
+    "text": "Du har vorte grusom mot meg, med di mektige hand går du til åtak på meg.",
     "versions": [
       {
         "text": "Du har vorte hard mot meg, med di sterke hand forfølgjer du meg.",
         "type": "error",
         "severity": "major",
         "explanation": "Det hebraiske 'לְאַכְזָר' (le'akhzar) tyder 'grusom', ikkje berre 'hard'. Og 'תִשְׂטְמֵנִי' (tistmeni) tyder 'du motarbeider meg/er fiendtleg mot meg', ikkje 'forfølgjer'. Desse er viktige nyansar i Jobs klage."
+      },
+      {
+        "text": "Du har vorte grusom mot meg, med di sterke hand motarbeider du meg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Går du til åtak på meg» får fram det fiendslege i שׂטם, medan «motarbeider» er for veikt.",
+        "alternative": false
       }
     ]
   },
@@ -264,11 +289,18 @@
     "bookId": 18,
     "chapterId": 30,
     "verseId": 28,
-    "text": "Eg går ikring svartkledd, utan sol. Eg reiser meg i forsamlinga og ropar om hjelp.",
+    "text": "Mørk av sorg går eg ikring, utan sol. Eg reiser meg i forsamlinga og ropar om hjelp.",
     "versions": [
       {
         "text": "Eg går ikring i sorg, utan sol. Eg reiser meg i forsamlinga og ropar om hjelp.",
         "explanation": "Det hebraiske 'קֹדֵר' (qoder) tyder 'svart/mørk' og refererer ofte til sorgklede eller mørkna hud. 'I sorg' er ei tolking, medan 'svartkledd' er meir bokstavleg og fangar biletet betre."
+      },
+      {
+        "text": "Eg går ikring svartkledd, utan sol. Eg reiser meg i forsamlinga og ropar om hjelp.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Mørk av sorg» held på mørkret i קֹדֵר og syner sorga, medan «svartkledd» legg til klede som ikkje er nemnde.",
+        "alternative": false
       }
     ]
   },

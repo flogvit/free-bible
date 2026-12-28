@@ -60,7 +60,7 @@
     "bookId": 41,
     "chapterId": 5,
     "verseId": 7,
-    "text": "Han skreik med høg røyst: «Kva har eg med deg å gjera, Jesus, Son til Den Høgste Gud? Eg bønfell deg ved Gud: Ikkje pin meg!»",
+    "text": "Han skreik høgt: «Kva har eg med deg å gjera, Jesus, Son til Den Høgste Gud? Eg bønfell deg ved Gud: Ikkje pin meg!»",
     "versions": [
       {
         "text": "Han skreik med høg røyst: «Kva har eg med deg å gjera, Jesus, Son til Den Høgste Gud? Eg bed deg ved Gud: Ikkje pin meg!»",
@@ -72,6 +72,13 @@
         "severity": "major",
         "explanation": "«Eg svèr deg ved Gud» seier at mannen sjølv gjer ein eid. Grunnteksten seier at han bed Jesus inntrengjande ved Gud.",
         "alternative": false
+      },
+      {
+        "text": "Han skreik med høg røyst: «Kva har eg med deg å gjera, Jesus, Son til Den Høgste Gud? Eg bønfell deg ved Gud: Ikkje pin meg!»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«med høg røyst» og «høgt» gjev att φωνῇ μεγάλῃ like godt, og begge er god nynorsk.",
+        "alternative": true
       }
     ]
   },
@@ -199,7 +206,16 @@
     "bookId": 41,
     "chapterId": 5,
     "verseId": 22,
-    "text": "Då kom ein av synagogeforstandarane, ein som heitte Jairus. Då han fekk auge på Jesus, kasta han seg ned for føtene hans."
+    "text": "Så kom ein av synagogeforstandarane, ein som heitte Jairus. Då han fekk auge på Jesus, kasta han seg ned for føtene hans.",
+    "versions": [
+      {
+        "text": "Då kom ein av synagogeforstandarane, ein som heitte Jairus. Då han fekk auge på Jesus, kasta han seg ned for føtene hans.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Så kom» gjev att καί like godt og unngår den tunge gjentakinga «Då kom … Då han fekk auge på».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 41,
@@ -268,7 +284,16 @@
     "bookId": 41,
     "chapterId": 5,
     "verseId": 30,
-    "text": "Med det same kjende Jesus at det hadde gått kraft ut frå han. Han snudde seg i folkehopen og spurde: «Kven rørte ved kleda mine?»"
+    "text": "Straks kjende Jesus i seg sjølv at det hadde gått kraft ut frå han. Han snudde seg i folkemengda og spurde: «Kven rørte ved kleda mine?»",
+    "versions": [
+      {
+        "text": "Med det same kjende Jesus at det hadde gått kraft ut frå han. Han snudde seg i folkehopen og spurde: «Kven rørte ved kleda mine?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«kjende Jesus i seg sjølv» tek med ἐν ἑαυτῷ, som fell bort i «kjende Jesus at».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 41,
@@ -286,7 +311,16 @@
     "bookId": 41,
     "chapterId": 5,
     "verseId": 33,
-    "text": "Kvinna visste kva som hadde hendt med henne. Ho kom redd og skjelvande og kasta seg ned for han og fortalde han heile sanninga."
+    "text": "Kvinna kom redd og skjelvande, for ho visste kva som hadde hendt med henne. Ho kasta seg ned for han og fortalde han heile sanninga.",
+    "versions": [
+      {
+        "text": "Kvinna visste kva som hadde hendt med henne. Ho kom redd og skjelvande og kasta seg ned for han og fortalde han heile sanninga.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«for ho visste» held på sambandet mellom frykta og εἰδυῖα, medan «Kvinna visste» som eiga setning løyser det opp.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 41,
@@ -328,13 +362,20 @@
     "bookId": 41,
     "chapterId": 5,
     "verseId": 38,
-    "text": "Dei kom til huset åt synagogeforstandaren, og der såg han ståket og dei som gret og jamra høgt.",
+    "text": "Dei kom til huset til synagogeforstandaren, og der såg han oppstyr og folk som gret og jamra høgt.",
     "versions": [
       {
         "text": "Dei kom heim til synagogeforstandaren, og der såg Jesus ståket og dei som gret og jamra høgt.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske 'εἰς τὸν οἶκον τοῦ ἀρχισυναγώγου' betyr 'til huset til synagogeforstandaren', ikkje 'heim til synagogeforstandaren'. 'Heim til' er ei forenkling. Dessutan står det berre 'θεωρεῖ' (han ser) utan at Jesus er nemnd ved namn."
+      },
+      {
+        "text": "Dei kom til huset åt synagogeforstandaren, og der såg han ståket og dei som gret og jamra høgt.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«oppstyr og folk som gret» svarar til det ubundne θόρυβον καὶ κλαίοντας, medan «ståket og dei som gret» gjer det bunde og kjent.",
+        "alternative": true
       }
     ]
   },
@@ -361,19 +402,46 @@
     "bookId": 41,
     "chapterId": 5,
     "verseId": 40,
-    "text": "Dei berre lo av han. Men han dreiv dei alle ut og tok med seg far og mor til barnet og dei som var med han, og gjekk inn der barnet låg."
+    "text": "Dei berre lo av han. Men han dreiv dei alle ut og tok med seg far og mor til barnet og dei som var med han, og gjekk inn der barnet var.",
+    "versions": [
+      {
+        "text": "Dei berre lo av han. Men han dreiv dei alle ut og tok med seg far og mor til barnet og dei som var med han, og gjekk inn der barnet låg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har berre ἦν, altså «var», medan «låg» legg til ei opplysning om stillinga.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 41,
     "chapterId": 5,
     "verseId": 41,
-    "text": "Han tok henne i handa og sa: «Talita kum!» Det tyder: «Vesle jente, eg seier deg: Stå opp!»"
+    "text": "Han tok barnet i handa og sa til henne: «Talita kum!» Det tyder: «Vesle jente, eg seier deg: Stå opp!»",
+    "versions": [
+      {
+        "text": "Han tok henne i handa og sa: «Talita kum!» Det tyder: «Vesle jente, eg seier deg: Stå opp!»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«tok barnet i handa og sa til henne» gjev att både τοῦ παιδίου og αὐτῇ, medan «tok henne i handa og sa» utelèt «til henne».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 41,
     "chapterId": 5,
     "verseId": 42,
-    "text": "Straks stod jenta opp og gjekk omkring. Ho var tolv år gammal. Og dei vart heilt frå seg av undring."
+    "text": "Straks stod jenta opp og gjekk omkring, for ho var tolv år gammal. Og dei vart straks heilt frå seg av undring.",
+    "versions": [
+      {
+        "text": "Straks stod jenta opp og gjekk omkring. Ho var tolv år gammal. Og dei vart heilt frå seg av undring.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«for ho var tolv år» og «vart straks» tek med γάρ og det andre εὐθύς, som manglar i «Ho var tolv år gammal. Og dei vart».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 41,

@@ -89,7 +89,16 @@
     "bookId": 43,
     "chapterId": 17,
     "verseId": 12,
-    "text": "Medan eg var hos dei, tok eg vare på dei i ditt namn, det namnet du har gjeve meg. Eg vakta dei, og ingen av dei gjekk fortapt, utan fortapingssonen, så Skrifta skulle oppfyllast."
+    "text": "Medan eg var hos dei, tok eg vare på dei i ditt namn, det namnet du har gjeve meg. Eg vakta dei, og ingen av dei gjekk fortapt utanom fortapingssonen, så Skrifta skulle oppfyllast.",
+    "versions": [
+      {
+        "text": "Medan eg var hos dei, tok eg vare på dei i ditt namn, det namnet du har gjeve meg. Eg vakta dei, og ingen av dei gjekk fortapt, utan fortapingssonen, så Skrifta skulle oppfyllast.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«utanom fortapingssonen» er klart moderne nynorsk for εἰ μή, medan «utan fortapingssonen» er gammalmodig og kan lesast som «without»-tydinga av «utan».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -178,19 +187,35 @@
     "bookId": 43,
     "chapterId": 17,
     "verseId": 22,
-    "text": "Den herlegdomen du har gjeve meg, har eg gjeve dei, så dei skal vera eitt slik vi er eitt."
+    "text": "Og den herlegdomen du har gjeve meg, har eg gjeve dei, så dei skal vera eitt slik vi er eitt.",
+    "versions": [
+      {
+        "text": "Den herlegdomen du har gjeve meg, har eg gjeve dei, så dei skal vera eitt slik vi er eitt.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Og den herlegdomen» tek med bindeordet i κἀγώ, som fell bort når verset byrjar med «Den herlegdomen».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
     "chapterId": 17,
     "verseId": 23,
-    "text": "Eg i dei og du i meg, så dei skal vera fullkomne til eitt. Då skal verda skjøna at du har sendt meg, og at du har elska dei slik du har elska meg.",
+    "text": "Eg i dei og du i meg, for at dei skal vera fullkome eitt, så verda skal skjøna at du har sendt meg, og at du har elska dei slik du har elska meg.",
     "versions": [
       {
         "text": "Eg i dei og du i meg, så dei skal vera fullkome til eitt. Då skal verda skjøna at du har sendt meg, og at du har elska dei slik du har elska meg.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "«fullkome» er inkjekjønn eintal, men ordet høyrer til «dei» og må stå i fleirtal: «fullkomne».",
+        "alternative": false
+      },
+      {
+        "text": "Eg i dei og du i meg, så dei skal vera fullkomne til eitt. Då skal verda skjøna at du har sendt meg, og at du har elska dei slik du har elska meg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«så verda skal skjøna» held på føremålet i ἵνα, medan «Då skal verda skjøna» gjer det til ein spådom, og «fullkomne til eitt» er stivt.",
         "alternative": false
       }
     ]
@@ -199,17 +224,33 @@
     "bookId": 43,
     "chapterId": 17,
     "verseId": 24,
-    "text": "Far, eg vil at dei du har gjeve meg, skal vera hos meg der eg er, så dei får sjå herlegdomen min, den du har gjeve meg fordi du elska meg før verda vart grunnlagd."
+    "text": "Far, eg vil at dei du har gjeve meg, òg skal vera hos meg der eg er, så dei får sjå herlegdomen min, den du har gjeve meg fordi du elska meg før verda vart grunnlagd.",
+    "versions": [
+      {
+        "text": "Far, eg vil at dei du har gjeve meg, skal vera hos meg der eg er, så dei får sjå herlegdomen min, den du har gjeve meg fordi du elska meg før verda vart grunnlagd.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«òg skal vera hos meg» tek med καί i κἀκεῖνοι, som er borte i «skal vera hos meg».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
     "chapterId": 17,
     "verseId": 25,
-    "text": "Rettferdige Far, verda har ikkje kjent deg, men eg har kjent deg, og desse har kjent at du har sendt meg.",
+    "text": "Rettferdige Far, verda har ikkje kjent deg, men eg har kjent deg, og desse har skjøna at du har sendt meg.",
     "versions": [
       {
         "text": "Rettferdige Far, verda har ikkje kjent deg, men eg har kjent deg, og desse har forstått at du har sendt meg.",
         "explanation": "Same greske verb (γινώσκω) blir brukt tre gonger i dette verset. For konsistens bør alle tre omsettast likt med 'kjenne' snarare enn å byte til 'forstå' i siste tilfelle."
+      },
+      {
+        "text": "Rettferdige Far, verda har ikkje kjent deg, men eg har kjent deg, og desse har kjent at du har sendt meg.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«har skjøna at» gjev rett meining av ἔγνωσαν ὅτι, medan «har kjent at» på nynorsk lett tyder å ha følt eller merka det.",
+        "alternative": true
       }
     ]
   },

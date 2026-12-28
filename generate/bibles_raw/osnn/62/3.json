@@ -33,13 +33,20 @@
     "bookId": 62,
     "chapterId": 3,
     "verseId": 5,
-    "text": "Og de veit at han vart openberra for å ta bort syndene våre, og det er ikkje synd i han.",
+    "text": "Og de veit at han vart openberra for å ta bort syndene, og i han er det ikkje synd.",
     "versions": [
       {
         "text": "Og de veit at han vart openberra for å ta bort syndene, og det er ikkje synd i han.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Fleirtalsforma τὰς ἁμαρτίας med artikkelen indikerer at det er snakk om bestemte synder – nemleg våre synder. Mange handskrifter har eksplisitt ἡμῶν her. 'Syndene våre' gjer det klarare kva teksten meiner."
+      },
+      {
+        "text": "Og de veit at han vart openberra for å ta bort syndene våre, og det er ikkje synd i han.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«syndene våre» legg til eit «våre» som ikkje står i grunnteksten, medan «syndene» svarar til τὰς ἁμαρτίας.",
+        "alternative": false
       }
     ]
   },
@@ -59,7 +66,16 @@
     "bookId": 62,
     "chapterId": 3,
     "verseId": 8,
-    "text": "Den som gjer synd, er av djevelen, for djevelen har synda frå opphavet. Til dette vart Guds Son openberra, for å gjera ende på djevelens gjerningar."
+    "text": "Den som gjer synd, er av djevelen, for djevelen har synda frå opphavet. Guds Son vart openberra nettopp for å gjera ende på djevelens gjerningar.",
+    "versions": [
+      {
+        "text": "Den som gjer synd, er av djevelen, for djevelen har synda frå opphavet. Til dette vart Guds Son openberra, for å gjera ende på djevelens gjerningar.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«nettopp for å» gjev att trykket i εἰς τοῦτο på naturleg nynorsk, medan «Til dette vart … openberra, for å» er stivt og omsett ord for ord.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 62,
@@ -91,13 +107,20 @@
     "bookId": 62,
     "chapterId": 3,
     "verseId": 12,
-    "text": "Ikkje som Kain, som var av den vonde og slo i hel bror sin. Og kvifor slo han han i hel? Fordi gjerningane hans var vonde, medan gjerningane til bror hans var rettferdige.",
+    "text": "Ikkje som Kain, som var av den vonde og myrda bror sin. Og kvifor myrda han broren? Fordi gjerningane hans var vonde, medan gjerningane til bror hans var rettferdige.",
     "versions": [
       {
         "text": "Ikkje som Kain, som var av den vonde og slo i hel bror sin. Og kvifor slo han han i hel? Fordi gjerningane hans var vonde, medan bror hans sine var rettferdige.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "'Bror hans sine' er grammatisk uklart og kan oppfattast som klønete. 'Gjerningane til bror hans' er tydelegare og betre nynorsk, og gjer det eksplisitt at det er gjerningane som var rettferdige (τὰ δὲ τοῦ ἀδελφοῦ αὐτοῦ δίκαια)."
+      },
+      {
+        "text": "Ikkje som Kain, som var av den vonde og slo i hel bror sin. Og kvifor slo han han i hel? Fordi gjerningane hans var vonde, medan gjerningane til bror hans var rettferdige.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Myrda» er rett og høver med «mordar» i 3:15, men «han han» er tungt og uklart.",
+        "alternative": true
       }
     ]
   },
@@ -188,7 +211,16 @@
     "bookId": 62,
     "chapterId": 3,
     "verseId": 20,
-    "text": "om så hjartet vårt fordømer oss; for Gud er større enn hjartet vårt og veit alt."
+    "text": "dersom hjartet vårt fordømer oss; for Gud er større enn hjartet vårt og veit alt.",
+    "versions": [
+      {
+        "text": "om så hjartet vårt fordømer oss; for Gud er større enn hjartet vårt og veit alt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«dersom» gjev att vilkåret i ἐάν, medan «om så» gjer det til ei innrømming («jamvel om»).",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 62,
@@ -200,7 +232,16 @@
     "bookId": 62,
     "chapterId": 3,
     "verseId": 22,
-    "text": "Og det vi bed om, får vi av han, fordi vi held boda hans og gjer det som er til hugnad for han."
+    "text": "Og kva vi enn bed om, det får vi av han, fordi vi held boda hans og gjer det som er til glede for han.",
+    "versions": [
+      {
+        "text": "Og det vi bed om, får vi av han, fordi vi held boda hans og gjer det som er til hugnad for han.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Innhaldet er rett, men «det får vi av han» flyt betre etter «kva vi enn bed om».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 62,
@@ -212,6 +253,15 @@
     "bookId": 62,
     "chapterId": 3,
     "verseId": 24,
-    "text": "Den som held boda hans, vert verande i han, og han i den. Og på dette kjenner vi at han vert verande i oss: av Anden som han har gjeve oss."
+    "text": "Og den som held boda hans, vert verande i han, og han i den. Og på dette kjenner vi at han vert verande i oss: på Anden han har gjeve oss.",
+    "versions": [
+      {
+        "text": "Den som held boda hans, vert verande i han, og han i den. Og på dette kjenner vi at han vert verande i oss: av Anden som han har gjeve oss.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Og den som held» tek med καί, og «på dette … på Anden» heng betre saman enn «på dette … av Anden».",
+        "alternative": false
+      }
+    ]
   }
 ]

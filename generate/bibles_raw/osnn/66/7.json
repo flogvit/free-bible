@@ -95,13 +95,22 @@
     "bookId": 66,
     "chapterId": 7,
     "verseId": 13,
-    "text": "Og ein av dei eldste tok til orde og sa til meg: «Desse som er kledde i dei kvite kappene, kven er dei, og kvar kjem dei frå?»"
+    "text": "Og ein av dei eldste tok til orde og sa til meg: «Desse som er kledde i dei kvite kappene, kven er dei, og kvar kom dei frå?»",
+    "versions": [
+      {
+        "text": "Og ein av dei eldste tok til orde og sa til meg: «Desse som er kledde i dei kvite kappene, kven er dei, og kvar kjem dei frå?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Aoristen ἦλθον spør kvar dei kom frå, og «kvar kom dei frå» held på fortida, medan «kvar kjem dei frå» flyttar spørsmålet til notid.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 66,
     "chapterId": 7,
     "verseId": 14,
-    "text": "Eg svara han: «Herre, du veit det.» Og han sa til meg: «Dette er dei som kjem ut av den store trengsla. Dei har vaska kappene sine og gjort dei kvite i blodet til Lammet.",
+    "text": "Eg svara han: «Min herre, du veit det.» Og han sa til meg: «Dette er dei som kjem ut av den store trengsla. Dei har vaska kappene sine og gjort dei kvite i blodet til Lammet.",
     "versions": [
       {
         "text": "Eg svara han: «Herre, du veit det.» Og han sa til meg: «Dette er dei som kjem ut av den store trengsla, og dei har vaska kappene sine og gjort dei kvite i blodet til Lammet.»",
@@ -114,6 +123,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "Sluttteiknet etter «blodet til Lammet.» avslutta talen for tidleg. Den eldste held fram med å tala til og med vers 17.",
+        "alternative": false
+      },
+      {
+        "text": "Eg svara han: «Herre, du veit det.» Og han sa til meg: «Dette er dei som kjem ut av den store trengsla. Dei har vaska kappene sine og gjort dei kvite i blodet til Lammet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Min herre» gjev att heile tiltalen Κύριέ μου, medan «Herre» utelèt μου.",
         "alternative": false
       }
     ]
@@ -136,11 +152,18 @@
     "bookId": 66,
     "chapterId": 7,
     "verseId": 16,
-    "text": "Dei skal ikkje lenger svelta og ikkje lenger tyrsta. Sola skal ikkje stikka dei, og ingen brennande hite.",
+    "text": "Dei skal ikkje svelta meir og ikkje tyrsta meir. Sola skal ikkje råka dei, og heller ikkje nokon brennande hite.",
     "versions": [
       {
         "text": "Dei skal ikkje lenger svelta og ikkje lenger tyrsta. Sola skal ikkje falla på dei, og ingen brennande hite.",
         "explanation": "Det greske uttrykket πέσῃ ἐπʼ αὐτοὺς ὁ ἥλιος refererer til solens brennande strålar som slår ned på nokon. 'Falla på' er noko uvanleg på norsk i denne samanhengen. 'Stikka' eller 'brenna' fangar betre meininga om solstikk/solbrand."
+      },
+      {
+        "text": "Dei skal ikkje lenger svelta og ikkje lenger tyrsta. Sola skal ikkje stikka dei, og ingen brennande hite.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«råka dei, og heller ikkje nokon brennande hite» ligg nær πέσῃ ἐπʼ αὐτούς og heng saman, medan «stikka dei, og ingen brennande hite» er trongare i verbet og haltar i setningsbygnaden.",
+        "alternative": true
       }
     ]
   },
@@ -148,7 +171,7 @@
     "bookId": 66,
     "chapterId": 7,
     "verseId": 17,
-    "text": "For Lammet midt framfor trona skal vera hyrding for dei og føra dei til kjelder med livsens vatn. Og Gud skal tørka bort kvar tåre frå auga deira.»",
+    "text": "For Lammet midt på trona skal gjeta dei og føra dei til kjelder med livsens vatn. Og Gud skal tørka bort kvar tåre frå auga deira.»",
     "versions": [
       {
         "text": "For Lammet som er midt framfor trona, skal vera hyrding for dei og føra dei til kjelder med livsens vatn. Og Gud skal tørka bort kvar tåre frå auga deira.",
@@ -159,6 +182,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "Sluttteiknet mangla etter «auga deira.», der talen til den eldste frå vers 14 sluttar.",
+        "alternative": false
+      },
+      {
+        "text": "For Lammet midt framfor trona skal vera hyrding for dei og føra dei til kjelder med livsens vatn. Og Gud skal tørka bort kvar tåre frå auga deira.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "ἀνὰ μέσον τοῦ θρόνου plasserer Lammet midt i trona, slik «midt på trona» seier, medan «midt framfor trona» flyttar det utanfor, og «gjeta» svarar beint til verbet ποιμανεῖ.",
         "alternative": false
       }
     ]

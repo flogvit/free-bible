@@ -21,13 +21,20 @@
     "bookId": 2,
     "chapterId": 16,
     "verseId": 4,
-    "text": "Då sa Herren til Moses: «Sjå, eg vil la det regna brød frå himmelen til dykk. Folket skal gå ut og samla det dei treng for kvar dag, så eg kan prøva dei om dei vil følgja mi lov eller ikkje.",
+    "text": "Då sa Herren til Moses: «Sjå, eg vil la det regna brød frå himmelen til dykk. Kvar dag skal folket gå ut og samla det dei treng for dagen, så eg kan prøva dei og sjå om dei vil følgja mi lov eller ikkje.",
     "versions": [
       {
         "text": "Då sa Herren til Moses: «Sjå, eg vil la det regna brød frå himmelen til dykk. Folket skal gå ut og samla det dei treng for kvar dag, så eg kan prøva dei om dei vil følgja mi lov eller ikkje.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Vers 4 og 5 utgjer eitt sitat frå Herren. Avsluttande hermeteikn manglar i vers 4, men det ser ut til at det er plassert i vers 5, noko som er greitt om dei høyrer saman. Men om kvart vers skal stå for seg, manglar det avsluttande hermeteikn her. Sidan hermeteiknet faktisk står i vers 5, er dette ein mindre merknad."
+      },
+      {
+        "text": "Då sa Herren til Moses: «Sjå, eg vil la det regna brød frå himmelen til dykk. Folket skal gå ut og samla det dei treng for kvar dag, så eg kan prøva dei om dei vil følgja mi lov eller ikkje.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Kvar dag skal folket gå ut og samla det dei treng for dagen» får fram at sankinga skjer dag for dag (דבר־יום ביומו), medan «samla det dei treng for kvar dag» gjer dette uklart og «prøva dei om dei vil» er kantete.",
+        "alternative": false
       }
     ]
   },
@@ -35,7 +42,16 @@
     "bookId": 2,
     "chapterId": 16,
     "verseId": 5,
-    "text": "På den sjette dagen skal dei laga til det dei har med seg, og det skal vera dobbelt så mykje som det dei elles samlar kvar dag.»"
+    "text": "På den sjette dagen skal dei laga til det dei har med seg heim, og det skal vera dobbelt så mykje som det dei elles samlar kvar dag.»",
+    "versions": [
+      {
+        "text": "På den sjette dagen skal dei laga til det dei har med seg, og det skal vera dobbelt så mykje som det dei elles samlar kvar dag.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«har med seg heim» får fram retninga i יביאו (føra inn), medan berre «har med seg» kan lesast som det dei alt ber på seg.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 2,
@@ -83,7 +99,16 @@
     "bookId": 2,
     "chapterId": 16,
     "verseId": 13,
-    "text": "Same kvelden kom det vaktlar og dekte leiren, og om morgonen låg det eit lag med dogg rundt leiren."
+    "text": "Om kvelden kom det vaktlar og dekte leiren, og om morgonen låg det eit lag med dogg rundt leiren.",
+    "versions": [
+      {
+        "text": "Same kvelden kom det vaktlar og dekte leiren, og om morgonen låg det eit lag med dogg rundt leiren.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Om kvelden» svarar til בערב, medan «Same kvelden» legg til ei tidfesting som ikkje står i grunnteksten.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 2,
@@ -151,13 +176,20 @@
     "bookId": 2,
     "chapterId": 16,
     "verseId": 23,
-    "text": "Han sa til dei: «Dette er det Herren har sagt: I morgon er det høgtidskvile, ein heilag sabbat for Herren. Bak det de vil baka, og kok det de vil koka. Alt som vert til overs, skal de leggja til sides og ta vare på til i morgon.»",
+    "text": "Han sa til dei: «Dette er det Herren har sagt: I morgon er det høgtidskvile, ein heilag sabbat for Herren. Bak det de vil baka, og kok det de vil koka. Alt som vert til overs, skal de leggja til sides og ta vare på til morgonen.»",
     "versions": [
       {
         "text": "Han sa til dei: «Dette er det Herren har sagt: I morgon er det høgtidshvile, ein heilag sabbat for Herren. Bak det de vil baka, og kok det de vil koka. Alt som vert til overs, skal de leggja til sides og ta vare på til i morgon.»",
         "type": "grammar",
         "severity": "minor",
         "explanation": "«Hvile» i «høgtidshvile» er bokmål. På nynorsk heiter det «kvile», altså «høgtidskvile».",
+        "alternative": false
+      },
+      {
+        "text": "Han sa til dei: «Dette er det Herren har sagt: I morgon er det høgtidskvile, ein heilag sabbat for Herren. Bak det de vil baka, og kok det de vil koka. Alt som vert til overs, skal de leggja til sides og ta vare på til i morgon.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "עד־הבקר tyder «til morgonen», medan «til i morgon» forskyv meininga til neste dag og blandar det saman med מחר tidlegare i verset.",
         "alternative": false
       }
     ]
@@ -184,7 +216,16 @@
     "bookId": 2,
     "chapterId": 16,
     "verseId": 27,
-    "text": "Likevel gjekk nokre av folket ut på den sjuande dagen for å samla, men dei fann ikkje noko."
+    "text": "På den sjuande dagen gjekk nokre av folket ut for å samla, men dei fann ikkje noko.",
+    "versions": [
+      {
+        "text": "Likevel gjekk nokre av folket ut på den sjuande dagen for å samla, men dei fann ikkje noko.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Likevel» er eit tillegg utan grunnlag i teksten, medan «På den sjuande dagen gjekk nokre av folket ut» følgjer ordlyden og rekkjefølgja i ויהי ביום השביעי.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 2,
@@ -202,7 +243,16 @@
     "bookId": 2,
     "chapterId": 16,
     "verseId": 30,
-    "text": "Så heldt folket seg i ro på den sjuande dagen."
+    "text": "Så kvilte folket på den sjuande dagen.",
+    "versions": [
+      {
+        "text": "Så heldt folket seg i ro på den sjuande dagen.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«kvilte» gjev att וישבתו (slutta å arbeida, kvilte) direkte, medan «heldt seg i ro» heller tyder å vera stille eller ikkje røra seg.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 2,

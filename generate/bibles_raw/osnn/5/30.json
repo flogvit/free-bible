@@ -33,7 +33,16 @@
     "bookId": 5,
     "chapterId": 30,
     "verseId": 5,
-    "text": "Herren din Gud skal føra deg til det landet som fedrane dine eigde, og du skal ta det i eige. Han skal gjera vel mot deg og gjera deg talrikare enn fedrane dine."
+    "text": "Herren din Gud skal føra deg til det landet som fedrane dine tok i eige, og du skal ta det i eige. Han skal gjera vel mot deg og gjera deg talrikare enn fedrane dine.",
+    "versions": [
+      {
+        "text": "Herren din Gud skal føra deg til det landet som fedrane dine eigde, og du skal ta det i eige. Han skal gjera vel mot deg og gjera deg talrikare enn fedrane dine.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«tok i eige … ta det i eige» held på gjentakinga av det same hebraiske verbet, som «eigde» løyser opp.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 5,
@@ -45,11 +54,18 @@
     "bookId": 5,
     "chapterId": 30,
     "verseId": 7,
-    "text": "Herren din Gud skal leggja alle desse forbanningane på fiendane dine og på dei som hatar deg og forfølgjer deg.",
+    "text": "Herren din Gud skal leggja alle desse forbanningane på fiendane dine og på dei som hatar deg og har forfølgt deg.",
     "versions": [
       {
         "text": "Herren din Gud skal leggja alle desse forbannigane på fiendane dine og på dei som hatar deg og forfølgjer deg.",
         "explanation": "Skrivefeil: 'forbannigane' skal vera 'forbannelsane' eller 'forbannlingane' på korrekt nynorsk."
+      },
+      {
+        "text": "Herren din Gud skal leggja alle desse forbanningane på fiendane dine og på dei som hatar deg og forfølgjer deg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Verbet er perfektum i grunnteksten, så «har forfølgt deg» er rett, medan «forfølgjer deg» flyttar det til notid.",
+        "alternative": false
       }
     ]
   },
@@ -81,19 +97,46 @@
     "bookId": 5,
     "chapterId": 30,
     "verseId": 11,
-    "text": "For dette bodet som eg gjev deg i dag, er ikkje for vanskeleg for deg og ikkje for langt borte."
+    "text": "For dette bodet som eg gjev deg i dag, er ikkje for vanskeleg for deg, og det er ikkje langt borte.",
+    "versions": [
+      {
+        "text": "For dette bodet som eg gjev deg i dag, er ikkje for vanskeleg for deg og ikkje for langt borte.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten seier berre at bodet ikkje er langt unna, så «det er ikkje langt borte» er rett, medan «ikkje for langt borte» legg til eit «for».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 5,
     "chapterId": 30,
     "verseId": 12,
-    "text": "Det er ikkje i himmelen, så du skulle seia: 'Kven vil fara opp til himmelen for oss og henta det ned til oss, så vi kan høyra det og gjera etter det?'"
+    "text": "Det er ikkje i himmelen, så du skulle seia: 'Kven vil fara opp til himmelen for oss og henta det til oss og lata oss høyra det, så vi kan gjera etter det?'",
+    "versions": [
+      {
+        "text": "Det er ikkje i himmelen, så du skulle seia: 'Kven vil fara opp til himmelen for oss og henta det ned til oss, så vi kan høyra det og gjera etter det?'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«lata oss høyra det» gjev att det kausative verbet, medan «så vi kan høyra det» mister det og «ned» er lagt til.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 5,
     "chapterId": 30,
     "verseId": 13,
-    "text": "Det er heller ikkje på andre sida av havet, så du skulle seia: 'Kven vil fara over havet for oss og henta det til oss, så vi kan høyra det og gjera etter det?'"
+    "text": "Det er heller ikkje på andre sida av havet, så du skulle seia: 'Kven vil fara over havet for oss og henta det til oss og lata oss høyra det, så vi kan gjera etter det?'",
+    "versions": [
+      {
+        "text": "Det er heller ikkje på andre sida av havet, så du skulle seia: 'Kven vil fara over havet for oss og henta det til oss, så vi kan høyra det og gjera etter det?'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«lata oss høyra det» gjev att at nokon skal få oss til å høyra, noko «så vi kan høyra det» mister.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 5,

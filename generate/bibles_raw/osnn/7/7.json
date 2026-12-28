@@ -67,7 +67,16 @@
     "bookId": 7,
     "chapterId": 7,
     "verseId": 7,
-    "text": "Herren sa til Gideon: «Med dei tre hundre mennene som lepja, vil eg frelsa dykk og gje Midjan i hendene dine. Lat resten av folket gå heim, kvar til sin stad.»"
+    "text": "Herren sa til Gideon: «Med dei tre hundre mennene som lepja, vil eg frelsa dykk og gje Midjan i hendene dine. Resten av folket skal gå, kvar til sin stad.»",
+    "versions": [
+      {
+        "text": "Herren sa til Gideon: «Med dei tre hundre mennene som lepja, vil eg frelsa dykk og gje Midjan i hendene dine. Lat resten av folket gå heim, kvar til sin stad.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«skal gå, kvar til sin stad» gjev att nett det som står, medan «Lat resten av folket gå heim» legg til «heim».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 7,
@@ -79,13 +88,20 @@
     "bookId": 7,
     "chapterId": 7,
     "verseId": 9,
-    "text": "Same natta sa Herren til han: «Stå opp og gå ned mot leiren, for eg har gjeve han i handa di.»",
+    "text": "Same natta sa Herren til han: «Stå opp og gå ned mot leiren, for eg har gjeve han i hendene dine.»",
     "versions": [
       {
         "text": "Same natta sa Herren til han: «Stå opp og gå ned mot leiren, for eg har gjeve han i hendene dine.»",
         "type": "error",
         "severity": "minor",
         "explanation": "Det hebraiske בְּיָדֶֽךָ (beyadekha) er eintal 'di hand', ikkje fleirtal 'hendene dine'. Det bør vera 'i handa di' for å vera meir nøyaktig."
+      },
+      {
+        "text": "Same natta sa Herren til han: «Stå opp og gå ned mot leiren, for eg har gjeve han i handa di.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«i handa di» følgjer eintalet i hebraisk, men «i hendene dine» er same biletet på makt og like god nynorsk.",
+        "alternative": true
       }
     ]
   },
@@ -156,7 +172,16 @@
     "bookId": 7,
     "chapterId": 7,
     "verseId": 17,
-    "text": "Han sa til dei: «Sjå på meg og gjer som eg gjer. Når eg kjem til utkanten av leiren, skal de gjera det same som eg gjer.»"
+    "text": "Han sa til dei: «Sjå på meg og gjer det same. Når eg kjem til utkanten av leiren, skal de gjera som eg gjer.»",
+    "versions": [
+      {
+        "text": "Han sa til dei: «Sjå på meg og gjer som eg gjer. Når eg kjem til utkanten av leiren, skal de gjera det same som eg gjer.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«gjer det same» og «gjer som eg gjer» dekkjer begge וְכֵן תַּעֲשׂוּ, og siste leddet har same meining i begge.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 7,

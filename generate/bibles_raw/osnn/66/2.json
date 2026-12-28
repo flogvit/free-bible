@@ -62,7 +62,16 @@
     "bookId": 66,
     "chapterId": 2,
     "verseId": 6,
-    "text": "Men dette har du: Du hatar gjerningane til nikolaittane, som eg òg hatar."
+    "text": "Men dette har du: Du hatar gjerningane til nikolaittane, gjerningar som eg òg hatar.",
+    "versions": [
+      {
+        "text": "Men dette har du: Du hatar gjerningane til nikolaittane, som eg òg hatar.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«gjerningar som eg òg hatar» viser klart at ἃ gjeld gjerningane, medan «nikolaittane, som eg òg hatar» lett blir lese om folket.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 66,
@@ -118,11 +127,18 @@
     "bookId": 66,
     "chapterId": 2,
     "verseId": 14,
-    "text": "Men eg har nokre få ting imot deg: Du har nokre der som held fast på Bileams lære, han som lærte Balak å leggja snublestein for Israels born, så dei åt avgudsoffer og dreiv hor.",
+    "text": "Men eg har nokre få ting imot deg: Du har nokre der som held fast på læra til Bileam, han som lærte Balak å leggja ein snublestein framfor Israels born, så dei skulle eta avgudsoffer og driva hor.",
     "versions": [
       {
         "text": "Men eg har nokre få ting imot deg: Du har nokre der som held fast på Bileams lære, han som lærte Balak å leggja snublestokkfor Israels born, så dei åt avgudsoffer og dreiv hor.",
         "explanation": "Det manglar mellomrom mellom 'snublestein' og 'for'. I tillegg er 'snublestein' meir naturleg nynorsk enn 'snublestokk' (som er eit samansetjingsord som ikkje finst)."
+      },
+      {
+        "text": "Men eg har nokre få ting imot deg: Du har nokre der som held fast på Bileams lære, han som lærte Balak å leggja snublestein for Israels born, så dei åt avgudsoffer og dreiv hor.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«så dei skulle eta» held på føremålet i infinitivane, medan «så dei åt» fortel om eit resultat som grunnteksten ikkje seier noko om.",
+        "alternative": false
       }
     ]
   },
@@ -183,7 +199,16 @@
     "bookId": 66,
     "chapterId": 2,
     "verseId": 20,
-    "text": "Men eg har dette imot deg: Du toler kvinna Jesabel, ho som kallar seg profet og lærer og forfører tenarane mine til å driva hor og eta avgudsoffer."
+    "text": "Men eg har dette imot deg: Du toler kvinna Jesabel, ho som kallar seg profet. Ho lærer og forfører tenarane mine til å driva hor og eta avgudsoffer.",
+    "versions": [
+      {
+        "text": "Men eg har dette imot deg: Du toler kvinna Jesabel, ho som kallar seg profet og lærer og forfører tenarane mine til å driva hor og eta avgudsoffer.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Ho lærer og forfører» følgjer dei sjølvstendige verba i grunnteksten og er lettare å lesa enn den tunge rekkja «kallar seg profet og lærer og forfører».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 66,
@@ -231,7 +256,16 @@
     "bookId": 66,
     "chapterId": 2,
     "verseId": 27,
-    "text": "Han skal styra dei med jernstav, som leirkar skal dei knusast."
+    "text": "Han skal styra dei med jernstav, som når leirkar blir knuste.",
+    "versions": [
+      {
+        "text": "Han skal styra dei med jernstav, som leirkar skal dei knusast.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«som når leirkar blir knuste» held på samanlikninga i presens, medan «skal dei knusast» flyttar verbet til folkeslaga og til framtid.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 66,

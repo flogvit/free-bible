@@ -51,11 +51,18 @@
     "bookId": 1,
     "chapterId": 46,
     "verseId": 6,
-    "text": "Dei tok med seg buskapen og eigedomane dei hadde skaffa seg i Kanaan, og kom til Egypt – Jakob og heile ætta hans.",
+    "text": "Dei tok med seg buskapen og eigedomane dei hadde skaffa seg i Kanaan, og kom til Egypt – Jakob og heile ætta hans saman med han.",
     "versions": [
       {
         "text": "Dei tok med seg buskapen og eigedomane dei hadde samla i Kanaan og kom til Egypt – Jakob og heile ætta hans.",
         "explanation": "Det hebraiske 'rākəšû' (frå רכש) betyr 'skaffa seg' eller 'tileigna seg', ikkje 'samla'. 'Skaffa seg' er meir presist. I tillegg manglar det komma før 'og kom til Egypt' for betre flyt ved munnleg lesing."
+      },
+      {
+        "text": "Dei tok med seg buskapen og eigedomane dei hadde skaffa seg i Kanaan, og kom til Egypt – Jakob og heile ætta hans.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«saman med han» gjev att אִתּוֹ, som fell bort når verset sluttar med «heile ætta hans».",
+        "alternative": false
       }
     ]
   },
@@ -252,7 +259,7 @@
     "bookId": 1,
     "chapterId": 46,
     "verseId": 29,
-    "text": "Josef spente for vogna si og drog opp for å møta Israel, far sin, i Gosen. Då han synte seg for han, kasta han seg om halsen hans og gret lenge ved halsen hans.",
+    "text": "Josef spente for vogna si og drog opp for å møta Israel, far sin, i Gosen. Då han synte seg for faren, kasta han seg om halsen på han og gret lenge ved halsen hans.",
     "versions": [
       {
         "text": "Josef spente for vogna si og drog opp for å møta Israel, far sin, i Gosen. Då han møtte han, kasta han seg om halsen hans og gret lenge ved halsen hans.",
@@ -264,6 +271,13 @@
         "severity": "major",
         "explanation": "Det stod «Då han såg han», men grunnteksten seier at Josef synte seg for far sin, ikkje at han såg han.",
         "alternative": false
+      },
+      {
+        "text": "Josef spente for vogna si og drog opp for å møta Israel, far sin, i Gosen. Då han synte seg for han, kasta han seg om halsen hans og gret lenge ved halsen hans.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«synte seg for faren» gjer det klart kven som møter kven, og «om halsen på han» er meir idiomatisk enn «halsen hans» to gonger.",
+        "alternative": true
       }
     ]
   },

@@ -3,7 +3,16 @@
     "bookId": 1,
     "chapterId": 38,
     "verseId": 1,
-    "text": "På den tida drog Juda bort frå brørne sine og slo seg ned hos ein mann frå Adullam som heitte Hira."
+    "text": "På den tida drog Juda ned frå brørne sine og tok inn hos ein mann frå Adullam som heitte Hira.",
+    "versions": [
+      {
+        "text": "På den tida drog Juda bort frå brørne sine og slo seg ned hos ein mann frå Adullam som heitte Hira.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«drog ned» gjev att וַיֵּרֶד og «tok inn hos» høver med וַיֵּט, medan «drog bort» mistar rørsla nedover og «slo seg ned» gjer avstikkaren til ei fast busetjing.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -41,7 +50,16 @@
     "bookId": 1,
     "chapterId": 38,
     "verseId": 6,
-    "text": "Juda tok ei kone til Er, den førstefødde son sin. Ho heitte Tamar."
+    "text": "Juda tok ei kone til Er, den førstefødde sonen sin. Ho heitte Tamar.",
+    "versions": [
+      {
+        "text": "Juda tok ei kone til Er, den førstefødde son sin. Ho heitte Tamar.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Innhaldet er det same, men «den førstefødde sonen sin» har den bundne forma som nynorsk krev, medan «den førstefødde son sin» er grammatisk skeivt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -53,7 +71,16 @@
     "bookId": 1,
     "chapterId": 38,
     "verseId": 8,
-    "text": "Då sa Juda til Onan: «Gå inn til kona åt bror din og gjer svogerplikta di, så du kan reisa opp ætt for bror din.»"
+    "text": "Då sa Juda til Onan: «Gå inn til kona åt bror din, gjer svogerplikta di mot henne, og reis opp ætt for bror din.»",
+    "versions": [
+      {
+        "text": "Då sa Juda til Onan: «Gå inn til kona åt bror din og gjer svogerplikta di, så du kan reisa opp ætt for bror din.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«mot henne» tek med objektet אֹתָהּ og «reis opp ætt» held på påbodet, medan «så du kan reisa opp» gjer det siste påbodet til ei følgje og utelèt objektet.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -119,13 +146,20 @@
     "bookId": 1,
     "chapterId": 38,
     "verseId": 16,
-    "text": "Han gjekk bort til henne ved vegen og sa: «Lat meg få liggja med deg.» Han visste ikkje at det var svigerdottera hans. Ho sa: «Kva gjev du meg om du får liggja med meg?»",
+    "text": "Han gjekk bort til henne ved vegen og sa: «Lat meg få liggja med deg.» For han visste ikkje at det var svigerdottera hans. Ho sa: «Kva vil du gje meg for å få liggja med meg?»",
     "versions": [
       {
         "text": "Han gjekk bort til henne ved vegen og sa: «Lat meg få liggja med deg.» Han visste ikkje at det var svigerdottera si. Ho sa: «Kva gjev du meg om du får liggja med meg?»",
         "type": "grammar",
         "severity": "minor",
         "explanation": "I «at det var svigerdottera si» er «det» subjektet i leddsetninga, og då kan ikkje «si» visa tilbake til Juda. Det skal vera «hans».",
+        "alternative": false
+      },
+      {
+        "text": "Han gjekk bort til henne ved vegen og sa: «Lat meg få liggja med deg.» Han visste ikkje at det var svigerdottera hans. Ho sa: «Kva gjev du meg om du får liggja med meg?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For han visste ikkje» tek med grunngjevinga i כִּי, som fell bort i «Han visste ikkje».",
         "alternative": false
       }
     ]

@@ -9,13 +9,20 @@
     "bookId": 59,
     "chapterId": 5,
     "verseId": 2,
-    "text": "Rikdommen dykkar har rotna, og kleda dykkar er møll-etne.",
+    "text": "Rikdommen dykkar har rotna, og kleda dykkar er etne av møll.",
     "versions": [
       {
         "text": "Rikdommen dykkar har rotna, og kleda dykkar er etne opp av møll.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "'etne opp av møll' er litt tungt. 'Møll-etne' eller 'mølletne' er meir konsist og naturleg nynorsk. Men viktigare: σητόβρωτα betyr 'mølletne' – det impliserer ikkje nødvendigvis fullstendig oppeting ('opp'). Originalen seier berre at kleda har blitt mølletne, ikkje heilt oppetne."
+      },
+      {
+        "text": "Rikdommen dykkar har rotna, og kleda dykkar er møll-etne.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Begge gjev att σητόβρωτα rett, men «etne av møll» er naturleg nynorsk, medan «møll-etne» er ei kunstig laging med unødvendig bindestrek.",
+        "alternative": true
       }
     ]
   },
@@ -23,11 +30,18 @@
     "bookId": 59,
     "chapterId": 5,
     "verseId": 3,
-    "text": "Gullet og sølvet dykkar har rusta, og rusta skal vitna mot dykk og eta kjøtet dykkar som eld. De har samla dykk skattar i dei siste dagane.",
+    "text": "Gullet og sølvet dykkar har rusta, og rusta på dei skal vitna mot dykk og eta kjøtet dykkar som eld. De har samla dykk skattar i dei siste dagane.",
     "versions": [
       {
         "text": "Gullet og sølvet dykkar har rusta, og rusta skal vitna mot dykk og eta kjøtet dykkar som eld. De har samla skattar i dei siste dagane.",
         "explanation": "Det greske ἐθησαυρίσατε er refleksivt ('samla dykk skattar' = samla skattar til dykk sjølve). Dette gjev betre meining i konteksten der dei rike blir kritiserte for sjølvisk akkumulering av rikdom."
+      },
+      {
+        "text": "Gullet og sølvet dykkar har rusta, og rusta skal vitna mot dykk og eta kjøtet dykkar som eld. De har samla dykk skattar i dei siste dagane.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Rusta på dei» tek med αὐτῶν, som fell bort når det berre står «rusta».",
+        "alternative": false
       }
     ]
   },
@@ -139,11 +153,18 @@
     "bookId": 59,
     "chapterId": 5,
     "verseId": 14,
-    "text": "Er nokon blant dykk sjuk? Lat han kalla til seg dei eldste i kyrkjelyden, og lat dei be over han og salva han med olje i Herrens namn.",
+    "text": "Er nokon blant dykk sjuk? Han skal kalla til seg dei eldste i kyrkjelyden, og dei skal be over han og salva han med olje i Herrens namn.",
     "versions": [
       {
         "text": "Er nokon blant dykk sjuk? Lat han kalla til seg dei eldste i forsamlinga, og lat dei be over han og salva han med olje i Herrens namn.",
         "explanation": "ἐκκλησία omsett som 'kyrkjelyd' er meir presist og vanleg i norsk bibelspråk enn 'forsamlinga', som kan verke meir generelt. 'Kyrkjelyd' gjev betre teologisk og språkleg samanheng."
+      },
+      {
+        "text": "Er nokon blant dykk sjuk? Lat han kalla til seg dei eldste i kyrkjelyden, og lat dei be over han og salva han med olje i Herrens namn.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Han skal kalla til seg» gjev påbodet i προσκαλεσάσθω klart, medan «Lat han kalla» er gammalmodig og kan lesast som ei løyve.",
+        "alternative": true
       }
     ]
   },
@@ -182,7 +203,16 @@
     "bookId": 59,
     "chapterId": 5,
     "verseId": 18,
-    "text": "Og han bad igjen, og himmelen gav regn, og jorda bar grøda si."
+    "text": "Så bad han igjen, og himmelen gav regn, og jorda bar grøda si.",
+    "versions": [
+      {
+        "text": "Og han bad igjen, og himmelen gav regn, og jorda bar grøda si.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Og han bad igjen» og «Så bad han igjen» gjev begge att καὶ πάλιν προσηύξατο godt, og resten er likt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 59,
@@ -194,11 +224,18 @@
     "bookId": 59,
     "chapterId": 5,
     "verseId": 20,
-    "text": "då skal han vita at den som vender ein syndar om frå villvegen hans, skal frelsa sjela hans frå døden og dekkja over ei mengd av synder.",
+    "text": "då skal han vita at den som fører ein syndar tilbake frå villvegen han er på, skal frelsa sjela hans frå døden og dekkja over ei mengd synder.",
     "versions": [
       {
         "text": "då skal han vita at den som vender ein syndar om frå den villfarande vegen hans, skal frelsa ei sjel frå døden og dekkja over ei mengd av synder.",
         "explanation": "Originalen har ψυχὴν αὐτοῦ ('sjela hans'), som refererer til syndaren si sjel. 'Ei sjel' er meir ubestemt. I tillegg er 'villvegen' meir konsist enn 'den villfarande vegen'."
+      },
+      {
+        "text": "då skal han vita at den som vender ein syndar om frå villvegen hans, skal frelsa sjela hans frå døden og dekkja over ei mengd av synder.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Fører ein syndar tilbake» og «ei mengd synder» flyt godt og tek opp att verbet frå verset før, medan «vender ein syndar om frå villvegen hans» er tungt.",
+        "alternative": true
       }
     ]
   }

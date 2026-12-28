@@ -52,7 +52,16 @@
     "bookId": 46,
     "chapterId": 12,
     "verseId": 6,
-    "text": "Det finst ulike kraftige verknader, men Gud er den same, han som verkar alt i alle."
+    "text": "Det finst ulike verknader, men Gud er den same, han som verkar alt i alle.",
+    "versions": [
+      {
+        "text": "Det finst ulike kraftige verknader, men Gud er den same, han som verkar alt i alle.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«kraftige» er lagt til, for ἐνεργημάτων tyder berre «verknader».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 46,
@@ -114,11 +123,18 @@
     "bookId": 46,
     "chapterId": 12,
     "verseId": 13,
-    "text": "For med éin Ande vart vi alle døypte til éin kropp, anten vi er jødar eller grekarar, slavar eller frie, og vi har alle fått drikka av éin Ande.",
+    "text": "For med éin Ande vart vi alle døypte til éin kropp, anten vi er jødar eller grekarar, slavar eller frie, og vi fekk alle éin Ande å drikka.",
     "versions": [
       {
         "text": "For med éin Ande vart vi alle døypte til éin kropp, anten vi er jødar eller grekarar, slavar eller frie, og vi har alle fått éin Ande å drikka.",
         "explanation": "Gresk 'ἐποτίσθημεν' (vi vart gjeve å drikka) fokuserer på handlinga å drikka av Anden. 'Fått drikka av éin Ande' gjev betre flyt og er meir naturleg norsk enn 'fått éin Ande å drikka'."
+      },
+      {
+        "text": "For med éin Ande vart vi alle døypte til éin kropp, anten vi er jødar eller grekarar, slavar eller frie, og vi har alle fått drikka av éin Ande.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«fekk alle éin Ande å drikka» gjev att aoristen og det direkte objektet i ἓν πνεῦμα ἐποτίσθημεν, medan «har alle fått drikka av éin Ande» legg inn eit «av» og skifter til perfektum.",
+        "alternative": true
       }
     ]
   },
@@ -156,13 +172,20 @@
     "bookId": 46,
     "chapterId": 12,
     "verseId": 18,
-    "text": "Men no har Gud sett kvar einskild lem på kroppen der han ville.",
+    "text": "Men no har Gud sett lemene på kroppen, kvar einskild av dei, slik han ville.",
     "versions": [
       {
         "text": "Men no har Gud sett kvart einskild lem på kroppen der han ville ha det.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "«Lem» er hankjønn, men «kvart einskild lem» og «ville ha det» hadde inkjekjønnsformer. Det skal heita «kvar einskild lem», og «ha det» er teke bort så setninga ikkje får eit feil eller tvitydig pronomen.",
+        "alternative": false
+      },
+      {
+        "text": "Men no har Gud sett kvar einskild lem på kroppen der han ville.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "καθὼς ἠθέλησεν tyder «slik han ville», medan «der han ville» gjer måten om til stad.",
         "alternative": false
       }
     ]
@@ -237,7 +260,16 @@
     "bookId": 46,
     "chapterId": 12,
     "verseId": 26,
-    "text": "Om éin lem lid, lid alle lemene med. Om éin lem blir æra, gleder alle lemene seg med."
+    "text": "Og om éin lem lid, lid alle lemene med. Om ein lem blir æra, gleder alle lemene seg med.",
+    "versions": [
+      {
+        "text": "Om éin lem lid, lid alle lemene med. Om éin lem blir æra, gleder alle lemene seg med.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Og om» tek med καί, og «Om ein lem blir æra» følgjer μέλος utan talord, medan «éin lem blir æra» legg til eit ἕν som ikkje står der.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 46,

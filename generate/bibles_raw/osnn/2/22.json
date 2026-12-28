@@ -134,11 +134,18 @@
     "bookId": 2,
     "chapterId": 22,
     "verseId": 18,
-    "text": "Kvar den som ligg med eit dyr, skal døy.",
+    "text": "Kvar den som ligg med eit dyr, skal straffast med døden.",
     "versions": [
       {
         "text": "Kvar den som har seksuell omgang med eit dyr, skal døy.",
         "explanation": "Det hebraiske 'שֹׁכֵב עִם' (ligg med) er eit vanleg bibelsk uttrykk. 'Seksuell omgang' er ei moderne omskriving som ikkje finst i grunnteksten. For ein bibelsk omsettjing er 'ligg med' meir tru mot originalen og har god rytme for munnleg lesing."
+      },
+      {
+        "text": "Kvar den som ligg med eit dyr, skal døy.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "מוֹת יוּמָת er passiv kausativ om avretting, og det får «skal straffast med døden» fram, medan «skal døy» berre seier at personen døyr.",
+        "alternative": false
       }
     ]
   },
@@ -216,11 +223,18 @@
     "bookId": 2,
     "chapterId": 22,
     "verseId": 27,
-    "text": "Du skal ikkje forbanna Gud, og ein leiar i folket ditt skal du ikkje forbanna.",
+    "text": "Du skal ikkje spotta Gud, og ein leiar i folket ditt skal du ikkje forbanna.",
     "versions": [
       {
         "text": "Du skal ikkje spotta Gud, og ein leiar i folket ditt skal du ikkje forbanna.",
         "explanation": "Det hebraiske 'תְקַלֵּל' (qillel) tyder 'forbanna', ikkje 'spotta'. Å bruka same ordet 'forbanna' for begge delar av verset er meir konsekvent og nøyaktig, sidan det hebraiske verbet er det same rotvord som ligg bak forbodet i andre halvdel."
+      },
+      {
+        "text": "Du skal ikkje forbanna Gud, og ein leiar i folket ditt skal du ikkje forbanna.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Hebraisk har to ulike verb, קלל og ארר, og «spotta … forbanna» held dei frå kvarandre, medan «forbanna … forbanna» viskar ut skilnaden.",
+        "alternative": true
       }
     ]
   },

@@ -27,7 +27,7 @@
     "bookId": 24,
     "chapterId": 27,
     "verseId": 5,
-    "text": "Eg har skapt jorda, menneska og dyra som er på jorda, med mi store kraft og min utstrekte arm. Og eg gjev henne til den eg vil.",
+    "text": "Det er eg som har skapt jorda, menneska og dyra som er på jorda, med mi store kraft og min utstrekte arm, og eg gjev henne til den eg vil.",
     "versions": [
       {
         "text": "Eg har skapt jorda, menneska og dyra som er på jorda, med mi store kraft og min utstrekte arm. Og eg gjev henne til den eg finn det rett.",
@@ -35,6 +35,13 @@
         "severity": "minor",
         "explanation": "Setninga «til den eg finn det rett» var ufullstendig, for «den» hadde ingen funksjon i leddsetninga. Meininga er at Gud gjev jorda til den han sjølv vil.",
         "alternative": false
+      },
+      {
+        "text": "Eg har skapt jorda, menneska og dyra som er på jorda, med mi store kraft og min utstrekte arm. Og eg gjev henne til den eg vil.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Det er eg som har skapt» får fram det trykktunge אָנֹכִי, som blir borte i det nøytrale «Eg har skapt».",
+        "alternative": true
       }
     ]
   },
@@ -56,7 +63,16 @@
     "bookId": 24,
     "chapterId": 27,
     "verseId": 7,
-    "text": "Alle folk skal tena han og sonen hans og sonesonen hans, til tida kjem for hans eige land. Då skal mange folk og mektige kongar gjera han til træl."
+    "text": "Alle folk skal tena han og sonen hans og sonesonen hans, heilt til tida kjem for hans eige land òg. Då skal mange folk og mektige kongar gjera han til træl.",
+    "versions": [
+      {
+        "text": "Alle folk skal tena han og sonen hans og sonesonen hans, til tida kjem for hans eige land. Då skal mange folk og mektige kongar gjera han til træl.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«hans eige land òg» tek med גַּם־הוּא, medan «hans eige land» åleine mistar «også».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 24,
@@ -123,7 +139,16 @@
     "bookId": 24,
     "chapterId": 27,
     "verseId": 15,
-    "text": "Eg har ikkje sendt dei, seier Herren. Dei profeterer løgn i mitt namn, så eg må driva dykk ut og de går til grunne, både de og profetane som profeterer for dykk."
+    "text": "For eg har ikkje sendt dei, seier Herren. Dei profeterer løgn i mitt namn, så eg driv dykk ut og de går til grunne, både de og profetane som profeterer for dykk.",
+    "versions": [
+      {
+        "text": "Eg har ikkje sendt dei, seier Herren. Dei profeterer løgn i mitt namn, så eg må driva dykk ut og de går til grunne, både de og profetane som profeterer for dykk.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For» gjev att כִּי og «så eg driv dykk ut» følgjer teksten, medan «må» i «så eg må driva» er lagt til.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 24,
@@ -189,6 +214,15 @@
     "bookId": 24,
     "chapterId": 27,
     "verseId": 22,
-    "text": "Til Babel skal dei førast, og der skal dei vera til den dagen eg tek meg av dei, seier Herren. Då skal eg føra dei opp att og la dei koma tilbake til denne staden."
+    "text": "Til Babel skal dei førast, og der skal dei vera til den dagen eg tek meg av dei, seier Herren. Då skal eg henta dei opp og føra dei tilbake til denne staden.",
+    "versions": [
+      {
+        "text": "Til Babel skal dei førast, og der skal dei vera til den dagen eg tek meg av dei, seier Herren. Då skal eg føra dei opp att og la dei koma tilbake til denne staden.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«føra dei tilbake» høver betre om kar og gjev att הֲשִׁיבֹתִים meir direkte enn «la dei koma tilbake», og «opp att» er overflødig.",
+        "alternative": true
+      }
+    ]
   }
 ]

@@ -24,7 +24,7 @@
     "bookId": 10,
     "chapterId": 24,
     "verseId": 2,
-    "text": "Kongen sa til Joab, hæføraren som var med han: «Far no gjennom alle stammane i Israel, frå Dan til Beer-Sjeba, og tel folket, så eg kan få vita kor mange dei er.»",
+    "text": "Kongen sa til Joab, hærføraren som var med han: «Far no gjennom alle stammane i Israel, frå Dan til Beer-Sjeba, og tel folket, så eg kan få vita kor mange dei er.»",
     "versions": [
       {
         "text": "Kongen sa til Joab, hærføraren som var med han: «Fer no gjennom alle stammane i Israel, frå Dan til Beer-Sjeba, og tel folket, så eg kan få vita kor mange dei er.»",
@@ -32,6 +32,13 @@
         "severity": "minor",
         "explanation": "«Fer no gjennom» hadde presensforma «fer» der setninga er ei oppmoding. Imperativ av «fara» heiter «far».",
         "alternative": false
+      },
+      {
+        "text": "Kongen sa til Joab, hæføraren som var med han: «Far no gjennom alle stammane i Israel, frå Dan til Beer-Sjeba, og tel folket, så eg kan få vita kor mange dei er.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Skrivefeilen i «hærføraren» er retta, men «tel folket … talet på folket» er tungt, så den gamle slutten er betre.",
+        "alternative": true
       }
     ]
   },
@@ -51,13 +58,20 @@
     "bookId": 10,
     "chapterId": 24,
     "verseId": 5,
-    "text": "Dei gjekk over Jordan og slo leir ved Aroer, på sørsida av byen som ligg midt i Gad-dalen, og vidare til Jaser.",
+    "text": "Dei gjekk over Jordan og slo leir ved Aroer, sør for byen som ligg midt i Gad-dalen, og drog vidare til Jaser.",
     "versions": [
       {
         "text": "Dei gjekk over Jordan og slo leir ved Aroer, på høgre sida av byen som ligg midt i dalen, og mot Gad og Jaser.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske 'הַנַּחַל הַגָּד' betyr 'Gad-dalen' (wadien i Gad-området), ikkje 'dalen, og mot Gad'. Preposisjonen og strukturen tyder på at Gad er knytt til dalen/wadien, ikkje eit separat reisemål. 'יְמִין' kan bety 'sørsida' (jf. geografisk bruk der høgre = sør)."
+      },
+      {
+        "text": "Dei gjekk over Jordan og slo leir ved Aroer, på sørsida av byen som ligg midt i Gad-dalen, og vidare til Jaser.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«og drog vidare til Jaser» gjev setninga det verbet ho treng, medan «slo leir … og vidare til Jaser» heng grammatisk i lause lufta.",
+        "alternative": true
       }
     ]
   },
@@ -170,7 +184,16 @@
     "bookId": 10,
     "chapterId": 24,
     "verseId": 20,
-    "text": "Aravna såg ut og fekk auge på kongen og tenarane hans som kom mot han. Aravna gjekk ut og bøygde seg for kongen med andletet mot jorda."
+    "text": "Aravna såg ut og fekk auge på kongen og tenarane hans, som kom mot han. Då gjekk Aravna ut og bøygde seg for kongen med andletet mot jorda.",
+    "versions": [
+      {
+        "text": "Aravna såg ut og fekk auge på kongen og tenarane hans som kom mot han. Aravna gjekk ut og bøygde seg for kongen med andletet mot jorda.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Kommaet i «tenarane hans, som kom mot han» viser at både kongen og tenarane kom, medan «tenarane hans som kom mot han» kan lesast som berre nokre av tenarane, og «Då gjekk» bind handlingane saman.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 10,
@@ -206,7 +229,16 @@
     "bookId": 10,
     "chapterId": 24,
     "verseId": 24,
-    "text": "Men kongen sa til Aravna: «Nei, eg vil kjøpa det av deg for full pris. Eg vil ikkje bera fram brennoffer til Herren min Gud som ikkje har kosta meg noko.» Så kjøpte David treskjeplassen og oksane for femti sekel sølv."
+    "text": "Men kongen sa til Aravna: «Nei, eg vil kjøpa det av deg og betala for det. Eg vil ikkje bera fram for Herren min Gud brennoffer som ikkje har kosta meg noko.» Så kjøpte David treskjeplassen og oksane for femti sekel sølv.",
+    "versions": [
+      {
+        "text": "Men kongen sa til Aravna: «Nei, eg vil kjøpa det av deg for full pris. Eg vil ikkje bera fram brennoffer til Herren min Gud som ikkje har kosta meg noko.» Så kjøpte David treskjeplassen og oksane for femti sekel sølv.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«for full pris» legg til «full», som ikkje står i בִּמְחִיר, medan «betala for det» er dekkjande, og «brennoffer som ikkje har kosta meg noko» held relativsetninga ved rett ord.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 10,

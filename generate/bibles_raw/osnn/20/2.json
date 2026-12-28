@@ -167,13 +167,20 @@
     "bookId": 20,
     "chapterId": 2,
     "verseId": 17,
-    "text": "ho som har forlate ungdomens ven og gløymt pakta med sin Gud.",
+    "text": "ho som har forlate ungdomsvenen sin og gløymt pakta med sin Gud.",
     "versions": [
       {
         "text": "ho som har forlate ungdommens ven og gløymt pakta med sin Gud.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "«ungdommens» med dobbel m er bokmål. På nynorsk heiter det «ungdomen», i genitiv «ungdomens».",
+        "alternative": false
+      },
+      {
+        "text": "ho som har forlate ungdomens ven og gløymt pakta med sin Gud.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«ungdomsvenen sin» tek med eigedomssuffikset i נְעוּרֶיהָ (hennar ungdom), medan «ungdomens ven» mistar det og kan lesast som ein ven av ungdomen generelt, med ein stiv s-genitiv.",
         "alternative": false
       }
     ]

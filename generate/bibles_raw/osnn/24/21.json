@@ -54,7 +54,16 @@
     "bookId": 24,
     "chapterId": 21,
     "verseId": 6,
-    "text": "Eg vil slå dei som bur i denne byen, både menneske og dyr. Dei skal døy av ein fælsleg pest."
+    "text": "Eg vil slå dei som bur i denne byen, både menneske og dyr. Dei skal døy i ein stor pest.",
+    "versions": [
+      {
+        "text": "Eg vil slå dei som bur i denne byen, både menneske og dyr. Dei skal døy av ein fælsleg pest.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "גָּדוֹל tyder «stor», så «ein stor pest» er dekkjande, medan «fælsleg» legg inn ei vurdering som ikkje står i grunnteksten.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 24,
@@ -81,7 +90,7 @@
     "bookId": 24,
     "chapterId": 21,
     "verseId": 9,
-    "text": "Den som blir verande i denne byen, skal døy av sverd, hungersnaud og pest. Men den som går ut og gjev seg over til kaldearane som kringset dykk, skal leva, og livet hans skal vera hans krigsbytte.",
+    "text": "Den som blir verande i denne byen, skal døy av sverd, hungersnaud og pest. Men den som går ut og gjev seg over til kaldearane som kringset dykk, skal leva og få livet sitt som krigsbytte.",
     "versions": [
       {
         "text": "Den som blir verande i denne byen, skal døy av sverd, hungersnaud og pest. Men den som går ut og gjev seg over til kaldearane som kringsett dykk, skal leva og berga livet sitt.",
@@ -102,6 +111,13 @@
         "severity": "minor",
         "explanation": "«Kringsett» er perfektum partisipp, men setninga krev presens. Presens av «kringsetja» er «kringset».",
         "alternative": false
+      },
+      {
+        "text": "Den som blir verande i denne byen, skal døy av sverd, hungersnaud og pest. Men den som går ut og gjev seg over til kaldearane som kringset dykk, skal leva, og livet hans skal vera hans krigsbytte.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«få livet sitt som krigsbytte» seier det same som grunnteksten i flytande nynorsk, medan «livet hans skal vera hans krigsbytte» er tungt med dobbel «hans».",
+        "alternative": true
       }
     ]
   },

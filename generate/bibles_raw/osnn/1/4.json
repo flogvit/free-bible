@@ -9,11 +9,18 @@
     "bookId": 1,
     "chapterId": 4,
     "verseId": 2,
-    "text": "Sidan fødde ho Abel, bror hans. Abel vart sauegjetar, medan Kain vart jordbrukar.",
+    "text": "Sidan fødde ho Abel, bror hans. Abel gjette sauer, og Kain dyrka jorda.",
     "versions": [
       {
         "text": "Sidan fødde ho Abel, bror hans. Abel vart gjetar, medan Kain vart bonde.",
         "explanation": "Det hebraiske רֹעֵה צֹאן tyder spesifikt 'gjetar av småfe' (sau/geit), og עֹבֵד אֲדָמָה tyder 'ein som arbeider jorda' (jordbrukar). 'Bonde' er litt upresist då det kan inkludere dyrehald. 'Sauegjetar' og 'jordbrukar' gjev betre kontrast og er meir presise."
+      },
+      {
+        "text": "Sidan fødde ho Abel, bror hans. Abel vart sauegjetar, medan Kain vart jordbrukar.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Partisippa kan gjevast att både som yrke («sauegjetar», «jordbrukar») og som verksemd («gjette sauer», «dyrka jorda»), og båe delar er god nynorsk.",
+        "alternative": true
       }
     ]
   },
@@ -79,7 +86,16 @@
     "bookId": 1,
     "chapterId": 4,
     "verseId": 10,
-    "text": "Herren sa: «Kva har du gjort? Blodet til bror din ropar til meg frå jorda."
+    "text": "Herren sa: «Kva har du gjort? Høyr! Blodet til bror din ropar til meg frå jorda.",
+    "versions": [
+      {
+        "text": "Herren sa: «Kva har du gjort? Blodet til bror din ropar til meg frå jorda.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Høyr!» gjev att קוֹל, som står som utrop sidan «ropar» er fleirtal og høyrer til blodet, medan ordet fell heilt bort når det berre står «Blodet til bror din ropar».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -97,7 +113,16 @@
     "bookId": 1,
     "chapterId": 4,
     "verseId": 12,
-    "text": "Når du dyrkar jorda, skal ho ikkje lenger gje deg si kraft. Heimlaus og fredlaus skal du vera på jorda.»"
+    "text": "Når du dyrkar jorda, skal ho ikkje lenger gje deg krafta si. Rastlaus og heimlaus skal du vera på jorda.»",
+    "versions": [
+      {
+        "text": "Når du dyrkar jorda, skal ho ikkje lenger gje deg si kraft. Heimlaus og fredlaus skal du vera på jorda.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Rastlaus og heimlaus» gjev att det ustø og omflakkande i נָע וָנָד, medan «fredlaus» fører inn tanken om å vera lovlaus eller utan fred.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -125,11 +150,18 @@
     "bookId": 1,
     "chapterId": 4,
     "verseId": 14,
-    "text": "Sjå, i dag driv du meg bort frå jorda, og eg må gøyma meg for åsynet ditt. Heimlaus og fredlaus skal eg vera på jorda, og kvar den som finn meg, vil drepa meg.»",
+    "text": "Sjå, i dag har du drive meg bort frå jorda, og eg må gøyma meg for andletet ditt. Rastlaus og heimlaus skal eg vera på jorda, og kvar den som finn meg, kjem til å drepa meg.»",
     "versions": [
       {
         "text": "Sjå, i dag driv du meg bort frå jorda, og eg må gøyma meg for andletet ditt. Heimlaus og fredlaus skal eg vera på jorda, og den som finn meg, vil drepa meg.»",
         "explanation": "For variasjon og høgtid kan 'åsynet' brukast her (פָּנֶיךָ om Guds andlet). 'Kvar den som' gjev att כָל־מֹצְאִי meir presist og har betre rytme for munnleg lesing."
+      },
+      {
+        "text": "Sjå, i dag driv du meg bort frå jorda, og eg må gøyma meg for åsynet ditt. Heimlaus og fredlaus skal eg vera på jorda, og kvar den som finn meg, vil drepa meg.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Har du drive meg bort» gjev att den fullførte handlinga i גֵּרַשְׁתָּ og «rastlaus» det omflakkande, medan «driv du» og «fredlaus» forskyv meininga.",
+        "alternative": false
       }
     ]
   },

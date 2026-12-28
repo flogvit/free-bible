@@ -53,11 +53,18 @@
     "bookId": 19,
     "chapterId": 104,
     "verseId": 6,
-    "text": "Djupet dekte henne som ei kappe, vatnet stod over fjella.",
+    "text": "Du dekte henne med djupet som med ei kappe, vatnet stod over fjella.",
     "versions": [
       {
         "text": "Du dekte henne med djupet som med ei kappe, vatnet stod over fjella.",
         "explanation": "I den hebraiske teksten er det djupet (תְּהוֹם) som er subjektet, ikkje Gud direkte. Djupet dekkjer jorda som ei klesplagg. Omsetjinga bør reflektera denne poetiske biletet tydelegare."
+      },
+      {
+        "text": "Djupet dekte henne som ei kappe, vatnet stod over fjella.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Hebraisken har Gud som subjekt i «kissito», og det held «Du dekte henne med djupet» på, medan «Djupet dekte henne» gjer djupet til den som handlar.",
+        "alternative": false
       }
     ]
   },
@@ -92,7 +99,7 @@
     "bookId": 19,
     "chapterId": 104,
     "verseId": 9,
-    "text": "Du sette ei grense det ikkje kan gå over, det skal aldri meir dekkja jorda.",
+    "text": "Du sette ei grense som vatnet ikkje skal gå over, det skal aldri venda attende og dekkja jorda.",
     "versions": [
       {
         "text": "Du sette ei grense dei ikkje kan gå over, dei skal aldri meir dekkja jorda.",
@@ -100,6 +107,13 @@
         "severity": "minor",
         "explanation": "«Dei» i «dei ikkje kan gå over, dei skal aldri meir» peika på fjella og dalane i vers 8. Det er vatnet i vers 6 det er tale om, og då skal pronomenet vera «det».",
         "alternative": false
+      },
+      {
+        "text": "Du sette ei grense det ikkje kan gå over, det skal aldri meir dekkja jorda.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«venda attende og dekkja» gjev att verbet «jesjuvun», medan «aldri meir dekkja» lèt sjølve attendevendinga falla bort.",
+        "alternative": true
       }
     ]
   },

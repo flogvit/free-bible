@@ -17,13 +17,20 @@
     "bookId": 19,
     "chapterId": 77,
     "verseId": 2,
-    "text": "Røysta mi ropar til Gud, eg ropar høgt. Røysta mi stig opp til Gud, og han lyttar til meg.",
+    "text": "Eg lyfter røysta til Gud og ropar, eg lyfter røysta til Gud, og han lyttar til meg.",
     "versions": [
       {
         "text": "Røysta mi ropar til Gud, eg ropar høgt. Røysta mi ropar til Gud, og han lyttar til meg.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Den hebraiske teksten brukar to ulike uttrykk: først 'ropar' (אֶצְעָקָה) og deretter 'lyttar' (וְהַאֲזִין). Oversettinga gjentek 'ropar til Gud' to gonger, noko som er tett på originalen, men ein liten variasjon i andre ledd kunne gjera teksten meir idiomatisk. Likevel er dette berre ei mindre merknad – originalen har faktisk same konstruksjon 'røysta mi til Gud' to gonger."
+      },
+      {
+        "text": "Røysta mi ropar til Gud, eg ropar høgt. Røysta mi stig opp til Gud, og han lyttar til meg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Eg lyfter røysta til Gud» held på gjentakinga i grunnteksten, medan «høgt» er lagt til og «ropar»/«stig opp» bryt parallellen.",
+        "alternative": false
       }
     ]
   },
@@ -43,7 +50,16 @@
     "bookId": 19,
     "chapterId": 77,
     "verseId": 4,
-    "text": "Eg tenkjer på Gud og sukkar. Eg grundar og ånda mi vert motlaus. Sela"
+    "text": "Eg minnest Gud og sukkar. Eg grundar, og ånda mi vert motlaus. Sela",
+    "versions": [
+      {
+        "text": "Eg tenkjer på Gud og sukkar. Eg grundar og ånda mi vert motlaus. Sela",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«minnest» gjev att verbet for å minnast meir presist enn «tenkjer på», og «Eg grundar og ånda mi» manglar komma mellom to heilsetningar.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -61,13 +77,20 @@
     "bookId": 19,
     "chapterId": 77,
     "verseId": 7,
-    "text": "Om natta minnest eg songen min. Eg grundar i hjartet mitt, og ånda mi granskar.",
+    "text": "Om natta minnest eg songen min. Eg grundar i hjartet mitt, og ånda mi leitar.",
     "versions": [
       {
         "text": "Om natta minst eg songen min. Eg grundar i hjartet mitt, og ånda mi granskar.",
         "type": "error",
         "severity": "major",
         "explanation": "Verbforma 'minst' er feil bøying på nynorsk. Korrekt preteritum av 'minnest' (å hugsa) er 'minnest'."
+      },
+      {
+        "text": "Om natta minnest eg songen min. Eg grundar i hjartet mitt, og ånda mi granskar.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «granskar» og «leitar» dekkjer det hebraiske verbet for å søkja og ransaka, og resten er likt.",
+        "alternative": true
       }
     ]
   },
@@ -87,7 +110,16 @@
     "bookId": 19,
     "chapterId": 77,
     "verseId": 10,
-    "text": "Har Gud gløymt å vera nådig? Har han i vreide stengt for si miskunn? Sela"
+    "text": "Har Gud gløymt å vera nådig? Har han i vreide stengt miskunna si inne? Sela",
+    "versions": [
+      {
+        "text": "Har Gud gløymt å vera nådig? Har han i vreide stengt for si miskunn? Sela",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«stengt miskunna si inne» gjev klart biletet av miskunn som vert halden attende, medan «stengt for si miskunn» er uklart og stivt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -131,7 +163,16 @@
     "bookId": 19,
     "chapterId": 77,
     "verseId": 15,
-    "text": "Du er den Gud som gjer under. Du har kunngjort di makt mellom folka."
+    "text": "Du er den Gud som gjer under. Du har gjort makta di kjend mellom folka.",
+    "versions": [
+      {
+        "text": "Du er den Gud som gjer under. Du har kunngjort di makt mellom folka.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«gjort makta di kjend» svarar beinveges til verbet og er naturleg nynorsk, medan «kunngjort di makt» dreg mot ei munnleg kunngjering og er stivare.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -181,6 +222,15 @@
     "bookId": 19,
     "chapterId": 77,
     "verseId": 21,
-    "text": "Du leidde folket ditt som ein flokk, ved handa til Moses og Aron."
+    "text": "Du leidde folket ditt som ein saueflokk ved handa til Moses og Aron.",
+    "versions": [
+      {
+        "text": "Du leidde folket ditt som ein flokk, ved handa til Moses og Aron.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Det hebraiske ordet tyder småfe, og «saueflokk» held på gjetarbiletet som går tapt i det vage «flokk».",
+        "alternative": false
+      }
+    ]
   }
 ]

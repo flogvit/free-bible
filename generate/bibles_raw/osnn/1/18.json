@@ -9,7 +9,16 @@
     "bookId": 1,
     "chapterId": 18,
     "verseId": 2,
-    "text": "Han såg opp og fekk auge på tre menn som stod framfor han. Då han såg dei, sprang han dei i møte frå teltopninga og bøygde seg til jorda."
+    "text": "Han såg opp, og der stod tre menn framfor han. Då han såg dei, sprang han frå teltopninga for å møta dei og bøygde seg til jorda.",
+    "versions": [
+      {
+        "text": "Han såg opp og fekk auge på tre menn som stod framfor han. Då han såg dei, sprang han dei i møte frå teltopninga og bøygde seg til jorda.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«og der stod tre menn» og «fekk auge på tre menn» er begge dekkjande og naturlege attgjevingar av det brå synet.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -31,13 +40,31 @@
     "bookId": 1,
     "chapterId": 18,
     "verseId": 4,
-    "text": "Lat oss henta litt vatn så de kan vaska føtene dykkar, og kvil dykk under treet."
+    "text": "Lat nokon henta litt vatn så de kan vaska føtene dykkar, og kvil dykk under treet.",
+    "versions": [
+      {
+        "text": "Lat oss henta litt vatn så de kan vaska føtene dykkar, og kvil dykk under treet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Verbet er passivt utan nemnd utøvar, så «Lat nokon henta» treffer, medan «Lat oss henta» legg til eit «vi».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,
     "chapterId": 18,
     "verseId": 5,
-    "text": "Lat meg henta litt brød så de kan styrka dykk. Sidan kan de dra vidare. For det er vel difor de har kome innom tenaren dykkar.» Dei svara: «Gjer som du har sagt.»"
+    "text": "Lat meg henta eit stykke brød så de kan styrka dykk før de dreg vidare, sidan de no har kome innom tenaren dykkar.» Dei svara: «Gjer som du har sagt.»",
+    "versions": [
+      {
+        "text": "Lat meg henta litt brød så de kan styrka dykk. Sidan kan de dra vidare. For det er vel difor de har kome innom tenaren dykkar.» Dei svara: «Gjer som du har sagt.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«eit stykke brød» og «sidan de no har kome innom» svarar til grunnteksten, medan «det er vel difor» legg til ei gissing om føremålet med vitjinga.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -115,13 +142,20 @@
     "bookId": 1,
     "chapterId": 18,
     "verseId": 13,
-    "text": "Då sa Herren til Abraham: «Kvifor lo Sara og sa: 'Skulle eg verkeleg føda barn no når eg er så gammal?'",
+    "text": "Då sa Herren til Abraham: «Kvifor lo Sara og sa: 'Skal eg verkeleg føda barn, gammal som eg er?'",
     "versions": [
       {
         "text": "Då sa Herren til Abraham: «Kvifor lo Sara og sa: 'Skulle eg verkeleg føda barn no når eg er så gammal?'»",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Talen til Herren vart avslutta med «»» etter «gammal?'», men han held fram i vers 14. Sluttteiknet høyrer heime der.",
+        "alternative": false
+      },
+      {
+        "text": "Då sa Herren til Abraham: «Kvifor lo Sara og sa: 'Skulle eg verkeleg føda barn no når eg er så gammal?'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«gammal som eg er» svarar til grunnteksten, medan «no når eg er så gammal» legg til både «no» og «så».",
         "alternative": false
       }
     ]
@@ -171,11 +205,18 @@
     "bookId": 1,
     "chapterId": 18,
     "verseId": 17,
-    "text": "Herren sa: «Skal eg løyna for Abraham det eg vil gjera?",
+    "text": "Herren sa: «Skal eg løyna for Abraham det eg er i ferd med å gjera?",
     "versions": [
       {
         "text": "Då sa Herren: «Skal eg løyna for Abraham det eg vil gjera?",
         "explanation": "Den hebraiske teksten har ikkje noko tidsadverb som 'då' (וַיֹּאמֶר). Verbet her er אָמָר i perfektum, ikkje vayyiqtol-forma. 'Herren sa' er meir presist."
+      },
+      {
+        "text": "Herren sa: «Skal eg løyna for Abraham det eg vil gjera?",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Partisippet skildrar noko som er nær føreståande, og det kjem tydelegare fram i «er i ferd med å gjera» enn i «vil gjera».",
+        "alternative": true
       }
     ]
   },
@@ -276,7 +317,7 @@
     "bookId": 1,
     "chapterId": 18,
     "verseId": 28,
-    "text": "Kan henda manglar det fem på dei femti rettferdige. Vil du då øydeleggja heile byen for fem si skuld?» Han svara: «Eg vil ikkje øydeleggja byen om eg finn førtifem der.»",
+    "text": "Kan henda manglar det fem på dei femti rettferdige. Vil du då øydeleggja heile byen på grunn av dei fem?» Han svara: «Eg vil ikkje øydeleggja byen om eg finn førtifem der.»",
     "versions": [
       {
         "text": "Kan henda manglar det fem på dei femti rettferdige. Vil du då øydeleggja heile byen for fem sin skuld?» Han svara: «Eg vil ikkje øydeleggja byen om eg finn førtifem der.»",
@@ -284,6 +325,13 @@
         "severity": "minor",
         "explanation": "I «for fem sin skuld» stod eigedomsordet i hankjønn. «Skuld» er hokjønn og krev «si».",
         "alternative": false
+      },
+      {
+        "text": "Kan henda manglar det fem på dei femti rettferdige. Vil du då øydeleggja heile byen for fem si skuld?» Han svara: «Eg vil ikkje øydeleggja byen om eg finn førtifem der.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«på grunn av dei fem» viser klart til dei fem som manglar, medan «for fem si skuld» lett kan lesast som «til beste for fem».",
+        "alternative": true
       }
     ]
   },

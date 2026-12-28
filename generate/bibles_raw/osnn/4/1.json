@@ -136,7 +136,16 @@
     "bookId": 4,
     "chapterId": 1,
     "verseId": 17,
-    "text": "Moses og Aron tok desse mennene som var nemnde med namn."
+    "text": "Moses og Aron tok med seg desse mennene, som var nemnde med namn.",
+    "versions": [
+      {
+        "text": "Moses og Aron tok desse mennene som var nemnde med namn.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«tok med seg desse mennene, som var nemnde med namn» er naturleg nynorsk for «וַיִּקַּח», medan berre «tok desse mennene» er stivt og kan lesast som å gripa dei.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 4,
@@ -360,13 +369,20 @@
     "bookId": 4,
     "chapterId": 1,
     "verseId": 49,
-    "text": "«Levis stamme skal du ikkje mynstra, og du skal ikkje telja hovuda deira blant israelittane.",
+    "text": "«Levis stamme skal du ikkje mynstra, og du skal ikkje telja dei opp blant israelittane.",
     "versions": [
       {
         "text": "«Levis stamme skal du ikkje telja, og du skal ikkje registrera dei saman med dei andre israelittane.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'לֹא תִפְקֹד' betyr 'du skal ikkje mynstra/mønstra', og 'אֶת־רֹאשָׁם לֹא תִשָּׂא' betyr bokstavleg 'du skal ikkje løfta hovudet deira', altså 'ikkje telja hovuda deira'. Den noverande omsetjinga brukar 'telja' og 'registrera' som er for like, og mister nyanseforskjellen mellom dei to hebraiske uttrykka."
+      },
+      {
+        "text": "«Levis stamme skal du ikkje mynstra, og du skal ikkje telja hovuda deira blant israelittane.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Telja dei opp» er betre enn «telja hovuda», men «Men» heng i lufta som opning på talen, særleg etter «Men levittane» i 1:47.",
+        "alternative": false
       }
     ]
   },

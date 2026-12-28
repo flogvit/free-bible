@@ -55,11 +55,18 @@
     "bookId": 46,
     "chapterId": 11,
     "verseId": 7,
-    "text": "Ein mann bør ikkje dekkja til hovudet, for han er Guds bilete og ære. Men kvinna er mannens ære.",
+    "text": "For ein mann bør ikkje dekkja til hovudet, sidan han er Guds bilete og ære. Men kvinna er mannens ære.",
     "versions": [
       {
         "text": "Ein mann skal ikkje dekkja til hovudet, for han er Guds bilete og ære. Men kvinna er mannens ære.",
         "explanation": "Det greske ὀφείλει betyr 'bør' eller 'er skuldig å', ikkje eit absolutt 'skal'. Dette gjev ein noko mildare tone som passar betre med originalen."
+      },
+      {
+        "text": "Ein mann bør ikkje dekkja til hovudet, for han er Guds bilete og ære. Men kvinna er mannens ære.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For ein mann ... sidan han er» tek vare på både γάρ og den grunngjevande partisippen, medan «Ein mann bør ikkje» mistar koplinga til verset før.",
+        "alternative": false
       }
     ]
   },
@@ -73,7 +80,16 @@
     "bookId": 46,
     "chapterId": 11,
     "verseId": 9,
-    "text": "Og mannen vart ikkje skapt for kvinna si skuld, men kvinna for mannen."
+    "text": "For mannen vart heller ikkje skapt for kvinna si skuld, men kvinna for mannen si skuld.",
+    "versions": [
+      {
+        "text": "Og mannen vart ikkje skapt for kvinna si skuld, men kvinna for mannen.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For ... heller ikkje» gjev att καὶ γάρ, medan «Og» mistar grunngjevinga og «kvinna for mannen» gjer διά mindre tydeleg enn «for mannen si skuld».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 46,
@@ -91,7 +107,16 @@
     "bookId": 46,
     "chapterId": 11,
     "verseId": 11,
-    "text": "Likevel, i Herren er ikkje kvinna uavhengig av mannen, og mannen er ikkje uavhengig av kvinna."
+    "text": "Men i Herren er korkje kvinna uavhengig av mannen eller mannen uavhengig av kvinna.",
+    "versions": [
+      {
+        "text": "Likevel, i Herren er ikkje kvinna uavhengig av mannen, og mannen er ikkje uavhengig av kvinna.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Likevel» treffer πλήν litt betre, medan «korkje ... eller» treffer οὔτε ... οὔτε betre, så det jamnar seg ut.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 46,
@@ -187,7 +212,16 @@
     "bookId": 46,
     "chapterId": 11,
     "verseId": 20,
-    "text": "Når de då kjem saman, er det ikkje Herrens måltid de et."
+    "text": "Når de altså kjem saman, er det ikkje Herrens måltid de et.",
+    "versions": [
+      {
+        "text": "Når de då kjem saman, er det ikkje Herrens måltid de et.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Altså» er rett, men «på éin stad» er for ordrett og bryt med «kjem saman» i 11:18 og 11:33.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 46,
@@ -199,17 +233,33 @@
     "bookId": 46,
     "chapterId": 11,
     "verseId": 22,
-    "text": "Har de ikkje heimar der de kan eta og drikka? Eller foraktar de Guds kyrkjelyd og vanærar dei som ikkje har noko? Kva skal eg seia til dykk? Skal eg rosa dykk? I dette rosar eg dykk ikkje."
+    "text": "Har de då ikkje heimar der de kan eta og drikka? Eller foraktar de Guds kyrkjelyd og vanærar dei som ikkje har noko? Kva skal eg seia til dykk? Skal eg rosa dykk? I dette rosar eg dykk ikkje.",
+    "versions": [
+      {
+        "text": "Har de ikkje heimar der de kan eta og drikka? Eller foraktar de Guds kyrkjelyd og vanærar dei som ikkje har noko? Kva skal eg seia til dykk? Skal eg rosa dykk? I dette rosar eg dykk ikkje.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Har de då ikkje heimar» får med γάρ i spørsmålet, medan «Har de ikkje heimar» utelèt det; resten er likt.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 46,
     "chapterId": 11,
     "verseId": 23,
-    "text": "For eg har teke imot frå Herren det som eg òg har gjeve vidare til dykk: At Herren Jesus, i den natta han vart sviken, tok eit brød,",
+    "text": "For eg har teke imot frå Herren det som eg òg gav vidare til dykk: at Herren Jesus, den natta han vart sviken, tok eit brød,",
     "versions": [
       {
         "text": "For eg har teke imot frå Herren det som eg òg har gjeve vidare til dykk: At Herren Jesus, den natta han vart sviken, tok eit brød,",
         "explanation": "Preposisjonen 'i' framfor 'den natta' gjev meir naturleg nynorsk og betre munnleg flyt. Det greske ἐν τῇ νυκτὶ har preposisjonen ἐν."
+      },
+      {
+        "text": "For eg har teke imot frå Herren det som eg òg har gjeve vidare til dykk: At Herren Jesus, i den natta han vart sviken, tok eit brød,",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Meininga er den same, men «: at Herren Jesus, den natta» er rettare og meir naturleg nynorsk enn «: At Herren Jesus, i den natta».",
+        "alternative": true
       }
     ]
   },
@@ -241,7 +291,16 @@
     "bookId": 46,
     "chapterId": 11,
     "verseId": 28,
-    "text": "Lat kvart menneske prøva seg sjølv, og så eta av brødet og drikka av begeret."
+    "text": "Men kvar og ein skal prøva seg sjølv, og så eta av brødet og drikka av begeret.",
+    "versions": [
+      {
+        "text": "Lat kvart menneske prøva seg sjølv, og så eta av brødet og drikka av begeret.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Men kvar og ein skal prøva seg sjølv» får med δέ og er eit klart påbod, medan «Lat kvart menneske prøva» utelèt motsetnaden og er stivare.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 46,

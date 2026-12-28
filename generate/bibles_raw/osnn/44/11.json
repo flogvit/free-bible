@@ -105,11 +105,18 @@
     "bookId": 44,
     "chapterId": 11,
     "verseId": 12,
-    "text": "Anden sa til meg at eg skulle gå med dei utan å tvila. Desse seks brørne følgde også med meg, og vi gjekk inn i huset til mannen.",
+    "text": "Anden sa til meg at eg skulle gå med dei utan å gjera nokon skilnad. Desse seks brørne følgde også med meg, og vi gjekk inn i huset til mannen.",
     "versions": [
       {
         "text": "Anden sa til meg at eg skulle gå med dei utan å nøla. Desse seks brørne følgde også med meg, og vi gjekk inn i huset til mannen.",
         "explanation": "Gresk 'διακρίναντα' (diakrinanta) tyder her 'å skilja/tvila/gjera forskjell', ikkje 'å nøla'. Konteksten handlar om ikkje å gjera forskjell mellom jødar og heidningar, så 'utan å tvila' eller 'utan å gjera forskjell' er meir presist."
+      },
+      {
+        "text": "Anden sa til meg at eg skulle gå med dei utan å tvila. Desse seks brørne følgde også med meg, og vi gjekk inn i huset til mannen.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Aktiv διακρίναντα tyder å skilja mellom folk, så «utan å gjera nokon skilnad» treffer, medan «utan å tvila» høyrer til mediumforma.",
+        "alternative": false
       }
     ]
   },
@@ -254,7 +261,16 @@
     "bookId": 44,
     "chapterId": 11,
     "verseId": 26,
-    "text": "Då han fann han, førte han han til Antiokia. Eit heilt år var dei saman med forsamlinga og underviste ei stor mengd menneske. Det var i Antiokia dei truande først vart kalla kristne."
+    "text": "Han fann han og tok han med til Antiokia. Eit heilt år kom dei saman med forsamlinga og underviste ei stor mengd menneske. Det var i Antiokia læresveinane for første gong vart kalla kristne.",
+    "versions": [
+      {
+        "text": "Då han fann han, førte han han til Antiokia. Eit heilt år var dei saman med forsamlinga og underviste ei stor mengd menneske. Det var i Antiokia dei truande først vart kalla kristne.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Læresveinane» og «for første gong» er rett, men «samla i forsamlinga» er ei tung oppattaking.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 44,
@@ -266,13 +282,20 @@
     "bookId": 44,
     "chapterId": 11,
     "verseId": 28,
-    "text": "Ein av dei, som heitte Agabus, stod opp og varsla ved Anden at det skulle koma ei stor hungersnaud over heile verda. Den kom under keisar Klaudius.",
+    "text": "Ein av dei, som heitte Agabus, stod opp og varsla ved Anden at det skulle koma ei stor hungersnaud over heile verda. Ho kom under keisar Klaudius.",
     "versions": [
       {
         "text": "Ein av dei, som heitte Agabus, stod opp og varsla ved Anden at det skulle koma ein stor hungersnaud over heile verda. Den kom under keisar Klaudius.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "«Ein stor hungersnaud» hadde feil kjønn. «Hungersnaud» er hokjønn på nynorsk og skal ha artikkelen «ei».",
+        "alternative": false
+      },
+      {
+        "text": "Ein av dei, som heitte Agabus, stod opp og varsla ved Anden at det skulle koma ei stor hungersnaud over heile verda. Den kom under keisar Klaudius.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Ho» er rett til hokjønnsordet, men «keisar» trengst så lesaren veit kven Klaudius er, som i 18:2.",
         "alternative": false
       }
     ]

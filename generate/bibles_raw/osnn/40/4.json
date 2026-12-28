@@ -9,19 +9,35 @@
     "bookId": 40,
     "chapterId": 4,
     "verseId": 2,
-    "text": "Og etter at han hadde fasta i førti dagar og førti netter, vart han til slutt svolten."
+    "text": "Han fasta i førti dagar og førti netter, og etterpå var han svolten.",
+    "versions": [
+      {
+        "text": "Og etter at han hadde fasta i førti dagar og førti netter, vart han til slutt svolten.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«vart han til slutt svolten» får betre fram at svolten kom, medan «etterpå» svarar beinare til ὕστερον, så det jamnar seg ut.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
     "chapterId": 4,
     "verseId": 3,
-    "text": "Då kom freistaren til han og sa: «Er du Guds Son, så sei at desse steinane skal bli til brød.»",
+    "text": "Freistaren kom til han og sa: «Er du Guds Son, så sei at desse steinane skal bli til brød.»",
     "versions": [
       {
         "text": "Og freistaren kom til han og sa: «Om du er Guds Son, så sei at desse steinane skal bli til brød.»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Εἰ υἱὸς εἶ τοῦ θεοῦ er ikkje eit spørsmål om tvil ('om'), men heller ein kondisjonalsetning som føreset at det er sant: 'Sidan du er' eller 'Er du'. 'Om du er' kan gje inntrykk av at djevelen er usikker, men den greske konstruksjonen (Εἰ + indikativ) impliserer snarare at han reknar med det som sant. 'Er du' er meir nøytralt og idiomatisk på nynorsk. I tillegg er 'Og' (καὶ) her snarare temporalt/narrativt, og 'Då' passar betre etter konteksten."
+      },
+      {
+        "text": "Då kom freistaren til han og sa: «Er du Guds Son, så sei at desse steinane skal bli til brød.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Då kom freistaren» og «Freistaren kom» er begge rimelege attgjevingar av καὶ προσελθών, og resten er likt.",
+        "alternative": true
       }
     ]
   },
@@ -41,7 +57,7 @@
     "bookId": 40,
     "chapterId": 4,
     "verseId": 6,
-    "text": "Og han sa til han: «Er du Guds Son, så kast deg ned. For det står skrive: Han skal gje englane sine påbod om deg, og dei skal bera deg på hendene, så du ikkje støyter foten din mot ein stein.»",
+    "text": "Og djevelen sa til han: «Er du Guds Son, så kast deg ned. For det står skrive: Han skal gje englane sine påbod om deg, og dei skal bera deg på hendene, så du ikkje støyter foten mot ein stein.»",
     "versions": [
       {
         "text": "Og han sa til han: «Om du er Guds Son, så kast deg ned. For det står skrive: Han skal gje englane sine påbod om deg, og dei skal bera deg på hendene, så du ikkje skal støyta foten din mot ein stein.»",
@@ -52,6 +68,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Same merknad som i v. 3: Εἰ + indikativ bør helst gjevast att med 'Er du' i staden for 'Om du er', for å unngå å gje inntrykk av tvil. Resten av verset er uendra."
+      },
+      {
+        "text": "Og han sa til han: «Er du Guds Son, så kast deg ned. For det står skrive: Han skal gje englane sine påbod om deg, og dei skal bera deg på hendene, så du ikkje støyter foten din mot ein stein.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Og djevelen sa til han» gjer det klart kven som talar, medan «han sa til han» bruker same pronomen om to personar og er klossete.",
+        "alternative": true
       }
     ]
   },
@@ -71,7 +94,16 @@
     "bookId": 40,
     "chapterId": 4,
     "verseId": 9,
-    "text": "Og han sa til han: «Alt dette vil eg gje deg, om du fell ned og tilbed meg.»"
+    "text": "Og djevelen sa til han: «Alt dette vil eg gje deg om du fell ned og tilbed meg.»",
+    "versions": [
+      {
+        "text": "Og han sa til han: «Alt dette vil eg gje deg, om du fell ned og tilbed meg.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Og djevelen sa til han» viser klart kven som talar, medan «han sa til han» er klossete med same pronomen om to personar.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -134,7 +166,7 @@
     "bookId": 40,
     "chapterId": 4,
     "verseId": 16,
-    "text": "Det folket som sat i mørker, har sett eit stort lys, og for dei som sat i dødens land og skugge, har lyset runne opp.»",
+    "text": "Det folket som sat i mørker, har sett eit stort lys, og for dei som sat i dødens land og skugge, har eit lys runne opp.»",
     "versions": [
       {
         "text": "Det folket som sat i mørker, har sett eit stort lys, og for dei som sat i dødsrikets land og skugge, har lyset rent opp.»",
@@ -147,6 +179,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "«har lyset rent opp» hadde feil verbform. Når lyset sjølv renn opp, er verbet sterkt (renn, rann, har runne), medan «rent» høyrer til det svake verbet.",
+        "alternative": false
+      },
+      {
+        "text": "Det folket som sat i mørker, har sett eit stort lys, og for dei som sat i dødens land og skugge, har lyset runne opp.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "φῶς står utan artikkel, så «eit lys» er rettare enn «lyset», som gjer lyset bestemt.",
         "alternative": false
       }
     ]
@@ -217,6 +256,15 @@
     "bookId": 40,
     "chapterId": 4,
     "verseId": 25,
-    "text": "Og store folkemengder følgde han frå Galilea og Dekapolis og Jerusalem og Judea og frå hi sida av Jordan."
+    "text": "Store folkemengder følgde han, frå Galilea og Dekapolis, frå Jerusalem og Judea og frå hi sida av Jordan.",
+    "versions": [
+      {
+        "text": "Og store folkemengder følgde han frå Galilea og Dekapolis og Jerusalem og Judea og frå hi sida av Jordan.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«frå Galilea og Dekapolis, frå Jerusalem og Judea» ordnar stadene klart, medan «og Dekapolis og Jerusalem og Judea og» blir ei tung rekkje.",
+        "alternative": true
+      }
+    ]
   }
 ]

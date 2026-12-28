@@ -152,7 +152,16 @@
     "bookId": 45,
     "chapterId": 3,
     "verseId": 16,
-    "text": "Øydelegging og elende er på vegane deira,"
+    "text": "Det er øydelegging og elende på vegane deira,",
+    "versions": [
+      {
+        "text": "Øydelegging og elende er på vegane deira,",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Begge gjev att meininga, men «Det er øydelegging og elende på vegane deira» er meir naturleg nynorsk enn det stive «Øydelegging og elende er på vegane deira».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 45,
@@ -170,13 +179,22 @@
     "bookId": 45,
     "chapterId": 3,
     "verseId": 19,
-    "text": "Men vi veit at alt det lova seier, talar ho til dei som er under lova, så kvar munn skal teia og heile verda stå skuldig for Gud."
+    "text": "Men vi veit at alt det lova seier, det seier ho til dei som er under lova, så kvar munn skal verta lukka og heile verda stå skuldig for Gud.",
+    "versions": [
+      {
+        "text": "Men vi veit at alt det lova seier, talar ho til dei som er under lova, så kvar munn skal teia og heile verda stå skuldig for Gud.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«verta lukka» gjev att passiven φραγῇ meir nøyaktig enn «teia», og «det seier ho til dei» flyt betre enn det klumsete «alt det lova seier, talar ho til dei».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 45,
     "chapterId": 3,
     "verseId": 20,
-    "text": "For ikkje noko menneske blir rettferdig for Gud ved gjerningar som lova krev. Gjennom lova kjem kunnskap om synd.",
+    "text": "For ved lovgjerningar skal ikkje noko menneske verta rettferdiggjort framfor han. Gjennom lova kjem jo kunnskapen om synd.",
     "versions": [
       {
         "text": "Difor vert ikkje noko menneske rettferdiggjort for han ved lovgjerningar, for ved lova kjem kjennskap til synd.",
@@ -184,6 +202,13 @@
         "severity": "major",
         "explanation": "«Difor» gjer grunngjevinga (διότι, «for») om til ein konklusjon og endrar samanhengen i resonnementet.",
         "alternative": true
+      },
+      {
+        "text": "For ikkje noko menneske blir rettferdig for Gud ved gjerningar som lova krev. Gjennom lova kjem kunnskap om synd.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«skal ... verta rettferdiggjort» og «jo» tek vare på futurum passiv og γάρ, medan «blir rettferdig» gjer frikjenninga til ein eigenskap og bindeordet fell bort.",
+        "alternative": false
       }
     ]
   },
@@ -203,7 +228,16 @@
     "bookId": 45,
     "chapterId": 3,
     "verseId": 23,
-    "text": "alle har synda og manglar Guds herlegdom."
+    "text": "for alle har synda og manglar Guds herlegdom.",
+    "versions": [
+      {
+        "text": "alle har synda og manglar Guds herlegdom.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«for alle har synda» tek med grunngjevinga i γάρ, som manglar i «alle har synda».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 45,
@@ -271,11 +305,18 @@
     "bookId": 45,
     "chapterId": 3,
     "verseId": 30,
-    "text": "så sant Gud er éin, han som rettferdiggjer dei omskorne av tru og dei uomskorne ved trua.",
+    "text": "så sant Gud er éin, han som skal rettferdiggjera dei omskorne av tru og dei uomskorne ved trua.",
     "versions": [
       {
         "text": "så sant Gud er éin, han som vil rettferdiggjera dei omskorne av tru og dei uomskorne ved trua.",
         "explanation": "Det greske δικαιώσει er futurum, men i denne konteksten uttrykkjer det ein generell sanning om korleis Gud handlar. 'Vil rettferdiggjera' kan tolkast som om det berre gjeld framtida. 'Rettferdiggjer' (presens) er meir naturleg på norsk for å uttrykkja denne tidlause sanninga."
+      },
+      {
+        "text": "så sant Gud er éin, han som rettferdiggjer dei omskorne av tru og dei uomskorne ved trua.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«skal rettferdiggjera» gjev att futurum δικαιώσει, medan «rettferdiggjer» flyttar det til presens.",
+        "alternative": false
       }
     ]
   },

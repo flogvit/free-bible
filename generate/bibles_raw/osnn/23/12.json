@@ -17,7 +17,7 @@
     "bookId": 23,
     "chapterId": 12,
     "verseId": 2,
-    "text": "Sjå, Gud er mi frelse! Eg er trygg og fryktar ikkje, for Herren Gud er mi kraft og min lovpris, han har vorte mi frelse.",
+    "text": "Sjå, Gud er mi frelse! Eg er trygg og fryktar ikkje, for Herren, Herren er mi kraft og min lovsong, og han har vorte mi frelse.",
     "versions": [
       {
         "text": "Sjå, Gud er mi frelse! Eg er trygg og fryktar ikkje, for Herren, Herren er mi kraft og min song, han har vorte mi frelse.",
@@ -32,6 +32,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske 'יָ֣הּ יְהוָ֔ה' (Jah JHVH) inneheld to gudsnamn: den korte forma Jah og det fulle JHVH. Å berre skriva 'Herren' mister dobbeltforma. 'Herren Gud' gjev att at det er to gudsnamn utan å dobla same ordet. Verset har likevel vore godt gjennomarbeidd, så dette er berre eit mindre forslag."
+      },
+      {
+        "text": "Sjå, Gud er mi frelse! Eg er trygg og fryktar ikkje, for Herren Gud er mi kraft og min lovpris, han har vorte mi frelse.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Herren, Herren» gjev att det doble gudsnamnet יָהּ יְהוָה, medan «Herren Gud» set inn eit «Gud» som ikkje står der, og «lovsong» ligg nærare זִמְרָת enn «lovpris».",
+        "alternative": false
       }
     ]
   },
@@ -57,17 +64,33 @@
     "bookId": 23,
     "chapterId": 12,
     "verseId": 5,
-    "text": "Syng for Herren, for han har gjort storverk! Lat dette verta kjent over heile jorda!"
+    "text": "Lovsyng Herren, for han har gjort noko storslått! Lat dette verta kjent over heile jorda!",
+    "versions": [
+      {
+        "text": "Syng for Herren, for han har gjort storverk! Lat dette verta kjent over heile jorda!",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Noko storslått» ligg litt nærare גֵאוּת, men «storverk» dekkjer òg meininga, og både «Lovsyng Herren» og «Syng for Herren» gjev att זַמְּרוּ.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 23,
     "chapterId": 12,
     "verseId": 6,
-    "text": "Rop høgt og jubla, du som bur på Sion, for Israels Heilage er stor midt iblant dykk!",
+    "text": "Rop høgt og jubla, du som bur på Sion, for Israels Heilage er stor i di midte!",
     "versions": [
       {
         "text": "Rop høgt og jubla, du som bur på Sion, for den Heilage, Israels Gud, er stor midt iblant dykk!",
         "explanation": "'קְד֥וֹשׁ יִשְׂרָאֵֽל' (qedosh Yisra'el) er eit fast uttrykk som tyder 'Israels Heilage' - eit viktig tittelnamn på Gud særleg hos Jesaja. Omsetjinga 'den Heilage, Israels Gud' legg til 'Gud' som ikkje står i teksten og bryt opp det faste uttrykket."
+      },
+      {
+        "text": "Rop høgt og jubla, du som bur på Sion, for Israels Heilage er stor midt iblant dykk!",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Eintal er rett etter «du», men «midt hos deg» er unaturleg nynorsk.",
+        "alternative": false
       }
     ]
   }

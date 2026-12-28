@@ -36,7 +36,7 @@
     "bookId": 27,
     "chapterId": 4,
     "verseId": 4,
-    "text": "Då kom draumetydarane, magikarane, stjernetydarane og spåmennene inn. Eg fortalde dei draumen, men dei kunne ikkje fortelja meg kva han tydde.",
+    "text": "Då kom draumetydarane, magikarane, kaldearane og spåmennene inn. Eg fortalde dei draumen, men dei kunne ikkje fortelja meg kva han tydde.",
     "versions": [
       {
         "text": "Då kom draumetydarane, magikarane, stjernetydarane og spåmennene inn. Eg fortalde dei draumen, men dei kunne ikkje fortelja meg kva han tyda.",
@@ -44,6 +44,13 @@
         "severity": "minor",
         "explanation": "I «kva han tyda» stod verbet i feil form. Preteritum av «tyda» er «tydde».",
         "alternative": false
+      },
+      {
+        "text": "Då kom draumetydarane, magikarane, stjernetydarane og spåmennene inn. Eg fortalde dei draumen, men dei kunne ikkje fortelja meg kva han tydde.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "כַּשְׂדָּאֵי er her ei yrkesgruppe mellom andre spåkunnige: «stjernetydarane» gjev att funksjonen og «kaldearane» sjølve ordet, og begge delar er forsvarleg.",
+        "alternative": true
       }
     ]
   },
@@ -51,13 +58,20 @@
     "bookId": 27,
     "chapterId": 4,
     "verseId": 5,
-    "text": "Til slutt kom Daniel fram for meg, han som blir kalla Beltsasar etter namnet på guden min. I han bur den heilage Guds ande. Eg fortalde han draumen:",
+    "text": "Til slutt kom Daniel fram for meg, han som blir kalla Beltsasar etter namnet på guden min. I han bur dei heilage gudane sin ande. Eg fortalde han draumen:",
     "versions": [
       {
         "text": "Til slutt kom Daniel fram for meg, han som blir kalla Beltsasar etter namnet på guden min. I han bur dei heilage gudane sin ande. Eg fortalde han draumen:",
         "type": "theological",
         "severity": "minor",
         "explanation": "Uttrykket 'רוּחַ אֱלָהִין קַדִּישִׁין' kan omsetjast 'den heilage Guds ande' (eintal) eller 'dei heilage gudane sin ande' (fleirtal). Sidan dette er Nebukadnesar som talar frå sitt heidenske perspektiv, kan begge forsvarast, men den same frasen i 6:b kan tolkast som ei guddommeleg ånd. Likevel er dette eit val meir enn ein feil, så alvorlegheitsgraden er låg."
+      },
+      {
+        "text": "Til slutt kom Daniel fram for meg, han som blir kalla Beltsasar etter namnet på guden min. I han bur den heilage Guds ande. Eg fortalde han draumen:",
+        "type": "error",
+        "severity": "major",
+        "explanation": "אֱלָהִין קַדִּישִׁין har adjektivet i fleirtal og blir sagt av ein konge som nett har nemnt «guden min», så «dei heilage gudane sin ande» er rett, medan «den heilage Guds ande» gjer det om til eintal og den eine Gud.",
+        "alternative": false
       }
     ]
   },

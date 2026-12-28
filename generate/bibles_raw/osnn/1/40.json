@@ -3,11 +3,18 @@
     "bookId": 1,
     "chapterId": 40,
     "verseId": 1,
-    "text": "Ei tid etter hende det at munnskjenken og bakaren til kongen i Egypt synda mot herren sin, kongen i Egypt.",
+    "text": "Ei tid etter dette hende det at munnskjenken og bakaren til kongen i Egypt synda mot herren sin, kongen i Egypt.",
     "versions": [
       {
         "text": "Ei tid etter dette hende det at munnskjenken og bakaren til kongen i Egypt synda mot herren sin, kongen i Egypt.",
         "explanation": "For betre munnleg flyt kan 'dette' fjernast. 'Ei tid etter' er tilstrekkeleg og meir naturleg på nynorsk."
+      },
+      {
+        "text": "Ei tid etter hende det at munnskjenken og bakaren til kongen i Egypt synda mot herren sin, kongen i Egypt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«etter dette» gjev att «הַדְּבָרִים הָאֵלֶּה», medan «Ei tid etter» utelet det hendinga kjem etter.",
+        "alternative": false
       }
     ]
   },
@@ -113,7 +120,16 @@
     "bookId": 1,
     "chapterId": 40,
     "verseId": 14,
-    "text": "Men om du hugsar på meg når det går deg godt, så vis meg velvilje og nemn meg for farao, og få meg ut av dette huset."
+    "text": "Berre hugs på meg når det går deg godt. Ver så snill og vis meg velvilje, nemn meg for farao og få meg ut av dette huset.",
+    "versions": [
+      {
+        "text": "Men om du hugsar på meg når det går deg godt, så vis meg velvilje og nemn meg for farao, og få meg ut av dette huset.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Ver så snill» får med bøna i «נָא», medan «om du hugsar på meg … så vis» misser henne og gjer oppmodinga til eit vilkår.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -131,11 +147,18 @@
     "bookId": 1,
     "chapterId": 40,
     "verseId": 17,
-    "text": "I den øvste korga var det allslags bakverk for farao, men fuglane åt det opp frå korga på hovudet mitt.»",
+    "text": "I den øvste korga var det allslags bakverk til farao, men fuglane åt det or korga på hovudet mitt.»",
     "versions": [
       {
         "text": "I den øvste korga var det alle slag bakverk for farao, men fuglane åt det opp frå korga på hovudet mitt.»",
         "explanation": "For munnleg flyt er 'allslags' (eitt ord) meir naturleg enn 'alle slag' (to ord) i denne samanhengen."
+      },
+      {
+        "text": "I den øvste korga var det allslags bakverk for farao, men fuglane åt det opp frå korga på hovudet mitt.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«åt det or korga» er beint fram og god nynorsk for «מִן־הַסַּל», medan «åt det opp frå» legg til at alt vart ete.",
+        "alternative": false
       }
     ]
   },

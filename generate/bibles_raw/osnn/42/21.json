@@ -47,7 +47,16 @@
     "bookId": 42,
     "chapterId": 21,
     "verseId": 6,
-    "text": "«Det de ser her – det skal koma dagar då det ikkje blir att stein på stein som ikkje skal rivast ned.»"
+    "text": "«Det skal koma dagar då det ikkje blir liggjande stein på stein av det de ser her. Alt skal rivast ned.»",
+    "versions": [
+      {
+        "text": "«Det de ser her – det skal koma dagar då det ikkje blir att stein på stein som ikkje skal rivast ned.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Alt skal rivast ned» gjev meininga klart, medan «stein på stein som ikkje skal rivast ned» er tungt med dobbel nekting og setningsbrot.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -103,13 +112,31 @@
     "bookId": 42,
     "chapterId": 21,
     "verseId": 13,
-    "text": "Då skal de få høve til å vitna."
+    "text": "Det skal gje dykk høve til å vitna.",
+    "versions": [
+      {
+        "text": "Då skal de få høve til å vitna.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Det skal gje dykk» held på at hendingane fører til vitnemål (ἀποβήσεται), medan «Då skal de få» gjer det til eit tidspunkt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
     "chapterId": 21,
     "verseId": 14,
-    "text": "Legg dykk på hjartet at de ikkje skal tenkja ut på førehand korleis de skal forsvara dykk."
+    "text": "Legg dykk difor på hjartet at de ikkje skal tenkja ut på førehand korleis de skal forsvara dykk.",
+    "versions": [
+      {
+        "text": "Legg dykk på hjartet at de ikkje skal tenkja ut på førehand korleis de skal forsvara dykk.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«difor» gjev att οὖν, som fell bort i «Legg dykk på hjartet».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -121,7 +148,16 @@
     "bookId": 42,
     "chapterId": 21,
     "verseId": 16,
-    "text": "Jamvel foreldre og sysken, slektningar og vener skal svika dykk, og nokre av dykk skal dei drepa."
+    "text": "Jamvel foreldre og sysken, slektningar og vener skal utlevera dykk, og nokre av dykk skal dei drepa.",
+    "versions": [
+      {
+        "text": "Jamvel foreldre og sysken, slektningar og vener skal svika dykk, og nokre av dykk skal dei drepa.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«utlevera» svarar til παραδοθήσεσθε, medan «svika» mistar at dei blir overgjevne til styresmaktene.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -153,13 +189,20 @@
     "bookId": 42,
     "chapterId": 21,
     "verseId": 20,
-    "text": "Når de ser Jerusalem omringa av hærar, då skal de vite at øydelegginga hennar er nær.",
+    "text": "Når de ser Jerusalem omringa av hærar, då skal de vita at øydelegginga av byen er nær.",
     "versions": [
       {
         "text": "Når de ser Jerusalem omringa av hærar, då skal de vita at øydelegginga er nær.",
         "type": "error",
         "severity": "major",
         "explanation": "«hennar» er utelate, så det kjem ikkje fram at det er Jerusalems øydelegging som er nær.",
+        "alternative": true
+      },
+      {
+        "text": "Når de ser Jerusalem omringa av hærar, då skal de vite at øydelegginga hennar er nær.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Av byen» er klårare enn «hennar», men infinitiven må vera «vita» som i versa rundt.",
         "alternative": true
       }
     ]
@@ -210,19 +253,46 @@
     "bookId": 42,
     "chapterId": 21,
     "verseId": 27,
-    "text": "Då skal dei sjå Menneskesonen koma i ei sky med stor makt og herlegdom."
+    "text": "Då skal dei sjå Menneskesonen koma i ei sky med makt og stor herlegdom.",
+    "versions": [
+      {
+        "text": "Då skal dei sjå Menneskesonen koma i ei sky med stor makt og herlegdom.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "πολλῆς kan høyra til berre δόξης eller til begge orda, så både «makt og stor herlegdom» og «stor makt og herlegdom» er forsvarlege.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
     "chapterId": 21,
     "verseId": 28,
-    "text": "Men når dette tek til å henda, rett dykk opp og lyft hovudet! For då er utfriinga dykkar nær.»"
+    "text": "Men når dette tek til å henda, rett dykk då opp og lyft hovudet, for utfriinga dykkar nærmar seg.»",
+    "versions": [
+      {
+        "text": "Men når dette tek til å henda, rett dykk opp og lyft hovudet! For då er utfriinga dykkar nær.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«nærmar seg» gjev att rørsla i ἐγγίζει, medan «For då er utfriinga dykkar nær» gjer det til ein tilstand og legg til «då».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
     "chapterId": 21,
     "verseId": 29,
-    "text": "Så fortalde han dei ei likning: «Sjå på fikentreet og alle andre tre."
+    "text": "Så fortalde han dei ei likning: «Sjå på fikentreet og alle dei andre trea.",
+    "versions": [
+      {
+        "text": "Så fortalde han dei ei likning: «Sjå på fikentreet og alle andre tre.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«alle andre tre» og «alle dei andre trea» seier det same, og begge legg til eit underforstått «andre».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -234,13 +304,31 @@
     "bookId": 42,
     "chapterId": 21,
     "verseId": 31,
-    "text": "Slik skal de òg vita, når de ser at dette hender, at Guds rike er nær."
+    "text": "Slik skal de òg vita at Guds rike er nær, når de ser dette henda.",
+    "versions": [
+      {
+        "text": "Slik skal de òg vita, når de ser at dette hender, at Guds rike er nær.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«ser at dette hender, at» er noko tungt, men «nær, når de ser dette henda» kan knyta tidsleddet til feil setning, så det jamnar seg ut.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
     "chapterId": 21,
     "verseId": 32,
-    "text": "Sanneleg seier eg dykk: Denne slekta skal ikkje forgå før alt dette hender."
+    "text": "Sanneleg seier eg dykk: Denne slekta skal ikkje forgå før alt har hendt.",
+    "versions": [
+      {
+        "text": "Sanneleg seier eg dykk: Denne slekta skal ikkje forgå før alt dette hender.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«før alt har hendt» svarar til πάντα γένηται, medan «alt dette» legg til eit «dette» som ikkje står i grunnteksten.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,

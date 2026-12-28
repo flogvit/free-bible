@@ -86,7 +86,16 @@
     "bookId": 4,
     "chapterId": 17,
     "verseId": 8,
-    "text": "Moses og Aron gjekk fram til møteteltet."
+    "text": "Moses og Aron gjekk bort til framsida av møteteltet.",
+    "versions": [
+      {
+        "text": "Moses og Aron gjekk fram til møteteltet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«til framsida av møteteltet» gjev att אֶל־פְּנֵי, medan «fram til møteteltet» ikkje får med at det er framsida av teltet.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 4,
@@ -167,13 +176,20 @@
     "bookId": 4,
     "chapterId": 17,
     "verseId": 18,
-    "text": "Arons namn skal du skrive på Levi-staven, for det skal vere éin stav for kvart overhovud for fedrehusa deira.",
+    "text": "Arons namn skal du skrive på Levis stav, for det skal vere éin stav for overhovudet i kvart av fedrehusa deira.",
     "versions": [
       {
         "text": "Arons namn skal du skrive på Levi-staven, for det skal vere éin stav for kvar leiar av fedrehuset deira.",
         "type": "error",
         "severity": "major",
         "explanation": "Det hebraiske לְרֹאשׁ בֵּית אֲבוֹתָם betyr 'for kvar overhovud for fedrehusa deira'. Poenget er at det er éin stav per stammeoverhovud. 'Leiar av fedrehuset' er litt upresist – רֹאשׁ betyr 'hovud/overhovud', og בֵּית אֲבוֹתָם er fleirtal ('fedrehusa')."
+      },
+      {
+        "text": "Arons namn skal du skrive på Levi-staven, for det skal vere éin stav for kvart overhovud for fedrehusa deira.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«overhovudet i kvart av fedrehusa deira» er klart og flyt godt, medan «for kvart overhovud for fedrehusa» er klossete; «Levi-staven» og «Levis stav» er jamgode.",
+        "alternative": true
       }
     ]
   },

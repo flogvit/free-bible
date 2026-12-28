@@ -121,11 +121,18 @@
     "bookId": 1,
     "chapterId": 41,
     "verseId": 14,
-    "text": "Då sende farao bod etter Josef. Dei skunda seg og henta han opp frå brunnen. Han barberte seg og skifta klede og kom inn til farao.",
+    "text": "Då sende farao bod etter Josef. Dei skunda seg og henta han opp frå fangeholet. Han barberte seg, skifta klede og kom inn til farao.",
     "versions": [
       {
         "text": "Då sende farao bod etter Josef. Dei skunda seg og henta han opp frå fangehòlet. Han barberte seg og skifta klede og kom inn til farao.",
         "explanation": "Det hebraiske 'הַבּוֹר' (habor) tyder 'brunnen' eller 'cisternet', same ord som vart brukt då Josef vart kasta i brunnen av brørne sine (1 Mos 37:24). Dette skapar ein litterær samanheng. 'Fangehòlet' er ei tolking, men 'brunnen' er meir ordrett og held fast på den bibelske symbolikken."
+      },
+      {
+        "text": "Då sende farao bod etter Josef. Dei skunda seg og henta han opp frå brunnen. Han barberte seg og skifta klede og kom inn til farao.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«fangeholet» gjev rett meining av בּוֹר i denne samanhengen, medan «brunnen» villeier til ein vassbrunn.",
+        "alternative": false
       }
     ]
   },
@@ -377,7 +384,16 @@
     "bookId": 1,
     "chapterId": 41,
     "verseId": 44,
-    "text": "Farao sa til Josef: «Eg er farao, men utan løyve frå deg skal ingen lyfte hand eller fot i heile Egypt.»"
+    "text": "Farao sa til Josef: «Eg er farao, men utan løyve frå deg skal ingen lyfta hand eller fot i heile Egypt.»",
+    "versions": [
+      {
+        "text": "Farao sa til Josef: «Eg er farao, men utan løyve frå deg skal ingen lyfte hand eller fot i heile Egypt.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«lyfta» følgjer a-infinitiven i resten av teksten («køyra», «vita»), medan «lyfte» bryt kravet om gjennomført infinitivsending.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -476,7 +492,7 @@
     "bookId": 1,
     "chapterId": 41,
     "verseId": 57,
-    "text": "Heile verda kom til Egypt for å kjøpa korn av Josef, for hungersnauda var hard over heile jorda.",
+    "text": "Frå heile jorda kom folk til Egypt for å kjøpa korn hos Josef, for hungersnauda var hard over heile jorda.",
     "versions": [
       {
         "text": "Heile verda kom til Egypt for å kjøpa korn av Josef, for hungersnauden var hard over heile jorda.",
@@ -484,6 +500,13 @@
         "severity": "minor",
         "explanation": "«hungersnauden» var bøygd som hankjønn. «Hungersnaud» er hokjønn, og bunden form er «hungersnauda».",
         "alternative": false
+      },
+      {
+        "text": "Heile verda kom til Egypt for å kjøpa korn av Josef, for hungersnauda var hard over heile jorda.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Heile verda kom» held på det hebraiske biletet, medan «Frå heile jorda kom folk» held på gjentakinga av «heile jorda», og båe er dekkjande.",
+        "alternative": true
       }
     ]
   }

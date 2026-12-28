@@ -9,7 +9,7 @@
     "bookId": 2,
     "chapterId": 30,
     "verseId": 2,
-    "text": "Det skal vera ei alen langt og ei alen breitt, altså firkanta, og to alner høgt. Horna skal vera i eitt med altaret.",
+    "text": "Det skal vera ei alen langt og ei alen breitt, kvadratisk, og to alner høgt. Horna skal vera i eitt med altaret.",
     "versions": [
       {
         "text": "Det skal vera ei alen langt og ei alen breitt, altså firkanта, og to alnar høgt. Horna skal vera i eitt med altaret.",
@@ -21,6 +21,13 @@
         "severity": "minor",
         "explanation": "«alnar» var feil bøying. «Alen» er hokjønn («ei alen») og heiter «alner» i fleirtal.",
         "alternative": false
+      },
+      {
+        "text": "Det skal vera ei alen langt og ei alen breitt, altså firkanta, og to alner høgt. Horna skal vera i eitt med altaret.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«kvadratisk» gjev רָבוּעַ presist, medan «altså firkanta» er vagare og skyt inn eit forklarande «altså».",
+        "alternative": true
       }
     ]
   },
@@ -46,7 +53,16 @@
     "bookId": 2,
     "chapterId": 30,
     "verseId": 6,
-    "text": "Du skal setja altaret framfor forhenget som heng framfor vitnemålsarka, framfor soningslokket som er over vitnemålet, der eg vil møta deg."
+    "text": "Du skal setja altaret framfor forhenget som er ved vitnemålsarka, framfor soningslokket som er over vitnemålet, der eg vil møta deg.",
+    "versions": [
+      {
+        "text": "Du skal setja altaret framfor forhenget som heng framfor vitnemålsarka, framfor soningslokket som er over vitnemålet, der eg vil møta deg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«som er ved vitnemålsarka» følgjer אֲשֶׁר עַל, medan «som heng framfor» legg til eit verb og gjev tre tunge «framfor» på rad.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 2,
@@ -139,7 +155,16 @@
     "bookId": 2,
     "chapterId": 30,
     "verseId": 16,
-    "text": "Du skal ta imot soningspengane frå israelittane og bruka dei til tenesta i møteteltet. Det skal vera ei påminning for israelittane framfor Herren, til soning for livet dykkar."
+    "text": "Du skal ta imot soningspengane frå israelittane og bruka dei til tenesta i møteteltet. Det skal vera ei påminning for israelittane framfor Herren, for å gjera soning for livet dykkar.",
+    "versions": [
+      {
+        "text": "Du skal ta imot soningspengane frå israelittane og bruka dei til tenesta i møteteltet. Det skal vera ei påminning for israelittane framfor Herren, til soning for livet dykkar.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«til soning for» og «for å gjera soning for» gjev att לְכַפֵּר like godt, og begge er god nynorsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 2,
@@ -171,7 +196,7 @@
     "bookId": 2,
     "chapterId": 30,
     "verseId": 20,
-    "text": "Når dei går inn i møteteltet, skal dei vaska seg med vatn så dei ikkje døyr, eller når dei går fram til altaret for å gjera teneste og brenna eldoffer for Herren.",
+    "text": "Når dei går inn i møteteltet, eller når dei går fram til altaret for å gjera teneste og brenna eldoffer for Herren, skal dei vaska seg med vatn så dei ikkje døyr.",
     "versions": [
       {
         "text": "Når dei går inn i møteteltet, skal dei vaska seg med vatn så dei ikkje døyr. Det same gjeld når dei går fram til altaret for å gjera teneste og brenna ildoffer for Herren.",
@@ -185,6 +210,13 @@
         "severity": "minor",
         "explanation": "«ildoffer» var bokmålsform. På nynorsk heiter det «eld», og difor «eldoffer».",
         "alternative": false
+      },
+      {
+        "text": "Når dei går inn i møteteltet, skal dei vaska seg med vatn så dei ikkje døyr, eller når dei går fram til altaret for å gjera teneste og brenna eldoffer for Herren.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Når begge «når»-ledda står før «skal dei vaska seg», blir samanhengen klar, medan «så dei ikkje døyr, eller når dei går fram» heng laust og er klossete.",
+        "alternative": true
       }
     ]
   },
@@ -339,6 +371,15 @@
     "bookId": 2,
     "chapterId": 30,
     "verseId": 38,
-    "text": "Den som lagar det same for å nyta lukta, skal støytast ut frå folket sitt."
+    "text": "Den som lagar noko liknande for å nyta lukta, skal støytast ut frå folket sitt.",
+    "versions": [
+      {
+        "text": "Den som lagar det same for å nyta lukta, skal støytast ut frå folket sitt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "כָּמוֹהָ tyder «slik som den», og det dekkjer «noko liknande» betre enn «det same», som snevrar inn forbodet.",
+        "alternative": false
+      }
+    ]
   }
 ]

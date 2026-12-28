@@ -87,13 +87,20 @@
     "bookId": 24,
     "chapterId": 18,
     "verseId": 12,
-    "text": "Men dei seier: «Det nyttar ikkje! Vi vil følgja våre eigne tankar, og kvar av oss vil handla etter sitt vonde og harde hjarte.»",
+    "text": "Men dei seier: «Det nyttar ikkje! Vi vil følgja våre eigne planar, og kvar av oss vil handla etter sitt vonde, harde hjarte.»",
     "versions": [
       {
         "text": "Men dei seier: Det nyttar ikkje! Vi vil følgja våre eigne tankar, og kvar av oss vil handla etter sitt vonde og harde hjarte.»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "The quoted speech from the people should have an opening quotation mark before 'Det nyttar ikkje!' for consistency with Norwegian punctuation conventions. The closing mark is present but the opening one is missing."
+      },
+      {
+        "text": "Men dei seier: «Det nyttar ikkje! Vi vil følgja våre eigne tankar, og kvar av oss vil handla etter sitt vonde og harde hjarte.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Planar» knyter til vers 11, men utropet bør lyda «Det nyttar ikkje!» som i 2:25.",
+        "alternative": true
       }
     ]
   },
@@ -195,7 +202,16 @@
     "bookId": 24,
     "chapterId": 18,
     "verseId": 22,
-    "text": "Lat det høyrast skrik frå husa deira når du brått fører fiendeflokkar over dei! For dei har grave ei grav for å fanga meg, og dei har løynt snarer for føtene mine."
+    "text": "Lat det høyrast skrik frå husa deira når du brått fører ein herflokk over dei! For dei har grave ei grav for å fanga meg, og dei har løynt snarer for føtene mine.",
+    "versions": [
+      {
+        "text": "Lat det høyrast skrik frå husa deira når du brått fører fiendeflokkar over dei! For dei har grave ei grav for å fanga meg, og dei har løynt snarer for føtene mine.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "גְּדוּד er eintal og tyder ein væpna flokk, så «ein herflokk» er rett, medan «fiendeflokkar» gjer det til fleirtal og legg til «fiende».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 24,

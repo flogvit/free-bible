@@ -75,11 +75,18 @@
     "bookId": 11,
     "chapterId": 13,
     "verseId": 11,
-    "text": "I Betel budde det ein gammal profet. Sønene hans kom og fortalde han alt det gudsmannen hadde gjort den dagen i Betel, og dei orda han hadde sagt til kongen. Dei fortalde det til far sin.",
+    "text": "I Betel budde det ein gammal profet. Ein av sønene hans kom og fortalde han alt det gudsmannen hadde gjort den dagen i Betel. Dei orda han hadde sagt til kongen, fortalde sønene òg til far sin.",
     "versions": [
       {
         "text": "I Betel budde det ein gammal profet. Sønene hans kom og fortalde han alt det gudsmannen hadde gjort den dagen i Betel, og dei orda han hadde sagt til kongen. Dei fortalde det til far sin.",
         "explanation": "På nynorsk bør ein bruka 'honom' som objektform etter verb som 'fortelja'. 'Fortalde han' kan forvekslast med subjektet."
+      },
+      {
+        "text": "I Betel budde det ein gammal profet. Sønene hans kom og fortalde han alt det gudsmannen hadde gjort den dagen i Betel, og dei orda han hadde sagt til kongen. Dei fortalde det til far sin.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Eintal er rett etter grunnteksten, men «sønene» må nemnast så lesaren ser kven som fortel når teksten går over til fleirtal.",
+        "alternative": false
       }
     ]
   },
@@ -93,7 +100,16 @@
     "bookId": 11,
     "chapterId": 13,
     "verseId": 13,
-    "text": "Han sa til sønene sine: «Sal eselet for meg!» Dei sala eselet, og han sette seg på det."
+    "text": "Han sa til sønene sine: «Sal eselet for meg!» Dei sala eselet for han, og han sette seg på det.",
+    "versions": [
+      {
+        "text": "Han sa til sønene sine: «Sal eselet for meg!» Dei sala eselet, og han sette seg på det.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Dei sala eselet for han» har med «לו» frå grunnteksten, medan «Dei sala eselet» utelèt det.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 11,

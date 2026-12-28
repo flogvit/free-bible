@@ -101,11 +101,18 @@
     "bookId": 19,
     "chapterId": 30,
     "verseId": 10,
-    "text": "«Kva vinning er det i mitt blod, om eg går ned i grava? Kan støvet prisa deg? Kan det forkynna din truskap?",
+    "text": "«Kva er vunne med blodet mitt om eg går ned i grava? Kan støvet prisa deg? Kan det forkynna din truskap?",
     "versions": [
       {
         "text": "«Kva vinning er det i blodet mitt, om eg går ned i grava? Kan støvet prisa deg? Kan det forkynna din truskap?",
         "explanation": "Ordstillinga 'i blodet mitt' er korrekt, men 'i mitt blod' flyt betre på nynorsk i denne poetiske konteksten og er meir idiomatisk."
+      },
+      {
+        "text": "«Kva vinning er det i mitt blod, om eg går ned i grava? Kan støvet prisa deg? Kan det forkynna din truskap?",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Kva vinning er det i mitt blod» ligg nærast substantivet בֶּצַע, medan «Kva er vunne med blodet mitt» er meir naturleg nynorsk med same meining, så det jamnar seg ut.",
+        "alternative": true
       }
     ]
   },
@@ -113,7 +120,16 @@
     "bookId": 19,
     "chapterId": 30,
     "verseId": 11,
-    "text": "Høyr meg, Herre, ver meg nådig! Herre, ver du min hjelpar!»"
+    "text": "Høyr, Herre, og ver meg nådig! Herre, ver hjelparen min!»",
+    "versions": [
+      {
+        "text": "Høyr meg, Herre, ver meg nådig! Herre, ver du min hjelpar!»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Høyr, Herre, og ver meg nådig» følgjer שְׁמַע־יְהוָה וְחָנֵּנִי med «og», medan «Høyr meg» legg til eit objekt og sløyfer bindeordet.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 19,

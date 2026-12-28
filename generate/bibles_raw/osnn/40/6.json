@@ -41,7 +41,16 @@
     "bookId": 40,
     "chapterId": 6,
     "verseId": 5,
-    "text": "Og når de bed, skal de ikkje vera som hyklarane. For dei likar å stå og be i synagogane og på gatehjørna for å visa seg for folk. Sanneleg seier eg dykk: Dei har alt fått si løn."
+    "text": "Og når de bed, skal de ikkje vera som hyklarane, for dei likar å stå og be i synagogane og på gatehjørna, så folk skal sjå dei. Sanneleg seier eg dykk: Dei har alt fått si løn.",
+    "versions": [
+      {
+        "text": "Og når de bed, skal de ikkje vera som hyklarane. For dei likar å stå og be i synagogane og på gatehjørna for å visa seg for folk. Sanneleg seier eg dykk: Dei har alt fått si løn.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «for å visa seg for folk» og «så folk skal sjå dei» gjev att føremålet i ὅπως φανῶσιν, og resten er likt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -53,13 +62,20 @@
     "bookId": 40,
     "chapterId": 6,
     "verseId": 7,
-    "text": "Når de bed, skal de ikkje ramse opp tomme ord slik som heidningane. Dei trur dei blir bønhøyrde når dei brukar mange ord.",
+    "text": "Når de bed, skal de ikkje ramsa opp tomme ord slik som heidningane, for dei trur dei blir bønhøyrde når dei brukar mange ord.",
     "versions": [
       {
         "text": "Når de bed, skal de ikkje ramsa opp tome ord slik som heidningane, for dei trur at dei blir bønhøyrde på grunn av dei mange orda sine.",
         "type": "grammar",
         "severity": "major",
         "explanation": "Fleirtalsforma av «tom» er «tomme», ikkje «tome».",
+        "alternative": false
+      },
+      {
+        "text": "Når de bed, skal de ikkje ramse opp tomme ord slik som heidningane. Dei trur dei blir bønhøyrde når dei brukar mange ord.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For dei trur» tek vare på grunngjevinga i γάρ, som fell bort i «Dei trur».",
         "alternative": false
       }
     ]
@@ -68,7 +84,16 @@
     "bookId": 40,
     "chapterId": 6,
     "verseId": 8,
-    "text": "Gjer dykk ikkje like dei! For Far dykkar veit kva de treng, før de bed han om det."
+    "text": "Ver difor ikkje som dei! For Far dykkar veit kva de treng, før de bed han om det.",
+    "versions": [
+      {
+        "text": "Gjer dykk ikkje like dei! For Far dykkar veit kva de treng, før de bed han om det.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Ver difor ikkje som dei» har med οὖν, som manglar i «Gjer dykk ikkje like dei».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -140,13 +165,20 @@
     "bookId": 40,
     "chapterId": 6,
     "verseId": 16,
-    "text": "Når de fastar, skal de ikkje sjå dystre ut slik som hyklarane. Dei gjer andleta sine ukjennelege, så folk skal sjå at dei fastar. Sanneleg, eg seier dykk: Dei har alt fått si løn.",
+    "text": "Når de fastar, skal de ikkje sjå dystre ut slik som hyklarane, for dei gjer andleta sine ukjennelege så folk skal sjå at dei fastar. Sanneleg seier eg dykk: Dei har alt fått si løn.",
     "versions": [
       {
         "text": "Når de fastar, skal de ikkje sjå tungsindige ut som hyklarane. For dei gjer andleta sine ukjenneleg for å visa folk at dei fastar. Sanneleg seier eg dykk: Dei har alt fått si løn.",
         "type": "grammar",
         "severity": "major",
         "explanation": "Adjektivet skal stå i fleirtal etter «andleta sine», altså «ukjennelege», ikkje «ukjenneleg».",
+        "alternative": false
+      },
+      {
+        "text": "Når de fastar, skal de ikkje sjå dystre ut slik som hyklarane. Dei gjer andleta sine ukjennelege, så folk skal sjå at dei fastar. Sanneleg, eg seier dykk: Dei har alt fått si løn.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For dei gjer andleta sine ukjennelege» tek vare på γάρ, som er borte i «Dei gjer andleta sine ukjennelege».",
         "alternative": false
       }
     ]
@@ -161,7 +193,16 @@
     "bookId": 40,
     "chapterId": 6,
     "verseId": 18,
-    "text": "så ikkje folk ser at du fastar, men berre Far din som er i det løynde. Og Far din, som ser i det løynde, skal løna deg."
+    "text": "så det ikkje er folk som ser at du fastar, men Far din som er i det løynde. Og Far din, som ser i det løynde, skal løna deg.",
+    "versions": [
+      {
+        "text": "så ikkje folk ser at du fastar, men berre Far din som er i det løynde. Og Far din, som ser i det løynde, skal løna deg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Men berre Far din» legg til eit «berre» som ikkje står i grunnteksten, medan «men Far din» følgjer ἀλλά nøyaktig.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -272,7 +313,16 @@
     "bookId": 40,
     "chapterId": 6,
     "verseId": 30,
-    "text": "Men når Gud kler graset på marka slik, det som står i dag og i morgon blir kasta i omnen, kor mykje meir skal han ikkje då kle dykk – de lite truande!"
+    "text": "Men når Gud slik kler graset på marka, som står i dag og blir kasta i omnen i morgon, skal han ikkje då mykje meir kle dykk, de lite truande?",
+    "versions": [
+      {
+        "text": "Men når Gud kler graset på marka slik, det som står i dag og i morgon blir kasta i omnen, kor mykje meir skal han ikkje då kle dykk – de lite truande!",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Skal han ikkje då mykje meir kle dykk, de lite truande?» held på spørsmålsforma, medan «kor mykje meir skal han ikkje då» gjer det om til eit utrop.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -284,13 +334,31 @@
     "bookId": 40,
     "chapterId": 6,
     "verseId": 32,
-    "text": "For alt dette søkjer heidningane etter. Far dykkar i himmelen veit at de treng alt dette."
+    "text": "For alt dette søkjer heidningane etter. Far dykkar i himmelen veit jo at de treng alt dette.",
+    "versions": [
+      {
+        "text": "For alt dette søkjer heidningane etter. Far dykkar i himmelen veit at de treng alt dette.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Veit jo at de treng» gjev att det andre γάρ, som fell bort i «veit at de treng».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
     "chapterId": 6,
     "verseId": 33,
-    "text": "Søk først Guds rike og hans rettferd, så skal de få alt det andre i tillegg."
+    "text": "Men søk først riket hans og rettferda hans, så skal de få alt dette i tillegg.",
+    "versions": [
+      {
+        "text": "Søk først Guds rike og hans rettferd, så skal de få alt det andre i tillegg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Men søk først riket hans» og «alt dette» følgjer δέ og ταῦτα πάντα, medan «Guds rike» og «alt det andre» legg til og forskyv.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,

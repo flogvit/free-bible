@@ -3,13 +3,20 @@
     "bookId": 23,
     "chapterId": 9,
     "verseId": 1,
-    "text": "Folket som vandra i mørkret, har sett eit stort lys. Dei som budde i dødsskuggens land, over dei har lyset stråla.",
+    "text": "Folket som vandrar i mørkret, har sett eit stort lys. Over dei som bur i dødsskuggens land, har eit lys stråla fram.",
     "versions": [
       {
         "text": "Folket som vandra i mørkret, har sett eit stort lys. Over dei som budde i dødsskuggens land, har lyset stråla.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Den hebraiske teksten seier 'יֹשְׁבֵי בְּאֶרֶץ צַלְמָוֶת אוֹר נָגַהּ עֲלֵיהֶם' – 'dei som bur i dødsskuggens land, eit lys har stråla over dei'. Preposisjonen 'over' høyrer saman med 'dei' (עֲלֵיהֶם), ikkje med 'dei som budde'. Noverande formulering flyttar 'over' til byrjinga av setninga, noko som endrar den poetiske strukturen."
+      },
+      {
+        "text": "Folket som vandra i mørkret, har sett eit stort lys. Dei som budde i dødsskuggens land, over dei har lyset stråla.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Hebraisk har ubestemt «אוֹר», som «eit lys» gjev att rett, medan «lyset» gjer det bestemt; «vandrar» og «bur» høver òg betre til partisippa enn «vandra» og «budde».",
+        "alternative": false
       }
     ]
   },

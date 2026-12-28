@@ -99,13 +99,20 @@
     "bookId": 15,
     "chapterId": 1,
     "verseId": 9,
-    "text": "Dette var talet på dei: tretti gullfat, eitt tusen sølvfat, tjueni offerknivar,",
+    "text": "Dette var talet på dei: tretti gullfat, eitt tusen sølvfat, tjueni knivar,",
     "versions": [
       {
         "text": "Dette var talet på dei: tretti gullfat, eitt tusen sølvfat, tjueni knivar,",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Hebraisk 'מַחֲלָפִים' refererer truleg til knivar brukte i tempeltenesta (offerknivar), ikkje vanlege knivar. 'Offerknivar' presiserer bruksområdet og gjev betre kontekstuell meining sidan dette er tempelutstyr."
+      },
+      {
+        "text": "Dette var talet på dei: tretti gullfat, eitt tusen sølvfat, tjueni offerknivar,",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Knivar» er rettare enn «offerknivar», men «gullfat» og «sølvfat» høver betre med «gullskåler» og «eitt tusen» i vers 10.",
+        "alternative": false
       }
     ]
   },

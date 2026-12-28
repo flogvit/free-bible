@@ -3,11 +3,18 @@
     "bookId": 38,
     "chapterId": 6,
     "verseId": 1,
-    "text": "Så snudde eg meg og lyfte blikket, og sjå, fire vogner kom ut mellom to fjell. Og fjella var av bronse.",
+    "text": "På nytt lyfte eg blikket og såg, og sjå, fire vogner kom fram mellom to fjell, og fjella var av bronse.",
     "versions": [
       {
         "text": "Eg snudde meg og lyfte blikket, og såg fire vogner koma ut mellom to fjell. Og fjella var av bronse.",
         "explanation": "Det hebraiske וָאָשֻׁ֗ב indikerer ei fortsetjing av synet ('og eg snudde meg att'), og וְהִנֵּ֨ה ('og sjå') er eit presentativt uttrykk som bør gjengjevast for å markera det visjonære karakteren."
+      },
+      {
+        "text": "Så snudde eg meg og lyfte blikket, og sjå, fire vogner kom ut mellom to fjell. Og fjella var av bronse.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«På nytt lyfte eg blikket og såg» får med gjentakinga og verbet «såg», medan «snudde eg meg og lyfte blikket» mistyder det første verbet og utelèt det siste.",
+        "alternative": false
       }
     ]
   },
@@ -66,7 +73,7 @@
     "bookId": 38,
     "chapterId": 6,
     "verseId": 8,
-    "text": "Så ropa han på meg og sa til meg: «Sjå, dei som dreg ut mot landet i nord, har stilt vreiden min i landet i nord.»",
+    "text": "Så ropa han på meg og sa til meg: «Sjå, dei som dreg ut mot landet i nord, har late ånda mi koma til ro i landet i nord.»",
     "versions": [
       {
         "text": "Så ropa han på meg og sa til meg: «Sjå, dei som dreg ut mot landet i nord, har late min Ande få ro i landet i nord.»",
@@ -79,6 +86,13 @@
         "type": "error",
         "severity": "major",
         "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
+      },
+      {
+        "text": "Så ropa han på meg og sa til meg: «Sjå, dei som dreg ut mot landet i nord, har stilt vreiden min i landet i nord.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«late ånda mi koma til ro» gjev att det hebraiske ordet for ånd og kvile, medan «stilt vreiden min» legg inn ei tolking som ikkje står i teksten.",
         "alternative": false
       }
     ]
@@ -113,11 +127,18 @@
     "bookId": 38,
     "chapterId": 6,
     "verseId": 12,
-    "text": "Sei til han: Så seier Herren over hærskarane: Sjå, ein mann som heiter Renning. Frå hans stad skal det spira fram, og han skal byggja Herrens tempel.",
+    "text": "Sei til han: Så seier Herren over hærskarane: Sjå, ein mann som heiter Renning. Frå staden sin skal han spira fram, og han skal byggja Herrens tempel.",
     "versions": [
       {
         "text": "Sei til han: Så seier Herren over hærskarane: Sjå, ein mann som heiter Renning. Der han er, skal det spira, og han skal byggja Herrens tempel.",
         "explanation": "Det hebraiske וּמִתַּחְתָּ֣יו betyr bokstavleg 'frå under han' eller 'frå hans stad'. Uttrykket 'Der han er, skal det spira' er litt uklårt. 'Frå hans stad skal det spira fram' gjev betre meining til det messianske biletet."
+      },
+      {
+        "text": "Sei til han: Så seier Herren over hærskarane: Sjå, ein mann som heiter Renning. Frå hans stad skal det spira fram, og han skal byggja Herrens tempel.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«skal han spira fram» held mannen som subjekt gjennom heile setninga og «staden sin» er naturleg nynorsk, medan «Frå hans stad skal det spira fram» er stivt og upersonleg.",
+        "alternative": true
       }
     ]
   },
@@ -145,6 +166,15 @@
     "bookId": 38,
     "chapterId": 6,
     "verseId": 15,
-    "text": "Dei som bur langt borte, skal koma og byggja på Herrens tempel. Då skal de kjenna at Herren over hærskarane har sendt meg til dykk. Dette skal skje om de lyder Herren dykkar Guds røyst.»"
+    "text": "Dei som bur langt borte, skal koma og byggja på Herrens tempel. Då skal de kjenna at Herren over hærskarane har sendt meg til dykk. Dette skal skje om de verkeleg lyder røysta til Herren dykkar Gud.»",
+    "versions": [
+      {
+        "text": "Dei som bur langt borte, skal koma og byggja på Herrens tempel. Då skal de kjenna at Herren over hærskarane har sendt meg til dykk. Dette skal skje om de lyder Herren dykkar Guds røyst.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«verkeleg lyder røysta til Herren dykkar Gud» får med den hebraiske forsterkinga og flyt godt, medan «lyder Herren dykkar Guds røyst» mistar henne og har ein tung genitiv.",
+        "alternative": false
+      }
+    ]
   }
 ]

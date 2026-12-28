@@ -80,13 +80,20 @@
     "bookId": 16,
     "chapterId": 3,
     "verseId": 7,
-    "text": "Ved sida av dei arbeidde Melatja frå Gibeon og Jadon frå Meronot, saman med mennene frå Gibeon og Mispa, som høyrde under setet åt statthaldaren på hi sida av elva.",
+    "text": "Ved sida av dei arbeidde Melatja frå Gibeon og Jadon frå Meronot, menn frå Gibeon og Mispa, som høyrde under setet åt statthaldaren på hi sida av elva.",
     "versions": [
       {
         "text": "Ved sida av dei arbeidde gibeonittane Melatja og meronotittane Jadon, saman med mennene frå Gibeon og Mispa, som høyrde under landshøvdingen på den andre sida av elva.",
         "type": "error",
         "severity": "major",
         "explanation": "Grunnteksten seier 'Melatja haGivoni' (Melatja gibeonittaren) og 'Jadon haMeronoti' (Jadon meronotittaren). Omsetjinga har 'gibeonittane Melatja' og 'meronotittane Jadon' i fleirtal, men det er enkeltpersonar. Dessutan er 'lekisse' (til setet/trona åt) ein meir presis omsetting enn 'som høyrde under'."
+      },
+      {
+        "text": "Ved sida av dei arbeidde Melatja frå Gibeon og Jadon frå Meronot, saman med mennene frå Gibeon og Mispa, som høyrde under setet åt statthaldaren på hi sida av elva.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Hebraisk har berre ei apposisjon (אנשי גבעון), så «menn frå Gibeon og Mispa» er rett, medan «saman med» legg til eit følgje som ikkje står der.",
+        "alternative": false
       }
     ]
   },
@@ -94,7 +101,7 @@
     "bookId": 16,
     "chapterId": 3,
     "verseId": 8,
-    "text": "Ved sida av dei arbeidde Ussiel, son til Harhaja, ein av gullsmedane. Ved sida av han arbeidde Hananja, ein av salvelagarane. Dei bygde opp att Jerusalem heilt til den breie muren.",
+    "text": "Ved sida av dei arbeidde Ussiel, son til Harhaja, ein av gullsmedane. Ved sida av han arbeidde Hananja, ein av salvelagarane. Dei sette Jerusalem i stand heilt til den breie muren.",
     "versions": [
       {
         "text": "Ved sida av dei arbeidde Ussiel, son til Harhaja, ein av gullsmedane. Ved sida av han arbeidde Hananja, ein av salvelagerarane. Dei forsterka Jerusalem heilt til den breie muren.",
@@ -106,6 +113,13 @@
         "severity": "minor",
         "explanation": "«salvelagerarane» var feil bøygd. Det heiter «salvelagar», i bunden form fleirtal «salvelagarane».",
         "alternative": false
+      },
+      {
+        "text": "Ved sida av dei arbeidde Ussiel, son til Harhaja, ein av gullsmedane. Ved sida av han arbeidde Hananja, ein av salvelagarane. Dei bygde opp att Jerusalem heilt til den breie muren.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Verbet ויעזבו er omstridd, og både «bygde opp att» og «sette i stand» er forsvarlege tolkingar i godt nynorsk.",
+        "alternative": true
       }
     ]
   },
@@ -220,13 +234,31 @@
     "bookId": 16,
     "chapterId": 3,
     "verseId": 21,
-    "text": "Etter han arbeidde Meremot, son til Uria, son til Hakkos, på endå ein del, frå inngangen til Eljasjibs hus og til enden av huset."
+    "text": "Etter han arbeidde Meremot, son til Uria, son til Hakkos, på endå ein del, frå inngangen til huset åt Eljasjib og til enden av huset.",
+    "versions": [
+      {
+        "text": "Etter han arbeidde Meremot, son til Uria, son til Hakkos, på endå ein del, frå inngangen til Eljasjibs hus og til enden av huset.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«huset åt Eljasjib» og «Eljasjibs hus» tyder det same, og begge eigeformene er tillatne, sjølv om den første er litt meir idiomatisk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 16,
     "chapterId": 3,
     "verseId": 22,
-    "text": "Etter han arbeidde prestane, mennene frå Jordan-sletta."
+    "text": "Etter han arbeidde prestane, mennene frå sletta.",
+    "versions": [
+      {
+        "text": "Etter han arbeidde prestane, mennene frå Jordan-sletta.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har berre הככר, «sletta», medan «Jordan-sletta» legg til eit stadnamn som ikkje står der og låser ei usikker tolking.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 16,
@@ -276,7 +308,16 @@
     "bookId": 16,
     "chapterId": 3,
     "verseId": 28,
-    "text": "Ovanfor Hesteporten arbeidde prestane, kvar av dei rett framfor huset sitt."
+    "text": "Ovanfor Hesteporten arbeidde prestane, kvar rett framfor huset sitt.",
+    "versions": [
+      {
+        "text": "Ovanfor Hesteporten arbeidde prestane, kvar av dei rett framfor huset sitt.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«kvar rett framfor huset sitt» og «kvar av dei rett framfor huset sitt» gjev att איש לנגד ביתו like godt, og skilnaden er berre stilistisk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 16,

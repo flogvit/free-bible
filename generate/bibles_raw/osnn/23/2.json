@@ -57,7 +57,16 @@
     "bookId": 23,
     "chapterId": 2,
     "verseId": 7,
-    "text": "Landet deira er fullt av sølv og gull, det er ingen ende på skattane deira. Landet deira er fullt av hestar, det er ingen ende på vognene deira."
+    "text": "Landet deira er fullt av sølv og gull, og det er ingen ende på skattane deira. Landet deira er fullt av hestar, og det er ingen ende på vognene deira.",
+    "versions": [
+      {
+        "text": "Landet deira er fullt av sølv og gull, det er ingen ende på skattane deira. Landet deira er fullt av hestar, det er ingen ende på vognene deira.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«og det er ingen ende» gjev att det hebraiske bindeordet og bind setningane rett saman, medan «, det er ingen ende» berre har komma mellom to heilsetningar.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 23,
@@ -69,13 +78,20 @@
     "bookId": 23,
     "chapterId": 2,
     "verseId": 9,
-    "text": "Mennesket vert bøygd ned, mannen vert audmjuka – tilgjev dei ikkje!",
+    "text": "Så vert mennesket bøygd ned, og mannen vert audmjuka – tilgjev dei ikkje!",
     "versions": [
       {
         "text": "Mennesket vert bøygd ned, mannen vert audmjuka – oppreis dei ikkje!",
         "type": "error",
         "severity": "major",
         "explanation": "Det hebraiske אַל־תִּשָּׂא לָהֶם tyder 'ikkje tilgjev dei' (frå נשׂא = bera/tilgje), ikkje 'oppreis dei ikkje'. Verbet נשׂא i denne konteksten med dativ betyr å bera over med / tilgje, ikkje å reisa opp."
+      },
+      {
+        "text": "Mennesket vert bøygd ned, mannen vert audmjuka – tilgjev dei ikkje!",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Så vert mennesket bøygd ned, og mannen» får fram følgja av avgudsdyrkinga og bindeordet i grunnteksten, medan «bøygd ned, mannen vert» manglar begge og berre har komma mellom heilsetningane.",
+        "alternative": true
       }
     ]
   },

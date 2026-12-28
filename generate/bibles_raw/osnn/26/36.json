@@ -3,11 +3,18 @@
     "bookId": 26,
     "chapterId": 36,
     "verseId": 1,
-    "text": "Du menneske, tal profetord til fjella i Israel og sei: De fjell i Israel, høyr Herrens ord!",
+    "text": "Og du, menneske, tal profetord til fjella i Israel og sei: De fjell i Israel, høyr Herrens ord!",
     "versions": [
       {
         "text": "Du menneske, tal profetord over fjella i Israel og sei: De fjell i Israel, høyr Herrens ord!",
         "explanation": "Hebraisk 'אֶל' (el) betyr 'til', ikkje 'over'. Profetordet er retta til fjella, ikkje tala over dei."
+      },
+      {
+        "text": "Du menneske, tal profetord til fjella i Israel og sei: De fjell i Israel, høyr Herrens ord!",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Og du» er rett, men den faste tiltalen i boka er «menneske», ikkje «menneskeson».",
+        "alternative": false
       }
     ]
   },
@@ -83,13 +90,20 @@
     "bookId": 26,
     "chapterId": 36,
     "verseId": 12,
-    "text": "Eg vil la menneske ferdast over dykk, folket mitt Israel. Dei skal ta dykk i eige, og de skal vera deira arv. Aldri meir skal de ta borna frå dei.",
+    "text": "Eg vil la menneske ferdast på dykk – folket mitt Israel. Dei skal ta dykk i eige, og de skal vera arven deira. Aldri meir skal de gjera dei barnlause.",
     "versions": [
       {
         "text": "Eg vil la menneske, folket mitt Israel, ferdast over dykk. Dei skal ta dykk i eige, og de skal vera deira arv. Aldri meir skal de ta borna frå dei.",
         "type": "error",
         "severity": "major",
         "explanation": "'Eg vil la menneske, folket mitt Israel, ferdast over dykk' er akseptabelt, men 'ferdast over' for הוֹלַכְתִּי עֲלֵיכֶם er litt uvanleg. הוֹלַכְתִּי betyr 'eg vil la gå/vandra', og med עֲלֵיכֶם (over dykk, dvs. over fjella) gir 'ferdast over' meining. Verset er akseptabelt."
+      },
+      {
+        "text": "Eg vil la menneske ferdast over dykk, folket mitt Israel. Dei skal ta dykk i eige, og de skal vera deira arv. Aldri meir skal de ta borna frå dei.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Gjera barnlause» bind verset til 36:13–14, men skiftet frå «dykk» til «deg» inne i verset forvirrar lesaren.",
+        "alternative": true
       }
     ]
   },
@@ -121,11 +135,18 @@
     "bookId": 26,
     "chapterId": 36,
     "verseId": 17,
-    "text": "Menneske! Då Israels hus budde i landet sitt, gjorde dei det ureint med si ferd og sine gjerningar. Ferda deira var for meg som ureinleiken til ei kvinne i hennar tid.",
+    "text": "Menneske, då Israels hus budde i landet sitt, gjorde dei det ureint med ferda si og gjerningane sine. I mine auge var ferda deira som den månadlege ureinleiken til ei kvinne.",
     "versions": [
       {
         "text": "Menneske, då Israels hus budde i landet sitt, gjorde dei det ureint med si ferd og sine gjerningar. Ferda deira var for meg som ureinleiken til ei kvinne i hennar tid.",
         "explanation": "Tiltalen 'בֶּן־אָדָ֗ם' (Menneske/Menneskeson) fungerer som eit utrop og bør markerast med utropsteikn for betre munnleg rytme."
+      },
+      {
+        "text": "Menneske! Då Israels hus budde i landet sitt, gjorde dei det ureint med si ferd og sine gjerningar. Ferda deira var for meg som ureinleiken til ei kvinne i hennar tid.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Omskrivinga er klårare, men tiltalen skal vera «menneske» som elles i boka.",
+        "alternative": true
       }
     ]
   },
@@ -139,7 +160,16 @@
     "bookId": 26,
     "chapterId": 36,
     "verseId": 19,
-    "text": "Eg spreidde dei blant folkeslaga, og dei vart strødde ut i landa. Etter deira ferd og gjerningar dømde eg dei."
+    "text": "Eg spreidde dei blant folkeslaga, og dei vart strødde ut over landa. Eg dømde dei etter ferda og gjerningane deira.",
+    "versions": [
+      {
+        "text": "Eg spreidde dei blant folkeslaga, og dei vart strødde ut i landa. Etter deira ferd og gjerningar dømde eg dei.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Etter deira ferd og gjerningar dømde eg dei» følgjer ordstillinga i grunnteksten, medan «Eg dømde dei etter ferda» flyt lettare, utan skilnad i meining.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 26,
@@ -183,17 +213,33 @@
     "bookId": 26,
     "chapterId": 36,
     "verseId": 25,
-    "text": "Eg vil skvetta reint vatn på dykk, så de blir reine. Frå all ureinleiken dykkar og frå alle avgudane dykkar vil eg reinsa dykk."
+    "text": "Eg vil skvetta reint vatn på dykk, så de blir reine. Eg vil reinsa dykk frå all ureinleiken dykkar og frå alle avgudane dykkar.",
+    "versions": [
+      {
+        "text": "Eg vil skvetta reint vatn på dykk, så de blir reine. Frå all ureinleiken dykkar og frå alle avgudane dykkar vil eg reinsa dykk.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Berre ordstillinga skil: «Eg vil reinsa dykk frå» er enklare, medan «Frå all ureinleiken dykkar» fremst følgjer grunnteksten.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 26,
     "chapterId": 36,
     "verseId": 26,
-    "text": "Eg vil gje dykk eit nytt hjarte og la ein ny ande koma inn i dykk. Eg vil ta steinhjartet ut or kroppen dykkar og gje dykk eit hjarte av kjøt og blod.",
+    "text": "Eg vil gje dykk eit nytt hjarte og leggja ein ny ande i dykk. Eg vil ta steinhjartet ut or kroppen dykkar og gje dykk eit hjarte av kjøt og blod.",
     "versions": [
       {
         "text": "Eg vil gje dykk eit nytt hjarte og la ein ny ande koma inn i dykk. Eg vil ta steinhjartet ut or kroppen dykkar og gje dykk eit hjarte av kjøt.",
         "explanation": "Uttrykket 'לֵ֥ב בָּשָֽׂר' (hjarte av kjøt) kan gjerast meir idiomatisk på norsk med 'hjarte av kjøt og blod' for betre munnleg flyt og forståing. Alternativt kan ein behalde 'hjarte av kjøt' for å vera meir tekstnær."
+      },
+      {
+        "text": "Eg vil gje dykk eit nytt hjarte og la ein ny ande koma inn i dykk. Eg vil ta steinhjartet ut or kroppen dykkar og gje dykk eit hjarte av kjøt og blod.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Leggja ein ny ande i» samsvarar med 11:19, men då bør òg «hjarte av kjøt og blod» stå som der.",
+        "alternative": false
       }
     ]
   },
@@ -201,7 +247,16 @@
     "bookId": 26,
     "chapterId": 36,
     "verseId": 27,
-    "text": "Eg vil la min Ande koma inn i dykk og gjera det slik at de følgjer forskriftene mine og tek vare på lovene mine og lever etter dei."
+    "text": "Eg vil leggja min Ande i dykk og syta for at de følgjer forskriftene mine og tek vare på lovene mine og lever etter dei.",
+    "versions": [
+      {
+        "text": "Eg vil la min Ande koma inn i dykk og gjera det slik at de følgjer forskriftene mine og tek vare på lovene mine og lever etter dei.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«leggja min Ande i dykk og syta for at» er både nærare grunnteksten og betre nynorsk enn «la min Ande koma inn» og «gjera det slik at».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 26,

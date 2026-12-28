@@ -53,11 +53,18 @@
     "bookId": 20,
     "chapterId": 3,
     "verseId": 6,
-    "text": "Tenk på han på alle vegane dine, så skal han gjera stigane dine rette.",
+    "text": "Kjenn han på alle vegane dine, så skal han gjera stigane dine rette.",
     "versions": [
       {
         "text": "Tenk på han på alle dine vegar, så skal han gjera stigane dine rette.",
         "explanation": "For konsistent nynorsk ordstilling og betre munnleg flyt bør 'dine vegar' endrast til 'vegane dine'."
+      },
+      {
+        "text": "Tenk på han på alle vegane dine, så skal han gjera stigane dine rette.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "דָעֵהוּ tyder «kjenn han», medan «Tenk på han» svekkjer det til berre å ha han i tankane.",
+        "alternative": false
       }
     ]
   },
@@ -214,7 +221,16 @@
     "bookId": 20,
     "chapterId": 3,
     "verseId": 22,
-    "text": "Dei skal vera liv for sjela di og prydnad for halsen din."
+    "text": "Så vert dei liv for sjela di og ein prydnad om halsen din.",
+    "versions": [
+      {
+        "text": "Dei skal vera liv for sjela di og prydnad for halsen din.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «Dei skal vera liv» og «Så vert dei liv» er dekkjande for וְיִהְיוּ, og «for halsen» og «om halsen» gjev same meining.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 20,
@@ -292,13 +308,20 @@
     "bookId": 20,
     "chapterId": 3,
     "verseId": 33,
-    "text": "Herrens forbanning kviler over huset til den ugudelege, men bustaden til dei rettferdige velsignar han.",
+    "text": "Herrens forbanning er i huset til den ugudelege, men bustaden til dei rettferdige velsignar han.",
     "versions": [
       {
         "text": "Herrens forbanning kviler over huset til den ugudelege, men heimen til dei rettferdige velsignar han.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Teksten brukar רָשָׁע (rasha, ugudleg) og צַדִּיקִים (tsaddiqim, rettferdige). Omsetjinga vekslar mellom 'ugudleg' og 'rettferdig' i staden for å bruka same type – det hebraiske נְוֵה (neveh) tyder 'bustad' eller 'heim'. 'Heim' er akseptabelt, men dette er ein svært liten sak. Begge fungerer greitt."
+      },
+      {
+        "text": "Herrens forbanning kviler over huset til den ugudelege, men bustaden til dei rettferdige velsignar han.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "בְּבֵית tyder «i huset», medan «kviler over huset» legg til eit verb og eit bilete som ikkje står i grunnteksten.",
+        "alternative": false
       }
     ]
   },

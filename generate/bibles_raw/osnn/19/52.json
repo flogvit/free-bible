@@ -77,13 +77,20 @@
     "bookId": 19,
     "chapterId": 52,
     "verseId": 8,
-    "text": "Dei rettferdige skal sjå det og ottast, og dei skal le av han og seia:",
+    "text": "Dei rettferdige skal sjå det og ottast, og dei skal le av han:",
     "versions": [
       {
         "text": "Dei rettferdige skal sjå det og ottast, og dei skal le av han:",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Kolon på slutten av verset innleier eit sitat i vers 9. Det er meir naturleg på nynorsk å leggja til 'og seia' for å gjere overgangen til sitatet klårare."
+      },
+      {
+        "text": "Dei rettferdige skal sjå det og ottast, og dei skal le av han og seia:",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«og seia» har ikkje noko grunnlag i den hebraiske teksten, som sluttar med «ler av han»; kolonet åleine fører godt nok over til sitatet.",
+        "alternative": false
       }
     ]
   },

@@ -9,13 +9,31 @@
     "bookId": 2,
     "chapterId": 7,
     "verseId": 2,
-    "text": "Du skal tala alt det eg byd deg, og Aron, bror din, skal tala til farao, så han lèt Israels born fara ut or landet sitt."
+    "text": "Du skal seia alt det eg byd deg, og Aron, bror din, skal tala til farao, så han lèt Israels born fara ut or landet sitt.",
+    "versions": [
+      {
+        "text": "Du skal tala alt det eg byd deg, og Aron, bror din, skal tala til farao, så han lèt Israels born fara ut or landet sitt.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Seia alt det eg byd deg» er naturleg nynorsk, medan «tala alt det» er stivt med eit slikt objekt; meininga er den same.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 2,
     "chapterId": 7,
     "verseId": 3,
-    "text": "Men eg vil gjera hjarta til farao hardt, og eg vil gjera mange teikn og under i Egypt."
+    "text": "Men eg vil gjera hjarta til farao hardt og lata teikna og undera mine verta mange i Egypt.",
+    "versions": [
+      {
+        "text": "Men eg vil gjera hjarta til farao hardt, og eg vil gjera mange teikn og under i Egypt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Teikna og undera mine» tek vare på eigedomsforma i grunnteksten, medan «mange teikn og under» misser «mine».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 2,
@@ -148,11 +166,18 @@
     "bookId": 2,
     "chapterId": 7,
     "verseId": 17,
-    "text": "Så seier Herren: På dette skal du kjenna at eg er Herren: Sjå, no slår eg med staven som eg har i handa, på vatnet i elva, og det skal verta til blod.",
+    "text": "Så seier Herren: På dette skal du kjenna at eg er Herren: Sjå, no slår eg vatnet i elva med staven eg har i handa, og det skal verta til blod.",
     "versions": [
       {
         "text": "Så seier Herren: På dette skal du kjenna at eg er Herren: Sjå, eg slår med staven som eg har i handa, på vatnet i elva, og det skal verta til blod.",
         "explanation": "Det hebraiske הִנֵּה אָנֹכִי מַכֶּה indikerer ei handling som skjer no/straks. Å leggja til 'no' gjev betre uttrykk for den umiddelbare karakteren av handlinga."
+      },
+      {
+        "text": "Så seier Herren: På dette skal du kjenna at eg er Herren: Sjå, no slår eg med staven som eg har i handa, på vatnet i elva, og det skal verta til blod.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Slår eg vatnet i elva med staven eg har i handa» er klårt og naturleg, medan «i handa, på vatnet i elva» er klossete.",
+        "alternative": true
       }
     ]
   },
@@ -166,11 +191,18 @@
     "bookId": 2,
     "chapterId": 7,
     "verseId": 19,
-    "text": "Herren sa til Moses: «Sei til Aron: Ta staven din og rett ut handa di over vatna i Egypt – over elvane, kanalane, dammane og alle vassmagasina – så dei vert til blod. Det skal vera blod i heile Egypt, både i trekar og steinkar.»",
+    "text": "Herren sa til Moses: «Sei til Aron: Ta staven din og rett ut handa di over vatnet i Egypt – over elvane, kanalane, dammane og alle vassamlingane – så det vert til blod. Det skal vera blod i heile Egypt, både i trekar og steinkar.»",
     "versions": [
       {
         "text": "Herren sa til Moses: «Sei til Aron: Ta staven din og rett ut handa di over vatna i Egypt – over elvane, kanalane, dammane og alle vassmagasina – så dei vert til blod. Det skal vera blod i heile Egypt, jamvel i trekar og steinkar.»",
         "explanation": "Uttrykket 'jamvel' (sjølv) kan misforståast som om trekar og steinkar er ekstra uventa. Det hebraiske uttrykket er enklare: 'både i tre og i stein' (kar av tre og stein). 'Både... og' gjev ei meir naturleg attgiving."
+      },
+      {
+        "text": "Herren sa til Moses: «Sei til Aron: Ta staven din og rett ut handa di over vatna i Egypt – over elvane, kanalane, dammane og alle vassmagasina – så dei vert til blod. Det skal vera blod i heile Egypt, både i trekar og steinkar.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Vassamlingane» svarar til grunnteksten, medan «vassmagasina» er for moderne og teknisk og «vatna» lett vert lese som innsjøar.",
+        "alternative": false
       }
     ]
   },
