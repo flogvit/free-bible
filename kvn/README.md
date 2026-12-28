@@ -168,6 +168,11 @@ const result = cross.map(ukvnEncode(19, 92, 2)); // KJV Psalm 92:2
 const partialResult = cross.map(ukvnEncode(13, 5, 1)); // KJV 1 Chronicles 5:1
 // partialResult.partial = true (KJV v1 is only part a of the osmain verse)
 // Use sliceVersePart(osmainText, 1, 2) to get the right part of the text
+
+// Moving the TEXT of a verse: every verse of the target it stands in, however
+// the two divide it (always through osmain)
+const places = cross.places(ukvnEncode(13, 5, 1));
+places.forEach((at, i) => put(at, places.length > 1 ? sliceVersePart(text, i + 1, places.length) : text));
 ```
 
 ### API
@@ -176,6 +181,8 @@ const partialResult = cross.map(ukvnEncode(13, 5, 1)); // KJV 1 Chronicles 5:1
 |----------------|-------------|
 | `UkvnMapper` | maps between osmain and one translation |
 | `CrossMapper` | chains two UkvnMappers for translation → translation |
+| `CrossMapper.places(tkvn)` | every whole verse of the target a verse stands in, in order — what to use when text is moved |
+| `UkvnMapper.partsOf(kvn)` / `allOf(tkvn)` | the verses an osmain verse is divided into / the osmain verses one verse holds |
 | `sliceVersePart(text, part, totalParts, refTexts?)` | extracts sub-verse text from a merged verse |
 | `loadUkvnMapping(name)` | loads a `.ukvn.json` mapping file |
 | `listUkvnMappings()` | lists the available mappings |

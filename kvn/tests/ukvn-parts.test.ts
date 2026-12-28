@@ -1,0 +1,73 @@
+import { describe, it, expect } from 'bun:test';
+import { getChapterCount, getMaxVerse } from '../src/load-bible.js';
+import { CrossMapper } from '../src/ukvn-cross-mapper.js';
+import { loadUkvnMapping } from '../src/ukvn-loader.js';
+import { UkvnMapper } from '../src/ukvn-mapper.js';
+import { MAPPING_META, UKVN_PART_SIZE, ukvnEncode, ukvnFormat } from '../src/ukvn-types.js';
+
+/**
+ * The right part of a verse, however the two translations divide it. Everything
+ * goes through osmain: osnb -> osmain -> the translation, and back again to the
+ * verse one came from, or to a verse divided so that it is one of the parts.
+ */
+
+const osnb = new UkvnMapper(loadUkvnMapping('osnb'));
+const CHAPTER = ukvnEncode(1, 2, 0) - ukvnEncode(1, 1, 0);
+const PSALMS = ukvnEncode(19, 1, 0);
+const PROVERBS = ukvnEncode(20, 1, 0);
+const verses: number[] = [];
+for (let book = 1; book <= 66; book++) for (let chapter = 1; chapter <= getChapterCount(book); chapter++)
+  for (let verse = 1; verse <= getMaxVerse(book, chapter); verse++) verses.push(ukvnEncode(book, chapter, verse));
+
+describe('every osnb verse is found again through osmain', () => {
+  for (const id of Object.keys(MAPPING_META)) {
+    it(id, () => {
+      const own = new UkvnMapper(loadUkvnMapping(id));
+      const there = new CrossMapper(osnb, own);
+      const back = new CrossMapper(own, osnb);
+      const wrong: string[] = [];
+      for (const verse of verses) {
+        for (const at of there.places(verse)) {
+          const places = back.places(at);
+          // The KJV text has no psalm titles: its verse 1 is what comes after ours.
+          if (id === 'english_kj' && at % CHAPTER === UKVN_PART_SIZE && verse < places[0]! && verse >= PSALMS && verse < PROVERBS) continue;
+          if (!places.includes(verse)) wrong.push(`${ukvnFormat(verse)} -> ${ukvnFormat(at)} -> ${places.map((p) => ukvnFormat(p)).join('+')}`);
+        }
+      }
+      expect(wrong).toEqual([]);
+    });
+  }
+});
+
+/** Read against the texts in bibles_raw: where a verse of the translation stands in osnb. */
+const READ: Array<[id: string, book: number, own: string, osnb: string]> = [
+  // The title is two verses in both, and one verse in osmain with the text after it.
+  ['dnb2011_nb', 19, '54:1', '54:1'], ['dnb2011_nb', 19, '54:2', '54:2'], ['dnb2011_nb', 19, '54:3', '54:3'],
+  ['nb88_nb', 19, '51:2', '51:2'], ['nb88_nb', 19, '51:3', '51:3'], ['nb88_nb', 19, '51:21', '51:21'],
+  ['nb88_nb', 19, '13:1', '13:1'], ['nb88_nb', 19, '13:2', '13:2'], ['nb88_nb', 19, '13:6', '13:6'],
+  // «Whole verse: 20,2» beside «20,1 is its first part»: 20,2 is the second part, not the whole.
+  ['dnb2011_nb', 19, '20:1', '20:1'], ['dnb2011_nb', 19, '20:2', '20:2'], ['norwegian_bgo', 19, '60:3', '60:3'],
+  ['dnb2011_nb', 1, '42:39', '43:1'], ['dnb2011_nb', 9, '20:43', '21:1'], ['dnb2011_nb', 9, '21:1', '21:2'],
+  ['dnb2024_nb', 4, '25:19', '25:19'], ['dnb2024_nb', 45, '9:27', '9:27'], ['norwegian_bgo', 9, '9:9', '9:9'],
+  ['dnb2011_nb', 16, '7:69', '7:68'], ['dnb2011_nb', 16, '7:73', '7:72'], ['dnb2011_nb', 2, '21:36', '21:36'],
+  // One verse there, two in osnb.
+  ['dnb2011_nb', 13, '12:4', '12:4+12:5'], ['dnb2011_nb', 27, '10:18', '10:18+10:19'], ['dnb30', 19, '3:8', '3:8+3:9'],
+  ['dnb2011_nb', 23, '64:1', '63:19+64:1'],
+  // Two there, one in osnb.
+  ['english_kj', 47, '13:12', '13:12'], ['english_kj', 47, '13:13', '13:12'], ['english_kj', 47, '13:14', '13:13'],
+  ['nb88_nb', 44, '19:40', '19:40'], ['nb88_nb', 44, '19:41', '19:40'],
+  ['english_kj', 19, '51:1', '51:3'], ['english_kj', 19, '20:1', '20:2'], ['english_kj', 39, '4:1', '3:19'],
+  ['norwegian1921', 19, '3:2', '3:2'], ['norwegian1921', 18, '40:1', '40:6'],
+];
+
+describe('verses read against the text', () => {
+  for (const [id, book, own, there] of READ) {
+    it(`${id} ${book} ${own} = osnb ${there}`, () => {
+      const at = (ref: string) => { const [c, v] = ref.split(':').map(Number); return ukvnEncode(book, c!, v!); };
+      const mapper = new UkvnMapper(loadUkvnMapping(id));
+      const refs = there.split('+').map(at);
+      expect(new CrossMapper(mapper, osnb).places(at(own))).toEqual(refs);
+      for (const ref of refs) expect(new CrossMapper(osnb, mapper).places(ref)).toContain(at(own));
+    });
+  }
+});
