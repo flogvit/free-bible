@@ -1,0 +1,116 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:40:54.658Z",
+ "signature": "df45b12cece7fc41",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 7,
+    "quote": "på begge sider av elvebredden",
+    "replacement": "på elvebredden, på begge sider",
+    "type": "error",
+    "reason": "Grunnteksten sier at trærne stod på elvebredden, på begge sider av elven, ikke på begge sider av selve bredden."
+   },
+   {
+    "verseId": 8,
+    "quote": "det utgitte vannet i havet",
+    "replacement": "vannet som er ledet ut i havet",
+    "type": "error",
+    "reason": "«Utgitt» betyr publisert eller gitt ut og gir ikke mening her; grunnteksten taler om vannet som er ført ut i havet."
+   },
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "det utgitte vannet i havet",
+    "replacement": "vannet som er ført ut i havet",
+    "type": "error",
+    "reason": "«Utgitt» betyr publisert eller brukt opp; grunnteksten sier at vannet er ført ut i havet."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "på begge sider av elvebredda",
+    "replacement": "på begge sider av elva",
+    "type": "error",
+    "reason": "Grunnteksten seier at trea stod på elvebredda på begge sider av elva, ikkje på begge sider av sjølve bredda."
+   },
+   {
+    "verseId": 10,
+    "quote": "breie ut",
+    "replacement": "breia ut",
+    "type": "grammar",
+    "reason": "Infinitiv på -e bryt med a-infinitiven som elles er brukt i teksten (vera, dela, visna, kasta)."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "breie ut",
+    "replacement": "breia ut",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv gjennomført (vera, leva, veksa), så e-infinitiven «breie» bryter med kravet om konsekvent infinitivsending."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "tjønene",
+    "replacement": "tjønnene",
+    "type": "grammar",
+    "reason": "Feilstaving: substantivet heter «tjønn» på nynorsk, i bestemt flertall «tjønnene»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 7,
+   "confirmed": [
+    1
+   ],
+   "verse": "Da jeg vendte tilbake, se, da stod det svært mange trær på elvebredden, på begge sider.",
+   "type": "error",
+   "reason": "«på begge sider av elvebredden» sa at trærne stod på hver side av selve bredden. Grunnteksten sier at de stod på elvebredden, på begge sider av elven.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 8,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Han sa til meg: «Dette vannet renner ut mot den østlige regionen og ned til Arava-dalen. Når det når havet – vannet som er ført ut i havet – da blir vannet helbredet.",
+   "type": "error",
+   "reason": "«det utgitte vannet i havet» gir ikke mening, for «utgitt» betyr publisert eller brukt. Grunnteksten taler om vannet som er ført ut i havet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    4
+   ],
+   "verse": "Då eg kom tilbake, såg eg at det stod svært mange tre på elvebredda, på begge sider.",
+   "type": "error",
+   "reason": "«på begge sider av elvebredda» sa at trea stod på kvar side av sjølve bredda. Grunnteksten seier at dei stod på elvebredda, på begge sider av elva.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    7
+   ],
+   "verse": "Men dei grunne tjørnene og myrområda skal ikkje bli friske; dei er gjevne over til salt.",
+   "type": "grammar",
+   "reason": "«tjønene» er ei feilstaving. Ordet er «tjørn», i bunden form fleirtal «tjørnene».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 10: «breie ut» → «breia ut»: Infinitiv på -e bryt med a-infinitiven som elles er brukt i teksten (vera, dela, visna, kasta).",
+  "nn 10: «breie ut» → «breia ut»: Teksten bruker a-infinitiv gjennomført (vera, leva, veksa), så e-infinitiven «breie» bryter med kravet om konsekvent infinitivsending."
+ ],
+ "appliedAt": "2026-12-28T15:40:54.662Z",
+ "appliedSignature": "9f2e35da6f11ae48"
+}

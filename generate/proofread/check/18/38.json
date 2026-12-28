@@ -1,0 +1,123 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:04:10.306Z",
+ "signature": "098b243b478bbb83",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 22,
+    "quote": "haglens",
+    "replacement": "haglets",
+    "type": "grammar",
+    "reason": "«Hagl» (nedbør) er intetkjønn på bokmål, så bestemt form genitiv er «haglets»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "klednaden hans",
+    "replacement": "klednaden til det",
+    "type": "grammar",
+    "reason": "Eigaren er havet, som er inkjekjønn og heiter «det» i vers 8 og 10, så «hans» er feil kjønn."
+   },
+   {
+    "verseId": 9,
+    "quote": "svøpet hans",
+    "replacement": "svøpet til det",
+    "type": "grammar",
+    "reason": "Eigaren er havet, som er inkjekjønn, så «hans» er feil kjønn."
+   },
+   {
+    "verseId": 25,
+    "quote": "torebyen",
+    "replacement": "torebya",
+    "type": "grammar",
+    "reason": "«Bye» (regnbye, torebye) er hokjønn på nynorsk, så bunden form eintal er «torebya»."
+   },
+   {
+    "verseId": 32,
+    "quote": "ungane hennar",
+    "replacement": "ungane hans",
+    "type": "grammar",
+    "reason": "«Bjørn» er hankjønn, så eigedomsordet må vera «hans» etter det grammatiske kjønnet."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "klednaden hans",
+    "replacement": "klednad for det",
+    "type": "grammar",
+    "reason": "Viser til «havet» (inkjekjønn, «det» i vers 8 og 10), så «hans» er feil kjønn."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "svøpet hans",
+    "replacement": "svøp for det",
+    "type": "grammar",
+    "reason": "Viser til «havet» (inkjekjønn), så «hans» er feil kjønn."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "torebyen",
+    "replacement": "torebya",
+    "type": "grammar",
+    "reason": "«Torebye» er hokjønn på nynorsk, så bunden form er «torebya»; «byen» er dessuten forma av «by»."
+   },
+   {
+    "text": "nn",
+    "verseId": 32,
+    "quote": "ungane hennar",
+    "replacement": "ungane hans",
+    "type": "grammar",
+    "reason": "«Bjørn» er hankjønn, så eigedomsordet må vera «hans»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 22,
+   "confirmed": [
+    1
+   ],
+   "verse": "Har du kommet til snøens lagre? Har du sett haglets forråd,",
+   "type": "grammar",
+   "reason": "«Haglens» var feil bøyning. «Hagl» er intetkjønn og heter «haglet» i bestemt form, så det skal være «haglets forråd».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "då eg gjorde skyer til klednad for det og det tette mørkret til svøp for det?",
+   "type": "grammar",
+   "reason": "«Klednaden hans» og «svøpet hans» viste til havet, som er inkjekjønn og heiter «det» i vers 8 og 10. Difor passa ikkje «hans».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Kven har grave renner for regnskurene og ein veg for torebya,",
+   "type": "grammar",
+   "reason": "«Torebyen» var feil bøying. «Torebye» er hokjønn på nynorsk og heiter «torebya» i bunden form.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 9: «klednaden hans» → «klednaden til det»: Eigaren er havet, som er inkjekjønn og heiter «det» i vers 8 og 10, så «hans» er feil kjønn.",
+  "nn 9: «svøpet hans» → «svøpet til det»: Eigaren er havet, som er inkjekjønn, så «hans» er feil kjønn.",
+  "nn 32: «ungane hennar» → «ungane hans»: «Bjørn» er hankjønn, så eigedomsordet må vera «hans» etter det grammatiske kjønnet.",
+  "nn 32: «ungane hennar» → «ungane hans»: «Bjørn» er hankjønn, så eigedomsordet må vera «hans»."
+ ],
+ "appliedAt": "2026-12-28T15:04:10.339Z",
+ "appliedSignature": "6cae71682c8bf3ec"
+}

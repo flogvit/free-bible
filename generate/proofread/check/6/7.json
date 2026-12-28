@@ -1,0 +1,142 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:32:19.419Z",
+ "signature": "a4a7ec8e12d3d13f",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 3,
+    "quote": "Slitt ikke ut",
+    "replacement": "Slit ikke ut",
+    "type": "grammar",
+    "reason": "Imperativ av «slite» er «slit»; «slitt» er perfektum partisipp."
+   },
+   {
+    "verseId": 7,
+    "quote": "siden av Jordan!»",
+    "replacement": "siden av Jordan!",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for Josvas tale fortsetter uavbrutt til slutten av vers 9."
+   },
+   {
+    "verseId": 8,
+    "quote": "«Å, Herre!",
+    "replacement": "Å, Herre!",
+    "type": "grammar",
+    "reason": "Anførselstegnet åpnes på nytt midt i Josvas tale, som begynte i vers 7."
+   },
+   {
+    "verseId": 25,
+    "quote": "Fordi du har ført ulykke over oss, skal Herren føre ulykke over deg",
+    "replacement": "Hvorfor har du ført ulykke over oss? Herren skal føre ulykke over deg",
+    "type": "error",
+    "reason": "Grunnteksten har et spørsmål («hvorfor har du ført ulykke over oss?»), men oversettelsen har gjort det til en påstand."
+   },
+   {
+    "text": "nb",
+    "verseId": 3,
+    "quote": "Slitt ikke ut",
+    "replacement": "Slit ikke ut",
+    "type": "grammar",
+    "reason": "Imperativ av «slite» heter «slit»; «slitt» er perfektum partisipp."
+   },
+   {
+    "text": "nb",
+    "verseId": 7,
+    "quote": "siden av Jordan!»",
+    "replacement": "siden av Jordan!",
+    "type": "grammar",
+    "reason": "Josvas tale fortsetter til og med vers 9, så sitatet skal ikke avsluttes her."
+   },
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "«Å, Herre!",
+    "replacement": "Å, Herre!",
+    "type": "grammar",
+    "reason": "Talen fra vers 7 fortsetter, så det skal ikke åpnes et nytt sitat her."
+   },
+   {
+    "text": "nb",
+    "verseId": 25,
+    "quote": "Fordi du har ført ulykke over oss, skal Herren føre ulykke over deg på denne dagen.",
+    "replacement": "Hvorfor har du ført ulykke over oss? Herren skal føre ulykke over deg på denne dagen.",
+    "type": "error",
+    "reason": "Grunnteksten har et spørsmål («hvorfor har du ført ulykke over oss?»), men oversettelsen gjør det til en årsakssetning."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 26,
+    "quote": "ein stor steinrøys",
+    "replacement": "ei stor steinrøys",
+    "type": "grammar",
+    "reason": "«Røys» er hokjønn på nynorsk, så artikkelen skal vera «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 26,
+    "quote": "ein stor steinrøys",
+    "replacement": "ei stor steinrøys",
+    "type": "grammar",
+    "reason": "«Røys» er hunkjønn på nynorsk, så artikkelen skal være «ei»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 3,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "De vendte tilbake til Josva og sa til ham: «La ikke hele folket dra opp. To eller tre tusen mann kan dra opp og slå Ai. Slit ikke ut hele folket med dette, for de er bare få.»",
+   "type": "grammar",
+   "reason": "«Slitt ikke ut» var feil bøyning. Oppfordringen av «slite» heter «slit», mens «slitt» er perfektum partisipp.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 7,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Josva sa: «Å, Herre Gud! Hvorfor førte du dette folket over Jordan, bare for å overgi oss i amorittenes hånd så de kan utrydde oss? Om vi bare hadde slått oss til ro på den andre siden av Jordan!",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «siden av Jordan!» avsluttet talen for tidlig. Josva taler uavbrutt til slutten av vers 9.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 8,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Å, Herre! Hva skal jeg si, etter at Israel har vendt ryggen til sine fiender?",
+   "type": "grammar",
+   "reason": "Anførselstegnet foran «Å, Herre!» åpnet talen på nytt. Josvas tale begynte i vers 7 og fortsetter her.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 26,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Dei reiste ei stor steinrøys over han, som står der den dag i dag. Då vende Herren om frå sin brennande vreide. Difor heiter denne staden Akor-dalen heilt til denne dag.",
+   "type": "grammar",
+   "reason": "«Ein stor steinrøys» hadde feil kjønn på artikkelen. «Steinrøys» er hokjønn og skal ha «ei».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 25: «Fordi du har ført ulykke over oss, skal Herren føre ulykke over deg» → «Hvorfor har du ført ulykke over oss? Herren skal føre ulykke over deg»: Grunnteksten har et spørsmål («hvorfor har du ført ulykke over oss?»), men oversettelsen har gjort det til en påstand.",
+  "nb 25: «Fordi du har ført ulykke over oss, skal Herren føre ulykke over deg på denne dagen.» → «Hvorfor har du ført ulykke over oss? Herren skal føre ulykke over deg på denne dagen.»: Grunnteksten har et spørsmål («hvorfor har du ført ulykke over oss?»), men oversettelsen gjør det til en årsakssetning."
+ ],
+ "appliedAt": "2026-12-28T14:32:19.420Z",
+ "appliedSignature": "7d1f1d2d4da34af9"
+}

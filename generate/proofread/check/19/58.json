@@ -1,0 +1,125 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:08:40.842Z",
+ "signature": "e04c93f86c0d9b94",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 11,
+    "quote": "vaske sine skritt",
+    "replacement": "vaske sine føtter",
+    "type": "error",
+    "reason": "Hebraisk «pe'amav» betyr her føttene; «skritt» kan ikke vaskes og blir lett forstått som skrittet på kroppen."
+   },
+   {
+    "text": "nb",
+    "verseId": 11,
+    "quote": "sine skritt",
+    "replacement": "sine føtter",
+    "type": "error",
+    "reason": "Hebraisk «pe'amav» betyr her føttene; man vasker ikke «skritt», og ordet kan misforstås som skrittet på kroppen."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 4,
+    "quote": "har fara vilt",
+    "replacement": "har fare vilt",
+    "type": "grammar",
+    "reason": "Perfektum partisipp av «fara» er «fare» (eller «fari»); «fara» er infinitiv."
+   },
+   {
+    "verseId": 6,
+    "quote": "slangetryklarane",
+    "replacement": "slangetryllarane",
+    "type": "grammar",
+    "reason": "«Slangetryklarane» er ikkje eit ord; det er ei feilskriving av «slangetryllarane»."
+   },
+   {
+    "verseId": 9,
+    "quote": "smeltast bort",
+    "replacement": "smeltar bort",
+    "type": "grammar",
+    "reason": "Presens av det intransitive verbet er «smeltar»; st-passiv skal i nynorsk normalt berre stå etter modalverb."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "har fara vilt",
+    "replacement": "har fare vilt",
+    "type": "grammar",
+    "reason": "Perfektum partisipp av «fara» er «fare» på nynorsk; «fara» er infinitiv."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "slangetryklarane",
+    "replacement": "slangetemjarane",
+    "type": "grammar",
+    "reason": "«Slangetryklarane» er ikke et ord på nynorsk; det heter «slangetemjarane»."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "smeltast bort",
+    "replacement": "smeltar bort",
+    "type": "grammar",
+    "reason": "Presens av «smelta» er «smeltar»; st-passiv brukes på nynorsk normalt bare etter modalverb."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 11,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Den rettferdige skal glede seg når han ser hevnen, han skal vaske sine føtter i den ugudeliges blod.",
+   "type": "error",
+   "reason": "«Vaske sine skritt» gir ikke mening på norsk og kan misforstås. Det hebraiske ordet kan bety både skritt og fot, men her er det føttene som vaskes.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 4,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Dei gudlause er framande frå morslivet, dei som talar lygn, har fare vilt frå dei vart fødde.",
+   "type": "grammar",
+   "reason": "I «har fara vilt» stod infinitiven «fara» der det skal vera perfektum partisipp. Etter «har» heiter det «fare».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    6
+   ],
+   "verse": "Han høyrer ikkje på røysta til slangetemjarane, ikkje på den kunnige som les formlar.",
+   "type": "grammar",
+   "reason": "«Slangetryklarane» er ei feilskriving og ikkje eit norsk ord. Det rette ordet er «slangetemjarane».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Lat dei vera som ein snigel som smeltar bort medan han kryp, som eit daudfødd barn som aldri får sjå sola.",
+   "type": "grammar",
+   "reason": "«Smeltast» er infinitiv passiv og kan ikkje stå som presens i «som smeltast bort». Presens er «smeltar».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 6: «slangetryklarane» → «slangetryllarane»: «Slangetryklarane» er ikkje eit ord; det er ei feilskriving av «slangetryllarane»."
+ ],
+ "appliedAt": "2026-12-28T15:08:40.844Z",
+ "appliedSignature": "d08276fff250d726"
+}

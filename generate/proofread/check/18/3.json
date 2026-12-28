@@ -1,0 +1,117 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:00:05.032Z",
+ "signature": "40f3bf7c011d479c",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 23,
+    "quote": "stengt ute",
+    "replacement": "stengt inne",
+    "type": "error",
+    "reason": "Hebraisk «וַיָּסֶךְ בַּעֲדוֹ» betyr at Gud har gjerdet ham inne, ikke stengt ham ute."
+   },
+   {
+    "text": "nb",
+    "verseId": 23,
+    "quote": "stengt ute",
+    "replacement": "stengt inne",
+    "type": "error",
+    "reason": "Grunnteksten sier at Gud har sperret mannen inne på alle kanter, ikke at han er stengt ute."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 23,
+    "quote": "har stengd inne",
+    "replacement": "har stengt inne",
+    "type": "grammar",
+    "reason": "Etter «har» skal supinum «stengt» brukast, ikkje den bøygde partisippforma «stengd»."
+   },
+   {
+    "verseId": 24,
+    "quote": "sukka mi",
+    "replacement": "sukket mitt",
+    "type": "grammar",
+    "reason": "«Sukk» er inkjekjønn, så bunden form eintal med eigedomsord er «sukket mitt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "eit bortgøymt foster",
+    "replacement": "eit bortgøymt, dødfødt foster",
+    "type": "error",
+    "reason": "Det hebraiske «nefel» betyr et dødfødt foster, men at det er dødfødt, mangler i oversettelsen."
+   },
+   {
+    "text": "nn",
+    "verseId": 23,
+    "quote": "har stengd inne",
+    "replacement": "har stengt inne",
+    "type": "grammar",
+    "reason": "Etter «har» skal verbet stå i supinum, «stengt», ikke i bøyd partisipp."
+   },
+   {
+    "text": "nn",
+    "verseId": 24,
+    "quote": "sukka mi",
+    "replacement": "sukka mine",
+    "type": "grammar",
+    "reason": "«Sukk» er intetkjønn, og «sukka» er bestemt flertall, så eiendomsordet må være «mine»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 23,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Hvorfor gis lys til en mann hvis vei er skjult, og som Gud har stengt inne?",
+   "type": "error",
+   "reason": "«Stengt ute» sa det motsatte av grunnteksten. Det hebraiske uttrykket betyr at Gud har sperret mannen inne, som bak et gjerde.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    3
+   ],
+   "verse": "Eller kvifor vart eg ikkje som eit bortgøymt, dødfødt barn, som born som aldri såg lyset?",
+   "type": "error",
+   "reason": "«Eit bortgøymt foster» fekk ikkje fram at barnet er dødfødt. Det hebraiske ordet «nefel» tyder nettopp eit dødfødt eller for tidleg født barn.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 23,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Kvifor gjev han lys til ein mann når vegen hans er løynd, ein som Gud har stengt inne?",
+   "type": "grammar",
+   "reason": "I «har stengd inne» stod partisippet i bøygd form. Etter «har» skal det vera «stengt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 24,
+   "confirmed": [
+    6
+   ],
+   "verse": "For sukket mitt kjem før maten min, og klageropet mitt strøymer som vatn.",
+   "type": "grammar",
+   "reason": "«Sukka mi» var bøygd som hokjønn, men «sukk» er inkjekjønn. I eintal heiter det «sukket mitt», på same måten som «klageropet mitt».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 24: «sukka mi» → «sukka mine»: «Sukk» er intetkjønn, og «sukka» er bestemt flertall, så eiendomsordet må være «mine»."
+ ],
+ "appliedAt": "2026-12-28T15:00:05.034Z",
+ "appliedSignature": "6b81d7d7e0bb8ad4"
+}

@@ -1,0 +1,88 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:32:10.992Z",
+ "signature": "1c33c3dffcb63cbb",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 2,
+    "quote": "Ta deg en bokrull",
+    "replacement": "«Ta deg en bokrull",
+    "type": "grammar",
+    "reason": "Herrens direkte tale mangler innledende anførselstegn, i motsetning til den tilsvarende talen i vers 28–31."
+   },
+   {
+    "verseId": 3,
+    "quote": "skyld og synd.",
+    "replacement": "skyld og synd.»",
+    "type": "grammar",
+    "reason": "Herrens direkte tale, som begynner i vers 2, mangler avsluttende anførselstegn."
+   },
+   {
+    "text": "nb",
+    "verseId": 2,
+    "quote": "Ta deg en bokrull",
+    "replacement": "«Ta deg en bokrull",
+    "type": "grammar",
+    "reason": "Herrens direkte tale begynner her, men åpnende anførselstegn mangler."
+   },
+   {
+    "text": "nb",
+    "verseId": 3,
+    "quote": "skyld og synd.",
+    "replacement": "skyld og synd.»",
+    "type": "grammar",
+    "reason": "Herrens direkte tale slutter her, men avsluttende anførselstegn mangler."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "ein faste",
+    "replacement": "ei faste",
+    "type": "grammar",
+    "reason": "«Faste» er hokjønn på nynorsk (ei faste – fasta), så artikkelen skal vera «ei»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "«Ta deg en bokrull og skriv på den alle de ordene jeg har talt til deg om Israel, om Juda og om alle folkeslagene, fra den dagen jeg først talte til deg, fra Josjias dager og frem til i dag.",
+   "type": "grammar",
+   "reason": "Herrens tale begynner med «Ta deg en bokrull», men det innledende anførselstegnet manglet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 3,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Kanskje vil Judas hus høre om all den ulykken jeg planlegger å gjøre mot dem, slik at hver enkelt kan vende om fra sin onde vei, og jeg kan tilgi deres skyld og synd.»",
+   "type": "grammar",
+   "reason": "Herrens tale fra vers 2 slutter med «skyld og synd.», men det avsluttende anførselstegnet manglet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    5
+   ],
+   "verse": "I det femte året Jojakim, son til Josjia, var konge i Juda, i den niande månaden, lyste dei ut ei faste for Herren for alt folket i Jerusalem og for alle som kom frå byane i Juda til Jerusalem.",
+   "type": "grammar",
+   "reason": "«Faste» er hokjønn på nynorsk, så «ein faste» hadde feil artikkel. Det skal heita «ei faste».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:32:10.993Z",
+ "appliedSignature": "ef614b7f032c58d5"
+}

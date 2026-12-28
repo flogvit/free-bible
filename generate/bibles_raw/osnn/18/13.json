@@ -3,7 +3,16 @@
     "bookId": 18,
     "chapterId": 13,
     "verseId": 1,
-    "text": "Sjå, alt dette har auga mitt sett, øyret mitt har høyrt det og forstått det."
+    "text": "Sjå, alt dette har auget mitt sett, øyret mitt har høyrt det og forstått det.",
+    "versions": [
+      {
+        "text": "Sjå, alt dette har auga mitt sett, øyret mitt har høyrt det og forstått det.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«auga mitt» blanda fleirtalsforma «auga» med eintalsordet «mitt». Bunden form eintal er «auget».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -193,11 +202,18 @@
     "bookId": 18,
     "chapterId": 13,
     "verseId": 25,
-    "text": "Vil du skremma eit blad som vert drive av vinden, vil du jaga etter turr halmstrå?",
+    "text": "Vil du skremma eit blad som vert drive av vinden, vil du jaga etter turt halmstrå?",
     "versions": [
       {
         "text": "Vil du skremma eit blad som vert drive av vinden, vil du jaga etter tørr halmstrå?",
         "explanation": "På nynorsk er den korrekte forma 'turr' (ikkje 'tørr' som er bokmål). Dette er ein rettskrivingsfeil."
+      },
+      {
+        "text": "Vil du skremma eit blad som vert drive av vinden, vil du jaga etter turr halmstrå?",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«turr halmstrå» hadde feil bøying av adjektivet. «Halmstrå» er inkjekjønn og krev forma «turt».",
+        "alternative": false
       }
     ]
   },
@@ -217,13 +233,20 @@
     "bookId": 18,
     "chapterId": 13,
     "verseId": 28,
-    "text": "Og det smuldrar bort som det som rotnar, som eit klesplagg som mòll har ete.",
+    "text": "Og han smuldrar bort som det som rotnar, som eit klesplagg som møll har ete.",
     "versions": [
       {
         "text": "Mennesket smuldrar bort som det som rotnar, som eit klesplagg som mòll har ete.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske וְהוּא (vehu) = 'og han/det' viser tilbake til mennesket nemnt tidlegare (implisitt Job sjølv). 'Mennesket' er ikkje eksplisitt i teksten og kan vera ei tillegging. 'Og det' eller 'Han' ville vera meir nøyaktig, der pronomenet viser til det forgjengelege mennesket som Job snakkar om."
+      },
+      {
+        "text": "Og det smuldrar bort som det som rotnar, som eit klesplagg som mòll har ete.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Og det smuldrar bort» gjorde utsegna upersonleg, men grunnteksten har «han», om mennesket som går til grunne. «mòll» var dessutan feilskrive for «møll».",
+        "alternative": false
       }
     ]
   }

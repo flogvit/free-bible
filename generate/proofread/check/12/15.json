@@ -1,0 +1,133 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:48:07.663Z",
+ "signature": "eecb448c9077aee2",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 1,
+    "quote": "tjuende og sjuende",
+    "replacement": "tjuesjuende",
+    "type": "grammar",
+    "reason": "Ordenstallet 27. skrives som ett ord på bokmål, «tjuesjuende», ikke som to ordenstall med «og» mellom."
+   },
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "tjuende og sjuende",
+    "replacement": "tjuesjuende",
+    "type": "grammar",
+    "reason": "Ordenstallet 27. skrives i ett ord, «tjuesjuende»; «tjuende og sjuende» betyr to ulike år."
+   },
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "Jeroboam,",
+    "replacement": "Jeroboams,",
+    "type": "grammar",
+    "reason": "Navnet mangler genitiv-s og samsvarer ikke med apposisjonen «Israels konges» foran «regjeringstid»."
+   },
+   {
+    "text": "nb",
+    "verseId": 6,
+    "quote": "er skrevet i krønikeboken for Judas konger.",
+    "replacement": "er det ikke skrevet i krønikeboken for Judas konger?",
+    "type": "error",
+    "reason": "Grunnteksten har et spørsmål (הֲלֹא), men oversettelsen har gjort det til en påstand."
+   },
+   {
+    "text": "nb",
+    "verseId": 21,
+    "quote": "er skrevet i krønikeboken for Israels konger.",
+    "replacement": "er det ikke skrevet i krønikeboken for Israels konger?",
+    "type": "error",
+    "reason": "Grunnteksten har et spørsmål (הֲלוֹא), men oversettelsen har gjort det til en påstand."
+   },
+   {
+    "text": "nb",
+    "verseId": 36,
+    "quote": "er skrevet i krønikeboken for Judas konger.",
+    "replacement": "er det ikke skrevet i krønikeboken for Judas konger?",
+    "type": "error",
+    "reason": "Grunnteksten har et spørsmål (הֲלֹא), men oversettelsen har gjort det til en påstand."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 10,
+    "quote": "slo han ned i Jibleam",
+    "replacement": "slo han ned framfor folket",
+    "type": "error",
+    "reason": "Grunnteksten har קָבָלְ־עָם, «framfor folket», ikkje stadnamnet Jibleam, som byggjer på ei tekstretting etter gresk tekst."
+   },
+   {
+    "verseId": 16,
+    "quote": "grenseområda hennar",
+    "replacement": "grenseområda til byen",
+    "type": "grammar",
+    "reason": "«Hennar» viser til byen Tifsah, men verken «by» (hankjønn) eller stadnamnet er hokjønn på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "i Jibleam",
+    "replacement": "framfor folket",
+    "type": "error",
+    "reason": "Grunnteksten har קָבָל־עָם, «framfor folket», og nemner ikkje staden Jibleam."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "grenseområda hennar",
+    "replacement": "grenseområda til byen",
+    "type": "grammar",
+    "reason": "«Hennar» har ikkje noko hokjønnsord å visa til, for Tifsah er ein by, og «by» er hankjønn."
+   },
+   {
+    "text": "nn",
+    "verseId": 38,
+    "quote": "stamfar hans David",
+    "replacement": "stamfar sin David",
+    "type": "grammar",
+    "reason": "Eigaren er subjektet Jotam i same setning, så det må stå refleksivt «sin», ikkje «hans»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1,
+    2,
+    3
+   ],
+   "verse": "I det tjuesjuende året av Jeroboams, Israels konges, regjeringstid ble Asarja, sønn av Amasja, konge over Juda.",
+   "type": "grammar",
+   "reason": "Ordenstallet 27. heter «tjuesjuende», ikke «tjuende og sjuende». Navnet «Jeroboam» manglet dessuten genitiv-s foran «Israels konges, regjeringstid».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "På den tida slo Menahem Tifsah og alle som budde der, og grenseområda til byen, frå Tirsa av, fordi dei ikkje opna portane for han. Han slo dei og reiv opp alle dei gravide kvinnene.",
+   "type": "grammar",
+   "reason": "«Hennar» i «grenseområda hennar» viste til byen Tifsah, men ein by er ikkje hokjønn på nynorsk. No står det «grenseområda til byen».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 6: «er skrevet i krønikeboken for Judas konger.» → «er det ikke skrevet i krønikeboken for Judas konger?»: Grunnteksten har et spørsmål (הֲלֹא), men oversettelsen har gjort det til en påstand.",
+  "nb 21: «er skrevet i krønikeboken for Israels konger.» → «er det ikke skrevet i krønikeboken for Israels konger?»: Grunnteksten har et spørsmål (הֲלוֹא), men oversettelsen har gjort det til en påstand.",
+  "nb 36: «er skrevet i krønikeboken for Judas konger.» → «er det ikke skrevet i krønikeboken for Judas konger?»: Grunnteksten har et spørsmål (הֲלֹא), men oversettelsen har gjort det til en påstand.",
+  "nn 10: «slo han ned i Jibleam» → «slo han ned framfor folket»: Grunnteksten har קָבָלְ־עָם, «framfor folket», ikkje stadnamnet Jibleam, som byggjer på ei tekstretting etter gresk tekst.",
+  "nn 10: «i Jibleam» → «framfor folket»: Grunnteksten har קָבָל־עָם, «framfor folket», og nemner ikkje staden Jibleam.",
+  "nn 38: «stamfar hans David» → «stamfar sin David»: Eigaren er subjektet Jotam i same setning, så det må stå refleksivt «sin», ikkje «hans»."
+ ],
+ "appliedAt": "2026-12-28T14:48:07.664Z",
+ "appliedSignature": "5b3726a001514327"
+}

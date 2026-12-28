@@ -1,0 +1,145 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:48:09.627Z",
+ "signature": "987e744d9e5fb5de",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 15,
+    "quote": "en dårlig hyrde",
+    "replacement": "en uforstandig hyrde",
+    "type": "error",
+    "reason": "Hebraisk «evili» betyr uforstandig eller tåpelig, mens «dårlig» i dagens bokmål betyr av lav kvalitet, slik at meningen blir endret."
+   },
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "hyrde.»",
+    "replacement": "hyrde.",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for Herrens tale fortsetter i vers 16 og 17."
+   },
+   {
+    "text": "nb",
+    "verseId": 17,
+    "quote": "helt blindt!",
+    "replacement": "helt blindt!»",
+    "type": "grammar",
+    "reason": "Herrens tale, som åpnes i vers 15, slutter her, så anførselstegnet må lukkes her."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 17,
+    "quote": "auga hans! Må",
+    "replacement": "auget hans! Må",
+    "type": "grammar",
+    "reason": "«Auge» er inkjekjønn og heiter «auget» i bunden form eintal; «auga» er fleirtal på nynorsk."
+   },
+   {
+    "verseId": 17,
+    "quote": "auga hans bli",
+    "replacement": "auget hans bli",
+    "type": "grammar",
+    "reason": "Bunden form eintal av «auge» er «auget» på nynorsk, ikkje «auga»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "de eikar i Basan",
+    "replacement": "de eiker i Basan",
+    "type": "grammar",
+    "reason": "«Eik» er hokjønn og heter «eiker» i ubestemt flertall på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "dei som venta på meg",
+    "replacement": "dei som gav akt på meg",
+    "type": "error",
+    "reason": "Det hebraiske «hasjomerim oti» betyr at de ga akt på ham, ikke at de ventet på ham."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "det høgre auga hans!",
+    "replacement": "det høgre auget hans!",
+    "type": "grammar",
+    "reason": "Bestemt form entall av «auge» er «auget» på nynorsk; «auga» er flertall."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "det høgre auga hans bli",
+    "replacement": "det høgre auget hans bli",
+    "type": "grammar",
+    "reason": "Bestemt form entall av «auge» er «auget» på nynorsk; «auga» er flertall."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    2
+   ],
+   "verse": "Herren sa til meg: «Ta deg enda en gang utstyret til en dårlig hyrde.",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «en dårlig hyrde.» lukket Herrens tale for tidlig. Talen fortsetter i vers 16 og 17.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 17,
+   "confirmed": [
+    3
+   ],
+   "verse": "Ve den verdiløse hyrden som forlater flokken! Må sverdet ramme hans arm og hans høyre øye! Hans arm skal visne helt bort, og hans høyre øye skal bli helt blindt!»",
+   "type": "grammar",
+   "reason": "Anførselstegnet manglet etter «helt blindt!». Herrens tale, som åpner i vers 15, slutter her.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    4
+   ],
+   "verse": "Jamra deg, sypress, for sederen har falle! Dei mektige trea er øydelagde. Jamra dykk, de eiker i Basan, for den tette skogen er hoggen ned!",
+   "type": "grammar",
+   "reason": "«Eik» er hokjønn og heiter «eiker» i ubunden form fleirtal, ikkje «eikar».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    5
+   ],
+   "verse": "Pakta vart broten den dagen, og slik forstod dei armaste av sauene, dei som gav akt på meg, at det var Herrens ord.",
+   "type": "error",
+   "reason": "«Venta på meg» gav feil meining. Den hebraiske teksten seier at dei gav akt på profeten, og difor forstod dei at det var Herrens ord.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "verse": "Ve den verdlause gjetaren som forlet flokken! Må sverdet råka armen hans og det høgre auget hans! Må armen hans visna heilt bort, og det høgre auget hans bli heilt blindt!»",
+   "type": "grammar",
+   "reason": "I «det høgre auga hans» stod «auga», som er fleirtal. Bunden form eintal av «auge» er «auget».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 15: «en dårlig hyrde» → «en uforstandig hyrde»: Hebraisk «evili» betyr uforstandig eller tåpelig, mens «dårlig» i dagens bokmål betyr av lav kvalitet, slik at meningen blir endret."
+ ],
+ "appliedAt": "2026-12-28T15:48:09.628Z",
+ "appliedSignature": "42a76a9aed8ecbf9"
+}

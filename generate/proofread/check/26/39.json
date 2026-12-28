@@ -1,0 +1,88 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:39:47.954Z",
+ "signature": "6031bd402ac58ac9",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 23,
+    "quote": "vart bortførte",
+    "replacement": "vart bortført",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvara med subjektet «Israels hus», som er inkjekjønn eintal."
+   },
+   {
+    "verseId": 18,
+    "quote": "sauer",
+    "replacement": "lam",
+    "type": "error",
+    "reason": "Hebraisk «karim» tyder lam (unge vêrar), ikkje sauer i det heile."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "er gått",
+    "replacement": "er gåtte",
+    "type": "grammar",
+    "reason": "Partisippet av det sterke verbet «gå» skal samsvarsbøyast i fleirtal etter «er» når subjektet er «sju månader»."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "sauer",
+    "replacement": "lam",
+    "type": "error",
+    "reason": "Grunnteksten har כָּרִים, som tyder lam, ikkje sauer generelt."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "som eg lagar til for dykk",
+    "replacement": "som eg har laga til for dykk",
+    "type": "error",
+    "reason": "Grunnteksten har perfektum (זָבַחְתִּי, «har slakta»), men omsetjinga har presens."
+   },
+   {
+    "text": "nn",
+    "verseId": 23,
+    "quote": "vart bortførte",
+    "replacement": "vart bortført",
+    "type": "grammar",
+    "reason": "Subjektet «Israels hus» er inkjekjønn eintal, så partisippet skal ikkje stå i fleirtal."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    1
+   ],
+   "verse": "Dei skal setja av faste menn til å fara gjennom landet og gravleggja dei døde som ligg att på marka, for å reinsa landet. Når sju månader er gåtte, skal dei byrja å leita.",
+   "type": "grammar",
+   "reason": "I «sju månader er gått» stod partisippet i eintal. Etter «er» skal det samsvara med fleirtalet «månader», altså «gåtte».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Kjøt av krigarar skal de eta, og blod av fyrstane på jorda skal de drikka – vêrar, lam, bukkar og oksar, alle feitgjødde dyr frå Basan.",
+   "type": "error",
+   "reason": "Det stod «sauer», men det hebraiske ordet «karim» tyder lam eller unge vêrar, ikkje sauer i det heile.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 19: «som eg lagar til for dykk» → «som eg har laga til for dykk»: Grunnteksten har perfektum (זָבַחְתִּי, «har slakta»), men omsetjinga har presens.",
+  "nn 23: «vart bortførte» → «vart bortført»: Partisippet skal samsvara med subjektet «Israels hus», som er inkjekjønn eintal.",
+  "nn 23: «vart bortførte» → «vart bortført»: Subjektet «Israels hus» er inkjekjønn eintal, så partisippet skal ikkje stå i fleirtal."
+ ],
+ "appliedAt": "2026-12-28T15:39:47.955Z",
+ "appliedSignature": "c4f533a07e101a50"
+}

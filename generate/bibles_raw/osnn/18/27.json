@@ -59,13 +59,20 @@
     "bookId": 18,
     "chapterId": 27,
     "verseId": 8,
-    "text": "For kva von har hyklaren når han skjer av vinning, når Gud krev sjela hans tilbake?",
+    "text": "For kva von har hyklaren når han skaffar seg vinning, når Gud krev sjela hans tilbake?",
     "versions": [
       {
         "text": "For kva von har hyklaren når han vert avskoren, når Gud krev sjela hans tilbake?",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Verbet בָּצַע (batsa') tyder 'riva til seg vinning, sko seg urettferdig'. Subjektet er hyklaren, ikkje ein passiv 'vert avskoren'. Meininga er: kva von har hyklaren når han har rive til seg urettferdig vinning – og Gud krev sjela hans tilbake? Den noverande omsetjinga endrar subjektet."
+      },
+      {
+        "text": "For kva von har hyklaren når han skjer av vinning, når Gud krev sjela hans tilbake?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Skjer av vinning» gav inga meining på norsk. Det hebraiske verbet tyder her å skaffa seg vinning.",
+        "alternative": false
       }
     ]
   },
@@ -127,13 +134,20 @@
     "bookId": 18,
     "chapterId": 27,
     "verseId": 17,
-    "text": "Han kan gjerne hopa opp, men den rettferdige skal kle seg i det, og den uskyldige skal dela sølvet.",
+    "text": "så kan han gjerne hopa opp, men den rettferdige skal kle seg i det, og den uskyldige skal dela sølvet.",
     "versions": [
       {
         "text": "så kan han hopa opp, men den rettferdige skal kle seg i det, og den skuldlause skal dela sølvet.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "נָקִי tyder 'uskuldig/uskyldig', ikkje 'skuldlaus'. Sjølv om det er nært i tyding, er 'uskyldig' meir naturleg på nynorsk. I tillegg er 'så kan han hopa opp' litt svakt som opning – 'Han kan gjerne hopa opp' gjev betre kontrast."
+      },
+      {
+        "text": "Han kan gjerne hopa opp, men den rettferdige skal kle seg i det, og den uskyldige skal dela sølvet.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Verset held fram setninga «Om han samlar …» frå vers 16, som sluttar med komma. Då kan det ikkje byrja som ei ny setning med «Han kan gjerne hopa opp».",
+        "alternative": false
       }
     ]
   },
@@ -153,7 +167,7 @@
     "bookId": 18,
     "chapterId": 27,
     "verseId": 19,
-    "text": "Han legg seg rik, men vert ikkje samla til gravferds. Han opnar auga, og alt er borte.",
+    "text": "Han legg seg rik, men vert ikkje samla til gravferd. Han opnar auga, og alt er borte.",
     "versions": [
       {
         "text": "Han legg seg rik, men det vert ikkje samla inn. Han opnar auga, og det er borte.",
@@ -164,6 +178,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Verset har éin tidlegare revisjon. Uttrykket וְלֹא יֵאָסֵף tyder mest truleg 'vert ikkje samla (til fedrane / til grava)', dvs. han døyr utan ein verdig gravferd, noko som svarar til konteksten i v.15. 'Ikkje for siste gong' er ei tolking som ikkje har god støtte i grunnteksten. Sidan tidlegare versjon var 'det vert ikkje samla inn', er dette framlegget annleis."
+      },
+      {
+        "text": "Han legg seg rik, men vert ikkje samla til gravferds. Han opnar auga, og alt er borte.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Forma «gravferds» i «til gravferds» finst ikkje i nynorsk. Det heiter «til gravferd».",
+        "alternative": false
       }
     ]
   },
@@ -171,7 +192,16 @@
     "bookId": 18,
     "chapterId": 27,
     "verseId": 20,
-    "text": "Redsler tek han som ei flaum, om natta riv stormen han bort."
+    "text": "Redsler tek han som ein flaum, om natta riv stormen han bort.",
+    "versions": [
+      {
+        "text": "Redsler tek han som ei flaum, om natta riv stormen han bort.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Flaum» er hankjønn, så «ei flaum» hadde feil artikkel. Det heiter «ein flaum».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -197,6 +227,15 @@
     "bookId": 18,
     "chapterId": 27,
     "verseId": 23,
-    "text": "Dei klappar hendene mot han og hyser han bort frå staden hans."
+    "text": "Dei klappar hendene mot han og plystrar han bort frå staden hans.",
+    "versions": [
+      {
+        "text": "Dei klappar hendene mot han og hyser han bort frå staden hans.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Hyser» tyder å gje husrom, så «hyser han bort» sa noko anna enn grunnteksten. Det hebraiske verbet tyder å plystra hånleg.",
+        "alternative": false
+      }
+    ]
   }
 ]

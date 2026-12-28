@@ -1,0 +1,90 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:06:37.568Z",
+ "signature": "10c90d87a8d4244d",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "i verden skal",
+    "replacement": "i verden, skal",
+    "type": "grammar",
+    "reason": "Det mangler komma etter den innskutte relativsetningen «som bor i verden»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 14,
+    "quote": "skoda han ned",
+    "replacement": "skodar han ned",
+    "type": "error",
+    "reason": "Feil tid: preteritum «skoda» bryt med presens «ser» i det parallelle vers 13, der hebraisk har same verbform, og med «bur» i same vers."
+   },
+   {
+    "verseId": 18,
+    "quote": "hans nåde.",
+    "replacement": "hans nåde,",
+    "type": "grammar",
+    "reason": "Punktumet kløyver setninga, som held fram med liten forbokstav i vers 19 («for å fria …»); her skal det vera komma."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "skoda han",
+    "replacement": "skodar han",
+    "type": "grammar",
+    "reason": "«Skoda» er infinitiv eller preteritum; her trengs presens «skodar», i samsvar med «ser» i vers 13."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "hans nåde.",
+    "replacement": "hans nåde,",
+    "type": "grammar",
+    "reason": "Setningen fortsetter med liten forbokstav i vers 19 («for å fria»), så det skal være komma og ikke punktum."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 8,
+   "confirmed": [
+    1
+   ],
+   "verse": "Hele jorden skal frykte Herren, alle som bor i verden, skal skjelve for ham.",
+   "type": "grammar",
+   "reason": "Det manglet komma etter den innskutte leddsetningen «som bor i verden» i «alle som bor i verden skal skjelve».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    3
+   ],
+   "verse": "Frå sin bustad skodar han ned på alle som bur på jorda.",
+   "type": "grammar",
+   "reason": "«skoda han ned» stod i preteritum og braut med presens i «ser» i vers 13 og «bur» i same verset. Her skal det vera presens, «skodar».",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Sjå, Herrens auge er over dei som ottast han, over dei som ventar på hans nåde,",
+   "type": "grammar",
+   "reason": "Punktumet etter «hans nåde.» kløyvde setninga, som held fram i vers 19 med «for å fria». Der skal det vera komma.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 14: «skoda han ned» → «skodar han ned»: Feil tid: preteritum «skoda» bryt med presens «ser» i det parallelle vers 13, der hebraisk har same verbform, og med «bur» i same vers."
+ ],
+ "appliedAt": "2026-12-28T15:06:37.589Z",
+ "appliedSignature": "2a779c1737e1d499"
+}

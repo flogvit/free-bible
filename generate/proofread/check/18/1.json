@@ -1,0 +1,133 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:59:53.646Z",
+ "signature": "bf248e68323ca079",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 16,
+    "quote": "brant opp sauene",
+    "replacement": "brente opp sauene",
+    "type": "grammar",
+    "reason": "Verbet har objekt og skal derfor ha den transitive preteritumsformen «brente», ikke den intransitive «brant»."
+   },
+   {
+    "text": "nb",
+    "verseId": 16,
+    "quote": "brant opp",
+    "replacement": "brente opp",
+    "type": "grammar",
+    "reason": "Verbet har objekt (sauene og tjenerne) og skal da ha den transitive fortidsformen «brente», ikke «brant»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "Anklagaren",
+    "replacement": "Satan",
+    "type": "error",
+    "reason": "Same hebraiske ordet (הַשָּׂטָן) er gjeve att med «Satan» i vers 7–12, så tilhøyraren får ikkje med seg at det er same skikkelsen."
+   },
+   {
+    "verseId": 15,
+    "quote": "sabeane",
+    "replacement": "sabearane",
+    "type": "grammar",
+    "reason": "Feil bøying: bunden form fleirtal av «sabear» er «sabearane», jf. «kaldearane» i vers 17."
+   },
+   {
+    "verseId": 15,
+    "quote": "Tenarane hogg dei ned med sverd",
+    "replacement": "Dei hogg ned tenarane med sverd",
+    "type": "error",
+    "reason": "Setninga blir oppfatta som at tenarane hogg ned nokon, men i grunnteksten er det sabearane som drep tenarane."
+   },
+   {
+    "verseId": 17,
+    "quote": "Tenarane hogg dei ned med sverd",
+    "replacement": "Dei hogg ned tenarane med sverd",
+    "type": "error",
+    "reason": "Setninga blir oppfatta som at tenarane hogg ned nokon, men i grunnteksten er det kaldearane som drep tenarane."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "Anklagaren",
+    "replacement": "Satan",
+    "type": "error",
+    "reason": "Den same skapnaden (הַשָּׂטָן) heiter «Satan» i resten av kapittelet, så namnet her gjer at han verkar som ein annan person."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "sabeane",
+    "replacement": "sabearane",
+    "type": "grammar",
+    "reason": "Feil bøying: «sabear» heiter «sabearane» i bunden form fleirtal, slik som «kaldearane»."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "dei unge og dei døydde",
+    "replacement": "dei unge, og dei døydde",
+    "type": "grammar",
+    "reason": "Det manglar komma mellom to heilsetningar som er bundne saman med «og»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 16,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Mens han ennå snakket, kom en annen og sa: «Guds ild falt ned fra himmelen og brente opp sauene og tjenerne og fortærte dem. Bare jeg alene slapp unna for å fortelle deg det.»",
+   "type": "grammar",
+   "reason": "«Brant opp sauene» var feil bøyning. Når verbet har objekt, heter fortidsformen «brente».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    5,
+    6,
+    7
+   ],
+   "verse": "då kom sabearane og tok dei. Dei hogg ned tenarane med sverd. Eg var den einaste som slapp unna for å fortelje deg det.»",
+   "type": "error",
+   "reason": "«Tenarane hogg dei ned med sverd» kunne lett oppfattast som at tenarane hogg ned åtakarane, men i grunnteksten er det tenarane som blir drepne. «Sabeane» var òg feil bøying for «sabearane».",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    8
+   ],
+   "verse": "Medan han endå tala, kom ein annan og sa: «Kaldearane stilte opp i tre flokkar og kasta seg over kamelane og tok dei. Dei hogg ned tenarane med sverd. Eg var den einaste som slapp unna for å fortelje deg det.»",
+   "type": "error",
+   "reason": "«Tenarane hogg dei ned med sverd» kunne lett oppfattast som at tenarane hogg ned kaldearane. I grunnteksten er det kaldearane som drep tenarane.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    9
+   ],
+   "verse": "Då kom det ein kraftig vind frå øydemarka og trefte dei fire hjørna på huset. Det rasa saman over dei unge, og dei døydde. Eg var den einaste som slapp unna for å fortelje deg det.»",
+   "type": "grammar",
+   "reason": "I «over dei unge og dei døydde» mangla det komma framfor «og», som her bind saman to heilsetningar.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 6: «Anklagaren» → «Satan»: Same hebraiske ordet (הַשָּׂטָן) er gjeve att med «Satan» i vers 7–12, så tilhøyraren får ikkje med seg at det er same skikkelsen.",
+  "nn 6: «Anklagaren» → «Satan»: Den same skapnaden (הַשָּׂטָן) heiter «Satan» i resten av kapittelet, så namnet her gjer at han verkar som ein annan person."
+ ],
+ "appliedAt": "2026-12-28T14:59:53.652Z",
+ "appliedSignature": "e2269eb88fdabb57"
+}

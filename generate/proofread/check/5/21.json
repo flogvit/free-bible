@@ -1,0 +1,163 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:30:44.005Z",
+ "signature": "d742ca7c68189092",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 12,
+    "quote": "klippe håret sitt",
+    "replacement": "barbere hodet sitt",
+    "type": "error",
+    "reason": "Grunnteksten sier at hun skal rake/barbere hodet (וְגִלְּחָה אֶת־רֹאשָׁהּ), ikke bare klippe håret."
+   },
+   {
+    "text": "nb",
+    "verseId": 4,
+    "quote": "såes",
+    "replacement": "sås",
+    "type": "grammar",
+    "reason": "Passiv av «så» heter «sås» i dagens bokmål, ikke «såes»."
+   },
+   {
+    "text": "nb",
+    "verseId": 12,
+    "quote": "klippe håret sitt",
+    "replacement": "rake hodet sitt",
+    "type": "error",
+    "reason": "Grunnteksten sier at hun skal rake hodet, ikke bare klippe håret."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 8,
+    "quote": "Tilgjev folket",
+    "replacement": "'Tilgjev folket",
+    "type": "grammar",
+    "reason": "Talen til dei eldste held fram her og blir avslutta med hermeteikn etter «Israel», men opningsteiknet manglar."
+   },
+   {
+    "verseId": 14,
+    "quote": "har vore saman med henne",
+    "replacement": "har krenkt henne",
+    "type": "error",
+    "reason": "Hebraisk «innitah» tyder at han har audmjuka eller krenkt henne; «vore saman med» tek bort krenkinga som grunngjev forbodet."
+   },
+   {
+    "verseId": 22,
+    "quote": "hengt",
+    "replacement": "hengd",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvara med hankjønnssubjektet «han» etter «blir»: hengd, ikkje inkjekjønnsforma hengt."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "sett det.'",
+    "replacement": "sett det.",
+    "type": "grammar",
+    "reason": "Hermeteiknet blir lukka for tidleg; talen held fram og sluttar først i vers 8."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "har vore saman med henne",
+    "replacement": "har audmjuka henne",
+    "type": "error",
+    "reason": "Det hebraiske verbet tyder å audmjuka eller krenkja, og den meininga er borte i omsetjinga."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "fyrsteføddsretten",
+    "replacement": "fyrstefødselsretten",
+    "type": "grammar",
+    "reason": "«Fyrsteføddsretten» er ei feillaga samansetjing; ordet er laga av «fødsel»."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "hengt på eit tre",
+    "replacement": "hengd på eit tre",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvara med hankjønnssubjektet «han» etter «blir»: «hengd»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 4,
+   "confirmed": [
+    1
+   ],
+   "verse": "De eldste i denne byen skal føre kvigen ned til en dal med en stadig rennende bekk, der det ikke dyrkes eller sås, og der skal de brekke nakken på kvigen.",
+   "type": "grammar",
+   "reason": "«såes» er ikke en gyldig passivform av verbet «så» i dagens bokmål. Det heter «sås».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "da skal du ta henne med hjem til ditt hus. Hun skal rake hodet sitt og klippe neglene sine.",
+   "type": "error",
+   "reason": "«klippe håret sitt» sier mindre enn grunnteksten, der kvinnen skal rake hodet, ikke bare klippe håret.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    4
+   ],
+   "verse": "Dei skal ta til orde og seia: 'Hendene våre har ikkje utaust dette blodet, og augo våre har ikkje sett det.",
+   "type": "grammar",
+   "reason": "Hermeteiknet etter «sett det.» lukka talen for tidleg. Dei eldste talar vidare i vers 8, og talen blir avslutta der.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Men om du ikkje lenger har lyst til henne, skal du la henne fara dit ho vil. Du må ikkje selja henne for pengar eller behandla henne som slave, sidan du har krenkt henne.",
+   "type": "error",
+   "reason": "«har vore saman med henne» tok bort det grunnteksten seier, at mannen har krenkt og audmjuka kvinna. Det er nettopp dette som er grunnen til forbodet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    8
+   ],
+   "verse": "Han skal godkjenna den fyrstefødde, sonen til den han ikkje elskar, og gje han dobbel part av alt han eig. For han er fyrstegrøda av krafta hans, og fyrstefødselsretten tilhøyrer han.",
+   "type": "grammar",
+   "reason": "«fyrsteføddsretten» er ei feillaga samansetjing. Ordet er laga av «fødsel» og heiter «fyrstefødselsretten».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Om ein mann har gjort ei synd som fortener døden, og han blir avretta og hengd på eit tre,",
+   "type": "grammar",
+   "reason": "«hengt» er inkjekjønnsform, men ordet står til «han» etter «blir» og skal ha hankjønnsforma «hengd».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 8: «Tilgjev folket» → «'Tilgjev folket»: Talen til dei eldste held fram her og blir avslutta med hermeteikn etter «Israel», men opningsteiknet manglar."
+ ],
+ "appliedAt": "2026-12-28T14:30:44.006Z",
+ "appliedSignature": "b8342d1df0e7c6bf"
+}

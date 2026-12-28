@@ -1,0 +1,61 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:20:06.150Z",
+ "signature": "b45cf949dfe358eb",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 12,
+    "quote": "min fyrstes vogner",
+    "replacement": "vognene til mitt folks fyrste",
+    "type": "error",
+    "reason": "Ordet «mitt folk» (עַמִּי) er utelatt; grunnteksten knytter «min» til folket, ikke til fyrsten."
+   },
+   {
+    "text": "nb",
+    "verseId": 12,
+    "quote": "min fyrstes vogner",
+    "replacement": "mitt edle folks vogner",
+    "type": "error",
+    "reason": "Grunnteksten har «ammi» (mitt folk), men «folk» er utelatt, og «min» er knyttet til en fyrste i stedet."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "eit granatepleklòv",
+    "replacement": "eit kløyvd granateple",
+    "type": "grammar",
+    "reason": "«Granatepleklòv» er ikkje eit ord i offisiell nynorsk; grunnteksten talar om eit kløyvd stykke av eit granateple."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "granatepleklòv",
+    "replacement": "granateplestykke",
+    "type": "grammar",
+    "reason": "«Granatepleklòv» er ikkje eit etablert nynorsk ord; grunnteksten tyder eit stykke av eit granateple."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    2
+   ],
+   "verse": "Før jeg visste av det, hadde min lengsel ført meg til mitt edle folks vogner.",
+   "type": "error",
+   "reason": "«min fyrstes vogner» utelot ordet «folk». Grunnteksten har «ammi», «mitt folk», så «min» hører til folket og ikke til en fyrste.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 12: «min fyrstes vogner» → «vognene til mitt folks fyrste»: Ordet «mitt folk» (עַמִּי) er utelatt; grunnteksten knytter «min» til folket, ikke til fyrsten.",
+  "nn 7: «eit granatepleklòv» → «eit kløyvd granateple»: «Granatepleklòv» er ikkje eit ord i offisiell nynorsk; grunnteksten talar om eit kløyvd stykke av eit granateple.",
+  "nn 7: «granatepleklòv» → «granateplestykke»: «Granatepleklòv» er ikkje eit etablert nynorsk ord; grunnteksten tyder eit stykke av eit granateple."
+ ],
+ "appliedAt": "2026-12-28T15:20:06.151Z",
+ "appliedSignature": "0721e2fdbaf06949"
+}

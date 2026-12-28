@@ -1,0 +1,200 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:54:46.472Z",
+ "signature": "07752f57aae0d72c",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 34,
+    "quote": "ble holdt oppreist",
+    "replacement": "holdt seg oppreist",
+    "type": "error",
+    "reason": "Hebraisk har her aktiv form (ma'amid): kongen holdt seg selv oppreist; passiven «ble holdt» hører til parallellteksten i 1 Kong 22,35."
+   },
+   {
+    "text": "nb",
+    "verseId": 34,
+    "quote": "ble holdt oppreist",
+    "replacement": "holdt seg oppreist",
+    "type": "error",
+    "reason": "Verbet מַעֲמִיד er aktivt: Kongen holdt seg selv oppreist, han ble ikke holdt oppe av andre."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "han vart svigerfar til Akab",
+    "replacement": "han vart i slekt med Akab gjennom giftarmål",
+    "type": "error",
+    "reason": "Grunnteksten seier at Josjafat knytte seg til Akab ved giftarmål, ikkje at han vart svigerfaren hans; det var son til Josjafat som gifte seg med dotter til Akab."
+   },
+   {
+    "verseId": 9,
+    "quote": "kvar på sin trone",
+    "replacement": "kvar på si trone",
+    "type": "grammar",
+    "reason": "«Trone» er hokjønn i nynorsk (jf. «trona si» i vers 18), så eigedomsordet skal vera «si»."
+   },
+   {
+    "verseId": 22,
+    "quote": "Herren har tala vondt om deg",
+    "replacement": "Herren har varsla ulukke over deg",
+    "type": "error",
+    "reason": "«Tala vondt om» tyder å baktala, medan grunnteksten seier at Herren har kunngjort ulukke over kongen."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "vart svigerfar til Akab",
+    "replacement": "knytte svogerskapsband med Akab",
+    "type": "error",
+    "reason": "Grunnteksten seier at Josjafat kom i svogerskap med Akab (sonen hans gifta seg med Akabs dotter), ikkje at han vart svigerfaren hans."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "ikkje ein profet",
+    "replacement": "ikkje endå ein profet",
+    "type": "error",
+    "reason": "Ordet עוֹד («endå, fleire») er utelate, så Josjafat ser ut til å spørja om det finst nokon Herrens profet i det heile."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "på sin trone",
+    "replacement": "på si trone",
+    "type": "grammar",
+    "reason": "«Trone» er hokjønn på nynorsk (jf. «trona si» i vers 18), så eigedomsordet skal vera «si»."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "tala vondt om deg",
+    "replacement": "tala ulukke over deg",
+    "type": "error",
+    "reason": "Grunnteksten seier at Herren har varsla ulukke over Akab, medan «tala vondt om» tyder å baktala."
+   },
+   {
+    "text": "nn",
+    "verseId": 30,
+    "quote": "vognførarane sine",
+    "replacement": "vognhovdingane sine",
+    "type": "error",
+    "reason": "שָׂרֵי הָרֶכֶב er befalet over stridsvognene, ikkje dei som køyrer vognene."
+   },
+   {
+    "text": "nn",
+    "verseId": 31,
+    "quote": "Då vognførarane",
+    "replacement": "Då vognhovdingane",
+    "type": "error",
+    "reason": "שָׂרֵי הָרֶכֶב er befalet over stridsvognene, ikkje dei som køyrer vognene."
+   },
+   {
+    "text": "nn",
+    "verseId": 32,
+    "quote": "Då vognførarane",
+    "replacement": "Då vognhovdingane",
+    "type": "error",
+    "reason": "שָׂרֵי הָרֶכֶב er befalet over stridsvognene, ikkje vognførarar som mannen i vers 33."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 34,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Kampen raste den dagen, og Israels konge holdt seg oppreist i vognen mot arameerne til kvelden. Ved solnedgang døde han.",
+   "type": "error",
+   "reason": "«Ble holdt oppreist» sa at andre holdt kongen oppe, slik det står i 1 Kong 22,35. Her har den hebraiske teksten aktiv form: Kongen holdt seg selv oppreist.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Josjafat hadde stor rikdom og ære, og han knytte svogerskapsband med Akab.",
+   "type": "error",
+   "reason": "«Vart svigerfar til Akab» var feil. Grunnteksten seier at Josjafat kom i slekt med Akab gjennom giftarmål; det var son til Josjafat som gifta seg med dotter til Akab.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    5
+   ],
+   "verse": "Men Josjafat spurde: «Finst det ikkje endå ein profet for Herren her som vi kan spørja?»",
+   "type": "error",
+   "reason": "I «Finst det ikkje ein profet» mangla ordet «endå», som står i grunnteksten. Josjafat spør om det finst ein profet til, utanom dei fire hundre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Israels konge og Josjafat, Juda-kongen, sat kvar på si trone, kledde i sine klede, på ein open plass ved inngangen til Samaria-porten. Alle profetane profeterte framfor dei.",
+   "type": "grammar",
+   "reason": "«Trone» er hokjønn på nynorsk, så «sin trone» skal vera «si trone».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Sjå, no har Herren lagt ei løgnånd i munnen på desse profetane dine, og Herren har tala ulukke over deg.»",
+   "type": "error",
+   "reason": "«Tala vondt om deg» tyder å baktala nokon. Grunnteksten seier at Herren har kunngjort ulukke over kongen.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 30,
+   "confirmed": [
+    10
+   ],
+   "verse": "Kongen av Aram hadde gjeve ordre til vognhovdingane sine: «De skal ikkje kjempa mot nokon, korkje liten eller stor, berre mot Israels konge.»",
+   "type": "error",
+   "reason": "«Vognførarane» tyder dei som køyrer vognene, som i vers 33. Grunnteksten talar om hovdingane som hadde kommandoen over stridsvognene.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 31,
+   "confirmed": [
+    11
+   ],
+   "verse": "Då vognhovdingane fekk auge på Josjafat, tenkte dei: «Det er Israels konge!» Dei vende seg mot han for å kjempa. Men Josjafat ropa ut, og Herren hjelpte han. Gud leidde dei bort frå han.",
+   "type": "error",
+   "reason": "«Vognførarane» tyder dei som køyrer vognene, som i vers 33. Grunnteksten talar om hovdingane som hadde kommandoen over stridsvognene.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 32,
+   "confirmed": [
+    12
+   ],
+   "verse": "Då vognhovdingane såg at det ikkje var Israels konge, vende dei om og slutta å forfølgja han.",
+   "type": "error",
+   "reason": "«Vognførarane» tyder dei som køyrer vognene, som i vers 33. Grunnteksten talar om hovdingane som hadde kommandoen over stridsvognene.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:54:46.474Z",
+ "appliedSignature": "cabaf343f26cb037"
+}

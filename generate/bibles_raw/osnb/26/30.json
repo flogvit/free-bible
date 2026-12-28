@@ -91,13 +91,20 @@
     "bookId": 26,
     "chapterId": 30,
     "verseId": 13,
-    "text": "Jeg vil tilintetgjøre avgudene og gjøre slutt på de verdiløse gudene fra Memfis. Det skal ikke lenger være noen fyrste i Egypt, og jeg vil legge frykt over landet.",
+    "text": "Så sier Herren Gud: Jeg vil tilintetgjøre avgudene og gjøre slutt på de verdiløse gudene fra Memfis. Det skal ikke lenger være noen fyrste i Egypt, og jeg vil legge frykt over landet.",
     "versions": [
       {
         "text": "Så sier Herren Gud: Jeg vil tilintetgjøre avgudene og gjøre slutt på avgudsgudene fra Memfis. Det skal ikke lenger være noen fyrste i Egypt, og jeg vil legge frykt over landet.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Ordet 'avgudsgudene' er litt klosset. אֱלִילִים betyr 'verdiløse guder/avgudsbilder' og er et annet ord enn גִלּוּלִים (avguder). Det kan være fint å differensiere de to ordene mer tydelig."
+      },
+      {
+        "text": "Jeg vil tilintetgjøre avgudene og gjøre slutt på de verdiløse gudene fra Memfis. Det skal ikke lenger være noen fyrste i Egypt, og jeg vil legge frykt over landet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Verset begynte rett på «Jeg vil tilintetgjøre avgudene» og utelot innledningen «Så sier Herren Gud», som står i den hebraiske teksten.",
+        "alternative": false
       }
     ]
   },

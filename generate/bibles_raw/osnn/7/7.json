@@ -15,7 +15,7 @@
     "bookId": 7,
     "chapterId": 7,
     "verseId": 3,
-    "text": "Rop no ut så folket høyrer og sei: 'Den som er redd og skjelv, kan snu og fara heim frå Gilead-fjellet.' Då snudde tjueto tusen av folket heim, og ti tusen vart att.",
+    "text": "«Rop no ut så folket høyrer og sei: 'Den som er redd og skjelv, kan snu og fara heim frå Gilead-fjellet.'» Då snudde tjueto tusen av folket heim, og ti tusen vart att.",
     "versions": [
       {
         "text": "Rop no ut for folket og sei: 'Den som er redd og skjelv, kan snu og fara heim frå Gilead-fjellet.' Då snudde tjueto tusen av folket heim, og ti tusen vart att.",
@@ -28,6 +28,13 @@
         "type": "error",
         "severity": "major",
         "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
+      },
+      {
+        "text": "Rop no ut så folket høyrer og sei: 'Den som er redd og skjelv, kan snu og fara heim frå Gilead-fjellet.' Då snudde tjueto tusen av folket heim, og ti tusen vart att.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Herrens tale frå «Rop no ut» til «Gilead-fjellet» mangla hermeteikn både framme og bak. Difor såg oppmodinga ut som orda til forteljaren.",
         "alternative": false
       }
     ]
@@ -86,11 +93,18 @@
     "bookId": 7,
     "chapterId": 7,
     "verseId": 10,
-    "text": "«Men om du er redd for å gå ned åleine, så gå ned til leiren saman med Pura, tenaren din.»",
+    "text": "«Men om du er redd for å gå ned, så gå ned til leiren saman med Pura, tenaren din.»",
     "versions": [
       {
         "text": "«Men om du er redd for å gå ned, så gå ned til leiren saman med Pura, tenaren din.»",
         "explanation": "Konteksten impliserer at frykta gjeld å gå åleine. Å leggja til «åleine» gjer meininga klarare og forklarer kvifor tenaren skal vera med."
+      },
+      {
+        "text": "«Men om du er redd for å gå ned åleine, så gå ned til leiren saman med Pura, tenaren din.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Ordet «åleine» i «redd for å gå ned åleine» står ikkje i grunnteksten. Der står det berre «redd for å gå ned».",
+        "alternative": true
       }
     ]
   },
@@ -166,11 +180,18 @@
     "bookId": 7,
     "chapterId": 7,
     "verseId": 21,
-    "text": "Kvar mann vart ståande på sin plass rundt leiren. Heile leiren sprang i panikk, skreik og flykta.",
+    "text": "Kvar mann vart ståande på sin plass rundt leiren. Heile leiren sprang, skreik og flykta.",
     "versions": [
       {
         "text": "Kvar mann vart ståande på sin plass rundt leiren. Heile leiren vakna og skreik og flykta.",
         "explanation": "Det hebraiske וַיָּרָץ (vayyarats) tyder 'sprang' eller 'rende', ikkje 'vakna'. Leiren sprang rundt i forvirring og panikk, dei vakna ikkje berre."
+      },
+      {
+        "text": "Kvar mann vart ståande på sin plass rundt leiren. Heile leiren sprang i panikk, skreik og flykta.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Orda «i panikk» i «sprang i panikk» var lagde til. Grunnteksten seier berre at heile leiren sprang, skreik og flykta.",
+        "alternative": false
       }
     ]
   },
@@ -198,7 +219,16 @@
     "bookId": 7,
     "chapterId": 7,
     "verseId": 24,
-    "text": "Gideon sende bod rundt i heile Efraim-fjella og sa: «Kom ned og møt Midjan! Ta kontroll over vatna heilt til Bet-Bara og Jordan.» Alle mennene frå Efraim samla seg og tok kontroll over vatna til Bet-Bara og Jordan."
+    "text": "Gideon sende bod rundt i heile Efraim-fjella og sa: «Kom ned og møt Midjan! Ta kontroll over vatna framfor dei, heilt til Bet-Bara og Jordan.» Alle mennene frå Efraim samla seg og tok kontroll over vatna til Bet-Bara og Jordan.",
+    "versions": [
+      {
+        "text": "Gideon sende bod rundt i heile Efraim-fjella og sa: «Kom ned og møt Midjan! Ta kontroll over vatna heilt til Bet-Bara og Jordan.» Alle mennene frå Efraim samla seg og tok kontroll over vatna til Bet-Bara og Jordan.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Ta kontroll over vatna heilt til Bet-Bara» utelét eit ledd i grunnteksten. Der står det at vatna skal takast framfor dei, det vil seia framfor midjanittane.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 7,

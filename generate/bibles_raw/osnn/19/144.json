@@ -15,13 +15,20 @@
     "bookId": 19,
     "chapterId": 144,
     "verseId": 2,
-    "text": "Han er mi trygge borg og mi festning, mi vern og min utfriar, mitt skjold som eg søkjer ly hos. Han er den som legg folket mitt under meg.",
+    "text": "Han er mi miskunn og mi festning, mitt vern og min utfriar, mitt skjold som eg søkjer ly hos. Han er den som legg folket mitt under meg.",
     "versions": [
       {
         "text": "Han er mi miskunn, mi borg, mi tilflukt og min frelsar, mitt skjold som eg søkjer ly hos. Han er den som legg folket mitt under meg.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "חַסְדִּי (khasdi) betyr her 'mi trufaste kjærleik' eller 'min nådige (vern)', og vert ofte brukt som ein metafor for Gud som trufast vern. 'Miskunn' er for abstrakt som ei direkte tilnamn i ei opprekning av konkrete bilete (borg, tilflukt, skjold). Dessutan er מְצוּדָתִי (metsudati) 'mi festning' og מִשְׂגַּבִּי (misgabbi) 'mi tilflukt/vern', og מְפַלְטִי (mefalti) er 'min utfriar' — ikkje 'frelsar', som er eit meir teologisk lada omgrep. Oversettinga slår saman fleire termar og mistar nyansar."
+      },
+      {
+        "text": "Han er mi trygge borg og mi festning, mi vern og min utfriar, mitt skjold som eg søkjer ly hos. Han er den som legg folket mitt under meg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten seier «mi miskunn», men omsetjinga hadde «mi trygge borg», så miskunna fall bort. «Vern» er inkjekjønn, så «mi vern» er retta til «mitt vern».",
+        "alternative": false
       }
     ]
   },
@@ -47,11 +54,18 @@
     "bookId": 19,
     "chapterId": 144,
     "verseId": 5,
-    "text": "Herre, bøy himlane dine og stig ned! Rør ved fjella så dei ryker!",
+    "text": "Herre, bøy himlane dine og stig ned! Rør ved fjella så dei ryk!",
     "versions": [
       {
         "text": "Herre, bøy himmelen din og stig ned! Rør ved fjella så dei ryker!",
         "explanation": "שָׁמֶיךָ er fleirtal ('himlane dine'), ikkje eintal. Hebraisk brukar ofte fleirtal for 'himmel', og dette bør reflekterast i omsetjinga."
+      },
+      {
+        "text": "Herre, bøy himlane dine og stig ned! Rør ved fjella så dei ryker!",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Ryker» er bokmål. På nynorsk heiter verbet «ryke» «ryk» i presens.",
+        "alternative": false
       }
     ]
   },

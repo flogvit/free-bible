@@ -1,0 +1,51 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:04:44.001Z",
+ "signature": "9001ec61e46f853c",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "din prakt",
+    "replacement": "prakta di",
+    "type": "grammar",
+    "reason": "«Prakt» er hokjønn på nynorsk, så eigedomsordet må vera «di», ikkje «din»."
+   },
+   {
+    "verseId": 7,
+    "quote": "føtene dess.",
+    "replacement": "føtene på det:",
+    "type": "grammar",
+    "reason": "«Dess» er ei forelda genitivsform av «det», og punktumet bryt setninga som held fram med liten bokstav i vers 8."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    1
+   ],
+   "verse": "Herre, vår Herre, kor herleg namnet ditt er over heile jorda! Du som har breidd prakta di over himlane.",
+   "type": "grammar",
+   "reason": "«Prakt» er hokjønn på nynorsk, så «din prakt» hadde feil kjønn på eigedomsordet. Det rette er «prakta di».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    2
+   ],
+   "verse": "Du sette det til å råda over verka av hendene dine, alt la du under føtene dess:",
+   "type": "grammar",
+   "reason": "Punktumet etter «føtene dess.» braut av setninga, som held fram med opprekninga «småfe og storfe» i vers 8. Der skal det stå kolon; forma «dess» er tillaten og står som før.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:04:44.013Z",
+ "appliedSignature": "f8d3c03f58ac2aa0"
+}

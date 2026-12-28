@@ -83,7 +83,16 @@
     "bookId": 16,
     "chapterId": 8,
     "verseId": 12,
-    "text": "Så gjekk heile folket bort for å eta og drikka og senda gåver og halda ei stor gledesfest, for dei hadde forstått dei orda som var forkynt for dei."
+    "text": "Så gjekk heile folket bort for å eta og drikka og senda gåver og halda ein stor gledesfest, for dei hadde forstått dei orda som var forkynte for dei.",
+    "versions": [
+      {
+        "text": "Så gjekk heile folket bort for å eta og drikka og senda gåver og halda ei stor gledesfest, for dei hadde forstått dei orda som var forkynt for dei.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Gledesfest» er hankjønn, så «ei stor gledesfest» skal vera «ein stor gledesfest». I «dei orda som var forkynt» skal partisippet stå i fleirtal: «forkynte».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 16,
@@ -121,13 +130,20 @@
     "bookId": 16,
     "chapterId": 8,
     "verseId": 16,
-    "text": "Så gjekk folket ut og henta greiner. Dei bygde seg lauvhytter, kvar på sitt eige tak og på gardsplassane sine, på plassane framfor Guds hus, på plassen ved Vassporten og på plassen ved Efraim-porten.",
+    "text": "Så gjekk folket ut og henta greiner. Dei bygde seg lauvhytter, kvar på sitt eige tak og på gardsplassane sine, i føregardane til Guds hus, på plassen ved Vassporten og på plassen ved Efraim-porten.",
     "versions": [
       {
         "text": "Så gjekk folket ut og henta greiner. Dei bygde seg lauvhytter, kvar på sitt eige tak og på gardplassane sine, på føregarden til Guds hus, på plassen ved Vassporten og på plassen ved Efraim-porten.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'Gardplassane' bør vera 'gardsplassane' (med genitiv-s) for korrekt nynorsk. Vidare er חַצְרוֹת בֵּית הָאֱלֹהִים fleirtal ('forgardane/plassane til Guds hus'), ikkje eintal 'føregarden'."
+      },
+      {
+        "text": "Så gjekk folket ut og henta greiner. Dei bygde seg lauvhytter, kvar på sitt eige tak og på gardsplassane sine, på plassane framfor Guds hus, på plassen ved Vassporten og på plassen ved Efraim-porten.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten talar om føregardane som høyrer til Guds hus. «På plassane framfor Guds hus» gav inntrykk av opne plassar utanfor tempelområdet.",
+        "alternative": false
       }
     ]
   },

@@ -1,0 +1,44 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:26:20.824Z",
+ "signature": "4e2c3e0b8fb7ec34",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 10,
+    "quote": "før det har vannet",
+    "replacement": "før de har vannet",
+    "type": "grammar",
+    "reason": "Pronomenet viser tilbake til «regnet og snøen», som er flertall, og må derfor være «de», ikke «det»."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "alle tre på marka",
+    "replacement": "alle trea på marka",
+    "type": "grammar",
+    "reason": "Substantivet må stå i bestemt form flertall (grunnteksten har «alle markens trær»); «alle tre» høres dessuten ut som tallordet tre ved opplesning."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 10,
+   "confirmed": [
+    1
+   ],
+   "verse": "For likesom regnet og snøen faller ned fra himmelen og ikke vender tilbake dit før de har vannet jorden og fått den til å bære og spire, og gitt såkorn til den som sår og brød til den som spiser,",
+   "type": "grammar",
+   "reason": "I «før det har vannet jorden» viste entallsordet «det» tilbake til «regnet og snøen», som er flertall. Pronomenet må derfor være «de».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 12: «alle tre på marka» → «alle trea på marka»: Substantivet må stå i bestemt form flertall (grunnteksten har «alle markens trær»); «alle tre» høres dessuten ut som tallordet tre ved opplesning."
+ ],
+ "appliedAt": "2026-12-28T15:26:20.826Z",
+ "appliedSignature": "b6e35f64b30b3fd5"
+}

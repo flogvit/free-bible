@@ -45,7 +45,7 @@
     "bookId": 19,
     "chapterId": 30,
     "verseId": 6,
-    "text": "For hans vreide varer berre eit augeblink, men hans velvilje varer livet ut. Om kvelden tek gråten inn, men om morgonen kjem jubel.",
+    "text": "For hans vreide varer berre ein augeblink, men hans velvilje varer livet ut. Om kvelden tek gråten inn, men om morgonen kjem jubel.",
     "versions": [
       {
         "text": "For hans vreide varer berre eit augeblink, men hans velvilje varer livet ut. Om kvelden kjem gråten som gjest, men om morgonen kjem gleda.",
@@ -62,6 +62,13 @@
         "type": "error",
         "severity": "major",
         "explanation": "The verse had lost part of its text: a correction of one sentence was written in as the whole verse. The lost part is put back, with the correction kept (#192).",
+        "alternative": false
+      },
+      {
+        "text": "For hans vreide varer berre eit augeblink, men hans velvilje varer livet ut. Om kvelden tek gråten inn, men om morgonen kjem jubel.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Eit augeblink» hadde feil kjønn. «Augeblink» er hankjønn på nynorsk, så det heiter «ein augeblink».",
         "alternative": false
       }
     ]
@@ -112,13 +119,20 @@
     "bookId": 19,
     "chapterId": 30,
     "verseId": 12,
-    "text": "Du vende mi klagesong til dans for meg. Du løyste sørgjekleda mine og kledde meg i glede,",
+    "text": "Du vende min klagesong til dans for meg. Du løyste sørgjekleda mine og kledde meg i glede,",
     "versions": [
       {
         "text": "Du vende mi sorg til dans for meg. Du tok av meg syrgjekleda og kledde meg i glede,",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Det hebraiske 'מִסְפְּדִי' (mispedi) tyder 'mi klage/klagesong', ikkje berre 'sorg'. Og 'פִּתַּחְתָּ שַׂקִּי' (pittachta saqqi) tyder bokstavleg 'du opna/løyste sekken min (syrgjekleda mine)', ikkje 'tok av meg'. 'Løyste' er nærare det hebraiske verbet 'פתח' (opne/løyse). I tillegg bør det vera 'syrgjekleda mine' (eigedomspronomen etter substantivet)."
+      },
+      {
+        "text": "Du vende mi klagesong til dans for meg. Du løyste sørgjekleda mine og kledde meg i glede,",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Mi klagesong» hadde feil kjønn på eigedomsordet. «Klagesong» er hankjønn, så det heiter «min klagesong».",
+        "alternative": false
       }
     ]
   },

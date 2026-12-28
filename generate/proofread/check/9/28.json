@@ -1,0 +1,155 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:39:58.210Z",
+ "signature": "08d8879f63cb85c4",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "hadde sørgja over han",
+    "replacement": "hadde sørgt over han",
+    "type": "grammar",
+    "reason": "Supinum av «sørgja» er «sørgt»; «sørgja» er infinitiv."
+   },
+   {
+    "verseId": 10,
+    "quote": "nokon straff",
+    "replacement": "noka straff",
+    "type": "grammar",
+    "reason": "«Straff» er hokjønn på nynorsk, så det skal heita «noka straff»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "hadde sørgja over han",
+    "replacement": "hadde sørgt over han",
+    "type": "grammar",
+    "reason": "Perfektum partisipp av «sørgja» er «sørgt»; «sørgja» er infinitiv."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "motstandar?»",
+    "replacement": "motstandar?",
+    "type": "grammar",
+    "reason": "Sitatet lukkes for tidlig; Samuels tale fortsetter til og med vers 19."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "naboen din",
+    "replacement": "nesten din",
+    "type": "error",
+    "reason": "Hebraisk «rea» betyr her neste eller medmenneske, ikke en som bor ved siden av; David var ikke Sauls nabo."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "hær i hendene på filistrane.",
+    "replacement": "hær i hendene på filistrane.»",
+    "type": "grammar",
+    "reason": "Sluttanførselstegnet mangler der Samuels tale slutter."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "sa til meg.»",
+    "replacement": "sa til meg.",
+    "type": "grammar",
+    "reason": "Sitatet lukkes for tidlig; kvinnens tale fortsetter i vers 22."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "gå vidare.",
+    "replacement": "gå vidare.»",
+    "type": "grammar",
+    "reason": "Sluttanførselstegnet mangler der kvinnens tale slutter."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Samuel var død, og heile Israel hadde sørgt over han og gravlagt han i Rama, i byen hans. Saul hadde jaga bort dei som mana fram døde og spåmennene frå landet.",
+   "type": "grammar",
+   "reason": "«hadde sørgja» var feil bøying, for «sørgja» er infinitiv. Etter «hadde» skal det stå «sørgt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    3
+   ],
+   "verse": "Saul svor for henne ved Herren og sa: «Så sant Herren lever, det skal ikkje koma noka straff over deg for dette.»",
+   "type": "grammar",
+   "reason": "«nokon straff» hadde feil kjønn. «Straff» er hokjønn, så det skal heita «noka straff».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    4
+   ],
+   "verse": "Samuel sa: «Kvifor spør du meg når Herren har vendt seg frå deg og vorte din motstandar?",
+   "type": "grammar",
+   "reason": "Sluttteiknet etter «din motstandar?» stod for tidleg. Samuel held fram med å tala til og med vers 19.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    5
+   ],
+   "verse": "Herren har gjort det han sa gjennom meg: Herren har rive riket ut av handa di og gjeve det til nesten din, til David.",
+   "type": "error",
+   "reason": "«naboen din» seier at David budde ved sida av Saul. Det hebraiske ordet tyder her neste eller medmenneske.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    6
+   ],
+   "verse": "Herren skal òg gje Israel saman med deg i hendene på filistrane. I morgon skal du og sønene dine vera hos meg. Ja, Herren skal gje Israels hær i hendene på filistrane.»",
+   "type": "grammar",
+   "reason": "Det mangla sluttteikn etter «i hendene på filistrane.», der talen til Samuel frå vers 16 sluttar.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    7
+   ],
+   "verse": "Kvinna kom til Saul og såg at han var svært skræmd. Ho sa til han: «Sjå, tenestejenta di har lydt deg. Eg sette livet mitt på spel og gjorde det du sa til meg.",
+   "type": "grammar",
+   "reason": "Sluttteiknet etter «det du sa til meg.» stod for tidleg. Kvinna held fram med å tala i vers 22.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    8
+   ],
+   "verse": "Så lyd no òg du tenestejenta di! Lat meg setja fram eit stykke brød for deg. Et og få krefter, så du kan gå vidare.»",
+   "type": "grammar",
+   "reason": "Det mangla sluttteikn etter «så du kan gå vidare.», der talen til kvinna frå vers 21 sluttar.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:39:58.211Z",
+ "appliedSignature": "9853447adcdb8a13"
+}

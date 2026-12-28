@@ -1,0 +1,166 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:35:19.232Z",
+ "signature": "1f7d0fece03f8ecb",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 24,
+    "quote": "fjellland",
+    "replacement": "fjelland",
+    "type": "grammar",
+    "reason": "Skrivefeil: tre like konsonanter på rad forkortes til to i sammensetninger, så det heter «fjelland»."
+   },
+   {
+    "text": "nb",
+    "verseId": 2,
+    "quote": "har frelst meg.»",
+    "replacement": "har frelst meg.",
+    "type": "grammar",
+    "reason": "Herrens tale fortsetter i vers 3, så anførselstegnet skal ikke lukkes her."
+   },
+   {
+    "text": "nb",
+    "verseId": 3,
+    "quote": "hører det: «Den som",
+    "replacement": "hører det: Den som",
+    "type": "grammar",
+    "reason": "Anførselstegnet åpnes på feil sted, for Herrens tale er alt i gang fra vers 2 og lukkes etter «Gilead-fjellet»."
+   },
+   {
+    "text": "nb",
+    "verseId": 24,
+    "quote": "fjellland",
+    "replacement": "fjelland",
+    "type": "grammar",
+    "reason": "Feilstaving: tre like konsonanter trekkes sammen til to i sammensetninger."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "Rop no ut",
+    "replacement": "«Rop no ut",
+    "type": "grammar",
+    "reason": "Herrens tale mangler åpnende anførselstegn, slik at oppfordringen står som fortellertekst."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "Gilead-fjellet.'",
+    "replacement": "Gilead-fjellet.'»",
+    "type": "grammar",
+    "reason": "Herrens tale mangler avsluttende anførselstegn etter det indre sitatet."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "gå ned åleine",
+    "replacement": "gå ned",
+    "type": "error",
+    "reason": "«Åleine» er lagt til og står ikke i grunnteksten, som bare sier «redd for å gå ned»."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "sprang i panikk",
+    "replacement": "sprang",
+    "type": "error",
+    "reason": "«I panikk» er lagt til og står ikke i grunnteksten."
+   },
+   {
+    "text": "nn",
+    "verseId": 24,
+    "quote": "over vatna heilt",
+    "replacement": "over vatna framfor dei heilt",
+    "type": "error",
+    "reason": "Leddet לָהֶם («foran dem», altså for midjanittene) er utelatt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 2,
+   "confirmed": [
+    1
+   ],
+   "verse": "Herren sa til Gideon: «Folket som er med deg, er for tallrikt til at jeg kan gi Midjan i deres hånd. Israel kunne da rose seg mot meg og si: Min egen hånd har frelst meg.",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «har frelst meg» lukket Herrens tale for tidlig. Talen fortsetter i vers 3 og avsluttes først der.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 3,
+   "confirmed": [
+    2
+   ],
+   "verse": "Rop derfor ut så folket hører det: Den som er redd og engstelig, kan snu og dra fra Gilead-fjellet.» Da vendte tjueto tusen av folket tilbake, og ti tusen ble igjen.",
+   "type": "grammar",
+   "reason": "Anførselstegnet foran «Den som er redd» sto feil, for Herrens tale begynner alt i vers 2. Med det gamle tegnet så «Rop derfor ut» ut som fortellerens ord.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 24,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Gideon sendte bud til hele Efraims fjelland og sa: «Kom ned og møt midjanittene! Ta kontroll over vannet foran dem, helt til Bet-Bara og Jordan.» Alle Efraims menn ble kalt sammen, og de tok kontroll over vannet helt til Bet-Bara og Jordan.",
+   "type": "grammar",
+   "reason": "«fjellland» var feil skrevet. Tre like konsonanter på rad blir til to i sammensatte ord, så det heter «fjelland».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "«Rop no ut så folket høyrer og sei: 'Den som er redd og skjelv, kan snu og fara heim frå Gilead-fjellet.'» Då snudde tjueto tusen av folket heim, og ti tusen vart att.",
+   "type": "grammar",
+   "reason": "Herrens tale frå «Rop no ut» til «Gilead-fjellet» mangla hermeteikn både framme og bak. Difor såg oppmodinga ut som orda til forteljaren.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    7
+   ],
+   "verse": "«Men om du er redd for å gå ned, så gå ned til leiren saman med Pura, tenaren din.»",
+   "type": "error",
+   "reason": "Ordet «åleine» i «redd for å gå ned åleine» står ikkje i grunnteksten. Der står det berre «redd for å gå ned».",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    8
+   ],
+   "verse": "Kvar mann vart ståande på sin plass rundt leiren. Heile leiren sprang, skreik og flykta.",
+   "type": "error",
+   "reason": "Orda «i panikk» i «sprang i panikk» var lagde til. Grunnteksten seier berre at heile leiren sprang, skreik og flykta.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 24,
+   "confirmed": [
+    9
+   ],
+   "verse": "Gideon sende bod rundt i heile Efraim-fjella og sa: «Kom ned og møt Midjan! Ta kontroll over vatna framfor dei, heilt til Bet-Bara og Jordan.» Alle mennene frå Efraim samla seg og tok kontroll over vatna til Bet-Bara og Jordan.",
+   "type": "error",
+   "reason": "«Ta kontroll over vatna heilt til Bet-Bara» utelét eit ledd i grunnteksten. Der står det at vatna skal takast framfor dei, det vil seia framfor midjanittane.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:35:19.241Z",
+ "appliedSignature": "426c48d063e09e64"
+}

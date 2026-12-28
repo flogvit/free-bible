@@ -1,0 +1,79 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:31:52.559Z",
+ "signature": "3aab1e73e8015280",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 17,
+    "quote": "paktsark, sto på",
+    "replacement": "paktsark, sto støtt på",
+    "type": "error",
+    "reason": "Det hebraiske ordet הָכֵן («støtt, fast»), som sier hvordan prestene sto, er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 17,
+    "quote": "sto på tørr grunn",
+    "replacement": "sto støtt på tørr grunn",
+    "type": "error",
+    "reason": "Ordet הָכֵן («fast, støtt»), som sier hvordan prestene sto, er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 15,
+    "quote": "alle breidder sine",
+    "replacement": "alle breiddene sine",
+    "type": "grammar",
+    "reason": "Substantivet må stå i bunden form når eigedomsordet kjem etter: «breiddene sine»."
+   },
+   {
+    "verseId": 17,
+    "quote": "heile folket var komne",
+    "replacement": "heile folket var kome",
+    "type": "grammar",
+    "reason": "Partisippet må samsvara med «folket», som er inkjekjønn eintal: «var kome»."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "var komne over",
+    "replacement": "var kome over",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvare med subjektet «heile folket», som er inkjekjønn eintal: «var kome»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 17,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Prestene som bar Herrens paktsark, sto støtt på tørr grunn midt i Jordan, mens hele Israel gikk over på tørr grunn, til hele folket var kommet over Jordan.",
+   "type": "error",
+   "reason": "Den gamle teksten sa bare at prestene «sto på tørr grunn». Det hebraiske ordet som sier at de sto fast og støtt, var utelatt.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    3
+   ],
+   "verse": "Då dei som bar kista, kom til Jordan, og føtene til prestane som bar kista, vart duppa i vasskanten – Jordan fløymer over alle breiddene sine heile skurdtida –",
+   "type": "grammar",
+   "reason": "I «alle breidder sine» stod substantivet i ubunden form. Når eigedomsordet kjem etter, skal substantivet ha bunden form: «breiddene sine».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 17: «heile folket var komne» → «heile folket var kome»: Partisippet må samsvara med «folket», som er inkjekjønn eintal: «var kome».",
+  "nn 17: «var komne over» → «var kome over»: Partisippet skal samsvare med subjektet «heile folket», som er inkjekjønn eintal: «var kome»."
+ ],
+ "appliedAt": "2026-12-28T14:31:52.560Z",
+ "appliedSignature": "dea356b395140cc6"
+}

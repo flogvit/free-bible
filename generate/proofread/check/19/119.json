@@ -1,0 +1,126 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:13:33.218Z",
+ "signature": "81d04541c1f8a722",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 113,
+    "quote": "Tvetydige tanker hater jeg",
+    "replacement": "De tvesinnede hater jeg",
+    "type": "error",
+    "reason": "Det hebraiske «se'afim» betegner tvesinnede mennesker, ikke tvetydige tanker."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 29,
+    "quote": "Hald løgnens veg borte",
+    "replacement": "Hald løgnvegen borte",
+    "type": "grammar",
+    "reason": "«Løgn» er hokjønn i nynorsk (løgna), så genitivsforma «løgnens» er bokmål."
+   },
+   {
+    "verseId": 30,
+    "quote": "truskap sin veg",
+    "replacement": "truskapen sin veg",
+    "type": "grammar",
+    "reason": "Substantivet må stå i bunden form framfor «sin» i denne genitivskonstruksjonen."
+   },
+   {
+    "verseId": 110,
+    "quote": "eg villar ikkje bort",
+    "replacement": "eg villar meg ikkje bort",
+    "type": "grammar",
+    "reason": "Verbet «villa» er refleksivt i denne tydinga, og pronomenet «meg» manglar."
+   },
+   {
+    "verseId": 118,
+    "quote": "som villar bort",
+    "replacement": "som villar seg bort",
+    "type": "grammar",
+    "reason": "Verbet «villa» er refleksivt i denne tydinga, og pronomenet «seg» manglar."
+   },
+   {
+    "text": "nn",
+    "verseId": 77,
+    "quote": "din medkjensle",
+    "replacement": "di medkjensle",
+    "type": "grammar",
+    "reason": "«Medkjensle» er hokjønn på nynorsk, så eigedomsordet skal vera «di»."
+   },
+   {
+    "text": "nn",
+    "verseId": 168,
+    "quote": "ligg ope for deg",
+    "replacement": "ligg opne for deg",
+    "type": "grammar",
+    "reason": "Adjektivet skal samsvara med fleirtalsordet «vegar»: «opne», ikkje «ope»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 29,
+   "confirmed": [
+    2
+   ],
+   "verse": "Hald løgnvegen borte frå meg, og gjev meg nåde gjennom di lov.",
+   "type": "grammar",
+   "reason": "«Løgn» er hokjønn på nynorsk, så hankjønnsforma «løgnens» i «løgnens veg» er feil. «Løgnvegen» svarar til «løgnveg» elles i salmen.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 77,
+   "confirmed": [
+    4
+   ],
+   "verse": "Lat di medkjensle koma over meg så eg kan leva, for lova di er mi glede.",
+   "type": "grammar",
+   "reason": "«Medkjensle» er hokjønn, så «din medkjensle» hadde feil kjønn på eigedomsordet. Det skal heita «di medkjensle».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 110,
+   "confirmed": [
+    5
+   ],
+   "verse": "Dei ugudelege har sett ei snare for meg, men eg villar meg ikkje bort frå forskriftene dine.",
+   "type": "grammar",
+   "reason": "I «eg villar ikkje bort» mangla det refleksive pronomenet. Det heiter «å villa seg bort», altså «eg villar meg ikkje bort».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 118,
+   "confirmed": [
+    6
+   ],
+   "verse": "Du vrakar alle som villar seg bort frå forskriftene dine, for svikefullt er bedraget deira.",
+   "type": "grammar",
+   "reason": "I «som villar bort» mangla det refleksive pronomenet. Det heiter «å villa seg bort», slik det òg står i vers 21.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 168,
+   "confirmed": [
+    7
+   ],
+   "verse": "Eg held påboda dine og vitnemåla dine, for alle mine vegar ligg opne for deg.",
+   "type": "grammar",
+   "reason": "I «alle mine vegar ligg ope» stod adjektivet i inkjekjønn eintal. Det skal retta seg etter fleirtalsordet «vegar» og heita «opne».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 113: «Tvetydige tanker hater jeg» → «De tvesinnede hater jeg»: Det hebraiske «se'afim» betegner tvesinnede mennesker, ikke tvetydige tanker.",
+  "nn 30: «truskap sin veg» → «truskapen sin veg»: Substantivet må stå i bunden form framfor «sin» i denne genitivskonstruksjonen."
+ ],
+ "appliedAt": "2026-12-28T15:13:33.223Z",
+ "appliedSignature": "26891374077ca275"
+}

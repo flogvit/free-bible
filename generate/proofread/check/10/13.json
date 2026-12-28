@@ -1,0 +1,106 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:41:33.839Z",
+ "signature": "9c0a0c7a765c8a3a",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 8,
+    "quote": "steikde",
+    "replacement": "steikte",
+    "type": "grammar",
+    "reason": "Preteritum av «steikja» er «steikte» i nynorsk, ikkje «steikde»."
+   },
+   {
+    "verseId": 12,
+    "quote": "gjerningen",
+    "replacement": "gjerninga",
+    "type": "grammar",
+    "reason": "«Gjerning» er hokjønn i nynorsk og heiter «gjerninga» i bunden form; «gjerningen» er bokmål."
+   },
+   {
+    "verseId": 34,
+    "quote": "utkik,",
+    "replacement": "utkikk,",
+    "type": "grammar",
+    "reason": "Ordet skal skrivast «utkikk» med to k-ar på slutten."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "hjartekakar",
+    "replacement": "hjartekaker",
+    "type": "grammar",
+    "reason": "«Kake» er hokjønn på nynorsk og heiter «kaker» i ubestemt fleirtal."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "hjartekakar",
+    "replacement": "hjartekaker",
+    "type": "grammar",
+    "reason": "«Kake» er hokjønn på nynorsk og heiter «kaker» i ubestemt fleirtal."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "steikde",
+    "replacement": "steikte",
+    "type": "grammar",
+    "reason": "Preteritum av «steikja» er «steikte», ikkje «steikde»."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "gjerningen",
+    "replacement": "gjerninga",
+    "type": "grammar",
+    "reason": "«Gjerningen» er bokmålsform; «gjerning» er hokjønn på nynorsk og heiter «gjerninga» i bunden form."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    1
+   ],
+   "verse": "Så la Amnon seg og lest som han var sjuk. Då kongen kom for å sjå til han, sa Amnon til kongen: «Lat syster mi Tamar koma og laga eit par hjartekaker framfor auga mine, så eg kan eta av hennar hand.»",
+   "type": "grammar",
+   "reason": "«Kake» er hokjønn på nynorsk og heiter «kaker» i ubunden form fleirtal. Difor var «hjartekakar» feil bøying.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    2,
+    3,
+    4
+   ],
+   "verse": "Tamar gjekk til huset åt Amnon, bror sin, der han låg. Ho tok deig, elta han og laga hjartekaker framfor auga hans, og steikte kakene.",
+   "type": "grammar",
+   "reason": "Fortidsforma av «steikja» er «steikte», ikkje «steikde». «Kake» er hokjønn og heiter «kaker» i fleirtal, så «hjartekakar» var feil bøying.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Ho sa til han: «Nei, bror min! Ikkje vanæra meg! Slikt gjer ein ikkje i Israel. Gjer ikkje denne skammelege gjerninga!»",
+   "type": "grammar",
+   "reason": "«Gjerningen» er bokmål. På nynorsk er «gjerning» hokjønn og heiter «gjerninga» i bunden form.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 34: «utkik,» → «utkikk,»: Ordet skal skrivast «utkikk» med to k-ar på slutten."
+ ],
+ "appliedAt": "2026-12-28T14:41:33.840Z",
+ "appliedSignature": "4933017da39feb95"
+}

@@ -1,0 +1,78 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:42:32.230Z",
+ "signature": "0efe683f0dcff7c5",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 25,
+    "quote": "en jisreelitt",
+    "replacement": "en israelitt",
+    "type": "error",
+    "reason": "Grunnteksten har «hajjisre'eli», israelitten, ikke en mann fra Jisreel."
+   },
+   {
+    "text": "nb",
+    "verseId": 25,
+    "quote": "jisreelitt",
+    "replacement": "israelitt",
+    "type": "error",
+    "reason": "Grunnteksten har «israelitten» (הַיִּשְׂרְאֵלִי), ikke en mann fra Jisreel."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 8,
+    "quote": "ei bjørn",
+    "replacement": "ein bjørn",
+    "type": "grammar",
+    "reason": "«Bjørn» er hankjønn i nynorsk og skal ha artikkelen «ein»."
+   },
+   {
+    "verseId": 12,
+    "quote": "doggen",
+    "replacement": "dogga",
+    "type": "grammar",
+    "reason": "«Dogg» er hokjønn i nynorsk, så bunden form er «dogga»."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "ei bjørn",
+    "replacement": "ei binne",
+    "type": "grammar",
+    "reason": "«Bjørn» er hankjønn på nynorsk; hunnbjørnen heter «ei binne»."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "doggen",
+    "replacement": "dogga",
+    "type": "grammar",
+    "reason": "«Dogg» er hunkjønn på nynorsk, så bestemt form er «dogga»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    3
+   ],
+   "verse": "Husjai sa vidare: «Du kjenner far din og mennene hans, du veit at dei er krigarar og bitre i hugen, som ein bjørn i marka som har mista ungane sine. Far din er ein erfaren krigar og vil ikkje overnatta saman med folket.",
+   "type": "grammar",
+   "reason": "«Bjørn» er berre hankjønn i nynorsk, så «ei bjørn» hadde feil artikkel. Det rette er «ein bjørn».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 25: «en jisreelitt» → «en israelitt»: Grunnteksten har «hajjisre'eli», israelitten, ikke en mann fra Jisreel.",
+  "nb 25: «jisreelitt» → «israelitt»: Grunnteksten har «israelitten» (הַיִּשְׂרְאֵלִי), ikke en mann fra Jisreel.",
+  "nn 8: «ei bjørn» → «ei binne»: «Bjørn» er hankjønn på nynorsk; hunnbjørnen heter «ei binne».",
+  "nn 12: «doggen» → «dogga»: «Dogg» er hokjønn i nynorsk, så bunden form er «dogga».",
+  "nn 12: «doggen» → «dogga»: «Dogg» er hunkjønn på nynorsk, så bestemt form er «dogga»."
+ ],
+ "appliedAt": "2026-12-28T14:42:32.231Z",
+ "appliedSignature": "73be871f234acd2a"
+}

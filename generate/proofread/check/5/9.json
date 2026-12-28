@@ -1,0 +1,53 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:28:40.228Z",
+ "signature": "8d8a7c7f94e9cd3d",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 9,
+    "quote": "paktens tavler som Herren hadde sluttet med dere",
+    "replacement": "tavlene med den pakten Herren hadde sluttet med dere",
+    "type": "grammar",
+    "reason": "Relativsetningen knytter seg til «tavler», slik at det er tavlene og ikke pakten Herren hadde sluttet."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "Men eg bad for Aron",
+    "replacement": "Men eg bad òg for Aron",
+    "type": "error",
+    "reason": "«Også» (גַּם) foran «for Aron» er utelatt; Moses ba også for Aron, ikke bare for folket."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 9,
+   "confirmed": [
+    1
+   ],
+   "verse": "Da jeg gikk opp på fjellet for å ta imot steintavlene, tavlene med den pakten Herren hadde sluttet med dere, ble jeg på fjellet i førti dager og førti netter. Jeg verken spiste brød eller drakk vann.",
+   "type": "grammar",
+   "reason": "I «paktens tavler som Herren hadde sluttet med dere» viste «som» til tavlene, som om det var dem Herren hadde sluttet. Det er pakten han sluttet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    2
+   ],
+   "verse": "Herren var òg svært harm på Aron og ville gjera ende på han. Men eg bad òg for Aron på den tida.",
+   "type": "error",
+   "reason": "«Men eg bad for Aron» utelét eit ord i grunnteksten som tyder «også». Moses bad òg for Aron, ikkje berre for folket.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:28:40.229Z",
+ "appliedSignature": "b70f4dd3715a33bc"
+}

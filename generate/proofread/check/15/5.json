@@ -1,0 +1,133 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:56:36.511Z",
+ "signature": "222c501c78347105",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 1,
+    "quote": "i Israels Guds navn",
+    "replacement": "i navnet til Israels Gud, som var over dem",
+    "type": "error",
+    "reason": "Leddet «som var over dem» (עֲלֵיהוֹן) i grunnteksten er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "i Israels Guds navn",
+    "replacement": "i navnet til Israels Gud, som var over dem",
+    "type": "error",
+    "reason": "Leddet «som var over dem» (עֲלֵיהוֹן) er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "bortenfor",
+    "replacement": "bortanfor",
+    "type": "grammar",
+    "reason": "«Bortenfor» er bokmål; på nynorsk heiter det «bortanfor»."
+   },
+   {
+    "verseId": 6,
+    "quote": "landet bortenfor",
+    "replacement": "landet bortanfor",
+    "type": "grammar",
+    "reason": "«Bortenfor» er bokmål; på nynorsk heiter det «bortanfor»."
+   },
+   {
+    "verseId": 6,
+    "quote": "budde bortenfor",
+    "replacement": "budde bortanfor",
+    "type": "grammar",
+    "reason": "«Bortenfor» er bokmål; på nynorsk heiter det «bortanfor»."
+   },
+   {
+    "verseId": 11,
+    "quote": "himmelens og jorda sin Gud",
+    "replacement": "himmelen og jorda sin Gud",
+    "type": "grammar",
+    "reason": "Dobbel genitiv: s-genitiv og «sin»-genitiv er blanda i same samordna ledd."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "Men Guds auge vaka",
+    "replacement": "Men auget til Guden deira vaka",
+    "type": "error",
+    "reason": "Eigedomsordet «deira» manglar; grunnteksten har «auget til Guden deira» (אֱלָהֲהֹם)."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "himmelens og jorda sin Gud",
+    "replacement": "himmelen og jorda sin Gud",
+    "type": "grammar",
+    "reason": "Dobbel genitiv: s-genitiv på «himmelens» kan ikkje samordnast med «jorda sin»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Profetene Haggai og Sakarja, sønn av Iddo, profeterte til jødene i Juda og Jerusalem i navnet til Israels Gud, som var over dem.",
+   "type": "error",
+   "reason": "«i Israels Guds navn» utelot det siste leddet i grunnteksten, som sier at Gud «var over dem».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    3
+   ],
+   "verse": "På same tid kom Tattenai, statthaldaren i landet bortanfor elva, og Sjetar-Bosenai og embetsmennene deira til dei og sa: «Kven har gjeve dykk løyve til å byggja dette huset og fullføra denne muren?»",
+   "type": "grammar",
+   "reason": "«bortenfor» er bokmål. På nynorsk heiter det «bortanfor».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    4
+   ],
+   "verse": "Men auget til Guden deira vakte over dei eldste av jødane, så dei ikkje vart stogga før saka kunne koma fram for Dareios og det kom eit skriftleg svar på dette.",
+   "type": "error",
+   "reason": "«Guds auge» utelét eigedomsordet i grunnteksten, som seier «Guden deira». Fortidsforma «vaka» er samstundes retta til «vakte».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Dette er ei avskrift av brevet som Tattenai, statthaldaren i landet bortanfor elva, og Sjetar-Bosenai og embetsmennene hans, afarsakittane som budde bortanfor elva, sende til kong Dareios.",
+   "type": "grammar",
+   "reason": "«bortenfor» stod to gonger i verset og er bokmål. På nynorsk heiter det «bortanfor».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Slik svara dei oss: 'Vi er tenarar for himmelen og jorda sin Gud, og vi byggjer opp att det huset som vart bygt for mange år sidan, som ein stor israelittisk konge bygde og fullførte.",
+   "type": "grammar",
+   "reason": "«himmelens og jorda sin Gud» blanda to genitivformer i same leddet. No gjeld «sin» for både himmelen og jorda.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:56:36.568Z",
+ "appliedSignature": "1f1c040ac23b369b"
+}

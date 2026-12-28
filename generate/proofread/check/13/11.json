@@ -1,0 +1,116 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:50:37.912Z",
+ "signature": "3a354c20b8467a64",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 19,
+    "quote": "og sa:",
+    "replacement": "Han sa:",
+    "type": "grammar",
+    "reason": "Vers 18 slutter med punktum, så vers 19 kan ikke begynne med liten bokstav og en setning uten subjekt."
+   },
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "og sa:",
+    "replacement": "Han sa:",
+    "type": "grammar",
+    "reason": "Vers 18 slutter med punktum, så verset kan ikke begynne med liten bokstav og en setning uten subjekt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 22,
+    "quote": "ein løve",
+    "replacement": "ei løve",
+    "type": "grammar",
+    "reason": "«Løve» er hokjønn i nynorsk, så artikkelen skal vera «ei»."
+   },
+   {
+    "verseId": 23,
+    "quote": "ein kjempe",
+    "replacement": "ei kjempe",
+    "type": "grammar",
+    "reason": "«Kjempe» er hokjønn i nynorsk, så artikkelen skal vera «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "slo ein løve",
+    "replacement": "slo ei løve",
+    "type": "grammar",
+    "reason": "«Løve» er hokjønn på nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 23,
+    "quote": "ein kjempe",
+    "replacement": "ei kjempe",
+    "type": "grammar",
+    "reason": "«Kjempe» er hokjønn på nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 33,
+    "quote": "Sjalbon",
+    "replacement": "Sjaalbon",
+    "type": "error",
+    "reason": "Navnet mangler en a; hebraisk har Sjaalbon (שַׁעַלְבֹנִי), slik nb også skriver."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Han sa: «Gud forby at jeg skulle gjøre dette! Skulle jeg drikke blodet til disse mennene som satte livet på spill? For de hentet det med fare for sitt liv.» Derfor ville han ikke drikke det. Dette gjorde de tre heltene.",
+   "type": "grammar",
+   "reason": "Vers 18 slutter med punktum, men vers 19 begynte med «og sa:», med liten bokstav og uten subjekt. Nå står det «Han sa:».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Benaja, son til Jojada, var son til ein tapper mann frå Kabseel, som hadde gjort mange storverk. Han slo ned dei to løveheltane frå Moab. Han gjekk også ned og slo ei løve i ein brønn ein dag det var snø.",
+   "type": "grammar",
+   "reason": "Det stod «ein løve», men «løve» er hokjønn på nynorsk og skal ha artikkelen «ei».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 23,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Han slo også ned ein egyptar, ei kjempe på fem alner. Egyptaren hadde eit spyd i handa så stort som ein vevbom. Men Benaja gjekk ned mot han med ein stav, reiv spydet ut av handa på egyptaren og drap han med hans eige spyd.",
+   "type": "grammar",
+   "reason": "Det stod «ein kjempe», men «kjempe» er hokjønn på nynorsk og skal ha artikkelen «ei».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 33,
+   "confirmed": [
+    7
+   ],
+   "verse": "Asmavet frå Bahurim, Eljahba frå Sjaalbon,",
+   "type": "error",
+   "reason": "Stadnamnet var skrive «Sjalbon», og då mangla det ei staving. Den hebraiske teksten har Sjaalbon.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:50:37.915Z",
+ "appliedSignature": "bfd8a9206d4bef60"
+}

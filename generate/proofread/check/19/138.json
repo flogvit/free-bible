@@ -1,0 +1,87 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:13:48.667Z",
+ "signature": "486022debe21d5e0",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "din miskunn og truskap",
+    "replacement": "di miskunn og din truskap",
+    "type": "grammar",
+    "reason": "«Miskunn» er hokjønn på nynorsk og skal ha «di», medan «truskap» er hankjønn og treng sitt eige «din»."
+   },
+   {
+    "verseId": 2,
+    "quote": "over alt anna",
+    "replacement": "over heile ditt namn",
+    "type": "error",
+    "reason": "Grunnteksten har «over heile ditt namn» (עַל־כָּל־שִׁמְךָ); «namnet ditt» er utelate og bytt ut med «alt anna»."
+   },
+   {
+    "verseId": 8,
+    "quote": "din miskunn",
+    "replacement": "di miskunn",
+    "type": "grammar",
+    "reason": "«Miskunn» er hokjønn på nynorsk, så eigedomsordet skal vera «di»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "din miskunn og truskap",
+    "replacement": "di miskunn og din truskap",
+    "type": "grammar",
+    "reason": "«Miskunn» er hokjønn på nynorsk og skal ha «di», mens «truskap» er hankjønn og må ha sitt eget «din»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "over alt anna",
+    "replacement": "over alt ditt namn",
+    "type": "error",
+    "reason": "Grunnteksten har «over alt ditt navn» (עַל־כָּל־שִׁמְךָ); «ditt namn» er utelatt og erstattet med «anna»."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "din miskunn",
+    "replacement": "di miskunn",
+    "type": "grammar",
+    "reason": "«Miskunn» er hokjønn på nynorsk og skal ha eiendomsordet «di»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    3,
+    4
+   ],
+   "verse": "Eg vil bøya meg mot ditt heilage tempel og prisa ditt namn for di miskunn og din truskap. For du har opphøgd ditt ord over alt ditt namn.",
+   "type": "error",
+   "reason": "«Over alt anna» utelét «ditt namn», som står i grunnteksten. I «din miskunn og truskap» stod det dessutan «din» til hokjønnsordet «miskunn», som skal ha «di».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Herren skal fullføra sitt verk for meg. Herre, di miskunn varer evig. Gjev ikkje opp det hendene dine har skapt.",
+   "type": "grammar",
+   "reason": "«Din miskunn» hadde feil kjønn på eigedomsordet. «Miskunn» er hokjønn og skal ha «di».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 2: «over alt anna» → «over heile ditt namn»: Grunnteksten har «over heile ditt namn» (עַל־כָּל־שִׁמְךָ); «namnet ditt» er utelate og bytt ut med «alt anna»."
+ ],
+ "appliedAt": "2026-12-28T15:13:48.668Z",
+ "appliedSignature": "0403a7993451ffb9"
+}

@@ -1,0 +1,89 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:12:04.521Z",
+ "signature": "b3898e3ceaf867b5",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 40,
+    "quote": "veisløs",
+    "replacement": "veiløs",
+    "type": "grammar",
+    "reason": "Feilstavet ord: adjektivet heter «veiløs» på bokmål, uten binde-s."
+   },
+   {
+    "text": "nb",
+    "verseId": 3,
+    "quote": "fra sør",
+    "replacement": "fra havet",
+    "type": "error",
+    "reason": "Grunnteksten har «מִיָּם», «fra havet», ikke «fra sør»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 17,
+    "quote": "vart dei plaga",
+    "replacement": "vart plaga",
+    "type": "grammar",
+    "reason": "Setninga har alt subjektet «Dårar», så «dei» er eit overflødig dobbelt subjekt som gjer setninga ugrammatisk."
+   },
+   {
+    "verseId": 18,
+    "quote": "vemjast",
+    "replacement": "vemdest",
+    "type": "grammar",
+    "reason": "«Vemjast» er infinitiv; her trengst ei bøygd form, og preteritum er «vemdest», i samsvar med «kom» i same verset."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "vemjast",
+    "replacement": "vemdest",
+    "type": "grammar",
+    "reason": "«Vemjast» er infinitiv; preteritum, som setninga krev, heiter «vemdest»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 40,
+   "confirmed": [
+    2
+   ],
+   "verse": "Han øser forakt over fyrster og lar dem vanke i veiløs ødemark.",
+   "type": "grammar",
+   "reason": "«veisløs» var feil skrevet. Adjektivet heter «veiløs», uten s.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    3
+   ],
+   "verse": "Dårar – på grunn av si syndige ferd og sine misgjerningar – vart plaga.",
+   "type": "grammar",
+   "reason": "Setninga hadde to subjekt: både «Dårar» og «dei» i «vart dei plaga». «Dårar» er subjektet, så «dei» er teke bort.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Dei vemdest ved all mat, og dei kom nær dødens portar.",
+   "type": "grammar",
+   "reason": "«vemjast» er infinitiv, men setninga treng fortid, slik som «kom» i same verset. Preteritum heiter «vemdest».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 3: «fra sør» → «fra havet»: Grunnteksten har «מִיָּם», «fra havet», ikke «fra sør»."
+ ],
+ "appliedAt": "2026-12-28T15:12:04.527Z",
+ "appliedSignature": "2878cd0daa443929"
+}

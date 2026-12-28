@@ -1,0 +1,108 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:18:23.309Z",
+ "signature": "bc9c6112cc59969d",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 28,
+    "quote": "Gekko-edderkoppen",
+    "replacement": "Gekkoen",
+    "type": "error",
+    "reason": "«Gekko-edderkoppen» er et oppdiktet ord som blander to ulike dyr; det hebraiske ordet betegner ett dyr, en gekko (firfisle)."
+   },
+   {
+    "verseId": 32,
+    "quote": "handlet dårlig",
+    "replacement": "handlet dåraktig",
+    "type": "error",
+    "reason": "Det hebraiske verbet betyr å handle uforstandig, mens «dårlig» i dagens bokmål betyr av lav kvalitet eller slett, slik at meningen om dårskap går tapt."
+   },
+   {
+    "text": "nb",
+    "verseId": 28,
+    "quote": "Gekko-edderkoppen",
+    "replacement": "Gekkoen",
+    "type": "grammar",
+    "reason": "«Gekko-edderkopp» er et oppdiktet ord som blander to ulike dyr; grunnteksten nevner bare ett dyr, trolig gekkoen."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "luttra",
+    "replacement": "lutra",
+    "type": "grammar",
+    "reason": "Feilstaving: verbet heiter «lutra/lutre» med éin t på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "hakke ut",
+    "replacement": "hakka ut",
+    "type": "grammar",
+    "reason": "Infinitiv på -e bryt med a-infinitiv i resten av teksten («å lyda» i same vers); infinitivsendinga må vera konsekvent."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "ete det",
+    "replacement": "eta det",
+    "type": "grammar",
+    "reason": "Infinitiv på -e bryt med a-infinitiv i resten av teksten («å lyda» i same vers); infinitivsendinga må vera konsekvent."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "får ete seg mett",
+    "replacement": "får eta seg mett",
+    "type": "grammar",
+    "reason": "Infinitiv på -e bryt med a-infinitiv i resten av teksten; infinitivsendinga må vera konsekvent."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 28,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Gekkoen kan du gripe med hendene, likevel holder den til i kongens palass.",
+   "type": "error",
+   "reason": "«Gekko-edderkoppen» er ikke navnet på noe dyr, men blander to ulike dyr. Grunnteksten nevner bare ett dyr, trolig gekkoen.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 32,
+   "confirmed": [
+    3
+   ],
+   "verse": "Hvis du har handlet dåraktig ved å opphøye deg selv, eller hvis du har planlagt ondt – legg hånden over munnen!",
+   "type": "error",
+   "reason": "Det hebraiske verbet betyr å handle som en dåre. «Handlet dårlig» sier i dagens språk bare at noe er gjort dårlig, og dårskapen blir borte.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    4
+   ],
+   "verse": "Kvart ord frå Gud er lutra. Han er eit skjold for dei som søkjer tilflukt hos han.",
+   "type": "grammar",
+   "reason": "«Luttra» var feil skrive. Ordet heiter «lutra» med éin t på nynorsk.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 17: «hakke ut» → «hakka ut»: Infinitiv på -e bryt med a-infinitiv i resten av teksten («å lyda» i same vers); infinitivsendinga må vera konsekvent.",
+  "nn 17: «ete det» → «eta det»: Infinitiv på -e bryt med a-infinitiv i resten av teksten («å lyda» i same vers); infinitivsendinga må vera konsekvent.",
+  "nn 22: «får ete seg mett» → «får eta seg mett»: Infinitiv på -e bryt med a-infinitiv i resten av teksten; infinitivsendinga må vera konsekvent."
+ ],
+ "appliedAt": "2026-12-28T15:18:23.312Z",
+ "appliedSignature": "6bb1163d25bae1c8"
+}

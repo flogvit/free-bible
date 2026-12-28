@@ -1,0 +1,44 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:54:48.303Z",
+ "signature": "96d87821ae157ddb",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 26,
+    "quote": "er skrevet i boken om Judas og Israels konger.",
+    "replacement": "er den ikke skrevet i boken om Judas og Israels konger?",
+    "type": "error",
+    "reason": "Grunnteksten har et retorisk spørsmål (הֲלֹא, «er ikke …?»), men oversettelsen har gjort det om til en påstand."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 26,
+    "quote": "står skrive i boka",
+    "replacement": "står skriven i boka",
+    "type": "grammar",
+    "reason": "Partisippet av det sterke verbet «skriva» skal samsvarsbøyes med hankjønnssubjektet «Resten», altså «skriven»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 26,
+   "confirmed": [
+    2
+   ],
+   "verse": "Resten av Amasjas gjerningar, frå først til sist, står skriven i boka om kongane i Juda og Israel.",
+   "type": "grammar",
+   "reason": "«Står skrive» hadde inkjekjønnsform, men subjektet «Resten» er hankjønn. Partisippet skal rette seg etter subjektet og heite «skriven».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 26: «er skrevet i boken om Judas og Israels konger.» → «er den ikke skrevet i boken om Judas og Israels konger?»: Grunnteksten har et retorisk spørsmål (הֲלֹא, «er ikke …?»), men oversettelsen har gjort det om til en påstand."
+ ],
+ "appliedAt": "2026-12-28T14:54:48.309Z",
+ "appliedSignature": "495fccd2c21bceb7"
+}

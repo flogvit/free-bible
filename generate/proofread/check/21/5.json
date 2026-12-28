@@ -1,0 +1,113 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:18:51.842Z",
+ "signature": "e6c5e35c4fe46a77",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 8,
+    "quote": "over alt",
+    "replacement": "overalt",
+    "type": "grammar",
+    "reason": "Adverbet «overalt» skrives i ett ord; «over alt» betyr «høyere enn alt», mens grunnteksten har «i alt»."
+   },
+   {
+    "verseId": 8,
+    "quote": "det dyrkede jord",
+    "replacement": "den dyrkede jord",
+    "type": "grammar",
+    "reason": "«Jord» er hankjønn/hunkjønn, ikke intetkjønn, så det må hete «den»."
+   },
+   {
+    "verseId": 15,
+    "quote": "Hva fordel",
+    "replacement": "Hvilken fordel",
+    "type": "grammar",
+    "reason": "«Hva» kan ikke stå som bestemmerord foran «fordel»; det må hete «hvilken»."
+   },
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "er over alt:",
+    "replacement": "er i alt dette:",
+    "type": "error",
+    "reason": "Grunnteksten har «i alt» (בַּכֹּל), mens «over alt» betyr «høyere enn alt» eller er en feilskriving av «overalt»."
+   },
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "det dyrkede jord",
+    "replacement": "den dyrkede jorden",
+    "type": "grammar",
+    "reason": "«Jord» er hankjønn/hunkjønn, ikke intetkjønn, så artikkelen må være «den»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 12,
+    "quote": "eit sårt vondt",
+    "replacement": "eit sårt vonde",
+    "type": "grammar",
+    "reason": "Substantivet heiter «eit vonde» på nynorsk; «vondt» er adjektivforma og kan ikkje stå som substantiv etter «eit sårt»."
+   },
+   {
+    "verseId": 15,
+    "quote": "eit sårt vondt",
+    "replacement": "eit sårt vonde",
+    "type": "grammar",
+    "reason": "Substantivet heiter «eit vonde» på nynorsk; «vondt» er adjektivforma og kan ikkje stå som substantiv etter «eit sårt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "eit sårt vondt",
+    "replacement": "eit sårt vonde",
+    "type": "grammar",
+    "reason": "Substantivet heter «eit vonde» på nynorsk; «vondt» er adjektivformen."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "eit sårt vondt",
+    "replacement": "eit sårt vonde",
+    "type": "grammar",
+    "reason": "Substantivet heter «eit vonde» på nynorsk; «vondt» er adjektivformen."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 8,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Men fordelen for et land er i alt dette: selv en konge er avhengig av den dyrkede jord.",
+   "type": "error",
+   "reason": "«over alt» betyr «høyere enn alt», mens grunnteksten har «i alt». «det dyrkede jord» hadde feil kjønn, for «jord» er ikke intetkjønn.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    5
+   ],
+   "verse": "Også dette er et smertelig onde: akkurat slik han kom, slik skal han gå. Hvilken fordel har han av å streve for vinden?",
+   "type": "grammar",
+   "reason": "«Hva fordel» er ikke riktig norsk, for «hva» kan ikke stå rett foran substantivet «fordel» på denne måten. Det må hete «hvilken fordel».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 8: «over alt» → «overalt»: Adverbet «overalt» skrives i ett ord; «over alt» betyr «høyere enn alt», mens grunnteksten har «i alt».",
+  "nb 8: «det dyrkede jord» → «den dyrkede jorden»: «Jord» er hankjønn/hunkjønn, ikke intetkjønn, så artikkelen må være «den».",
+  "nn 12: «eit sårt vondt» → «eit sårt vonde»: Substantivet heiter «eit vonde» på nynorsk; «vondt» er adjektivforma og kan ikkje stå som substantiv etter «eit sårt».",
+  "nn 12: «eit sårt vondt» → «eit sårt vonde»: Substantivet heter «eit vonde» på nynorsk; «vondt» er adjektivformen.",
+  "nn 15: «eit sårt vondt» → «eit sårt vonde»: Substantivet heiter «eit vonde» på nynorsk; «vondt» er adjektivforma og kan ikkje stå som substantiv etter «eit sårt».",
+  "nn 15: «eit sårt vondt» → «eit sårt vonde»: Substantivet heter «eit vonde» på nynorsk; «vondt» er adjektivformen."
+ ],
+ "appliedAt": "2026-12-28T15:18:51.845Z",
+ "appliedSignature": "7670490c06fb1288"
+}

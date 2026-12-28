@@ -33,13 +33,20 @@
     "bookId": 18,
     "chapterId": 15,
     "verseId": 5,
-    "text": "For din skyld styrer din munn, og du velger de listiges tunge.",
+    "text": "For det er din skyld som styrer din munn, og du velger de listiges tunge.",
     "versions": [
       {
         "text": "For din skyld lærer din munn, og du velger de listiges språk.",
         "type": "error",
         "severity": "major",
         "explanation": "Oversettelsen 'For din skyld lærer din munn' er uklar og gir lite mening på norsk. Det hebraiske 'יְאַלֵּף עֲוֺנְךָ פִיךָ' betyr at synden/skylden styrer/instruerer munnen. 'Lærer' mangler objekt og er uklart. 'Styrer' formidler bedre at det er synden som driver det han sier. Også 'לְשׁוֹן' betyr 'tunge' snarere enn 'språk'."
+      },
+      {
+        "text": "For din skyld styrer din munn, og du velger de listiges tunge.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For din skyld styrer din munn» leses lett som uttrykket «for din skyld», altså «til beste for deg». Grunnteksten sier at det er skylden, misgjerningen, som styrer munnen.",
+        "alternative": true
       }
     ]
   },
@@ -121,7 +128,16 @@
     "bookId": 18,
     "chapterId": 15,
     "verseId": 16,
-    "text": "Hvor mye mer da et menneske som er avskyelig og fordervet, som drikker urett som vann!"
+    "text": "Hvor mye mindre da et menneske som er avskyelig og fordervet, som drikker urett som vann!",
+    "versions": [
+      {
+        "text": "Hvor mye mer da et menneske som er avskyelig og fordervet, som drikker urett som vann!",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Vers 15 sier at Gud ikke stoler på sine hellige, og at himlene ikke er rene. Etter disse nektelsene snudde «Hvor mye mer da» slutningen på hodet; meningen er «hvor mye mindre».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -133,13 +149,20 @@
     "bookId": 18,
     "chapterId": 15,
     "verseId": 18,
-    "text": "Det som vise menn har fortalt, og som de ikke skjulte – overlevert fra sine fedre.",
+    "text": "Det som vise menn har fortalt, og som de ikke skjulte – overlevert fra deres fedre.",
     "versions": [
       {
         "text": "Det som vise menn har fortalt, det de ikke skjulte fra sine fedre.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "'מֵאֲבוֹתָם' betyr 'fra sine fedre', dvs. det de mottok fra sine fedre og ikke holdt tilbake. Den nåværende oversettelsen 'ikke skjulte fra sine fedre' kan misforstås som at de vise skjulte noe for fedrene, mens poenget er at fedrene overleverte det åpent, eller at de ikke skjulte det de hadde mottatt fra fedrene."
+      },
+      {
+        "text": "Det som vise menn har fortalt, og som de ikke skjulte – overlevert fra sine fedre.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «overlevert fra sine fedre» viser «sine» til det som er overlevert, ikke til de vise mennene. Når det er mennenes fedre som menes, må det hete «deres».",
+        "alternative": false
       }
     ]
   },

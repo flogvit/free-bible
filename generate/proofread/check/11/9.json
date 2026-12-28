@@ -1,0 +1,80 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:44:38.424Z",
+ "signature": "5fc52bca948a4605",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 19,
+    "quote": "forrådslagre",
+    "replacement": "forrådsbyer",
+    "type": "error",
+    "reason": "Grunnteksten har «forrådsbyer» (arei hammiskenot), altså byer og ikke bare lagre."
+   },
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "forrådslagre",
+    "replacement": "forrådsbyer",
+    "type": "error",
+    "reason": "Grunnteksten har «ערי המסכנות», altså forrådsbyer; ordet for byer er falt bort."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "svara: Fordi",
+    "replacement": "svara: «Fordi",
+    "type": "grammar",
+    "reason": "Opningsteiknet for sitatet manglar, medan sluttteiknet står etter «over dei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "dette huset skal verta til ruinar. Alle som går forbi, skal stivna",
+    "replacement": "dette huset, som er så opphøgt – alle som går forbi det, skal stivna",
+    "type": "error",
+    "reason": "Grunnteksten har «עליון» (høgt, opphøgt), ikkje «ruinar», som byggjer på ei anna tekstform enn den hebraiske."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "tjue år var gått",
+    "replacement": "tjue år hadde gått",
+    "type": "grammar",
+    "reason": "Etter «vera» må partisippet samsvarsbøyast i fleirtal, så «var gått» er feil til «tjue år»; med «hadde» er «gått» rett."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "og alle Salomos forrådsbyer, byene for vognene og byene for rytterne, og alt annet han hadde lyst til å bygge i Jerusalem, på Libanon og i hele sitt rike.",
+   "type": "error",
+   "reason": "Det sto «forrådslagre», men grunnteksten taler om byer der forrådene ble lagret, ikke bare om lagre. Ordet for byer var falt bort.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    5
+   ],
+   "verse": "Då tjue år hadde gått, og Salomo hadde bygt dei to husa – Herrens hus og kongens palass –",
+   "type": "grammar",
+   "reason": "Det stod «tjue år var gått», men etter «var» må partisippet samsvarsbøyast i fleirtal, og «gått» er ikkje fleirtalsform. Med «hadde» er «gått» rett.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 8: «dette huset skal verta til ruinar. Alle som går forbi, skal stivna» → «dette huset, som er så opphøgt – alle som går forbi det, skal stivna»: Grunnteksten har «עליון» (høgt, opphøgt), ikkje «ruinar», som byggjer på ei anna tekstform enn den hebraiske.",
+  "nn 9: «svara: Fordi» → «svara: «Fordi»: Opningsteiknet for sitatet manglar, medan sluttteiknet står etter «over dei»."
+ ],
+ "appliedAt": "2026-12-28T14:44:38.425Z",
+ "appliedSignature": "0cfc9021afcb905a"
+}

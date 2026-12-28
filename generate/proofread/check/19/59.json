@@ -1,0 +1,124 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:08:32.155Z",
+ "signature": "9032880a562a9025",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 17,
+    "quote": "minborg",
+    "replacement": "min borg",
+    "type": "grammar",
+    "reason": "«min borg» er feilaktig skrevet sammen; eiendomsordet og substantivet skal være to ord."
+   },
+   {
+    "text": "nb",
+    "verseId": 17,
+    "quote": "minborg",
+    "replacement": "min borg",
+    "type": "grammar",
+    "reason": "Særskriving mangler: «min borg» er to ord."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 10,
+    "quote": "Mi styrke",
+    "replacement": "Min styrke",
+    "type": "grammar",
+    "reason": "«Styrke» er hankjønn i nynorsk (ein styrke, styrken), så eigedomsordet skal vera «min»."
+   },
+   {
+    "verseId": 16,
+    "quote": "knurrar dei og blir verande natta over",
+    "replacement": "blir dei verande natta over",
+    "type": "error",
+    "reason": "Grunnteksten har berre eitt verb her (וַיָּלִינוּ, «dei blir natta over»); «knurrar» er ei alternativ lesing som er lagd til i tillegg."
+   },
+   {
+    "verseId": 18,
+    "quote": "Mi styrke",
+    "replacement": "Min styrke",
+    "type": "grammar",
+    "reason": "«Styrke» er hankjønn i nynorsk (ein styrke, styrken), så eigedomsordet skal vera «min»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "Mi styrke",
+    "replacement": "Min styrke",
+    "type": "grammar",
+    "reason": "«Styrke» er hankjønn på nynorsk, så eiendomsordet skal være «min»."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "Mi styrke",
+    "replacement": "Min styrke",
+    "type": "grammar",
+    "reason": "«Styrke» er hankjønn på nynorsk, så eiendomsordet skal være «min»."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "knurrar dei og blir verande natta over",
+    "replacement": "blir dei verande natta over",
+    "type": "error",
+    "reason": "Grunnteksten har bare ett verb her (bli natten over); «knurrar» er en alternativ lesemåte som er lagt til i tillegg."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 17,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Men jeg vil synge om din styrke, om morgenen vil jeg juble over din trofasthet. For du har vært min borg, et tilfluktssted på min trengsels dag.",
+   "type": "grammar",
+   "reason": "«minborg» var skrevet sammen ved en feil. Det skal være to ord: «min borg».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Min styrke, på deg vil eg venta, for Gud er mi trygge borg.",
+   "type": "grammar",
+   "reason": "«Mi styrke» hadde feil kjønn. «Styrke» er hankjønn, så det skal heita «min styrke».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Dei streifar omkring etter mat; blir dei ikkje mette, blir dei verande natta over.",
+   "type": "error",
+   "reason": "«knurrar dei og blir verande natta over» gav att eitt hebraisk verb to gonger, etter to ulike lesemåtar. Grunnteksten har berre eitt verb her: dei blir verande natta over.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Min styrke, for deg vil eg lovsyngja, for Gud er mi trygge borg, min Gud som viser meg truskap.",
+   "type": "grammar",
+   "reason": "«Mi styrke» hadde feil kjønn. «Styrke» er hankjønn, så det skal heita «min styrke».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:08:32.161Z",
+ "appliedSignature": "34c452f9796f61e8"
+}

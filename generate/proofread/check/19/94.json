@@ -1,0 +1,119 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:11:20.089Z",
+ "signature": "5414f887c5189ef3",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 18,
+    "quote": "vakler,»",
+    "replacement": "vakler»,",
+    "type": "grammar",
+    "reason": "På norsk skal kommaet stå etter det avsluttende anførselstegnet, ikke foran det."
+   },
+   {
+    "text": "nb",
+    "verseId": 4,
+    "quote": "alle som gjør urett skryter",
+    "replacement": "alle som gjør urett, skryter",
+    "type": "grammar",
+    "reason": "Det mangler påbudt komma etter den innskutte relativsetningen «som gjør urett»."
+   },
+   {
+    "text": "nb",
+    "verseId": 20,
+    "quote": "de som skaper",
+    "replacement": "den som skaper",
+    "type": "grammar",
+    "reason": "Flertall «de» samsvarer ikke med entall «trone», og grunnteksten har partisipp i entall (יֹצֵר)."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 20,
+    "quote": "ein øydeleggande trone ha fellesskap med deg, ein som",
+    "replacement": "ei øydeleggande trone ha fellesskap med deg, ei som",
+    "type": "grammar",
+    "reason": "«Trone» er hokjønn på nynorsk (ei trone – trona), så artikkelen og pronomenet som viser til ordet, må vera «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "då held di miskunn",
+    "replacement": "då heldt di miskunn",
+    "type": "grammar",
+    "reason": "Presens «held» høver ikkje til preteritum «sa»; preteritum av «halda» er «heldt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "Når urolege tankar",
+    "replacement": "Når mange urolege tankar",
+    "type": "error",
+    "reason": "Grunnteksten har בְּרֹב («mengda av»), men «mange» er utelate."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 4,
+   "confirmed": [
+    1
+   ],
+   "verse": "De spyr ut frekke ord, alle som gjør urett, skryter og hoverer.",
+   "type": "grammar",
+   "reason": "I «alle som gjør urett skryter» manglet kommaet som skal stå etter den innskutte leddsetningen «som gjør urett».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 18,
+   "confirmed": [
+    2
+   ],
+   "verse": "Når jeg sa: «Min fot vakler», holdt din nåde meg oppe, Herre.",
+   "type": "grammar",
+   "reason": "I «Min fot vakler,» sto kommaet foran det avsluttende anførselstegnet. På norsk skal det stå etter.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 20,
+   "confirmed": [
+    3
+   ],
+   "verse": "Kan fordervelsens trone ha samfunn med deg, den som skaper ulykke gjennom lovbud?",
+   "type": "grammar",
+   "reason": "Flertallsformen «de som skaper» passet ikke til «fordervelsens trone», som er entall. Også grunnteksten har entall her.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    4
+   ],
+   "verse": "Når eg sa: «Foten min glipp,» då heldt di miskunn meg oppe, Herre.",
+   "type": "grammar",
+   "reason": "«då held di miskunn» stod i presens, men høyrer saman med preteritum «sa». Preteritum av «halda» er «heldt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    6
+   ],
+   "verse": "Kan ei øydeleggande trone ha fellesskap med deg, ei som skaper ulukke gjennom lover?",
+   "type": "grammar",
+   "reason": "«ein øydeleggande trone» og «ein som skaper» hadde hankjønn, men «trone» er hokjønn på nynorsk og skal ha «ei».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 19: «Når urolege tankar» → «Når mange urolege tankar»: Grunnteksten har בְּרֹב («mengda av»), men «mange» er utelate."
+ ],
+ "appliedAt": "2026-12-28T15:11:20.099Z",
+ "appliedSignature": "223d5d3340ec7db0"
+}

@@ -1,0 +1,62 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:52:05.592Z",
+ "signature": "4f776ca2cbbbc846",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 18,
+    "quote": "Simon Kananeer",
+    "replacement": "Simon kananeeren",
+    "type": "grammar",
+    "reason": "Tilnavnet har bestemt artikkel i grunnteksten (τὸν Καναναῖον) og må stå i bestemt form på norsk, med liten forbokstav."
+   },
+   {
+    "text": "nb",
+    "verseId": 18,
+    "quote": "Simon Kananeer",
+    "replacement": "Simon Kananeus",
+    "type": "error",
+    "reason": "Καναναῖος er et tilnavn (seloten), mens «Kananeer» betegner en fra Kanaan og dessuten står uten artikkel som om det var et etternavn."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 17,
+    "quote": "toredensønene",
+    "replacement": "toresønene",
+    "type": "grammar",
+    "reason": "«Toreden» er ikkje ei nynorsk form (jf. bokmål «torden»); ordet heiter «tore», og samansetjinga blir «toresønene»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 18,
+   "confirmed": [
+    2
+   ],
+   "verse": "og Andreas og Filip og Bartolomeus og Matteus og Tomas og Jakob, sønn av Alfeus, og Taddeus og Simon Kananeus",
+   "type": "error",
+   "reason": "«Kananeer» betyr en som kommer fra Kanaan, men det greske tilnavnet «Kananaios» betyr noe annet, nemlig «den ivrige» (seloten). Derfor står det nå «Simon Kananeus».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    3
+   ],
+   "verse": "Jakob, son til Sebedeus, og Johannes, bror til Jakob – desse gav han tilnamnet Boanerges, som tyder «toresønene» –",
+   "type": "grammar",
+   "reason": "«toredensønene» er laga av «toreden», som ikkje er ei nynorsk form. Ordet heiter «tore» på nynorsk, og samansetjinga blir «toresønene».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 18: «Simon Kananeer» → «Simon kananeeren»: Tilnavnet har bestemt artikkel i grunnteksten (τὸν Καναναῖον) og må stå i bestemt form på norsk, med liten forbokstav."
+ ],
+ "appliedAt": "2026-12-28T15:52:05.594Z",
+ "appliedSignature": "4dccf5cbd66c3a82"
+}

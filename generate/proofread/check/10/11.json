@@ -1,0 +1,70 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:41:05.817Z",
+ "signature": "d9725d179cf49c7a",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 9,
+    "quote": "sammen med sin herres tjenere",
+    "replacement": "sammen med alle tjenerne til sin herre",
+    "type": "error",
+    "reason": "Ordet «alle» (כָּל) i grunnteksten er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "sammen med sin herres tjenere",
+    "replacement": "sammen med alle sin herres tjenere",
+    "type": "error",
+    "reason": "Ordet «alle» (כָּל) i grunnteksten er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 24,
+    "quote": "bogeskytrarane",
+    "replacement": "bogeskyttarane",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet heiter «bogeskyttar», i bunden form fleirtal «bogeskyttarane»."
+   },
+   {
+    "text": "nn",
+    "verseId": 24,
+    "quote": "bogeskytrarane",
+    "replacement": "bogeskyttarane",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet heter «bogeskyttar», i bestemt form flertall «bogeskyttarane»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 9,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Men Uria la seg ved inngangen til kongens palass sammen med alle sin herres tjenere. Han gikk ikke ned til huset sitt.",
+   "type": "error",
+   "reason": "Den gamle teksten hadde bare «sammen med sin herres tjenere». Grunnteksten sier «alle» tjenerne, og dette ordet var utelatt.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 24,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Då skaut bogeskyttarane på tenarane dine frå muren, og nokre av kongens tenarar døydde. Også tenaren din, hetitten Uria, er død.»",
+   "type": "grammar",
+   "reason": "«Bogeskytrarane» var ei feilstaving. Ordet heiter «bogeskyttar», og i bunden form fleirtal «bogeskyttarane».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:41:05.820Z",
+ "appliedSignature": "4bc93d77030c2708"
+}

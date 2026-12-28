@@ -1,0 +1,79 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:18:46.475Z",
+ "signature": "7dc754d0be6a6482",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 12,
+    "quote": "riv ikkje så lett av",
+    "replacement": "ryk ikkje så lett",
+    "type": "grammar",
+    "reason": "«Riva av» krev objekt og kan ikkje brukast om ein tråd som sjølv slitnar; det rette verbet er «ryka»."
+   },
+   {
+    "verseId": 13,
+    "quote": "dårleg konge",
+    "replacement": "uforstandig konge",
+    "type": "error",
+    "reason": "Hebraisk «kesil» tyder dåre eller uforstandig, ikkje «dårleg», og motsetnaden til «vis» fell bort."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "reisa seg opp",
+    "replacement": "reisa han opp",
+    "type": "grammar",
+    "reason": "«Reisa seg opp» betyr å reise seg selv, mens grunnteksten sier at ingen kan reise ham opp."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "riv ikkje så lett av",
+    "replacement": "ryk ikkje så lett av",
+    "type": "grammar",
+    "reason": "«Riva» er et transitivt verb og brukes ikke om en tråd som slites av; det rette verbet er «ryka», presens «ryk»."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "dårleg konge",
+    "replacement": "dåraktig konge",
+    "type": "error",
+    "reason": "Grunnteksten har כְּסִיל, «tåpelig», mens «dårleg» i dag betyr at kongen er dårlig eller syk."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    2
+   ],
+   "verse": "Om nokon kan vinna over éin, kan to stå imot han. Og ein tredobbel tråd ryk ikkje så lett.",
+   "type": "grammar",
+   "reason": "«Riv ikkje så lett av» var feil språkbruk, for «riva av» er noko ein gjer med tråden. Når tråden sjølv slitnar, heiter det «ryk».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    4
+   ],
+   "verse": "Betre er ein fattig og vis ungdom enn ein gammal og uforstandig konge som ikkje lenger veit å ta imot råd.",
+   "type": "error",
+   "reason": "«Dårleg konge» blir i dag forstått som ein klein eller sjuk konge, men det hebraiske ordet tyder at kongen er uforstandig. Motsetnaden til den vise ungdomen fall dermed bort.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 10: «reisa seg opp» → «reisa han opp»: «Reisa seg opp» betyr å reise seg selv, mens grunnteksten sier at ingen kan reise ham opp.",
+  "nn 12: «riv ikkje så lett av» → «ryk ikkje så lett av»: «Riva» er et transitivt verb og brukes ikke om en tråd som slites av; det rette verbet er «ryka», presens «ryk».",
+  "nn 13: «dårleg konge» → «dåraktig konge»: Grunnteksten har כְּסִיל, «tåpelig», mens «dårleg» i dag betyr at kongen er dårlig eller syk."
+ ],
+ "appliedAt": "2026-12-28T15:18:46.477Z",
+ "appliedSignature": "9cf986bed4e248d2"
+}

@@ -59,11 +59,18 @@
     "bookId": 19,
     "chapterId": 57,
     "verseId": 7,
-    "text": "Dei har sett opp eit garn for føtene mine, mi sjel var nedbøygd. Dei grov ei grøft framfor meg, men sjølve fall dei ned i henne. Sela.",
+    "text": "Dei har sett opp eit garn for føtene mine, mi sjel var nedbøygd. Dei grov ei grop framfor meg, men sjølve fall dei ned i henne. Sela.",
     "versions": [
       {
         "text": "Dei har sett opp eit garn for føtene mine, mi sjel var nedbøygd. Dei grov ei grav framfor meg, men sjølve fall dei ned i henne. Sela.",
         "explanation": "Det hebraiske שִׁיחָה tyder 'grøft' eller 'grop', ikkje nødvendigvis 'grav'. 'Grøft' passar betre til fangst-metaforen saman med garnet."
+      },
+      {
+        "text": "Dei har sett opp eit garn for føtene mine, mi sjel var nedbøygd. Dei grov ei grøft framfor meg, men sjølve fall dei ned i henne. Sela.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Det stod «ei grøft», men det hebraiske ordet tyder ei fangstgrop som nokon skal falla i, ikkje ei lang, smal renne. Difor står det no «ei grop».",
+        "alternative": false
       }
     ]
   },
@@ -95,13 +102,20 @@
     "bookId": 19,
     "chapterId": 57,
     "verseId": 10,
-    "text": "Eg vil takka deg mellom folka, Herren. Eg vil lovsynga deg mellom nasjonane.",
+    "text": "Eg vil takka deg mellom folka, Herre. Eg vil lovsynga deg mellom nasjonane.",
     "versions": [
       {
         "text": "Eg vil takka deg mellom folka, Herre. Eg vil lovsynga deg mellom nasjonane.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'Herre' er eit vanleg val for אֲדֹנָי, men i nynorsk er tiltaleforma 'Herre' utan artikkel vanlegast i bøn/tiltale. Sidan dette er direkte tiltale, er 'Herre' eigentleg rett. Likevel kan ein vurdera 'Herren' som er meir naturleg nynorsk. Men dette er ein liten stilistisk preferanse – den noverande versjonen er akseptabel."
+      },
+      {
+        "text": "Eg vil takka deg mellom folka, Herren. Eg vil lovsynga deg mellom nasjonane.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det stod «Herren», men Gud blir tiltalt direkte her («takka deg»). I tiltale skal det vera ubunden form: «Herre».",
+        "alternative": false
       }
     ]
   },

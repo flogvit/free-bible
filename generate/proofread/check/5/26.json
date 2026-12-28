@@ -1,0 +1,79 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:30:32.178Z",
+ "signature": "73b3997c06403ab1",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 3,
+    "quote": "sverget å gi våre fedre",
+    "replacement": "sverget for våre fedre å gi oss",
+    "type": "error",
+    "reason": "Grunnteksten sier at Herren sverget for fedrene å gi landet til «oss» (לָתֶת לָנוּ), men «oss» er utelatt og fedrene er gjort til mottakere."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "all landjorda",
+    "replacement": "all grøda på jorda",
+    "type": "error",
+    "reason": "Grunnteksten har «all frukta av jorda»; «frukt/grøde» er utelate, og «landjorda» tyder fast land, ikkje åkerjord."
+   },
+   {
+    "verseId": 3,
+    "quote": "svor å gje fedrane våre",
+    "replacement": "svor for fedrane våre å gje oss",
+    "type": "error",
+    "reason": "Grunnteksten seier at Herren svor for fedrane å gje landet til oss; «oss» er utelate, og fedrane er feilaktig gjorde til mottakarar."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "av all landjorda",
+    "replacement": "av all frukta av jorda",
+    "type": "error",
+    "reason": "Grunnteksten har «all frukt av jorda» (כָּל־פְּרִי הָאֲדָמָה); «frukt» er utelate, og «landjorda» tyder fastlandet, ikkje åkerjorda."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 3,
+   "confirmed": [
+    1
+   ],
+   "verse": "Du skal komme til den presten som gjør tjeneste i de dager, og si til ham: «I dag erklærer jeg for Herren, din Gud, at jeg er kommet til det landet Herren sverget for våre fedre å gi oss.»",
+   "type": "error",
+   "reason": "«sverget å gi våre fedre» utelot «oss» og gjorde fedrene til dem som skulle få landet. Grunnteksten sier at Herren sverget for fedrene å gi landet til oss.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "då skal du ta av førstegrøda av all frukta av jorda, det du haustar inn frå landet ditt som Herren din Gud gjev deg. Du skal leggja det i ei korg og gå til den staden som Herren din Gud vel ut til bustad for namnet sitt.",
+   "type": "error",
+   "reason": "«all landjorda» utelét ordet «frukt», og «landjorda» tyder fastlandet, ikkje åkerjorda. Grunnteksten har «all frukta av jorda».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    4
+   ],
+   "verse": "Du skal gå til presten som tener der i dei dagane, og seia til han: «I dag vitnar eg for Herren din Gud at eg har kome til det landet Herren svor for fedrane våre å gje oss.»",
+   "type": "error",
+   "reason": "«svor å gje fedrane våre» utelét «oss» og gjorde fedrane til dei som skulle få landet. Grunnteksten seier at Herren svor for fedrane å gje landet til oss.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:30:32.179Z",
+ "appliedSignature": "dde1dc356809a02c"
+}

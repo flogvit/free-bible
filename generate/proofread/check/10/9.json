@@ -1,0 +1,108 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:41:08.548Z",
+ "signature": "0096dfc0f66635a1",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 11,
+    "quote": "ved mitt bord",
+    "replacement": "ved Davids bord",
+    "type": "error",
+    "reason": "Setningen står utenfor anførselstegnene som fortellertekst, så «mitt» viser feilaktig til fortelleren og ikke til David."
+   },
+   {
+    "text": "nb",
+    "verseId": 11,
+    "quote": "ved mitt bord",
+    "replacement": "ved Davids bord",
+    "type": "error",
+    "reason": "Setningen står utenfor sitatet, så «mitt» viser til fortelleren; bordet er Davids (den hebraiske teksten har «mitt bord», Septuaginta «Davids bord»)."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "bordet mitt",
+    "replacement": "bordet til David",
+    "type": "error",
+    "reason": "Setninga står utanfor sitatet som forteljartekst, så «mitt» viser til feil person; bordet er kongen sitt (hebraisk har «bordet mitt» som kongeord, Septuaginta «bordet til David»)."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "sonen til herren din.»",
+    "replacement": "sonen til herren din.",
+    "type": "grammar",
+    "reason": "Talen til kongen held fram i vers 10, så sitatteiknet skal ikkje lukkast her."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "«Du skal dyrka",
+    "replacement": "Du skal dyrka",
+    "type": "grammar",
+    "reason": "Verset held fram den same talen frå vers 9, så sitatet skal ikkje opnast på nytt."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "ved bordet mitt",
+    "replacement": "ved bordet til David",
+    "type": "error",
+    "reason": "Setninga står utanfor sitatet, så «mitt» viser til forteljaren; bordet er Davids (den hebraiske teksten har «bordet mitt», Septuaginta «bordet til David»)."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 11,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Siba sa til kongen: «Din tjener skal gjøre alt slik min herre kongen befaler sin tjener.» Og Mefibosjet spiste ved Davids bord som en av kongens sønner.",
+   "type": "error",
+   "reason": "«ved mitt bord» sto utenfor sitatet, slik at bordet så ut til å være fortellerens. Bordet er Davids; den hebraiske teksten har «mitt bord», mens Septuaginta har «Davids bord», som følges her.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    3
+   ],
+   "verse": "Så kalla kongen på Siba, tenaren til Saul, og sa til han: «Alt som høyrde til Saul og heile huset hans, har eg gjeve til sonen til herren din.",
+   "type": "grammar",
+   "reason": "Sitatet vart lukka etter «sonen til herren din.», men talen til kongen held fram i vers 10.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    4
+   ],
+   "verse": "Du skal dyrka jorda for han, du og sønene dine og tenarane dine, og du skal føra avlinga inn, så sonen til herren din kan ha mat å eta. Men Mefiboset, sonen til herren din, skal alltid eta ved bordet mitt.» Siba hadde femten søner og tjue tenarar.",
+   "type": "grammar",
+   "reason": "Sitatet vart opna på nytt før «Du skal dyrka», men verset held fram den same talen frå vers 9.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Siba sa til kongen: «Alt det herren min, kongen, byd tenaren sin, skal tenaren din gjera.» Og Mefiboset åt ved bordet til David som ein av sønene til kongen.",
+   "type": "error",
+   "reason": "«ved bordet mitt» stod utanfor sitatet, slik at bordet såg ut til å vera forteljaren sitt. Bordet er David sitt; den hebraiske teksten har «bordet mitt», medan Septuaginta har «bordet til David», som er følgd her.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:41:08.550Z",
+ "appliedSignature": "fa7cf7e1e8d704b5"
+}

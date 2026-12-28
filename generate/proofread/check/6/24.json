@@ -1,0 +1,80 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:33:56.982Z",
+ "signature": "7bab1d3343034795",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 22,
+    "quote": "mot dere selv at dere har valgt",
+    "replacement": "mot dere selv på at dere har valgt",
+    "type": "grammar",
+    "reason": "Preposisjonen «på» mangler: det heter å være vitne på at noe har skjedd, ikke «vitner at»."
+   },
+   {
+    "verseId": 27,
+    "quote": "et vitne blant oss",
+    "replacement": "et vitne mot oss",
+    "type": "error",
+    "reason": "Det hebraiske uttrykket betyr «vitne mot oss», samme konstruksjon som er gjengitt «mot dere» senere i verset og i vers 22."
+   },
+   {
+    "text": "nb",
+    "verseId": 30,
+    "quote": "fjellland",
+    "replacement": "fjelland",
+    "type": "grammar",
+    "reason": "Feil skrivemåte: tre like konsonanter trekkes sammen til to i sammensetningen «fjelland»."
+   },
+   {
+    "text": "nb",
+    "verseId": 33,
+    "quote": "fjellland",
+    "replacement": "fjelland",
+    "type": "grammar",
+    "reason": "Feil skrivemåte: tre like konsonanter trekkes sammen til to i sammensetningen «fjelland»."
+   }
+  ],
+  "nn": []
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 22,
+   "confirmed": [
+    1
+   ],
+   "verse": "Da sa Josva til folket: «Dere er vitner mot dere selv på at dere har valgt Herren og vil tjene ham.» De svarte: «Ja, vi er vitner.»",
+   "type": "grammar",
+   "reason": "I «vitner mot dere selv at dere har valgt» manglet preposisjonen «på». Det heter å være vitne på at noe har skjedd.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 30,
+   "confirmed": [
+    3
+   ],
+   "verse": "De gravla ham på hans arveområde i Timnat-Serah i Efraims fjelland, nord for Gaasj-fjellet.",
+   "type": "grammar",
+   "reason": "«fjellland» var feil skrevet. Tre like konsonanter blir til to i sammensetninger, så ordet skrives «fjelland».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 33,
+   "confirmed": [
+    4
+   ],
+   "verse": "Også Elasar, Arons sønn, døde. De gravla ham i Gibat-Pinhas, som var gitt til hans sønn Pinhas, i Efraims fjelland.",
+   "type": "grammar",
+   "reason": "«fjellland» var feil skrevet. Tre like konsonanter blir til to i sammensetninger, så ordet skrives «fjelland».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 27: «et vitne blant oss» → «et vitne mot oss»: Det hebraiske uttrykket betyr «vitne mot oss», samme konstruksjon som er gjengitt «mot dere» senere i verset og i vers 22."
+ ],
+ "appliedAt": "2026-12-28T14:33:56.984Z",
+ "appliedSignature": "ed40839e83d5f8e5"
+}

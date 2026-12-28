@@ -41,13 +41,20 @@
     "bookId": 13,
     "chapterId": 10,
     "verseId": 4,
-    "text": "Da sa Saul til sin våpendrager: «Dra sverdet ditt og gjennombor meg, så ikke disse uomskårne kommer og farer ille med meg.» Men våpendrageren ville ikke, for han var redd. Da grep Saul selv sverdet og kastet seg over det.",
+    "text": "Da sa Saul til sin våpendrager: «Dra sverdet ditt og gjennombor meg, så ikke disse uomskårne kommer og farer ille med meg.» Men våpendrageren ville ikke, for han var svært redd. Da grep Saul selv sverdet og kastet seg over det.",
     "versions": [
       {
         "text": "Da sa Saul til sin våpendrager: «Dra sverdet ditt og stikk meg ned, så ikke disse uomskårne kommer og farer ille med meg.» Men våpendrageren ville ikke, for han var redd. Da grep Saul selv sverdet og kastet seg over det.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske verbet דקר betyr 'gjennombore/stikke igjennom', som er sterkere enn bare 'stikke ned'. 'Gjennombor meg' er mer presist og formidler den desperate handlingen bedre."
+      },
+      {
+        "text": "Da sa Saul til sin våpendrager: «Dra sverdet ditt og gjennombor meg, så ikke disse uomskårne kommer og farer ille med meg.» Men våpendrageren ville ikke, for han var redd. Da grep Saul selv sverdet og kastet seg over det.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For han var redd» utelot forsterkningen i den hebraiske teksten, som sier at våpendrageren var «svært» redd.",
+        "alternative": false
       }
     ]
   },

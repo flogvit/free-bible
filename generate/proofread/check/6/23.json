@@ -1,0 +1,125 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:33:58.995Z",
+ "signature": "beb31293de8afd0b",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 1,
+    "quote": "høyt opp i årene",
+    "replacement": "høyt oppe i årene",
+    "type": "grammar",
+    "reason": "Uttrykket beskriver en tilstand og krever påstedsformen «oppe», ikke retningsformen «opp»."
+   },
+   {
+    "verseId": 2,
+    "quote": "høyt opp i årene",
+    "replacement": "høyt oppe i årene",
+    "type": "grammar",
+    "reason": "Uttrykket beskriver en tilstand og krever påstedsformen «oppe», ikke retningsformen «opp»."
+   },
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "og høyt opp i årene",
+    "replacement": "og kommet høyt opp i årene",
+    "type": "grammar",
+    "reason": "Retningsordet «opp» krever et bevegelsesverb; «var blitt høyt opp i årene» er ikke korrekt norsk."
+   },
+   {
+    "text": "nb",
+    "verseId": 2,
+    "quote": "og høyt opp i årene",
+    "replacement": "og kommet høyt opp i årene",
+    "type": "grammar",
+    "reason": "Retningsordet «opp» krever et bevegelsesverb; «er blitt høyt opp i årene» er ikke korrekt norsk."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "vik av frå han",
+    "replacement": "vik av frå henne",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «lovbok», som er hokjønn, og må då heita «henne» (eller «ho»), ikkje «han»."
+   },
+   {
+    "verseId": 7,
+    "quote": "Tena dei ikkje",
+    "replacement": "Ten dei ikkje",
+    "type": "grammar",
+    "reason": "Imperativ av «tena» heiter «ten»; «tena» er infinitiv."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "vik av frå han",
+    "replacement": "vik av frå ho",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «lovbok», som er hokjønn, og skal derfor være «ho», ikke «han»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "Tena dei ikkje",
+    "replacement": "Ten dei ikkje",
+    "type": "grammar",
+    "reason": "Imperativ av «tena» er «ten»; «tena» er infinitiv."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    2
+   ],
+   "verse": "Lang tid etter at Herren hadde gitt Israel ro fra alle fiendene rundt omkring, og Josva var blitt gammel og kommet høyt opp i årene,",
+   "type": "grammar",
+   "reason": "I «var blitt gammel og høyt opp i årene» manglet verbet som retningsordet «opp» krever. Det heter «kommet høyt opp i årene».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 2,
+   "confirmed": [
+    4
+   ],
+   "verse": "kalte Josva til seg hele Israel, deres eldste, overhoder, dommere og tilsynsmenn, og sa til dem: «Jeg er blitt gammel og kommet høyt opp i årene.",
+   "type": "grammar",
+   "reason": "I «er blitt gammel og høyt opp i årene» manglet verbet som retningsordet «opp» krever. Det heter «kommet høyt opp i årene».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    5
+   ],
+   "verse": "Ver då svært støe til å halda og gjera alt som står skrive i Mose lovbok, så de ikkje vik av frå henne, korkje til høgre eller til venstre.",
+   "type": "grammar",
+   "reason": "«Han» i «vik av frå han» viste til «lovbok», som er hokjønn. Pronomenet må difor vera «henne».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Gå ikkje inn til desse folka som er att hos dykk. Nemn ikkje namna på gudane deira, og sver ikkje ved dei. Ten dei ikkje og bøy dykk ikkje for dei.",
+   "type": "grammar",
+   "reason": "«Tena» i «Tena dei ikkje» er infinitiv, men setninga er eit påbod. Imperativen heiter «ten».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 1: «høyt opp i årene» → «høyt oppe i årene»: Uttrykket beskriver en tilstand og krever påstedsformen «oppe», ikke retningsformen «opp».",
+  "nb 2: «høyt opp i årene» → «høyt oppe i årene»: Uttrykket beskriver en tilstand og krever påstedsformen «oppe», ikke retningsformen «opp».",
+  "nn 6: «vik av frå han» → «vik av frå ho»: Pronomenet viser til «lovbok», som er hokjønn, og skal derfor være «ho», ikke «han»."
+ ],
+ "appliedAt": "2026-12-28T14:33:58.996Z",
+ "appliedSignature": "c1a64553345e8cff"
+}

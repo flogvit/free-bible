@@ -1,0 +1,62 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:42:21.617Z",
+ "signature": "2131d0aa3de78c86",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 1,
+    "quote": "to esel, lastet med",
+    "replacement": "to esel med sal på, lastet med",
+    "type": "error",
+    "reason": "Grunnteksten sier at eslene var salet (חֲבֻשִׁים), men dette er utelatt i oversettelsen."
+   },
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "to esel, lastet med",
+    "replacement": "to esler som var salet og lastet med",
+    "type": "error",
+    "reason": "Grunnteksten sier at eslene var salet (חֲבֻשִׁים), og dette er utelatt; dessuten heter flertall av «esel» «esler» på bokmål."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 21,
+    "quote": "dei han lét att for å",
+    "replacement": "dei han lét vera att for å",
+    "type": "error",
+    "reason": "«Lét att» tyder «lukka» på nynorsk; grunnteksten seier at han lét medkonene bli verande att for å ta vare på huset."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1
+   ],
+   "verse": "Da David hadde kommet et lite stykke forbi toppen, kom Siba, Mefibosjets tjener, ham i møte. Han hadde med seg to esel som var salet og lastet med to hundre brød, hundre rosinkaker, hundre sommerfrukter og en skinnsekk med vin.",
+   "type": "error",
+   "reason": "Grunnteksten sier at eslene var salet, men den gamle teksten sa bare «to esel, lastet med». Salene hører med, for eslene skulle være ridedyr for kongens hus.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    3
+   ],
+   "verse": "Ahitofel svara Absalom: «Gå inn til medkonene til far din, dei han lét vera att for å ta vare på huset. Då skal heile Israel høyra at du har gjort deg forhatt hos far din, og alle som er med deg, skal få styrkt motet.»",
+   "type": "error",
+   "reason": "«Lét att» tyder til vanleg «lukka» på nynorsk. Grunnteksten seier at David lét medkonene vera att for å ta vare på huset.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 1: «to esel, lastet med» → «to esler som var salet og lastet med»: Grunnteksten sier at eslene var salet (חֲבֻשִׁים), og dette er utelatt; dessuten heter flertall av «esel» «esler» på bokmål."
+ ],
+ "appliedAt": "2026-12-28T14:42:21.620Z",
+ "appliedSignature": "8065cd8fa1f4379d"
+}

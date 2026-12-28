@@ -1,0 +1,136 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:10:32.934Z",
+ "signature": "e2311a859b345726",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 46,
+    "quote": "gnageren",
+    "replacement": "gresshoppelarvene",
+    "type": "error",
+    "reason": "Hebraisk «chasil» er et gresshoppeinsekt, mens «gnager» på dagens bokmål betyr et pattedyr som mus eller rotte."
+   },
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "ørkenen?»",
+    "replacement": "ørkenen?",
+    "type": "grammar",
+    "reason": "Sitatet fortsetter i vers 20 og skal ikke lukkes her."
+   },
+   {
+    "text": "nb",
+    "verseId": 20,
+    "quote": "«Se, han",
+    "replacement": "Se, han",
+    "type": "grammar",
+    "reason": "Talen fra vers 19 fortsetter uten avbrudd, så sitatet skal ikke åpnes på nytt."
+   },
+   {
+    "text": "nb",
+    "verseId": 46,
+    "quote": "gnageren",
+    "replacement": "larvene",
+    "type": "error",
+    "reason": "Hebraisk «chasil» er et gresshoppe- eller larveinsekt, mens «gnager» på dagens bokmål betyr et pattedyr som mus eller rotte."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 16,
+    "quote": "klippen",
+    "replacement": "klippa",
+    "type": "grammar",
+    "reason": "«Klippe» er hokjønn på nynorsk, så bunden form er «klippa»; «klippen» er bokmålsform."
+   },
+   {
+    "verseId": 61,
+    "quote": "si herlegdom",
+    "replacement": "sin herlegdom",
+    "type": "grammar",
+    "reason": "«Herlegdom» er hankjønn, så eigedomsordet skal vera «sin», ikkje «si»."
+   },
+   {
+    "text": "nn",
+    "verseId": 61,
+    "quote": "si herlegdom",
+    "replacement": "sin herlegdom",
+    "type": "grammar",
+    "reason": "«Herlegdom» er hankjønn og skal ha eigedomsordet «sin»."
+   },
+   {
+    "text": "nn",
+    "verseId": 71,
+    "quote": "følgja sauene",
+    "replacement": "følgja søyene med lam",
+    "type": "error",
+    "reason": "Grunnteksten har «alot», søyer som gir die, og denne presiseringen er utelatt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    1
+   ],
+   "verse": "De talte mot Gud og sa: «Kan Gud dekke bord i ørkenen?",
+   "type": "grammar",
+   "reason": "Talen fortsetter i vers 20, men anførselstegnet ble lukket allerede etter «ørkenen?». Sitatet skal først lukkes i slutten av vers 20.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 20,
+   "confirmed": [
+    2
+   ],
+   "verse": "Se, han slo på klippen så vannet fløt og bekkene strømmet. Men kan han også gi brød? Kan han skaffe kjøtt til sitt folk?»",
+   "type": "grammar",
+   "reason": "Verset fortsetter talen fra vers 19, men sitatet ble åpnet på nytt foran «Se, han». Den samme talen skal bare åpnes én gang.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 46,
+   "confirmed": [
+    4
+   ],
+   "verse": "Han ga larvene deres grøde og gresshoppene frukten av deres arbeid.",
+   "type": "error",
+   "reason": "«Gnageren» forstås i dag som et pattedyr, som mus eller rotte. Det hebraiske ordet betegner et insekt som eter opp avlingen, en gresshoppe eller larve.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 61,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Han let si makt førast bort i fangenskap og sin herlegdom i fiendens hand.",
+   "type": "grammar",
+   "reason": "«Herlegdom» er hankjønn, så «si herlegdom» var feil bøying. Det skal heita «sin herlegdom».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 71,
+   "confirmed": [
+    8
+   ],
+   "verse": "Frå å følgja søyene med lam henta han han til å vera hyrding for Jakob, folket hans, og for Israel, arven hans.",
+   "type": "error",
+   "reason": "«Sauene» utelét noko grunnteksten seier. Det hebraiske ordet gjeld søyer som gjev die, altså søyer med lam.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [
+  "nb 46: «gnageren» → «gresshoppelarvene»: Hebraisk «chasil» er et gresshoppeinsekt, mens «gnager» på dagens bokmål betyr et pattedyr som mus eller rotte.",
+  "nn 16: «klippen» → «klippa»: «Klippe» er hokjønn på nynorsk, så bunden form er «klippa»; «klippen» er bokmålsform."
+ ],
+ "appliedAt": "2026-12-28T15:10:32.935Z",
+ "appliedSignature": "872f7f0100768eef"
+}

@@ -1,0 +1,88 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:14:22.501Z",
+ "signature": "fb60a61a96fe30d1",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 17,
+    "quote": "sin hagl",
+    "replacement": "sitt hagl",
+    "type": "grammar",
+    "reason": "«Hagl» er intetkjønn i bokmål, så eiendomsordet skal være «sitt»."
+   },
+   {
+    "verseId": 18,
+    "quote": "smelter det",
+    "replacement": "smelter dem",
+    "type": "error",
+    "reason": "Hebraisk har flertall («smelter dem», om snø, rim og hagl), mens «det» her viser tilbake til «sitt ord»."
+   },
+   {
+    "text": "nb",
+    "verseId": 17,
+    "quote": "sin hagl",
+    "replacement": "sitt hagl",
+    "type": "grammar",
+    "reason": "«Hagl» (nedbør) er intetkjønn på bokmål, så eiendomsordet må være «sitt»."
+   },
+   {
+    "text": "nb",
+    "verseId": 18,
+    "quote": "smelter det",
+    "replacement": "smelter dem",
+    "type": "error",
+    "reason": "Grunnteksten har flertall «dem» (snøen, rimet og haglet), mens «det» får setningen til å si at han smelter sitt eget ord."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 10,
+    "quote": "leggjene",
+    "replacement": "leggane",
+    "type": "grammar",
+    "reason": "«Legg» er hankjønn og heiter «leggane» i bunden form fleirtal; «leggjene» med j er ikkje lenger offisiell nynorsk."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 17,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Han kaster sitt hagl som brødbiter. Hvem kan holde stand mot hans kulde?",
+   "type": "grammar",
+   "reason": "«Hagl» er intetkjønn, så «sin hagl» var feil bøyning. Det skal hete «sitt hagl».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 18,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Han sender sitt ord og smelter dem, han lar sin vind blåse, og vannet strømmer.",
+   "type": "error",
+   "reason": "Grunnteksten har flertall, «smelter dem», om snøen, rimet og haglet i versene foran. Med «smelter det» så det ut som om Gud smelter sitt eget ord.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    5
+   ],
+   "verse": "Han gleder seg ikkje over krafta til hesten, han har ikkje hugnad i leggane til mannen.",
+   "type": "grammar",
+   "reason": "«Leggjene» er ikkje ei gyldig form i nynorsk. «Legg» er hankjønn og heiter «leggane» i bunden form fleirtal.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:14:22.509Z",
+ "appliedSignature": "fafcd4f54042c7ff"
+}

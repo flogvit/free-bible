@@ -1,0 +1,104 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:01:00.622Z",
+ "signature": "0e9b9f6d190891dc",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 18,
+    "quote": "du vil grave deg ned og legge deg",
+    "replacement": "du vil se deg omkring og legge deg",
+    "type": "error",
+    "reason": "Verbet חָפַר betyr her å speide eller se seg om, ikke å grave seg ned."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "den er dobbelt i innsikt",
+    "replacement": "han er dobbel i innsikt",
+    "type": "grammar",
+    "reason": "«Visdomen» er hankjønn, så pronomenet skal vera «han» og adjektivet «dobbel», ikkje inkjekjønnsforma «dobbelt»."
+   },
+   {
+    "verseId": 14,
+    "quote": "driv det bort",
+    "replacement": "driv han bort",
+    "type": "grammar",
+    "reason": "«Urett» er hankjønn og skal visast til med «han», ikkje «det»."
+   },
+   {
+    "verseId": 15,
+    "quote": "lyfte",
+    "replacement": "lyfta",
+    "type": "grammar",
+    "reason": "Teksten bruker elles a-infinitiv (gløyma, reisa, kvila), og nynorsknormalen krev at infinitivsendinga er gjennomført."
+   },
+   {
+    "verseId": 20,
+    "quote": "det siste andedrag",
+    "replacement": "det siste andedraget",
+    "type": "grammar",
+    "reason": "Nynorsk krev dobbel bestemming etter «det siste», så substantivet skal stå i bunden form."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "for den er dobbelt i innsikt",
+    "replacement": "for visdomen er dobbel i innsikt",
+    "type": "grammar",
+    "reason": "«Visdom» er hankjønn og kan ikke vises til med «den», og adjektivet skal ha hankjønnsformen «dobbel»; substantivet gjentas fordi «han» ville blitt forstått som Gud."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "så driv det bort",
+    "replacement": "så driv han bort",
+    "type": "grammar",
+    "reason": "«Urett» er hankjønn på nynorsk, så pronomenet skal være «han», ikke «det»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "lyfte",
+    "replacement": "lyfta",
+    "type": "grammar",
+    "reason": "Teksten bruker ellers a-infinitiv (gjera, visa, reisa, frykta), og infinitivsendingen skal være konsekvent."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "det siste andedrag",
+    "replacement": "det siste andedraget",
+    "type": "grammar",
+    "reason": "Nynorsk krever dobbel bestemming etter «det siste», altså «andedraget»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Men auga til dei ugudlege skal tærast bort, kvar utveg er stengd for dei, og vona deira er som det siste andedraget.",
+   "type": "grammar",
+   "reason": "I «det siste andedrag» stod substantivet i ubunden form. Etter «det siste» skal det på nynorsk stå i bunden form: «det siste andedraget».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 18: «du vil grave deg ned og legge deg» → «du vil se deg omkring og legge deg»: Verbet חָפַר betyr her å speide eller se seg om, ikke å grave seg ned.",
+  "nn 6: «den er dobbelt i innsikt» → «han er dobbel i innsikt»: «Visdomen» er hankjønn, så pronomenet skal vera «han» og adjektivet «dobbel», ikkje inkjekjønnsforma «dobbelt».",
+  "nn 6: «for den er dobbelt i innsikt» → «for visdomen er dobbel i innsikt»: «Visdom» er hankjønn og kan ikke vises til med «den», og adjektivet skal ha hankjønnsformen «dobbel»; substantivet gjentas fordi «han» ville blitt forstått som Gud.",
+  "nn 14: «driv det bort» → «driv han bort»: «Urett» er hankjønn og skal visast til med «han», ikkje «det».",
+  "nn 14: «så driv det bort» → «så driv han bort»: «Urett» er hankjønn på nynorsk, så pronomenet skal være «han», ikke «det».",
+  "nn 15: «lyfte» → «lyfta»: Teksten bruker elles a-infinitiv (gløyma, reisa, kvila), og nynorsknormalen krev at infinitivsendinga er gjennomført.",
+  "nn 15: «lyfte» → «lyfta»: Teksten bruker ellers a-infinitiv (gjera, visa, reisa, frykta), og infinitivsendingen skal være konsekvent."
+ ],
+ "appliedAt": "2026-12-28T15:01:00.623Z",
+ "appliedSignature": "61d0690b750972a2"
+}

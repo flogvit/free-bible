@@ -1,0 +1,98 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:01:11.040Z",
+ "signature": "44c0db2c246e3814",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 8,
+    "quote": "utmargring",
+    "replacement": "utmagring",
+    "type": "grammar",
+    "reason": "Skrivefeil: ordet heter «utmagring» (av «mager»), ikke «utmargring»."
+   },
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "utmargring",
+    "replacement": "avmagring",
+    "type": "grammar",
+    "reason": "«Utmargring» er ikke et norsk ord; det skal være «avmagring»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 16,
+    "quote": "er hovne og raudt",
+    "replacement": "er hove og raudt",
+    "type": "grammar",
+    "reason": "«Andletet» er inkjekjønn eintal, så adjektivet «hoven» må stå i inkjekjønn («hove»), ikkje i fleirtal («hovne»)."
+   },
+   {
+    "verseId": 20,
+    "quote": "gret",
+    "replacement": "græt",
+    "type": "grammar",
+    "reason": "«Gret» er preteritum av «gråta»; saman med presensforma «spottar» skal det vera presens, som heiter «græt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "hovne og raudt",
+    "replacement": "hove og raudt",
+    "type": "grammar",
+    "reason": "«Andletet» er inkjekjønn eintal, så partisippet skal vera «hove», ikkje fleirtalsforma «hovne»."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "auget mitt gret",
+    "replacement": "auget mitt græt",
+    "type": "grammar",
+    "reason": "Presens av «gråta» er «græt»; «gret» er preteritum og passar ikkje saman med presensforma «spottar»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 8,
+   "confirmed": [
+    2
+   ],
+   "verse": "Du har grepet meg fast, og det er blitt et vitne. Min avmagring reiser seg mot meg og anklager meg i ansiktet.",
+   "type": "grammar",
+   "reason": "«Utmargring» var en skrivefeil og er ikke et norsk ord. Det rette ordet er «avmagring».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Andletet mitt er hove og raudt av gråt, og dødens skugge ligg over augneloka mine.",
+   "type": "grammar",
+   "reason": "«Andletet» er inkjekjønn eintal, men «hovne» er fleirtal. Rett form er «hove», slik «raudt» òg står i inkjekjønn.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Venene mine spottar meg, men auget mitt græt til Gud.",
+   "type": "grammar",
+   "reason": "«Gret» er fortidsforma av «gråta» og passa ikkje saman med «spottar», som står i notid. Notidsforma er «græt».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 8: «utmargring» → «utmagring»: Skrivefeil: ordet heter «utmagring» (av «mager»), ikke «utmargring»."
+ ],
+ "appliedAt": "2026-12-28T15:01:11.047Z",
+ "appliedSignature": "3fc5033187c28c35"
+}

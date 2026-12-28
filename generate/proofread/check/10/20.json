@@ -1,0 +1,109 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:43:03.929Z",
+ "signature": "6dc625076f7d77cd",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 15,
+    "quote": "beleiringsramp",
+    "replacement": "beleiringsrampe",
+    "type": "grammar",
+    "reason": "Feilstavet: substantivet heter «rampe», mens «ramp» betyr pøbel."
+   },
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "hadde han et sverd",
+    "replacement": "hadde han et belte med et sverd",
+    "type": "error",
+    "reason": "Beltet (חֲגוֹר) som sverdet var festet til, er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "beleiringsramp",
+    "replacement": "beleiringsrampe",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet heter «rampe», altså «beleiringsrampe»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 14,
+    "quote": "bikritane",
+    "replacement": "bikrittane",
+    "type": "grammar",
+    "reason": "Feilstaving: folkenamn på -itt har dobbel t i nynorsk, jf. «israelittane» i vers 2."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "bikritane",
+    "replacement": "berittane",
+    "type": "error",
+    "reason": "Originalen har הַבֵּרִים, altså berittane, ikkje bikritane."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "skribent",
+    "replacement": "riksskrivar",
+    "type": "error",
+    "reason": "סֹפֵר er her eit embete ved hoffet, medan «skribent» tyder ein som skriv artiklar eller bøker."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 8,
+   "confirmed": [
+    1
+   ],
+   "verse": "Da de var ved den store steinen i Gibeon, kom Amasa dem i møte. Joab var kledd i sin kappe som han hadde på seg, og over den hadde han et belte med et sverd i slire festet ved hoften. Da han gikk frem, falt sverdet ut.",
+   "type": "error",
+   "reason": "«hadde han et sverd» utelot beltet som grunnteksten nevner. Sverdet hang i et belte som Joab hadde utenpå kappen.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "De kom og beleiret ham i Abel-Bet-Maaka. De kastet opp en beleiringsrampe mot byen, som sto mot yttermuren. Alt folket som var med Joab, arbeidet med å rive ned muren.",
+   "type": "grammar",
+   "reason": "«beleiringsramp» var feilstavet. Ordet heter «rampe», altså «beleiringsrampe».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    4
+   ],
+   "verse": "Sjeba fór gjennom alle stammane i Israel til Abel-Bet-Maaka. Og alle bikrittane samla seg og følgde han dit.",
+   "type": "grammar",
+   "reason": "«bikritane» var feilstava. Folkenamn på -itt har dobbel t, slik som «israelittane» i vers 2.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    6
+   ],
+   "verse": "Sjeva var riksskrivar. Sadok og Abjatar var prestar.",
+   "type": "error",
+   "reason": "«skribent» tyder ein som skriv artiklar eller bøker. Grunnteksten nemner her eit embete hos kongen, skrivaren for riket.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 14: «bikritane» → «berittane»: Originalen har הַבֵּרִים, altså berittane, ikkje bikritane."
+ ],
+ "appliedAt": "2026-12-28T14:43:03.931Z",
+ "appliedSignature": "4b953822abb5253d"
+}

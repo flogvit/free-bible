@@ -1,0 +1,80 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:26:39.217Z",
+ "signature": "1ce84e38281cf9f7",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 11,
+    "quote": "grådig av natur",
+    "replacement": "grådige av natur",
+    "type": "grammar",
+    "reason": "Adjektivet må stå i flertall fordi det retter seg etter «disse hundene»."
+   },
+   {
+    "text": "nb",
+    "verseId": 11,
+    "quote": "grådig av natur",
+    "replacement": "grådige av natur",
+    "type": "grammar",
+    "reason": "Adjektivet må stå i flertall fordi subjektet er «disse hundene»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 10,
+    "quote": "gjø",
+    "replacement": "gøy",
+    "type": "grammar",
+    "reason": "«Gjø» om hundelyd er bokmål; på nynorsk heiter verbet «gøy»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "gjø",
+    "replacement": "gøy",
+    "type": "grammar",
+    "reason": "«Gjø» er bokmålsform; på nynorsk heter verbet «gøy»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "gråuge",
+    "replacement": "grådige",
+    "type": "grammar",
+    "reason": "«Gråuge» er ikke et ord i nynorsk rettskriving; riktig form er «grådige»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 11,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Og disse hundene er grådige av natur, de blir aldri mette. De er gjetere som ikke forstår noe. De har alle vendt seg til sin egen vei, hver eneste en søker sin egen vinning.",
+   "type": "grammar",
+   "reason": "I «disse hundene er grådig av natur» sto adjektivet i entall. Det skal stå i flertall, «grådige», fordi det retter seg etter «disse hundene».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    5
+   ],
+   "verse": "Og hundane er grådige, dei kjenner ikkje mettnad. Dei er gjetarar som ikkje forstår noko. Alle har dei vendt seg til sin eigen veg, kvar einaste ein søkjer vinning for seg sjølv.",
+   "type": "grammar",
+   "reason": "Forma «gråuge» finst ikkje i nynorsk rettskriving. Rett fleirtalsform er «grådige».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 10: «gjø» → «gøy»: «Gjø» om hundelyd er bokmål; på nynorsk heiter verbet «gøy».",
+  "nn 10: «gjø» → «gøy»: «Gjø» er bokmålsform; på nynorsk heter verbet «gøy»."
+ ],
+ "appliedAt": "2026-12-28T15:26:39.219Z",
+ "appliedSignature": "454aefeaf7eac023"
+}

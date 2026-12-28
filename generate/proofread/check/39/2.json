@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:48:28.231Z",
+ "signature": "0d0372773b2f8202",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "saman med det",
+    "replacement": "saman med møka",
+    "type": "grammar",
+    "reason": "«Møk» er hokjønn, så «det» viser ikkje rett tilbake til substantivet."
+   },
+   {
+    "verseId": 11,
+    "quote": "avskyelege ting er gjort",
+    "replacement": "avskyelege ting er gjorde",
+    "type": "grammar",
+    "reason": "Partisippet av «gjera» skal samsvarsbøyast i fleirtal etter «er»: tinga er gjorde."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "saman med det",
+    "replacement": "saman med henne",
+    "type": "grammar",
+    "reason": "«Møk» er hokjønn på nynorsk, så pronomenet må være «henne», ikke «det»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "avskyelege ting er gjort",
+    "replacement": "avskyelege ting er gjorde",
+    "type": "grammar",
+    "reason": "Partisippet av «gjera» skal samsvarsbøyes med flertallssubjektet «ting» etter «er»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Juda har vore trulaus, og avskyelege ting er gjorde i Israel og i Jerusalem. For Juda har vanhelga heilagdomen til Herren, som han elskar, og har gifta seg med dotter til ein framand gud.",
+   "type": "grammar",
+   "reason": "I «avskyelege ting er gjort» stod partisippet i eintal, endå «ting» er fleirtal her. Etter «er» skal det samsvarsbøyast: «er gjorde».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 3: «saman med det» → «saman med møka»: «Møk» er hokjønn, så «det» viser ikkje rett tilbake til substantivet.",
+  "nn 3: «saman med det» → «saman med henne»: «Møk» er hokjønn på nynorsk, så pronomenet må være «henne», ikke «det»."
+ ],
+ "appliedAt": "2026-12-28T15:48:28.232Z",
+ "appliedSignature": "0196b59895855931"
+}

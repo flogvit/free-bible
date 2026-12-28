@@ -1,0 +1,82 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:52:12.395Z",
+ "signature": "ae49ebdbd9c098db",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "Slik stod Johannes fram",
+    "replacement": "Slik stod døyparen Johannes fram",
+    "type": "error",
+    "reason": "Tilnavnet «døyparen» (ὁ βαπτίζων) er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "Dei vedkjende syndene sine",
+    "replacement": "Dei vedkjende seg syndene sine",
+    "type": "grammar",
+    "reason": "Verbet «vedkjenne» er refleksivt i denne betydningen og krever «seg»."
+   },
+   {
+    "text": "nn",
+    "verseId": 38,
+    "quote": "dei andre landsbyane",
+    "replacement": "dei næraste landsbyane",
+    "type": "error",
+    "reason": "Grunnteksten har ἐχομένας, «nærliggende», ikke «andre»."
+   },
+   {
+    "text": "nn",
+    "verseId": 42,
+    "quote": "spedalsken",
+    "replacement": "spedalskdomen",
+    "type": "grammar",
+    "reason": "«Spedalsk» er et adjektiv, og substantivformen «spedalsken» finnes ikke i nynorsk."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 4,
+   "confirmed": [
+    1
+   ],
+   "verse": "Slik stod døyparen Johannes fram i øydemarka og forkynte ein omvendingsdåp til forlating for syndene.",
+   "type": "error",
+   "reason": "«Slik stod Johannes fram» utelét at Johannes døypte. Grunnteksten kallar han «døyparen».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    2
+   ],
+   "verse": "Heile Judea og alle i Jerusalem drog ut til han. Dei vedkjende seg syndene sine og vart døypte av han i Jordanelva.",
+   "type": "grammar",
+   "reason": "I «Dei vedkjende syndene sine» mangla ordet «seg». Det heiter å vedkjenna seg noko.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 38,
+   "confirmed": [
+    3
+   ],
+   "verse": "Han svara: «Lat oss gå vidare til dei næraste landsbyane, så eg kan forkynna der òg. Det er difor eg er komen.»",
+   "type": "error",
+   "reason": "«dei andre landsbyane» fekk ikkje fram at det er tale om landsbyane like i nærleiken, slik grunnteksten seier.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 42: «spedalsken» → «spedalskdomen»: «Spedalsk» er et adjektiv, og substantivformen «spedalsken» finnes ikke i nynorsk."
+ ],
+ "appliedAt": "2026-12-28T15:52:12.396Z",
+ "appliedSignature": "c95f47d73a286d5d"
+}

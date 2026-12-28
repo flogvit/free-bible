@@ -1,0 +1,115 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:06:23.930Z",
+ "signature": "33b63a8052946c2c",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 6,
+    "quote": "nå ham",
+    "replacement": "nå dem",
+    "type": "grammar",
+    "reason": "Pronomenet viser til flertallet «alle gudfryktige» og må derfor stå i flertall, «dem», ikke entall «ham»."
+   },
+   {
+    "text": "nb",
+    "verseId": 6,
+    "quote": "ikke nå ham",
+    "replacement": "ikke nå dem",
+    "type": "grammar",
+    "reason": "Pronomenet viser til flertallsleddet «alle gudfryktige» og må stå i flertall."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "alle som er trufaste",
+    "replacement": "kvar den som er trufast",
+    "type": "grammar",
+    "reason": "Fleirtalet «alle som er trufaste» samsvarar ikkje med eintalspronomenet «han» seinare i verset; grunnteksten har eintal (kvar trufast)."
+   },
+   {
+    "verseId": 7,
+    "quote": "mi skjul",
+    "replacement": "mitt skjul",
+    "type": "grammar",
+    "reason": "«Skjul» er inkjekjønn, så eigedomsordet skal vera «mitt»."
+   },
+   {
+    "verseId": 8,
+    "quote": "lære",
+    "replacement": "læra",
+    "type": "grammar",
+    "reason": "E-infinitiv er blanda med a-infinitiv («visa» i same setning, «finna» og «sanna» elles); infinitivsendinga skal vera gjennomført."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "vassflaumer",
+    "replacement": "vassflaumar",
+    "type": "grammar",
+    "reason": "«Flaum» er hankjønn og heiter «flaumar» i ubunden form fleirtal på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "ikkje nå han",
+    "replacement": "ikkje nå dei",
+    "type": "grammar",
+    "reason": "Pronomenet viser til fleirtalsleddet «alle som er trufaste» og må stå i fleirtal."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "mi skjul",
+    "replacement": "mitt skjul",
+    "type": "grammar",
+    "reason": "«Skjul» er inkjekjønn, så eigedomsordet må vera «mitt»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 6,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Derfor skal alle gudfryktige be til deg mens du er å finne. Selv om store vannflommer kommer, skal de ikke nå dem.",
+   "type": "grammar",
+   "reason": "«Nå ham» viste tilbake til flertallet «alle gudfryktige», og pronomenet må derfor stå i flertall: «dem».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Difor skal kvar den som er trufast, be til deg medan du er å finna. Når store vassflaumar kjem, skal dei ikkje nå han.",
+   "type": "grammar",
+   "reason": "Fleirtalet «alle som er trufaste» samsvara ikkje med eintalsordet «han» seinare i verset; grunnteksten har eintal. «Vassflaumer» var feil bøying, for «flaum» er hankjønn og heiter «flaumar» i fleirtal.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Du er mitt skjul, du vernar meg mot naud. Du omgjev meg med frelsesrop. Sela.",
+   "type": "grammar",
+   "reason": "«Mi skjul» hadde feil kjønn. «Skjul» er inkjekjønn, så det må heita «mitt skjul».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 6: «ikkje nå han» → «ikkje nå dei»: Pronomenet viser til fleirtalsleddet «alle som er trufaste» og må stå i fleirtal.",
+  "nn 8: «lære» → «læra»: E-infinitiv er blanda med a-infinitiv («visa» i same setning, «finna» og «sanna» elles); infinitivsendinga skal vera gjennomført."
+ ],
+ "appliedAt": "2026-12-28T15:06:23.935Z",
+ "appliedSignature": "740ee9a7934d76f6"
+}

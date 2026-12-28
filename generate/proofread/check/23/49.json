@@ -1,0 +1,141 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:26:13.728Z",
+ "signature": "f3b5b15c5f752664",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 15,
+    "quote": "Kan en kvinne",
+    "replacement": "«Kan en kvinne",
+    "type": "grammar",
+    "reason": "Herrens svar til Sion begynner her, men det åpnende anførselstegnet mangler, slik at de enkle anførselstegnene i vers 20–21 står uten ytre sitat."
+   },
+   {
+    "verseId": 15,
+    "quote": "fra hennes liv",
+    "replacement": "fra sitt liv",
+    "type": "grammar",
+    "reason": "Eiendomsordet viser tilbake til subjektet «hun» i samme setning og må være refleksivt: «sitt», ikke «hennes»."
+   },
+   {
+    "verseId": 21,
+    "quote": "Hvor kom disse fra?'",
+    "replacement": "Hvor kom disse fra?'»",
+    "type": "grammar",
+    "reason": "Herrens tale fra vers 15 slutter her, før den nye innledningen i vers 22, men det avsluttende anførselstegnet mangler."
+   },
+   {
+    "verseId": 24,
+    "quote": "den mektiges fanger",
+    "replacement": "den rettferdiges fanger",
+    "type": "error",
+    "reason": "Grunnteksten har צַדִּיק, «rettferdig», ikke ordet for «mektig» som står i første del av verset."
+   },
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "barnet fra hennes liv",
+    "replacement": "barnet fra sitt eget liv",
+    "type": "grammar",
+    "reason": "Eieren er subjektet «hun» i samme setning, så det må stå refleksivt «sitt»; «hennes» viser til en annen kvinne."
+   },
+   {
+    "text": "nb",
+    "verseId": 20,
+    "quote": "'Det er for trangt for meg, gi meg plass så jeg kan bo.'",
+    "replacement": "«Det er for trangt for meg, gi meg plass så jeg kan bo.»",
+    "type": "grammar",
+    "reason": "Enkle anførselstegn brukes bare inne i et annet sitat, og her er ikke noe ytre sitat åpnet."
+   },
+   {
+    "text": "nb",
+    "verseId": 21,
+    "quote": "'Hvem har født meg disse? Jeg var jo barnløs og ufruktbar, landflyktig og fordrevet. Hvem har fostret disse? Se, jeg var igjen alene. Hvor kom disse fra?'",
+    "replacement": "«Hvem har født meg disse? Jeg var jo barnløs og ufruktbar, landflyktig og fordrevet. Hvem har fostret disse? Se, jeg var igjen alene. Hvor kom disse fra?»",
+    "type": "grammar",
+    "reason": "Enkle anførselstegn brukes bare inne i et annet sitat, og her er ikke noe ytre sitat åpnet."
+   },
+   {
+    "text": "nb",
+    "verseId": 24,
+    "quote": "den mektiges fanger",
+    "replacement": "den rettferdiges fanger",
+    "type": "error",
+    "reason": "Grunnteksten har צַדִּיק, «rettferdig», ikke «mektig», i andre verselinje."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "mi herlegdom",
+    "replacement": "min herlegdom",
+    "type": "grammar",
+    "reason": "«Herlegdom» er hankjønn, så eigedomsordet skal vera «min», ikkje «mi»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "mi herlegdom",
+    "replacement": "min herlegdom",
+    "type": "grammar",
+    "reason": "«Herlegdom» er hankjønn på nynorsk, så eigedomsordet skal vere «min»."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "dei som ville sluka deg",
+    "replacement": "dei som slukte deg",
+    "type": "error",
+    "reason": "Grunnteksten seier «dei som slukte deg»; «ville» er lagt til og gjer handlinga til berre eit forsøk."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    1,
+    2,
+    3
+   ],
+   "verse": "«Kan en kvinne glemme sitt spedbarn, så hun ikke forbarmer seg over barnet fra sitt eget liv? Selv om de skulle glemme, vil jeg aldri glemme deg.",
+   "type": "grammar",
+   "reason": "Herrens svar til Sion begynner med «Kan en kvinne», men manglet åpnende anførselstegn. I «barnet fra hennes liv» viser eiendomsordet tilbake til «hun» og må være «sitt»; «hennes» ville peke på en annen kvinne.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 21,
+   "confirmed": [
+    5
+   ],
+   "verse": "Da skal du si i ditt hjerte: 'Hvem har født meg disse? Jeg var jo barnløs og ufruktbar, landflyktig og fordrevet. Hvem har fostret disse? Se, jeg var igjen alene. Hvor kom disse fra?'»",
+   "type": "grammar",
+   "reason": "Herrens tale, som begynner i vers 15, slutter her, men etter «Hvor kom disse fra?'» manglet det avsluttende anførselstegnet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Han sa til meg: «Du er tenaren min, Israel, gjennom deg vil eg visa min herlegdom.»",
+   "type": "grammar",
+   "reason": "«Herlegdom» er hankjønn, så «mi herlegdom» hadde feil kjønn på eigedomsordet. Det skal vera «min herlegdom».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 20: «'Det er for trangt for meg, gi meg plass så jeg kan bo.'» → ««Det er for trangt for meg, gi meg plass så jeg kan bo.»»: Enkle anførselstegn brukes bare inne i et annet sitat, og her er ikke noe ytre sitat åpnet.",
+  "nb 21: «'Hvem har født meg disse? Jeg var jo barnløs og ufruktbar, landflyktig og fordrevet. Hvem har fostret disse? Se, jeg var igjen alene. Hvor kom disse fra?'» → ««Hvem har født meg disse? Jeg var jo barnløs og ufruktbar, landflyktig og fordrevet. Hvem har fostret disse? Se, jeg var igjen alene. Hvor kom disse fra?»»: Enkle anførselstegn brukes bare inne i et annet sitat, og her er ikke noe ytre sitat åpnet.",
+  "nb 24: «den mektiges fanger» → «den rettferdiges fanger»: Grunnteksten har צַדִּיק, «rettferdig», ikke ordet for «mektig» som står i første del av verset.",
+  "nb 24: «den mektiges fanger» → «den rettferdiges fanger»: Grunnteksten har צַדִּיק, «rettferdig», ikke «mektig», i andre verselinje.",
+  "nn 19: «dei som ville sluka deg» → «dei som slukte deg»: Grunnteksten seier «dei som slukte deg»; «ville» er lagt til og gjer handlinga til berre eit forsøk."
+ ],
+ "appliedAt": "2026-12-28T15:26:13.731Z",
+ "appliedSignature": "64f2a97263c9fd0a"
+}

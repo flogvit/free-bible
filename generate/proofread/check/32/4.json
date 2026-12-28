@@ -1,0 +1,51 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:45:07.719Z",
+ "signature": "8e4013b3720c1e99",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 2,
+    "quote": "ulykken.»",
+    "replacement": "ulykken.",
+    "type": "grammar",
+    "reason": "Jonas bønn fortsetter i vers 3, så anførselstegnet skal ikke lukkes her."
+   },
+   {
+    "verseId": 3,
+    "quote": "«Så nå",
+    "replacement": "Så nå",
+    "type": "grammar",
+    "reason": "Verset fortsetter den samme replikken fra vers 2, så det skal ikke åpnes et nytt anførselstegn her."
+   }
+  ],
+  "nn": []
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 2,
+   "confirmed": [
+    1
+   ],
+   "verse": "Han ba til Herren og sa: «Å, Herre! Var det ikke dette jeg sa da jeg fortsatt var i mitt eget land? Derfor skyndte jeg meg å flykte til Tarsis. For jeg visste at du er en nådig og barmhjertig Gud, sen til vrede og rik på miskunn, en som angrer på ulykken.",
+   "type": "grammar",
+   "reason": "Anførselstegnet ble lukket etter «angrer på ulykken», men Jonas bønn fortsetter i vers 3. Talen skal først lukkes der.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 3,
+   "confirmed": [
+    2
+   ],
+   "verse": "Så nå, Herre, ta mitt liv fra meg, for det er bedre for meg å dø enn å leve.»",
+   "type": "grammar",
+   "reason": "Det sto et nytt anførselstegn foran «Så nå, Herre», men verset fortsetter bønnen som begynte i vers 2. Talen skal bare åpnes én gang.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:45:07.722Z",
+ "appliedSignature": "3c9fcdf54de91e06"
+}

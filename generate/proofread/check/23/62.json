@@ -1,0 +1,70 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:27:00.854Z",
+ "signature": "d8a9b450f102fe05",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 11,
+    "quote": "din frelser kommer",
+    "replacement": "din frelse kommer",
+    "type": "error",
+    "reason": "Grunnteksten har יִשְׁעֵךְ, «din frelse», ikke personbetegnelsen «frelser»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "ei brennande fakkel",
+    "replacement": "ein brennande fakkel",
+    "type": "grammar",
+    "reason": "«Fakkel» er hankjønn på nynorsk, så artikkelen skal vera «ein»."
+   },
+   {
+    "verseId": 5,
+    "quote": "skal byggjaren din gifta seg med deg",
+    "replacement": "skal sønene dine gifta seg med deg",
+    "type": "error",
+    "reason": "Grunnteksten har «sønene dine» (בָּנָיִךְ) med verbet i fleirtal, ikkje «byggjaren din»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "ei brennande fakkel",
+    "replacement": "ein brennande fakkel",
+    "type": "grammar",
+    "reason": "«Fakkel» er hankjønn på nynorsk, så artikkelen skal være «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "byggjaren din",
+    "replacement": "sønene dine",
+    "type": "error",
+    "reason": "Grunnteksten har בָּנָיִךְ, «sønene dine» i flertall, ikke «byggjaren din»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "For Sions skuld vil eg ikkje teia, og for Jerusalems skuld vil eg ikkje halda meg i ro, før hennar rettferd bryt fram som solglans, og hennar frelse som ein brennande fakkel.",
+   "type": "grammar",
+   "reason": "«Fakkel» er hankjønn på nynorsk. Difor var «ei brennande fakkel» feil, og det skal heita «ein brennande fakkel».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 11: «din frelser kommer» → «din frelse kommer»: Grunnteksten har יִשְׁעֵךְ, «din frelse», ikke personbetegnelsen «frelser».",
+  "nn 5: «skal byggjaren din gifta seg med deg» → «skal sønene dine gifta seg med deg»: Grunnteksten har «sønene dine» (בָּנָיִךְ) med verbet i fleirtal, ikkje «byggjaren din».",
+  "nn 5: «byggjaren din» → «sønene dine»: Grunnteksten har בָּנָיִךְ, «sønene dine» i flertall, ikke «byggjaren din»."
+ ],
+ "appliedAt": "2026-12-28T15:27:00.855Z",
+ "appliedSignature": "1dc19bc521b1ce01"
+}

@@ -1,0 +1,89 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:42:00.285Z",
+ "signature": "7d5f75c1d8afe6cf",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 19,
+    "quote": "når vreden er slutt",
+    "replacement": "i vredens siste tid",
+    "type": "error",
+    "reason": "Grunnteksten sier «i den siste delen av vreden» (be'acharit hazza'am), ikke at det skjer etter at vreden er over."
+   },
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "når vreden er slutt",
+    "replacement": "i vredens siste tid",
+    "type": "error",
+    "reason": "Grunnteksten sier «i den siste delen av vredestiden», ikke etter at vreden er over."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 14,
+    "quote": "si rett",
+    "replacement": "sin rett",
+    "type": "grammar",
+    "reason": "«Rett» er hankjønn (ein rett), så eigedomsordet skal vera «sin», ikkje «si»."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "morgnar",
+    "replacement": "morgonar",
+    "type": "grammar",
+    "reason": "Fleirtal av «morgon» er «morgonar» på nynorsk; «morgnar» er ikkje rett bøying (jf. «morgonane» i vers 26)."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "si rett",
+    "replacement": "sin rett",
+    "type": "grammar",
+    "reason": "«Rett» i tydinga rettkomen stilling eller krav er hankjønn, så eigedomsordet skal vera «sin»."
+   },
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "og forstod det ikkje",
+    "replacement": "og ingen forstod det",
+    "type": "error",
+    "reason": "Grunnteksten seier at det ikkje var nokon som forstod synet, ikkje berre at Daniel sjølv ikkje forstod det."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Han sa: «Se, jeg vil kunngjøre for deg hva som skal skje i vredens siste tid, for det gjelder den fastsatte endetid.",
+   "type": "error",
+   "reason": "«når vreden er slutt» sa at dette skulle skje etter at vreden var over. Grunnteksten taler om den siste delav vredestiden.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    3,
+    5
+   ],
+   "verse": "Han sa til meg: «I to tusen tre hundre kveldar og morgnar. Då skal heilagdomen få sin rett att.»",
+   "type": "grammar",
+   "reason": "«si rett» hadde feil kjønn på eigedomsordet. «Rett» er hankjønn i denne tydinga, så det heiter «sin rett».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 14: «morgnar» → «morgonar»: Fleirtal av «morgon» er «morgonar» på nynorsk; «morgnar» er ikkje rett bøying (jf. «morgonane» i vers 26).",
+  "nn 27: «og forstod det ikkje» → «og ingen forstod det»: Grunnteksten seier at det ikkje var nokon som forstod synet, ikkje berre at Daniel sjølv ikkje forstod det."
+ ],
+ "appliedAt": "2026-12-28T15:42:00.287Z",
+ "appliedSignature": "33e8b0c6ee2edd06"
+}

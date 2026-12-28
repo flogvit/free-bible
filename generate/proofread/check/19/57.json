@@ -1,0 +1,61 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:08:24.747Z",
+ "signature": "d65c257928d27c59",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 10,
+    "quote": "Herren",
+    "replacement": "Herre",
+    "type": "grammar",
+    "reason": "Gud blir tiltalt direkte («deg»), og då skal tiltaleforma vera ubunden: «Herre», ikkje «Herren»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "ei grøft",
+    "replacement": "ei grop",
+    "type": "error",
+    "reason": "Hebraisk «sjikha» er ei fangstgrop, ikkje ei grøft (ei lang, smal renne)."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "folka, Herren.",
+    "replacement": "folka, Herre.",
+    "type": "grammar",
+    "reason": "Gud blir tiltalt direkte, og i tiltale skal det stå ubunden form «Herre», ikkje «Herren»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    1
+   ],
+   "verse": "Dei har sett opp eit garn for føtene mine, mi sjel var nedbøygd. Dei grov ei grop framfor meg, men sjølve fall dei ned i henne. Sela.",
+   "type": "error",
+   "reason": "Det stod «ei grøft», men det hebraiske ordet tyder ei fangstgrop som nokon skal falla i, ikkje ei lang, smal renne. Difor står det no «ei grop».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Eg vil takka deg mellom folka, Herre. Eg vil lovsynga deg mellom nasjonane.",
+   "type": "grammar",
+   "reason": "Det stod «Herren», men Gud blir tiltalt direkte her («takka deg»). I tiltale skal det vera ubunden form: «Herre».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:08:24.753Z",
+ "appliedSignature": "4da013c65cbf9f07"
+}

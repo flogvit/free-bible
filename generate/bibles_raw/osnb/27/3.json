@@ -21,13 +21,20 @@
     "bookId": 27,
     "chapterId": 3,
     "verseId": 4,
-    "text": "Herolden ropte med høy røst: «Dere blir bedt om å høre, folk, nasjoner og tungemål:",
+    "text": "Herolden ropte med høy røst: «Dere får denne befalingen, folk, nasjoner og tungemål:",
     "versions": [
       {
         "text": "Herolden ropte med høy røst: «Dette forkynnes dere, folk, nasjoner og tungemål:",
         "type": "grammar",
         "severity": "minor",
         "explanation": "'Dette forkynnes dere' er litt kryptisk på norsk. Det arameiske לְכוֹן אָמְרִין betyr 'til dere sier de' eller 'det sies til dere'. En klarere formulering ville gjøre teksten mer lettlest."
+      },
+      {
+        "text": "Herolden ropte med høy røst: «Dere blir bedt om å høre, folk, nasjoner og tungemål:",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Dere blir bedt om å høre» gjorde kongens befaling til en anmodning og la til «å høre», som ikke står i grunnteksten. Der heter det at dette blir sagt eller befalt dem.",
+        "alternative": false
       }
     ]
   },
@@ -211,7 +218,16 @@
     "bookId": 27,
     "chapterId": 3,
     "verseId": 29,
-    "text": "Derfor gir jeg nå påbud om at enhver fra ethvert folk, nasjon og tungemål som spotter Sjadraks, Mesjaks og Abed-Negos Gud, skal hugges i stykker, og hans hus skal gjøres til en møkkhaug. For det finnes ingen annen gud som kan redde slik som denne.»"
+    "text": "Derfor gir jeg nå påbud om at enhver fra ethvert folk, enhver nasjon og ethvert tungemål som spotter Sjadraks, Mesjaks og Abed-Negos Gud, skal hugges i stykker, og hans hus skal gjøres til en møkkhaug. For det finnes ingen annen gud som kan redde slik som denne.»",
+    "versions": [
+      {
+        "text": "Derfor gir jeg nå påbud om at enhver fra ethvert folk, nasjon og tungemål som spotter Sjadraks, Mesjaks og Abed-Negos Gud, skal hugges i stykker, og hans hus skal gjøres til en møkkhaug. For det finnes ingen annen gud som kan redde slik som denne.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «ethvert folk, nasjon og tungemål» sto intetkjønnsformen «ethvert» også til «nasjon», som er hankjønn. Det må hete «enhver nasjon».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 27,

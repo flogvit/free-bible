@@ -9,7 +9,16 @@
     "bookId": 18,
     "chapterId": 20,
     "verseId": 2,
-    "text": "Mine urolige tanker driver meg til å svare, på grunn av opprøret i mitt indre."
+    "text": "Derfor driver mine urolige tanker meg til å svare, på grunn av opprøret i mitt indre.",
+    "versions": [
+      {
+        "text": "Mine urolige tanker driver meg til å svare, på grunn av opprøret i mitt indre.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten åpner med «derfor», som knytter svaret til det Job nettopp har sagt. Ordet manglet i «Mine urolige tanker driver meg til å svare».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -171,13 +180,20 @@
     "bookId": 18,
     "chapterId": 20,
     "verseId": 22,
-    "text": "Midt i hans overflod kommer han i nød, alle de lidende legger hånd på ham.",
+    "text": "Midt i sin overflod kommer han i nød, alle de lidende legger hånd på ham.",
     "versions": [
       {
         "text": "Midt i hans overflod kommer han i nød, all elendighet rammer ham.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Hebraisk כָּל־יַד עָמֵל תְּבוֹאֶנּוּ betyr bokstavelig 'enhver plaget/lidende persons hånd skal komme over ham'. Det handler om at alle som lider (de han har undertrykt) vender seg mot ham, ikke generell 'elendighet'. עָמֵל refererer til en person som lider/strever."
+      },
+      {
+        "text": "Midt i hans overflod kommer han i nød, alle de lidende legger hånd på ham.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Overfloden tilhører setningens subjekt «han», og da skal det hete «sin». «Midt i hans overflod» ville peke på en annen persons overflod.",
+        "alternative": false
       }
     ]
   },

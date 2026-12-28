@@ -1,0 +1,78 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:55:54.904Z",
+ "signature": "b107ffbee8d22e92",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "trettiein år",
+    "replacement": "trettieitt år",
+    "type": "grammar",
+    "reason": "«År» er inkjekjønn, så talordet skal ha forma «trettieitt»."
+   },
+   {
+    "verseId": 12,
+    "quote": "var sett som tilsynsmenn",
+    "replacement": "var sette som tilsynsmenn",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvara med fleirtalssubjektet (Jahat og Obadja m.fl.): «sette»."
+   },
+   {
+    "verseId": 13,
+    "quote": "berrarane",
+    "replacement": "berarane",
+    "type": "grammar",
+    "reason": "Skrivefeil: ordet heiter «berar», i bunden form fleirtal «berarane»."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "var sett",
+    "replacement": "var sette",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvarsbøyes i flertall etter «vera», siden subjektet er Jahat og Obadja, Sakarja og Mesjullam."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "berrarane",
+    "replacement": "berarane",
+    "type": "grammar",
+    "reason": "Skrivefeil: ordet heter «berar» på nynorsk, i bestemt form flertall «berarane»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Mennene utførte arbeidet trufast. Over dei var sette som tilsynsmenn Jahat og Obadja, levittar av Merari-ætta, og Sakarja og Mesjullam av Kehat-ætta, til å leia arbeidet. Levittane var alle kunnige med musikkinstrument.",
+   "type": "grammar",
+   "reason": "I «var sett som tilsynsmenn» stod partisippet i eintal, men subjektet er fleire menn (Jahat, Obadja, Sakarja og Mesjullam). Etter «var» skal det då heita «sette».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Dei hadde tilsyn med berarane og leidde alle som gjorde arbeid av kvart slag. Av levittane var nokre skrivarar, oppsynsmenn og portvaktarar.",
+   "type": "grammar",
+   "reason": "«berrarane» var ein skrivefeil. Ordet heiter «berar», i bunden form fleirtal «berarane».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 1: «trettiein år» → «trettieitt år»: «År» er inkjekjønn, så talordet skal ha forma «trettieitt»."
+ ],
+ "appliedAt": "2026-12-28T14:55:54.910Z",
+ "appliedSignature": "1d0f6dbb2658b542"
+}

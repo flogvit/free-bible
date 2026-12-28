@@ -1,0 +1,44 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:28:14.047Z",
+ "signature": "48d44a4a86376649",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "over borna i tredje og fjerde ledd",
+    "replacement": "over borna og over tredje og fjerde ledd",
+    "type": "error",
+    "reason": "Grunnteksten nevner barna og dessuten tredje og fjerde slektsledd («og over»), men nynorsken avgrenser straffen til barna i tredje og fjerde ledd."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "som let straffa",
+    "replacement": "som lèt straffa",
+    "type": "grammar",
+    "reason": "Presens av «la/lata» skrives «lèt» med aksent på nynorsk, slik det også står i vers 11."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    1
+   ],
+   "verse": "Du skal ikkje bøya deg for dei og ikkje tena dei. For eg, Herren din Gud, er ein nidkjær Gud som let straffa for synda til fedrane koma over borna og over tredje og fjerde ledd, når dei hatar meg,",
+   "type": "error",
+   "reason": "«over borna i tredje og fjerde ledd» avgrensa straffa til etterkomarane i tredje og fjerde ledd. Grunnteksten nemner borna sjølve og i tillegg tredje og fjerde ledd.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 9: «som let straffa» → «som lèt straffa»: Presens av «la/lata» skrives «lèt» med aksent på nynorsk, slik det også står i vers 11."
+ ],
+ "appliedAt": "2026-12-28T14:28:14.048Z",
+ "appliedSignature": "3bcf278b0fd57bd4"
+}

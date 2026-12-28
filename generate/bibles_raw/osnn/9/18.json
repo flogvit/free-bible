@@ -60,7 +60,16 @@
     "bookId": 9,
     "chapterId": 18,
     "verseId": 7,
-    "text": "Kvinnene song for kvarandre og sa: «Saul har slege sine tusen, og David sine titusen.»"
+    "text": "Kvinnene dansa og song for kvarandre og sa: «Saul har slege sine tusen, og David sine titusen.»",
+    "versions": [
+      {
+        "text": "Kvinnene song for kvarandre og sa: «Saul har slege sine tusen, og David sine titusen.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Kvinnene song for kvarandre» utelét at kvinnene òg dansa, som grunnteksten seier med eit eige ord.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 9,
@@ -194,19 +203,35 @@
     "bookId": 9,
     "chapterId": 18,
     "verseId": 25,
-    "text": "Saul sa: «Sei dette til David: 'Kongen ynskjer inga brudegåve, berre hundre førhud av filistarane, for å ta hemn over fiendane til kongen.'» Saul tenkte å få David til å falla for filistarane."
+    "text": "Saul sa: «Sei dette til David: 'Kongen ynskjer inga brudegåve, berre hundre førhuder av filistarane, for å ta hemn over fiendane til kongen.'» Saul tenkte å få David til å falla for filistarane.",
+    "versions": [
+      {
+        "text": "Saul sa: «Sei dette til David: 'Kongen ynskjer inga brudegåve, berre hundre førhud av filistarane, for å ta hemn over fiendane til kongen.'» Saul tenkte å få David til å falla for filistarane.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«hundre førhud» hadde substantivet i eintal. Etter «hundre» må det stå i fleirtal: «førhuder».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 9,
     "chapterId": 18,
     "verseId": 26,
-    "text": "Då tenarane fortalde David desse orda, tykte David godt om å verta svigerson til kongen. Og dagane var enno ikkje ute,",
+    "text": "Då tenarane fortalde David desse orda, tykte David godt om å verta svigerson til kongen. Og før dagane var ute,",
     "versions": [
       {
         "text": "Då tenarane fortalde David desse orda, var det etter David sitt ynskje å verta svigerson til kongen. Før fristen var ute,",
         "type": "error",
         "severity": "major",
         "explanation": "Vers 26 og 27 er delt opp slik at vers 26 endar med 'Før fristen var ute,' som ein ufullstendig setning. Den hebraiske teksten har וְלֹא מָלְאוּ הַיָּמִים ('og dagane var ikkje fylte') som ei tidsnemning. Dessutan: sidan vers 20 brukar 'tykte han godt om det' for same uttrykk (וַיִּשַׁר ... בְּעֵינָיו), bør vers 26 bruka tilsvarande uttrykk for samanheng."
+      },
+      {
+        "text": "Då tenarane fortalde David desse orda, tykte David godt om å verta svigerson til kongen. Og dagane var enno ikkje ute,",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Og dagane var enno ikkje ute,» hang ikkje saman med framhaldet «drog David ut» i vers 27. Det trengst ei leddsetning med «før».",
+        "alternative": false
       }
     ]
   },
@@ -214,13 +239,20 @@
     "bookId": 9,
     "chapterId": 18,
     "verseId": 27,
-    "text": "drog David ut med mennene sine og slo to hundre filistarar. David kom med førhuda deira og la dei fram for kongen i fullt tal, så han kunne verta svigerson til kongen. Då gav Saul han Mikal, dotter si, til kone.",
+    "text": "drog David ut med mennene sine og slo to hundre filistarar. David kom med førhudene deira og la dei fram for kongen i fullt tal, så han kunne verta svigerson til kongen. Då gav Saul han Mikal, dotter si, til kone.",
     "versions": [
       {
         "text": "tok David ut og drog av stad med mennene sine og slo to hundre filistarar. David kom med førhuda deira og la dei fram for kongen i fullt tal, så han kunne verta svigerson til kongen. Då gav Saul han Mikal, dotter si, til kone.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'tok David ut og drog av stad' er redundant. Det hebraiske וַיָּקָם דָּוִד וַיֵּלֶךְ betyr 'David stod opp og gjekk' – 'drog David ut' dekkjer begge verb godt."
+      },
+      {
+        "text": "drog David ut med mennene sine og slo to hundre filistarar. David kom med førhuda deira og la dei fram for kongen i fullt tal, så han kunne verta svigerson til kongen. Då gav Saul han Mikal, dotter si, til kone.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«førhuda deira» stod i eintal, men det er tale om to hundre, og «dei» viser tilbake til ordet. Det må heita «førhudene».",
+        "alternative": false
       }
     ]
   },

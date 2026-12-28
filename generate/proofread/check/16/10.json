@@ -1,0 +1,125 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:58:28.433Z",
+ "signature": "823803e0bbbcd52c",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 30,
+    "quote": "Herren vår Gud",
+    "replacement": "Herren, vår Herre",
+    "type": "error",
+    "reason": "Grunnteksten har «JHWH adonenu», altså «Herren, vår Herre», ikke «vår Gud»."
+   },
+   {
+    "verseId": 33,
+    "quote": "en tredjedel sjekel",
+    "replacement": "en tredjedels sjekel",
+    "type": "grammar",
+    "reason": "Brøken skal ha s-form foran måleenheten: «en tredjedels sjekel»."
+   },
+   {
+    "verseId": 38,
+    "quote": "løftoffergaver",
+    "replacement": "offergaver",
+    "type": "grammar",
+    "reason": "«Løftoffergaver» er et oppdiktet ord; det samme hebraiske ordet er gjengitt med «offergaven» i vers 40."
+   },
+   {
+    "text": "nb",
+    "verseId": 10,
+    "quote": "Josva",
+    "replacement": "Jesua",
+    "type": "error",
+    "reason": "Navnet er Jesjua/Jesua (יֵשׁוּעַ), en levitt på Nehemjas tid, ikke Josva."
+   },
+   {
+    "text": "nb",
+    "verseId": 30,
+    "quote": "Herren vår Gud",
+    "replacement": "Herren, vår Herre",
+    "type": "error",
+    "reason": "Grunnteksten har «vår Herre» (אֲדֹנֵינוּ), ikke «vår Gud»."
+   },
+   {
+    "text": "nb",
+    "verseId": 38,
+    "quote": "løftoffergaver",
+    "replacement": "offergaver",
+    "type": "grammar",
+    "reason": "«Løftoffergaver» er ikke et norsk ord; det samme hebraiske ordet er gjengitt med «offergaven» i vers 40."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 33,
+    "quote": "ein tredjedel sjekel",
+    "replacement": "ein tredjedels sjekel",
+    "type": "grammar",
+    "reason": "Brøken står føre ei måleining og skal då ha forma «tredjedels»."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "Hallohasj",
+    "replacement": "Hallohesj",
+    "type": "error",
+    "reason": "Navnet har e i siste stavelse (הַלּוֹחֵשׁ), ikke a."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 30,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "sluttet seg til sine fremstående brødre og gikk inn under en forbannelse og en ed om å leve etter Guds lov, som ble gitt gjennom Moses, Guds tjener, og om å holde og følge alle budene til Herren, vår Herre, hans forskrifter og hans lover.",
+   "type": "error",
+   "reason": "Det sto «Herren vår Gud», men grunnteksten har «Herren, vår Herre» (JHWH adonenu). Ordet «Gud» står ikke i dette leddet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 33,
+   "confirmed": [
+    4
+   ],
+   "verse": "Vi pålegger oss selv å gi en tredjedels sjekel i året til tjenesten i vår Guds hus:",
+   "type": "grammar",
+   "reason": "Det sto «en tredjedel sjekel». Når brøken står rett foran en måleenhet, skal den ha formen «tredjedels».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    7
+   ],
+   "verse": "Hallohesj, Pilha, Sjobek,",
+   "type": "error",
+   "reason": "Det stod «Hallohasj», men det hebraiske namnet har e i siste staving: «Hallohesj».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 33,
+   "confirmed": [
+    8
+   ],
+   "verse": "Vi pålegg oss sjølve å gje ein tredjedels sjekel kvart år til tenesta i huset til vår Gud:",
+   "type": "grammar",
+   "reason": "Det stod «ein tredjedel sjekel». Når brøken står rett framfor ei måleining, skal han ha forma «tredjedels».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 10: «Josva» → «Jesua»: Navnet er Jesjua/Jesua (יֵשׁוּעַ), en levitt på Nehemjas tid, ikke Josva.",
+  "nb 38: «løftoffergaver» → «offergaver»: «Løftoffergaver» er et oppdiktet ord; det samme hebraiske ordet er gjengitt med «offergaven» i vers 40.",
+  "nb 38: «løftoffergaver» → «offergaver»: «Løftoffergaver» er ikke et norsk ord; det samme hebraiske ordet er gjengitt med «offergaven» i vers 40."
+ ],
+ "appliedAt": "2026-12-28T14:58:28.434Z",
+ "appliedSignature": "28f9f1ecf89aa699"
+}

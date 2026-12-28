@@ -1,0 +1,133 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:47:19.358Z",
+ "signature": "50f0c692c03452ec",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 6,
+    "quote": "hetitterkongene",
+    "replacement": "hetittkongene",
+    "type": "grammar",
+    "reason": "Folkenavnet heter «hetitt» på bokmål, så sammensetningen skal være «hetittkongene»."
+   },
+   {
+    "verseId": 14,
+    "quote": "to vognhester",
+    "replacement": "to vogner med hester",
+    "type": "error",
+    "reason": "Grunnteksten sier to vogner med hester (שְׁנֵי רֶכֶב סוּסִים), ikke bare to hester."
+   },
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "som de gjemte",
+    "replacement": "som de gikk bort og gjemte",
+    "type": "error",
+    "reason": "Verbet «gikk bort» (וַיֵּלְכוּ) er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "og gjemte det også",
+    "replacement": "og gikk bort og gjemte det også",
+    "type": "error",
+    "reason": "Verbet «gikk bort» (וַיֵּלְכוּ) er utelatt også andre gang."
+   },
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "to vognhester",
+    "replacement": "to vogner med hester",
+    "type": "error",
+    "reason": "Grunnteksten har to vogner med hester (שְׁנֵי רֶכֶב סוּסִים), ikke to hester."
+   },
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "arameernes leir",
+    "replacement": "arameernes hær",
+    "type": "error",
+    "reason": "מַחֲנֶה betyr her hæren som hadde flyktet, for leiren sto igjen forlatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 12,
+    "quote": "aramerarane",
+    "replacement": "aramearane",
+    "type": "grammar",
+    "reason": "Feilstaving: folkenamnet heiter «aramear», i bunden form fleirtal «aramearane»."
+   },
+   {
+    "verseId": 15,
+    "quote": "aramerarane",
+    "replacement": "aramearane",
+    "type": "grammar",
+    "reason": "Feilstaving: folkenamnet heiter «aramear», i bunden form fleirtal «aramearane»."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "aramerarane",
+    "replacement": "aramearane",
+    "type": "grammar",
+    "reason": "Feilstaving: folkenamnet heiter «aramear», i bunden form fleirtal «aramearane»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "aramerarane",
+    "replacement": "aramearane",
+    "type": "grammar",
+    "reason": "Feilstaving: folkenamnet heiter «aramear», i bunden form fleirtal «aramearane»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    4,
+    5,
+    6
+   ],
+   "verse": "De tok to vogner med hester, og kongen sendte dem etter arameernes hær og sa: «Dra av sted og se!»",
+   "type": "error",
+   "reason": "«To vognhester» sa at det bare var to hester, men grunnteksten har to vogner med hester. «Arameernes leir» var også feil her, for leiren sto igjen forlatt; det var hæren på flukt de ble sendt etter.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Kongen stod opp om natta og sa til tenarane sine: «Lat meg fortelja dykk kva aramearane har gjort mot oss. Dei veit at vi svelt, så dei har gått ut av leiren for å gøyma seg på marka og tenkjer: 'Når dei kjem ut av byen, tek vi dei levande og går inn i byen.'»",
+   "type": "grammar",
+   "reason": "«Aramerarane» var feilstava. Folkenamnet heiter «aramear», og i bunden form fleirtal «aramearane».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Dei følgde etter dei heilt til Jordan, og sjå, heile vegen var full av klede og utstyr som aramearane hadde kasta frå seg då dei hasta av garde. Utsendingane kom attende og fortalde det til kongen.",
+   "type": "grammar",
+   "reason": "«Aramerarane» var feilstava. Folkenamnet heiter «aramear», og i bunden form fleirtal «aramearane».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 6: «hetitterkongene» → «hetittkongene»: Folkenavnet heter «hetitt» på bokmål, så sammensetningen skal være «hetittkongene».",
+  "nb 8: «som de gjemte» → «som de gikk bort og gjemte»: Verbet «gikk bort» (וַיֵּלְכוּ) er utelatt.",
+  "nb 8: «og gjemte det også» → «og gikk bort og gjemte det også»: Verbet «gikk bort» (וַיֵּלְכוּ) er utelatt også andre gang."
+ ],
+ "appliedAt": "2026-12-28T14:47:19.360Z",
+ "appliedSignature": "064606f4eaedc6ed"
+}

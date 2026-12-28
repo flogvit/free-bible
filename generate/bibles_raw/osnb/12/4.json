@@ -21,13 +21,31 @@
     "bookId": 12,
     "chapterId": 4,
     "verseId": 3,
-    "text": "Da sa han: «Gå og lån deg kar fra alle naboene dine, tomme kar – ikke ta for få!»"
+    "text": "Da sa han: «Gå og lån deg kar fra alle naboene dine, tomme kar – ikke ta for få!",
+    "versions": [
+      {
+        "text": "Da sa han: «Gå og lån deg kar fra alle naboene dine, tomme kar – ikke ta for få!»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Anførselstegnet etter «ikke ta for få!» lukket Elisjas replikk for tidlig. Han fortsetter å tale i vers 4.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 12,
     "chapterId": 4,
     "verseId": 4,
-    "text": "«Så skal du gå inn og lukke døren etter deg og sønnene dine, og helle olje i alle karene. De som er fulle, skal du sette til side.»"
+    "text": "Så skal du gå inn og lukke døren etter deg og sønnene dine, og helle olje i alle karene. De som er fulle, skal du sette til side.»",
+    "versions": [
+      {
+        "text": "«Så skal du gå inn og lukke døren etter deg og sønnene dine, og helle olje i alle karene. De som er fulle, skal du sette til side.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Anførselstegnet foran «Så skal du gå inn» åpnet en ny replikk, men dette er fortsettelsen av det Elisja sier i vers 3.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 12,
@@ -111,13 +129,20 @@
     "bookId": 12,
     "chapterId": 4,
     "verseId": 18,
-    "text": "En dag gikk han ut til sin far, som var hos innhøstingsfolkene.",
+    "text": "Gutten vokste til. En dag gikk han ut til sin far, som var hos innhøstingsfolkene.",
     "versions": [
       {
         "text": "Gutten vokste opp. En dag gikk han ut til sin far, som var hos høstfolkene.",
         "type": "error",
         "severity": "minor",
         "explanation": "Hebraisk 'הַקֹּצְרִים' (ha-qotsrim) betyr 'de som høster/skjærer', altså 'skurdfolkene' eller 'innhøstingsfolkene'. 'Høstfolkene' er forståelig men litt uvanlig. Imidlertid er dette en mindre stilistisk sak og 'høstfolkene' er akseptabelt."
+      },
+      {
+        "text": "En dag gikk han ut til sin far, som var hos innhøstingsfolkene.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Verset begynte rett på «En dag gikk han ut» og utelot det grunnteksten sier først: at gutten vokste til.",
+        "alternative": false
       }
     ]
   },

@@ -1,0 +1,125 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:30:19.131Z",
+ "signature": "aba4523957e20afe",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "og har snublet på sine veier",
+    "replacement": "og det har fått dem til å snuble på sine veier",
+    "type": "error",
+    "reason": "Verbet er kausativt med objekt (וַיַּכְשִׁלוּם, «de fikk dem til å snuble»), men er gjengitt som om folket bare snublet."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "Eitt augeblink",
+    "replacement": "Ein augeblink",
+    "type": "grammar",
+    "reason": "«Augeblink» er hankjønn på nynorsk, så det skal heita «ein augeblink»."
+   },
+   {
+    "verseId": 9,
+    "quote": "Eit anna augeblink",
+    "replacement": "Ein annan augeblink",
+    "type": "grammar",
+    "reason": "«Augeblink» er hankjønn på nynorsk, så det skal heita «ein annan augeblink»."
+   },
+   {
+    "verseId": 20,
+    "quote": "Skal vondt løna for godt?",
+    "replacement": "Skal godt lønast med vondt?",
+    "type": "error",
+    "reason": "Grunnteksten har passiv («skal godt gjengjeldast med vondt»), men den aktive forma «løna» gjer det vonde til den som løner, og meininga går tapt."
+   },
+   {
+    "verseId": 21,
+    "quote": "bli slått av sverdet",
+    "replacement": "bli slegne av sverdet",
+    "type": "grammar",
+    "reason": "Partisippet av det sterke verbet «slå» skal samsvara med fleirtalssubjektet «ungdomane» etter «bli»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "Eitt augeblink",
+    "replacement": "Ein augeblink",
+    "type": "grammar",
+    "reason": "«Augeblink» er hankjønn på nynorsk, så talordet må være «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "Eit anna augeblink",
+    "replacement": "Ein annan augeblink",
+    "type": "grammar",
+    "reason": "«Augeblink» er hankjønn på nynorsk, så det må hete «ein annan»."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "bli slått av sverdet",
+    "replacement": "bli slegne av sverdet",
+    "type": "grammar",
+    "reason": "Partisippet av det sterke verbet «slå» må samsvarsbøyes i flertall etter «bli», slik «drepne» er i samme vers."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Ein augeblink kan eg tala om eit folk eller eit rike at eg vil rykkja opp, riva ned og øydeleggja.",
+   "type": "grammar",
+   "reason": "«Augeblink» er hankjønn på nynorsk. Difor er «Eitt augeblink» retta til «Ein augeblink».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Ein annan augeblink kan eg tala om eit folk eller eit rike at eg vil byggja og planta.",
+   "type": "grammar",
+   "reason": "«Augeblink» er hankjønn på nynorsk. Difor er «Eit anna augeblink» retta til «Ein annan augeblink».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    6
+   ],
+   "verse": "Skal godt lønast med vondt? For dei har grave ei grav for livet mitt. Kom i hug at eg stod framfor deg og tala godt for dei, for å venda vreiden din bort frå dei.",
+   "type": "error",
+   "reason": "«Skal vondt løna for godt?» gjorde det vonde til den som løner. Grunnteksten har passiv og spør om godt skal gjengjeldast med vondt.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Gjev difor borna deira til svolt og gjev dei over til sverdet! Lat konene deira bli barnlause og enkjer, lat mennene deira bli drepne av døden, og ungdomane deira bli slegne av sverdet i krigen!",
+   "type": "grammar",
+   "reason": "I «ungdomane deira bli slått» mangla partisippet fleirtalsbøying. Etter «bli» skal det retta seg etter «ungdomane» og heita «slegne», slik «drepne» gjer i same verset.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 15: «og har snublet på sine veier» → «og det har fått dem til å snuble på sine veier»: Verbet er kausativt med objekt (וַיַּכְשִׁלוּם, «de fikk dem til å snuble»), men er gjengitt som om folket bare snublet."
+ ],
+ "appliedAt": "2026-12-28T15:30:19.134Z",
+ "appliedSignature": "dfae8a300f805cbb"
+}

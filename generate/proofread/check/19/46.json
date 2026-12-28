@@ -1,0 +1,87 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:07:37.290Z",
+ "signature": "3d33ad5c82b234c2",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "midt i henne, ho skal",
+    "replacement": "midt i han, han skal",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «by» (v. 5), som er hankjønn på nynorsk, og skal då vera «han»."
+   },
+   {
+    "verseId": 6,
+    "quote": "hjelper henne",
+    "replacement": "hjelper han",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «by», som er hankjønn på nynorsk, og objektsforma er då «han»."
+   },
+   {
+    "verseId": 10,
+    "quote": "brenn han opp",
+    "replacement": "brenner han opp",
+    "type": "grammar",
+    "reason": "Det transitive verbet «brenna» (brende, brent) heiter «brenner» i presens; «brenn» høyrer til det intransitive, sterke verbet."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "midt i henne, ho skal",
+    "replacement": "midt i byen, han skal",
+    "type": "grammar",
+    "reason": "«By» er hankjønn på nynorsk, så «henne/ho» er feil kjønn og viser dessuten språklig til elva i vers 5."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "hjelper henne når",
+    "replacement": "hjelper han når",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «byen», som er hankjønn på nynorsk, og skal være «han»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "brenn han opp",
+    "replacement": "brenner han opp",
+    "type": "grammar",
+    "reason": "Transitivt «brenne» er svakt verb på nynorsk og heter «brenner» i presens; «brenn» er den intransitive formen."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    2,
+    3,
+    4
+   ],
+   "verse": "Gud er midt i byen, og byen skal ikkje vakla. Gud hjelper han når morgonen gryr.",
+   "type": "grammar",
+   "reason": "«Henne» og «ho» skulle visa til Guds by i vers 5, men «by» er hankjønn på nynorsk. Slik det stod, «midt i henne, ho skal ikkje vakla», peika orda på elva i staden for byen.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Han gjer ende på krigar over heile jorda. Bogen bryt han, spydet hogg han av, stridsvognene brenner han opp med eld.",
+   "type": "grammar",
+   "reason": "«Brenn han opp» hadde feil presensform. Når nokon brenner noko, heiter det «brenner» på nynorsk; «brenn» vert brukt om det som sjølv står i brann.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 6: «midt i henne, ho skal» → «midt i han, han skal»: Pronomenet viser til «by» (v. 5), som er hankjønn på nynorsk, og skal då vera «han»."
+ ],
+ "appliedAt": "2026-12-28T15:07:37.294Z",
+ "appliedSignature": "4d50ffc8a0fc6fba"
+}

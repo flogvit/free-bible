@@ -1,0 +1,152 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:40:07.227Z",
+ "signature": "9d5f4c1c77fb9bd4",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 6,
+    "quote": "Si til ham: Slik skal dere si til min bror: Fred være med deg!",
+    "replacement": "Slik skal dere si til min bror: Fred være med deg!",
+    "type": "error",
+    "reason": "Innledningen er gjengitt to ganger; grunnteksten har bare én oppfordring om hva de skal si, og «Si til ham» er lagt til."
+   },
+   {
+    "verseId": 22,
+    "quote": "om jeg lar en eneste mann",
+    "replacement": "om jeg av alle som hører ham til, lar en eneste mann",
+    "type": "error",
+    "reason": "Leddet «av alt som er hans» (מִכָּל־אֲשֶׁר־לוֹ) er utelatt, så det ikke framgår at trusselen gjelder Nabals folk."
+   },
+   {
+    "text": "nb",
+    "verseId": 6,
+    "quote": "Si til ham: Slik skal dere si til min bror:",
+    "replacement": "Slik skal dere si til min bror:",
+    "type": "error",
+    "reason": "Innledningen er gjengitt to ganger; grunnteksten har bare én oppfordring om å si dette."
+   },
+   {
+    "text": "nb",
+    "verseId": 40,
+    "quote": "til kone",
+    "replacement": "til kone for seg",
+    "type": "error",
+    "reason": "«לו» (for ham, altså David) er utelatt, slik at det kan høres ut som om tjenerne selv skal ta henne til kone."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 28,
+    "quote": "misgjerningen",
+    "replacement": "misgjerninga",
+    "type": "grammar",
+    "reason": "«Misgjerning» er hokjønn i nynorsk, så bunden form er «misgjerninga»; «misgjerningen» er bokmålsform."
+   },
+   {
+    "verseId": 31,
+    "quote": "har utrent blod",
+    "replacement": "har rent ut blod",
+    "type": "grammar",
+    "reason": "«Utrent» er ikkje ei etablert verbform i nynorsk; det heiter «rent ut blod»."
+   },
+   {
+    "verseId": 42,
+    "quote": "og fem tenestjentene hennar",
+    "replacement": "og dei fem tenestjentene hennar",
+    "type": "grammar",
+    "reason": "Bunden form etter talord krev «dei» framfor: «dei fem tenestjentene hennar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "og sei:",
+    "replacement": "og sei til bror min:",
+    "type": "error",
+    "reason": "Tiltaleleddet «לחי» (til bror min / til den som lever) er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 28,
+    "quote": "misgjerningen",
+    "replacement": "misgjerninga",
+    "type": "grammar",
+    "reason": "Bokmålsending; «misgjerning» er hunkjønn på nynorsk og heter «misgjerninga» i bestemt form."
+   },
+   {
+    "text": "nn",
+    "verseId": 42,
+    "quote": "fem tenestjentene hennar",
+    "replacement": "dei fem tenestjentene hennar",
+    "type": "grammar",
+    "reason": "Tallord foran substantiv i bestemt form krever bestemt artikkel: «dei fem tenestjentene»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 6,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Slik skal dere si til min bror: Fred være med deg! Fred over ditt hus og fred over alt du eier!",
+   "type": "error",
+   "reason": "Innledningen sto to ganger: «Si til ham: Slik skal dere si til min bror». Grunnteksten har bare én oppfordring om hva de skal si, så «Si til ham» var lagt til.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 22,
+   "confirmed": [
+    3
+   ],
+   "verse": "Måtte Gud straffe Davids fiender hardt, om jeg av alle som hører denne mannen til, lar en eneste mann som tisser mot veggen bli i live til morgenen gryr!»",
+   "type": "error",
+   "reason": "Grunnteksten sier «av alt som er hans», men dette manglet i «om jeg lar en eneste mann». Dermed kom det ikke fram at trusselen gjelder Nabals folk.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    5
+   ],
+   "verse": "og sei til bror min: Fred vere med deg! Fred vere med huset ditt, og fred vere med alt du eig!",
+   "type": "error",
+   "reason": "Grunnteksten har eit ord etter «sei» som her er forstått som «til bror min». Det var utelate i «og sei: Fred vere med deg!».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 28,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Tilgjev misgjerninga til tenestkvinna di! For Herren skal sannleg byggja eit hus som står fast for herren min, fordi herren min fører Herrens krigar, og vondt skal ikkje finnast hos deg så lenge du lever.",
+   "type": "grammar",
+   "reason": "«Misgjerningen» er ei bokmålsform. På nynorsk er ordet hokjønn og heiter «misgjerninga» i bunden form.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 42,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Abigajil skunda seg og braut opp. Ho rei på eit esel, og dei fem tenestjentene hennar gjekk med henne. Ho følgde Davids sendebod og vart kona hans.",
+   "type": "grammar",
+   "reason": "I «fem tenestjentene hennar» mangla «dei» framfor talordet. Når substantivet står i bunden form etter eit talord, må det heita «dei fem tenestjentene hennar».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 40: «til kone» → «til kone for seg»: «לו» (for ham, altså David) er utelatt, slik at det kan høres ut som om tjenerne selv skal ta henne til kone.",
+  "nn 31: «har utrent blod» → «har rent ut blod»: «Utrent» er ikkje ei etablert verbform i nynorsk; det heiter «rent ut blod»."
+ ],
+ "appliedAt": "2026-12-28T14:40:07.235Z",
+ "appliedSignature": "6f4d2c61c518838a"
+}

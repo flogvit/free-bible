@@ -1,0 +1,88 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:08:01.456Z",
+ "signature": "19e06b9dd802a26e",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 10,
+    "quote": "la de knuste ben få juble",
+    "replacement": "la de ben du har knust, få juble",
+    "type": "error",
+    "reason": "Grunnteksten har «du har knust» (דִּכִּיתָ), men oversettelsen utelater at det er Gud som har knust bena."
+   },
+   {
+    "text": "nb",
+    "verseId": 10,
+    "quote": "la de knuste ben få juble!",
+    "replacement": "la de ben du har knust, få juble!",
+    "type": "error",
+    "reason": "Grunnteksten sier «de ben du har knust» (דִּכִּיתָ, 2. person), men at det er Gud som har knust dem, er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "din store medkjensle",
+    "replacement": "di store medkjensle",
+    "type": "grammar",
+    "reason": "«Medkjensle» er hokjønn, så eigedomsordet skal vera «di», ikkje «din»."
+   },
+   {
+    "verseId": 9,
+    "quote": "Syndfri meg",
+    "replacement": "Reinsa meg for synd",
+    "type": "grammar",
+    "reason": "«Syndfri» er eit adjektiv på nynorsk og kan ikkje brukast som verb i imperativ."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "Syndfri meg",
+    "replacement": "Reins meg",
+    "type": "grammar",
+    "reason": "«Syndfri» er eit adjektiv og finst ikkje som verb i nynorsk rettskriving."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 10,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "La meg høre fryd og glede, la de ben du har knust, få juble!",
+   "type": "error",
+   "reason": "«de knuste ben» sa ikke hvem som har knust dem. Grunnteksten taler til Gud og sier «de ben du har knust».",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    3
+   ],
+   "verse": "Ver meg nådig, Gud, etter di miskunn! Stryk ut brota mine etter di store medkjensle!",
+   "type": "grammar",
+   "reason": "«din store medkjensle» hadde feil kjønn. «Medkjensle» er hokjønn, så det skal heita «di».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Reinsa meg med isop, så eg vert rein! Vask meg, så eg vert kvitare enn snø!",
+   "type": "grammar",
+   "reason": "«Syndfri meg» brukte adjektivet «syndfri» som verb, og det går ikkje på nynorsk. «Reinsa meg» er rett verbform og svarar til ordbruken i vers 4.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:08:01.477Z",
+ "appliedSignature": "a8168c1b292c9bad"
+}

@@ -1,0 +1,83 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:12:12.617Z",
+ "signature": "6db1ad7df765e7da",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "prøvet",
+    "replacement": "prøvde",
+    "type": "grammar",
+    "reason": "Preteritum av «prøve» er «prøvde» i dagens bokmål; «prøvet» er en foreldet form."
+   },
+   {
+    "text": "nb",
+    "verseId": 28,
+    "quote": "for de trosset",
+    "replacement": "og de trosset",
+    "type": "error",
+    "reason": "Grunnteksten har bare «og ikke»; «for» legger til en årsakssammenheng som ikke står der og gjør meningen ulogisk."
+   },
+   {
+    "text": "nb",
+    "verseId": 34,
+    "quote": "gresshopper, utallige svermer av dem",
+    "replacement": "gresshopper og larver uten tall",
+    "type": "error",
+    "reason": "Grunnteksten nevner to slags insekter (arbeh og jelek), men det andre er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 42,
+    "quote": "ord, Abraham",
+    "replacement": "ord til Abraham",
+    "type": "error",
+    "reason": "«Til» manglar, slik at Abraham vert ståande som apposisjon til «ord» i staden for den som fekk løftet."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    1
+   ],
+   "verse": "inntil hans ord gikk i oppfyllelse og Herrens tale prøvde ham.",
+   "type": "grammar",
+   "reason": "«prøvet» er ikke en gyldig fortidsform av verbet «prøve» i dagens bokmål. Det heter «prøvde».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 34,
+   "confirmed": [
+    3
+   ],
+   "verse": "Han talte, og det kom gresshopper og larver uten tall.",
+   "type": "error",
+   "reason": "Grunnteksten nevner to slags skadedyr, men «gresshopper, utallige svermer av dem» hadde bare med det ene. Det andre, larvene, var utelatt.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 42,
+   "confirmed": [
+    4
+   ],
+   "verse": "For han hugsa sitt heilage ord til Abraham, tenaren sin.",
+   "type": "error",
+   "reason": "I «sitt heilage ord, Abraham, tenaren sin» mangla «til», så det såg ut som om Abraham sjølv var ordet. Meininga er at Gud hugsa ordet han hadde gjeve til Abraham.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 28: «for de trosset» → «og de trosset»: Grunnteksten har bare «og ikke»; «for» legger til en årsakssammenheng som ikke står der og gjør meningen ulogisk."
+ ],
+ "appliedAt": "2026-12-28T15:12:12.618Z",
+ "appliedSignature": "774086bdecd3f48c"
+}

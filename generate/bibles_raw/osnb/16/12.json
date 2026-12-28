@@ -105,7 +105,7 @@
     "bookId": 16,
     "chapterId": 12,
     "verseId": 17,
-    "text": "for Abia: Sikri; for Minjamin: Piltai; for Moadja: Piltai;",
+    "text": "for Abia: Sikri; for Minjamin og Moadja: Piltai;",
     "versions": [
       {
         "text": "for Abia: Sikri; for Minjamin: Piltai; for Moadja: Piltai;",
@@ -116,6 +116,13 @@
         "type": "error",
         "severity": "major",
         "explanation": "Wait - the version history shows the previous version was exactly 'for Minjamin: Piltai; for Moadja: Piltai;' and the change reason says it was changed to add 'og for' to reflect the Hebrew preposition structure. However, looking at the Hebrew text, each name has its own preposition לְ (le-), and the name Piltai (פִּלְטָי) appears only once at the end. The Hebrew structure is ambiguous - Piltai could serve both, or the text may be defective. The current version's interpretation (Piltai serves both) is a valid reading. Since this has been reviewed, I'll skip this."
+      },
+      {
+        "text": "for Abia: Sikri; for Minjamin: Piltai; for Moadja: Piltai;",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«for Minjamin: Piltai; for Moadja: Piltai» gjentok navnet Piltai. I grunnteksten står navnet bare én gang, etter både Minjamin og Moadja.",
+        "alternative": false
       }
     ]
   },
@@ -153,11 +160,18 @@
     "bookId": 16,
     "chapterId": 12,
     "verseId": 23,
-    "text": "Levis etterkommere, overhodene for familiene, ble skrevet opp i krønikeboken, frem til Johanans, Eljasjib sønn, tid.",
+    "text": "Levis etterkommere, overhodene for familiene, ble skrevet opp i krønikeboken, frem til tiden til Johanan, Eljasjibs sønn.",
     "versions": [
       {
         "text": "Levis etterkommere, overhodene for familiene, ble skrevet opp i krønikeboken, frem til Johanans, Eljasjib sønns, tid.",
         "explanation": "Genitiv-s på 'sønn' er unødvendig og gjør setningen tyngre. 'Eljasjib sønn' er korrekt norsk apposisjon (Johanan som var Eljasjib sønn)."
+      },
+      {
+        "text": "Levis etterkommere, overhodene for familiene, ble skrevet opp i krønikeboken, frem til Johanans, Eljasjib sønn, tid.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «Johanans, Eljasjib sønn, tid» manglet genitivs-s i «Eljasjibs», og setningen hang ikke grammatisk sammen.",
+        "alternative": false
       }
     ]
   },

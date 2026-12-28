@@ -1,0 +1,125 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:52:01.904Z",
+ "signature": "83a19bba663013c4",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 59,
+    "quote": "rent linklede",
+    "replacement": "rent linklede.",
+    "type": "grammar",
+    "reason": "Punktum mangler på slutten av setningen; neste vers begynner en ny setning med stor forbokstav."
+   },
+   {
+    "verseId": 60,
+    "quote": "Så la han den i",
+    "replacement": "Så la han det i",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «legemet» i vers 59, som er intetkjønn, og må derfor være «det»."
+   },
+   {
+    "verseId": 60,
+    "quote": "som var hogd ut i fjellet",
+    "replacement": "som han hadde hogd ut i fjellet",
+    "type": "error",
+    "reason": "Grunnteksten har aktiv form med Josef som subjekt (ἐλατόμησεν), men oversettelsen utelater hvem som hogde ut graven."
+   },
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "hadde satt pris på",
+    "replacement": "hadde satt en pris på",
+    "type": "error",
+    "reason": "«Sette pris på» betyr å like eller verdsette, mens grunnteksten sier at de fastsatte en pris på ham."
+   },
+   {
+    "text": "nb",
+    "verseId": 59,
+    "quote": "linklede",
+    "replacement": "linklede.",
+    "type": "grammar",
+    "reason": "Punktum mangler på slutten av setningen; neste vers begynner en ny setning med stor bokstav."
+   },
+   {
+    "text": "nb",
+    "verseId": 60,
+    "quote": "la han den i",
+    "replacement": "la han det i",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «legemet» i vers 59, som er intetkjønn, og må være «det»."
+   },
+   {
+    "text": "nb",
+    "verseId": 60,
+    "quote": "som var hogd ut",
+    "replacement": "som han hadde hogd ut",
+    "type": "error",
+    "reason": "Grunnteksten har aktiv form med Josef som subjekt (ἐλατόμησεν), men passiven utelater hvem som hogde ut graven."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 54,
+    "quote": "høvudsmannen",
+    "replacement": "hovudsmannen",
+    "type": "grammar",
+    "reason": "«Høvud-» er ikke gjeldende rettskriving i nynorsk; formen er «hovud», som ellers i kapitlet."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 9,
+   "confirmed": [
+    1
+   ],
+   "verse": "Da ble det oppfylt som var talt gjennom profeten Jeremia: «De tok de tretti sølvpengene, prisen for den verdsatte, den som Israels barn hadde satt en pris på,",
+   "type": "error",
+   "reason": "«Hadde satt pris på» betyr på norsk å like eller verdsette noen. Grunnteksten sier at de hadde fastsatt en pris på ham.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 59,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Josef tok legemet og svøpte det i et rent linklede.",
+   "type": "grammar",
+   "reason": "Punktum manglet etter «linklede», enda setningen slutter der og neste vers begynner en ny.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 60,
+   "confirmed": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "verse": "Så la han det i sin nye grav, som han hadde hogd ut i fjellet. Deretter rullet han en stor stein foran inngangen til graven og gikk bort.",
+   "type": "error",
+   "reason": "«Som var hogd ut» utelot at det var Josef som hadde hogd ut graven, slik grunnteksten sier. «Den» viste dessuten til «legemet» i vers 59, som er intetkjønn og krever «det».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 54,
+   "confirmed": [
+    8
+   ],
+   "verse": "Då hovudsmannen og dei som var med han og vakta Jesus, såg jordskjelvet og det som hende, vart dei gripne av stor redsle og sa: «Sanneleg, dette var Guds Son!»",
+   "type": "grammar",
+   "reason": "«Høvudsmannen» er ikkje gjeldande rettskriving i nynorsk. Ordet heiter «hovudsmannen», av «hovud».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:52:01.906Z",
+ "appliedSignature": "bff8a38601692371"
+}

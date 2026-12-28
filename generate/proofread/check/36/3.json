@@ -1,0 +1,116 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:46:53.008Z",
+ "signature": "9cc144e112ccb485",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 17,
+    "quote": "han fornyer deg i sin kjærlighet",
+    "replacement": "han er stille i sin kjærlighet",
+    "type": "error",
+    "reason": "Grunnteksten har יַחֲרִישׁ, «han tier / er stille»; «fornyer deg» følger Septuaginta og ikke den hebraiske teksten."
+   },
+   {
+    "verseId": 19,
+    "quote": "ta meg av alle",
+    "replacement": "gjøre opp med alle",
+    "type": "error",
+    "reason": "«Ta meg av» betyr normalt å ha omsorg for, mens grunnteksten sier at Gud skal gå til oppgjør med undertrykkerne."
+   },
+   {
+    "text": "nb",
+    "verseId": 17,
+    "quote": "han fornyer deg i sin kjærlighet",
+    "replacement": "han er stille i sin kjærlighet",
+    "type": "error",
+    "reason": "Grunnteksten har «יַחֲרִישׁ» (han tier, er stille), ikke «fornyer», som følger en annen lesemåte."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "festningstårnane",
+    "replacement": "festningstårna",
+    "type": "grammar",
+    "reason": "«Tårn» er inkjekjønn i nynorsk, så bunden form fleirtal er «tårna», ikkje «tårnane»."
+   },
+   {
+    "verseId": 19,
+    "quote": "ta meg av alle som plagar deg",
+    "replacement": "gjera opp med alle som plagar deg",
+    "type": "error",
+    "reason": "«Ta seg av» tyder å ha omsorg for, medan grunnteksten seier at Gud skal gå til verks mot plagarane."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "Fyrstane hennar er",
+    "replacement": "Fyrstane i hennar midte er",
+    "type": "error",
+    "reason": "«בְקִרְבָּהּ» (i hennar midte) er utelate i omsetjinga."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "festningstårnane",
+    "replacement": "festningstårna",
+    "type": "grammar",
+    "reason": "«Tårn» er inkjekjønn på nynorsk, så bunden form fleirtal er «tårna»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    3
+   ],
+   "verse": "Se, på den tiden vil jeg gjøre opp med alle som undertrykker deg. Jeg vil frelse den haltende og samle den fordrevne. Jeg vil gjøre dem til lovsang og til ære over hele jorden, der de ble til skamme.",
+   "type": "error",
+   "reason": "«Ta meg av alle som undertrykker deg» forstås vanligvis som å ha omsorg for undertrykkerne. Grunnteksten sier at Gud skal gå til oppgjør med dem.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    4
+   ],
+   "verse": "Fyrstane i hennar midte er brølande løver, domarane hennar er kveldsulvar som ikkje let noko liggja att til morgonen.",
+   "type": "error",
+   "reason": "«Fyrstane hennar» utelét orda «i hennar midte», som står i grunnteksten. Dei peikar fram mot vers 5, der Herren er midt i byen.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Eg har utrydda folkeslag, festningstårna deira ligg i ruinar. Eg har lagt gatene deira aude, så ingen går der. Byane deira er øydelagde, utan menneske, utan innbyggjarar.",
+   "type": "grammar",
+   "reason": "«Festningstårnane» var bøygd som hankjønn, men «tårn» er inkjekjønn. Bunden form fleirtal er «festningstårna».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    7
+   ],
+   "verse": "Sjå, på den tida vil eg gjera opp med alle som plagar deg. Eg vil frelsa den haltande og samla den bortdrivne, og eg vil gjera dei til lov og ære over heile jorda der dei var til skam.",
+   "type": "error",
+   "reason": "«Ta meg av alle som plagar deg» blir vanlegvis forstått som å ha omsorg for plagarane. Grunnteksten seier at Gud skal gå til oppgjer med dei.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 17: «han fornyer deg i sin kjærlighet» → «han er stille i sin kjærlighet»: Grunnteksten har יַחֲרִישׁ, «han tier / er stille»; «fornyer deg» følger Septuaginta og ikke den hebraiske teksten.",
+  "nb 17: «han fornyer deg i sin kjærlighet» → «han er stille i sin kjærlighet»: Grunnteksten har «יַחֲרִישׁ» (han tier, er stille), ikke «fornyer», som følger en annen lesemåte."
+ ],
+ "appliedAt": "2026-12-28T15:46:53.009Z",
+ "appliedSignature": "7946e7a34ca83c42"
+}

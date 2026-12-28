@@ -1,0 +1,125 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:44:26.085Z",
+ "signature": "a907e01368c201cf",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 2,
+    "quote": "Da de holdt på å fortære plantene",
+    "replacement": "Da de hadde fortært plantene",
+    "type": "error",
+    "reason": "Grunnteksten sier at gresshoppene var ferdige med å ete (כִּלָּה לֶאֱכֹל), ikke at de fortsatt holdt på."
+   },
+   {
+    "verseId": 14,
+    "quote": "fégjeter",
+    "replacement": "fegjeter",
+    "type": "grammar",
+    "reason": "«Fe» og sammensetninger med «fe-» skrives uten aksent i bokmål."
+   },
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "fégjeter",
+    "replacement": "fegjeter",
+    "type": "grammar",
+    "reason": "Ordet «fe» skrives uten aksent i bokmål, også i sammensetninger."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "Då dei heldt på å eta opp alt graset",
+    "replacement": "Då dei hadde ete opp alt graset",
+    "type": "error",
+    "reason": "Grunnteksten (כִּלָּה לֶאֱכֹל) seier at dei var ferdige med å eta, ikkje at dei heldt på."
+   },
+   {
+    "verseId": 2,
+    "quote": "Kven kan Jakob bli ståande som?",
+    "replacement": "Korleis kan Jakob bli ståande?",
+    "type": "error",
+    "reason": "Spørsmålet er meiningslaust på norsk; grunnteksten spør korleis Jakob kan stå seg, slik det er omsett i vers 5."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "grashoppe-sverm",
+    "replacement": "grashoppesverm",
+    "type": "grammar",
+    "reason": "Samansetjinga skal skrivast i eitt ord utan bindestrek."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "Kven kan Jakob bli ståande som?",
+    "replacement": "Korleis kan Jakob bli ståande?",
+    "type": "error",
+    "reason": "Setninga gir inga meining; grunnteksten spør korleis Jakob kan bli ståande, slik også vers 5 har det."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "fe-gjætar",
+    "replacement": "fegjætar",
+    "type": "grammar",
+    "reason": "Samansetjinga skal skrivast i eitt ord utan bindestrek."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Amos svarte Amasja: «Jeg er ingen profet, og jeg er ingen profetdisippel. Jeg er fegjeter og skjøtter morbærfikentrær.",
+   "type": "grammar",
+   "reason": "«fégjeter» var skrevet med aksent. Sammensetninger med «fe» skrives uten aksent på bokmål: «fegjeter».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    4
+   ],
+   "verse": "Dette synet viste Herren Gud meg: Sjå, han forma ein grashoppesverm då etterveksten tok til å koma opp – det var etterveksten etter at kongen hadde slege sitt.",
+   "type": "grammar",
+   "reason": "«grashoppe-sverm» var skrive med bindestrek. Ei vanleg samansetjing som dette skal skrivast i eitt ord: «grashoppesverm».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Då dei heldt på å eta opp alt graset på marka, sa eg: «Herre Gud, tilgjev! Korleis kan Jakob bli ståande? For han er så liten.»",
+   "type": "error",
+   "reason": "«Kven kan Jakob bli ståande som?» gav inga meining på norsk. Amos spør korleis Jakob kan bli ståande, slik han òg gjer i vers 5.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    8
+   ],
+   "verse": "Amos svara Amasja: «Eg er ikkje profet, og eg er ikkje profetlærling. Eg er fegjætar og steller morbærfiken.",
+   "type": "grammar",
+   "reason": "«fe-gjætar» var skrive med bindestrek. Samansetjinga skal skrivast i eitt ord: «fegjætar».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 2: «Da de holdt på å fortære plantene» → «Da de hadde fortært plantene»: Grunnteksten sier at gresshoppene var ferdige med å ete (כִּלָּה לֶאֱכֹל), ikke at de fortsatt holdt på.",
+  "nn 2: «Då dei heldt på å eta opp alt graset» → «Då dei hadde ete opp alt graset»: Grunnteksten (כִּלָּה לֶאֱכֹל) seier at dei var ferdige med å eta, ikkje at dei heldt på."
+ ],
+ "appliedAt": "2026-12-28T15:44:26.120Z",
+ "appliedSignature": "b81e32227eaf7d99"
+}

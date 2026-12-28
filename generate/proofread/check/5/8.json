@@ -1,0 +1,80 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:28:37.228Z",
+ "signature": "ee7d5141c30ac6d1",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 14,
+    "quote": "at hjertet ditt da blir hovmodig",
+    "replacement": "må ikke hjertet ditt da bli hovmodig",
+    "type": "error",
+    "reason": "Advarselen «for at ikke» (פֶּן, vers 12) er falt bort, så setningen i vers 12–14 mangler hovedsetning og forbudet mot hovmod kommer ikke frem."
+   },
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "at hjertet ditt da blir hovmodig",
+    "replacement": "da må ikke hjertet ditt bli hovmodig",
+    "type": "error",
+    "reason": "Advarselen «for at ikke» (פֶּן) fra vers 12 er falt bort, så nektelsen mangler og setningen fra vers 12 henger ikke sammen."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 20,
+    "quote": "lét",
+    "replacement": "lèt",
+    "type": "error",
+    "reason": "Grunnteksten har partisipp (מַאֲבִיד) om noko Herren held på med eller skal til å gjera, men omsetjinga har fortid."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "oliventre og honning",
+    "replacement": "oliventre som gjev olje, og honning",
+    "type": "error",
+    "reason": "Oljen (שֶׁמֶן) i grunnteksten er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "lét gå",
+    "replacement": "lèt gå",
+    "type": "error",
+    "reason": "«Lét» er preteritum, men grunnteksten har partisipp om noe som pågår, så det skal være presens «lèt»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "da må ikke hjertet ditt bli hovmodig, så du glemmer Herren din Gud, han som førte deg ut av Egypt, ut av slavehuset,",
+   "type": "error",
+   "reason": "«at hjertet ditt da blir hovmodig» manglet advarselen «for at ikke» i grunnteksten, som gjelder fra vers 12. Dermed kom ikke advarselen mot hovmod frem, og setningen i vers 12–14 hang ikke sammen.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    3
+   ],
+   "verse": "Det er eit land med kveite og bygg, med vinranker, fikentre og granateple, eit land med oliventre som gjev olje, og honning.",
+   "type": "error",
+   "reason": "«oliventre og honning» utelét olja, som grunnteksten nemner uttrykkeleg saman med oliventrea.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 20: «lét» → «lèt»: Grunnteksten har partisipp (מַאֲבִיד) om noko Herren held på med eller skal til å gjera, men omsetjinga har fortid.",
+  "nn 20: «lét gå» → «lèt gå»: «Lét» er preteritum, men grunnteksten har partisipp om noe som pågår, så det skal være presens «lèt»."
+ ],
+ "appliedAt": "2026-12-28T14:28:37.229Z",
+ "appliedSignature": "55157d822f6ef72f"
+}

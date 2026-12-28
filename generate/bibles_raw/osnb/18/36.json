@@ -15,7 +15,16 @@
     "bookId": 18,
     "chapterId": 36,
     "verseId": 3,
-    "text": "Jeg vil hente min kunnskap langt borte fra, og gi min Skaper rett."
+    "text": "Jeg vil hente min kunnskap langt bortefra, og gi min Skaper rett.",
+    "versions": [
+      {
+        "text": "Jeg vil hente min kunnskap langt borte fra, og gi min Skaper rett.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«borte fra» var skrevet i to ord. Når det ikke følger noe etter «fra», skrives det i ett ord: «langt bortefra».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -95,11 +104,18 @@
     "bookId": 18,
     "chapterId": 36,
     "verseId": 14,
-    "text": "Deres sjel dør i ungdommen, og deres liv ender i skam.",
+    "text": "Deres sjel dør i ungdommen, og deres liv ender blant tempelprostituerte.",
     "versions": [
       {
         "text": "Deres sjel dør i ungdommen, og deres liv ender blant tempelprostituerte.",
         "explanation": "Ordet 'קְדֵשִׁים' refererer til kultiske prostituerte, men oversettelsen 'tempelprostituerte' kan virke forvirrende for moderne lesere. 'I skam' fanger den moralske betydningen og er mer forståelig, samtidig som det bevarer den teologiske poenget om en vanærende død."
+      },
+      {
+        "text": "Deres sjel dør i ungdommen, og deres liv ender i skam.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«ender i skam» utelot dem grunnteksten nevner. Den hebraiske teksten sier at livet ender «blant de tempelprostituerte», ikke «i skam».",
+        "alternative": false
       }
     ]
   },

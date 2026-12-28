@@ -1,0 +1,80 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:11:28.383Z",
+ "signature": "82fb620b1b479aa8",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 4,
+    "quote": "Lyni hans",
+    "replacement": "Lyna hans",
+    "type": "grammar",
+    "reason": "«Lyn» er inkjekjønn og heiter «lyna» i bunden form fleirtal; i-forma «lyni» er ikkje lenger tillaten i offisiell nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "Lyni hans",
+    "replacement": "Lyna hans",
+    "type": "grammar",
+    "reason": "«Lyn» er inkjekjønn og heter «lyna» i bestemt form flertall; i-formen «lyni» er ikke lenger offisiell nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "Til skam vert",
+    "replacement": "Til skamme vert",
+    "type": "grammar",
+    "reason": "Det faste uttrykket er «verta til skamme»; «til skam» betyr å være en skam for noen."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "dei opprette av hjarta",
+    "replacement": "dei oppriktige av hjarta",
+    "type": "error",
+    "reason": "«Opprett» betyr loddrett eller oppreist, mens grunnteksten taler om de oppriktige av hjertet."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 4,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Lyna hans lyser opp verda, jorda ser det og skjelv.",
+   "type": "grammar",
+   "reason": "«Lyni» er ei gammal i-form som ikkje lenger er tillaten i nynorsk. Bunden form fleirtal av «lyn» er «lyna».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    3
+   ],
+   "verse": "Til skamme vert alle som dyrkar utskorne bilete, dei som skryt av avgudane sine. Tilbed han, alle gudar!",
+   "type": "grammar",
+   "reason": "Det faste uttrykket er «verta til skamme». «Til skam vert» tyder helst å vera ei skam for nokon, ikkje å bli gjord til skamme.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    4
+   ],
+   "verse": "Lys er sådd ut for den rettferdige, og glede for dei oppriktige av hjarta.",
+   "type": "error",
+   "reason": "«Dei opprette av hjarta» er feil ord, for «opprett» tyder loddrett eller oppreist. Grunnteksten talar om dei som er oppriktige av hjarta.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:11:28.385Z",
+ "appliedSignature": "805457e3959ce070"
+}

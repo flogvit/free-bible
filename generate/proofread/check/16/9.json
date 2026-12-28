@@ -1,0 +1,234 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:58:49.417Z",
+ "signature": "4b70338c7d45787c",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 18,
+    "quote": "Egypt,»",
+    "replacement": "Egypt»,",
+    "type": "grammar",
+    "reason": "På norsk skal kommaet stå etter det avsluttende anførselstegnet, ikke foran det."
+   },
+   {
+    "verseId": 20,
+    "quote": "ditt manna",
+    "replacement": "din manna",
+    "type": "grammar",
+    "reason": "«Manna» er hankjønn i bokmål (mannaen), så eiendomsordet skal være «din»."
+   },
+   {
+    "text": "nb",
+    "verseId": 18,
+    "quote": "«Dette er din gud som førte deg opp fra Egypt,»",
+    "replacement": "'Dette er din gud som førte deg opp fra Egypt,'",
+    "type": "grammar",
+    "reason": "Sitat inne i en tale som alt står i «», skal ha enkle anførselstegn."
+   },
+   {
+    "text": "nb",
+    "verseId": 32,
+    "quote": "assyrerkongens dager",
+    "replacement": "assyrerkongenes dager",
+    "type": "error",
+    "reason": "Grunnteksten har flertall, «Assurs konger», ikke én konge."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "vedkjende syndene sine",
+    "replacement": "vedkjende seg syndene sine",
+    "type": "grammar",
+    "reason": "Verbet «vedkjenna» er refleksivt på nynorsk og må ha «seg»."
+   },
+   {
+    "verseId": 3,
+    "quote": "vedkjende dei og tilbad",
+    "replacement": "sanna dei syndene sine og tilbad",
+    "type": "grammar",
+    "reason": "«Vedkjenna» kan ikkje stå utan «seg» og utan objekt; setninga manglar det dei vedkjenner seg."
+   },
+   {
+    "verseId": 25,
+    "quote": "di store godleik",
+    "replacement": "din store godleik",
+    "type": "grammar",
+    "reason": "«Godleik» er hankjønn, så eigedomsordet skal vera «din»."
+   },
+   {
+    "verseId": 32,
+    "quote": "frå assyrarkongens dagar",
+    "replacement": "frå dagane til assyrarkongane",
+    "type": "error",
+    "reason": "Grunnteksten har fleirtal, «kongane i Assyria», ikkje éin konge."
+   },
+   {
+    "verseId": 35,
+    "quote": "di store godleik",
+    "replacement": "din store godleik",
+    "type": "grammar",
+    "reason": "«Godleik» er hankjønn, så eigedomsordet skal vera «din»."
+   },
+   {
+    "verseId": 36,
+    "quote": "godene",
+    "replacement": "goda",
+    "type": "grammar",
+    "reason": "«Gode» er inkjekjønn og heiter «goda» i bunden form fleirtal; «godene» er bokmål."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "vedkjende syndene sine",
+    "replacement": "vedkjende seg syndene sine",
+    "type": "grammar",
+    "reason": "Verbet «vedkjenne» er refleksivt i nynorsk og må ha «seg»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "vedkjende dei og",
+    "replacement": "vedkjende dei seg syndene sine og",
+    "type": "grammar",
+    "reason": "Verbet «vedkjenne» er refleksivt og må ha «seg» og et utfylt objekt."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "Hasjabnja",
+    "replacement": "Hasjabneja",
+    "type": "error",
+    "reason": "Navnet er feilskrevet; grunnteksten har Hasjabneja, med vokal mellom n og j."
+   },
+   {
+    "text": "nn",
+    "verseId": 32,
+    "quote": "frå assyrarkongens dagar",
+    "replacement": "frå dagane til assyrarkongane",
+    "type": "error",
+    "reason": "Grunnteksten har flertall, «Assurs kongar», ikke én konge."
+   },
+   {
+    "text": "nn",
+    "verseId": 36,
+    "quote": "godene",
+    "replacement": "goda",
+    "type": "grammar",
+    "reason": "«Gode» er intetkjønn i nynorsk og heter «goda» i bestemt flertall; «godene» er bokmål."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 18,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Selv da de lagde seg en støpt kalv og sa: 'Dette er din gud som førte deg opp fra Egypt', og de gjorde store bespottelser,",
+   "type": "grammar",
+   "reason": "Sitatet «Dette er din gud …» står inne i en tale som alt har anførselstegn, og skal derfor ha enkle anførselstegn. Kommaet etter «Egypt» skal stå etter det avsluttende tegnet, ikke foran.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 20,
+   "confirmed": [
+    3
+   ],
+   "verse": "Du ga din gode Ånd for å gi dem visdom. Du holdt ikke tilbake din manna fra deres munn, og du ga dem vann for deres tørst.",
+   "type": "grammar",
+   "reason": "«Manna» er hankjønn på bokmål, så «ditt manna» hadde feil kjønn på eiendomsordet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 32,
+   "confirmed": [
+    4
+   ],
+   "verse": "Og nå, vår Gud, du store, mektige og fryktinngytende Gud, som holder pakten og viser trofast kjærlighet: La ikke all den nød som har rammet oss synes liten for deg – våre konger, våre ledere, våre prester, våre profeter, våre fedre og hele ditt folk – fra assyrerkongenes dager til denne dag.",
+   "type": "error",
+   "reason": "Grunnteksten har flertall, «Assurs konger». «Assyrerkongens dager» talte om bare én konge.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Dei av israelsk ætt skilde seg frå alle framande, og dei stod fram og vedkjende seg syndene sine og misgjerningane til fedrane sine.",
+   "type": "grammar",
+   "reason": "Det heiter «å vedkjenne seg» noko. I «vedkjende syndene sine» mangla ordet «seg».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Dei stod opp på plassen sin og las frå lovboka til Herren, sin Gud, ein fjerdedel av dagen. Ein annan fjerdedel vedkjende dei seg syndene sine og tilbad Herren, sin Gud.",
+   "type": "grammar",
+   "reason": "«Vedkjende dei og tilbad» var ufullstendig: Verbet må ha «seg» og seia kva dei vedkjende seg. Her er det syndene, slik verset føre viser.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    10
+   ],
+   "verse": "Dei tok befesta byar og fruktbar jord. Dei tok i eige hus fulle av alle gode ting, uthogne brønnar, vinmarker, olivenlundar og frukttre i mengd. Dei åt og vart mette og frodige og fryda seg i din store godleik.",
+   "type": "grammar",
+   "reason": "«Godleik» er hankjønn, så «di store godleik» hadde feil kjønn på eigedomsordet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 32,
+   "confirmed": [
+    11,
+    12
+   ],
+   "verse": "Og no, vår Gud, du store, mektige og skremmande Gud, du som held pakta og viser trufast kjærleik – lat ikkje all den nauda som har råka oss, vera lita i dine augo – nauda som har råka kongane våre, leiarane våre, prestane våre, profetane våre, fedrane våre og heile folket ditt, frå assyrarkongane sine dagar til denne dag.",
+   "type": "error",
+   "reason": "Grunnteksten har fleirtal, «kongane i Assur». «Assyrarkongens dagar» tala om berre éin konge.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 35,
+   "confirmed": [
+    13
+   ],
+   "verse": "Medan dei hadde sitt eige kongerike og naut din store godleik som du gav dei, i det vide og fruktbare landet du la framfor dei, tente dei deg ikkje og vende ikkje om frå sine vonde gjerningar.",
+   "type": "grammar",
+   "reason": "«Godleik» er hankjønn, så «di store godleik» hadde feil kjønn på eigedomsordet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 36,
+   "confirmed": [
+    14,
+    15
+   ],
+   "verse": "Sjå, i dag er vi slavar! I landet du gav fedrane våre for at dei skulle eta frukta og goda der – sjå, vi er slavar i det.",
+   "type": "grammar",
+   "reason": "«Gode» er inkjekjønn og heiter «goda» i bunden form fleirtal på nynorsk. «Godene» er ei bokmålsform.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 5: «Hasjabnja» → «Hasjabneja»: Navnet er feilskrevet; grunnteksten har Hasjabneja, med vokal mellom n og j."
+ ],
+ "appliedAt": "2026-12-28T14:58:49.420Z",
+ "appliedSignature": "2eda54927e3549c5"
+}

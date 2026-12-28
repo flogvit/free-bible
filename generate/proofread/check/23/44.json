@@ -1,0 +1,98 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:25:20.583Z",
+ "signature": "710aa2ca64ae617a",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 28,
+    "quote": "og si til Jerusalem",
+    "replacement": "og sier til Jerusalem",
+    "type": "grammar",
+    "reason": "Feil verbform: etter «Jeg sier om Kyros» må verbet stå i presens, «sier», ikke i infinitiv/imperativ «si»."
+   },
+   {
+    "text": "nb",
+    "verseId": 28,
+    "quote": "og si til Jerusalem",
+    "replacement": "og sier til Jerusalem",
+    "type": "grammar",
+    "reason": "Infinitiven «si» står utenfor sitatet uten noe styrende verb; den er sideordnet med «Jeg sier» og må stå i presens."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 14,
+    "quote": "Han hogg ned",
+    "replacement": "Han høgg ned",
+    "type": "grammar",
+    "reason": "Presens av «hogga» er «høgg»; «hogg» er preteritum, medan resten av verset står i presens."
+   },
+   {
+    "verseId": 16,
+    "quote": "Halvparten brenn han opp",
+    "replacement": "Halvparten brenner han opp",
+    "type": "grammar",
+    "reason": "Det transitive verbet «brenna» (brende, brent) heiter «brenner» i presens; «brenn» høyrer til det intransitive, sterke verbet."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "ein skodde",
+    "replacement": "ei skodde",
+    "type": "grammar",
+    "reason": "«Skodde» er hunkjønn på nynorsk og skal ha artikkelen «ei»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 28,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Jeg sier om Kyros: «Han er min hyrde, han skal fullføre alt det jeg vil», og sier til Jerusalem: «Du skal bygges opp», og til tempelet: «Din grunnvoll skal legges.»",
+   "type": "grammar",
+   "reason": "I «og si til Jerusalem» sto verbet i infinitiv, enda det er sideordnet med «Jeg sier om Kyros». Det skal stå i presens: «sier».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    3
+   ],
+   "verse": "Han høgg ned sedrar, tek ein sypress eller eik, og vel seg ut eit tre mellom trea i skogen. Han plantar ei furu, og regnet får henne til å veksa.",
+   "type": "grammar",
+   "reason": "«Hogg» er preteritum, medan resten av verset står i presens («tek», «vel», «plantar»). Presens av «hogga» er «høgg».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    4
+   ],
+   "verse": "Halvparten brenner han opp i elden, over den andre halvparten steikjer han kjøt. Han steikjer ei steik og et seg mett. Han varmar seg og seier: «Å, så godt! Eg kjenner varmen, eg ser elden!»",
+   "type": "grammar",
+   "reason": "«Brenn» er presens av det verbet som tyder å stå i brann. Når nokon brenner opp noko, heiter det «brenner» i presens.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    5
+   ],
+   "verse": "Eg har stroke ut lovbrota dine som ei sky og syndene dine som ei skodde. Vend om til meg, for eg har løyst deg ut!",
+   "type": "grammar",
+   "reason": "I «ein skodde» stod artikkelen i hankjønn, men «skodde» er eit hokjønnsord og skal ha «ei».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:25:20.585Z",
+ "appliedSignature": "4ce22f84b431d7bf"
+}

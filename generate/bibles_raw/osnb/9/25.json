@@ -33,13 +33,20 @@
     "bookId": 9,
     "chapterId": 25,
     "verseId": 6,
-    "text": "Si til ham: Slik skal dere si til min bror: Fred være med deg! Fred over ditt hus og fred over alt du eier!",
+    "text": "Slik skal dere si til min bror: Fred være med deg! Fred over ditt hus og fred over alt du eier!",
     "versions": [
       {
         "text": "Si til ham: Fred være med deg! Fred over ditt hus og fred over alt du eier!",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske כֹּה לֶחָי betyr 'slik (skal dere si) til den som lever' – en hilsningsformel. Oversettelsen utelater dette uttrykket og begynner direkte med fredshilsenen. Imidlertid er den nåværende versjonen funksjonelt akseptabel da uttrykket er omdiskutert blant forskere. Dette er en mindre sak."
+      },
+      {
+        "text": "Si til ham: Slik skal dere si til min bror: Fred være med deg! Fred over ditt hus og fred over alt du eier!",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Innledningen sto to ganger: «Si til ham: Slik skal dere si til min bror». Grunnteksten har bare én oppfordring om hva de skal si, så «Si til ham» var lagt til.",
+        "alternative": false
       }
     ]
   },
@@ -153,11 +160,18 @@
     "bookId": 9,
     "chapterId": 25,
     "verseId": 22,
-    "text": "Måtte Gud straffe Davids fiender hardt, om jeg lar en eneste mann som tisser mot veggen bli i live til morgenen gryr!»",
+    "text": "Måtte Gud straffe Davids fiender hardt, om jeg av alle som hører denne mannen til, lar en eneste mann som tisser mot veggen bli i live til morgenen gryr!»",
     "versions": [
       {
         "text": "Måtte Gud straffe Davids fiender hardt, om jeg lar en eneste mann av hans bli i live til morgenen gryr!»",
         "explanation": "Det hebraiske uttrykket 'mashtin beqir' (en som tisser mot veggen) er et idiom for en mann/mannlig person. Den nåværende oversettelsen gjengir meningen korrekt ('en eneste mann'), men mister det fargerike hebraiske uttrykket. Dette er en mindre sak da meningen er bevart."
+      },
+      {
+        "text": "Måtte Gud straffe Davids fiender hardt, om jeg lar en eneste mann som tisser mot veggen bli i live til morgenen gryr!»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten sier «av alt som er hans», men dette manglet i «om jeg lar en eneste mann». Dermed kom det ikke fram at trusselen gjelder Nabals folk.",
+        "alternative": false
       }
     ]
   },

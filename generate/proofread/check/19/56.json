@@ -1,0 +1,53 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:08:16.833Z",
+ "signature": "9b8e1a1dfaf56476",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 7,
+    "quote": "som om de ventet på",
+    "replacement": "slik de har ventet på",
+    "type": "error",
+    "reason": "Grunnteksten (כַּאֲשֶׁר קִוּוּ) sier at fiendene faktisk har ventet på å ta livet hans, mens «som om» gjør det til noe bare tenkt."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "si vondskap",
+    "replacement": "sin vondskap",
+    "type": "grammar",
+    "reason": "«Vondskap» er hankjønn på nynorsk, så eigedomsordet skal vere «sin»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 7,
+   "confirmed": [
+    1
+   ],
+   "verse": "De samler seg og lurer i skjul, de vokter mine skritt, for de har ventet på å ta mitt liv.",
+   "type": "error",
+   "reason": "«Som om de ventet på» gjorde fiendenes hensikt til noe bare tenkt. Grunnteksten sier at de virkelig har ventet på å ta livet hans.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    2
+   ],
+   "verse": "Skal dei sleppa unna trass i sin vondskap? Gud, støyt folka ned i vreide!",
+   "type": "grammar",
+   "reason": "«Vondskap» er hankjønn, så «si vondskap» hadde feil kjønn på eigedomsordet. Det skal heita «sin vondskap».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:08:16.836Z",
+ "appliedSignature": "ba3b36472ffdf0cf"
+}

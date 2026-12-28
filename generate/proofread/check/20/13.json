@@ -1,0 +1,62 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:16:10.364Z",
+ "signature": "acad61ced84dd211",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 18,
+    "quote": "tilrettevisning",
+    "replacement": "tilrettevising",
+    "type": "grammar",
+    "reason": "«Tilrettevisning» er bokmålsform; på nynorsk heiter det «tilrettevising»."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "ein trufast sendebod",
+    "replacement": "eit trufast sendebod",
+    "type": "grammar",
+    "reason": "«Sendebod» er inkjekjønn på nynorsk, så artikkelen skal vere «eit»."
+   },
+   {
+    "text": "nn",
+    "verseId": 24,
+    "quote": "risen",
+    "replacement": "riset",
+    "type": "grammar",
+    "reason": "«Ris» i tydinga kjepp til å slå med er inkjekjønn, så bunden form er «riset»; «risen» tyder kjempa eller matvara."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    1
+   ],
+   "verse": "Ein vond bodberar fell i ulukke, men eit trufast sendebod bringer lækjedom.",
+   "type": "grammar",
+   "reason": "«Sendebod» er inkjekjønn, så «ein trufast sendebod» hadde feil artikkel. Det skal vera «eit trufast sendebod».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 24,
+   "confirmed": [
+    3
+   ],
+   "verse": "Den som sparer riset, hatar son sin, men den som elskar han, tuktar han tidleg.",
+   "type": "grammar",
+   "reason": "«Ris» i tydinga kjepp eller kvister til å slå med er inkjekjønn og heiter «riset» i bunden form. «Risen» tyder kjempa eller kornslaget.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 18: «tilrettevisning» → «tilrettevising»: «Tilrettevisning» er bokmålsform; på nynorsk heiter det «tilrettevising»."
+ ],
+ "appliedAt": "2026-12-28T15:16:10.365Z",
+ "appliedSignature": "3bb542aea19f5291"
+}

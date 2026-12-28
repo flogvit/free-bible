@@ -1,0 +1,174 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:43:03.558Z",
+ "signature": "74ef2e94bd8cf8b8",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "Og eg, i det fyrste året",
+    "replacement": "Og i det fyrste året",
+    "type": "grammar",
+    "reason": "Subjektet «eg» står to gonger i same setning («Og eg … stod eg»), så setningsbygnaden er feil."
+   },
+   {
+    "verseId": 12,
+    "quote": "førd",
+    "replacement": "ført",
+    "type": "grammar",
+    "reason": "Verbet «føra» heiter «førte – ført» i nynorsk, så partisippet skal vera «ført», ikkje «førd»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "Og eg, i det fyrste året til Dareios, medaren, stod eg",
+    "replacement": "Og i det fyrste året til Dareios, medaren, stod eg",
+    "type": "grammar",
+    "reason": "Subjektet «eg» står to ganger i samme setning, så setningen henger ikke sammen."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "den som fødde henne",
+    "replacement": "han som avla henne",
+    "type": "error",
+    "reason": "Grunnteksten har hankjønn og sikter til faren som avlet henne, ikke til en som fødte henne."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "førd bort",
+    "replacement": "ført bort",
+    "type": "grammar",
+    "reason": "Partisippet av «føra» (førte, ført) heter «ført», ikke «førd»."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "Hærstyrkar skal",
+    "replacement": "Fløymande hærstyrkar skal",
+    "type": "error",
+    "reason": "Ordet for flom i grunnteksten («flommens hærstyrker») er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 29,
+    "quote": "men det skal ikkje gå som den fyrste gongen eller den siste",
+    "replacement": "men denne siste gongen skal det ikkje gå som den fyrste",
+    "type": "error",
+    "reason": "Grunnteksten sier at den siste gangen ikke skal bli som den første, ikke at det skal gå ulikt begge."
+   },
+   {
+    "text": "nn",
+    "verseId": 32,
+    "quote": "halda ut",
+    "replacement": "handla",
+    "type": "error",
+    "reason": "Verbet i grunnteksten betyr «handle, gjøre», ikke «holde ut»."
+   },
+   {
+    "text": "nn",
+    "verseId": 35,
+    "quote": "kvittvaska",
+    "replacement": "kvitvaska",
+    "type": "grammar",
+    "reason": "Feilstaving: sammensetningen skrives «kvitvaska» med én t."
+   },
+   {
+    "text": "nn",
+    "verseId": 39,
+    "quote": "Han skal gjera dei sterkaste festningane til bustad for ein framand gud.",
+    "replacement": "Han skal gå mot dei sterkaste festningane med hjelp frå ein framand gud.",
+    "type": "error",
+    "reason": "Grunnteksten sier at han går mot festningene med en fremmed gud, ikke at de blir bolig for guden."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Og i det fyrste året til Dareios, medaren, stod eg ved sida hans for å styrkja og verna han.",
+   "type": "grammar",
+   "reason": "Subjektet «eg» stod to gonger i same setninga: «Og eg, i det fyrste året … stod eg». Det eine er teke bort, så setninga heng saman.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    3
+   ],
+   "verse": "Etter nokre år skal dei slutta forbund, og dotter til kongen i sør skal koma til kongen i nord for å skapa fred. Men ho skal ikkje halda på makta si, og han og etterkomarane hans skal heller ikkje stå seg. Ho skal verta gjeven opp, saman med dei som førte henne dit, og han som avla henne, og den som støtta henne i dei tidene.",
+   "type": "error",
+   "reason": "«den som fødde henne» peikar på mora, men grunnteksten har hankjønn og talar om faren, han som avla henne.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Når hæren er ført bort, skal hjartet hans verta hovmodig. Han skal fella titusental, men han skal ikkje verta sterk.",
+   "type": "grammar",
+   "reason": "«førd» er ikkje ei form av verbet «føra». Partisippet heiter «ført».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    6
+   ],
+   "verse": "Fløymande hærstyrkar skal skyljast bort framfor han og verta knuste, ja, også paktsfyrsten.",
+   "type": "error",
+   "reason": "Grunnteksten talar om hærstyrkar som kjem som ein flaum. Dette biletet mangla då det berre stod «Hærstyrkar».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 32,
+   "confirmed": [
+    8
+   ],
+   "verse": "Dei som syndar mot pakta, skal han lokka til fråfall med sleipe ord. Men det folket som kjenner sin Gud, skal stå fast og handla.",
+   "type": "error",
+   "reason": "Det siste verbet i grunnteksten tyder «gjera, handla». «halda ut» sa noko anna og tok bort at folket òg handlar.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 35,
+   "confirmed": [
+    9
+   ],
+   "verse": "Nokre av dei kloke skal falla, så dei kan verta reinsa, lutra og kvitvaska til endetida, for enno er det eit stykke att til den fastsette tida.",
+   "type": "grammar",
+   "reason": "«kvittvaska» var feil skrive. Samansetjinga heiter «kvitvaska», med éin t.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 39,
+   "confirmed": [
+    10
+   ],
+   "verse": "Han skal gå mot dei sterkaste festningane med hjelp frå ein framand gud. Dei som vedkjenner seg denne guden, skal han gje stor ære, han skal setja dei til å rå over mange, og han skal dela ut jord som løn.",
+   "type": "error",
+   "reason": "Grunnteksten seier at kongen går fram mot festningane saman med ein framand gud. At han skal gjera dei «til bustad for ein framand gud», står ikkje der.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 29: «men det skal ikkje gå som den fyrste gongen eller den siste» → «men denne siste gongen skal det ikkje gå som den fyrste»: Grunnteksten sier at den siste gangen ikke skal bli som den første, ikke at det skal gå ulikt begge."
+ ],
+ "appliedAt": "2026-12-28T15:43:03.577Z",
+ "appliedSignature": "921b71af5e174f7c"
+}

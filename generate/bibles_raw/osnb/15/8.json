@@ -71,13 +71,20 @@
     "bookId": 15,
     "chapterId": 8,
     "verseId": 10,
-    "text": "Av Sjelomits etterkommere: ben-Josifja, og med ham hundre og seksti menn.",
+    "text": "Av Sjelomits etterkommere: Josifjas sønn, og med ham hundre og seksti menn.",
     "versions": [
       {
         "text": "Av Sjelomits etterkommere: Josifjas sønn, og med ham hundre og seksti menn.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "For consistency with verse 5 which uses the 'ben-' format for an unnamed descendant identified only by patronymic, verse 10 should follow the same pattern. However, since verse 5's format may itself be questionable, the more natural Norwegian approach 'Josifjas sønn' is actually fine. This is a minor consistency note - the current translation is acceptable."
+      },
+      {
+        "text": "Av Sjelomits etterkommere: ben-Josifja, og med ham hundre og seksti menn.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Det hebraiske «ben», som betyr «sønn av», sto uoversatt i «ben-Josifja», som om det var en del av navnet. Samme uttrykk er oversatt med «sønn» i vers 5.",
+        "alternative": false
       }
     ]
   },

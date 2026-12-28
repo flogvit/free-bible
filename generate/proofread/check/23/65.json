@@ -1,0 +1,135 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:27:43.309Z",
+ "signature": "178a77d5dea91e6f",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 15,
+    "quote": "ed-formel",
+    "replacement": "edsformel",
+    "type": "grammar",
+    "reason": "Sammensetningen skrives i ett ord med binde-s: «edsformel», ikke «ed-formel»."
+   },
+   {
+    "verseId": 20,
+    "quote": "dør ung",
+    "replacement": "dør unge",
+    "type": "grammar",
+    "reason": "Adjektivet må samsvare med flertallsordet «barn», altså «unge», ikke «ung»."
+   },
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "skal ta det i eie",
+    "replacement": "skal ta landet i eie",
+    "type": "grammar",
+    "reason": "«Det» samsvarer ikke med flertallsordet «mine fjell» og har ingenting å vise til; grunnteksten sikter til landet."
+   },
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "ed-formel",
+    "replacement": "edsformel",
+    "type": "grammar",
+    "reason": "Sammensetningen skrives i ett ord med binde-s, ikke med bindestrek."
+   },
+   {
+    "text": "nb",
+    "verseId": 20,
+    "quote": "barn som dør ung",
+    "replacement": "barn som dør unge",
+    "type": "grammar",
+    "reason": "Adjektivet må samsvare med «barn», som her er flertall: «unge», ikke «ung»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 8,
+    "quote": "for tenarane mine skuld",
+    "replacement": "for tenarane mine si skuld",
+    "type": "grammar",
+    "reason": "Eigedomsordet «si» manglar; «for … skuld» krev genitiv eller «si» etter eit fleirords substantivledd."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "seier Herren. Dei som",
+    "replacement": "seier Herren, dei som",
+    "type": "grammar",
+    "reason": "«Dei som brende … på haugane.» står som eiga setning utan hovudverb; leddet høyrer til setninga framfor."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "for tenarane mine skuld",
+    "replacement": "for tenarane mine si skuld",
+    "type": "grammar",
+    "reason": "Genitivsmarkøren «si» manglar framfor «skuld»."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "skal ikkje minnast",
+    "replacement": "skal ikkje hugsast",
+    "type": "grammar",
+    "reason": "«Minnast» er eit aktivt verb som tyder «å hugsa», så setninga seier at tinga ikkje skal hugsa, ikkje at dei ikkje skal verta hugsa."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Dere skal etterlate deres navn som en edsformel for mine utvalgte. Herren Gud skal drepe deg, men sine tjenere skal han gi et annet navn.",
+   "type": "grammar",
+   "reason": "«ed-formel» var skrevet med bindestrek og uten binde-s. Sammensetningen heter «edsformel» og skrives i ett ord.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 20,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Der skal det ikke lenger finnes barn som dør unge, eller gamle som ikke fullfører sine år. For den unge skal dø som hundreåring, og synderen på hundre år skal være forbannet.",
+   "type": "grammar",
+   "reason": "I «barn som dør ung» samsvarte ikke adjektivet med «barn», som er flertall her. Det skal hete «unge».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    6
+   ],
+   "verse": "Syndene dykkar og syndene til fedrane dykkar på same tid, seier Herren, dei som brende røykjelse på fjella og spotta meg på haugane. Eg skal måla deira tidlegare gjerningar ut i fanget på dei.",
+   "type": "grammar",
+   "reason": "«Dei som brende røykjelse på fjella og spotta meg på haugane.» stod som eiga setning utan hovudverb. Leddet høyrer til setninga framfor og er no knytt til henne med komma.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Så seier Herren: Liksom når ein finn druesaft i drueklasen og seier: «Øydelegg han ikkje, for det er velsigning i han!» – slik vil eg gjera for tenarane mine si skuld, så eg ikkje øydelegg alle.",
+   "type": "grammar",
+   "reason": "I «for tenarane mine skuld» mangla eigedomsordet «si» framfor «skuld». Det skal heita «for tenarane mine si skuld».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 9: «skal ta det i eie» → «skal ta landet i eie»: «Det» samsvarer ikke med flertallsordet «mine fjell» og har ingenting å vise til; grunnteksten sikter til landet.",
+  "nn 17: «skal ikkje minnast» → «skal ikkje hugsast»: «Minnast» er eit aktivt verb som tyder «å hugsa», så setninga seier at tinga ikkje skal hugsa, ikkje at dei ikkje skal verta hugsa."
+ ],
+ "appliedAt": "2026-12-28T15:27:43.310Z",
+ "appliedSignature": "bb493af34ea67e3a"
+}

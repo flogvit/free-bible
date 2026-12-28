@@ -1,0 +1,108 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:13:09.397Z",
+ "signature": "60c41e8f242d6dbd",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 3,
+    "quote": "den gi deg, hva skal den legge til",
+    "replacement": "han gi deg, hva mer skal han gi deg",
+    "type": "error",
+    "reason": "Tungen er den som tiltales («du falske tunge») og kan ikke samtidig være subjektet «den»; verbene i grunnteksten er hankjønn og sikter til Herren."
+   },
+   {
+    "verseId": 4,
+    "quote": "gyvellkull",
+    "replacement": "gyvelkull",
+    "type": "grammar",
+    "reason": "Feilstaving: planten heter «gyvel» med én l, så sammensetningen skrives «gyvelkull»."
+   },
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "oppgangen",
+    "replacement": "oppgangene",
+    "type": "error",
+    "reason": "Grunnteksten har flertall (hamma'alot, «oppgangene»), ikke entall."
+   },
+   {
+    "text": "nb",
+    "verseId": 3,
+    "quote": "Hva skal den gi deg, hva skal den legge til",
+    "replacement": "Hva skal han gi deg, hva skal han legge til",
+    "type": "error",
+    "reason": "Subjektet er hankjønn («han», Gud) og tungen er den som tiltales, så «den» viser feil og gir ingen mening."
+   },
+   {
+    "text": "nb",
+    "verseId": 4,
+    "quote": "gyvellkull",
+    "replacement": "gyvelkull",
+    "type": "grammar",
+    "reason": "Feilstaving: planten heter «gyvel» med én l, altså «gyvelkull»."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "Alt for lenge",
+    "replacement": "Altfor lenge",
+    "type": "grammar",
+    "reason": "Gradsadverbet «altfor» skal skrives i ett ord."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1
+   ],
+   "verse": "En sang for oppgangene. I min nød ropte jeg til Herren, og han svarte meg.",
+   "type": "error",
+   "reason": "«Oppgangen» sto i entall, men grunnteksten har flertall: «oppgangene».",
+   "oldDefensible": true
+  },
+  {
+   "text": "nb",
+   "verseId": 3,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Hva skal han gi deg, hva skal han legge til, du falske tunge?",
+   "type": "error",
+   "reason": "«Hva skal den gi deg» gjorde tungen både til den som gir og den som tiltales («du falske tunge»). Verbene i grunnteksten er hankjønn og sikter til Herren, altså «han».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 4,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "En krigers hvasse piler, sammen med glødende gyvelkull!",
+   "type": "grammar",
+   "reason": "«Gyvellkull» var feilstavet. Planten heter «gyvel» med én l, så ordet skrives «gyvelkull».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    6
+   ],
+   "verse": "Altfor lenge har mi sjel budd hos dei som hatar fred.",
+   "type": "grammar",
+   "reason": "«Alt for lenge» var særskrive. Gradsadverbet «altfor» skal skrivast i eitt ord.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:13:09.405Z",
+ "appliedSignature": "77e204c5be558172"
+}

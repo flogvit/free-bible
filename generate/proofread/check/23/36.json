@@ -1,0 +1,177 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:24:38.936Z",
+ "signature": "1cd32c9f799ad7b0",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 12,
+    "quote": "sitt eget urin",
+    "replacement": "sin egen urin",
+    "type": "grammar",
+    "reason": "«Urin» er hankjønn i bokmål, så det skal hete «sin egen urin»."
+   },
+   {
+    "verseId": 9,
+    "quote": "vogner og ryttere!",
+    "replacement": "vogner og ryttere?",
+    "type": "grammar",
+    "reason": "Setningen er et spørsmål innledet med «Hvordan kan du», også i grunnteksten, og skal ha spørsmålstegn."
+   },
+   {
+    "text": "nb",
+    "verseId": 12,
+    "quote": "sitt eget urin",
+    "replacement": "sin egen urin",
+    "type": "grammar",
+    "reason": "«Urin» er hankjønn på bokmål, så det skal hete «sin egen»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "ein einaste av",
+    "replacement": "ein einaste stathaldar blant",
+    "type": "error",
+    "reason": "Ordet «stathaldar» (פַחַת) i grunnteksten er utelate."
+   },
+   {
+    "verseId": 12,
+    "quote": "sitt eige urin",
+    "replacement": "sin eigen urin",
+    "type": "grammar",
+    "reason": "«Urin» er hankjønn, så det skal heita «sin eigen»."
+   },
+   {
+    "verseId": 16,
+    "quote": "si eiga vintre",
+    "replacement": "sitt eige vintre",
+    "type": "grammar",
+    "reason": "«Vintre» er inkjekjønn, så det skal heita «sitt eige»."
+   },
+   {
+    "verseId": 16,
+    "quote": "si eiga brønn",
+    "replacement": "sin eigen brønn",
+    "type": "grammar",
+    "reason": "«Brønn» er hankjønn, så det skal heita «sin eigen»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "dei befeste byane",
+    "replacement": "dei befesta byane",
+    "type": "grammar",
+    "reason": "«Befeste» er a-verb på nynorsk, så partisippet heter «befesta», også i flertall."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "Du seier: 'Råd og styrke til krig' – men det er berre tome ord!",
+    "replacement": "Eg seier: Råd og styrke til krig – det er berre tome ord!",
+    "type": "error",
+    "reason": "Grunnteksten har første person (אָמַרְתִּי, «jeg sier»), ikke «du seier», som er lesemåten i 2 Kong 18,20."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "skaffe",
+    "replacement": "skaffa",
+    "type": "grammar",
+    "reason": "Teksten bruker ellers a-infinitiv (bøya, driva, drikka), så e-infinitiven «skaffe» bryter med kravet om konsekvent infinitivsending."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "ein einaste av dei minste tenarane",
+    "replacement": "ein einaste statthaldar, ein av dei minste tenarane",
+    "type": "error",
+    "reason": "Ordet for stattholder (פַחַת) i grunnteksten er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "sitt eige urin",
+    "replacement": "sin eigen urin",
+    "type": "grammar",
+    "reason": "«Urin» er hankjønn på nynorsk, så det skal hete «sin eigen»."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "si eiga vintre",
+    "replacement": "sitt eige vintre",
+    "type": "grammar",
+    "reason": "«Vintre» er intetkjønn, så det skal hete «sitt eige»."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "si eiga brønn",
+    "replacement": "sin eigen brønn",
+    "type": "grammar",
+    "reason": "«Brønn» er hankjønn på nynorsk, så det skal hete «sin eigen»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Men Rabsjake svarte: «Er det til din herre og til deg min herre har sendt meg for å tale disse ordene? Er det ikke til mennene som sitter på muren, de som sammen med dere må spise sin egen avføring og drikke sin egen urin?»",
+   "type": "grammar",
+   "reason": "Det sto «sitt eget urin», men «urin» er hankjønn på bokmål. Det skal hete «sin egen urin».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Korleis kan du då driva tilbake ein einaste statthaldar, ein av dei minste tenarane til herren min? Og så lit du på Egypt for å få vogner og ryttarar!",
+   "type": "error",
+   "reason": "Det stod berre «ein einaste av dei minste tenarane». Ordet for statthaldar i grunnteksten var utelate.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Men Rabsjake sa: «Er det til herren din og til deg herren min har sendt meg for å tala desse orda? Er det ikkje heller til mennene som sit på muren? Dei skal eta sin eigen skit og drikka sin eigen urin saman med dykk!»",
+   "type": "grammar",
+   "reason": "Det stod «sitt eige urin», men «urin» er hankjønn på nynorsk. Det skal heita «sin eigen urin».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    11,
+    12,
+    13,
+    14
+   ],
+   "verse": "Høyr ikkje på Hiskia! For så seier assyrarkongen: Gjer ein avtale med meg og kom ut til meg! Så skal kvar og ein få eta av sitt eige vintre og sitt eige fikentre og drikka vatn frå sin eigen brønn,",
+   "type": "grammar",
+   "reason": "Det stod «si eiga vintre» og «si eiga brønn», men «vintre» er inkjekjønn og «brønn» er hankjønn. Det skal heita «sitt eige vintre» og «sin eigen brønn».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 9: «vogner og ryttere!» → «vogner og ryttere?»: Setningen er et spørsmål innledet med «Hvordan kan du», også i grunnteksten, og skal ha spørsmålstegn.",
+  "nn 1: «dei befeste byane» → «dei befesta byane»: «Befeste» er a-verb på nynorsk, så partisippet heter «befesta», også i flertall.",
+  "nn 5: «Du seier: 'Råd og styrke til krig' – men det er berre tome ord!» → «Eg seier: Råd og styrke til krig – det er berre tome ord!»: Grunnteksten har første person (אָמַרְתִּי, «jeg sier»), ikke «du seier», som er lesemåten i 2 Kong 18,20.",
+  "nn 8: «skaffe» → «skaffa»: Teksten bruker ellers a-infinitiv (bøya, driva, drikka), så e-infinitiven «skaffe» bryter med kravet om konsekvent infinitivsending."
+ ],
+ "appliedAt": "2026-12-28T15:24:38.938Z",
+ "appliedSignature": "78eaa077fa460210"
+}

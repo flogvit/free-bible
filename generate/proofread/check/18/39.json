@@ -1,0 +1,160 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:04:09.249Z",
+ "signature": "4feb75160f704093",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "hindane",
+    "replacement": "hindene",
+    "type": "grammar",
+    "reason": "«Hind» er hokjønn og heiter «hinder, hindene» i fleirtal, ikkje «hindane»."
+   },
+   {
+    "verseId": 8,
+    "quote": "strøymer omkring",
+    "replacement": "streifar omkring",
+    "type": "error",
+    "reason": "Grunnteksten seier at dyret streifar og leitar i fjella; «strøymer» tyder å renna og er feil ord om eitt dyr."
+   },
+   {
+    "verseId": 13,
+    "quote": "slår glad",
+    "replacement": "slår glade",
+    "type": "grammar",
+    "reason": "Adjektivet må samsvara med fleirtalssubjektet «vengene»: «glade»."
+   },
+   {
+    "verseId": 20,
+    "quote": "fnysinginga",
+    "replacement": "fnysinga",
+    "type": "grammar",
+    "reason": "«Fnysinginga» finst ikkje; bunden form av «fnysing» er «fnysinga»."
+   },
+   {
+    "verseId": 29,
+    "quote": "skoda",
+    "replacement": "skodar",
+    "type": "grammar",
+    "reason": "Presens av «skoda» er «skodar»; «skoda» er infinitiv eller preteritum og høver ikkje saman med «speiar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "hindane",
+    "replacement": "hindene",
+    "type": "grammar",
+    "reason": "«Hind» er hokjønn i nynorsk og heter «hindene» i bestemt form flertall."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "strøymer omkring",
+    "replacement": "streifar omkring",
+    "type": "error",
+    "reason": "«Strøymer» betyr å renne; grunnteksten sier at villeselet streifer og leter gjennom fjellene."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "slår glad",
+    "replacement": "slår glade",
+    "type": "grammar",
+    "reason": "Adjektivet må samsvare med flertallssubjektet «vengene»."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "vengjer",
+    "replacement": "venger",
+    "type": "grammar",
+    "reason": "Flertall av «veng» er «venger» i dagens nynorsk, ikke «vengjer»."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "fnysinginga",
+    "replacement": "fnysinga",
+    "type": "grammar",
+    "reason": "Feilstavet ord med dobbel endelse; bestemt form av «fnysing» er «fnysinga»."
+   },
+   {
+    "text": "nn",
+    "verseId": 29,
+    "quote": "skoda",
+    "replacement": "skodar",
+    "type": "grammar",
+    "reason": "Presens av «skoda» er «skodar»; «skoda» er fortid og passer ikke med «speiar»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Veit du tida når fjellgeitene føder? Held du auge med når hindene kalvar?",
+   "type": "grammar",
+   "reason": "«Hindane» er feil bøying. «Hind» er hokjønn og heiter «hindene» i bunden form fleirtal.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Det streifar omkring i fjella på beite og leitar etter alt som er grønt.",
+   "type": "error",
+   "reason": "«Strøymer omkring» tyder å renna eller flyta og høver ikkje om eitt dyr. Grunnteksten seier at villeselet streifar gjennom fjella og leitar etter beite.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Vengene til strutsen slår glade, men er det vengjer og fjører som hjå storken?",
+   "type": "grammar",
+   "reason": "I «vengene … slår glad» stod adjektivet i eintal. Det skal samsvara med fleirtalsordet «vengene» og heita «glade».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Lèt du han skjelva som ei grashoppe? Den majestetiske fnysinga hans vekkjer redsle.",
+   "type": "grammar",
+   "reason": "«Fnysinginga» er ei skrivefeilform med dobbel ending. Bunden form av «fnysing» er «fnysinga».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 29,
+   "confirmed": [
+    10,
+    11
+   ],
+   "verse": "Derifrå speiar ho etter føde, auga hennar skodar langt bort.",
+   "type": "grammar",
+   "reason": "«Skoda» er infinitiv eller fortid og høver ikkje saman med notidsforma «speiar». Notid heiter «skodar».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 13: «vengjer» → «venger»: Flertall av «veng» er «venger» i dagens nynorsk, ikke «vengjer»."
+ ],
+ "appliedAt": "2026-12-28T15:04:09.259Z",
+ "appliedSignature": "288fba11e5e11358"
+}

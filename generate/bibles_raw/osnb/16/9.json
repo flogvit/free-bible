@@ -125,13 +125,20 @@
     "bookId": 16,
     "chapterId": 9,
     "verseId": 18,
-    "text": "Selv da de lagde seg en støpt kalv og sa: «Dette er din gud som førte deg opp fra Egypt,» og de gjorde store bespottelser,",
+    "text": "Selv da de lagde seg en støpt kalv og sa: 'Dette er din gud som førte deg opp fra Egypt', og de gjorde store bespottelser,",
     "versions": [
       {
         "text": "Selv da de lagde seg en støpt kalv og sa: 'Dette er din gud som førte deg opp fra Egypt,' og de gjorde store bespottelser,",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Inne i den store bønnen (som bruker anførselstegn) bør direkte tale markeres med guillemets (« ») for konsistens, eller alternativt enkle anførselstegn. Norsk typografi foretrekker guillemets."
+      },
+      {
+        "text": "Selv da de lagde seg en støpt kalv og sa: «Dette er din gud som førte deg opp fra Egypt,» og de gjorde store bespottelser,",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Sitatet «Dette er din gud …» står inne i en tale som alt har anførselstegn, og skal derfor ha enkle anførselstegn. Kommaet etter «Egypt» skal stå etter det avsluttende tegnet, ikke foran.",
+        "alternative": false
       }
     ]
   },
@@ -145,7 +152,16 @@
     "bookId": 16,
     "chapterId": 9,
     "verseId": 20,
-    "text": "Du ga din gode Ånd for å gi dem visdom. Du holdt ikke tilbake ditt manna fra deres munn, og du ga dem vann for deres tørst."
+    "text": "Du ga din gode Ånd for å gi dem visdom. Du holdt ikke tilbake din manna fra deres munn, og du ga dem vann for deres tørst.",
+    "versions": [
+      {
+        "text": "Du ga din gode Ånd for å gi dem visdom. Du holdt ikke tilbake ditt manna fra deres munn, og du ga dem vann for deres tørst.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Manna» er hankjønn på bokmål, så «ditt manna» hadde feil kjønn på eiendomsordet.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 16,
@@ -231,13 +247,20 @@
     "bookId": 16,
     "chapterId": 9,
     "verseId": 32,
-    "text": "Og nå, vår Gud, du store, mektige og fryktinngytende Gud, som holder pakten og viser trofast kjærlighet: La ikke all den nød som har rammet oss synes liten for deg – våre konger, våre ledere, våre prester, våre profeter, våre fedre og hele ditt folk – fra assyrerkongens dager til denne dag.",
+    "text": "Og nå, vår Gud, du store, mektige og fryktinngytende Gud, som holder pakten og viser trofast kjærlighet: La ikke all den nød som har rammet oss synes liten for deg – våre konger, våre ledere, våre prester, våre profeter, våre fedre og hele ditt folk – fra assyrerkongenes dager til denne dag.",
     "versions": [
       {
         "text": "Og nå, vår Gud, du store, mektige og fryktinngytende Gud, som holder pakten og viser trofast kjærlighet: La ikke all den nød som har rammet oss, synes liten for deg – oss, våre konger, våre ledere, våre prester, våre profeter, våre fedre og hele ditt folk – fra assyrerkongens dager til denne dag.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "I den hebraiske teksten lister preposisjonene 'לִמְלָכֵינוּ לְשָׂרֵינוּ' etc. opp hvem nøden har rammet. Det nåværende 'oss' i parentesen er overflødig siden listen spesifiserer hvem det gjelder. Å fjerne 'oss,' fra listen gjør det klarere."
+      },
+      {
+        "text": "Og nå, vår Gud, du store, mektige og fryktinngytende Gud, som holder pakten og viser trofast kjærlighet: La ikke all den nød som har rammet oss synes liten for deg – våre konger, våre ledere, våre prester, våre profeter, våre fedre og hele ditt folk – fra assyrerkongens dager til denne dag.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har flertall, «Assurs konger». «Assyrerkongens dager» talte om bare én konge.",
+        "alternative": false
       }
     ]
   },

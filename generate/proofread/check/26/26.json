@@ -1,0 +1,43 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:37:54.357Z",
+ "signature": "1d2844704c8c9aee",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 18,
+    "quote": "forfærde",
+    "replacement": "forferda",
+    "type": "grammar",
+    "reason": "Feil skrivemåte: ordet heiter «forferda» med e på nynorsk, slik det òg står i vers 16."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "ein redsle",
+    "replacement": "ei redsle",
+    "type": "grammar",
+    "reason": "«Redsle» er hokjønn på nynorsk, så artikkelen skal være «ei»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    2
+   ],
+   "verse": "Eg skal gjera deg til ei redsle, og du skal ikkje vera meir. Dei skal leita etter deg, men aldri finna deg att, seier Herren Gud.",
+   "type": "grammar",
+   "reason": "«Redsle» er eit hokjønnsord på nynorsk, så «ein redsle» hadde feil artikkel. Det rette er «ei redsle».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 18: «forfærde» → «forferda»: Feil skrivemåte: ordet heiter «forferda» med e på nynorsk, slik det òg står i vers 16."
+ ],
+ "appliedAt": "2026-12-28T15:37:54.358Z",
+ "appliedSignature": "e79e8358fc6928ba"
+}

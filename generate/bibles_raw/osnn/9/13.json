@@ -3,11 +3,18 @@
     "bookId": 9,
     "chapterId": 13,
     "verseId": 1,
-    "text": "Saul var [...] år gammal då han vart konge, og han styrte over Israel i [...] år.",
+    "text": "Saul var [...] år gammal då han vart konge, og han styrte over Israel i to år.",
     "versions": [
       {
         "text": "Saul var [...]* år gammal då han vart konge, og han styrte over Israel i to år.",
         "explanation": "Den hebraiske teksten er tekstkritisk problematisk - både alderen og regjeringstida er uklare i grunnhandskriftene. 'To år' (וּשְׁתֵּי שָׁנִים) er truleg ufullstendig (mange meiner det manglar eit tiårtal). Det ville vere meir konsistent å markere begge tala som uklare, eller ha ein fotnote som forklarar problemet."
+      },
+      {
+        "text": "Saul var [...] år gammal då han vart konge, og han styrte over Israel i [...] år.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«i [...] år» utelét eit tal som står i den hebraiske teksten: «to år». Ved alderen til Saul manglar talet derimot i grunnteksten, og der står merket «[...]» framleis.",
+        "alternative": true
       }
     ]
   },
@@ -145,13 +152,20 @@
     "bookId": 9,
     "chapterId": 13,
     "verseId": 20,
-    "text": "Så måtte heile Israel gå ned til filistarane for å kvesse plogskjera, hakkejna, øksene og ljåane sine.",
+    "text": "Så måtte heile Israel gå ned til filistarane for å kvesse plogskjera, hakkene, øksene og ljåane sine.",
     "versions": [
       {
         "text": "Så måtte heile Israel gå ned til filistarane for å kvesse plogskjera, hakkene, øksene og spadane sine.",
         "type": "error",
         "severity": "minor",
         "explanation": "Det hebraiske verset nemner fire reiskap: מַחֲרַשְׁתּוֹ (plogskjer), אֵתוֹ (hakke/plog), קַרְדֻּמּוֹ (øks) og מַחֲרֵשָׁתוֹ (eit anna jordbruksreiskap, truleg ljå eller eit anna verktøy). 'Spadane' er ikkje den mest nøyaktige omsetjinga. Dessutan bør det vere 'hakkene' på nynorsk."
+      },
+      {
+        "text": "Så måtte heile Israel gå ned til filistarane for å kvesse plogskjera, hakkejna, øksene og ljåane sine.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«hakkejna» var ein skrivefeil. Bunden form fleirtal av «hakke» er «hakkene».",
+        "alternative": false
       }
     ]
   },
@@ -159,13 +173,20 @@
     "bookId": 9,
     "chapterId": 13,
     "verseId": 21,
-    "text": "Prisen var ein pim for å kvesse plogskjer og hakker, og ein tredjedel pim for å kvesse tretagga gaflar og økser og setje pigg på oksestaven.",
+    "text": "Prisen var ein pim for å kvesse plogskjer og hakker, og ein tredjedel av ein sjekel for å kvesse tretagga gaflar og økser og setje pigg på oksestaven.",
     "versions": [
       {
         "text": "Prisen var ein pim for å kvesse plogskjer og hakker, og ein tredjedel pim for å kvesse økser og setje pigg på oksestaven.",
         "type": "error",
         "severity": "minor",
         "explanation": "Det hebraiske שְׁלֹשׁ קִלְּשׁוֹן ('tretagga gaffel/høygaffel') er utelate i omsetjinga. Teksten nemner fire reiskapar som trong kvessing: plogskjer, hakker, tretagga gaflar og økser, pluss det å setje pigg på oksestaven."
+      },
+      {
+        "text": "Prisen var ein pim for å kvesse plogskjer og hakker, og ein tredjedel pim for å kvesse tretagga gaflar og økser og setje pigg på oksestaven.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«ein tredjedel pim» gav feil eining. Grunnteksten knyter ikkje tredjedelen til pim, og når eininga ikkje er nemnd, er det sjekel som er meint.",
+        "alternative": false
       }
     ]
   },

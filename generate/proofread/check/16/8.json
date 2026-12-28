@@ -1,0 +1,86 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:58:20.587Z",
+ "signature": "76f0e6baa0379beb",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 10,
+    "quote": "noko tilbudd",
+    "replacement": "noko ferdiglaga",
+    "type": "error",
+    "reason": "«Tilbudd» er bokmålsform og gjev feil meining; grunnteksten seier at dei ikkje har noko gjort i stand (nakon)."
+   },
+   {
+    "verseId": 12,
+    "quote": "ei stor gledesfest",
+    "replacement": "ein stor gledesfest",
+    "type": "grammar",
+    "reason": "«Fest» er hankjønn på nynorsk, så artikkelen skal vera «ein»."
+   },
+   {
+    "verseId": 12,
+    "quote": "var forkynt",
+    "replacement": "var forkynte",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvarsbøyast i fleirtal med «dei orda» etter «var»."
+   },
+   {
+    "verseId": 16,
+    "quote": "på plassane framfor Guds hus",
+    "replacement": "i føregardane til Guds hus",
+    "type": "error",
+    "reason": "Grunnteksten talar om føregardane som høyrer til Guds hus (chatsrot), ikkje om plassar framfor huset."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "feite retter",
+    "replacement": "feite rettar",
+    "type": "grammar",
+    "reason": "«Rett» (matrett) er hankjønn og heter «rettar» i flertall på nynorsk; «retter» er bokmål."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "på plassane framfor Guds hus",
+    "replacement": "i føregardane til Guds hus",
+    "type": "error",
+    "reason": "Grunnteksten har «i forgårdene til Guds hus» (חַצְרוֹת), altså innenfor tempelområdet, ikke plasser foran huset."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Så gjekk heile folket bort for å eta og drikka og senda gåver og halda ein stor gledesfest, for dei hadde forstått dei orda som var forkynte for dei.",
+   "type": "grammar",
+   "reason": "«Gledesfest» er hankjønn, så «ei stor gledesfest» skal vera «ein stor gledesfest». I «dei orda som var forkynt» skal partisippet stå i fleirtal: «forkynte».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Så gjekk folket ut og henta greiner. Dei bygde seg lauvhytter, kvar på sitt eige tak og på gardsplassane sine, i føregardane til Guds hus, på plassen ved Vassporten og på plassen ved Efraim-porten.",
+   "type": "error",
+   "reason": "Grunnteksten talar om føregardane som høyrer til Guds hus. «På plassane framfor Guds hus» gav inntrykk av opne plassar utanfor tempelområdet.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 10: «noko tilbudd» → «noko ferdiglaga»: «Tilbudd» er bokmålsform og gjev feil meining; grunnteksten seier at dei ikkje har noko gjort i stand (nakon).",
+  "nn 10: «feite retter» → «feite rettar»: «Rett» (matrett) er hankjønn og heter «rettar» i flertall på nynorsk; «retter» er bokmål."
+ ],
+ "appliedAt": "2026-12-28T14:58:20.606Z",
+ "appliedSignature": "82047414bdc60ac5"
+}

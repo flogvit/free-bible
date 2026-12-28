@@ -1,0 +1,207 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:15:37.816Z",
+ "signature": "e4e0ce89562de0f6",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 14,
+    "quote": "Forvrenghet",
+    "replacement": "Falskhet",
+    "type": "grammar",
+    "reason": "«Forvrenghet» er ikke et ord i bokmål; det hebraiske ordet betyr falskhet eller svik."
+   },
+   {
+    "verseId": 23,
+    "quote": "veien til livet.",
+    "replacement": "veien til livet,",
+    "type": "grammar",
+    "reason": "Setningen fortsetter i vers 24 med liten forbokstav («for å bevare deg»), så punktum her er feil og gjør vers 24 til et løsrevet setningsledd."
+   },
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "Forvrenghet",
+    "replacement": "Forvrengthet",
+    "type": "grammar",
+    "reason": "Feilstavet ord: avledningen av «forvrengt» må ha t foran -het."
+   },
+   {
+    "text": "nb",
+    "verseId": 23,
+    "quote": "veien til livet.",
+    "replacement": "veien til livet,",
+    "type": "grammar",
+    "reason": "Setningen fortsetter i vers 24 med «for å bevare deg», så punktumet må være komma."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "korleis ho lever",
+    "replacement": "korleis han lever",
+    "type": "grammar",
+    "reason": "«Maur» er hankjønn på nynorsk, så pronomenet må vera «han»."
+   },
+   {
+    "verseId": 7,
+    "quote": "Ho har",
+    "replacement": "Han har",
+    "type": "grammar",
+    "reason": "Viser til «mauren», som er hankjønn, så pronomenet må vera «han»."
+   },
+   {
+    "verseId": 8,
+    "quote": "skaffar ho",
+    "replacement": "skaffar han",
+    "type": "grammar",
+    "reason": "Viser til «mauren», som er hankjønn, så pronomenet må vera «han»."
+   },
+   {
+    "verseId": 34,
+    "quote": "inga nåde",
+    "replacement": "ingen nåde",
+    "type": "grammar",
+    "reason": "«Nåde» er hankjønn på nynorsk, så det må heita «ingen nåde»."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "ei gaselle",
+    "replacement": "ein gaselle",
+    "type": "grammar",
+    "reason": "«Gaselle» er hankjønn på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "korleis ho lever",
+    "replacement": "korleis han lever",
+    "type": "grammar",
+    "reason": "«Maur» er hankjønn, så pronomenet må være «han»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "Ho har",
+    "replacement": "Han har",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «mauren», som er hankjønn, og må være «han»."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "skaffar ho maten",
+    "replacement": "skaffar han maten",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «mauren», som er hankjønn, og må være «han»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "på eit augeblink",
+    "replacement": "på ein augeblink",
+    "type": "grammar",
+    "reason": "«Augeblink» er hankjønn på nynorsk; intetkjønn er påvirkning fra bokmål «øyeblikk»."
+   },
+   {
+    "text": "nn",
+    "verseId": 34,
+    "quote": "inga nåde",
+    "replacement": "ingen nåde",
+    "type": "grammar",
+    "reason": "«Nåde» er hankjønn på nynorsk, så det må hete «ingen»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    2
+   ],
+   "verse": "Forvrengthet er i hans hjerte, han planlegger ondt til enhver tid, han sår splid.",
+   "type": "grammar",
+   "reason": "«Forvrenghet» var feilstavet. Ordet er dannet av «forvrengt» og skrives «forvrengthet».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 23,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "For budet er en lampe, og undervisningen et lys, og rettledende tukt er veien til livet,",
+   "type": "grammar",
+   "reason": "Det sto punktum etter «veien til livet», men setningen fortsetter i vers 24 med «for å bevare deg». Derfor skal det være komma.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Gå til mauren, du late, sjå korleis han lever, og bli vis!",
+   "type": "grammar",
+   "reason": "«Maur» er hankjønn, så «ho» i «korleis ho lever» var feil pronomen. Det skal vera «han».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Han har ingen leiar, ingen oppsynsmann eller herskar,",
+   "type": "grammar",
+   "reason": "«Ho» i «Ho har ingen leiar» viser til «mauren», som er hankjønn. Pronomenet skal vera «han».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    10,
+    11
+   ],
+   "verse": "likevel skaffar han maten sin om sommaren og samlar føda si i skurdonna.",
+   "type": "grammar",
+   "reason": "«Ho» i «skaffar ho maten sin» viser til «mauren», som er hankjønn. Pronomenet skal vera «han».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    12
+   ],
+   "verse": "Difor skal ulukka koma brått over han, på ein augeblink blir han knust, og ingen kan lækja han.",
+   "type": "grammar",
+   "reason": "«Augeblink» er hankjønn på nynorsk, så «eit augeblink» var feil. Det heiter «ein augeblink».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 34,
+   "confirmed": [
+    13,
+    14
+   ],
+   "verse": "For sjalusi er harmen til ein mann, og han viser ingen nåde på hemndagen.",
+   "type": "grammar",
+   "reason": "«Nåde» er hankjønn på nynorsk, så «inga nåde» var feil. Det heiter «ingen nåde».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 14: «Forvrenghet» → «Falskhet»: «Forvrenghet» er ikke et ord i bokmål; det hebraiske ordet betyr falskhet eller svik.",
+  "nn 5: «ei gaselle» → «ein gaselle»: «Gaselle» er hankjønn på nynorsk."
+ ],
+ "appliedAt": "2026-12-28T15:15:37.817Z",
+ "appliedSignature": "2596fe73b1970d0c"
+}

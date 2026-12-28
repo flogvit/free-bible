@@ -1,0 +1,80 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:08:02.235Z",
+ "signature": "10d314298e6ab623",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 6,
+    "quote": "For Gud sprer beinene",
+    "replacement": "For Gud spredte beinene",
+    "type": "error",
+    "reason": "Grunnteksten har perfektum (pizzar), samme tid som «ble grepet», men oversettelsen går over til presens."
+   },
+   {
+    "text": "nb",
+    "verseId": 6,
+    "quote": "Du gjør dem til skamme",
+    "replacement": "Du har gjort dem til skamme",
+    "type": "error",
+    "reason": "Grunnteksten har perfektum (hevisjota), en fullført handling, ikke presens."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "menneskeborni",
+    "replacement": "menneskeborna",
+    "type": "grammar",
+    "reason": "I-forma «-borni» er ikkje lenger tillaten i offisiell nynorsk; bunden form fleirtal av «barn/born» endar på -a."
+   },
+   {
+    "verseId": 6,
+    "quote": "grepne",
+    "replacement": "gripne",
+    "type": "grammar",
+    "reason": "Partisippet av «gripa» heiter «gripen», fleirtal «gripne», på nynorsk; «grepne» byggjer på bokmålsforma «grepet»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "menneskeborni",
+    "replacement": "menneskeborna",
+    "type": "grammar",
+    "reason": "Bunden form fleirtal på -i er ikkje lenger tillaten i offisiell nynorsk; det heiter «borna»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Gud skodar ned frå himmelen på menneskeborna for å sjå om det finst nokon forstandig, nokon som søkjer Gud.",
+   "type": "grammar",
+   "reason": "Forma «menneskeborni» med -i er ikkje lenger tillaten i nynorsk rettskriving. Bunden form fleirtal heiter «menneskeborna».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    5
+   ],
+   "verse": "Der vart dei gripne av redsle, ei redsle som aldri fanst før. For Gud spreidde beina til dei som kringsette deg. Du har gjort dei til skamme, for Gud har forkasta dei.",
+   "type": "grammar",
+   "reason": "Forma «grepne» finst ikkje i nynorsk. Partisippet av «gripa» heiter «gripen», i fleirtal «gripne».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 6: «For Gud sprer beinene» → «For Gud spredte beinene»: Grunnteksten har perfektum (pizzar), samme tid som «ble grepet», men oversettelsen går over til presens.",
+  "nb 6: «Du gjør dem til skamme» → «Du har gjort dem til skamme»: Grunnteksten har perfektum (hevisjota), en fullført handling, ikke presens."
+ ],
+ "appliedAt": "2026-12-28T15:08:02.249Z",
+ "appliedSignature": "af8cb9f12977e511"
+}

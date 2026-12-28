@@ -65,13 +65,20 @@
     "bookId": 19,
     "chapterId": 130,
     "verseId": 8,
-    "text": "Han skal løysa Israel ut frå alle syndene sine.",
+    "text": "Han skal løysa Israel ut frå alle syndene deira.",
     "versions": [
       {
         "text": "Han skal løysa Israel ut frå alle syndene deira.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'Syndene deira' (3. person fleirtal) er litt uklart på nynorsk – det kan sjå ut som om det viser til eit anna subjekt. Sidan עֲוֺנֹתָיו refererer til Israel sine eigne synder, og Israel er eit kollektivt eintal i hebraisk, er 'syndene sine' (refleksivt) meir korrekt nynorsk for å visa at det er Israel sine eigne synder."
+      },
+      {
+        "text": "Han skal løysa Israel ut frå alle syndene sine.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Syndene sine» viste tilbake til «Han», altså Herren, som om syndene var hans eigne. Grunnteksten talar om syndene til Israel, difor «syndene deira».",
+        "alternative": false
       }
     ]
   }

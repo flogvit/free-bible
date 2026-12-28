@@ -1,0 +1,98 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:31:30.430Z",
+ "signature": "c7dc67544791a2b2",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 12,
+    "quote": "Ditt brist",
+    "replacement": "Din brist",
+    "type": "grammar",
+    "reason": "«Brist» er hankjønn i bokmål, så eiendomsordet må være «din», ikke «ditt»."
+   },
+   {
+    "text": "nb",
+    "verseId": 12,
+    "quote": "Ditt brist",
+    "replacement": "Din brist",
+    "type": "grammar",
+    "reason": "«Brist» er hankjønn i bokmål (en brist), så eiendomsordet må være «din»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 10,
+    "quote": "frå landet dei er i fangenskap",
+    "replacement": "frå landet der dei er i fangenskap",
+    "type": "grammar",
+    "reason": "Relativsetninga manglar «der», så setninga er ufullstendig."
+   },
+   {
+    "verseId": 12,
+    "quote": "uhelbredeleg",
+    "replacement": "ulækjande",
+    "type": "grammar",
+    "reason": "«Uhelbredeleg» er ei bokmålsform (uhelbredelig) og ikkje normert nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "frå landet dei er i fangenskap",
+    "replacement": "frå landet der dei er i fangenskap",
+    "type": "grammar",
+    "reason": "Stadsadverbet «der» manglar, så relativsetninga heng ikkje saman med «landet»."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "ein av deira eigne, og herskaren hans skal gå ut frå deira midte",
+    "replacement": "ein av hans eigne, og herskaren hans skal gå ut frå hans midte",
+    "type": "error",
+    "reason": "Grunnteksten har eintal («av han», «frå hans midte») om Jakob, men omsetjinga skiftar til fleirtal «deira» midt i setninga."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "For så sier Herren: Din brist er ulegelig, ditt slag er dødelig.",
+   "type": "grammar",
+   "reason": "«Ditt brist» hadde feil kjønn. «Brist» er hankjønn, så det skal hete «din brist».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Men du, ver ikkje redd, Jakob, tenaren min, seier Herren, og ver ikkje motlaus, Israel! For sjå, eg frelser deg frå det fjerne og ætta di frå landet der dei er i fangenskap. Jakob skal venda attende og ha ro og vera trygg, og ingen skal skremma han.",
+   "type": "grammar",
+   "reason": "I «frå landet dei er i fangenskap» mangla ordet «der», så leddsetninga hang ikkje saman med «landet».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    5
+   ],
+   "verse": "For så seier Herren: Ulækjeleg er brotet ditt, uråd å lækja er såret ditt.",
+   "type": "grammar",
+   "reason": "«Uhelbredeleg» er laga etter bokmål og er ikkje normert nynorsk. «Uråd å lækja» seier det same på god nynorsk.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 21: «ein av deira eigne, og herskaren hans skal gå ut frå deira midte» → «ein av hans eigne, og herskaren hans skal gå ut frå hans midte»: Grunnteksten har eintal («av han», «frå hans midte») om Jakob, men omsetjinga skiftar til fleirtal «deira» midt i setninga."
+ ],
+ "appliedAt": "2026-12-28T15:31:30.431Z",
+ "appliedSignature": "99e0b74205288514"
+}

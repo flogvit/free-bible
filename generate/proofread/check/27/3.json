@@ -1,0 +1,138 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:41:20.839Z",
+ "signature": "5c1c1f5397c94187",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 4,
+    "quote": "Dere blir bedt om å høre",
+    "replacement": "Dere får denne befalingen",
+    "type": "error",
+    "reason": "Grunnteksten kunngjør en befaling («til dere blir det sagt/befalt»), mens oversettelsen gjør den til en anmodning og legger til «å høre»."
+   },
+   {
+    "verseId": 29,
+    "quote": "ethvert folk, nasjon og tungemål",
+    "replacement": "ethvert folk, enhver nasjon og ethvert tungemål",
+    "type": "grammar",
+    "reason": "«Nasjon» er hankjønn og kan ikke styres av intetkjønnsformen «ethvert»."
+   },
+   {
+    "text": "nb",
+    "verseId": 4,
+    "quote": "Dere blir bedt om å høre",
+    "replacement": "Dette blir påbudt dere",
+    "type": "error",
+    "reason": "Grunnteksten sier at noe blir sagt eller befalt dem; en bønn om «å høre» står ikke der."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "stathaldrarane",
+    "replacement": "statthaldarane",
+    "type": "grammar",
+    "reason": "Feilstavet: ordet heter «statthaldar», i bestemt flertall «statthaldarane»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "stathaldrarane",
+    "replacement": "statthaldarane",
+    "type": "grammar",
+    "reason": "Feilstavet: ordet heter «statthaldar», i bestemt flertall «statthaldarane»."
+   },
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "stathaldrarane",
+    "replacement": "statthaldarane",
+    "type": "grammar",
+    "reason": "Feilstavet: ordet heter «statthaldar», i bestemt flertall «statthaldarane»."
+   },
+   {
+    "text": "nn",
+    "verseId": 32,
+    "quote": "Det har vore godt for meg å kunngjera",
+    "replacement": "Eg har funne det godt å kunngjera",
+    "type": "error",
+    "reason": "Grunnteksten sier at kongen fant det godt å kunngjøre dette, ikke at det har vært godt for ham."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 4,
+   "confirmed": [
+    1
+   ],
+   "verse": "Herolden ropte med høy røst: «Dere får denne befalingen, folk, nasjoner og tungemål:",
+   "type": "error",
+   "reason": "«Dere blir bedt om å høre» gjorde kongens befaling til en anmodning og la til «å høre», som ikke står i grunnteksten. Der heter det at dette blir sagt eller befalt dem.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 29,
+   "confirmed": [
+    3
+   ],
+   "verse": "Derfor gir jeg nå påbud om at enhver fra ethvert folk, enhver nasjon og ethvert tungemål som spotter Sjadraks, Mesjaks og Abed-Negos Gud, skal hugges i stykker, og hans hus skal gjøres til en møkkhaug. For det finnes ingen annen gud som kan redde slik som denne.»",
+   "type": "grammar",
+   "reason": "I «ethvert folk, nasjon og tungemål» sto intetkjønnsformen «ethvert» også til «nasjon», som er hankjønn. Det må hete «enhver nasjon».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    4
+   ],
+   "verse": "Kong Nebukadnesar sende bod om å samla satrapane, forstandarane, statthaldarane, rådgjevarane, skattmeistrane, dommarane, embetsmennene og alle styresmaktene i provinsane, så dei skulle koma til innviinga av biletet som kong Nebukadnesar hadde reist.",
+   "type": "grammar",
+   "reason": "«stathaldrarane» var feilstava. Ordet heiter «statthaldar», i bunden form fleirtal «statthaldarane».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    5
+   ],
+   "verse": "Då samla satrapane, forstandarane, statthaldarane, rådgjevarane, skattmeistrane, dommarane, embetsmennene og alle styresmaktene i provinsane seg til innviinga av biletet som kong Nebukadnesar hadde reist. Dei stilte seg framfor biletet som Nebukadnesar hadde reist.",
+   "type": "grammar",
+   "reason": "«stathaldrarane» var feilstava. Ordet heiter «statthaldar», i bunden form fleirtal «statthaldarane».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 27,
+   "confirmed": [
+    6
+   ],
+   "verse": "Satrapane, forstandarane, statthaldarane og rådgjevarane til kongen samla seg og såg at elden ikkje hadde hatt makt over kroppane til desse mennene. Håret på hovudet deira var ikkje svidd, kappene deira var uskadde, og det lukta ikkje eingong røyk av dei.",
+   "type": "grammar",
+   "reason": "«stathaldrarane» var feilstava. Ordet heiter «statthaldar», i bunden form fleirtal «statthaldarane».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 32,
+   "confirmed": [
+    7
+   ],
+   "verse": "Eg har funne det godt å kunngjera dei teikn og under som Den Høgste Gud har gjort mot meg.",
+   "type": "error",
+   "reason": "«Det har vore godt for meg å kunngjera» seier at kunngjeringa har gjort kongen godt. Grunnteksten seier at kongen fann det godt, altså at han ønskte å kunngjera dette.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 4: «Dere blir bedt om å høre» → «Dette blir påbudt dere»: Grunnteksten sier at noe blir sagt eller befalt dem; en bønn om «å høre» står ikke der."
+ ],
+ "appliedAt": "2026-12-28T15:41:20.847Z",
+ "appliedSignature": "313d97549281af12"
+}

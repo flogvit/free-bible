@@ -1,0 +1,98 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:29:13.694Z",
+ "signature": "49935bd6fac0225d",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "din eigen sjel",
+    "replacement": "di eiga sjel",
+    "type": "grammar",
+    "reason": "«Sjel» er hokjønn på nynorsk, så eigedomsordet og «eigen» må stå i hokjønn."
+   },
+   {
+    "verseId": 15,
+    "quote": "denne avskyelege gjerning",
+    "replacement": "denne avskyelege gjerninga",
+    "type": "grammar",
+    "reason": "Etter «denne» krev nynorsk bunden form av substantivet: «gjerninga»."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "Auga ditt",
+    "replacement": "Auget ditt",
+    "type": "grammar",
+    "reason": "«Auge» er inkjekjønn og heiter «auget» i bunden form eintal; «auga» er fleirtal og høver ikkje til «ditt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "denne avskyelege gjerning er",
+    "replacement": "denne avskyelege gjerninga er",
+    "type": "grammar",
+    "reason": "Etter «denne» + adjektiv skal substantivet stå i bunden form på nynorsk: «gjerninga»."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "fedrane dine.",
+    "replacement": "fedrane dine,",
+    "type": "error",
+    "reason": "Setninga held fram med vilkåret i vers 19 og skal ikkje avsluttast med punktum her."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "For du skal lyda røysta til Herren din Gud og halda alle boda hans som eg byd deg i dag, og gjera det",
+    "replacement": "når du lyder røysta til Herren din Gud og held alle boda hans som eg byd deg i dag, og gjer det",
+    "type": "error",
+    "reason": "Grunnteksten har eit vilkår («når/så sant du lyder») for miskunna i vers 18, men omsetjinga gjer det til eit sjølvstendig påbod."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    1
+   ],
+   "verse": "Om bror din, son til mor di, eller sonen din eller dotter di, eller kona i famna di, eller venen din som er som di eiga sjel, lokkar deg i løynd og seier: «Lat oss gå og tena andre gudar», som korkje du eller fedrane dine har kjent,",
+   "type": "grammar",
+   "reason": "«Sjel» er hokjønn, så «din eigen sjel» hadde feil kjønn. Det heiter «di eiga sjel».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    2
+   ],
+   "verse": "då skal du ikkje gje etter for han og ikkje høyra på han. Auget ditt skal ikkje visa medkjensle med han, og du skal ikkje spara han eller verna han.",
+   "type": "grammar",
+   "reason": "«Auga» er fleirtal og høver ikkje saman med eintalsordet «ditt» i «Auga ditt». Bunden form eintal er «auget».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "då skal du granska, undersøkja og spørja nøye. Og sjå, om det er sant og visst at denne avskyelege gjerninga er gjord mellom dykk,",
+   "type": "grammar",
+   "reason": "Etter «denne» skal substantivet stå i bunden form på nynorsk. «Denne avskyelege gjerning» hadde ubunden form.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 18: «fedrane dine.» → «fedrane dine,»: Setninga held fram med vilkåret i vers 19 og skal ikkje avsluttast med punktum her.",
+  "nn 19: «For du skal lyda røysta til Herren din Gud og halda alle boda hans som eg byd deg i dag, og gjera det» → «når du lyder røysta til Herren din Gud og held alle boda hans som eg byd deg i dag, og gjer det»: Grunnteksten har eit vilkår («når/så sant du lyder») for miskunna i vers 18, men omsetjinga gjer det til eit sjølvstendig påbod."
+ ],
+ "appliedAt": "2026-12-28T14:29:13.695Z",
+ "appliedSignature": "c6b9a68d47b06958"
+}

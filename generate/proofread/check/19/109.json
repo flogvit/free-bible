@@ -1,0 +1,81 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:12:19.425Z",
+ "signature": "9e65b6c04f7f6582",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 21,
+    "quote": "Herre, min Gud,",
+    "replacement": "Herre, min Herre,",
+    "type": "error",
+    "reason": "Grunnteksten har «adonai» (min Herre), ikke «min Gud»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "dei åtakar meg",
+    "replacement": "dei går til åtak på meg",
+    "type": "grammar",
+    "reason": "«Åtakar» er ikkje ei gyldig verbform i nynorsk; ordet er eit substantiv (ein som går til åtak), og verbuttrykket heiter «gå til åtak på»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "dei åtakar meg",
+    "replacement": "dei går til åtak på meg",
+    "type": "grammar",
+    "reason": "«Åtakar» er ikke en gyldig verbform i nynorsk; det heter «går til åtak på»."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "Lat fedranes misgjerning verta",
+    "replacement": "Lat misgjerninga til fedrane hans verta",
+    "type": "error",
+    "reason": "Eiendomsordet «hans» mangler; grunnteksten har «hans fedre»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 21,
+   "confirmed": [
+    1
+   ],
+   "verse": "Men du, Herre, min Herre, handle med meg for ditt navns skyld! Frels meg, for din nåde er god.",
+   "type": "error",
+   "reason": "Det sto «Herre, min Gud», men grunnteksten har Guds navn fulgt av «adonai», som betyr «min Herre». Ordet for «min Gud» står først i vers 26.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Hatefulle ord omgjev meg, og dei går til åtak på meg utan grunn.",
+   "type": "grammar",
+   "reason": "Det stod «dei åtakar meg», men «åtakar» er eit substantiv (ein som går til åtak) og ikkje ei verbform. På nynorsk heiter det «går til åtak på».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    4
+   ],
+   "verse": "Lat misgjerninga til fedrane hans verta hugsa for Herren, og lat ikkje synda til mor hans verta utsletta.",
+   "type": "error",
+   "reason": "Det stod «fedranes misgjerning», utan å seia kven sine fedrar det gjeld. Grunnteksten har «fedrane hans», på same måte som «mor hans» seinare i verset.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:12:19.427Z",
+ "appliedSignature": "b9f452f6211d8115"
+}

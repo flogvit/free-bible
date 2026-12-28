@@ -1,0 +1,182 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:23:55.733Z",
+ "signature": "7d47573495c15306",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 33,
+    "quote": "klar fra gammelt av, ja, den er beredt for kongen, dyp og vid. Dens bål",
+    "replacement": "klart fra gammelt av, ja, det er beredt for kongen, dypt og vidt. Dets bål",
+    "type": "grammar",
+    "reason": "Stedsnavnet Tofet er intetkjønn på bokmål, så adjektiver og pronomen må stå i intetkjønn."
+   },
+   {
+    "verseId": 33,
+    "quote": "tenner den som",
+    "replacement": "tenner det som",
+    "type": "grammar",
+    "reason": "Pronomenet viser til Tofet eller bålet, som begge er intetkjønn, og må derfor være «det»."
+   },
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "en pottemakerens krukke",
+    "replacement": "en pottemakers krukke",
+    "type": "grammar",
+    "reason": "Ubestemt artikkel kan ikke stå sammen med bestemt genitiv «pottemakerens»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 22,
+    "quote": "som urein ting",
+    "replacement": "som ureine ting",
+    "type": "grammar",
+    "reason": "Adjektivet manglar fleirtalsbøying: «dei … som ureine ting» (eintal måtte ha artikkel, «ein urein ting»)."
+   },
+   {
+    "verseId": 28,
+    "quote": "villedande beisle",
+    "replacement": "villedande beisel",
+    "type": "grammar",
+    "reason": "Substantivet heiter «beisel» (eit beisel); «beisle» er verbforma."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "på pukkel til kamelar",
+    "replacement": "på pukkelen til kamelar",
+    "type": "grammar",
+    "reason": "Substantivet må stå i bestemt form foran eieruttrykk med «til», slik som «på ryggen til esel»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "synkverving!»",
+    "replacement": "synkverving!",
+    "type": "grammar",
+    "reason": "Sitatet lukkes for tidlig; folkets tale fortsetter gjennom vers 11."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "augo våre!",
+    "replacement": "augo våre!»",
+    "type": "grammar",
+    "reason": "Verset hører til sitatet fra vers 10, og sluttanførselstegnet skal stå her."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "att av dykk er som",
+    "replacement": "att av dykk, er som",
+    "type": "grammar",
+    "reason": "Det mangler komma etter den innskutte relativsetningen."
+   },
+   {
+    "text": "nn",
+    "verseId": 28,
+    "quote": "villedende beisle",
+    "replacement": "villeiande beisel",
+    "type": "grammar",
+    "reason": "«Villedende» er bokmål, på nynorsk heter det «villeiande», og substantivet heter «beisel»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    1
+   ],
+   "verse": "Den knuses som en pottemakers krukke som blir slått i stykker uten skånsel, så det ikke finnes et skår blant bitene til å hente glør fra et ildsted eller øse vann fra en brønn.",
+   "type": "grammar",
+   "reason": "«en pottemakerens krukke» blandet ubestemt artikkel med bestemt genitiv. Det skal hete «en pottemakers krukke».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 33,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "For Tofet er gjort klart fra gammelt av, ja, det er beredt for kongen, dypt og vidt. Dets bål har ild og ved i mengder. Herrens ånde tenner det som en strøm av svovel.",
+   "type": "grammar",
+   "reason": "Stedsnavnet Tofet er intetkjønn, men teksten hadde «klar», «den», «dyp og vid» og «Dens». Adjektivene og pronomenene er nå satt i intetkjønn.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    4
+   ],
+   "verse": "Bodskap om dyra i Negev: Gjennom eit land med naud og trengsle, med løve og løvinne, med giftslange og flygande eldslange, fraktar dei rikdomen sin på ryggen til esel og skattane sine på pukkelen til kamelar, til eit folk som ikkje kan hjelpa.",
+   "type": "grammar",
+   "reason": "I «på pukkel til kamelar» mangla substantivet bunden form framfor eigeuttrykket med «til». Det skal vera «på pukkelen til kamelar», slik som «på ryggen til esel».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    5
+   ],
+   "verse": "Dei seier til sjåarane: «De skal ikkje sjå!» og til profetane: «De skal ikkje sjå det rette for oss! Tal smiger til oss, sjå synkverving!",
+   "type": "grammar",
+   "reason": "Sitatet vart avslutta for tidleg etter «sjå synkverving!». Folket talar vidare i vers 11, så sluttteiknet høyrer heime der.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    6
+   ],
+   "verse": "Vik av frå vegen, bøy av frå stigen, få Israels Heilage bort frå augo våre!»",
+   "type": "grammar",
+   "reason": "Verset er framhald av det folket seier i vers 10, men sluttteiknet for sitatet mangla etter «augo våre!».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    7
+   ],
+   "verse": "Tusen skal rømma for trugsmål frå éin, for trugsmål frå fem skal de rømma, til det som er att av dykk, er som ei flaggstong på ein fjelltopp, som eit banner på ein haug.",
+   "type": "grammar",
+   "reason": "I «det som er att av dykk er som» mangla kommaet etter relativsetninga.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    8
+   ],
+   "verse": "Då skal de gjera ureint overdraget på sølvavgudane dykkar og gullklednaden på støypebileta dykkar. Du skal kasta dei bort som ureine ting og seia til dei: «Bort med deg!»",
+   "type": "grammar",
+   "reason": "I «som urein ting» mangla adjektivet fleirtalsbøying. Uttrykket viser til «dei» og skal vera «ureine ting».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 28,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Pusten hans er som ein fløymande bekk som når opp til halsen, for å sikta folkeslaga i øydeleggingssåld og leggja eit villeiande beisel på kjakane til folka.",
+   "type": "grammar",
+   "reason": "I «villedande beisle» er «beisle» verbforma; substantivet heiter «beisel». «Villedande» er laga etter bokmål; på nynorsk heiter det «villeiande».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:23:55.734Z",
+ "appliedSignature": "ee8e2a923c90dd17"
+}

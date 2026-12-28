@@ -1,0 +1,199 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:34:25.385Z",
+ "signature": "c54287a56efb9661",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 12,
+    "quote": "i det nittende året av kong Nebukadnesars, kongen av Babels regjeringstid",
+    "replacement": "i det nittende regjeringsåret til kong Nebukadnesar, kongen av Babel",
+    "type": "grammar",
+    "reason": "Dobbel genitiv med innskutt apposisjon («Nebukadnesars, kongen av Babels regjeringstid») gir ugrammatisk setningsbygning."
+   },
+   {
+    "verseId": 27,
+    "quote": "lot dem dø",
+    "replacement": "drepte dem",
+    "type": "error",
+    "reason": "Hebraisk וַיְמִתֵם betyr at kongen drepte dem, mens «lot dem dø» sier at han bare tillot at de døde."
+   },
+   {
+    "text": "nb",
+    "verseId": 7,
+    "quote": "mot ødemarken",
+    "replacement": "mot Jordansletten",
+    "type": "error",
+    "reason": "«Ha-Araba» er her Jordandalen ved Jeriko (jf. vers 8), ikke en ubestemt ødemark."
+   },
+   {
+    "text": "nb",
+    "verseId": 12,
+    "quote": "i det nittende året av kong Nebukadnesars, kongen av Babels regjeringstid",
+    "replacement": "i det nittende regjeringsåret til kong Nebukadnesar, kongen av Babel",
+    "type": "grammar",
+    "reason": "Genitivskonstruksjonen med dobbel s og innskutt apposisjon er ugrammatisk."
+   },
+   {
+    "text": "nb",
+    "verseId": 27,
+    "quote": "slo dem og lot dem dø",
+    "replacement": "slo dem i hjel og drepte dem",
+    "type": "error",
+    "reason": "Grunnteksten sier at kongen drepte dem, ikke at han lot dem dø."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 18,
+    "quote": "bronsereiskapa",
+    "replacement": "bronsereiskapane",
+    "type": "grammar",
+    "reason": "«Reiskap» er hankjønn på nynorsk, så bunden form fleirtal er «reiskapane»."
+   },
+   {
+    "verseId": 19,
+    "quote": "begerane",
+    "replacement": "begera",
+    "type": "grammar",
+    "reason": "«Beger» er inkjekjønn, så bunden form fleirtal er «begera»."
+   },
+   {
+    "verseId": 21,
+    "quote": "ein snor",
+    "replacement": "ei snor",
+    "type": "grammar",
+    "reason": "«Snor» er hokjønn på nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "alle bronsereiskapa",
+    "replacement": "alle bronsereiskapane",
+    "type": "grammar",
+    "reason": "«Reiskap» er hankjønn på nynorsk og heter «reiskapane» i bestemt form flertall."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "lysestakane, skålene",
+    "replacement": "lysestakane, offerskålene",
+    "type": "error",
+    "reason": "«Skålene» står to ganger i lista, men grunnteksten har to ulike kar, og det siste er gjengitt med «offerskålene» i vers 18."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "begerane",
+    "replacement": "begera",
+    "type": "grammar",
+    "reason": "«Beger» er intetkjønn på nynorsk og heter «begera» i bestemt form flertall."
+   },
+   {
+    "text": "nn",
+    "verseId": 28,
+    "quote": "judarar",
+    "replacement": "judearar",
+    "type": "grammar",
+    "reason": "Feilstavet: ordet heter «judear», i flertall «judearar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 30,
+    "quote": "judarar",
+    "replacement": "judearar",
+    "type": "grammar",
+    "reason": "Feilstavet: ordet heter «judear», i flertall «judearar»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "I den femte måneden, på den tiende dagen i måneden – det var i det nittende regjeringsåret til kong Nebukadnesar, kongen av Babel – kom Nebusaradan, øverste for livvakten, som tjente for kongen av Babel, til Jerusalem.",
+   "type": "grammar",
+   "reason": "«av kong Nebukadnesars, kongen av Babels regjeringstid» hadde dobbel genitiv med et innskudd imellom, og setningen hang ikke sammen grammatisk.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 27,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Kongen av Babel slo dem og drepte dem i Ribla i Hamat-landet. Slik ble Juda ført bort fra sitt land i eksil.",
+   "type": "error",
+   "reason": "«lot dem dø» kan forstås som at kongen bare tillot at de døde. Grunnteksten sier at han drepte dem.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Dei tok òg grytene, skuflene, ljossløkkjarane, skålene, offerskålene og alle bronsereiskapane som vart brukte i tenesta.",
+   "type": "grammar",
+   "reason": "«bronsereiskapa» var bøygd som inkjekjønn. «Reiskap» er hankjønn på nynorsk og heiter «reiskapane» i bunden form fleirtal.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    8,
+    9,
+    10
+   ],
+   "verse": "Øvsten for livvakta tok fata, fyrfata, skålene, grytene, lysestakane, offerskålene og begera – det som var av gull, tok han som gull, og det som var av sølv, som sølv.",
+   "type": "error",
+   "reason": "«skålene» stod to gonger i lista, men grunnteksten nemner to ulike slag kar, og det siste heiter «offerskålene» i vers 18. «begerane» var òg feil bøygd, for «beger» er inkjekjønn og heiter «begera».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    11
+   ],
+   "verse": "Kvar søyle var atten alner høg, og ei snor på tolv alner gjekk rundt henne. Ho var fire fingrar tjukk og hol inni.",
+   "type": "grammar",
+   "reason": "«ein snor» hadde feil kjønn. «Snor» er hokjønn på nynorsk og skal ha «ei».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 28,
+   "confirmed": [
+    12
+   ],
+   "verse": "Dette er talet på det folket Nebukadnesar førte bort: I det sjuande året tre tusen og tjuetre judearar.",
+   "type": "grammar",
+   "reason": "«judarar» var feil skrive. Ordet heiter «judear», i fleirtal «judearar».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 30,
+   "confirmed": [
+    13
+   ],
+   "verse": "I det tjuetredje året til Nebukadnesar førte Nebusaradan, øvsten for livvakta, bort sju hundre og førtifem judearar. I alt var det fire tusen og seks hundre menneske.",
+   "type": "grammar",
+   "reason": "«judarar» var feil skrive. Ordet heiter «judear», i fleirtal «judearar».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 7: «mot ødemarken» → «mot Jordansletten»: «Ha-Araba» er her Jordandalen ved Jeriko (jf. vers 8), ikke en ubestemt ødemark."
+ ],
+ "appliedAt": "2026-12-28T15:34:25.390Z",
+ "appliedSignature": "9984b1f6e50af490"
+}

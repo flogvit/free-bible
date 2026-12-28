@@ -1,0 +1,71 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:34:42.403Z",
+ "signature": "087b3663adb5655c",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 22,
+    "quote": "ut over",
+    "replacement": "utover",
+    "type": "grammar",
+    "reason": "Preposisjonen «utover» i betydningen «mer enn, forbi» skrives i ett ord."
+   },
+   {
+    "text": "nb",
+    "verseId": 22,
+    "quote": "ut over",
+    "replacement": "utover",
+    "type": "grammar",
+    "reason": "Preposisjonen «utover» i betydningen «mer enn» skrives i ett ord."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 18,
+    "quote": "revenar",
+    "replacement": "revar",
+    "type": "grammar",
+    "reason": "Feil fleirtalsform: «rev» heiter «revar» i ubunden form fleirtal, «revenar» finst ikkje."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "revenar",
+    "replacement": "revane",
+    "type": "grammar",
+    "reason": "«Revenar» er ei oppdikta form; bunden form fleirtal av «rev» er «revane»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 22,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Med mindre du helt har forkastet oss, og er vred på oss utover all grense.",
+   "type": "grammar",
+   "reason": "«ut over» var skrevet i to ord. Preposisjonen «utover» i betydningen «mer enn, forbi» skrives i ett ord.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    3
+   ],
+   "verse": "På Sionsfjellet, som ligg audt, streifar revar omkring.",
+   "type": "grammar",
+   "reason": "Forma «revenar» finst ikkje på nynorsk. Ubunden form fleirtal av «rev» er «revar», og grunnteksten har òg ubunden form.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 18: «revenar» → «revane»: «Revenar» er ei oppdikta form; bunden form fleirtal av «rev» er «revane»."
+ ],
+ "appliedAt": "2026-12-28T15:34:42.404Z",
+ "appliedSignature": "e2d90af2b825b845"
+}

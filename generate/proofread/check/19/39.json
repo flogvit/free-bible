@@ -1,0 +1,143 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:07:19.418Z",
+ "signature": "d191c782a50b6445",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 3,
+    "quote": "også fra det gode",
+    "replacement": "også om det gode",
+    "type": "grammar",
+    "reason": "Feil preposisjon: det heter «tie om noe», ikke «tie fra noe»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "mi ende",
+    "replacement": "min ende",
+    "type": "grammar",
+    "reason": "«Ende» er hankjønn i nynorsk, så eigedomsordet skal vera «min»."
+   },
+   {
+    "verseId": 6,
+    "quote": "handbreier",
+    "replacement": "handbreidder",
+    "type": "grammar",
+    "reason": "Ordet heiter «handbreidd» i nynorsk, i fleirtal «handbreidder»."
+   },
+   {
+    "verseId": 6,
+    "quote": "kvart menneske er berre ein pust",
+    "replacement": "kvart menneske, kor støtt det enn står, er berre ein pust",
+    "type": "error",
+    "reason": "Det hebraiske «nitsav» (som står, står fast) er utelate i omsetjinga."
+   },
+   {
+    "verseId": 12,
+    "quote": "det dei held kjært, smelta",
+    "replacement": "det som det held kjært, smelta",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «eit menneske» og må stå i eintal inkjekjønn, ikkje «dei»; grunnteksten har òg eintal."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "mi ende",
+    "replacement": "min ende",
+    "type": "grammar",
+    "reason": "«Ende» er hankjønn på nynorsk, så eiendomsordet skal være «min»."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "handbreier",
+    "replacement": "handbreidder",
+    "type": "grammar",
+    "reason": "Feilstavet: ordet er «handbreidd», i flertall «handbreidder»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "strævar",
+    "replacement": "strevar",
+    "type": "grammar",
+    "reason": "Feilstavet: verbet heter «streva» og skrives med e."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "det dei held kjært",
+    "replacement": "det som det held kjært",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «eit menneske» og må stå i entall intetkjønn, ikke «dei»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 3,
+   "confirmed": [
+    1
+   ],
+   "verse": "Jeg ble stum og stille, jeg tidde – også om det gode, men min smerte ble bare verre.",
+   "type": "grammar",
+   "reason": "«Tidde – også fra det gode» hadde feil preposisjon. På norsk tier man «om» noe, ikke «fra» noe.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Herre, lat meg få vita min ende og kor mange dagar eg har att, så eg kan skjøna kor skrøpeleg eg er.",
+   "type": "grammar",
+   "reason": "«Mi ende» hadde feil kjønn. «Ende» er hankjønn, så det skal heita «min ende».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    4,
+    5,
+    6
+   ],
+   "verse": "Sjå, du har gjort dagane mine berre nokre handbreidder lange, og livstida mi er som ingenting framfor deg. Sanneleg, kvart menneske, kor støtt det enn står, er berre ein pust. Sela.",
+   "type": "error",
+   "reason": "«Kvart menneske er berre ein pust» utelét det hebraiske ordet som seier at mennesket står, eller står støtt. «Handbreier» var dessutan feil form; ordet heiter «handbreidd», i fleirtal «handbreidder».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    7
+   ],
+   "verse": "Sanneleg, mennesket vandrar som ein skugge, sanneleg, dei strevar forgjeves. Dei samlar i hop, men veit ikkje kven som skal hausta det.",
+   "type": "grammar",
+   "reason": "«Strævar» var feil skrive. Verbet heiter «streva», og i notid «strevar».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Når du tuktar eit menneske med refs for synd, lèt du det som det held kjært, smelta bort som av møll. Sanneleg, kvart menneske er berre ein pust. Sela.",
+   "type": "grammar",
+   "reason": "«Det dei held kjært» hadde fleirtal, men pronomenet viser til «eit menneske» og må stå i eintal, slik det òg gjer i grunnteksten.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:07:19.429Z",
+ "appliedSignature": "f5697916382fe892"
+}

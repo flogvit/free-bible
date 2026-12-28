@@ -1,0 +1,230 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:36:09.105Z",
+ "signature": "12181aa95a66f7a8",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 12,
+    "quote": "dagen er nær",
+    "replacement": "dagen er kommet",
+    "type": "error",
+    "reason": "Grunnteksten har «higgia», dagen er kommet frem, ikke at den bare er nær som i vers 7."
+   },
+   {
+    "verseId": 17,
+    "quote": "skal slappe av",
+    "replacement": "skal bli slappe",
+    "type": "error",
+    "reason": "«Slappe av» betyr å hvile, mens grunnteksten sier at hendene mister kraften."
+   },
+   {
+    "verseId": 20,
+    "quote": "og laget bilder",
+    "replacement": "og av dem laget de bilder",
+    "type": "error",
+    "reason": "Grunntekstens «bo» er utelatt, altså at gudebildene ble laget av smykkene."
+   },
+   {
+    "text": "nb",
+    "verseId": 17,
+    "quote": "skal slappe av",
+    "replacement": "skal bli slappe",
+    "type": "error",
+    "reason": "«Slappe av» betyr å hvile, mens grunnteksten sier at hendene blir kraftløse."
+   },
+   {
+    "text": "nb",
+    "verseId": 20,
+    "quote": "og laget bilder",
+    "replacement": "og av dem laget de bilder",
+    "type": "error",
+    "reason": "Grunntekstens «av det» er utelatt, så det går ikke fram at bildene ble laget av smykkene."
+   },
+   {
+    "text": "nb",
+    "verseId": 21,
+    "quote": "Jeg gir det",
+    "replacement": "Jeg gir dem",
+    "type": "grammar",
+    "reason": "Pronomenet viser til smykkene i vers 20 og må stå i flertall."
+   },
+   {
+    "text": "nb",
+    "verseId": 21,
+    "quote": "skal vanhellige det",
+    "replacement": "skal vanhellige dem",
+    "type": "grammar",
+    "reason": "Pronomenet viser til smykkene i vers 20 og må stå i flertall."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "alle styggedomar dine",
+    "replacement": "alle styggedomane dine",
+    "type": "grammar",
+    "reason": "Substantivet må stå i bunden form framfor etterstilt eigedomsord."
+   },
+   {
+    "verseId": 4,
+    "quote": "Auga mitt",
+    "replacement": "Auget mitt",
+    "type": "grammar",
+    "reason": "«Auge» er inkjekjønn og heiter «auget» i bunden form eintal; «auga» er fleirtal."
+   },
+   {
+    "verseId": 6,
+    "quote": "Ho vaknar mot deg. Sjå, ho kjem!",
+    "replacement": "Han vaknar mot deg. Sjå, han kjem!",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «enden», som er hankjønn, og må vera «han»."
+   },
+   {
+    "verseId": 9,
+    "quote": "Auga mitt",
+    "replacement": "Auget mitt",
+    "type": "grammar",
+    "reason": "«Auge» er inkjekjønn og heiter «auget» i bunden form eintal; «auga» er fleirtal."
+   },
+   {
+    "verseId": 21,
+    "quote": "Eg gjev det",
+    "replacement": "Eg gjev han",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «pryden» i vers 20, som er omtala som «han» der, og må ha same kjønn."
+   },
+   {
+    "verseId": 21,
+    "quote": "vanhelga det",
+    "replacement": "vanhelga han",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «pryden» i vers 20, som er hankjønn, og må vera «han»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "alle styggedomar dine",
+    "replacement": "alle styggedomane dine",
+    "type": "grammar",
+    "reason": "Substantivet må stå i bunden form framfor etterstilt eigedomsord."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "Ho vaknar mot deg. Sjå, ho kjem!",
+    "replacement": "Han vaknar mot deg. Sjå, han kjem!",
+    "type": "grammar",
+    "reason": "«Ende» er hankjønn på nynorsk, så pronomenet må vera «han»."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "Eg gjev det",
+    "replacement": "Eg gjev han",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «pryden» i vers 20, som er hankjønn."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "skal vanhelga det",
+    "replacement": "skal vanhelga han",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «pryden» i vers 20, som er hankjønn."
+   },
+   {
+    "text": "nn",
+    "verseId": 24,
+    "quote": "skal bli overtekne",
+    "replacement": "skal bli vanhelga",
+    "type": "error",
+    "reason": "Det hebraiske verbet er passiv av «vanhelga», ikkje «overta»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 17,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Alle hender skal bli slappe, alle knær skal bli som vann.",
+   "type": "error",
+   "reason": "«Slappe av» betyr å hvile, men grunnteksten sier at hendene mister kraften. Derfor er «skal slappe av» endret til «skal bli slappe».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 20,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "De brukte sine praktfulle smykker til hovmod, og av dem laget de bilder av sine avskyeligheter og motbydelige guder. Derfor gjør jeg dem til urenhet for dem.",
+   "type": "error",
+   "reason": "«Og laget bilder» utelot grunntekstens «av det», altså at bildene ble laget av smykkene. Det er nå tatt med.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "No kjem enden over deg. Eg sender vreiden min mot deg og dømmer deg etter vegane dine. Eg legg alle styggedomane dine på deg.",
+   "type": "grammar",
+   "reason": "I «alle styggedomar dine» stod substantivet i ubunden form. Framfor eit etterstilt eigedomsord må det stå i bunden form: «styggedomane dine».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 4,
+   "confirmed": [
+    10
+   ],
+   "verse": "Auget mitt skal ikkje visa medkjensle, og eg skal ikkje spara deg. Eg legg vegane dine på deg, og styggedomane dine skal vera midt iblant dykk. Då skal de kjenna at eg er Herren.",
+   "type": "grammar",
+   "reason": "«Auga mitt» blanda fleirtalsforma «auga» med eintalsordet «mitt». Bunden form eintal er «auget».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    11,
+    12
+   ],
+   "verse": "Enden kjem! Enden kjem! Han vaknar mot deg. Sjå, han kjem!",
+   "type": "grammar",
+   "reason": "«Ho vaknar» og «ho kjem» viste til «enden», som er hankjønn. Pronomenet må då vera «han».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    13
+   ],
+   "verse": "Auget mitt skal ikkje visa medkjensle, og eg skal ikkje spara. Etter vegane dine gjev eg deg att, og styggedomane dine skal vera midt iblant dykk. Då skal de kjenna at eg er Herren som slår.",
+   "type": "grammar",
+   "reason": "«Auga mitt» blanda fleirtalsforma «auga» med eintalsordet «mitt». Bunden form eintal er «auget».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 12: «dagen er nær» → «dagen er kommet»: Grunnteksten har «higgia», dagen er kommet frem, ikke at den bare er nær som i vers 7.",
+  "nb 21: «Jeg gir det» → «Jeg gir dem»: Pronomenet viser til smykkene i vers 20 og må stå i flertall.",
+  "nb 21: «skal vanhellige det» → «skal vanhellige dem»: Pronomenet viser til smykkene i vers 20 og må stå i flertall.",
+  "nn 21: «Eg gjev det» → «Eg gjev han»: Pronomenet viser til «pryden» i vers 20, som er omtala som «han» der, og må ha same kjønn.",
+  "nn 21: «vanhelga det» → «vanhelga han»: Pronomenet viser til «pryden» i vers 20, som er hankjønn, og må vera «han».",
+  "nn 21: «Eg gjev det» → «Eg gjev han»: Pronomenet viser til «pryden» i vers 20, som er hankjønn.",
+  "nn 21: «skal vanhelga det» → «skal vanhelga han»: Pronomenet viser til «pryden» i vers 20, som er hankjønn.",
+  "nn 24: «skal bli overtekne» → «skal bli vanhelga»: Det hebraiske verbet er passiv av «vanhelga», ikkje «overta»."
+ ],
+ "appliedAt": "2026-12-28T15:36:09.106Z",
+ "appliedSignature": "98eded2fa4263ca5"
+}

@@ -21,11 +21,18 @@
     "bookId": 9,
     "chapterId": 17,
     "verseId": 4,
-    "text": "Då kom det ein kjempe ut frå filistarlægeret. Han heitte Goliat og var frå Gat. Han var seks alner og eit spann høg.",
+    "text": "Då kom det ei kjempe ut frå filistarlægeret. Han heitte Goliat og var frå Gat. Han var seks alner og eit spann høg.",
     "versions": [
       {
         "text": "Då kom det ein tvekjempar ut frå filistarlægeret. Han heitte Goliat og var frå Gat. Han var seks alner og eit spann høg.",
         "explanation": "Det hebraiske 'אִישׁ הַבֵּנַיִם' tyder bokstaveleg 'mann mellom dei to' – ein som går mellom to hærar for å utfordra til tvekamp. 'Tvekjempar' er eit uvanleg ord på nynorsk. 'Kjempe' er meir naturleg og formidlar meininga godt for munnleg lesing."
+      },
+      {
+        "text": "Då kom det ein kjempe ut frå filistarlægeret. Han heitte Goliat og var frå Gat. Han var seks alner og eit spann høg.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«ein kjempe» hadde feil kjønn. «Kjempe» er hokjønn på nynorsk og heiter «ei kjempe».",
+        "alternative": false
       }
     ]
   },
@@ -39,13 +46,20 @@
     "bookId": 9,
     "chapterId": 17,
     "verseId": 6,
-    "text": "Han hadde bronseleggskinner på leggjene og eit bronsekastesverd mellom skuldrene.",
+    "text": "Han hadde bronseleggskinner på leggjene og eit bronsekastespyd mellom skuldrene.",
     "versions": [
       {
         "text": "Han hadde bronseskinker på leggjene og eit bronsekastesverd mellom skuldrene.",
         "type": "error",
         "severity": "major",
         "explanation": "Det hebraiske 'מִצְחַת' refererer til leggskinner/leggskinne (greaves), ikkje 'skinker' som er eit ord for kjøttstykke. 'Bronseleggskinner' er meir korrekt og unngår misforståing."
+      },
+      {
+        "text": "Han hadde bronseleggskinner på leggjene og eit bronsekastesverd mellom skuldrene.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«bronsekastesverd» nemnde eit våpen som ikkje finst, eit sverd til å kasta. Det hebraiske ordet er her attgjeve med «kastespyd».",
+        "alternative": false
       }
     ]
   },
@@ -151,11 +165,18 @@
     "bookId": 9,
     "chapterId": 17,
     "verseId": 20,
-    "text": "David stod tidleg opp om morgonen, let sauene vera att hos ein vaktar, tok med seg det han skulle og gjekk av stad, slik Isai hadde sagt. Han kom til lægervollen då hæren gjekk ut til slagrekka og ropa krigsrop.",
+    "text": "David stod tidleg opp om morgonen, let sauene vera att hos ein vaktar, tok med seg det han skulle, og gjekk av stad, slik Isai hadde sagt. Han kom til lægervollen då hæren gjekk ut til slagrekka og ropa krigsrop.",
     "versions": [
       {
         "text": "David stod tidleg opp om morgonen, let sauene vera att hos ein vaktar, tok med seg det han skulle og gjekk av stad, slik Isai hadde sagt. Han kom til vognborga då hæren gjekk ut til slagrekka og ropa krigsrop.",
         "explanation": "Det hebraiske 'מַעְגָּל' kan tyda 'vognborg' eller 'lægervoll/lægerkrets'. 'Lægervollen' er meir naturleg på nynorsk og skildrar betre staden der hæren var samla."
+      },
+      {
+        "text": "David stod tidleg opp om morgonen, let sauene vera att hos ein vaktar, tok med seg det han skulle og gjekk av stad, slik Isai hadde sagt. Han kom til lægervollen då hæren gjekk ut til slagrekka og ropa krigsrop.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det mangla komma etter leddsetninga i «det han skulle og gjekk av stad».",
+        "alternative": false
       }
     ]
   },
@@ -175,11 +196,18 @@
     "bookId": 9,
     "chapterId": 17,
     "verseId": 23,
-    "text": "Medan han snakka med dei, kom kjempen, filistaren Goliat frå Gat, opp frå filistarrekkjene og sa dei same orda som før. Og David høyrde det.",
+    "text": "Medan han snakka med dei, kom kjempa, filistaren Goliat frå Gat, opp frå filistarrekkjene og sa dei same orda som før. Og David høyrde det.",
     "versions": [
       {
         "text": "Medan han snakka med dei, kom tvekjemparen, filistaren Goliat frå Gat, opp frå filistrarrekkjene og sa dei same orda som før. Og David høyrde det.",
         "explanation": "Same som vers 4 – 'kjempen' er meir naturleg enn 'tvekjemparen' for munnleg lesing."
+      },
+      {
+        "text": "Medan han snakka med dei, kom kjempen, filistaren Goliat frå Gat, opp frå filistarrekkjene og sa dei same orda som før. Og David høyrde det.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«kjempen» var feil bunden form. «Kjempe» er hokjønn på nynorsk og heiter «kjempa» i bunden form.",
+        "alternative": false
       }
     ]
   },
@@ -229,7 +257,16 @@
     "bookId": 9,
     "chapterId": 17,
     "verseId": 31,
-    "text": "Då orda David hadde sagt vart høyrde, fortalde dei det til Saul, og han sende bod etter han."
+    "text": "Då orda David hadde sagt, vart høyrde, fortalde dei det til Saul, og han sende bod etter han.",
+    "versions": [
+      {
+        "text": "Då orda David hadde sagt vart høyrde, fortalde dei det til Saul, og han sende bod etter han.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det mangla komma etter den innskotne leddsetninga i «orda David hadde sagt vart høyrde».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 9,
@@ -324,7 +361,16 @@
     "bookId": 9,
     "chapterId": 17,
     "verseId": 42,
-    "text": "Då filistaren såg opp og fekk auge på David, forakte han han, for han var berre ein gut, raudlett og vakker å sjå til."
+    "text": "Då filistaren såg opp og fekk auge på David, forakta han han, for han var berre ein gut, raudlett og vakker å sjå til.",
+    "versions": [
+      {
+        "text": "Då filistaren såg opp og fekk auge på David, forakte han han, for han var berre ein gut, raudlett og vakker å sjå til.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«forakte» er infinitiv, men setninga står i fortid. Fortidsforma er «forakta».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 9,
@@ -342,7 +388,16 @@
     "bookId": 9,
     "chapterId": 17,
     "verseId": 45,
-    "text": "David svara filistaren: «Du kjem mot meg med sverd og spyd og kastesverd, men eg kjem mot deg i namnet til Herren over hærskarane, Gud over Israels hærrekkjer, han som du har håna."
+    "text": "David svara filistaren: «Du kjem mot meg med sverd og spyd og kastespyd, men eg kjem mot deg i namnet til Herren over hærskarane, Gud over Israels hærrekkjer, han som du har håna.",
+    "versions": [
+      {
+        "text": "David svara filistaren: «Du kjem mot meg med sverd og spyd og kastesverd, men eg kjem mot deg i namnet til Herren over hærskarane, Gud over Israels hærrekkjer, han som du har håna.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«kastesverd» nemnde eit våpen som ikkje finst, eit sverd til å kasta. Det hebraiske ordet er her attgjeve med «kastespyd», som i vers 6.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 9,

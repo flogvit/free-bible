@@ -1,0 +1,123 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:35:49.940Z",
+ "signature": "4c6724aa4b62aff8",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 15,
+    "quote": "fjerde",
+    "replacement": "sjuende",
+    "type": "error",
+    "reason": "Grunnteksten har «den sjuende dagen» (הַשְּׁבִיעִי), ikke den fjerde."
+   },
+   {
+    "verseId": 20,
+    "quote": "hans bestemann",
+    "replacement": "hans ledsager",
+    "type": "error",
+    "reason": "«Bestemann» betyr på norsk den som er best, ikke ledsager eller venn, som er meningen i grunnteksten (jf. «ledsagere» i vers 11)."
+   },
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "fjerde",
+    "replacement": "sjuende",
+    "type": "error",
+    "reason": "Grunnteksten har «den sjuende dagen» (הַשְּׁבִיעִי), ikke den fjerde, som er lesemåten i Septuaginta."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "skreipa",
+    "replacement": "skrapa",
+    "type": "grammar",
+    "reason": "«Skreipa» finst ikkje i nynorsk; preteritum av «skrapa» er «skrapa»."
+   },
+   {
+    "verseId": 15,
+    "quote": "fjerde",
+    "replacement": "sjuande",
+    "type": "error",
+    "reason": "Grunnteksten har «den sjuande dagen» (הַשְּׁבִיעִי), ikkje den fjerde."
+   },
+   {
+    "verseId": 17,
+    "quote": "folket hennar",
+    "replacement": "folket sitt",
+    "type": "grammar",
+    "reason": "Eigaren er subjektet «ho», så det må vera refleksivt eigedomsord i inkjekjønn: «sitt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "skreipa",
+    "replacement": "skrapa",
+    "type": "grammar",
+    "reason": "«Skreipa» finst ikkje; preteritum av «skrapa» er «skrapa»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "fjerde",
+    "replacement": "sjuande",
+    "type": "error",
+    "reason": "Grunnteksten har «den sjuande dagen» (הַשְּׁבִיעִי), ikkje den fjerde, som er lesemåten i Septuaginta."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "folket hennar",
+    "replacement": "folket sitt",
+    "type": "grammar",
+    "reason": "Eigaren er subjektet «ho», så det må stå refleksivt eigedomsord: «folket sitt»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 20,
+   "confirmed": [
+    3
+   ],
+   "verse": "Og Samsons kone ble gitt til hans ledsager, han som hadde vært hans forlover.",
+   "type": "error",
+   "reason": "«Bestemann» betyr på norsk den som er best eller vinner, mens grunnteksten taler om en venn eller ledsager. «Ledsager» svarer til «ledsagere» i vers 11.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Han skrapa honningen ut i hendene sine og gjekk vidare medan han åt. Då han kom til far sin og mor si, gav han dei òg, og dei åt. Men han fortalde dei ikkje at han hadde teke honningen frå kroppen til løva.",
+   "type": "grammar",
+   "reason": "Forma «skreipa» finst ikkje i nynorsk. Preteritum av «skrapa» er «skrapa».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Ho gret framfor han alle dei sju dagane gjestebodet varte. På den sjuande dagen fortalde han henne det, for ho pressa han så hardt. Og ho fortalde gåta til folket sitt.",
+   "type": "grammar",
+   "reason": "I «ho fortalde gåta til folket hennar» er det subjektet «ho» som eig, og då skal eigedomsordet vera refleksivt: «folket sitt».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 15: «fjerde» → «sjuende»: Grunnteksten har «den sjuende dagen» (הַשְּׁבִיעִי), ikke den fjerde.",
+  "nb 15: «fjerde» → «sjuende»: Grunnteksten har «den sjuende dagen» (הַשְּׁבִיעִי), ikke den fjerde, som er lesemåten i Septuaginta.",
+  "nn 15: «fjerde» → «sjuande»: Grunnteksten har «den sjuande dagen» (הַשְּׁבִיעִי), ikkje den fjerde.",
+  "nn 15: «fjerde» → «sjuande»: Grunnteksten har «den sjuande dagen» (הַשְּׁבִיעִי), ikkje den fjerde, som er lesemåten i Septuaginta."
+ ],
+ "appliedAt": "2026-12-28T14:35:49.941Z",
+ "appliedSignature": "ba1529604b945d58"
+}

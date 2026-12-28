@@ -1,0 +1,115 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:21:13.647Z",
+ "signature": "62dead0ee2a28734",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 4,
+    "quote": "Resins og Arams brennende vrede og Remaljas sønn",
+    "replacement": "den brennende vreden til Resin og Aram og Remaljas sønn",
+    "type": "error",
+    "reason": "I grunnteksten gjelder vreden også Remaljas sønn, men i oversettelsen er det bare Resin og Aram som er vrede."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "bryta gjennom til oss",
+    "replacement": "ta landet til oss",
+    "type": "error",
+    "reason": "Grunnteksten seier at dei vil bryta seg inn i Juda og ta det for seg sjølve; «bryta gjennom til oss» manglar objektet og tyder at nokon bryt gjennom fram til dei."
+   },
+   {
+    "verseId": 19,
+    "quote": "bergsprekene",
+    "replacement": "bergsprekkene",
+    "type": "grammar",
+    "reason": "Skrivefeil: ordet «sprekk» har dobbel k, også i bunden form fleirtal."
+   },
+   {
+    "verseId": 19,
+    "quote": "vassingsplassane",
+    "replacement": "vatningsplassane",
+    "type": "grammar",
+    "reason": "Feil ord: «vassing» kjem av å vassa (gå i vatn); ein stad der dyr får drikka, heiter «vatningsplass»."
+   },
+   {
+    "verseId": 25,
+    "quote": "til stad der",
+    "replacement": "til ein stad der",
+    "type": "grammar",
+    "reason": "Den ubundne artikkelen «ein» manglar framfor det teljelege substantivet «stad»."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "bergsprekene",
+    "replacement": "bergsprekkane",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet er «sprekk» med to k-ar, hankjønn, i bunden form fleirtal «sprekkane»."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "vassingsplassane",
+    "replacement": "vatningsplassane",
+    "type": "grammar",
+    "reason": "Feil ord: «vassing» kjem av å vassa, medan ein stad der dyr får vatn, heiter «vatningsplass»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 4,
+   "confirmed": [
+    1
+   ],
+   "verse": "Si til ham: Vær på vakt og hold deg rolig! Frykt ikke, og la ikke hjertet ditt bli motløst på grunn av disse to rykende vedpinnestumpene, på grunn av den brennende vreden til Resin og Aram og Remaljas sønn.",
+   "type": "error",
+   "reason": "«Resins og Arams brennende vrede og Remaljas sønn» knyttet vreden bare til Resin og Aram. I grunnteksten gjelder den brennende vreden også Remaljas sønn.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    2
+   ],
+   "verse": "'Lat oss dra opp mot Juda og skremma dei, bryta gjennom og ta landet til oss, og setja son til Tabeal til konge over dei.'",
+   "type": "error",
+   "reason": "«bryta gjennom til oss» tyder at nokon bryt seg fram til dei som talar. Grunnteksten seier at dei vil bryta seg inn i Juda og ta landet for seg sjølve.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    4,
+    5,
+    6
+   ],
+   "verse": "Dei skal koma og slå seg ned, alle saman, i dei bratte dalane og i bergsprekkane, i alle tornebuskane og på alle vatningsplassane.",
+   "type": "grammar",
+   "reason": "«bergsprekene» var feilskrive; ordet er «sprekk», i bunden form fleirtal «sprekkane». «vassingsplassane» kjem av å vassa, men ein stad der dyra får drikka, heiter «vatningsplass».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    7
+   ],
+   "verse": "Og alle dei åsane som før vart hakka med hakke, dit skal du ikkje koma av frykt for tornar og tistel. Dei skal bli til beitemark for storfe og til ein stad der småfe trakkar.",
+   "type": "grammar",
+   "reason": "I «til stad der småfe trakkar» mangla den ubundne artikkelen «ein» framfor «stad».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 19: «bergsprekene» → «bergsprekkene»: Skrivefeil: ordet «sprekk» har dobbel k, også i bunden form fleirtal."
+ ],
+ "appliedAt": "2026-12-28T15:21:13.649Z",
+ "appliedSignature": "e0c9e32484039f80"
+}

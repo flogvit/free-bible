@@ -1,0 +1,143 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:45:42.920Z",
+ "signature": "7dc25c4a5d753fff",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 5,
+    "quote": "alle hans levedager",
+    "replacement": "alle sine levedager",
+    "type": "grammar",
+    "reason": "Eiendomsordet viser tilbake til subjektet David og må være refleksivt: «sine», ikke «hans»."
+   },
+   {
+    "text": "nb",
+    "verseId": 10,
+    "quote": "førtien år",
+    "replacement": "førtiett år",
+    "type": "grammar",
+    "reason": "«År» er intetkjønn, så tallordet skal ha formen «førtiett»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "fortelja om Abia,",
+    "replacement": "fortelja om Abiam,",
+    "type": "error",
+    "reason": "Namnet er Abiam i grunnteksten og i vers 1, så «Abia» gjev same kongen to ulike namn."
+   },
+   {
+    "verseId": 7,
+    "quote": "mellom Abia og",
+    "replacement": "mellom Abiam og",
+    "type": "error",
+    "reason": "Namnet er Abiam i grunnteksten og i vers 1, ikkje «Abia»."
+   },
+   {
+    "verseId": 8,
+    "quote": "Abia lagde",
+    "replacement": "Abiam lagde",
+    "type": "error",
+    "reason": "Namnet er Abiam i grunnteksten og i vers 1, ikkje «Abia»."
+   },
+   {
+    "verseId": 24,
+    "quote": "i Davidsbyen",
+    "replacement": "i byen til David, far hans",
+    "type": "error",
+    "reason": "Ordet «far hans» (אָבִיו) om David er utelate."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "fortelja om Abia,",
+    "replacement": "fortelja om Abiam,",
+    "type": "error",
+    "reason": "Namnet er Abiam (אֲבִיָּם) i grunnteksten, slik det òg står i vers 1."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "mellom Abia og",
+    "replacement": "mellom Abiam og",
+    "type": "error",
+    "reason": "Namnet er Abiam (אֲבִיָּם) i grunnteksten, slik det òg står i vers 1."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "Abia lagde",
+    "replacement": "Abiam lagde",
+    "type": "error",
+    "reason": "Namnet er Abiam (אֲבִיָּם) i grunnteksten, slik det òg står i vers 1."
+   },
+   {
+    "text": "nn",
+    "verseId": 24,
+    "quote": "i Davidsbyen",
+    "replacement": "i byen til David, far sin",
+    "type": "error",
+    "reason": "«Far hans» (אָבִיו) om David i grunnteksten er utelate."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 5,
+   "confirmed": [
+    1
+   ],
+   "verse": "For David hadde gjort det som var rett i Herrens øyne og ikke veket fra noe av det han hadde befalt ham, alle sine levedager – bortsett fra saken med hetitten Uria.",
+   "type": "grammar",
+   "reason": "«alle hans levedager» viser tilbake til subjektet David, og da skal eiendomsordet være «sine». Med «hans» kunne det høres ut som en annens levedager.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "verse": "Resten av det som er å fortelja om Abiam, og alt det han gjorde, er det ikkje skrive om i krønikeboka til Juda-kongane? Det var krig mellom Abiam og Jeroboam.",
+   "type": "error",
+   "reason": "Kongen vart kalla «Abia» her, men «Abiam» i vers 1. Den hebraiske teksten har Abiam begge stadene.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Abiam lagde seg til kvile hos fedrane sine, og dei gravla han i Davidsbyen. Son hans Asa vart konge etter han.",
+   "type": "error",
+   "reason": "Kongen vart kalla «Abia» her, men «Abiam» i vers 1. Den hebraiske teksten har Abiam begge stadene.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 24,
+   "confirmed": [
+    10
+   ],
+   "verse": "Asa lagde seg til kvile hos fedrane sine og vart gravlagd hos fedrane sine i byen til David, far sin. Son hans Josjafat vart konge etter han.",
+   "type": "error",
+   "reason": "«i Davidsbyen» utelét at David blir kalla far til Asa. Grunnteksten seier «i byen til David, far sin».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 10: «førtien år» → «førtiett år»: «År» er intetkjønn, så tallordet skal ha formen «førtiett».",
+  "nn 24: «i Davidsbyen» → «i byen til David, far hans»: Ordet «far hans» (אָבִיו) om David er utelate."
+ ],
+ "appliedAt": "2026-12-28T14:45:42.927Z",
+ "appliedSignature": "71f77b95d282b1c8"
+}

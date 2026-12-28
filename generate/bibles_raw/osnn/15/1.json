@@ -15,11 +15,18 @@
     "bookId": 15,
     "chapterId": 1,
     "verseId": 3,
-    "text": "Den av dykk som høyrer til folket hans – måtte Gud vera med han – lat han dra opp til Jerusalem i Juda og byggja huset til Herren, Israels Gud. Han er den Gud som bur i Jerusalem.",
+    "text": "Den av dykk som høyrer til folket hans – måtte Guden hans vera med han – lat han dra opp til Jerusalem i Juda og byggja huset til Herren, Israels Gud. Han er den Gud som bur i Jerusalem.",
     "versions": [
       {
         "text": "Den av dykk som høyrer til folket hans – måtte Gud vera med han – kan dra opp til Jerusalem i Juda og byggja huset til Herren, Israels Gud. Han er den Gud som bur i Jerusalem.",
         "explanation": "Det hebraiske 'וְיַעַל' er ein jussiv (oppmoding/påbod), ikkje ein indikativ som uttrykkjer evne ('kan'). 'Lat han dra opp' formidlar betre den oppmodande tonen i den kongelege kunngjeringa."
+      },
+      {
+        "text": "Den av dykk som høyrer til folket hans – måtte Gud vera med han – lat han dra opp til Jerusalem i Juda og byggja huset til Herren, Israels Gud. Han er den Gud som bur i Jerusalem.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«måtte Gud vera med han» utelét eigedomsordet i grunnteksten, som seier «hans Gud». No står det «Guden hans».",
+        "alternative": false
       }
     ]
   },
@@ -27,7 +34,7 @@
     "bookId": 15,
     "chapterId": 1,
     "verseId": 4,
-    "text": "Alle som har overlevd, kvar dei enn bur, skal folket på staden hjelpa dei med sølv og gull, gods og buskap, i tillegg til frivillige gåver til Guds hus i Jerusalem.»",
+    "text": "Alle som har overlevd, kvar dei enn bur, skal folket på staden hjelpa med sølv og gull, gods og buskap, i tillegg til frivillige gåver til Guds hus i Jerusalem.»",
     "versions": [
       {
         "text": "Alle som har overlevd og bur mellom framande, skal få hjelp frå folket på staden der dei bur, med sølv og gull, gods og buskap, i tillegg til frivillige gåver til Guds hus i Jerusalem.»",
@@ -38,6 +45,13 @@
         "type": "error",
         "severity": "major",
         "explanation": "Hebraisk 'יְנַשְּׂאוּהוּ אַנְשֵׁי מְקֹמוֹ' har 'mennene på staden hans' som subjekt og den overlevande som objekt. 'Skal få hjelp frå folket' er passiv og litt upresist. Ei formulering der folket på staden er subjekt er meir tru mot originalen. Denne endringa er ulik dei tidlegare versjonane."
+      },
+      {
+        "text": "Alle som har overlevd, kvar dei enn bur, skal folket på staden hjelpa dei med sølv og gull, gods og buskap, i tillegg til frivillige gåver til Guds hus i Jerusalem.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «skal folket på staden hjelpa dei med» var «dei» eit overflødig objekt, for objektet «Alle som har overlevd» står alt fremst i setninga.",
+        "alternative": false
       }
     ]
   },

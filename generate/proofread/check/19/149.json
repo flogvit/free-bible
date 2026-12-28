@@ -1,0 +1,69 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:14:40.121Z",
+ "signature": "d778f93a90b0f3f7",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "legene sine",
+    "replacement": "sengene sine",
+    "type": "error",
+    "reason": "«Legene sine» tyder i dag doktorane deira, medan grunnteksten har «mishkevotam», altså sengene eller leia deira."
+   },
+   {
+    "verseId": 9,
+    "quote": "som er skrive",
+    "replacement": "som er skriven",
+    "type": "grammar",
+    "reason": "Partisippet av det sterke verbet «skriva» skal samsvara med hankjønnsordet «domen» etter «er»: skriven."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "fullbyrda",
+    "replacement": "fullbyrda over dei",
+    "type": "error",
+    "reason": "«Over dei» (hebraisk בָּהֶם) mangler, så det går ikke fram hvem dommen rammer."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "er skrive",
+    "replacement": "er skriven",
+    "type": "grammar",
+    "reason": "Partisippet av et sterkt verb skal samsvare med hankjønnsordet «domen»: skriven."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "høglovsong",
+    "replacement": "lovsong",
+    "type": "grammar",
+    "reason": "«Høglovsong» er et laget ord som ikke er etablert i nynorsk; det vanlige ordet er «lovsong»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    3,
+    4,
+    5
+   ],
+   "verse": "for å fullbyrda over dei den domen som er skriven. Dette er ei ære for alle hans trugne. Halleluja!",
+   "type": "error",
+   "reason": "«For å fullbyrda den domen» utelét «over dei», som står i den hebraiske teksten og viser kven domen råkar. «Som er skrive» hadde dessutan feil form, for partisippet skal samsvara med hankjønnsordet «domen»: «skriven».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 5: «legene sine» → «sengene sine»: «Legene sine» tyder i dag doktorane deira, medan grunnteksten har «mishkevotam», altså sengene eller leia deira.",
+  "nn 6: «høglovsong» → «lovsong»: «Høglovsong» er et laget ord som ikke er etablert i nynorsk; det vanlige ordet er «lovsong»."
+ ],
+ "appliedAt": "2026-12-28T15:14:40.122Z",
+ "appliedSignature": "847268d6c342c24e"
+}

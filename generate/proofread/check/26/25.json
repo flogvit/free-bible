@@ -1,0 +1,126 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:37:47.254Z",
+ "signature": "8fd8ff7208901df5",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 8,
+    "quote": "folk,»",
+    "replacement": "folk»,",
+    "type": "grammar",
+    "reason": "På norsk skal kommaet etter et sitat stå utenfor det avsluttende anførselstegnet."
+   },
+   {
+    "verseId": 16,
+    "quote": "kretterne",
+    "replacement": "kreterne",
+    "type": "grammar",
+    "reason": "Folkenavnet er feilstavet; det heter «kreterne» med én t."
+   },
+   {
+    "text": "nb",
+    "verseId": 2,
+    "quote": "Menneskesonn",
+    "replacement": "Menneskesønn",
+    "type": "grammar",
+    "reason": "Feilstavet: på bokmål heter det «sønn», altså «menneskesønn»."
+   },
+   {
+    "text": "nb",
+    "verseId": 16,
+    "quote": "kretterne",
+    "replacement": "kreterne",
+    "type": "grammar",
+    "reason": "Folkenavnet er feilstavet; det skrives «kreterne» med én t."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 10,
+    "quote": "skal minnast",
+    "replacement": "skal bli hugsa",
+    "type": "error",
+    "reason": "«Minnast» tyder «hugsa» på nynorsk, så setninga seier at ammonittane ikkje skal hugsa, medan grunnteksten har passiv: dei skal ikkje bli hugsa."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "ammonittane ikkje lenger skal minnast",
+    "replacement": "ingen lenger skal minnast ammonittane",
+    "type": "error",
+    "reason": "«Minnast» betyr «huske» på nynorsk, så setningen sier at ammonittene ikke skal huske, mens grunnteksten sier at de ikke skal bli husket."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "utsletter",
+    "replacement": "utslettar",
+    "type": "grammar",
+    "reason": "«Utsletta» er a-verb på nynorsk og heter «utslettar» i presens; «utsletter» er bokmålsform."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 2,
+   "confirmed": [
+    1
+   ],
+   "verse": "Menneskesønn, vend ansiktet mot Ammons barn og profeter mot dem.",
+   "type": "grammar",
+   "reason": "«Menneskesonn» var feilstavet. På bokmål heter det «menneskesønn».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 8,
+   "confirmed": [
+    2
+   ],
+   "verse": "Så sier Herren Gud: Fordi Moab og Seir sa: «Se, Judas hus er som alle andre folk»,",
+   "type": "grammar",
+   "reason": "I «folk,»» sto kommaet innenfor anførselstegnet. Kommaet hører til setningen rundt sitatet og skal stå etter anførselstegnet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 16,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "derfor sier Herren Gud: Se, jeg rekker ut min hånd mot filisterne og utrydder kreterne og tilintetgjør dem som er igjen ved havets kyst.",
+   "type": "grammar",
+   "reason": "Folkenavnet «kretterne» var feilstavet. Det skrives «kreterne», med én t.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Eg gjev det til folka frå aust saman med ammonittane som eigedom, så ammonittane ikkje lenger skal bli hugsa mellom folkeslaga.",
+   "type": "error",
+   "reason": "«Minnast» tyder «hugsa», så «ammonittane ikkje lenger skal minnast» sa at ammonittane sjølve ikkje skulle hugsa. Grunnteksten seier at dei ikkje lenger skal bli hugsa.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    7
+   ],
+   "verse": "difor, så seier Herren Gud: Sjå, eg retter handa mi ut mot filistrane og ryddar ut keretittane og utslettar dei som er att ved havkysten.",
+   "type": "grammar",
+   "reason": "«Utsletter» er ei bokmålsform. På nynorsk heiter verbet «utslettar» i presens.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:37:47.256Z",
+ "appliedSignature": "3b56030a0bfc4432"
+}

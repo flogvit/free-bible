@@ -1,0 +1,61 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:10:22.570Z",
+ "signature": "6735bd46bbfd2863",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "vitne for deg",
+    "replacement": "vitne mot deg",
+    "type": "error",
+    "reason": "Hebraisk «heʿid be» betyr her å vitne mot eller advare, mens «vitne for deg» lett forstås som å vitne til fordel for folket."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "drog ut frå landet Egypt",
+    "replacement": "drog ut mot landet Egypt",
+    "type": "error",
+    "reason": "Hebraisk har «עַל» (mot/over), ikkje «frå»; det er tale om at han drog ut mot Egypt."
+   },
+   {
+    "verseId": 17,
+    "quote": "det finaste kveitet",
+    "replacement": "den finaste kveiten",
+    "type": "grammar",
+    "reason": "«Kveite» (korn) er ikkje inkjekjønn på nynorsk; det heiter «kveiten»."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "drog ut frå landet Egypt",
+    "replacement": "drog ut mot landet Egypt",
+    "type": "error",
+    "reason": "Den hebraiske teksten har «ʿal» (mot/over), ikke «fra», så retningen er endret."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    4
+   ],
+   "verse": "Eg ville gjeva dei den finaste kveiten å eta, og med honning frå berget ville eg metta deg.»",
+   "type": "grammar",
+   "reason": "«Kveite» (korn) er hankjønn på nynorsk, så «det finaste kveitet» hadde feil kjønn og ei bøying som ikkje finst. Rett form er «den finaste kveiten».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 9: «vitne for deg» → «vitne mot deg»: Hebraisk «heʿid be» betyr her å vitne mot eller advare, mens «vitne for deg» lett forstås som å vitne til fordel for folket.",
+  "nn 6: «drog ut frå landet Egypt» → «drog ut mot landet Egypt»: Hebraisk har «עַל» (mot/over), ikkje «frå»; det er tale om at han drog ut mot Egypt.",
+  "nn 6: «drog ut frå landet Egypt» → «drog ut mot landet Egypt»: Den hebraiske teksten har «ʿal» (mot/over), ikke «fra», så retningen er endret."
+ ],
+ "appliedAt": "2026-12-28T15:10:22.596Z",
+ "appliedSignature": "21f193cb1da0485a"
+}

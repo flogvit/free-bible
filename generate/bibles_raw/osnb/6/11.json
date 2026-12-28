@@ -85,13 +85,20 @@
     "bookId": 6,
     "chapterId": 11,
     "verseId": 11,
-    "text": "De slo alle som var der med sverd og vigslet dem til døden. Ikke en levende sjel ble spart, og Hasor brant han ned med ild.",
+    "text": "De slo alle som var der med sverd og vigslet dem til døden. Ikke en levende sjel ble spart, og Hasor brente han ned med ild.",
     "versions": [
       {
         "text": "De slo alle som var der med sverd og vigslet dem til døden. Ikke en levende sjel ble spart, og Hasor brente han ned.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "«brente han ned» er akseptabelt, men originalen sier eksplisitt שָׂרַף בָּאֵשׁ ('brente med ild'). Viktigere: «brant» er korrekt preteritumsform av «brenne» i bokmål (intransitiv bruk), men her brukes det transitivt ('han brant ned'), så «brente» er korrekt. Forslaget legger til «med ild» for å matche originalen bedre."
+      },
+      {
+        "text": "De slo alle som var der med sverd og vigslet dem til døden. Ikke en levende sjel ble spart, og Hasor brant han ned med ild.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Hasor brant han ned» hadde feil verbform. Når noen brenner ned noe, heter det «brente»; «brant» brukes bare om det som selv står i brann.",
+        "alternative": false
       }
     ]
   },
@@ -99,7 +106,16 @@
     "bookId": 6,
     "chapterId": 11,
     "verseId": 12,
-    "text": "Josva inntok alle byene til disse kongene og slo kongene deres. Han slo dem med sverd og vigslet dem til døden, slik Moses, Herrens tjener, hadde påbudt."
+    "text": "Josva inntok alle byene til disse kongene og tok alle kongene deres til fange. Han slo dem med sverd og vigslet dem til døden, slik Moses, Herrens tjener, hadde påbudt.",
+    "versions": [
+      {
+        "text": "Josva inntok alle byene til disse kongene og slo kongene deres. Han slo dem med sverd og vigslet dem til døden, slik Moses, Herrens tjener, hadde påbudt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«og slo kongene deres» sa ikke at Josva først tok kongene til fange, og ordet «alle» manglet. Grunnteksten sier at han tok alle kongene, og deretter at han slo dem.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 6,
@@ -123,13 +139,20 @@
     "bookId": 6,
     "chapterId": 11,
     "verseId": 16,
-    "text": "Slik inntok Josva hele dette landet: fjelllandet, hele Negev, hele Gosen-landet, lavlandet, Araba-sletten, Israels fjell og dets lavland,",
+    "text": "Slik inntok Josva hele dette landet: fjellandet, hele Negev, hele Gosen-landet, lavlandet, Araba-sletten, Israels fjell og dets lavland,",
     "versions": [
       {
         "text": "Slik inntok Josva hele dette landet: fjellene, hele Negev, hele Gosjen-landet, lavlandet, Araba-sletten, Israels fjell og dets lavland,",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Det hebraiske הָהָר ('fjellet/fjellandet') er i entall og refererer til fjellandet som region, ikke 'fjellene' (flertall). 'Fjelllandet' er mer presist."
+      },
+      {
+        "text": "Slik inntok Josva hele dette landet: fjelllandet, hele Negev, hele Gosen-landet, lavlandet, Araba-sletten, Israels fjell og dets lavland,",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«fjelllandet» var skrevet med tre l-er. I sammensatte ord trekkes tre like konsonanter sammen til to, så det heter «fjellandet».",
+        "alternative": false
       }
     ]
   },

@@ -121,7 +121,16 @@
     "bookId": 9,
     "chapterId": 15,
     "verseId": 18,
-    "text": "Herren sende deg ut på ei ferd og sa: Gå og vigsla syndararane, amalekittane, til undergang. Strid mot dei til du har gjort ende på dei."
+    "text": "Herren sende deg ut på ei ferd og sa: Gå og vigsla syndarane, amalekittane, til undergang. Strid mot dei til du har gjort ende på dei.",
+    "versions": [
+      {
+        "text": "Herren sende deg ut på ei ferd og sa: Gå og vigsla syndararane, amalekittane, til undergang. Strid mot dei til du har gjort ende på dei.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Syndararane» var ein skrivefeil. Bunden form fleirtal av «syndar» er «syndarane».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 9,
@@ -238,13 +247,20 @@
     "bookId": 9,
     "chapterId": 15,
     "verseId": 35,
-    "text": "Samuel såg ikkje Saul att før Saul døydde, men han sørgde over Saul. Og Herren angra at han hadde gjort Saul til konge over Israel.",
+    "text": "Samuel såg ikkje Saul att så lenge han sjølv levde, men han sørgde over Saul. Og Herren angra at han hadde gjort Saul til konge over Israel.",
     "versions": [
       {
         "text": "Samuel såg ikkje Saul att før sin dødsdag, men han sørgde over Saul. Og Herren angra at han hadde gjort Saul til konge over Israel.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "The phrase 'før sin dødsdag' is ambiguous in Norwegian - it could refer to Samuel's death or Saul's death. The Hebrew עד־יום מותו most likely refers to Samuel's death (Samuel never again saw Saul until the day Samuel died). Clarifying whose death is meant would improve the translation. 'Før Saul døydde' or 'til sin eigen dødsdag' would be clearer."
+      },
+      {
+        "text": "Samuel såg ikkje Saul att før Saul døydde, men han sørgde over Saul. Og Herren angra at han hadde gjort Saul til konge over Israel.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Før Saul døydde» gav feil meining. Grunnteksten talar om Samuels eigen dødsdag, og Samuel døydde før Saul.",
+        "alternative": false
       }
     ]
   }

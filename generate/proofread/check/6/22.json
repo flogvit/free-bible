@@ -1,0 +1,69 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:33:49.122Z",
+ "signature": "c3d56917334b0f78",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 8,
+    "quote": "svært mange buskap",
+    "replacement": "svært mykje buskap",
+    "type": "grammar",
+    "reason": "«Buskap» står i eintal og kan ikkje ta «mange»; det må heita «mykje buskap»."
+   },
+   {
+    "verseId": 25,
+    "quote": "rubenitter og gadittar",
+    "replacement": "rubenittar og gadittar",
+    "type": "grammar",
+    "reason": "«Rubenitter» er bokmålsbøying; hankjønnsord på -itt får -ar i ubunden fleirtal på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "svært mange buskap",
+    "replacement": "svært mykje buskap",
+    "type": "grammar",
+    "reason": "«Buskap» står i eintal og kan ikkje ha «mange» framfor seg; det skal vera «mykje»."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "rubenitter og gadittar",
+    "replacement": "rubenittar og gadittar",
+    "type": "grammar",
+    "reason": "Ubunden fleirtal av hankjønnsordet «rubenitt» endar på -ar i nynorsk; «rubenitter» er bokmålsform."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Han sa til dei: «Vend attende til telta dykkar med stor rikdom, med svært mykje buskap, med sølv og gull, kopar og jern, og med ei stor mengd klede. Del byttet frå fiendane dykkar med brørne dykkar.»",
+   "type": "grammar",
+   "reason": "«Buskap» står i eintal og kan ikkje ha «mange» framfor seg. Difor er «svært mange buskap» retta til «svært mykje buskap».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Herren har sett Jordan som ei grense mellom oss og dykk, rubenittar og gadittar. De har ingen del i Herren.' Slik kunne borna dykkar få borna våre til å slutta å frykta Herren.",
+   "type": "grammar",
+   "reason": "«Rubenitter» er bokmålsbøying. På nynorsk endar ordet på -ar i ubunden fleirtal, slik som «gadittar» i same verset.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:33:49.123Z",
+ "appliedSignature": "06ef571dee15dcb7"
+}

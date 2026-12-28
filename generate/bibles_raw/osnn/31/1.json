@@ -35,11 +35,18 @@
     "bookId": 31,
     "chapterId": 1,
     "verseId": 5,
-    "text": "Om tjuvar kom til deg, eller ransmenn om natta – å, kor øydelagd du er! – ville dei ikkje berre stela det dei trong? Om vinhaustfolk kom til deg, ville dei ikkje la det bli att nokre ettersankarar?",
+    "text": "Om tjuvar kom til deg, eller ransmenn om natta – å, kor øydelagd du er! – ville dei ikkje berre stela det dei trong? Om vinhaustfolk kom til deg, ville dei ikkje la det bli att nokre druer til ettersanking?",
     "versions": [
       {
         "text": "Om tjuvar kom til deg, eller ransmenn om natta – kor øydelagd du er! – ville dei ikkje berre stela det dei trong? Om vinhaustfolk kom til deg, ville dei ikkje la det bli att nokre ettersankarar?",
         "explanation": "Utropet 'אֵיךְ נִדְמֵיתָה' er eit klagerop som uttrykkjer sorg og forundring. Å leggja til 'å' framfor 'kor øydelagd' gjev betre rytme og uttrykkjer den emosjonelle karakteren i teksten betre for munnleg lesing."
+      },
+      {
+        "text": "Om tjuvar kom til deg, eller ransmenn om natta – å, kor øydelagd du er! – ville dei ikkje berre stela det dei trong? Om vinhaustfolk kom til deg, ville dei ikkje la det bli att nokre ettersankarar?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Nokre ettersankarar» tyder personar som sankar, men det hebraiske ordet gjeld druene som blir hengande att etter innhaustinga.",
+        "alternative": false
       }
     ]
   },
@@ -53,13 +60,20 @@
     "bookId": 31,
     "chapterId": 1,
     "verseId": 7,
-    "text": "Alle dine forbundsfeller har drive deg heilt til grensa. Dei du levde i fred med, har narra deg og overmanna deg. Dei som åt brødet ditt, har lagt ei felle under deg. Det finst inga forstand i han.",
+    "text": "Alle dine forbundsfeller har drive deg heilt til grensa. Dei du levde i fred med, har narra deg og overmanna deg. Dei som åt brødet ditt, har lagt ei felle under deg. Det finst ingen forstand i han.",
     "versions": [
       {
         "text": "Alle dine forbundsfeller har drive deg heilt til grensa. Dei du levde i fred med, har narra deg og overmanna deg. Dei som åt brødet ditt, har lagt ei snare under deg. Det finst inga forstand i det.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'מָזוֹר' betyr 'felle' eller 'snare', men 'felle' er meir naturleg på nynorsk. Dessutan viser 'בּוֹ' tilbake til Edom (hankjønn), så det bør vera 'i han' snarare enn 'i det'."
+      },
+      {
+        "text": "Alle dine forbundsfeller har drive deg heilt til grensa. Dei du levde i fred med, har narra deg og overmanna deg. Dei som åt brødet ditt, har lagt ei felle under deg. Det finst inga forstand i han.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Forstand» er hankjønn, så «inga forstand» var feil bøying. Det heiter «ingen forstand».",
+        "alternative": false
       }
     ]
   },
@@ -85,7 +99,16 @@
     "bookId": 31,
     "chapterId": 1,
     "verseId": 11,
-    "text": "Den dagen du stod på avstand, den dagen framande førte bort hæren hans og utlendingar gjekk inn gjennom portane hans og kasta lodd om Jerusalem, då var du som ein av dei."
+    "text": "Den dagen du stod på avstand, den dagen framande førte bort hæren hans og utlendingar gjekk inn gjennom portane hans og kasta lodd om Jerusalem, då var du òg som ein av dei.",
+    "versions": [
+      {
+        "text": "Den dagen du stod på avstand, den dagen framande førte bort hæren hans og utlendingar gjekk inn gjennom portane hans og kasta lodd om Jerusalem, då var du som ein av dei.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten seier «også du», men «då var du som ein av dei» utelét dette. Difor er «òg» teke med.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 31,
@@ -97,7 +120,16 @@
     "bookId": 31,
     "chapterId": 1,
     "verseId": 13,
-    "text": "Du skulle ikkje ha gått inn gjennom porten til folket mitt den dagen dei var i ulukke. Du skulle ikkje ha sett på elendet deira den dagen dei var i ulukke. Du skulle ikkje ha lagt hand på rikdomen deira den dagen dei var i ulukke."
+    "text": "Du skulle ikkje ha gått inn gjennom porten til folket mitt den dagen dei var i ulukke. Heller ikkje du skulle ha sett på elendet deira den dagen dei var i ulukke. Du skulle ikkje ha lagt hand på rikdomen deira den dagen dei var i ulukke.",
+    "versions": [
+      {
+        "text": "Du skulle ikkje ha gått inn gjennom porten til folket mitt den dagen dei var i ulukke. Du skulle ikkje ha sett på elendet deira den dagen dei var i ulukke. Du skulle ikkje ha lagt hand på rikdomen deira den dagen dei var i ulukke.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten seier «også du» i den andre setninga, men «Du skulle ikkje ha sett» utelét dette. No står det «Heller ikkje du skulle ha sett».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 31,
@@ -153,13 +185,20 @@
     "bookId": 31,
     "chapterId": 1,
     "verseId": 20,
-    "text": "Dei bortførte frå denne hæren av Israels born, som strekkjer seg til kanaanearane heilt til Sarepta, og dei bortførte frå Jerusalem som er i Sefarad, skal ta byane i Negev i eige.",
+    "text": "Dei bortførte frå denne hæren av Israels born, som er mellom kanaanearane heilt til Sarepta, og dei bortførte frå Jerusalem som er i Sefarad, skal ta byane i Negev i eige.",
     "versions": [
       {
         "text": "Dei bortførte av denne hæren av Israels born, dei som er mellom kanaanearane heilt til Sarepta, og dei bortførte frå Jerusalem som er i Sefarad, skal ta byane i Negev i eige.",
         "type": "error",
         "severity": "major",
         "explanation": "Den hebraiske teksten 'הַֽחֵל־הַ֠זֶּה' refererer til 'denne hæren/skaren'. Uttrykket 'אֲשֶׁר־כְּנַעֲנִים עַד־צָרְפַת' er vanskeleg, men det ser ut til å tyda at dei bortførte israelittane som er blant kanaanearane (dvs. i kanaaneisk land) heilt til Sarepta. Omsettinga er noko uklar og kan mistolkast."
+      },
+      {
+        "text": "Dei bortførte frå denne hæren av Israels born, som strekkjer seg til kanaanearane heilt til Sarepta, og dei bortførte frå Jerusalem som er i Sefarad, skal ta byane i Negev i eige.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten seier ikkje at dei bortførte «strekkjer seg til kanaanearane». Meininga er at dei er mellom kanaanearane, heilt til Sarepta.",
+        "alternative": false
       }
     ]
   },

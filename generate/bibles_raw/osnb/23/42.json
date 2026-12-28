@@ -121,7 +121,16 @@
     "bookId": 23,
     "chapterId": 42,
     "verseId": 16,
-    "text": "Jeg vil føre blinde på en vei de ikke kjenner, på stier de ikke kjenner vil jeg lede dem. Jeg vil gjøre mørket til lys foran dem og det ujevne til flat mark. Dette er det jeg vil gjøre, jeg forlater dem ikke."
+    "text": "Jeg vil føre blinde på en vei de ikke kjenner, på stier de ikke kjenner, vil jeg lede dem. Jeg vil gjøre mørket til lys foran dem og det ujevne til flat mark. Dette er det jeg vil gjøre, jeg forlater dem ikke.",
+    "versions": [
+      {
+        "text": "Jeg vil føre blinde på en vei de ikke kjenner, på stier de ikke kjenner vil jeg lede dem. Jeg vil gjøre mørket til lys foran dem og det ujevne til flat mark. Dette er det jeg vil gjøre, jeg forlater dem ikke.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det manglet komma etter leddsetningen «de ikke kjenner» i «på stier de ikke kjenner vil jeg lede dem».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 23,
@@ -157,13 +166,20 @@
     "bookId": 23,
     "chapterId": 42,
     "verseId": 20,
-    "text": "Dere har sett mye, men tar ikke vare på det. Ørene er åpne, men han hører ikke.",
+    "text": "Du har sett mye, men tar ikke vare på det. Ørene er åpne, men han hører ikke.",
     "versions": [
       {
         "text": "Du har sett mye, men tar ikke vare på det. Ørene er åpne, men ingen hører.",
         "type": "error",
         "severity": "major",
         "explanation": "Verset veksler mellom å tale om tjeneren/folket. Det siste leddet וְלֹא יִשְׁמָע er 3. person entall ('han hører ikke'), ikke 'ingen hører'. Dette refererer tilbake til tjeneren/folket som subjekt. Også רָאוֹת er infinitiv absolutt som forsterker – 'dere har sett' passer konteksten bedre da det taler til folket."
+      },
+      {
+        "text": "Dere har sett mye, men tar ikke vare på det. Ørene er åpne, men han hører ikke.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Dere har sett mye» hadde flertall, men grunnteksten tiltaler én, Herrens tjener: «du tar ikke vare på det».",
+        "alternative": false
       }
     ]
   },
@@ -177,13 +193,20 @@
     "bookId": 23,
     "chapterId": 42,
     "verseId": 22,
-    "text": "Men dette er et folk som er plyndret og ranet. De er alle fanget i snarer og gjemt i fengsler. De er blitt til bytte uten noen som redder, til rov uten at noen sier: Gi tilbake!",
+    "text": "Men dette er et folk som er plyndret og ranet. De er alle fanget i huler og gjemt i fengsler. De er blitt til bytte uten noen som redder, til rov uten at noen sier: Gi tilbake!",
     "versions": [
       {
         "text": "Men dette er et folk som er plyndret og ranet. De er alle fanget i huler og gjemt i fengsler. De er blitt til bytte uten noen som redder, til rov uten at noen sier: Gi tilbake!",
         "type": "error",
         "severity": "major",
         "explanation": "Det hebraiske הָפֵחַ בַּחוּרִים betyr 'fanget i snarer/feller' (הפח = snare/felle, בחורים = unge menn/hull). 'Huler' er en upresis gjengivelse. 'Snarer' fanger bedre den hebraiske meningen av å bli fanget i feller."
+      },
+      {
+        "text": "Men dette er et folk som er plyndret og ranet. De er alle fanget i snarer og gjemt i fengsler. De er blitt til bytte uten noen som redder, til rov uten at noen sier: Gi tilbake!",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«fanget i snarer» gjengav bare verbet og utelot stedet. Grunnteksten sier at de er fanget i huler, ved siden av «gjemt i fengsler».",
+        "alternative": false
       }
     ]
   },

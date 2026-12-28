@@ -1,0 +1,78 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:25:14.243Z",
+ "signature": "a453456ea9174061",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 14,
+    "quote": "fugitivar",
+    "replacement": "flyktningar",
+    "type": "grammar",
+    "reason": "«Fugitivar» er ikkje eit norsk ord; det heiter «flyktningar»."
+   },
+   {
+    "verseId": 14,
+    "quote": "klageropet",
+    "replacement": "jubelropet",
+    "type": "error",
+    "reason": "Hebraisk «rinnatam» tyder her jubelropet deira, ikkje klagerop, så meininga er snudd."
+   },
+   {
+    "verseId": 24,
+    "quote": "tyngd meg",
+    "replacement": "tyngt meg",
+    "type": "grammar",
+    "reason": "Etter «har» skal supinum av «tyngja» vera «tyngt», ikkje «tyngd»."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "fugitivar",
+    "replacement": "flyktningar",
+    "type": "grammar",
+    "reason": "«Fugitivar» er ikkje eit nynorsk ord; det heiter «flyktningar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "der klageropet lyder",
+    "replacement": "som dei jubla over",
+    "type": "error",
+    "reason": "Grunnteksten har «rinnatam», jubelen deira over skipa, ikkje eit klagerop."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    1,
+    3
+   ],
+   "verse": "Så seier Herren, dykkar løysar, Israels Heilage: For dykkar skuld sender eg bod til Babel og fører ned alle som flyktningar, og kaldearane ned på skipa der klageropet lyder.",
+   "type": "grammar",
+   "reason": "«Fugitivar» er ikkje eit norsk ord. Det rette ordet er «flyktningar».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 24,
+   "confirmed": [
+    5
+   ],
+   "verse": "Du har ikkje kjøpt kalmusrøyr til meg for pengar, og du har ikkje metta meg med feitt frå offera dine. Men du har tyngt meg med syndene dine, du har slite meg ut med misgjerningane dine.",
+   "type": "grammar",
+   "reason": "Etter «har» skal verbet stå i supinum. Det heiter «har tyngt meg», ikkje «har tyngd meg».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 14: «klageropet» → «jubelropet»: Hebraisk «rinnatam» tyder her jubelropet deira, ikkje klagerop, så meininga er snudd.",
+  "nn 14: «der klageropet lyder» → «som dei jubla over»: Grunnteksten har «rinnatam», jubelen deira over skipa, ikkje eit klagerop."
+ ],
+ "appliedAt": "2026-12-28T15:25:14.244Z",
+ "appliedSignature": "df483c00f15f70cf"
+}

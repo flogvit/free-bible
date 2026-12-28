@@ -1,0 +1,72 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:51:27.867Z",
+ "signature": "9ceced7e49239407",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 3,
+    "quote": "satte dem til arbeid med sager",
+    "replacement": "skar dem i stykker med sager",
+    "type": "error",
+    "reason": "Grunnteksten har her «vayyasar» (saget/skar), ikke «satte»; tvangsarbeid står ikke i dette verset."
+   },
+   {
+    "text": "nb",
+    "verseId": 5,
+    "quote": "gattitten",
+    "replacement": "gatitten",
+    "type": "grammar",
+    "reason": "Feilstavet: innbyggernavnet er dannet av «Gat» med én t, altså «gatitten»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "jernpiggsleder",
+    "replacement": "jernpiggsledar",
+    "type": "grammar",
+    "reason": "«Slede» er hankjønn på nynorsk og heiter «sledar» i ubunden form fleirtal; «-sleder» er bokmålsbøying."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "jernpiggsleder",
+    "replacement": "jernpiggsledar",
+    "type": "grammar",
+    "reason": "«Slede» er hankjønn på nynorsk og heter «sledar» i ubestemt flertall."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 5,
+   "confirmed": [
+    2
+   ],
+   "verse": "Det ble igjen krig mot filisterne, og Elhanan, sønn av Jair, slo ned Lahmi, bror til gatitten Goliat, han som hadde et spyd med skaft som en vevbom.",
+   "type": "grammar",
+   "reason": "«gattitten» var feilstavet. Navnet på en innbygger av Gat skrives med én t etter a: «gatitten».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Folket som var der, førte han ut og sagde dei med sager, jernpiggsledar og økser. Slik gjorde David med alle byane til ammonittane. Så vende David og heile folket attende til Jerusalem.",
+   "type": "grammar",
+   "reason": "«jernpiggsleder» hadde bokmålsbøying. «Slede» er hankjønn på nynorsk og heiter «sledar» i ubunden form fleirtal.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 3: «satte dem til arbeid med sager» → «skar dem i stykker med sager»: Grunnteksten har her «vayyasar» (saget/skar), ikke «satte»; tvangsarbeid står ikke i dette verset."
+ ],
+ "appliedAt": "2026-12-28T14:51:27.868Z",
+ "appliedSignature": "ce3986d1d68eb528"
+}

@@ -1,0 +1,133 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:39:47.176Z",
+ "signature": "fc94d8070e54746d",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 1,
+    "quote": "«David holder seg skjult på Hakila-høyden, som ligger mot ødemarken.»",
+    "replacement": "«Holder ikke David seg skjult på Hakila-høyden, som ligger mot ødemarken?»",
+    "type": "error",
+    "reason": "Grunnteksten har et spørsmål (הֲלוֹא, «er det ikke slik at»), men oversettelsen har gjort det til en påstand."
+   },
+   {
+    "verseId": 19,
+    "quote": "grønn-offer",
+    "replacement": "grødeoffer",
+    "type": "grammar",
+    "reason": "«Grønn-offer» er ikke et norsk ord; offeret (מִנְחָה) heter «grødeoffer»."
+   },
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "David holder seg skjult på Hakila-høyden, som ligger mot ødemarken.",
+    "replacement": "Holder ikke David seg skjult på Hakila-høyden, som ligger mot ødemarken?",
+    "type": "error",
+    "reason": "Grunnteksten har et spørsmål (הלוא, «er ikke …?»), men oversettelsen har gjort det til en påstand."
+   },
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "grønn-offer",
+    "replacement": "grødeoffer",
+    "type": "grammar",
+    "reason": "«Grønn-offer» er ikke et etablert norsk ord; offeret (מנחה) heter «grødeoffer»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 8,
+    "quote": "eitt støyt",
+    "replacement": "éin støyt",
+    "type": "grammar",
+    "reason": "«Støyt» er hankjønn, så talordet må vera «éin», ikkje «eitt»."
+   },
+   {
+    "verseId": 19,
+    "quote": "så ver dei forbanna",
+    "replacement": "så vere dei forbanna",
+    "type": "grammar",
+    "reason": "Ønskjeforma (konjunktiv) i tredje person er «vere»; «ver» er imperativ."
+   },
+   {
+    "verseId": 25,
+    "quote": "mekta",
+    "replacement": "makta",
+    "type": "grammar",
+    "reason": "Verbet heiter «makta» på nynorsk; «mekta» er ei bokmålsform (mekte)."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "berre eitt støyt",
+    "replacement": "berre éin støyt",
+    "type": "grammar",
+    "reason": "«Støyt» er hankjønn på nynorsk, så talordet må være «éin», ikke «eitt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "så ver dei forbanna",
+    "replacement": "så vere dei forbanna",
+    "type": "grammar",
+    "reason": "«Ver» er imperativ og kan ikke stå til «dei»; ønskeformen (konjunktiv) er «vere», som i vers 25."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Må min herre kongen nå høre på sin tjeners ord: Hvis det er Herren som har egget deg opp mot meg, la ham da motta duften av et grødeoffer! Men hvis det er mennesker, så være de forbannet for Herrens ansikt! For de har drevet meg bort i dag, så jeg ikke får del i Herrens arv. De sier: Gå og tjen andre guder!",
+   "type": "grammar",
+   "reason": "«Grønn-offer» er ikke et norsk ord. Offeret som er nevnt her, heter «grødeoffer».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Abisjai sa til David: «I dag har Gud gjeve fienden din i di hand. Lat meg no stikka han til jorda med spydet, berre éin støyt, så treng eg ikkje gjera det to gonger.»",
+   "type": "grammar",
+   "reason": "«Støyt» er hankjønn, så «eitt støyt» var feil bøying. Det skal heita «éin støyt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Høyr no, herre konge, på orda til tenaren din: Om det er Herren som har eggja deg opp mot meg, lat han ta imot ei grødeoffergåve. Men om det er menneske, så vere dei forbanna for Herrens åsyn, for dei har drive meg bort i dag så eg ikkje får del i Herrens arv, og dei seier: 'Gå og ten andre gudar!'",
+   "type": "grammar",
+   "reason": "I «så ver dei forbanna» stod «ver», som er bydeform og ikkje kan stå til «dei». Ønskjeforma er «vere», slik ho òg står i vers 25.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    9
+   ],
+   "verse": "Saul sa til David: «Velsigna vere du, son min David! Du skal gjera storverk, og du skal makta det.» Så gjekk David sin veg, og Saul vende attende til staden sin.",
+   "type": "grammar",
+   "reason": "«Mekta» er ikkje ei nynorsk verbform. Verbet heiter «makta».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 1: ««David holder seg skjult på Hakila-høyden, som ligger mot ødemarken.»» → ««Holder ikke David seg skjult på Hakila-høyden, som ligger mot ødemarken?»»: Grunnteksten har et spørsmål (הֲלוֹא, «er det ikke slik at»), men oversettelsen har gjort det til en påstand.",
+  "nb 1: «David holder seg skjult på Hakila-høyden, som ligger mot ødemarken.» → «Holder ikke David seg skjult på Hakila-høyden, som ligger mot ødemarken?»: Grunnteksten har et spørsmål (הלוא, «er ikke …?»), men oversettelsen har gjort det til en påstand."
+ ],
+ "appliedAt": "2026-12-28T14:39:47.180Z",
+ "appliedSignature": "267f44da334fefec"
+}

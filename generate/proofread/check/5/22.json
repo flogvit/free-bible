@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:30:08.020Z",
+ "signature": "57af4b74dbdc9b1b",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "ull og lin vove saman",
+    "replacement": "ull og lin vovne saman",
+    "type": "grammar",
+    "reason": "Partisippet av det sterke verbet «veva» skal samsvare med fleirtalsleddet «ull og lin»: vovne, ikkje inkjekjønnsforma vove."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "driva hor i huset til far hennar",
+    "replacement": "driva hor i huset til far sin",
+    "type": "grammar",
+    "reason": "Eigaren er subjektet i setninga (ho), så det må stå refleksivt eigedomsord: «far sin», ikkje «far hennar», som viser til ei anna kvinne."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    1
+   ],
+   "verse": "Du skal ikkje ha på deg klede av blanda stoff, ull og lin vovne saman.",
+   "type": "grammar",
+   "reason": "«ull og lin vove saman» hadde partisippet i inkjekjønn eintal. Det skal stå i fleirtal, «vovne», fordi det høyrer til både ull og lin.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    2
+   ],
+   "verse": "då skal dei føra den unge kvinna ut til inngangen til huset til far hennar. Mennene i byen skal steina henne til døde, fordi ho har gjort ei skammeleg gjerning i Israel ved å driva hor i huset til far sin. Slik skal du rydda det vonde bort frå deg.",
+   "type": "grammar",
+   "reason": "I «driva hor i huset til far hennar» er det kvinna sjølv som er subjektet, og då må det heita «far sin». «Far hennar» ville peika på far til ei anna kvinne.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:30:08.023Z",
+ "appliedSignature": "f10056ad752261d9"
+}

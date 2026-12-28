@@ -1,0 +1,116 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:38:12.401Z",
+ "signature": "55ae929e9f7916e9",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "fredsofferet",
+    "replacement": "fredsofrene",
+    "type": "error",
+    "reason": "Grunnteksten har flertall (הַשְּׁלָמִים), men oversettelsen har entall."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "i [...] år",
+    "replacement": "i to år",
+    "type": "error",
+    "reason": "Grunnteksten har talet «to år» (וּשְׁתֵּי שָׁנִים), men talet er utelate i omsetjinga."
+   },
+   {
+    "verseId": 20,
+    "quote": "hakkejna",
+    "replacement": "hakkene",
+    "type": "grammar",
+    "reason": "«hakkejna» er ikkje eit ord; bunden form fleirtal av «hakke» er «hakkene»."
+   },
+   {
+    "verseId": 21,
+    "quote": ", og ein tredjedel pim for å kvesse tretagga",
+    "replacement": ", tretagga",
+    "type": "error",
+    "reason": "«Ein tredjedel pim» står ikkje i grunnteksten; talet tre høyrer til den tretagga gaffelen, og prisen på ein pim gjeld alle reiskapane."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "var [...] år gammal",
+    "replacement": "var eitt år gammal",
+    "type": "error",
+    "reason": "Talet manglar og er erstatta med ein lakunemarkør, medan grunnteksten har «eitt år gammal» (בֶּן־שָׁנָה)."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "i [...] år",
+    "replacement": "i to år",
+    "type": "error",
+    "reason": "Talet «to» (שְׁתֵּי שָׁנִים) står i grunnteksten, men er utelate i omsetjinga."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "hakkejna",
+    "replacement": "hakkene",
+    "type": "grammar",
+    "reason": "Skrivefeil: bunden form fleirtal av «hakke» er «hakkene»."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "ein tredjedel pim",
+    "replacement": "ein tredjedel sjekel",
+    "type": "error",
+    "reason": "Feil eining: prisen var ein tredjedels sjekel, ikkje ein tredjedel av ein pim."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    2,
+    4
+   ],
+   "verse": "Saul var [...] år gammal då han vart konge, og han styrte over Israel i to år.",
+   "type": "error",
+   "reason": "«i [...] år» utelét eit tal som står i den hebraiske teksten: «to år». Ved alderen til Saul manglar talet derimot i grunnteksten, og der står merket «[...]» framleis.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Så måtte heile Israel gå ned til filistarane for å kvesse plogskjera, hakkene, øksene og ljåane sine.",
+   "type": "grammar",
+   "reason": "«hakkejna» var ein skrivefeil. Bunden form fleirtal av «hakke» er «hakkene».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    8
+   ],
+   "verse": "Prisen var ein pim for å kvesse plogskjer og hakker, og ein tredjedel av ein sjekel for å kvesse tretagga gaflar og økser og setje pigg på oksestaven.",
+   "type": "error",
+   "reason": "«ein tredjedel pim» gav feil eining. Grunnteksten knyter ikkje tredjedelen til pim, og når eininga ikkje er nemnd, er det sjekel som er meint.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 9: «fredsofferet» → «fredsofrene»: Grunnteksten har flertall (הַשְּׁלָמִים), men oversettelsen har entall.",
+  "nn 1: «var [...] år gammal» → «var eitt år gammal»: Talet manglar og er erstatta med ein lakunemarkør, medan grunnteksten har «eitt år gammal» (בֶּן־שָׁנָה).",
+  "nn 21: «, og ein tredjedel pim for å kvesse tretagga» → «, tretagga»: «Ein tredjedel pim» står ikkje i grunnteksten; talet tre høyrer til den tretagga gaffelen, og prisen på ein pim gjeld alle reiskapane."
+ ],
+ "appliedAt": "2026-12-28T14:38:12.402Z",
+ "appliedSignature": "2094fee35609f846"
+}

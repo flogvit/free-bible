@@ -3,13 +3,20 @@
     "bookId": 19,
     "chapterId": 120,
     "verseId": 1,
-    "text": "En sang for oppgangen. I min nød ropte jeg til Herren, og han svarte meg.",
+    "text": "En sang for oppgangene. I min nød ropte jeg til Herren, og han svarte meg.",
     "versions": [
       {
         "text": "En sang ved oppgangen. Til Herren ropte jeg i min nød, og han svarte meg.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Hebraisk 'שִׁיר הַמַּעֲלוֹת' oversettes bedre med 'En sang for oppgangen' (eller 'En valfartsang'). Dessuten er ordstillingen i originalen 'אֶל־יְהוָה בַּצָּרָתָה לִּי קָרָאתִי' – 'Til Herren i min nød ropte jeg'. Nåværende oversettelse bryter setningen med punktum etter 'oppgangen' og kobler 'Til Herren' feil med resten. Norsk naturlig ordstilling blir: 'I min nød ropte jeg til Herren'."
+      },
+      {
+        "text": "En sang for oppgangen. I min nød ropte jeg til Herren, og han svarte meg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Oppgangen» sto i entall, men grunnteksten har flertall: «oppgangene».",
+        "alternative": true
       }
     ]
   },
@@ -23,11 +30,18 @@
     "bookId": 19,
     "chapterId": 120,
     "verseId": 3,
-    "text": "Hva skal den gi deg, hva skal den legge til, du falske tunge?",
+    "text": "Hva skal han gi deg, hva skal han legge til, du falske tunge?",
     "versions": [
       {
         "text": "Hva skal han gi deg, hva skal han legge til, du falske tunge?",
         "explanation": "Hebraisk 'לָשׁוֹן' (tunge) er femininum, og subjektet er den falske tungens straff/lønn. 'Den' (refererer til Gud eller straffen) er mer naturlig enn 'han' i denne konteksten hvor det er tungens fremtidige skjebne som beskrives."
+      },
+      {
+        "text": "Hva skal den gi deg, hva skal den legge til, du falske tunge?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Hva skal den gi deg» gjorde tungen både til den som gir og den som tiltales («du falske tunge»). Verbene i grunnteksten er hankjønn og sikter til Herren, altså «han».",
+        "alternative": false
       }
     ]
   },
@@ -35,13 +49,20 @@
     "bookId": 19,
     "chapterId": 120,
     "verseId": 4,
-    "text": "En krigers hvasse piler, sammen med glødende gyvellkull!",
+    "text": "En krigers hvasse piler, sammen med glødende gyvelkull!",
     "versions": [
       {
         "text": "Krigerens hvasse piler, sammen med glødende gyvellkull!",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Hebraisk 'חִצֵּי גִבּוֹר' er ubestemt ('en krigers piler'), ikke bestemt ('krigerens piler'). Tillegget av ubestemt artikkel gjør det mer nøyaktig."
+      },
+      {
+        "text": "En krigers hvasse piler, sammen med glødende gyvellkull!",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Gyvellkull» var feilstavet. Planten heter «gyvel» med én l, så ordet skrives «gyvelkull».",
+        "alternative": false
       }
     ]
   },

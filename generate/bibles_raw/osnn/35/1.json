@@ -59,13 +59,20 @@
     "bookId": 35,
     "chapterId": 1,
     "verseId": 8,
-    "text": "Hestane deira er snøggare enn leopardar og kvassare enn ulvar om kvelden. Ryttarane deira sprengar fram, dei kjem langvegsfrå og flyg som ein ørn som kastar seg over byttet.",
+    "text": "Hestane deira er snøggare enn leopardar og kvassare enn ulvar om kvelden. Ryttarane deira sprenger fram, dei kjem langvegsfrå og flyg som ein ørn som kastar seg over byttet.",
     "versions": [
       {
         "text": "Hestane deira er snøggare enn leopardar og villare enn ulvar om kvelden. Ryttarane deira sprengar fram, dei kjem langvegsfrå og flyg som ein ørn som kastar seg over byttet.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "The Hebrew וְחַדּוּ (from חדד) means 'sharper/keener/fiercer', not 'wilder'. The word describes sharpness or fierceness rather than wildness. 'Kvassare' (sharper/keener) is a more accurate rendering."
+      },
+      {
+        "text": "Hestane deira er snøggare enn leopardar og kvassare enn ulvar om kvelden. Ryttarane deira sprengar fram, dei kjem langvegsfrå og flyg som ein ørn som kastar seg over byttet.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det stod «sprengar fram», men «sprengar» er ikkje ei verbform. Verbet «sprenga» heiter «sprenger» i presens.",
+        "alternative": false
       }
     ]
   },
@@ -141,19 +148,35 @@
     "bookId": 35,
     "chapterId": 1,
     "verseId": 15,
-    "text": "Han dreg dei alle opp med krok, fangar dei i garnet sitt og samlar dei i noten si. Difor frydar han seg og jublar."
+    "text": "Han dreg dei alle opp med krok, fangar dei i garnet sitt og samlar dei i nota si. Difor frydar han seg og jublar.",
+    "versions": [
+      {
+        "text": "Han dreg dei alle opp med krok, fangar dei i garnet sitt og samlar dei i noten si. Difor frydar han seg og jublar.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det stod «noten si», men «not» (fiskereiskap) er hokjønn og heiter «nota» i bunden form. «Noten» høyrer til hankjønnsordet «note» og passar heller ikkje saman med «si».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 35,
     "chapterId": 1,
     "verseId": 16,
-    "text": "Difor ofrar han til garnet sitt og brenner røykjelse for noten si, for ved dei vert hans del feit og maten hans rikeleg.",
+    "text": "Difor ofrar han til garnet sitt og brenner røykjelse for nota si, for ved dei vert hans del feit og maten hans rikeleg.",
     "versions": [
       {
         "text": "Difor ofrar han til garnet sitt og brenner røykjelse for noten si, for ved dei vert hans del feitt og maten hans rikleg.",
         "type": "error",
         "severity": "minor",
         "explanation": "'Feitt' should be 'feit' (adjective agreeing with 'del' which is masculine/common). Also 'rikleg' should be 'rikeleg' in standard nynorsk."
+      },
+      {
+        "text": "Difor ofrar han til garnet sitt og brenner røykjelse for noten si, for ved dei vert hans del feit og maten hans rikeleg.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det stod «noten si», men «not» (fiskereiskap) er hokjønn og heiter «nota» i bunden form. «Noten» høyrer til hankjønnsordet «note» og passar heller ikkje saman med «si».",
+        "alternative": false
       }
     ]
   },

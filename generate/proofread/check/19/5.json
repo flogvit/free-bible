@@ -1,0 +1,88 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:04:43.083Z",
+ "signature": "ddb298510c909629",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 10,
+    "quote": "deres tunge",
+    "replacement": "sin tunge",
+    "type": "grammar",
+    "reason": "Eieren er den samme som subjektet «de» i setningen, så det må stå refleksivt eiendomsord: «sin», ikke «deres»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "utøser blod",
+    "replacement": "renner ut blod",
+    "type": "grammar",
+    "reason": "«Utøser» er ei bokmålsform; på nynorsk heiter det «renner ut blod» (eller «auser ut»)."
+   },
+   {
+    "verseId": 9,
+    "quote": "for fiendane mine skuld",
+    "replacement": "for fiendane mine si skuld",
+    "type": "grammar",
+    "reason": "Eigedomsordet «si» manglar mellom «fiendane mine» og hokjønnsordet «skuld», så uttrykket er ugrammatisk."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "Herren",
+    "replacement": "HERREN",
+    "type": "error",
+    "reason": "Gudsnavnet JHVH skrives HERRE med store bokstaver ellers i den nynorske teksten (v. 2, 4, 9 og 13), men ikke her."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "utøser blod",
+    "replacement": "auser ut blod",
+    "type": "grammar",
+    "reason": "«Utøse» er en bokmålsform; på nynorsk heter verbet «ause ut»."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "for fiendane mine skuld",
+    "replacement": "for fiendane mine si skuld",
+    "type": "grammar",
+    "reason": "Genitivsmarkeringen mangler; uttrykket krever «si» foran «skuld»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 10,
+   "confirmed": [
+    1
+   ],
+   "verse": "For det er ingen sannhet i deres munn, deres indre er fullt av fordervelse. Deres strupe er en åpen grav, sin tunge bruker de til smiger.",
+   "type": "grammar",
+   "reason": "I «deres tunge bruker de til smiger» er det subjektet «de» som eier tungen. Da skal det stå «sin tunge», ikke «deres tunge».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    2
+   ],
+   "verse": "Du tyner dei som talar løgn. Herren avskyr den som renner ut blod og driv med svik.",
+   "type": "grammar",
+   "reason": "«Utøser» i «utøser blod» er ei bokmålsform som ikkje finst på nynorsk. Det heiter «renner ut blod».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 7: «Herren» → «HERREN»: Gudsnavnet JHVH skrives HERRE med store bokstaver ellers i den nynorske teksten (v. 2, 4, 9 og 13), men ikke her.",
+  "nn 7: «utøser blod» → «auser ut blod»: «Utøse» er en bokmålsform; på nynorsk heter verbet «ause ut».",
+  "nn 9: «for fiendane mine skuld» → «for fiendane mine si skuld»: Eigedomsordet «si» manglar mellom «fiendane mine» og hokjønnsordet «skuld», så uttrykket er ugrammatisk.",
+  "nn 9: «for fiendane mine skuld» → «for fiendane mine si skuld»: Genitivsmarkeringen mangler; uttrykket krever «si» foran «skuld»."
+ ],
+ "appliedAt": "2026-12-28T15:04:43.094Z",
+ "appliedSignature": "fedd0d48827208e8"
+}

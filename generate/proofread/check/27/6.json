@@ -1,0 +1,203 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:41:31.956Z",
+ "signature": "aeec71c775186923",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 16,
+    "quote": "intet forbud eller forordning",
+    "replacement": "intet forbud og ingen forordning",
+    "type": "grammar",
+    "reason": "«Intet» er intetkjønn og kan ikke stå til «forordning», som er hankjønn/hunkjønn og krever «ingen»."
+   },
+   {
+    "verseId": 27,
+    "quote": "den levende Gud og han består",
+    "replacement": "den levende Gud, og han består",
+    "type": "grammar",
+    "reason": "Det mangler komma foran «og» mellom to helsetninger."
+   },
+   {
+    "text": "nb",
+    "verseId": 11,
+    "quote": "hadde han vinduer",
+    "replacement": "hadde han åpne vinduer",
+    "type": "error",
+    "reason": "Grunnteksten sier at vinduene var åpne (פְּתִיחָן), og dette er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 27,
+    "quote": "Gud og han består",
+    "replacement": "Gud, og han består",
+    "type": "grammar",
+    "reason": "Det mangler komma mellom to helsetninger bundet sammen med «og»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 19,
+    "quote": "nokon underhaldning",
+    "replacement": "noka underhaldning",
+    "type": "grammar",
+    "reason": "«Underhaldning» er hokjønn på nynorsk, så det skal heita «noka», ikkje «nokon»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "satrappar",
+    "replacement": "satrapar",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet heiter «satrap» med éin p, fleirtal «satrapar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "Satrappane",
+    "replacement": "Satrapane",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet heiter «satrap» med éin p, bunden fleirtal «satrapane»."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "satrappane",
+    "replacement": "satrapane",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet heiter «satrap» med éin p, bunden fleirtal «satrapane»."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "satrappane",
+    "replacement": "satrapane",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet heiter «satrap» med éin p, bunden fleirtal «satrapane»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "satrappane",
+    "replacement": "satrapane",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet heiter «satrap» med éin p, bunden fleirtal «satrapane»."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "satrappane",
+    "replacement": "satrapane",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet heiter «satrap» med éin p, bunden fleirtal «satrapane»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 11,
+   "confirmed": [
+    1
+   ],
+   "verse": "Da Daniel fikk vite at dokumentet var undertegnet, gikk han hjem. I takkammeret hadde han åpne vinduer som vendte mot Jerusalem. Tre ganger om dagen knelte han ned, ba og lovpriste sin Gud, akkurat slik han hadde gjort før.",
+   "type": "error",
+   "reason": "«hadde han vinduer» utelot at vinduene var åpne, slik grunnteksten uttrykkelig sier.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 27,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Jeg utsteder en befaling om at i hele mitt kongerikes område skal folk skjelve og frykte for Daniels Gud. For han er den levende Gud, og han består til evig tid. Hans rike kan ikke ødelegges, og hans velde varer inntil enden.",
+   "type": "grammar",
+   "reason": "I «den levende Gud og han består» manglet det komma foran «og», som her binder sammen to helsetninger.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    5
+   ],
+   "verse": "Dareios fann det for godt å setja hundre og tjue satrapar over riket, som skulle vera over heile kongeriket.",
+   "type": "grammar",
+   "reason": "«satrappar» var feil stava. Ordet heiter «satrap», i fleirtal «satrapar».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    6
+   ],
+   "verse": "Over dei sette han tre overhovud, og Daniel var ein av dei. Satrapane skulle avleggja rekneskap for dei, så kongen ikkje skulle lida tap.",
+   "type": "grammar",
+   "reason": "«Satrappane» var feil stava. Ordet heiter «satrap», i bunden fleirtal «satrapane».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 4,
+   "confirmed": [
+    7
+   ],
+   "verse": "Daniel utmerka seg framfor dei andre overhovuda og satrapane, for det var ein framifrå ande i han. Kongen tenkte på å setja han over heile riket.",
+   "type": "grammar",
+   "reason": "«satrappane» var feil stava. Ordet heiter «satrap», i bunden fleirtal «satrapane».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    8
+   ],
+   "verse": "Då prøvde overhovuda og satrapane å finna noko å klaga Daniel for når det gjaldt styringa av riket. Men dei kunne ikkje finna nokon grunn til å klaga eller noko gale, for han var trufast, og det fanst korkje forsøming eller feil hos han.",
+   "type": "grammar",
+   "reason": "«satrappane» var feil stava. Ordet heiter «satrap», i bunden fleirtal «satrapane».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    9
+   ],
+   "verse": "Så storma overhovuda og satrapane inn til kongen og sa til han: «Kong Dareios, måtte du leva evig!",
+   "type": "grammar",
+   "reason": "«satrappane» var feil stava. Ordet heiter «satrap», i bunden fleirtal «satrapane».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    10
+   ],
+   "verse": "Alle overhovuda i riket, forstandarane og satrapane, rådsherrane og landshøvdingane har samrådd seg om at kongen bør gje ei forordning og stadfesta eit forbod: Kvar den som i tretti dagar bed til nokon gud eller noko menneske, utanom til deg, konge, skal kastast i løvegrava.",
+   "type": "grammar",
+   "reason": "«satrappane» var feil stava. Ordet heiter «satrap», i bunden fleirtal «satrapane».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    11
+   ],
+   "verse": "Så gjekk kongen til slottet sitt og fasta heile natta. Han let ikkje noka underhaldning koma inn til seg, og han fekk ikkje sova.",
+   "type": "grammar",
+   "reason": "«nokon underhaldning» hadde feil kjønn. «Underhaldning» er hokjønn og skal ha «noka».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 16: «intet forbud eller forordning» → «intet forbud og ingen forordning»: «Intet» er intetkjønn og kan ikke stå til «forordning», som er hankjønn/hunkjønn og krever «ingen»."
+ ],
+ "appliedAt": "2026-12-28T15:41:31.958Z",
+ "appliedSignature": "e25c5ecacd557cfa"
+}

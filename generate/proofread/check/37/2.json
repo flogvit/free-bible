@@ -1,0 +1,88 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:47:12.015Z",
+ "signature": "c95ae131a527694e",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "bakover",
+    "replacement": "fremover",
+    "type": "error",
+    "reason": "Hebraisk «wamaʿlah» betyr «og videre/fremover», samme uttrykk som i vers 18, der oversettelsen riktig har «fremover»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "Anden min, står",
+    "replacement": "Anden min står",
+    "type": "grammar",
+    "reason": "Feil komma mellom subjektet «Anden min» og verbalet «står»."
+   },
+   {
+    "verseId": 15,
+    "quote": "lagt",
+    "replacement": "lagd",
+    "type": "grammar",
+    "reason": "«Stein» er hankjønn, så partisippet etter «vart» skal samsvarsbøyast: «lagd»."
+   },
+   {
+    "verseId": 22,
+    "quote": "kongetronane",
+    "replacement": "kongetronene",
+    "type": "grammar",
+    "reason": "«Trone» er hokjønn på nynorsk, så bunden form fleirtal er «tronene»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "før stein vart lagt på stein",
+    "replacement": "før stein vart lagd på stein",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvarsbøyes etter «vart», og «stein» er hankjønn: «lagd», slik som i vers 18."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "Anden min, står",
+    "replacement": "Anden min står",
+    "type": "grammar",
+    "reason": "Det skal ikke være komma mellom subjektet og verbalet."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Tenk no etter, frå denne dagen og framover, før stein vart lagd på stein i Herrens tempel:",
+   "type": "grammar",
+   "reason": "I «stein vart lagt på stein» stod partisippet i inkjekjønn, men «stein» er hankjønn. Etter «vart» skal det difor heita «lagd», slik som i vers 18.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    6
+   ],
+   "verse": "Eg skal velta kongetronene og øydeleggja makta til folkeslaga sine kongerike. Eg skal velta vognene og dei som køyrer dei. Hestane og ryttarane skal styrtast, den eine for sverdet til den andre.",
+   "type": "grammar",
+   "reason": "«Kongetronane» var bøygd som eit hankjønnsord, men «kongetrone» er hokjønn på nynorsk. Bunden form fleirtal er difor «kongetronene».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 15: «bakover» → «fremover»: Hebraisk «wamaʿlah» betyr «og videre/fremover», samme uttrykk som i vers 18, der oversettelsen riktig har «fremover».",
+  "nn 5: «Anden min, står» → «Anden min står»: Feil komma mellom subjektet «Anden min» og verbalet «står».",
+  "nn 5: «Anden min, står» → «Anden min står»: Det skal ikke være komma mellom subjektet og verbalet."
+ ],
+ "appliedAt": "2026-12-28T15:47:12.016Z",
+ "appliedSignature": "9044ed5e017f86e5"
+}

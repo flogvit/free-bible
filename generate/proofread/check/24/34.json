@@ -1,0 +1,98 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:32:10.701Z",
+ "signature": "6d38446d3c294f96",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 14,
+    "quote": "øyra sitt",
+    "replacement": "øyra sine",
+    "type": "grammar",
+    "reason": "«Øyra» er bunden form fleirtal, så eigedomsordet må stå i fleirtal: «sine», ikkje «sitt»."
+   },
+   {
+    "verseId": 17,
+    "quote": "ei skrekk",
+    "replacement": "ein skrekk",
+    "type": "grammar",
+    "reason": "«Skrekk» er hankjønn på nynorsk og skal ha artikkelen «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "heldt likbrenning",
+    "replacement": "brende bål",
+    "type": "error",
+    "reason": "«Likbrenning» betyr kremasjon, men grunnteksten taler bare om bål til ære for de døde kongene."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "øyra sitt",
+    "replacement": "øyret sitt",
+    "type": "grammar",
+    "reason": "«Øyre» er intetkjønn, og bestemt form entall er «øyret»; «øyra» er flertall og passer ikke med «sitt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "ei skrekk",
+    "replacement": "ein skrekk",
+    "type": "grammar",
+    "reason": "«Skrekk» er hankjønn på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "Eg skal gjera med dei mennene",
+    "replacement": "Eg skal overgje dei mennene",
+    "type": "error",
+    "reason": "Setningen er ufullstendig fordi «gjera med» mangler objekt; grunnteksten sier at Herren skal overgi mennene."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    1
+   ],
+   "verse": "Du skal døy i fred. Og som dei brende bål for fedrane dine, dei tidlegare kongane som var før deg, slik skal dei brenna for deg. Og dei skal klaga over deg og seia: «Å, herre!» For eg har tala dette ordet, seier Herren.",
+   "type": "error",
+   "reason": "«Heldt likbrenning» tyder at dei døde kongane vart kremerte. Grunnteksten talar om bål som vart brende til ære for dei.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Difor seier Herren så: De har ikkje høyrt på meg og ropa ut fridom for kvarandre, for bror og granne. Sjå, då ropar eg ut fridom for dykk, seier Herren, fridom til sverd, pest og hungersnaud. Eg skal gjera dykk til ein skrekk for alle rika på jorda.",
+   "type": "grammar",
+   "reason": "«Skrekk» er hankjønn, så «ei skrekk» var feil. Det skal heita «ein skrekk».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    6
+   ],
+   "verse": "Eg skal overgje dei mennene som braut pakta mi, dei som ikkje heldt orda i pakta dei gjorde framfor meg – dei skal bli som kalven dei skar i to og gjekk mellom stykkja av.",
+   "type": "error",
+   "reason": "«Eg skal gjera med dei mennene» var ei ufullstendig setning som ikkje sa kva Herren ville gjera. Grunnteksten seier at Herren gjev mennene over til dommen, slik vers 20 held fram med.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 14: «øyra sitt» → «øyra sine»: «Øyra» er bunden form fleirtal, så eigedomsordet må stå i fleirtal: «sine», ikkje «sitt».",
+  "nn 14: «øyra sitt» → «øyret sitt»: «Øyre» er intetkjønn, og bestemt form entall er «øyret»; «øyra» er flertall og passer ikke med «sitt»."
+ ],
+ "appliedAt": "2026-12-28T15:32:10.702Z",
+ "appliedSignature": "45c1ff1b2874f8c4"
+}

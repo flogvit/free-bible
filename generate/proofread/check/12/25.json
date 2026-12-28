@@ -1,0 +1,133 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:49:49.724Z",
+ "signature": "19fd6dbc51893abe",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 24,
+    "quote": "Frykt ikke for å tjene kaldeerne.",
+    "replacement": "Frykt ikke for kaldeernes tjenestemenn.",
+    "type": "error",
+    "reason": "Grunnteksten har substantivet «tjenere» (kaldeernes tjenere), ikke verbet «å tjene», som er ordlyden i Jeremia 40,9."
+   },
+   {
+    "text": "nb",
+    "verseId": 4,
+    "quote": "De tok veien",
+    "replacement": "Kongen tok veien",
+    "type": "error",
+    "reason": "Verbet וַיֵּלֶךְ står i entall og gjelder kongen, som forfølges i neste vers, ikke krigsmennene."
+   },
+   {
+    "text": "nb",
+    "verseId": 18,
+    "quote": "nestepresten Sefanja og de",
+    "replacement": "Sefanja, presten nest etter ham, og de",
+    "type": "grammar",
+    "reason": "«Nestepresten» er ikke et etablert norsk ord og høres ut som «den neste presten»; det gjelder presten nest i rang."
+   },
+   {
+    "text": "nb",
+    "verseId": 24,
+    "quote": "Frykt ikke for å tjene kaldeerne",
+    "replacement": "Frykt ikke for kaldeernes tjenestemenn",
+    "type": "error",
+    "reason": "Originalen har מֵעַבְדֵי, «for kaldeernes tjenere», ikke «for å tjene kaldeerne», som er ordlyden i Jeremia 40,9."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "rundt henne",
+    "replacement": "rundt han",
+    "type": "grammar",
+    "reason": "«Byen» er hankjønn på nynorsk, så pronomenet må vera «han», ikkje «henne»."
+   },
+   {
+    "verseId": 12,
+    "quote": "jordane",
+    "replacement": "jordene",
+    "type": "grammar",
+    "reason": "«Jord» er hokjønn og heiter «jordene» i bunden form fleirtal, ikkje «jordane»."
+   },
+   {
+    "verseId": 30,
+    "quote": "underhold",
+    "replacement": "underhald",
+    "type": "grammar",
+    "reason": "«Underhold» er bokmål; på nynorsk heiter det «underhald»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "rundt henne",
+    "replacement": "rundt han",
+    "type": "grammar",
+    "reason": "«By» er hankjønn på nynorsk, så byen skal omtales som «han», ikke «henne»."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "jordane",
+    "replacement": "jorda",
+    "type": "grammar",
+    "reason": "«Jordane» er ikke en gyldig bøyningsform på nynorsk, verken av «jord» (hunkjønn) eller «jorde» (intetkjønn)."
+   },
+   {
+    "text": "nn",
+    "verseId": 30,
+    "quote": "underhold",
+    "replacement": "underhald",
+    "type": "grammar",
+    "reason": "«Underhold» er bokmål; på nynorsk heter det «underhald»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "I det niande året av Sidkias regjeringstid, den tiande månaden, på den tiande dagen i månaden, kom Nebukadnesar, kongen av Babel, med heile hæren sin mot Jerusalem. Han slo leir utanfor byen og bygde ein beleiringsvoll rundt byen.",
+   "type": "grammar",
+   "reason": "«Rundt henne» viste til «byen», som er hankjønn på nynorsk, så pronomenet var feil. Det står no «rundt byen», fordi «rundt han» kunne forståast som kongen.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    7
+   ],
+   "verse": "Men nokre av dei fattigaste i landet lét øvstkommanderande for livvakta bli att for å dyrka vinmarkene og arbeida på jordene.",
+   "type": "grammar",
+   "reason": "Forma «jordane» finst ikkje på nynorsk. «Jord» er hokjønn og heiter «jordene» i bunden form fleirtal.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 30,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Han fekk fast underhald frå kongen, ein dagleg del, alle dei dagane han levde.",
+   "type": "grammar",
+   "reason": "«Underhold» er bokmål. På nynorsk heiter det «underhald».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 4: «De tok veien» → «Kongen tok veien»: Verbet וַיֵּלֶךְ står i entall og gjelder kongen, som forfølges i neste vers, ikke krigsmennene.",
+  "nb 18: «nestepresten Sefanja og de» → «Sefanja, presten nest etter ham, og de»: «Nestepresten» er ikke et etablert norsk ord og høres ut som «den neste presten»; det gjelder presten nest i rang.",
+  "nb 24: «Frykt ikke for å tjene kaldeerne.» → «Frykt ikke for kaldeernes tjenestemenn.»: Grunnteksten har substantivet «tjenere» (kaldeernes tjenere), ikke verbet «å tjene», som er ordlyden i Jeremia 40,9.",
+  "nb 24: «Frykt ikke for å tjene kaldeerne» → «Frykt ikke for kaldeernes tjenestemenn»: Originalen har מֵעַבְדֵי, «for kaldeernes tjenere», ikke «for å tjene kaldeerne», som er ordlyden i Jeremia 40,9.",
+  "nn 12: «jordane» → «jorda»: «Jordane» er ikke en gyldig bøyningsform på nynorsk, verken av «jord» (hunkjønn) eller «jorde» (intetkjønn)."
+ ],
+ "appliedAt": "2026-12-28T14:49:49.736Z",
+ "appliedSignature": "46c9afc4d353ba70"
+}

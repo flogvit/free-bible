@@ -75,13 +75,20 @@
     "bookId": 20,
     "chapterId": 31,
     "verseId": 8,
-    "text": "Åpne din munn for den stumme, for alle dem som er overlatt til seg selv.",
+    "text": "Åpne din munn for den stumme, for retten til alle dem som er overlatt til seg selv.",
     "versions": [
       {
         "text": "Åpne din munn for de stumme, for alle de forsvarsløses rett.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "אִלֵּם (illem) er entall 'den stumme'. בְּנֵי חֲלוֹף betyr bokstavelig 'forgjengelighets barn/de som forgår' - altså de som er overlatt til sin skjebne, de hjelpeløse. 'Forsvarsløse' er en akseptabel tolkning, men 'overlatt til seg selv' fanger bedre nyansen av חֲלוֹף som innebærer forbigåelse/forsvinning."
+      },
+      {
+        "text": "Åpne din munn for den stumme, for alle dem som er overlatt til seg selv.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«for alle dem» utelot ordet «retten», som står i grunnteksten (hebraisk «din»). Det er retten deres det skal tales for.",
+        "alternative": false
       }
     ]
   },
@@ -107,11 +114,18 @@
     "bookId": 20,
     "chapterId": 31,
     "verseId": 12,
-    "text": "Hun gjør ham godt og ikke ondt alle sine livs dager.",
+    "text": "Hun gjør ham godt og ikke ondt alle sitt livs dager.",
     "versions": [
       {
         "text": "Hun gjør ham godt og ikke ondt alle sitt livs dager.",
         "explanation": "Pronomenet bør være 'sine' (refleksivt flertall) som refererer til subjektet 'hun', ikke 'sitt' (entall). På norsk bruker vi refleksivt pronomen i flertall her fordi det refererer tilbake til subjektet."
+      },
+      {
+        "text": "Hun gjør ham godt og ikke ondt alle sine livs dager.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «alle sine livs dager» hører eiendomsordet til «liv», som er intetkjønn entall. Da må det hete «sitt livs dager».",
+        "alternative": false
       }
     ]
   },
@@ -221,7 +235,16 @@
     "bookId": 20,
     "chapterId": 31,
     "verseId": 27,
-    "text": "Hun våker over alt som skjer i sitt hus, og spiser ikke latskaps brød."
+    "text": "Hun våker over alt som skjer i hennes hus, og spiser ikke latskaps brød.",
+    "versions": [
+      {
+        "text": "Hun våker over alt som skjer i sitt hus, og spiser ikke latskaps brød.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «alt som skjer i sitt hus» viser «sitt» til «alt som skjer», ikke til kvinnen. Det må derfor hete «hennes hus».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 20,

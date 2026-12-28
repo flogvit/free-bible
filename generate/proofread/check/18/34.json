@@ -1,0 +1,133 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:03:28.797Z",
+ "signature": "66bf90c2b1536a28",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 12,
+    "quote": "forvrengar",
+    "replacement": "forvrengjer",
+    "type": "grammar",
+    "reason": "Verbet «forvrengja» har presens «forvrengjer», ikkje «forvrengar»."
+   },
+   {
+    "verseId": 20,
+    "quote": "På eit augeblink",
+    "replacement": "På ein augeblink",
+    "type": "grammar",
+    "reason": "«Augeblink» er hankjønn på nynorsk, så artikkelen skal vera «ein»."
+   },
+   {
+    "verseId": 21,
+    "quote": "alle stega deira",
+    "replacement": "alle stega det tek",
+    "type": "grammar",
+    "reason": "«Deira» er fleirtal, men viser til eintalsordet «mennesket» (grunnteksten har òg eintal)."
+   },
+   {
+    "verseId": 31,
+    "quote": "For ein burde seia til Gud",
+    "replacement": "For har nokon sagt til Gud",
+    "type": "error",
+    "reason": "Grunnteksten har eit spørsmål (הֶאָמַר, «har nokon sagt»), men omsetjinga gjer det til ei utsegn, endå setninga sluttar med spørjeteikn i vers 32."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "forvrengar",
+    "replacement": "forvrengjer",
+    "type": "grammar",
+    "reason": "«Forvrengja» er e-verb på nynorsk og heter «forvrengjer» i presens, ikke «forvrengar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "På eit augeblink",
+    "replacement": "På ein augeblink",
+    "type": "grammar",
+    "reason": "«Augeblink» er hankjønn på nynorsk, så artikkelen skal være «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "alle stega deira",
+    "replacement": "alle stega det tek",
+    "type": "grammar",
+    "reason": "«Deira» er flertall, men viser til «mennesket», som er intetkjønn entall, slik også grunnteksten har entall."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "gjer urett kan",
+    "replacement": "gjer urett, kan",
+    "type": "grammar",
+    "reason": "Det mangler komma etter den innskutte leddsetningen «som gjer urett»."
+   },
+   {
+    "text": "nn",
+    "verseId": 31,
+    "quote": "For ein burde seia til Gud",
+    "replacement": "For har nokon sagt til Gud",
+    "type": "error",
+    "reason": "Grunnteksten har et spørsmål, men her er det gjort til en påstand, som heller ikke passer med spørsmålstegnet i vers 32."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Sanneleg, Gud gjer ikkje urett, og Den Allmektige forvrengjer ikkje retten.",
+   "type": "grammar",
+   "reason": "Forma «forvrengar» finst ikkje på nynorsk. Verbet «forvrengja» heiter «forvrengjer» i presens.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "På ein augeblink døyr dei, midt på natta skjelv folket og går bort; dei mektige vert fjerna utan menneskehand.",
+   "type": "grammar",
+   "reason": "«Augeblink» er hankjønn på nynorsk, så «eit augeblink» var feil. Det skal heita «ein augeblink».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "For hans auge er over menneskets vegar, og han ser alle stega det tek.",
+   "type": "grammar",
+   "reason": "«Deira» i «alle stega deira» er fleirtal, men viser til eintalsordet «mennesket». Grunnteksten har òg eintal.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    7
+   ],
+   "verse": "Det finst ikkje mørker eller djup skugge der dei som gjer urett, kan gøyma seg.",
+   "type": "grammar",
+   "reason": "Det mangla komma etter leddsetninga «som gjer urett» i «dei som gjer urett kan gøyma seg».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 31: «For ein burde seia til Gud» → «For har nokon sagt til Gud»: Grunnteksten har eit spørsmål (הֶאָמַר, «har nokon sagt»), men omsetjinga gjer det til ei utsegn, endå setninga sluttar med spørjeteikn i vers 32.",
+  "nn 31: «For ein burde seia til Gud» → «For har nokon sagt til Gud»: Grunnteksten har et spørsmål, men her er det gjort til en påstand, som heller ikke passer med spørsmålstegnet i vers 32."
+ ],
+ "appliedAt": "2026-12-28T15:03:28.798Z",
+ "appliedSignature": "57350427c278210b"
+}

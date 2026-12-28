@@ -9,13 +9,20 @@
     "bookId": 20,
     "chapterId": 19,
     "verseId": 2,
-    "text": "Også ei sjel utan kunnskap er ikkje godt, og den som hastar av stad, trør feil.",
+    "text": "Det er heller ikkje godt for sjela å vera utan kunnskap, og den som hastar av stad, trør feil.",
     "versions": [
       {
         "text": "Iver utan kunnskap er ikkje godt, og den som hastar av stad, trør feil.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske 'גַּם בְּלֹא־דַעַת נֶפֶשׁ לֹא־טוֹב' seier meir bokstavleg 'også utan kunnskap er sjela ikkje god'. Omsetjinga 'iver' er ei tolking som ikkje kjem direkte frå teksten; 'נֶפֶשׁ' (nefesh) betyr 'sjel/person'. Å omsetja 'sjel' fangar den hebraiske teksten betre. Men dette er ei mindre sak, då meininga er nokolunde lik."
+      },
+      {
+        "text": "Også ei sjel utan kunnskap er ikkje godt, og den som hastar av stad, trør feil.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Også ei sjel utan kunnskap er ikkje godt» var ikkje god norsk: «også … ikkje» skal vera «heller ikkje», og «godt» høvde ikkje til «ei sjel».",
+        "alternative": false
       }
     ]
   },
@@ -97,7 +104,7 @@
     "bookId": 20,
     "chapterId": 19,
     "verseId": 13,
-    "text": "Ein dårleg son er ei øydeleggjing for far sin, og kjekling frå ei kone er som ei takdrypping som aldri sluttar.",
+    "text": "Ein uforstandig son er ei øydeleggjing for far sin, og kjekling frå ei kone er som ei takdrypping som aldri sluttar.",
     "versions": [
       {
         "text": "Ein dårleg son er ei ulukke for far sin, og kjekling frå ei kone er som eit tak som aldri sluttar å drypa.",
@@ -108,6 +115,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "Det hebraiske 'דֶּלֶף טֹרֵד' betyr 'ei vedvarande drypping' (frå taket). Omsetjinga 'eit tak som aldri sluttar å drypa' er litt omskrivande – det er dryppinga som er poenget, ikkje taket sjølv. 'Ei takdrypping som aldri sluttar' er meir presist og idiomatisk."
+      },
+      {
+        "text": "Ein dårleg son er ei øydeleggjing for far sin, og kjekling frå ei kone er som ei takdrypping som aldri sluttar.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Ein dårleg son» sa noko anna enn grunnteksten. Det hebraiske ordet kesil tyder dåre eller uforstandig, medan «dårleg» i dag tyder ring eller sjuk.",
+        "alternative": false
       }
     ]
   },
@@ -209,7 +223,16 @@
     "bookId": 20,
     "chapterId": 19,
     "verseId": 26,
-    "text": "Den som mishandlar far sin og jagar bort mor si, er ein son som fører skam og vanære."
+    "text": "Den som mishandlar far sin og jagar bort mor si, er ein son som fører skam og vanære med seg.",
+    "versions": [
+      {
+        "text": "Den som mishandlar far sin og jagar bort mor si, er ein son som fører skam og vanære.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Uttrykket «fører skam og vanære» var ufullstendig. Det heiter å «føra med seg» når noko valdar skam.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 20,

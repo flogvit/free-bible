@@ -97,13 +97,20 @@
     "bookId": 18,
     "chapterId": 15,
     "verseId": 12,
-    "text": "Kvifor riv hjartet ditt deg bort? Kvifor blinkar augne dine slik?",
+    "text": "Kvifor riv hjartet ditt deg bort? Kvifor blinkar augo dine slik?",
     "versions": [
       {
         "text": "Kvifor riv hjartet ditt deg bort? Kvifor blinkar augo dine slik?",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'augo' er ei vanleg dialektform, men den korrekte nynorsk-fleirtalsforma av 'auge' er 'augne' (eller 'auga'). 'Augne' er den klassiske nynorskforma."
+      },
+      {
+        "text": "Kvifor riv hjartet ditt deg bort? Kvifor blinkar augne dine slik?",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Augne» er ikkje ei gyldig fleirtalsform av «auge». Det rette er «augo», slik det òg står i vers 15.",
+        "alternative": false
       }
     ]
   },
@@ -141,7 +148,16 @@
     "bookId": 18,
     "chapterId": 15,
     "verseId": 18,
-    "text": "det som vise menn har fortalt, det dei ikkje dulde frå fedrane sine."
+    "text": "det som vise menn har fortalt, det dei fekk frå fedrane sine og ikkje dulde.",
+    "versions": [
+      {
+        "text": "det som vise menn har fortalt, det dei ikkje dulde frå fedrane sine.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Det dei ikkje dulde frå fedrane sine» sa at dei vise ikkje heldt noko skjult for fedrane. Meininga er at dei hadde fått det frå fedrane og ikkje heldt det skjult.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -263,17 +279,33 @@
     "bookId": 18,
     "chapterId": 15,
     "verseId": 33,
-    "text": "Han skal vera som ein vinstokk som mistar dei uripe druene sine, som eit oliventre som kastar blomen sin."
+    "text": "Han skal vera som ein vinstokk som mistar dei umogne druene sine, som eit oliventre som kastar blomen sin.",
+    "versions": [
+      {
+        "text": "Han skal vera som ein vinstokk som mistar dei uripe druene sine, som eit oliventre som kastar blomen sin.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Uripe» er ikkje eit vanleg nynorsk ord. Det heiter «umogen», i fleirtal «umogne».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 18,
     "chapterId": 15,
     "verseId": 34,
-    "text": "For hyklarane si ætt er gold, og eld fortærer telta til dei som tek imot stikkpengar.",
+    "text": "For hyklarane sin flokk er gold, og eld fortærer telta til dei som tek imot stikkpengar.",
     "versions": [
       {
         "text": "For den gudlause si ætt er goldvoren, og eld fortærer telta til dei som tek imot stikkpengar.",
         "explanation": "Det hebraiske 'חָנֵף' tyder primært 'hyklar' eller 'gudlaus/vanhellig', men 'hyklar' er meir presist her og skil seg frå 'רָשָׁע' (gudlaus) som er brukt andre stader."
+      },
+      {
+        "text": "For hyklarane si ætt er gold, og eld fortærer telta til dei som tek imot stikkpengar.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Hyklarane si ætt» tala om slekt og avstamming. Det hebraiske ordet tyder flokk eller forsamling.",
+        "alternative": false
       }
     ]
   },

@@ -1,0 +1,173 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:01:39.171Z",
+ "signature": "dae122f3721d5946",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 5,
+    "quote": "For din skyld styrer din munn",
+    "replacement": "For det er din skyld som styrer din munn",
+    "type": "error",
+    "reason": "Setningen leses naturlig som uttrykket «for din skyld» (til beste for deg), mens grunnteksten sier at det er skylden (misgjerningen) som styrer munnen."
+   },
+   {
+    "verseId": 8,
+    "quote": "lyttet til Guds råd",
+    "replacement": "lyttet i Guds råd",
+    "type": "error",
+    "reason": "Hebraisk «besod» betyr å lytte i Guds rådsforsamling, ikke å følge eller høre på Guds råd."
+   },
+   {
+    "text": "nb",
+    "verseId": 16,
+    "quote": "Hvor mye mer da",
+    "replacement": "Hvor mye mindre da",
+    "type": "error",
+    "reason": "Etter de nektende setningene i vers 15 betyr אף כי «hvor mye mindre»; «mer» snur slutningen, så det høres ut som om Gud stoler mer på den fordervede."
+   },
+   {
+    "text": "nb",
+    "verseId": 18,
+    "quote": "fra sine fedre",
+    "replacement": "fra deres fedre",
+    "type": "grammar",
+    "reason": "«Sine» kan ikke vise tilbake til de vise mennene her, fordi det er «det» som er overlevert; det skal være «deres»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 12,
+    "quote": "augne",
+    "replacement": "augo",
+    "type": "grammar",
+    "reason": "«Augne» er ikkje ei gyldig bøyingsform; bunden form fleirtal av «auge» er «auga» eller «augo», og omsetjinga brukar «augo» i vers 15."
+   },
+   {
+    "verseId": 18,
+    "quote": "det dei ikkje dulde frå fedrane sine",
+    "replacement": "det dei fekk frå fedrane sine og ikkje dulde",
+    "type": "error",
+    "reason": "Omsetjinga seier at dei vise ikkje skjulte det for fedrane sine, men meininga er at dei har overleveringa frå fedrane og ikkje held henne skjult."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "augne dine",
+    "replacement": "augo dine",
+    "type": "grammar",
+    "reason": "«Augne» er ikkje ei gyldig bøyingsform; bunden form fleirtal er «augo» (eller «auga»), slik vers 15 har det."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "det dei ikkje dulde frå fedrane sine",
+    "replacement": "det dei har frå fedrane sine og ikkje dulde",
+    "type": "error",
+    "reason": "Setninga seier at dei ikkje skjulte det for fedrane, men i grunnteksten er det overlevert frå fedrane og ikkje skjult."
+   },
+   {
+    "text": "nn",
+    "verseId": 33,
+    "quote": "uripe",
+    "replacement": "umogne",
+    "type": "grammar",
+    "reason": "«Urip» er ikkje eit nynorsk ord; det heiter «umogen», i fleirtal «umogne»."
+   },
+   {
+    "text": "nn",
+    "verseId": 34,
+    "quote": "hyklarane si ætt",
+    "replacement": "hyklarane sin flokk",
+    "type": "error",
+    "reason": "Det hebraiske עדה tyder flokk eller forsamling, ikkje ætt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 5,
+   "confirmed": [
+    1
+   ],
+   "verse": "For det er din skyld som styrer din munn, og du velger de listiges tunge.",
+   "type": "error",
+   "reason": "«For din skyld styrer din munn» leses lett som uttrykket «for din skyld», altså «til beste for deg». Grunnteksten sier at det er skylden, misgjerningen, som styrer munnen.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nb",
+   "verseId": 16,
+   "confirmed": [
+    3
+   ],
+   "verse": "Hvor mye mindre da et menneske som er avskyelig og fordervet, som drikker urett som vann!",
+   "type": "error",
+   "reason": "Vers 15 sier at Gud ikke stoler på sine hellige, og at himlene ikke er rene. Etter disse nektelsene snudde «Hvor mye mer da» slutningen på hodet; meningen er «hvor mye mindre».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 18,
+   "confirmed": [
+    4
+   ],
+   "verse": "Det som vise menn har fortalt, og som de ikke skjulte – overlevert fra deres fedre.",
+   "type": "grammar",
+   "reason": "I «overlevert fra sine fedre» viser «sine» til det som er overlevert, ikke til de vise mennene. Når det er mennenes fedre som menes, må det hete «deres».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Kvifor riv hjartet ditt deg bort? Kvifor blinkar augo dine slik?",
+   "type": "grammar",
+   "reason": "«Augne» er ikkje ei gyldig fleirtalsform av «auge». Det rette er «augo», slik det òg står i vers 15.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "det som vise menn har fortalt, det dei fekk frå fedrane sine og ikkje dulde.",
+   "type": "error",
+   "reason": "«Det dei ikkje dulde frå fedrane sine» sa at dei vise ikkje heldt noko skjult for fedrane. Meininga er at dei hadde fått det frå fedrane og ikkje heldt det skjult.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 33,
+   "confirmed": [
+    9
+   ],
+   "verse": "Han skal vera som ein vinstokk som mistar dei umogne druene sine, som eit oliventre som kastar blomen sin.",
+   "type": "grammar",
+   "reason": "«Uripe» er ikkje eit vanleg nynorsk ord. Det heiter «umogen», i fleirtal «umogne».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 34,
+   "confirmed": [
+    10
+   ],
+   "verse": "For hyklarane sin flokk er gold, og eld fortærer telta til dei som tek imot stikkpengar.",
+   "type": "error",
+   "reason": "«Hyklarane si ætt» tala om slekt og avstamming. Det hebraiske ordet tyder flokk eller forsamling.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 8: «lyttet til Guds råd» → «lyttet i Guds råd»: Hebraisk «besod» betyr å lytte i Guds rådsforsamling, ikke å følge eller høre på Guds råd."
+ ],
+ "appliedAt": "2026-12-28T15:01:39.177Z",
+ "appliedSignature": "fa8acaf32bf53611"
+}

@@ -1,0 +1,182 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:29:07.746Z",
+ "signature": "a54d3dcc5baa4e78",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 8,
+    "quote": "fra faraos hånd, kongen av Egypt",
+    "replacement": "fra hånden til farao, kongen av Egypt",
+    "type": "grammar",
+    "reason": "Apposisjonen «kongen av Egypt» står til genitiven «faraos» og blir grammatisk knyttet til «hånd» i stedet for til farao."
+   },
+   {
+    "text": "nb",
+    "verseId": 12,
+    "quote": "holde pakten",
+    "replacement": "holde pakten med deg",
+    "type": "error",
+    "reason": "Grunntekstens «lekha» (for/med deg) er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 12,
+    "quote": "fedrene deres",
+    "replacement": "fedrene dine",
+    "type": "error",
+    "reason": "Grunnteksten har entall «dine fedre», og «deres» kan her høres som en tredjeperson."
+   },
+   {
+    "text": "nb",
+    "verseId": 26,
+    "quote": "avsky det fullstendig og forakte det helt, for det er viet",
+    "replacement": "avsky den fullstendig og forakte den helt, for den er viet",
+    "type": "grammar",
+    "reason": "Pronomenet viser til hankjønnsordet «styggedom» og skal være «den», slik det er tidligere i verset."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "gudebilete deira",
+    "replacement": "gudebileta deira",
+    "type": "grammar",
+    "reason": "Etterstilt eigedomsord krev bunden form, og bunden form fleirtal av «bilete» er «bileta»."
+   },
+   {
+    "verseId": 25,
+    "quote": "Gudebilete deira",
+    "replacement": "Gudebileta deira",
+    "type": "grammar",
+    "reason": "Etterstilt eigedomsord krev bunden form, og bunden form fleirtal av «bilete» er «bileta»."
+   },
+   {
+    "verseId": 26,
+    "quote": "avsky det og styggjast heilt ved det, for det ligg under bann",
+    "replacement": "avsky han og styggjast heilt ved han, for han ligg under bann",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «styggedom», som er hankjønn og alt er omtala som «han» i same verset."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "gudebilete deira",
+    "replacement": "gudebileta deira",
+    "type": "grammar",
+    "reason": "Framfor etterstilt eigedomsord skal substantivet stå i bunden form fleirtal: «gudebileta»."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "Gudebilete deira",
+    "replacement": "Gudebileta deira",
+    "type": "grammar",
+    "reason": "Framfor etterstilt eigedomsord skal substantivet stå i bunden form fleirtal: «gudebileta»."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "han lova fedrane dine",
+    "replacement": "han med eid lova fedrane dine",
+    "type": "error",
+    "reason": "Grunnteksten seier at Gud svor; eiden er utelaten."
+   },
+   {
+    "text": "nn",
+    "verseId": 26,
+    "quote": "avsky det og styggjast heilt ved det, for det ligg",
+    "replacement": "avsky han og styggjast heilt ved han, for han ligg",
+    "type": "grammar",
+    "reason": "Pronomenet viser til hankjønnsordet «styggedom» og skal vera «han», slik det er tidlegare i verset."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 8,
+   "confirmed": [
+    1
+   ],
+   "verse": "Det var fordi Herren elsket dere og holdt eden han hadde sverget til fedrene deres. Derfor førte Herren dere ut med sterk hånd og fridde dere ut fra trellehuset, fra hånden til farao, kongen av Egypt.",
+   "type": "grammar",
+   "reason": "I «fra faraos hånd, kongen av Egypt» ble «kongen av Egypt» knyttet til «hånd» i stedet for til farao. Nå står tilføyelsen rett etter «farao», som den forklarer.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    2
+   ],
+   "verse": "Når dere hører disse lovene og holder dem og lever etter dem, da skal Herren din Gud holde pakten med deg og vise den miskunn som han sverget til fedrene deres.",
+   "type": "error",
+   "reason": "«Holde pakten» utelot ordet i grunnteksten som sier hvem pakten holdes med. Den hebraiske teksten har «for deg», altså «med deg».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 26,
+   "confirmed": [
+    4
+   ],
+   "verse": "Du skal ikke bringe noen styggedom inn i ditt hus, så du selv blir viet til tilintetgjørelse som den. Du skal avsky den fullstendig og forakte den helt, for den er viet til tilintetgjørelse.",
+   "type": "grammar",
+   "reason": "«Styggedom» er hankjønn og ble først omtalt som «den», men deretter som «det» i «avsky det» og «forakte det». Pronomenet er nå det samme i hele verset.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Nei, slik skal de gjera mot dei: Altara deira skal de riva ned, steinstøttene deira skal de knusa, Asjera-stolpane deira skal de hogga ned, og gudebileta deira skal de brenna opp i eld.",
+   "type": "grammar",
+   "reason": "«Gudebilete deira» hadde ubunden form framfor eigedomsordet. Når «deira» står etter substantivet, skal det vera bunden form fleirtal: «gudebileta deira».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    7
+   ],
+   "verse": "Han skal elska deg, velsigna deg og gjera deg talrik. Han skal velsigna frukta av livet ditt og frukta av landet ditt, kornet ditt, vinen din og oljen din, avkomet frå storfeet ditt og tilveksten frå småfeet ditt, i det landet han med eid lova fedrane dine å gje deg.",
+   "type": "error",
+   "reason": "«Han lova fedrane dine» utelét eiden. Grunnteksten seier at Herren svor, ikkje berre at han lova.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Gudebileta deira skal de brenna opp i eld. Du skal ikkje trå etter sølvet og gullet på dei eller ta det til deg, for då kan du bli fanga i ei snare. Det er ein styggedom for Herren din Gud.",
+   "type": "grammar",
+   "reason": "«Gudebilete deira» hadde ubunden form framfor eigedomsordet. Når «deira» står etter substantivet, skal det vera bunden form fleirtal: «gudebileta deira».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 26,
+   "confirmed": [
+    10,
+    11
+   ],
+   "verse": "Du skal ikkje ta nokon styggedom inn i huset ditt, så du sjølv kjem under bann som han. Du skal fullt ut avsky styggedomen og styggjast heilt ved han, for han ligg under bann.",
+   "type": "grammar",
+   "reason": "«Styggedom» er hankjønn og vart først omtala som «han», men deretter som «det» i «avsky det» og «styggjast heilt ved det». Substantivet er teke opp att éin gong, så det er klårt kva «han» viser til.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 12: «fedrene deres» → «fedrene dine»: Grunnteksten har entall «dine fedre», og «deres» kan her høres som en tredjeperson."
+ ],
+ "appliedAt": "2026-12-28T14:29:07.748Z",
+ "appliedSignature": "6b20a565ba71f1cd"
+}

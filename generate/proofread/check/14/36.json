@@ -1,0 +1,197 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:56:16.883Z",
+ "signature": "751ba3b5c4e726e2",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 9,
+    "quote": "atten år",
+    "replacement": "åtte år",
+    "type": "error",
+    "reason": "Grunnteksten her har «åtte år» (שְׁמוֹנֶה שָׁנִים); «atten» er hentet fra 2 Kong 24,8."
+   },
+   {
+    "verseId": 4,
+    "quote": "Men hans bror Joakas tok Neko med seg og førte ham til Egypt.",
+    "replacement": "Men Neko tok hans bror Joakas med seg og førte ham til Egypt.",
+    "type": "error",
+    "reason": "Setningen leses naturlig som at Joakas tok med seg Neko, mens det i grunnteksten er Neko som tar Joakas."
+   },
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "i sin fars sted",
+    "replacement": "i hans fars sted",
+    "type": "grammar",
+    "reason": "Subjektet er «folket», så eiendomsordet som viser til Joakas, må være «hans», ikke «sin»."
+   },
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "atten år",
+    "replacement": "åtte år",
+    "type": "error",
+    "reason": "Grunnteksten har «åtte år» (שמונה שנים), ikke atten."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "tjueein år",
+    "replacement": "tjueeitt år",
+    "type": "grammar",
+    "reason": "«År» er inkjekjønn, så talordet skal vera «tjueeitt»."
+   },
+   {
+    "verseId": 13,
+    "quote": "forherra",
+    "replacement": "forherda",
+    "type": "grammar",
+    "reason": "«Forherra» er feilskrive; verbet er «forherda»."
+   },
+   {
+    "verseId": 16,
+    "quote": "inga lækjedom",
+    "replacement": "ingen lækjedom",
+    "type": "grammar",
+    "reason": "«Lækjedom» er hankjønn og krev «ingen», ikkje hokjønnsforma «inga»."
+   },
+   {
+    "verseId": 22,
+    "quote": "eit bodskap",
+    "replacement": "ein bodskap",
+    "type": "grammar",
+    "reason": "«Bodskap» er hankjønn på nynorsk og skal ha artikkelen «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "noko av gjenstandane",
+    "replacement": "nokre av gjenstandane",
+    "type": "grammar",
+    "reason": "Ved teljeleg fleirtal («gjenstandane … dei») skal det stå «nokre», ikkje «noko»."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "forherra",
+    "replacement": "forherda",
+    "type": "grammar",
+    "reason": "Feilstaving: verbet heiter «forherda», ikkje «forherra»."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "ureinka Herrens hus",
+    "replacement": "gjorde Herrens hus ureint",
+    "type": "grammar",
+    "reason": "«Ureinka» er ikkje eit normert nynorsk ord."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "bodbærarane",
+    "replacement": "bodberarane",
+    "type": "grammar",
+    "reason": "Nynorsk har «berar» av «bera»; «bærar» er bokmålsform."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "inga lækjedom",
+    "replacement": "ingen lækjedom",
+    "type": "grammar",
+    "reason": "«Lækjedom» er hankjønn og krev «ingen»."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "eit bodskap",
+    "replacement": "ein bodskap",
+    "type": "grammar",
+    "reason": "«Bodskap» er hankjønn på nynorsk."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1
+   ],
+   "verse": "Folket i landet tok Joakas, sønn av Josjia, og gjorde ham til konge i hans fars sted i Jerusalem.",
+   "type": "grammar",
+   "reason": "I «i sin fars sted» viste «sin» tilbake til subjektet «folket». Det er faren til Joakas det gjelder, og da må det hete «hans».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 4,
+   "confirmed": [
+    2
+   ],
+   "verse": "Kongen av Egypt satte hans bror Eljakim til konge over Juda og Jerusalem og forandret navnet hans til Jojakim. Men Neko tok hans bror Joakas med seg og førte ham til Egypt.",
+   "type": "error",
+   "reason": "«Men hans bror Joakas tok Neko med seg» ble naturlig forstått som at Joakas tok med seg Neko. I grunnteksten er det Neko som tar Joakas og fører ham til Egypt.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Han gjorde òg opprør mot kong Nebukadnesar, som hadde fått han til å sverja ved Gud. Han var stivnakka og forherda hjartet sitt, så han ikkje vende om til Herren, Israels Gud.",
+   "type": "grammar",
+   "reason": "«Forherra» var feilskrive. Verbet heiter «forherda».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    9
+   ],
+   "verse": "Også alle leiarane blant prestane og folket var svært trulause og følgde alle dei avskyelege skikkane til folkeslaga. Dei gjorde Herrens hus ureint, det huset som han hadde helga i Jerusalem.",
+   "type": "grammar",
+   "reason": "«Ureinka» er ikkje eit nynorsk ord. Det heiter å gjera noko «ureint», og slutten av setninga er tilpassa den nye ordstillinga.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    10
+   ],
+   "verse": "Herren, deira fedrars Gud, sende bod til dei gong på gong gjennom bodberarane sine, for han hadde medkjensle med folket sitt og bustaden sin.",
+   "type": "grammar",
+   "reason": "«Bodbærarane» hadde bokmålsforma «bær-». På nynorsk heiter det «bodberarane», av verbet «bera».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    11,
+    12
+   ],
+   "verse": "Men dei spotta Guds sendebod, forakta orda hans og håna profetane hans, heilt til Herrens vreide steig mot folket hans, og det fanst ingen lækjedom.",
+   "type": "grammar",
+   "reason": "I «inga lækjedom» stod hokjønnsforma «inga» til eit hankjønnsord. «Lækjedom» er hankjønn og skal ha «ingen».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 9: «atten år» → «åtte år»: Grunnteksten her har «åtte år» (שְׁמוֹנֶה שָׁנִים); «atten» er hentet fra 2 Kong 24,8.",
+  "nb 9: «atten år» → «åtte år»: Grunnteksten har «åtte år» (שמונה שנים), ikke atten.",
+  "nn 7: «noko av gjenstandane» → «nokre av gjenstandane»: Ved teljeleg fleirtal («gjenstandane … dei») skal det stå «nokre», ikkje «noko».",
+  "nn 11: «tjueein år» → «tjueeitt år»: «År» er inkjekjønn, så talordet skal vera «tjueeitt».",
+  "nn 22: «eit bodskap» → «ein bodskap»: «Bodskap» er hankjønn på nynorsk og skal ha artikkelen «ein».",
+  "nn 22: «eit bodskap» → «ein bodskap»: «Bodskap» er hankjønn på nynorsk."
+ ],
+ "appliedAt": "2026-12-28T14:56:16.897Z",
+ "appliedSignature": "4b965ffd1bd1a512"
+}

@@ -39,7 +39,7 @@
     "bookId": 7,
     "chapterId": 20,
     "verseId": 6,
-    "text": "Da tok jeg min medhustru, delte henne opp og sendte henne ut over hele Israels arveland, for de hadde begått utukt og skammelig handling i Israel.",
+    "text": "Da tok jeg min medhustru, delte henne opp og sendte henne ut over hele Israels arveland, for de hadde begått utukt og en skammelig handling i Israel.",
     "versions": [
       {
         "text": "Da tok jeg min medhustru, delte henne opp og sendte henne ut over hele Israels arveland, for de hadde begått skammelig utukt i Israel.",
@@ -50,6 +50,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Rekkefølgen av ordene er byttet i forhold til hebraisk: 'zimmah' = utukt/skjensel kommer først, og 'nevalah' = skammelig handling/skjensel kommer andre. I den nåværende oversettelsen er 'skjensel' plassert først og 'skammelig utukt' sist, men dette blander begrepene. 'Zimmah' betyr utukt/umoral, 'nevalah' betyr skammelig/dårlig handling. Men dette er en svært liten nyanse, og den nåværende versjonen er akseptabel."
+      },
+      {
+        "text": "Da tok jeg min medhustru, delte henne opp og sendte henne ut over hele Israels arveland, for de hadde begått utukt og skammelig handling i Israel.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «utukt og skammelig handling» manglet artikkelen «en» foran «skammelig handling».",
+        "alternative": false
       }
     ]
   },
@@ -89,11 +96,18 @@
     "bookId": 7,
     "chapterId": 20,
     "verseId": 10,
-    "text": "Vi tar ti menn av hundre fra alle Israels stammer, hundre av tusen og tusen av ti tusen, til å hente forsyninger til folket, så de kan gjengjelde Geba i Benjamin for all skjendselen den har begått i Israel.»",
+    "text": "Vi tar ti menn av hundre fra alle Israels stammer, hundre av tusen og tusen av ti tusen, til å hente forsyninger til folket, så de kan gjengjelde Geba i Benjamin for all skjenselen den har begått i Israel.»",
     "versions": [
       {
         "text": "Vi tar ti menn av hundre fra alle Israels stammer, hundre av tusen og tusen av ti tusen, til å hente forsyninger til hæren, så de kan gjøre med Gibea i Benjamin som den fortjener for all skjendselen den har begått i Israel.»",
         "explanation": "1) 'לָעָם' (la'am) betyr 'til folket', ikke 'til hæren'. 2) Stedsnavnet er 'גֶבַע' (Geba), ikke Gibea (som er 'גִבְעָה'). 3) 'לַעֲשׂוֹת' i denne konteksten betyr å gjengjelde/handle mot, ikke 'gjøre med den som den fortjener'."
+      },
+      {
+        "text": "Vi tar ti menn av hundre fra alle Israels stammer, hundre av tusen og tusen av ti tusen, til å hente forsyninger til folket, så de kan gjengjelde Geba i Benjamin for all skjendselen den har begått i Israel.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«skjendselen» er en eldre skrivemåte. I dagens bokmål skrives ordet uten d: «skjenselen».",
+        "alternative": false
       }
     ]
   },
@@ -125,7 +139,16 @@
     "bookId": 7,
     "chapterId": 20,
     "verseId": 14,
-    "text": "Benjamins sønner samlet seg fra byene i Gibea for å dra ut til krig mot israelittene."
+    "text": "Benjamins sønner samlet seg fra byene til Gibea for å dra ut til krig mot israelittene.",
+    "versions": [
+      {
+        "text": "Benjamins sønner samlet seg fra byene i Gibea for å dra ut til krig mot israelittene.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«fra byene i Gibea» kunne forstås som at byene lå i Gibea. Grunnteksten sier at de kom fra byene og samlet seg til Gibea.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 7,
@@ -333,7 +356,16 @@
     "bookId": 7,
     "chapterId": 20,
     "verseId": 45,
-    "text": "De snudde og flyktet mot ørkenen til Rimmon-klippen. Langs veiene ble fem tusen mann hugget ned, og de ble forfulgt til Giddom, der to tusen mann ble drept."
+    "text": "De snudde og flyktet mot ørkenen til Rimmon-klippen. Langs veiene ble fem tusen mann hugget ned, og de ble forfulgt til Gidom, der to tusen mann ble drept.",
+    "versions": [
+      {
+        "text": "De snudde og flyktet mot ørkenen til Rimmon-klippen. Langs veiene ble fem tusen mann hugget ned, og de ble forfulgt til Giddom, der to tusen mann ble drept.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Stedsnavnet var feilstavet som «Giddom». Grunnteksten har Gidom, med enkel d.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 7,

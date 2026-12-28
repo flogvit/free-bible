@@ -1,0 +1,71 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:54:34.223Z",
+ "signature": "022d16c20075d327",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 11,
+    "quote": "og hun drepte ham ikke",
+    "replacement": "så Atalja ikke fikk drept ham",
+    "type": "error",
+    "reason": "«Hun» viser her grammatisk til Josjabat, men i grunnteksten er det Atalja som ikke fikk drept ham."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "Juda konge",
+    "replacement": "kongen i Juda",
+    "type": "grammar",
+    "reason": "Genitivsmerket manglar: «Juda konge» er ikkje korrekt nynorsk, det må heita «kongen i Juda» (eller «Judas konge»)."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "Og Akasja, son til Joram",
+    "replacement": "Og Asarja, son til Joram",
+    "type": "error",
+    "reason": "Grunnteksten har namnet Asarja (עזריהו) i dette verset, ikkje Akasja."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "Juda konge",
+    "replacement": "kongen i Juda",
+    "type": "grammar",
+    "reason": "Genitivs-s manglar i «Juda konge»; det må heita «Judas konge» eller «kongen i Juda»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 11,
+   "confirmed": [
+    1
+   ],
+   "verse": "Men Josjabat, kongens datter, tok Joasj, Akasjas sønn, og stjal ham bort fra kongesønnene som skulle drepes. Hun gjemte ham og ammen hans i et soverom. Slik skjulte Josjabat, datter av kong Joram og hustru til presten Jojada, ham for Atalja – for hun var Akasjas søster – så Atalja ikke fikk drept ham.",
+   "type": "error",
+   "reason": "I «og hun drepte ham ikke» viste «hun» på norsk til Josjabat, som skjulte gutten. Meningen i grunnteksten er at Atalja ikke fikk drept ham.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    2,
+    4
+   ],
+   "verse": "Så drog han tilbake til Jisreel for å bli lækt av dei såra han hadde fått ved Rama då han kjempa mot Hasael, kongen i Aram. Og Akasja, son til Joram, kongen i Juda, drog ned for å sjå til Joram, son til Akab, i Jisreel, for han var sjuk.",
+   "type": "grammar",
+   "reason": "I «Juda konge» mangla genitivsmerket. Det er retta til «kongen i Juda», på same måten som «kongen i Aram» i det same verset.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 6: «Og Akasja, son til Joram» → «Og Asarja, son til Joram»: Grunnteksten har namnet Asarja (עזריהו) i dette verset, ikkje Akasja."
+ ],
+ "appliedAt": "2026-12-28T14:54:34.224Z",
+ "appliedSignature": "46ddc93fd1d98463"
+}

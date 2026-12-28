@@ -51,13 +51,20 @@
     "bookId": 24,
     "chapterId": 13,
     "verseId": 9,
-    "text": "«Slik vil eg øydeleggja storleten til Juda og den store storleten til Jerusalem.",
+    "text": "«Så seier Herren: Slik vil eg øydeleggja hovmodet til Juda og det store hovmodet til Jerusalem.",
     "versions": [
       {
         "text": "Så seier Herren: «Slik vil eg øydeleggja storleten til Juda og den store storleten til Jerusalem.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Verset startar med innleiingsfrasen 'Så seier Herren:' med hermeteikn, men avsluttande hermeteikn manglar. Sidan det direkte sitatet held fram i vers 10–14, kan ein alternativt fjerna det innleiande hermeteiknet i v.9 og la det stå ope til v.14. Men sidan v.14 allereie har avsluttande hermeteikn, er dette berre eit mindre formateringsspørsmål og den noverande løysinga er akseptabel. Eg trekkjer tilbake dette punktet."
+      },
+      {
+        "text": "«Slik vil eg øydeleggja storleten til Juda og den store storleten til Jerusalem.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Innleiinga «Så seier Herren», som står i grunnteksten, mangla framfor «Slik vil eg». Dessutan er «storleten» ikkje eit nynorsk substantiv; det rette ordet her er «hovmodet».",
+        "alternative": false
       }
     ]
   },
@@ -211,11 +218,18 @@
     "bookId": 24,
     "chapterId": 13,
     "verseId": 27,
-    "text": "Horelivet ditt, den brunstiga vrinskinga di og den skammelege utuktsferda di på haugane og på marka – eg har sett dei avskyelege gjerningane dine. Ve deg, Jerusalem! Du vil ikkje la deg reinsa. Kor lenge enno?",
+    "text": "Horelivet ditt, den brunstige vrinskinga di og den skammelege utuktsferda di på haugane og på marka – eg har sett dei avskyelege gjerningane dine. Ve deg, Jerusalem! Du vil ikkje la deg reinsa. Kor lenge enno?",
     "versions": [
       {
         "text": "Horelivet ditt, den vellystige vrinnskinga di og den skammelege utuktferda di på haugane og på marka – eg har sett dei avskyelege gjerningane dine. Ve deg, Jerusalem! Du vil ikkje la deg reinsa. Kor lenge enno?",
         "explanation": "Det hebraiske 'mitshalōt' viser til lyden hopper lagar i brunst. 'Brunstig' fangar denne djuriske seksuelle konnotasjonen betre enn 'vellystig', som er meir generelt."
+      },
+      {
+        "text": "Horelivet ditt, den brunstiga vrinskinga di og den skammelege utuktsferda di på haugane og på marka – eg har sett dei avskyelege gjerningane dine. Ve deg, Jerusalem! Du vil ikkje la deg reinsa. Kor lenge enno?",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«brunstiga» er ikkje ei gyldig form. Adjektivet endar på -e i bunden form, også framfor hokjønnsord: «den brunstige vrinskinga».",
+        "alternative": false
       }
     ]
   }

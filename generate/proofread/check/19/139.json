@@ -1,0 +1,72 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:14:13.467Z",
+ "signature": "f9114fc7da0e4fc5",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 20,
+    "quote": "løgn",
+    "replacement": "løgn, dine fiender",
+    "type": "error",
+    "reason": "Ordet עָרֶיךָ («dine fiender»), som er subjektet i andre verslinje, er utelatt i oversettelsen."
+   },
+   {
+    "text": "nb",
+    "verseId": 20,
+    "quote": "til løgn",
+    "replacement": "til løgn, dine fiender",
+    "type": "error",
+    "reason": "Grunntekstens siste ledd עָרֶיךָ («dine fiender») er utelatt; nynorsken har det med."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "vengjer",
+    "replacement": "venger",
+    "type": "grammar",
+    "reason": "Fleirtal av «veng» er «venger» i dagens nynorskrettskriving, ikkje «vengjer»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "omkring meg,»",
+    "replacement": "omkring meg»,",
+    "type": "grammar",
+    "reason": "Kommaet skal stå etter sluttteiknet for sitatet, ikkje inne i sitatet."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 20,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "De som nevner deg i ondsinnet hensikt og misbruker ditt navn til løgn, dine fiender.",
+   "type": "error",
+   "reason": "Den gamle teksten sluttet med «misbruker ditt navn til løgn» og utelot det siste ordet i grunnteksten, «dine fiender», som sier hvem det er som gjør dette.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    4
+   ],
+   "verse": "Og seier eg: «Lat mørkret skjula meg, og lyset bli natt omkring meg»,",
+   "type": "grammar",
+   "reason": "I «omkring meg,»» stod kommaet inne i sitatet. Kommaet høyrer til setninga utanfor og skal stå etter sluttteiknet.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 9: «vengjer» → «venger»: Fleirtal av «veng» er «venger» i dagens nynorskrettskriving, ikkje «vengjer»."
+ ],
+ "appliedAt": "2026-12-28T15:14:13.479Z",
+ "appliedSignature": "8d544e52b2d5249a"
+}

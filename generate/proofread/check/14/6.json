@@ -1,0 +1,134 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:53:27.403Z",
+ "signature": "aec389de051064c5",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 28,
+    "quote": "kornbrand",
+    "replacement": "kornbrann",
+    "type": "grammar",
+    "reason": "Plantesykdommen skrives «brann» i bokmål, altså «kornbrann», ikke «kornbrand»."
+   },
+   {
+    "verseId": 39,
+    "quote": "hjelpe dem til sin rett",
+    "replacement": "hjelpe dem til deres rett",
+    "type": "grammar",
+    "reason": "«Sin» kan ikke vise tilbake til objektet «dem» når subjektet er «du»; det skal være «deres»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 22,
+    "quote": "sverjar",
+    "replacement": "sver",
+    "type": "grammar",
+    "reason": "Presens av det sterke verbet «sverja» er «sver», ikkje «sverjar»."
+   },
+   {
+    "verseId": 28,
+    "quote": "kringsett",
+    "replacement": "kringset",
+    "type": "grammar",
+    "reason": "Presens av «kringsetja» er «kringset»; «kringsett» er partisipp."
+   },
+   {
+    "verseId": 30,
+    "quote": "menneskeborni",
+    "replacement": "menneskeborna",
+    "type": "grammar",
+    "reason": "Bunden form fleirtal på -i er ikkje lenger offisiell nynorsk; rett form er «menneskeborna»."
+   },
+   {
+    "text": "nn",
+    "verseId": 23,
+    "quote": "gje han etter si rettferd",
+    "replacement": "gje han etter hans rettferd",
+    "type": "grammar",
+    "reason": "Refleksivt «si» viser til subjektet (Gud), men det er rettferda til den rettferdige det er snakk om, så det må hete «hans»."
+   },
+   {
+    "text": "nn",
+    "verseId": 28,
+    "quote": "kringsett",
+    "replacement": "kringset",
+    "type": "grammar",
+    "reason": "Presens av «kringsetja» er «kringset»; «kringsett» er perfektum partisipp."
+   },
+   {
+    "text": "nn",
+    "verseId": 30,
+    "quote": "menneskeborni",
+    "replacement": "menneskeborna",
+    "type": "grammar",
+    "reason": "Bestemt form flertall på -i er ikke lenger tillatt i offisiell nynorsk; det heter «borna»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 28,
+   "confirmed": [
+    1
+   ],
+   "verse": "Når det kommer hungersnød i landet, pest, kornbrann eller rust, gresshopper eller andre skadedyr, når fienden beleirer dem i portene i deres land, eller det kommer noen plage eller sykdom –",
+   "type": "grammar",
+   "reason": "«kornbrand» var skrevet på dansk vis. Plantesykdommen heter «brann» på bokmål, altså «kornbrann».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    3
+   ],
+   "verse": "Om nokon syndar mot nesten sin og blir pålagd å sverja ein eid, og han kjem og sver framfor altaret ditt i dette huset,",
+   "type": "grammar",
+   "reason": "«sverjar» er ikkje ei gyldig form. Verbet «sverja» heiter «sver» i presens.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 23,
+   "confirmed": [
+    4
+   ],
+   "verse": "så høyr du frå himmelen og grip inn! Døm mellom tenarane dine ved å gje den skuldige att og la gjerningane hans koma over hans eige hovud, og ved å frikjenna den rettferdige og gje han etter hans rettferd.",
+   "type": "grammar",
+   "reason": "I «gje han etter si rettferd» kan ikkje «si» visa til «han», som er objekt i setninga. Det er rettferda til den rettferdige det gjeld, og då heiter det «hans rettferd».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 28,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Om det kjem hungersnaud i landet, pest, kornbrann eller mjøldogg, grashopper eller andre skadeinsekt, eller om fiendane deira kringset dei i byane deira – kva plage eller sjukdom det enn er –",
+   "type": "grammar",
+   "reason": "«kringsett» er perfektum partisipp, men setninga krev presens. Presens av «kringsetja» er «kringset».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 30,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "så høyr du frå himmelen der du bur, og tilgjev! Gjev kvar ein etter alle hans vegar, du som kjenner hjartet hans. For du åleine kjenner hjarta til menneskeborna.",
+   "type": "grammar",
+   "reason": "«menneskeborni» har ei gammal bøying på -i som ikkje lenger er tillaten i nynorsk. Rett form er «menneskeborna».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 39: «hjelpe dem til sin rett» → «hjelpe dem til deres rett»: «Sin» kan ikke vise tilbake til objektet «dem» når subjektet er «du»; det skal være «deres»."
+ ],
+ "appliedAt": "2026-12-28T14:53:27.404Z",
+ "appliedSignature": "724988c567119eba"
+}

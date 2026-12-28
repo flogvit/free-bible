@@ -1,0 +1,161 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:22:29.079Z",
+ "signature": "98293067cf0af35b",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 10,
+    "quote": "tatt bort fra vingårdene",
+    "replacement": "tatt bort fra frukthagen",
+    "type": "error",
+    "reason": "Hebraisk «karmel» betyr frukthage eller fruktbar mark, ikke vingård; vingårdene (keramim) nevnes først i neste ledd."
+   },
+   {
+    "text": "nb",
+    "verseId": 10,
+    "quote": "bort fra vingårdene",
+    "replacement": "bort fra frukthagene",
+    "type": "error",
+    "reason": "Grunnteksten har «karmel» (frukthage, fruktbar mark) her, ikke vingårder, som først nevnes i neste ledd."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "storlåten hans",
+    "replacement": "storlætet hans",
+    "type": "grammar",
+    "reason": "«Storlåten» er eit adjektiv og kan ikkje stå som substantiv her; substantivet heiter «storlæte» (n.)."
+   },
+   {
+    "verseId": 9,
+    "quote": "gret eg",
+    "replacement": "græt eg",
+    "type": "error",
+    "reason": "«Gret» er preteritum, men grunnteksten har imperfektum (אבכה) om gråt som går føre seg no, slik «væter» i same verset òg viser."
+   },
+   {
+    "verseId": 12,
+    "quote": "Når Moab slit seg ut",
+    "replacement": "Når Moab syner seg, når han slit seg ut",
+    "type": "error",
+    "reason": "Leddet כי נראה («når han syner seg») er utelate i omsetjinga."
+   },
+   {
+    "verseId": 12,
+    "quote": "makte",
+    "replacement": "makta",
+    "type": "grammar",
+    "reason": "Infinitiven har e-ending, medan teksten elles bruker a-infinitiv (vera, jamra, sukka), og rettskrivinga krev konsekvent bruk."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "redet",
+    "replacement": "reiret",
+    "type": "grammar",
+    "reason": "«Rede» om fuglebol er bokmål; på nynorsk heiter det «reir»."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "ein trone bli grunnfest i nåde, og på han",
+    "replacement": "ei trone bli grunnfest i nåde, og på henne",
+    "type": "grammar",
+    "reason": "«Trone» er hokjønn på nynorsk, så artikkelen og pronomenet må vera hokjønn."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "storlåten hans",
+    "replacement": "byrgskapen hans",
+    "type": "grammar",
+    "reason": "«Storlåten» er eit adjektiv og kan ikkje brukast som substantiv her."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "gret eg",
+    "replacement": "græt eg",
+    "type": "error",
+    "reason": "«Gret» er preteritum, men grunnteksten har ei handling i notid/framtid; presens heiter «græt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "Når Moab slit seg ut",
+    "replacement": "Når Moab syner seg, når han slit seg ut",
+    "type": "error",
+    "reason": "Leddet «når Moab syner seg» (ki-nir'a) i grunnteksten er utelate."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 10,
+   "confirmed": [
+    2
+   ],
+   "verse": "Glede og fryd er tatt bort fra frukthagene. I vingårdene synges det ikke mer, det høres ingen jubel. Ingen tråkker vin i pressene. Jeg har gjort slutt på gledesropet.",
+   "type": "error",
+   "reason": "Det sto «tatt bort fra vingårdene», men grunnteksten har her «karmel», som betyr frukthage eller fruktbar mark. Vingårdene nevnes først i neste ledd.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    4
+   ],
+   "verse": "Då skal ei trone bli grunnfest i nåde, og på trona skal det sitja ein i truskap, i Davids telt, ein som dømer og søkjer rett og er snøgg til rettferd.",
+   "type": "grammar",
+   "reason": "Det stod «ein trone» og «på han», men «trone» er hokjønn på nynorsk. Difor heiter det «ei trone», og «på han» er retta til «på trona».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    5
+   ],
+   "verse": "Vi har høyrt om Moabs hovmod, kor ovleg stort det er, om storlætet hans og ovmotet og vreiden. Tomt skryt er det!",
+   "type": "grammar",
+   "reason": "Det stod «storlåten hans», men «storlåten» er eit adjektiv og kan ikkje stå som substantiv her. Substantivet heiter «storlæte», i bunden form «storlætet».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Difor græt eg med Jasers gråt over vintreet i Sibma. Eg væter deg med tårene mine, Hesjbon og Elale! For over frukthaustinga di og kornhaustinga di har kampropet falle.",
+   "type": "error",
+   "reason": "Det stod «gret eg», som er fortid, men i grunnteksten går gråten føre seg no, slik «væter» i same verset òg viser. Notidsforma er «græt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    9,
+    11
+   ],
+   "verse": "Og det skal skje: Når Moab syner seg, når han slit seg ut på offerhaugen og går til heilagdomen sin for å be, skal han ikkje makte noko.",
+   "type": "error",
+   "reason": "Det stod berre «Når Moab slit seg ut», og leddet «når Moab syner seg» i grunnteksten var utelate. No er det teke med.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 10: «tatt bort fra vingårdene» → «tatt bort fra frukthagen»: Hebraisk «karmel» betyr frukthage eller fruktbar mark, ikke vingård; vingårdene (keramim) nevnes først i neste ledd.",
+  "nn 2: «redet» → «reiret»: «Rede» om fuglebol er bokmål; på nynorsk heiter det «reir».",
+  "nn 6: «storlåten hans» → «byrgskapen hans»: «Storlåten» er eit adjektiv og kan ikkje brukast som substantiv her.",
+  "nn 12: «makte» → «makta»: Infinitiven har e-ending, medan teksten elles bruker a-infinitiv (vera, jamra, sukka), og rettskrivinga krev konsekvent bruk."
+ ],
+ "appliedAt": "2026-12-28T15:22:29.080Z",
+ "appliedSignature": "37dc7112d30cefac"
+}

@@ -1,0 +1,134 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:46:27.973Z",
+ "signature": "41e4215c202dfd48",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 4,
+    "quote": "mange horeri,",
+    "replacement": "mange horerier,",
+    "type": "grammar",
+    "reason": "Etter «mange» må substantivet stå i flertall, og flertallsformen av «horeri» er «horerier»."
+   },
+   {
+    "verseId": 15,
+    "quote": "Bli tallrike som gresshoppen, bli tallrike som gresshoppesvermen!",
+    "replacement": "Bli tallrik som gresshoppen, bli tallrik som gresshoppesvermen!",
+    "type": "grammar",
+    "reason": "Tiltalen er entall («deg», og entall i grunnteksten), så adjektivet må stå i entall."
+   },
+   {
+    "verseId": 17,
+    "quote": "som gresshoppesverm",
+    "replacement": "som en gresshoppesverm",
+    "type": "grammar",
+    "reason": "Den ubestemte artikkelen «en» mangler foran det tellelige substantivet «gresshoppesverm»."
+   },
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "Bli tallrike som gresshoppen,",
+    "replacement": "Bli tallrik som gresshoppen,",
+    "type": "grammar",
+    "reason": "Oppfordringen er rettet til én («deg», entall i grunnteksten), så adjektivet må stå i entall."
+   },
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "bli tallrike som gresshoppesvermen",
+    "replacement": "bli tallrik som gresshoppesvermen",
+    "type": "grammar",
+    "reason": "Oppfordringen er rettet til én («deg», entall i grunnteksten), så adjektivet må stå i entall."
+   },
+   {
+    "text": "nb",
+    "verseId": 17,
+    "quote": "som gresshoppesverm som",
+    "replacement": "som gresshoppesvermer som",
+    "type": "grammar",
+    "reason": "«Sverm» er et tellelig hankjønnsord og kan ikke stå i ubestemt entall uten artikkel; her kreves flertall «gresshoppesvermer»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 12,
+    "quote": "tidlege fiken",
+    "replacement": "tidlege fikenar",
+    "type": "grammar",
+    "reason": "«Fiken» er hankjønn og heiter «fikenar» i ubunden form fleirtal på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "Ho er full",
+    "replacement": "Han er full",
+    "type": "grammar",
+    "reason": "«By» er hankjønn på nynorsk, så «blodbyen» må vises til med «han», ikke «ho»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "ho slepper",
+    "replacement": "han slepper",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «blodbyen», som er hankjønn og skal ha «han»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    2,
+    3,
+    4
+   ],
+   "verse": "Der skal ilden fortære deg, sverdet skal utrydde deg, det skal fortære deg som gresshopper. Bli tallrik som gresshoppen, bli tallrik som gresshoppesvermen!",
+   "type": "grammar",
+   "reason": "«Bli tallrike» sto i flertall, men byen tiltales i entall som «deg» i samme vers. Adjektivet må derfor være «tallrik».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 17,
+   "confirmed": [
+    5
+   ],
+   "verse": "Dine voktere er som gresshopper, dine offiserer som en gresshoppesverm som slår seg ned på steingjerdene en kald dag. Når solen stiger, flyr de bort, og ingen vet hvor de blir av.",
+   "type": "grammar",
+   "reason": "I «som gresshoppesverm som slår seg ned» manglet artikkelen «en» foran et tellelig substantiv i entall.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Ve over blodbyen! Han er full av løgn og rov, han slepper aldri byttet.",
+   "type": "grammar",
+   "reason": "«Ho er full» og «ho slepper» viste til «blodbyen», men «by» er hankjønn på nynorsk. Pronomenet må då vera «han».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    9
+   ],
+   "verse": "Alle festningane dine er som fikentre med tidlege fikenar – når dei blir rista, fell dei rett i munnen på den som et.",
+   "type": "grammar",
+   "reason": "I «tidlege fiken» stod substantivet i eintal etter eit adjektiv i fleirtal. «Fiken» er hankjønn og heiter «fikenar» i fleirtal.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 4: «mange horeri,» → «mange horerier,»: Etter «mange» må substantivet stå i flertall, og flertallsformen av «horeri» er «horerier».",
+  "nb 17: «som gresshoppesverm som» → «som gresshoppesvermer som»: «Sverm» er et tellelig hankjønnsord og kan ikke stå i ubestemt entall uten artikkel; her kreves flertall «gresshoppesvermer»."
+ ],
+ "appliedAt": "2026-12-28T15:46:27.974Z",
+ "appliedSignature": "4aba685d275e5ca1"
+}

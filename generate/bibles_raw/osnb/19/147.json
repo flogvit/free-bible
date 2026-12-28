@@ -105,13 +105,20 @@
     "bookId": 19,
     "chapterId": 147,
     "verseId": 17,
-    "text": "Han kaster sin hagl som brødbiter. Hvem kan holde stand mot hans kulde?",
+    "text": "Han kaster sitt hagl som brødbiter. Hvem kan holde stand mot hans kulde?",
     "versions": [
       {
         "text": "Han kaster sin is som brødstykker. Hvem kan stå for hans kulde?",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "קַרְחוֹ refererer primært til hagl/is-stykker, og כְפִתִּים betyr 'biter/stykker' (av brød). 'Brødbiter' er mer idiomatisk norsk enn 'brødstykker'. Også 'holde stand mot' er mer naturlig norsk enn 'stå for'."
+      },
+      {
+        "text": "Han kaster sin hagl som brødbiter. Hvem kan holde stand mot hans kulde?",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Hagl» er intetkjønn, så «sin hagl» var feil bøyning. Det skal hete «sitt hagl».",
+        "alternative": false
       }
     ]
   },
@@ -119,7 +126,16 @@
     "bookId": 19,
     "chapterId": 147,
     "verseId": 18,
-    "text": "Han sender sitt ord og smelter det, han lar sin vind blåse, og vannet strømmer."
+    "text": "Han sender sitt ord og smelter dem, han lar sin vind blåse, og vannet strømmer.",
+    "versions": [
+      {
+        "text": "Han sender sitt ord og smelter det, han lar sin vind blåse, og vannet strømmer.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har flertall, «smelter dem», om snøen, rimet og haglet i versene foran. Med «smelter det» så det ut som om Gud smelter sitt eget ord.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 19,

@@ -1,0 +1,124 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:22:39.240Z",
+ "signature": "72876c0f973478cd",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "Så ropte vokteren:",
+    "replacement": "Så ropte vokteren som en løve:",
+    "type": "error",
+    "reason": "Grunnteksten her har אַרְיֵה («løve»), som er utelatt; «vokteren» alene svarer bare til en annen lesemåte (Qumran: «den som så»)."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "Kringsett, Media!",
+    "replacement": "Kringset, Media!",
+    "type": "grammar",
+    "reason": "Imperativ av «kringsetja» er «kringset» på nynorsk; «-sett» er bokmålsforma."
+   },
+   {
+    "verseId": 4,
+    "quote": "har overvelde meg",
+    "replacement": "har overvelda meg",
+    "type": "grammar",
+    "reason": "Perfektum partisipp av «overvelda» er «overvelda», ikkje «overvelde»."
+   },
+   {
+    "verseId": 10,
+    "quote": "mi treskjegolv",
+    "replacement": "mitt treskjegolv",
+    "type": "grammar",
+    "reason": "«Golv» er inkjekjønn, så eigedomsordet må vera «mitt»."
+   },
+   {
+    "verseId": 13,
+    "quote": "karavaner",
+    "replacement": "karavanar",
+    "type": "grammar",
+    "reason": "«Karavane» er hankjønn og heiter «karavanar» i fleirtal på nynorsk; «karavaner» er bokmål."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "Kringsett",
+    "replacement": "Kringset",
+    "type": "grammar",
+    "reason": "Imperativ av «kringsetja» heter «kringset» på nynorsk; «-sett» er bokmålsform (jf. «set ut» i vers 5)."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "har overvelde meg",
+    "replacement": "har overvelda meg",
+    "type": "grammar",
+    "reason": "Perfektum partisipp av «overvelda» heter «overvelda», ikke «overvelde»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "mi treskjegolv",
+    "replacement": "mitt treskjegolv",
+    "type": "grammar",
+    "reason": "«Golv» er intetkjønn, så eiendomsordet må være «mitt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "karavaner",
+    "replacement": "karavanar",
+    "type": "grammar",
+    "reason": "«Karavane» er hankjønn og heter «karavanar» i flertall på nynorsk; «karavaner» er bokmål."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 4,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Hjarta mitt flakkar, redsle har overvelda meg. Skumringa eg lengta etter, har vorte til skrekk for meg.",
+   "type": "grammar",
+   "reason": "«har overvelde» var feil bøying: «overvelde» er infinitiv, og etter «har» må det stå perfektum partisipp, «overvelda».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Du mitt sundtreska folk, barn av mitt treskjegolv! Det eg har høyrt frå Herren over hærskarane, Israels Gud, det har eg kunngjort for dykk.",
+   "type": "grammar",
+   "reason": "«mi treskjegolv» hadde feil kjønn: «golv» er inkjekjønn, så det må heita «mitt treskjegolv».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Bodskap om Arabia: I krattskogen i Arabia må de overnatta, de karavanar frå Dedan.",
+   "type": "grammar",
+   "reason": "«karavaner» er bokmålsform. På nynorsk er ordet hankjønn og heiter «karavanar» i fleirtal.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 8: «Så ropte vokteren:» → «Så ropte vokteren som en løve:»: Grunnteksten her har אַרְיֵה («løve»), som er utelatt; «vokteren» alene svarer bare til en annen lesemåte (Qumran: «den som så»).",
+  "nn 2: «Kringsett, Media!» → «Kringset, Media!»: Imperativ av «kringsetja» er «kringset» på nynorsk; «-sett» er bokmålsforma.",
+  "nn 2: «Kringsett» → «Kringset»: Imperativ av «kringsetja» heter «kringset» på nynorsk; «-sett» er bokmålsform (jf. «set ut» i vers 5)."
+ ],
+ "appliedAt": "2026-12-28T15:22:39.241Z",
+ "appliedSignature": "05026c4a5f39f6fb"
+}

@@ -104,11 +104,18 @@
     "bookId": 21,
     "chapterId": 9,
     "verseId": 11,
-    "text": "Eg vende meg og såg under sola: Det er ikkje dei raske som vinn løpet, og ikkje dei sterke som vinn krigen. Dei vise får ikkje alltid brød, dei kloke ikkje alltid rikdom, og dei kunnige ikkje alltid velvilje. For tid og hendingar råkar dei alle.",
+    "text": "Eg vende meg og såg under sola: Det er ikkje dei raske som vinn løpet, og ikkje dei sterke som vinn krigen. Det er ikkje dei vise som får brød, ikkje dei kloke som får rikdom, og ikkje dei kunnige som får velvilje. For tid og hendingar råkar dei alle.",
     "versions": [
       {
         "text": "Eg såg på nytt under sola: Det er ikkje dei raske som vinn løpet, og ikkje dei sterke som vinn krigen. Dei vise får ikkje alltid brød, dei kloke ikkje alltid rikdom, og dei kunnige ikkje alltid velvilje. For tid og hendingar råkar dei alle.",
         "explanation": "שַׁבְתִּי betyr bokstaveleg 'eg vende meg (tilbake)'. 'Eg vende meg og såg' er ei meir presis attgjeving av det hebraiske uttrykket שַׁבְתִּי וְרָאֹה, som er ein vanleg idiomatisk konstruksjon i Forkynnaren."
+      },
+      {
+        "text": "Eg vende meg og såg under sola: Det er ikkje dei raske som vinn løpet, og ikkje dei sterke som vinn krigen. Dei vise får ikkje alltid brød, dei kloke ikkje alltid rikdom, og dei kunnige ikkje alltid velvilje. For tid og hendingar råkar dei alle.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Ikkje alltid» stod tre gonger, men grunnteksten har ikkje noko ord for «alltid». Han har den same reine nektinga i alle fem ledda.",
+        "alternative": true
       }
     ]
   },
@@ -134,7 +141,16 @@
     "bookId": 21,
     "chapterId": 9,
     "verseId": 14,
-    "text": "Det var ein liten by med få folk i. Ein mektig konge kom mot henne, kringsette henne og bygde store beleiringsvollar mot henne."
+    "text": "Det var ein liten by med få folk i. Ein mektig konge kom mot han, kringsette han og bygde store beleiringsvollar mot han.",
+    "versions": [
+      {
+        "text": "Det var ein liten by med få folk i. Ein mektig konge kom mot henne, kringsette henne og bygde store beleiringsvollar mot henne.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Henne» viste til «ein liten by», men «by» er hankjønn på nynorsk. Pronomenet skal difor vera «han».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 21,
@@ -152,13 +168,20 @@
     "bookId": 21,
     "chapterId": 9,
     "verseId": 17,
-    "text": "Orda til dei vise, sagt i ro, blir meir høyrde enn skriket frå ein herskar mellom dårar.",
+    "text": "Orda til dei vise, sagde i ro, blir meir høyrde enn skriket frå ein herskar mellom dårar.",
     "versions": [
       {
         "text": "Orda til dei vise, sagt i ro, blir høyrde betre enn ropet frå ein herskar mellom dårar.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske זַעֲקַת betyr 'skrik/rop', men har ein sterkare intensitet enn berre 'rop'. 'Skriket' gjev ein betre kontrast til 'i ro'. 'Blir meir høyrde' er ei meir presis attgjeving av den komparative konstruksjonen."
+      },
+      {
+        "text": "Orda til dei vise, sagt i ro, blir meir høyrde enn skriket frå ein herskar mellom dårar.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Sagt i ro» stod i eintal, men partisippet skal samsvara med fleirtalsordet «orda», slik «høyrde» gjer i same verset. Difor «sagde».",
+        "alternative": false
       }
     ]
   },

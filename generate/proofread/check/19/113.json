@@ -1,0 +1,61 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:12:32.529Z",
+ "signature": "639beeeecbf23234",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 5,
+    "quote": "Gud? Han som",
+    "replacement": "Gud, han som",
+    "type": "grammar",
+    "reason": "Spørsmålet går over vers 5–6 og avsluttes med spørsmålstegn i vers 6, så spørsmålstegnet midt i vers 5 bryter setningen og gjør leddet «han som troner …» til et løsrevet, nytt spørsmål."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "Lovsyng Herren, de tenarar",
+    "replacement": "Lovsyng, de Herrens tenarar",
+    "type": "error",
+    "reason": "Grunnteksten har genitivssambandet «Herrens tenarar» (עַבְדֵי יְהוָה), men omsetjinga gjer Herren til objekt og let tenarane stå utan «Herrens»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "Lovsyng Herren, de tenarar",
+    "replacement": "Lovsyng, de Herrens tenarar",
+    "type": "error",
+    "reason": "Grunnteksten har «Herrens tenarar» (עַבְדֵי יְהוָה) som tiltale, men omsetjinga gjer Herren til objekt og let tenarane stå utan å seia kven dei tener."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 5,
+   "confirmed": [
+    1
+   ],
+   "verse": "Hvem er som Herren vår Gud, han som troner i det høye,",
+   "type": "grammar",
+   "reason": "Spørsmålet går over vers 5 og 6 og slutter med spørsmålstegn i vers 6. Spørsmålstegnet i «Gud? Han som troner» delte setningen og gjorde resten til et løsrevet spørsmål.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Halleluja! Lovsyng, de Herrens tenarar, lovsyng Herrens namn!",
+   "type": "error",
+   "reason": "Grunnteksten talar til «Herrens tenarar». «Lovsyng Herren, de tenarar» gjorde Herren til objekt og sa ikkje kven tenarane høyrer til.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:12:32.545Z",
+ "appliedSignature": "48ef32c817472571"
+}

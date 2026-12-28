@@ -177,13 +177,20 @@
     "bookId": 13,
     "chapterId": 24,
     "verseId": 26,
-    "text": "Meraris sønner var Mahli og Musji. Jaasijas sønner: hans sønn Beno.",
+    "text": "Meraris sønner var Mahli og Musji. Jaasijas sønner: Beno.",
     "versions": [
       {
         "text": "Meraris sønner var Mahli og Musji. Jaasijas sønn var hans sønn Beno.",
         "type": "error",
         "severity": "major",
         "explanation": "'בְּנֵי' er flertall 'sønner', ikke entall 'sønn'. Dessuten er 'בְנוֹ' (beno) her trolig et egennavn 'Beno' (som betyr 'hans sønn'), og teksten lister dette som etterkommere av Jaasija. Formuleringen 'Jaasijas sønn var hans sønn Beno' er forvirrende og upresist."
+      },
+      {
+        "text": "Meraris sønner var Mahli og Musji. Jaasijas sønner: hans sønn Beno.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "I «hans sønn Beno» var ett hebraisk ord oversatt to ganger, både som «hans sønn» og som navnet Beno. Grunnteksten har ordet bare én gang.",
+        "alternative": false
       }
     ]
   },

@@ -1,0 +1,180 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:00:56.539Z",
+ "signature": "345527dedf0d5de5",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 3,
+    "quote": "overilet",
+    "replacement": "overilte",
+    "type": "grammar",
+    "reason": "Adjektivet må stå i flertall fordi det retter seg etter «mine ord»."
+   },
+   {
+    "verseId": 23,
+    "quote": "Eller: Redd meg fra fiendens hånd, og løs meg ut fra voldsmennenes grep?",
+    "replacement": "Eller: «Redd meg fra fiendens hånd, og løs meg ut fra voldsmennenes grep»?",
+    "type": "grammar",
+    "reason": "Anførselstegnene mangler rundt den direkte talen, som fortsetter sitatene i vers 22."
+   },
+   {
+    "text": "nb",
+    "verseId": 16,
+    "quote": "over dem smelter snøen bort",
+    "replacement": "i dem skjuler snøen seg",
+    "type": "error",
+    "reason": "Grunnteksten sier at snøen skjuler seg i bekkene (יתעלם), ikke at den smelter bort."
+   },
+   {
+    "text": "nb",
+    "verseId": 23,
+    "quote": "Redd meg fra fiendens hånd, og løs meg ut fra voldsmennenes grep?",
+    "replacement": "«Redd meg fra fiendens hånd, og løs meg ut fra voldsmennenes grep»?",
+    "type": "grammar",
+    "reason": "Anførselstegnene mangler rundt den direkte talen, som fortsetter de siterte utsagnene i vers 22."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "katostplanta",
+    "replacement": "kattostplanta",
+    "type": "grammar",
+    "reason": "Skrivefeil: planta heiter «kattost» på norsk, med to t-ar."
+   },
+   {
+    "verseId": 20,
+    "quote": "vart gjort til skamme",
+    "replacement": "vart gjorde til skamme",
+    "type": "grammar",
+    "reason": "Partisippet av «gjera» skal samsvara med fleirtalssubjektet «dei»: «gjorde»."
+   },
+   {
+    "verseId": 21,
+    "quote": "er de vorte til inkje",
+    "replacement": "er de vortne til inkje",
+    "type": "grammar",
+    "reason": "Partisippet av det sterke verbet «verta» skal samsvara med fleirtalssubjektet «de»: «vortne»."
+   },
+   {
+    "verseId": 27,
+    "quote": "greva ei grav",
+    "replacement": "grava ei grav",
+    "type": "grammar",
+    "reason": "Infinitiven heiter «grava» i nynorsk rettskriving; «grev» er presensforma."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "vart gjort til skamme",
+    "replacement": "vart gjorde til skamme",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvarsbøyes i flertall etter «dei vart»: gjorde."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "er de vorte til",
+    "replacement": "er de vortne til",
+    "type": "grammar",
+    "reason": "Partisippet av «verta» skal samsvarsbøyes i flertall etter «er de»: vortne."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "ein mute",
+    "replacement": "ei mute",
+    "type": "grammar",
+    "reason": "«Mute» er hunkjønn på nynorsk og skal ha artikkelen «ei»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 3,
+   "confirmed": [
+    1
+   ],
+   "verse": "Da ville den være tyngre enn havets sand. Derfor har mine ord vært overilte.",
+   "type": "grammar",
+   "reason": "«overilet» sto i entall, men adjektivet retter seg etter flertallsordet «mine ord» og skal hete «overilte».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 23,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Eller: «Redd meg fra fiendens hånd, og løs meg ut fra voldsmennenes grep»?",
+   "type": "grammar",
+   "reason": "Anførselstegnene manglet rundt «Redd meg fra fiendens hånd, og løs meg ut fra voldsmennenes grep». Ordene fortsetter rekken av sitater fra vers 22.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    5
+   ],
+   "verse": "Kan ein eta smakslaus mat utan salt? Er det nokon smak i slimet frå kattostplanta?",
+   "type": "grammar",
+   "reason": "«katostplanta» var feil skrive. Planta heiter «kattost» på norsk, med to t-ar.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Dei vart skuffa fordi dei hadde vore så trygge; dei kom dit og vart gjorde til skamme.",
+   "type": "grammar",
+   "reason": "I «vart gjort til skamme» stod partisippet i eintal. Det skal rette seg etter fleirtalsordet «dei» og heite «gjorde».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "For no er de vortne til inkje for meg: De ser redsla og blir sjølve redde.",
+   "type": "grammar",
+   "reason": "I «er de vorte» stod partisippet i eintal. Det skal rette seg etter fleirtalsordet «de» og heite «vortne».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    10
+   ],
+   "verse": "Har eg sagt: 'Gjev meg noko,' eller: 'Betal ei mute for meg av rikdomen dykkar'?",
+   "type": "grammar",
+   "reason": "«ein mute» hadde feil kjønn. «Mute» er hokjønn og skal ha artikkelen «ei».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 27,
+   "confirmed": [
+    11
+   ],
+   "verse": "De ville til og med kasta dykk over den farlause og grava ei grav for venen dykkar.",
+   "type": "grammar",
+   "reason": "«greva» er ikkje ei rett infinitivsform. Verbet heiter «grava» på nynorsk.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 16: «over dem smelter snøen bort» → «i dem skjuler snøen seg»: Grunnteksten sier at snøen skjuler seg i bekkene (יתעלם), ikke at den smelter bort."
+ ],
+ "appliedAt": "2026-12-28T15:00:56.558Z",
+ "appliedSignature": "90e870861a42c0aa"
+}

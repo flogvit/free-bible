@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:02:35.835Z",
+ "signature": "cced628f21bb103c",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "stegane mine",
+    "replacement": "stega mine",
+    "type": "grammar",
+    "reason": "«Steg» er inkjekjønn på nynorsk, så bunden form fleirtal er «stega», ikkje «stegane»."
+   },
+   {
+    "verseId": 6,
+    "quote": "berget aust ut",
+    "replacement": "berget auste ut",
+    "type": "grammar",
+    "reason": "Preteritum av «ausa» er «auste»; «aust» er perfektum partisipp."
+   },
+   {
+    "verseId": 19,
+    "quote": "doggen",
+    "replacement": "dogga",
+    "type": "grammar",
+    "reason": "«Dogg» er hokjønn på nynorsk, så bunden form eintal er «dogga»."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "berget aust ut",
+    "replacement": "berget auste ut",
+    "type": "grammar",
+    "reason": "Preteritum av «ausa» er «auste»; «aust» er perfektum partisipp."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "doggen",
+    "replacement": "dogga",
+    "type": "grammar",
+    "reason": "«Dogg» er hunkjønn på nynorsk og heter «dogga» i bestemt form."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    1,
+    2,
+    3
+   ],
+   "verse": "Då vaska eg stega mine i smør, og berget auste ut oljestraumar for meg.",
+   "type": "grammar",
+   "reason": "«Steg» er inkjekjønn, så bunden form fleirtal er «stega», ikkje «stegane». Preteritum av «ausa» er «auste»; «aust» er perfektum partisipp.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 19: «doggen» → «dogga»: «Dogg» er hokjønn på nynorsk, så bunden form eintal er «dogga».",
+  "nn 19: «doggen» → «dogga»: «Dogg» er hunkjønn på nynorsk og heter «dogga» i bestemt form."
+ ],
+ "appliedAt": "2026-12-28T15:02:35.837Z",
+ "appliedSignature": "612d397a72d386d9"
+}

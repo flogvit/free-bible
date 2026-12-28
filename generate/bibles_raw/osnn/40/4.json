@@ -89,13 +89,20 @@
     "bookId": 40,
     "chapterId": 4,
     "verseId": 12,
-    "text": "Då Jesus fekk høyra at Johannes var arrestert, drog han til Galilea.",
+    "text": "Då Jesus fekk høyra at Johannes var arrestert, drog han attende til Galilea.",
     "versions": [
       {
         "text": "Då Jesus fekk høyra at Johannes var sett i fengsel, drog han til Galilea.",
         "type": "error",
         "severity": "minor",
         "explanation": "παρεδόθη tyder 'vart overgjeven/arrestert', ikkje nødvendigvis 'sett i fengsel'. Å seia 'sett i fengsel' legg til meir enn grunnteksten seier. 'Arrestert' er nærare originalen og dekkjer det greske ordet betre."
+      },
+      {
+        "text": "Då Jesus fekk høyra at Johannes var arrestert, drog han til Galilea.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«drog han til Galilea» fekk ikkje fram at Jesus drog seg attende, slik det greske ordet «ἀνεχώρησεν» seier.",
+        "alternative": true
       }
     ]
   },
@@ -127,13 +134,20 @@
     "bookId": 40,
     "chapterId": 4,
     "verseId": 16,
-    "text": "Det folket som sat i mørker, har sett eit stort lys, og for dei som sat i dødens land og skugge, har lyset rent opp.»",
+    "text": "Det folket som sat i mørker, har sett eit stort lys, og for dei som sat i dødens land og skugge, har lyset runne opp.»",
     "versions": [
       {
         "text": "Det folket som sat i mørker, har sett eit stort lys, og for dei som sat i dødsrikets land og skugge, har lyset rent opp.»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "σκιᾷ θανάτου tyder 'dødens skugge' og χώρᾳ er 'land/område'. Uttrykket er 'dødens land og skugge' (jf. Jes 9,2), ikkje 'dødsrikets land og skugge'. 'Dødsriket' (ᾅδης/sheol) er eit anna omgrep. 'Dødens land og skugge' er meir korrekt."
+      },
+      {
+        "text": "Det folket som sat i mørker, har sett eit stort lys, og for dei som sat i dødens land og skugge, har lyset rent opp.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«har lyset rent opp» hadde feil verbform. Når lyset sjølv renn opp, er verbet sterkt (renn, rann, har runne), medan «rent» høyrer til det svake verbet.",
+        "alternative": false
       }
     ]
   },

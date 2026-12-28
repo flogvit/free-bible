@@ -1,0 +1,162 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:35:10.759Z",
+ "signature": "ca423c1abbe90e32",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 25,
+    "quote": "fra hvelvingen over hodene deres",
+    "replacement": "ovenfra, over hvelvingen som var over hodene deres",
+    "type": "error",
+    "reason": "Grunnteksten (מֵעַל לָרָקִיעַ) sier at røsten kom fra oven, over hvelvingen, ikke fra selve hvelvingen."
+   },
+   {
+    "text": "nb",
+    "verseId": 28,
+    "quote": "synet av Herrens herlighet",
+    "replacement": "synet av det som lignet Herrens herlighet",
+    "type": "error",
+    "reason": "Ordet דְּמוּת («likhet, bilde») er utelatt; originalen sier at han så noe som lignet Herrens herlighet."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 22,
+    "quote": "ein kvelving",
+    "replacement": "ei kvelving",
+    "type": "grammar",
+    "reason": "«Kvelving» er hokjønn på nynorsk (jf. «kvelvinga» i vers 23, 25 og 26), så artikkelen skal vere «ei»."
+   },
+   {
+    "verseId": 25,
+    "quote": "frå kvelvinga",
+    "replacement": "frå oversida av kvelvinga",
+    "type": "error",
+    "reason": "Hebraisk מֵעַל לָרָקִיעַ seier at lyden kom ovanfrå, frå over kvelvinga, ikkje frå sjølve kvelvinga."
+   },
+   {
+    "verseId": 26,
+    "quote": "ein trone av safirstein",
+    "replacement": "ei trone av safirstein",
+    "type": "grammar",
+    "reason": "«Trone» er hokjønn på nynorsk, så artikkelen skal vere «ei»."
+   },
+   {
+    "verseId": 26,
+    "quote": "det som likna ein trone",
+    "replacement": "det som likna ei trone",
+    "type": "grammar",
+    "reason": "«Trone» er hokjønn på nynorsk, så artikkelen skal vere «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "menneskeandlet framme",
+    "replacement": "menneskeandlet",
+    "type": "error",
+    "reason": "«framme» er lagt til; originalen seier ikkje kvar menneskeandletet var."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "ørneandlet bak",
+    "replacement": "ørneandlet",
+    "type": "error",
+    "reason": "«bak» er lagt til; originalen seier ikkje kvar ørneandletet var."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "ein kvelving",
+    "replacement": "ei kvelving",
+    "type": "grammar",
+    "reason": "«Kvelving» er hokjønn på nynorsk, så artikkelen skal vere «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "som eld omslutta av glans",
+    "replacement": "omslutta av eld",
+    "type": "error",
+    "reason": "Originalen har eld rundt omkring her; glansen er ikkje nemnd før i slutten av verset."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 25,
+   "confirmed": [
+    1
+   ],
+   "verse": "Det lød en røst ovenfra, over hvelvingen som var over hodene deres. Når de stanset, senket de vingene.",
+   "type": "error",
+   "reason": "«Fra hvelvingen» sa at røsten kom fra selve hvelvingen. Grunnteksten sier at den kom ovenfra, over hvelvingen.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 28,
+   "confirmed": [
+    2
+   ],
+   "verse": "Som regnbuen i skyene på en regnværsdag, slik så stråleglansen ut rundt omkring. Dette var synet av det som lignet Herrens herlighet. Da jeg så det, falt jeg ned på mitt ansikt og hørte en røst som talte.",
+   "type": "error",
+   "reason": "«Synet av Herrens herlighet» utelot ordet for «likhet» i grunnteksten. Der står det at Esekiel så noe som lignet Herrens herlighet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Andleta deira såg slik ut: Alle fire hadde eit menneskeandlet, eit løveandlet på høgre sida, eit okseandlet på venstre sida og eit ørneandlet.",
+   "type": "error",
+   "reason": "Orda «framme» og «bak» var lagde til. Grunnteksten seier berre kvar løveandletet og okseandletet var, ikkje kvar menneskeandletet og ørneandletet var.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    7
+   ],
+   "verse": "Det kom ein lyd ovanfrå, over kvelvinga som var over hovuda deira. Når dei stansa, let dei vengene siga ned.",
+   "type": "error",
+   "reason": "«Frå kvelvinga» sa at lyden kom frå sjølve kvelvinga. Grunnteksten seier at han kom ovanfrå, over kvelvinga.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 26,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Over kvelvinga som var over hovuda deira, var det noko som likna ei trone av safirstein. Og på det som likna ei trone, sat ein som såg ut som eit menneske, høgt der oppe.",
+   "type": "grammar",
+   "reason": "«Trone» er hokjønn på nynorsk. Difor skal det heite «ei trone», ikkje «ein trone».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 27,
+   "confirmed": [
+    10
+   ],
+   "verse": "Eg såg noko som likna skinande metall, omslutta av eld rundt omkring, frå det som såg ut som hoftene og oppover. Og frå det som såg ut som hoftene og nedover, såg eg noko som likna eld med ein stråleglans rundt omkring.",
+   "type": "error",
+   "reason": "I «som eld omslutta av glans» var «glans» lagt til. Grunnteksten nemner berre eld her, og glansen kjem først i slutten av verset.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 22: «ein kvelving» → «ei kvelving»: «Kvelving» er hokjønn på nynorsk (jf. «kvelvinga» i vers 23, 25 og 26), så artikkelen skal vere «ei».",
+  "nn 22: «ein kvelving» → «ei kvelving»: «Kvelving» er hokjønn på nynorsk, så artikkelen skal vere «ei»."
+ ],
+ "appliedAt": "2026-12-28T15:35:10.765Z",
+ "appliedSignature": "10c8e399a2a4cc87"
+}

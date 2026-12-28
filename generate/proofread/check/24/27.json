@@ -1,0 +1,171 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:31:23.393Z",
+ "signature": "0e75cb8540e31f7a",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 18,
+    "quote": "Juda konges palass",
+    "replacement": "Judas konges palass",
+    "type": "grammar",
+    "reason": "Genitivs-s mangler i «Juda»; det skal være «Judas konges», slik det ellers står «Judas konge» og «Babels konges»."
+   },
+   {
+    "verseId": 21,
+    "quote": "Juda konges palass",
+    "replacement": "Judas konges palass",
+    "type": "grammar",
+    "reason": "Genitivs-s mangler i «Juda»; det skal være «Judas konges», slik det ellers står «Judas konge» og «Babels konges»."
+   },
+   {
+    "text": "nb",
+    "verseId": 16,
+    "quote": "ordene til profetene som",
+    "replacement": "ordene til profetene deres som",
+    "type": "error",
+    "reason": "Eiendomsordet «deres» mangler; grunnteksten har «profetene deres» (נְבִיאֵיכֶם)."
+   },
+   {
+    "text": "nb",
+    "verseId": 18,
+    "quote": "Juda konges palass",
+    "replacement": "Judas konges palass",
+    "type": "grammar",
+    "reason": "Genitivs-s mangler i «Juda»; det heter «Judas konge», slik det står ellers i kapitlet."
+   },
+   {
+    "text": "nb",
+    "verseId": 21,
+    "quote": "Juda konges palass",
+    "replacement": "Judas konges palass",
+    "type": "grammar",
+    "reason": "Genitivs-s mangler i «Juda»; det heter «Judas konge», slik det står ellers i kapitlet."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "draumetydararane",
+    "replacement": "draumetydarane",
+    "type": "grammar",
+    "reason": "Feil bøying: bunden form fleirtal av «draumetydar» er «draumetydarane»."
+   },
+   {
+    "verseId": 9,
+    "quote": "varseltydararane",
+    "replacement": "varseltydarane",
+    "type": "grammar",
+    "reason": "Feil bøying: bunden form fleirtal av «varseltydar» er «varseltydarane»."
+   },
+   {
+    "verseId": 19,
+    "quote": "vognsokklane",
+    "replacement": "vognsoklane",
+    "type": "grammar",
+    "reason": "Skrivefeil: «sokkel» har enkel k i fleirtal, «soklane»."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "til den eg finn det rett",
+    "replacement": "til den eg finn det rett å gje henne til",
+    "type": "grammar",
+    "reason": "Relativsetninga er ufullstendig: «den» manglar ein funksjon i setninga utan «å gje henne til»."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "kara i Herrens hus",
+    "replacement": "kara frå Herrens hus",
+    "type": "error",
+    "reason": "Kara er i Babel og skal førast tilbake, så «i Herrens hus» gjev feil meining; det gjeld kara som høyrer til huset."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 16,
+   "confirmed": [
+    1
+   ],
+   "verse": "Til prestene og hele dette folket talte jeg og sa: Så sier Herren: Hør ikke på ordene til profetene deres som profeterer for dere og sier: Se, gjenstandene fra Herrens hus skal snart bli ført tilbake fra Babel. For de profeterer løgn for dere.",
+   "type": "error",
+   "reason": "Det stod bare «profetene», men den hebraiske teksten har «profetene deres». Eiendomsordet var falt ut.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nb",
+   "verseId": 18,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Men hvis de er profeter og Herrens ord er hos dem, la dem da gå i forbønn hos Herren over hærskarene, så gjenstandene som er igjen i Herrens hus, i Judas konges palass og i Jerusalem, ikke blir ført til Babel.",
+   "type": "grammar",
+   "reason": "I «Juda konges palass» manglet genitivs-s i «Juda». Det heter «Judas konge», slik det står ellers i kapitlet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 21,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "ja, så sier Herren over hærskarene, Israels Gud, om gjenstandene som er igjen i Herrens hus, i Judas konges palass og i Jerusalem:",
+   "type": "grammar",
+   "reason": "I «Juda konges palass» manglet genitivs-s i «Juda». Det heter «Judas konge», slik det står ellers i kapitlet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    6
+   ],
+   "verse": "Eg har skapt jorda, menneska og dyra som er på jorda, med mi store kraft og min utstrekte arm. Og eg gjev henne til den eg vil.",
+   "type": "grammar",
+   "reason": "Setninga «til den eg finn det rett» var ufullstendig, for «den» hadde ingen funksjon i leddsetninga. Meininga er at Gud gjev jorda til den han sjølv vil.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Så høyr ikkje på profetane dykkar, spåmennene, draumetydarane, varseltydarane og trollmennene dykkar, som seier til dykk: De skal ikkje tena kongen av Babel.",
+   "type": "grammar",
+   "reason": "Formene «draumetydararane» og «varseltydararane» hadde ei staving for mykje. Bunden form fleirtal er «draumetydarane» og «varseltydarane».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    9
+   ],
+   "verse": "Til prestane og heile dette folket tala eg og sa: Så seier Herren: Høyr ikkje på orda til profetane dykkar som profeterer for dykk og seier: Sjå, kara frå Herrens hus skal no snart førast tilbake frå Babel. For det er løgn dei profeterer for dykk.",
+   "type": "error",
+   "reason": "«Kara i Herrens hus» sa at kara framleis stod i tempelet, men det er tale om kar som høyrer til huset og er førte til Babel. Difor skal det stå «frå Herrens hus».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    10
+   ],
+   "verse": "For så seier Herren over hærskarane om søylene, havet, vognsoklane og dei andre kara som er att i denne byen,",
+   "type": "grammar",
+   "reason": "«Vognsokklane» var feil skrive. «Sokkel» har enkel k i fleirtal: «soklane».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:31:23.394Z",
+ "appliedSignature": "0af5e6bd955ad744"
+}

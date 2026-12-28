@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:09:33.669Z",
+ "signature": "6007aeb67e4c5ecb",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 24,
+    "quote": "er blitt til skamme",
+    "replacement": "er blitne til skamme",
+    "type": "grammar",
+    "reason": "Partisippet av det sterke verbet «bli» skal samsvarsbøyast i fleirtal etter «vera» når subjektet er «dei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "mora sitt skaut",
+    "replacement": "skautet til mor mi",
+    "type": "error",
+    "reason": "Eigedomsordet «mi» manglar: grunnteksten har «mor mi» (אִמִּי), ikkje berre «mora»."
+   },
+   {
+    "text": "nn",
+    "verseId": 24,
+    "quote": "er blitt til skamme",
+    "replacement": "er blitte til skamme",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvarsbøyast i fleirtal etter «er» når subjektet er «dei»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    1
+   ],
+   "verse": "På deg har eg stødd meg frå mors liv. Du drog meg fram frå mor mi sitt skaut. Deg lovar eg alltid.",
+   "type": "error",
+   "reason": "Grunnteksten har «mor mi», men «mora sitt skaut» utelét eigedomsordet og kunne høyrast ut som mor til ein annan.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 24: «er blitt til skamme» → «er blitne til skamme»: Partisippet av det sterke verbet «bli» skal samsvarsbøyast i fleirtal etter «vera» når subjektet er «dei».",
+  "nn 24: «er blitt til skamme» → «er blitte til skamme»: Partisippet skal samsvarsbøyast i fleirtal etter «er» når subjektet er «dei»."
+ ],
+ "appliedAt": "2026-12-28T15:09:33.670Z",
+ "appliedSignature": "f5102cac0a6447ad"
+}

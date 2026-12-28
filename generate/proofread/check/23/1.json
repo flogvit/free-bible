@@ -1,0 +1,133 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:20:55.099Z",
+ "signature": "122a0e4c644e8592",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 7,
+    "quote": "det er lagt øde",
+    "replacement": "den er lagt øde",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «jorden» (hankjønn/hunkjønn, nettopp omtalt som «den») og må være «den», ikke «det»."
+   },
+   {
+    "verseId": 9,
+    "quote": "latt noen av oss overleve",
+    "replacement": "latt noen få av oss overleve",
+    "type": "error",
+    "reason": "Det hebraiske «kim'at» (bare noen få, en liten rest) er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 7,
+    "quote": "og det er lagt øde",
+    "replacement": "og den er lagt øde",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «jorden», som er hankjønn/felleskjønn og alt er omtalt som «den» i samme setning."
+   },
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "Herren, hærskarenes Gud,",
+    "replacement": "Herren over hærskarene",
+    "type": "error",
+    "reason": "Grunnteksten har bare «Herren Sebaot»; ordet «Gud» er lagt til."
+   },
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "noen av oss",
+    "replacement": "noen få av oss",
+    "type": "error",
+    "reason": "כִּמְעָט («noen få», «en liten rest») er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "heile hjarta er veikt",
+    "replacement": "heile hjartet er veikt",
+    "type": "grammar",
+    "reason": "Bunden form eintal av «hjarte» er «hjartet»; «hjarta» er bunden form fleirtal."
+   },
+   {
+    "verseId": 6,
+    "quote": "lena med olje",
+    "replacement": "lina med olje",
+    "type": "grammar",
+    "reason": "Feil ord: «lena» tyder å stø seg mot noko, medan verbet for å mjuka opp eller lindra er «lina»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "for Herren talar",
+    "replacement": "for Herren har tala",
+    "type": "error",
+    "reason": "Grunnteksten har fullført tid (דִּבֵּר, «har talt»), ikke presens."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "skrubbsår",
+    "replacement": "blåmerke",
+    "type": "error",
+    "reason": "חַבּוּרָה betyr blåmerke eller slagmerke, ikke skrubbsår."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "lena med olje",
+    "replacement": "lindra med olje",
+    "type": "grammar",
+    "reason": "«Lena» er feil ordform her; verbet for å lindre er «lindra» (eller «lina»)."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 7,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Landet deres ligger øde, byene deres er brent ned. Jorden deres – rett foran øynene deres fortærer fremmede den, og den er lagt øde som etter fremmedes ødeleggelse.",
+   "type": "grammar",
+   "reason": "«Det er lagt øde» viste til «jorden», som i samme setning er omtalt som «den». Pronomenet må derfor være «den».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 9,
+   "confirmed": [
+    3,
+    5
+   ],
+   "verse": "Hadde ikke Herren, hærskarenes Gud, latt noen få av oss overleve, ville vi blitt som Sodoma, vi ville lignet Gomorra.",
+   "type": "error",
+   "reason": "«Noen av oss» utelot det hebraiske ordet kim'at, som sier at det bare var en liten rest som overlevde. Derfor står det nå «noen få av oss».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    8,
+    9,
+    10
+   ],
+   "verse": "Frå fotsole til hovud finst det ikkje noko heilt – berre sår og blåmerke og opne sår. Dei er ikkje reinsa, ikkje forbundne og ikkje lindra med olje.",
+   "type": "error",
+   "reason": "«Skrubbsår» er sår etter skraping, men det hebraiske ordet tyder merke etter slag. «Lena» tyder å stø seg mot noko og var feil ord for å lindra med olje.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 9: «Herren, hærskarenes Gud,» → «Herren over hærskarene»: Grunnteksten har bare «Herren Sebaot»; ordet «Gud» er lagt til.",
+  "nn 2: «for Herren talar» → «for Herren har tala»: Grunnteksten har fullført tid (דִּבֵּר, «har talt»), ikke presens.",
+  "nn 5: «heile hjarta er veikt» → «heile hjartet er veikt»: Bunden form eintal av «hjarte» er «hjartet»; «hjarta» er bunden form fleirtal."
+ ],
+ "appliedAt": "2026-12-28T15:20:55.100Z",
+ "appliedSignature": "ed03a3e0807db6ac"
+}

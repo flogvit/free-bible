@@ -1,0 +1,80 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:09:34.399Z",
+ "signature": "c970da794ebcea9d",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 31,
+    "quote": "Trugg dyret",
+    "replacement": "Tru dyret",
+    "type": "grammar",
+    "reason": "«Trugg» er ikke en gyldig form på bokmål; imperativ av «true» er «tru»."
+   },
+   {
+    "text": "nb",
+    "verseId": 31,
+    "quote": "Trugg",
+    "replacement": "Refs",
+    "type": "grammar",
+    "reason": "«Trugg» finnes ikke på bokmål; den hebraiske imperativen betyr «refs, tal strengt til»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 12,
+    "quote": "det glade bodskapet",
+    "replacement": "den glade bodskapen",
+    "type": "grammar",
+    "reason": "«Bodskap» er hankjønn på nynorsk; inkjekjønn er bokmål («budskapet»)."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "det glade bodskapet",
+    "replacement": "den glade bodskapen",
+    "type": "grammar",
+    "reason": "«Bodskap» er hankjønn på nynorsk; inkjekjønn er påverknad frå bokmål «budskapet»."
+   },
+   {
+    "text": "nn",
+    "verseId": 34,
+    "quote": "dei eldgamle himlar",
+    "replacement": "dei eldgamle himlane",
+    "type": "grammar",
+    "reason": "Etter «dei» og adjektiv skal substantivet stå i bunden form på nynorsk."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 31,
+   "confirmed": [
+    2
+   ],
+   "verse": "Refs dyret i sivet, flokken av okser blant folkenes kalver! Tramp dem ned som kryper med sølvstykker! Spre folkene som har lyst til krig!",
+   "type": "grammar",
+   "reason": "«Trugg» er ikke en gyldig form på bokmål. Det hebraiske ordet er en befaling om å refse eller tale strengt til, derfor «Refs dyret i sivet».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 34,
+   "confirmed": [
+    5
+   ],
+   "verse": "Syng for han som rid på dei eldgamle himlane! Sjå, han lèt røysta si høyrast, ei mektig røyst.",
+   "type": "grammar",
+   "reason": "I «dei eldgamle himlar» stod substantivet i ubunden form. Etter «dei» og adjektiv skal det på nynorsk ha bunden form: «himlane».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 31: «Trugg dyret» → «Tru dyret»: «Trugg» er ikke en gyldig form på bokmål; imperativ av «true» er «tru».",
+  "nn 12: «det glade bodskapet» → «den glade bodskapen»: «Bodskap» er hankjønn på nynorsk; inkjekjønn er bokmål («budskapet»).",
+  "nn 12: «det glade bodskapet» → «den glade bodskapen»: «Bodskap» er hankjønn på nynorsk; inkjekjønn er påverknad frå bokmål «budskapet»."
+ ],
+ "appliedAt": "2026-12-28T15:09:34.402Z",
+ "appliedSignature": "7a467ec0329228f1"
+}

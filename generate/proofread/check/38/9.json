@@ -1,0 +1,88 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:47:51.652Z",
+ "signature": "e59d8a3b27a827e0",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 9,
+    "quote": "et eselhoppe-føll",
+    "replacement": "en eselhoppes føll",
+    "type": "grammar",
+    "reason": "«Eselhoppe-føll» er en konstruert sammensetning med feil bindestrek; det skal være genitiv, «en eselhoppes føll»."
+   },
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "et eselhoppe-føll",
+    "replacement": "føllet til en eselhoppe",
+    "type": "grammar",
+    "reason": "«Eselhoppe-føll» er en konstruert sammensetning med feil bindestrek; vanlige sammensetninger skrives uten bindestrek på bokmål."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "sin stoltheit",
+    "replacement": "si stoltheit",
+    "type": "grammar",
+    "reason": "«Stoltheit» er hokjønn på nynorsk, så eigedomsordet skal vera «si»."
+   },
+   {
+    "verseId": 8,
+    "quote": "ein vakt",
+    "replacement": "ei vakt",
+    "type": "grammar",
+    "reason": "«Vakt» er hokjønn på nynorsk, så artikkelen skal vera «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "sin stoltheit",
+    "replacement": "si stoltheit",
+    "type": "grammar",
+    "reason": "Substantiv på -heit er hokjønn i nynorsk, så eigedomsordet skal vera «si»."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "ein vakt",
+    "replacement": "ei vakt",
+    "type": "grammar",
+    "reason": "«Vakt» er hokjønn i nynorsk, så artikkelen skal vera «ei»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Ein bastard skal bu i Asjdod, og eg skal gjera ende på filistrane si stoltheit.",
+   "type": "grammar",
+   "reason": "«Stoltheit» er hokjønn på nynorsk, så «sin stoltheit» hadde feil kjønn på eigedomsordet. Det skal heita «si stoltheit».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Eg skal slå leir rundt huset mitt som ei vakt mot dei som går fram og tilbake. Aldri meir skal nokon undertrykkar gå over dei, for no ser eg til med mine eigne auge.",
+   "type": "grammar",
+   "reason": "«Vakt» er hokjønn på nynorsk, så «ein vakt» hadde feil artikkel. Det skal heita «ei vakt».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 9: «et eselhoppe-føll» → «en eselhoppes føll»: «Eselhoppe-føll» er en konstruert sammensetning med feil bindestrek; det skal være genitiv, «en eselhoppes føll».",
+  "nb 9: «et eselhoppe-føll» → «føllet til en eselhoppe»: «Eselhoppe-føll» er en konstruert sammensetning med feil bindestrek; vanlige sammensetninger skrives uten bindestrek på bokmål."
+ ],
+ "appliedAt": "2026-12-28T15:47:51.653Z",
+ "appliedSignature": "4798d86b080b6325"
+}

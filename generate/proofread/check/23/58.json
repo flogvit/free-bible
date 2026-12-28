@@ -1,0 +1,96 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:26:50.723Z",
+ "signature": "707af08c31bf081d",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 12,
+    "quote": "De som kommer fra deg skal bygge",
+    "replacement": "De som kommer fra deg, skal bygge",
+    "type": "grammar",
+    "reason": "Det mangler komma etter den innskutte relativsetningen «som kommer fra deg»."
+   },
+   {
+    "text": "nb",
+    "verseId": 12,
+    "quote": "fra deg skal",
+    "replacement": "fra deg, skal",
+    "type": "grammar",
+    "reason": "Det mangler obligatorisk komma etter den innskutte relativsetningen «som kommer fra deg»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "audmjuker",
+    "replacement": "audmjukar",
+    "type": "grammar",
+    "reason": "Verbet «audmjuka» er a-verb og heiter «audmjukar» i presens."
+   },
+   {
+    "verseId": 3,
+    "quote": "eigen vinning",
+    "replacement": "eiga vinning",
+    "type": "grammar",
+    "reason": "«Vinning» er hokjønn, så adjektivet skal vera «eiga»."
+   },
+   {
+    "verseId": 11,
+    "quote": "midt i øydetørken",
+    "replacement": "midt i den tørre øydemarka",
+    "type": "grammar",
+    "reason": "«Øydetørken» er ikkje eit ord i nynorsk; grunnteksten talar om tørt, avsvidd land."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "audmjuker",
+    "replacement": "audmjukar",
+    "type": "grammar",
+    "reason": "«Audmjuka» er a-verb på nynorsk og heiter «audmjukar» i presens; «-er» er bokmålsbøying."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "midt i øydetørken",
+    "replacement": "midt i tørre øydemarker",
+    "type": "grammar",
+    "reason": "«Øydetørken» er et oppdiktet ord med feil kjønn («tørke» er hunkjønn på nynorsk); grunnteksten har tørre, avsvidde steder."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "De som kommer fra deg, skal bygge opp igjen de eldgamle ruinene. Du skal reise grunnvollene fra slekt til slekt. Du skal kalles den som reparerer murbrudd, den som gjenoppretter stier så folk kan bo der.",
+   "type": "grammar",
+   "reason": "Det manglet komma etter den innskutte relativsetningen i «De som kommer fra deg skal bygge».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    3,
+    4,
+    5
+   ],
+   "verse": "«Kvifor fastar vi, og du ser det ikkje? Kvifor audmjukar vi oss, og du legg ikkje merke til det?» Sjå, på fastedagen dykkar søkjer de eiga vinning, og alle arbeidarane dykkar driv de hardt.",
+   "type": "grammar",
+   "reason": "«Audmjuker» er feil bøying; verbet heiter «audmjukar» i presens. «Vinning» er hokjønn, så «eigen vinning» skal vera «eiga vinning».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 11: «midt i øydetørken» → «midt i den tørre øydemarka»: «Øydetørken» er ikkje eit ord i nynorsk; grunnteksten talar om tørt, avsvidd land.",
+  "nn 11: «midt i øydetørken» → «midt i tørre øydemarker»: «Øydetørken» er et oppdiktet ord med feil kjønn («tørke» er hunkjønn på nynorsk); grunnteksten har tørre, avsvidde steder."
+ ],
+ "appliedAt": "2026-12-28T15:26:50.724Z",
+ "appliedSignature": "cbd58ce2543c585a"
+}

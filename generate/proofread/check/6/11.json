@@ -1,0 +1,96 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:32:44.460Z",
+ "signature": "030293546d9ace1e",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 11,
+    "quote": "brant han ned",
+    "replacement": "brente han ned",
+    "type": "grammar",
+    "reason": "Verbet har objekt (Hasor) og skal ha den transitive preteritumsformen «brente», ikke den intransitive «brant»."
+   },
+   {
+    "verseId": 12,
+    "quote": "og slo kongene deres",
+    "replacement": "og tok alle kongene deres til fange",
+    "type": "error",
+    "reason": "Grunnteksten sier at Josva tok (לכד) byene og alle kongene deres; at han slo dem, kommer først i neste ledd, og «alle» mangler."
+   },
+   {
+    "verseId": 16,
+    "quote": "fjelllandet",
+    "replacement": "fjellandet",
+    "type": "grammar",
+    "reason": "Tre like konsonanter på rad forenkles til to i sammensetninger, så ordet skrives «fjellandet»."
+   },
+   {
+    "text": "nb",
+    "verseId": 11,
+    "quote": "Hasor brant han ned",
+    "replacement": "Hasor brente han ned",
+    "type": "grammar",
+    "reason": "Transitivt «brenne» heter «brente» i preteritum; «brant» er bare intransitivt."
+   },
+   {
+    "text": "nb",
+    "verseId": 12,
+    "quote": "slo kongene deres",
+    "replacement": "tok alle kongene deres til fange",
+    "type": "error",
+    "reason": "Grunnteksten sier at Josva tok alle kongene til fange (לכד), ikke at han slo dem her, og «alle» mangler."
+   },
+   {
+    "text": "nb",
+    "verseId": 16,
+    "quote": "fjelllandet",
+    "replacement": "fjellandet",
+    "type": "grammar",
+    "reason": "Feilstaving: tre like konsonanter trekkes sammen til to i sammensetninger."
+   }
+  ],
+  "nn": []
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 11,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "De slo alle som var der med sverd og vigslet dem til døden. Ikke en levende sjel ble spart, og Hasor brente han ned med ild.",
+   "type": "grammar",
+   "reason": "«Hasor brant han ned» hadde feil verbform. Når noen brenner ned noe, heter det «brente»; «brant» brukes bare om det som selv står i brann.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Josva inntok alle byene til disse kongene og tok alle kongene deres til fange. Han slo dem med sverd og vigslet dem til døden, slik Moses, Herrens tjener, hadde påbudt.",
+   "type": "error",
+   "reason": "«og slo kongene deres» sa ikke at Josva først tok kongene til fange, og ordet «alle» manglet. Grunnteksten sier at han tok alle kongene, og deretter at han slo dem.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 16,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Slik inntok Josva hele dette landet: fjellandet, hele Negev, hele Gosen-landet, lavlandet, Araba-sletten, Israels fjell og dets lavland,",
+   "type": "grammar",
+   "reason": "«fjelllandet» var skrevet med tre l-er. I sammensatte ord trekkes tre like konsonanter sammen til to, så det heter «fjellandet».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:32:44.462Z",
+ "appliedSignature": "82939191fba05b3f"
+}

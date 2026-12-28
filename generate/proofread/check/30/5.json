@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:44:17.275Z",
+ "signature": "8da02bc14312a4e6",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "brotna fram",
+    "replacement": "bryta fram",
+    "type": "grammar",
+    "reason": "«Brotna» tyder å gå i stykke og kan ikkje brukast med «fram»; rett verb er «bryta fram»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "ein klagesong over Israels hus:",
+    "replacement": "ein klagesong, Israels hus:",
+    "type": "error",
+    "reason": "«Israels hus» er direkte tiltale i grunnteksten, uten noen preposisjon; «over» er lagt til."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "brotna fram",
+    "replacement": "bryta fram",
+    "type": "grammar",
+    "reason": "«Brotna» betyr å gå i stykker og kan ikke brukes med «fram» i betydningen bryte løs; det rette verbet er «bryta»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Han lèt øydelegging bryta fram over den sterke, og øydelegging kjem over festninga.",
+   "type": "grammar",
+   "reason": "«Brotna fram» var feil ordbruk: «brotna» tyder å gå i stykke. Når noko kjem brått og med kraft, heiter det «bryta fram».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 1: «ein klagesong over Israels hus:» → «ein klagesong, Israels hus:»: «Israels hus» er direkte tiltale i grunnteksten, uten noen preposisjon; «over» er lagt til."
+ ],
+ "appliedAt": "2026-12-28T15:44:17.336Z",
+ "appliedSignature": "b207a506b06469e6"
+}

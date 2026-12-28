@@ -93,11 +93,18 @@
     "bookId": 11,
     "chapterId": 17,
     "verseId": 12,
-    "text": "Ho svara: «Så sant Herren din Gud lever, eg har ikkje ein brødkake, berre ein neve mjøl i krukka og litt olje i kruset. No sankar eg eit par vedpinnar, så eg kan gå heim og laga mat til meg og son min. Når vi har ete det, må vi døy.»",
+    "text": "Ho svara: «Så sant Herren din Gud lever, eg har ikkje ei brødkake, berre ein neve mjøl i krukka og litt olje i kruset. No sankar eg eit par vedpinnar, så eg kan gå heim og laga mat til meg og son min. Når vi har ete det, må vi døy.»",
     "versions": [
       {
         "text": "Ho svara: «Så sant Herren din Gud lever, eg har ikkje ein brødleiv, berre ein neve mjøl i krukka og litt olje i kruset. No sankar eg eit par vedpinnar, så eg kan gå heim og laga mat til meg og son min. Når vi har ete det, må vi døy.»",
         "explanation": "Det hebraiske ordet 'מָעוֹג' (maʿog) tyder 'kake' eller 'brødkake', ikkje 'brødleiv'. Dette passar betre med konteksten der ho skal baka noko lite."
+      },
+      {
+        "text": "Ho svara: «Så sant Herren din Gud lever, eg har ikkje ein brødkake, berre ein neve mjøl i krukka og litt olje i kruset. No sankar eg eit par vedpinnar, så eg kan gå heim og laga mat til meg og son min. Når vi har ete det, må vi døy.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Ein brødkake» hadde feil kjønn. «Kake» er hokjønn på nynorsk, så det skal heita «ei brødkake».",
+        "alternative": false
       }
     ]
   },
@@ -153,7 +160,16 @@
     "bookId": 11,
     "chapterId": 17,
     "verseId": 20,
-    "text": "Og han ropa til Herren og sa: «Herre, min Gud, har du verkeleg late ulukke koma over enkja eg bur hos, så son hennar døyr?»"
+    "text": "Og han ropa til Herren og sa: «Herre, min Gud, har du verkeleg late ulukke koma også over enkja eg bur hos, så son hennar døyr?»",
+    "versions": [
+      {
+        "text": "Og han ropa til Herren og sa: «Herre, min Gud, har du verkeleg late ulukke koma over enkja eg bur hos, så son hennar døyr?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Koma over enkja» utelét ordet «også», som står rett framfor «over enkja» i grunnteksten. Elia spør om ulukka skal råka også henne.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 11,

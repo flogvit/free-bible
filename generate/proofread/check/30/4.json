@@ -1,0 +1,124 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:44:17.772Z",
+ "signature": "47f019c996aa506f",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 4,
+    "quote": "hvert tredje år",
+    "replacement": "hver tredje dag",
+    "type": "error",
+    "reason": "Grunnteksten har «tre dager» (שְׁלֹשֶׁת יָמִים), ikke år."
+   },
+   {
+    "verseId": 9,
+    "quote": "Når deres mange hager og vingårder, deres fikentrær og oliventrær spirte fram, fortærte gresshoppene dem.",
+    "replacement": "Gresshoppene fortærte deres mange hager og vingårder, deres fikentrær og oliventrær.",
+    "type": "error",
+    "reason": "«Når … spirte fram» er et tillegg uten dekning i grunnteksten, som bare sier at gresshoppene fortærte de mange hagene og trærne."
+   },
+   {
+    "text": "nb",
+    "verseId": 4,
+    "quote": "hvert tredje år",
+    "replacement": "hver tredje dag",
+    "type": "error",
+    "reason": "Grunnteksten har «tre dager» (שלשת ימים), ikke år."
+   },
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "Når deres mange hager og vingårder, deres fikentrær og oliventrær spirte fram, fortærte gresshoppene dem.",
+    "replacement": "Deres mange hager og vingårder, deres fikentrær og oliventrær – gresshoppene fortærte dem.",
+    "type": "error",
+    "reason": "«Når … spirte fram» er lagt til og står ikke i grunnteksten."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "fikentrena og oliventrena",
+    "replacement": "fikentrea og oliventrea",
+    "type": "grammar",
+    "reason": "Bunden form fleirtal av «tre» er «trea» på nynorsk, ikkje «trena»."
+   },
+   {
+    "verseId": 9,
+    "quote": "gnagarar åt dei opp",
+    "replacement": "grashopper åt dei opp",
+    "type": "error",
+    "reason": "Hebraisk «gazam» er eit grashoppeslag, medan «gnagarar» på norsk tyder pattedyr som mus og rotter."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "Gjennom murane",
+    "replacement": "Gjennom hola i murane",
+    "type": "error",
+    "reason": "Grunnteksten har «bresjer» (פרצים), men her står det bare murene, så bruddene i muren er falt ut."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "fikentrena og oliventrena",
+    "replacement": "fikentrea og oliventrea",
+    "type": "grammar",
+    "reason": "Bestemt form flertall av «tre» er «trea» på nynorsk, ikke «trena»."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "gnagarar",
+    "replacement": "grashopper",
+    "type": "error",
+    "reason": "Grunnteksten har en gresshoppe (גזם), mens «gnagarar» betyr pattedyr som mus og rotter."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 9,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Jeg slo dere med kornbrann og rust. Gresshoppene fortærte deres mange hager og vingårder, deres fikentrær og oliventrær. Likevel vendte dere ikke om til meg, sier Herren.",
+   "type": "error",
+   "reason": "«Når … spirte fram» var et tillegg som ikke står i grunnteksten. Den sier bare at gresshoppene fortærte de mange hagene, vingårdene og trærne.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    5
+   ],
+   "verse": "Gjennom brota i murane skal de gå ut, kvar kvinne rett fram, og de skal bli kasta mot Harmon, seier Herren.",
+   "type": "error",
+   "reason": "«Gjennom murane» utelét det grunnteksten nemner, nemleg brota i muren. Kvinnene skal gå ut der muren er broten ned.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "verse": "Eg slo dykk med kornbrann og rust. Dei mange hagane dykkar og vinmarkene, fikentrea og oliventrea dykkar – grashopper åt dei opp. Likevel vende de ikkje om til meg, seier Herren.",
+   "type": "error",
+   "reason": "«Gnagarar» får lesaren til å tenkja på mus og rotter, men det hebraiske ordet gjeld grashopper. «Fikentrena og oliventrena» var feil bøying; bunden form fleirtal av «tre» er «trea».",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [
+  "nb 4: «hvert tredje år» → «hver tredje dag»: Grunnteksten har «tre dager» (שְׁלֹשֶׁת יָמִים), ikke år.",
+  "nb 4: «hvert tredje år» → «hver tredje dag»: Grunnteksten har «tre dager» (שלשת ימים), ikke år."
+ ],
+ "appliedAt": "2026-12-28T15:44:17.881Z",
+ "appliedSignature": "287d9bf2ebb07c77"
+}

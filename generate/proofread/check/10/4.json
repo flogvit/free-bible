@@ -1,0 +1,79 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:40:24.885Z",
+ "signature": "c48393a0a08408fd",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 4,
+    "quote": "i sin hast til å komme seg bort, falt gutten",
+    "replacement": "da hun hastet med å komme seg bort, falt gutten",
+    "type": "error",
+    "reason": "«Sin» viser til subjektet «gutten», slik at det blir gutten som har hastverk, mens grunnteksten sier at det var ammen som hastet for å flykte."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "heile Israel vart skremde",
+    "replacement": "heile Israel vart skremt",
+    "type": "grammar",
+    "reason": "«Heile Israel» er inkjekjønn eintal, så partisippet skal vera «skremt», ikkje fleirtalsforma «skremde»."
+   },
+   {
+    "verseId": 4,
+    "quote": "Mefiboset",
+    "replacement": "Mefibosjet",
+    "type": "error",
+    "reason": "Namnet har same hebraiske ledd (bosjet) som «Isjbosjet» i dette kapittelet og skal skrivast med «sj»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "vart skremde",
+    "replacement": "vart skremt",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvara med «heile Israel», som er inkjekjønn eintal, ikkje fleirtal."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "Mefiboset",
+    "replacement": "Mefibosjet",
+    "type": "error",
+    "reason": "Namnet har sj-lyd i originalen (מְפִיבֹשֶׁת) og skal skrivast med «sj», slik som «Isjbosjet» i same kapittel."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 4,
+   "confirmed": [
+    1
+   ],
+   "verse": "Jonatan, Sauls sønn, hadde en sønn som var lam i føttene. Han var fem år gammel da budskapet om Saul og Jonatan kom fra Jisreel. Ammen hans tok ham opp og flyktet, men da hun hastet med å komme seg bort, falt gutten og ble halt. Hans navn var Mefibosjet.",
+   "type": "error",
+   "reason": "«I sin hast til å komme seg bort, falt gutten» sa at det var gutten som hastet. I grunnteksten er det ammen som har hastverk.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Då Isjbosjet, son til Saul, høyrde at Abner var død i Hebron, mista han motet, og heile Israel vart skremt.",
+   "type": "grammar",
+   "reason": "«Heile Israel vart skremde» hadde partisippet i fleirtal. «Heile Israel» er inkjekjønn eintal, og då heiter det «skremt».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 4: «Mefiboset» → «Mefibosjet»: Namnet har same hebraiske ledd (bosjet) som «Isjbosjet» i dette kapittelet og skal skrivast med «sj».",
+  "nn 4: «Mefiboset» → «Mefibosjet»: Namnet har sj-lyd i originalen (מְפִיבֹשֶׁת) og skal skrivast med «sj», slik som «Isjbosjet» i same kapittel."
+ ],
+ "appliedAt": "2026-12-28T14:40:24.888Z",
+ "appliedSignature": "c02af1c8d2f4350f"
+}

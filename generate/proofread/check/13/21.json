@@ -1,0 +1,73 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:51:43.759Z",
+ "signature": "50441bf73b998d0d",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 27,
+    "quote": "sa Herren til engelen",
+    "replacement": "talte Herren til engelen",
+    "type": "grammar",
+    "reason": "«Sa» krever et utsagn eller objekt, men her følger ingenting, så setningen er ufullstendig på norsk."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "la det råka deg",
+    "replacement": "la ho råka deg",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «éi av dei» (ei straff, hokjønn) og skal vere «ho», ikkje «det»."
+   },
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "Då baud Herren engelen å stikka sverdet sitt attende i slira.",
+    "replacement": "Då tala Herren til engelen, og han stakk sverdet sitt attende i slira.",
+    "type": "error",
+    "reason": "Grunnteksten fortel at engelen faktisk stakk sverdet i slira, men omsetjinga gjev berre att påbodet."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 27,
+   "confirmed": [
+    1
+   ],
+   "verse": "Da talte Herren til engelen, og han stakk sverdet tilbake i sliren.",
+   "type": "grammar",
+   "reason": "«Da sa Herren til engelen» var en ufullstendig setning, for «sa» krever at det følger noe som blir sagt. «Talte» kan stå alene.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    2
+   ],
+   "verse": "«Gå og sei til David: Så seier Herren: Tre straffer legg eg fram for deg. Vel éi av dei, så skal eg la ho råka deg.»",
+   "type": "grammar",
+   "reason": "I «la det råka deg» viste «det» til «éi av dei», altså ei straff. Straff er hokjønn, og pronomenet skal då vera «ho».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 27,
+   "confirmed": [
+    3
+   ],
+   "verse": "Då tala Herren til engelen, og han stakk sverdet sitt attende i slira.",
+   "type": "error",
+   "reason": "«Då baud Herren engelen å stikka sverdet sitt attende» fortalde berre om påbodet. Grunnteksten seier at engelen faktisk stakk sverdet i slira.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:51:43.776Z",
+ "appliedSignature": "02b60e21e9f36685"
+}

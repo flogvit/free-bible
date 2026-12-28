@@ -1,0 +1,80 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:08:11.369Z",
+ "signature": "f5d549ed7bf33c0a",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 12,
+    "quote": "alt den rommer tilhører",
+    "replacement": "alt den rommer, tilhører",
+    "type": "grammar",
+    "reason": "Det mangler obligatorisk komma etter den innskutte leddsetningen «den rommer»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 18,
+    "quote": "ekteskapsbryterane",
+    "replacement": "ekteskapsbrytarane",
+    "type": "grammar",
+    "reason": "Bokmålsforma «-bryter» er brukt; på nynorsk heiter det «ekteskapsbrytar», bunden form fleirtal «ekteskapsbrytarane»."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "kvea di",
+    "replacement": "kvea dine",
+    "type": "grammar",
+    "reason": "«Kvea» er bunden fleirtal av inkjekjønnsordet «kve» (grunnteksten har òg fleirtal), så eigedomsordet må vera «dine»."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "di munn",
+    "replacement": "din munn",
+    "type": "grammar",
+    "reason": "«Munn» er hankjønn, så eigedomsordet må vera «din»."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "ekteskapsbryterane",
+    "replacement": "ekteskapsbrytarane",
+    "type": "grammar",
+    "reason": "Endinga «-bryter» er bokmål; på nynorsk heiter det «ekteskapsbrytar», bunden fleirtal «ekteskapsbrytarane»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    1
+   ],
+   "verse": "Om jeg var sulten, ville jeg ikke si det til deg, for verden og alt den rommer, tilhører meg.",
+   "type": "grammar",
+   "reason": "I «alt den rommer tilhører meg» manglet kommaet etter den innskutte leddsetningen «den rommer».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Når du ser ein tjuv, spring du med han, og med ekteskapsbrytarane held du saman.",
+   "type": "grammar",
+   "reason": "«ekteskapsbryterane» hadde bokmålsendinga «-bryter». På nynorsk heiter det «ekteskapsbrytar», i bunden form fleirtal «ekteskapsbrytarane».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 9: «kvea di» → «kvea dine»: «Kvea» er bunden fleirtal av inkjekjønnsordet «kve» (grunnteksten har òg fleirtal), så eigedomsordet må vera «dine».",
+  "nn 16: «di munn» → «din munn»: «Munn» er hankjønn, så eigedomsordet må vera «din»."
+ ],
+ "appliedAt": "2026-12-28T15:08:11.373Z",
+ "appliedSignature": "b8accaaec6a30aa0"
+}

@@ -1,0 +1,117 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:22:55.735Z",
+ "signature": "6a8bc3c069be7b6d",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 23,
+    "quote": "blegne",
+    "replacement": "blekne",
+    "type": "grammar",
+    "reason": "«Blegne» er en foreldet, danskpreget form; offisiell bokmål er «blekne»."
+   },
+   {
+    "text": "nb",
+    "verseId": 16,
+    "quote": "Min hemmelighet, min hemmelighet!",
+    "replacement": "Jeg tæres bort, jeg tæres bort!",
+    "type": "error",
+    "reason": "Det hebraiske «razi-li» betyr her avmagring og hentæring, ikke «hemmelighet», som bygger på forveksling med det arameiske «raz»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "låntagaren",
+    "replacement": "låntakaren",
+    "type": "grammar",
+    "reason": "«Låntagar» er ikkje ei nynorskform; ordet heiter «låntakar» på nynorsk."
+   },
+   {
+    "verseId": 22,
+    "quote": "ei brønn",
+    "replacement": "ein brønn",
+    "type": "grammar",
+    "reason": "«Brønn» er hankjønn og skal ha artikkelen «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "låntagaren",
+    "replacement": "låntakaren",
+    "type": "grammar",
+    "reason": "«Låntagar» er bokmålsform; på nynorsk heter det «låntakar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "ei brønn",
+    "replacement": "ein brønn",
+    "type": "grammar",
+    "reason": "«Brønn» er hankjønn på nynorsk og skal ha artikkelen «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 23,
+    "quote": "dei eldste",
+    "replacement": "dei eldste hans",
+    "type": "error",
+    "reason": "Eiendomspronomenet i grunnteksten («hans eldste») er utelatt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 23,
+   "confirmed": [
+    2
+   ],
+   "verse": "Månen skal blekne og solen skamme seg, for Herren over hærskarene skal regjere på Sion-fjellet og i Jerusalem, og foran hans eldste skal hans herlighet stråle.",
+   "type": "grammar",
+   "reason": "«Blegne» er en foreldet skriveform som ikke finnes i dagens bokmål. Det heter «blekne».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Det går folket som presten, tenaren som herren hans, tenestejenta som frua hennar, kjøparen som seljaren, långivaren som låntakaren, den som driv inn gjeld, som den som skuldar.",
+   "type": "grammar",
+   "reason": "«Låntagaren» er ikkje ei nynorsk form. På nynorsk heiter det «låntakaren».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Dei skal samlast som fangar i ein brønn og stengjast inne i fengsel, og etter mange dagar skal dei få sin dom.",
+   "type": "grammar",
+   "reason": "«Brønn» er hankjønn, så «ei brønn» var feil. Det heiter «ein brønn».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 23,
+   "confirmed": [
+    7
+   ],
+   "verse": "Månen skal blygjast og sola skjemmast, for Herren over hærskarane skal vera konge på Sion-fjellet og i Jerusalem, og framfor dei eldste hans skal det vera herlegdom.",
+   "type": "error",
+   "reason": "Grunnteksten seier «hans eldste», altså Herrens eigne eldste. «Dei eldste» utelét «hans».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 16: «Min hemmelighet, min hemmelighet!» → «Jeg tæres bort, jeg tæres bort!»: Det hebraiske «razi-li» betyr her avmagring og hentæring, ikke «hemmelighet», som bygger på forveksling med det arameiske «raz»."
+ ],
+ "appliedAt": "2026-12-28T15:22:55.736Z",
+ "appliedSignature": "89d2a2711255c895"
+}

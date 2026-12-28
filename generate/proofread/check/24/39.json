@@ -1,0 +1,80 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:32:31.182Z",
+ "signature": "5acb3a6b3c9ce011",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 13,
+    "quote": "Nebusjasbán",
+    "replacement": "Nebusjasban",
+    "type": "grammar",
+    "reason": "Navnet er feilstavet med aksenttegn, som ikke brukes i norsk skrivemåte av bibelnavn (jf. Nebusaradan)."
+   },
+   {
+    "text": "nb",
+    "verseId": 13,
+    "quote": "Nebusjasbán",
+    "replacement": "Nebusjasban",
+    "type": "grammar",
+    "reason": "Navnet er feilstavet med aksent; norsk skrivemåte har ikke á her."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 14,
+    "quote": "og henta Jeremia",
+    "replacement": "Dei sende bod og henta Jeremia",
+    "type": "grammar",
+    "reason": "Vers 13 sluttar med punktum, så vers 14 byrjar som eit setningsbrot med liten bokstav og utan subjekt; grunnteksten har «dei sende bod og henta»."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "bod etter Jeremia.",
+    "replacement": "bod",
+    "type": "grammar",
+    "reason": "Punktumet bryter av setningen, som fortsetter med liten bokstav i vers 14 («og henta Jeremia»), der Jeremia også blir nevnt."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "overlet",
+    "replacement": "overlét",
+    "type": "grammar",
+    "reason": "Preteritum av «overlata» skal ha aksent, «overlét»; «overlet» er presens."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 13,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Da sendte Nebusaradan, kommandanten for livvakten, og Nebusjasban, den øverste hoffmannen, og Nergal-Sareser, den øverste magikeren, og alle Babel-kongens høvdinger –",
+   "type": "grammar",
+   "reason": "Navnet var skrevet «Nebusjasbán» med aksenttegn. Bibelnavn skrives uten slik aksent på norsk, slik som «Nebusaradan» i samme vers.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    4
+   ],
+   "verse": "Dei sende bod og henta Jeremia frå vaktgarden. Dei overlet han til Gedalja, son til Ahikam, son til Sjafan, for at han skulle føra han heim. Og han vart buande mellom folket.",
+   "type": "grammar",
+   "reason": "Vers 13 sluttar med punktum, så «og henta Jeremia» stod att som eit setningsbrot med liten bokstav og utan subjekt. Grunnteksten har òg «dei sende bod og henta».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 13: «bod etter Jeremia.» → «bod»: Punktumet bryter av setningen, som fortsetter med liten bokstav i vers 14 («og henta Jeremia»), der Jeremia også blir nevnt.",
+  "nn 14: «overlet» → «overlét»: Preteritum av «overlata» skal ha aksent, «overlét»; «overlet» er presens."
+ ],
+ "appliedAt": "2026-12-28T15:32:31.183Z",
+ "appliedSignature": "3b7a1ebb1eafabf0"
+}

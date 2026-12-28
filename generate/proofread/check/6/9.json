@@ -1,0 +1,107 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:32:47.378Z",
+ "signature": "df51b919bd283c40",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 4,
+    "quote": "vinslauker",
+    "replacement": "vinsekker",
+    "type": "grammar",
+    "reason": "«Vinslauker» er ikke et ord i offisiell bokmål; det heter «vinsekker»."
+   },
+   {
+    "verseId": 13,
+    "quote": "vinslaukene",
+    "replacement": "vinsekkene",
+    "type": "grammar",
+    "reason": "«Vinslaukene» er ikke et ord i offisiell bokmål; det heter «vinsekkene»."
+   },
+   {
+    "verseId": 22,
+    "quote": "langveis fra",
+    "replacement": "langveisfra",
+    "type": "grammar",
+    "reason": "Adverbet «langveisfra» skrives i ett ord."
+   },
+   {
+    "text": "nb",
+    "verseId": 10,
+    "quote": "Asjterot",
+    "replacement": "Asjtarot",
+    "type": "error",
+    "reason": "Navnet er feil gjengitt: grunnteksten har Asjtarot (עַשְׁתָּרוֹת), ikke Asjterot."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 20,
+    "quote": "eden vi svor",
+    "replacement": "eiden vi svor",
+    "type": "grammar",
+    "reason": "«Eden» er bokmål; på nynorsk heiter det «eid – eiden», slik det òg står i vers 15, 18 og 19."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "eden vi svor",
+    "replacement": "eiden vi svor",
+    "type": "grammar",
+    "reason": "«Eden» er bokmålsform; på nynorsk heter det «eiden», slik teksten ellers har «eid» i vers 15, 18 og 19."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 4,
+   "confirmed": [
+    1
+   ],
+   "verse": "Da gikk de frem med list. De utstyrte seg med proviant og la slitte sekker på eslene sine, samt gamle vinsekker som var sprukne og bundet sammen.",
+   "type": "grammar",
+   "reason": "«Vinslauker» er ikke et vanlig norsk ord. Skinnsekker til vin heter «vinsekker» på bokmål.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 10,
+   "confirmed": [
+    2
+   ],
+   "verse": "og alt det han gjorde mot de to amorittkongene på den andre siden av Jordan: Sihon, kongen i Hesjbon, og Og, kongen i Basan, som holdt til i Asjtarot.",
+   "type": "error",
+   "reason": "Bynavnet var gjengitt feil som «Asjterot». Den hebraiske teksten har Asjtarot her.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 13,
+   "confirmed": [
+    3
+   ],
+   "verse": "Og disse vinsekkene var nye da vi fylte dem, men se, nå er de sprukket. Og klærne og sandalene våre er blitt utslitt av den lange reisen.»",
+   "type": "grammar",
+   "reason": "«Vinslaukene» er ikke et vanlig norsk ord. Skinnsekker til vin heter «vinsekker» på bokmål, i bestemt form «vinsekkene».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Dette skal vi gjera med dei: Vi lèt dei leva, så det ikkje skal koma vreide over oss på grunn av eiden vi svor til dei.»",
+   "type": "grammar",
+   "reason": "«Eden» er bokmålsform. På nynorsk heiter det «eiden», slik teksten elles har «eid» i vers 15, 18 og 19.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 22: «langveis fra» → «langveisfra»: Adverbet «langveisfra» skrives i ett ord."
+ ],
+ "appliedAt": "2026-12-28T14:32:47.379Z",
+ "appliedSignature": "4fa0d75a430d9ee9"
+}

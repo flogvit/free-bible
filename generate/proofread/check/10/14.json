@@ -1,0 +1,108 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:42:29.093Z",
+ "signature": "98858ac2cff3156a",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 25,
+    "quote": "ingen lyte",
+    "replacement": "ikke noe lyte",
+    "type": "grammar",
+    "reason": "«Lyte» er intetkjønn i bokmål, så «ingen» gir feil samsvar i entall."
+   },
+   {
+    "text": "nb",
+    "verseId": 25,
+    "quote": "var det ingen lyte på ham",
+    "replacement": "var det ikke noe lyte på ham",
+    "type": "grammar",
+    "reason": "«Lyte» er intetkjønn (et lyte), så «ingen» har feil kjønn."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 25,
+    "quote": "ikkje ein lyte",
+    "replacement": "ikkje eit lyte",
+    "type": "grammar",
+    "reason": "«Lyte» er inkjekjønn i nynorsk, så artikkelen skal vera «eit»."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "for alltid.»",
+    "replacement": "for alltid.",
+    "type": "grammar",
+    "reason": "Hermeteiknet blir lukka for tidleg; kvinna held fram med å tala til og med vers 17."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "«No har eg kome",
+    "replacement": "No har eg kome",
+    "type": "grammar",
+    "reason": "Hermeteiknet blir opna på nytt midt i den same replikken, som starta i vers 13."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "ikkje ein lyte",
+    "replacement": "ikkje eit lyte",
+    "type": "grammar",
+    "reason": "«Lyte» er inkjekjønn (eit lyte), så artikkelen har feil kjønn."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 25,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "I hele Israel fantes det ingen så vakker mann som Absalom, ingen som ble så høyt prist. Fra fotsåle til isse var det ikke noe lyte på ham.",
+   "type": "grammar",
+   "reason": "«Lyte» er intetkjønn, så «ingen lyte» hadde feil samsvar. Det skal hete «ikke noe lyte».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    3
+   ],
+   "verse": "Vi må alle døy og er som vatn som renn ut på jorda og ikkje kan samlast opp att. Men Gud tek ikkje eit liv utan vidare, han tenkjer ut måtar så den som er driven bort, ikkje skal vera bortstøytt frå han for alltid.",
+   "type": "grammar",
+   "reason": "Hermeteiknet etter «for alltid.» lukka replikken for tidleg. Kvinna held fram med å tala til og med vers 17.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    4
+   ],
+   "verse": "No har eg kome for å tala om dette til herren min, kongen, fordi folket skremde meg. Tenestkvinna di tenkte: Lat meg tala til kongen, kanskje vil kongen gjera det tenestkvinna hans bed om.",
+   "type": "grammar",
+   "reason": "Hermeteiknet framfor «No har eg kome» opna ein ny replikk midt i talen til kvinna. Talen tok til i vers 13 og sluttar i vers 17.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "I heile Israel fanst det ingen mann så vakker som Absalom, og han vart storleg lovprisa. Frå fotsole til hovud var det ikkje eit lyte på han.",
+   "type": "grammar",
+   "reason": "«Lyte» er inkjekjønn, så «ein lyte» hadde feil kjønn på artikkelen. Det skal heita «eit lyte».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:42:29.095Z",
+ "appliedSignature": "f7e7fd2ca30ced35"
+}

@@ -91,13 +91,20 @@
     "bookId": 20,
     "chapterId": 19,
     "verseId": 13,
-    "text": "En dårlig sønn er en ulykke for sin far, og en kones krangling er som en stadig drypping.",
+    "text": "En dåraktig sønn er en ulykke for sin far, og en kones krangling er som en stadig drypping.",
     "versions": [
       {
         "text": "En dårlig sønn er en ulykke for sin far, og en kranglete kone er som en stadig drypping.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske 'מִדְיְנֵי אִשָּׁה' betyr 'en kones krangling/tretter' – det er kranglingen som sammenlignes med drypping, ikke konen selv. Nåværende oversettelse sier at konen er som drypping, men originalen sier at hennes krangling er det."
+      },
+      {
+        "text": "En dårlig sønn er en ulykke for sin far, og en kones krangling er som en stadig drypping.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«En dårlig sønn» sa noe annet enn grunnteksten. Det hebraiske ordet kesil betyr dåre, og «dårlig» betyr i dag slett eller syk.",
+        "alternative": false
       }
     ]
   },
@@ -169,13 +176,20 @@
     "bookId": 20,
     "chapterId": 19,
     "verseId": 22,
-    "text": "Det et menneske ønsker er trofast kjærlighet, og bedre å være fattig enn en løgner.",
+    "text": "Det et menneske ønsker, er trofast kjærlighet, og bedre å være fattig enn en løgner.",
     "versions": [
       {
         "text": "Det som gjør et menneske tiltrekkende er dets godhet, og en fattig er bedre enn en løgner.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'תַּאֲוַת אָדָם חַסְדּוֹ' er omdiskutert, men 'תַּאֲוַת' betyr 'begjær/ønske/lengsel', og 'חַסְדּוֹ' betyr 'hans troskap/kjærlighet' (chesed). Nåværende oversettelse tolker det som at godhet gjør en tiltrekkende, men en mer naturlig lesning er at det et menneske ønsker/lengter etter er trofasthet/nåde."
+      },
+      {
+        "text": "Det et menneske ønsker er trofast kjærlighet, og bedre å være fattig enn en løgner.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det manglet komma etter leddsetningen i «Det et menneske ønsker er trofast kjærlighet».",
+        "alternative": false
       }
     ]
   },

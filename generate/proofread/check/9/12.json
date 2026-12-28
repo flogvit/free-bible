@@ -1,0 +1,105 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:37:50.463Z",
+ "signature": "9f31170e64f69be8",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 15,
+    "quote": "mot kongene deres",
+    "replacement": "mot fedrene deres",
+    "type": "error",
+    "reason": "Grunnteksten har «fedrene deres» (וּבַאֲבֹתֵיכֶם), ikke «kongene deres»."
+   },
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "mot kongene deres",
+    "replacement": "mot fedrene deres",
+    "type": "error",
+    "reason": "Grunnteksten har «fedrene deres» (וּבַאֲבֹתֵיכֶם), ikke «kongene deres»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 15,
+    "quote": "mot kongane dykkar",
+    "replacement": "mot fedrane dykkar",
+    "type": "error",
+    "reason": "Grunnteksten har «fedrane dykkar» (אבתיכם), ikkje «kongane dykkar»."
+   },
+   {
+    "verseId": 21,
+    "quote": "for dei er inkje",
+    "replacement": "for det er inkje",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «det som er tomt» og må stå i eintal inkjekjønn, «det», ikkje «dei»."
+   },
+   {
+    "verseId": 25,
+    "quote": "rykast bort",
+    "replacement": "rykkjast bort",
+    "type": "grammar",
+    "reason": "Feilstaving: passiv infinitiv av «rykkja» heiter «rykkjast», ikkje «rykast»."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "mot kongane dykkar",
+    "replacement": "mot fedrane dykkar",
+    "type": "error",
+    "reason": "Grunnteksten har «fedrane dykkar» (וּבַאֲבֹתֵיכֶם), ikkje «kongane dykkar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "for dei er inkje",
+    "replacement": "for det er inkje",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «det som er tomt» og må stå i eintal inkjekjønn, «det», ikkje «dei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "rykast bort",
+    "replacement": "rykkjast bort",
+    "type": "grammar",
+    "reason": "Feilskriving: verbet er «rykkja», passiv «rykkjast», medan «rykast» høyrer til «ryka»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Vik ikkje bort til det som er tomt, som ikkje kan hjelpa og ikkje kan frelsa, for det er inkje.",
+   "type": "grammar",
+   "reason": "«dei» i «for dei er inkje» viste til «det som er tomt», som er eintal inkjekjønn. Pronomenet må difor vera «det».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Men om de held fram med å gjera det som er vondt, skal både de og kongen dykkar rykkjast bort.»",
+   "type": "grammar",
+   "reason": "«rykast» i «rykast bort» høyrer til verbet «ryka». Her er meininga å bli riven bort, og det heiter «rykkjast», av «rykkja».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 15: «mot kongene deres» → «mot fedrene deres»: Grunnteksten har «fedrene deres» (וּבַאֲבֹתֵיכֶם), ikke «kongene deres».",
+  "nb 15: «mot kongene deres» → «mot fedrene deres»: Grunnteksten har «fedrene deres» (וּבַאֲבֹתֵיכֶם), ikke «kongene deres».",
+  "nn 15: «mot kongane dykkar» → «mot fedrane dykkar»: Grunnteksten har «fedrane dykkar» (אבתיכם), ikkje «kongane dykkar».",
+  "nn 15: «mot kongane dykkar» → «mot fedrane dykkar»: Grunnteksten har «fedrane dykkar» (וּבַאֲבֹתֵיכֶם), ikkje «kongane dykkar»."
+ ],
+ "appliedAt": "2026-12-28T14:37:50.464Z",
+ "appliedSignature": "eefe3972bb82cc0e"
+}

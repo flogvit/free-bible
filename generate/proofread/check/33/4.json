@@ -1,0 +1,88 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:45:34.098Z",
+ "signature": "c8f96eb3438d94a2",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "smia",
+    "replacement": "smi",
+    "type": "grammar",
+    "reason": "Infinitiven heiter «smi» på nynorsk, ikkje «smia»."
+   },
+   {
+    "verseId": 7,
+    "quote": "ei rest",
+    "replacement": "ein rest",
+    "type": "grammar",
+    "reason": "«Rest» er hankjønn på nynorsk og skal ha artikkelen «ein»."
+   },
+   {
+    "verseId": 13,
+    "quote": "klovene",
+    "replacement": "klauvene",
+    "type": "grammar",
+    "reason": "«Klovene» er bokmålsform; på nynorsk heiter det «klauv», i bunden form fleirtal «klauvene»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "ei rest",
+    "replacement": "ein rest",
+    "type": "grammar",
+    "reason": "«Rest» er hankjønn på nynorsk, så artikkelen skal være «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "vinningen deira",
+    "replacement": "vinninga deira",
+    "type": "grammar",
+    "reason": "«Vinning» er hunkjønn på nynorsk og heter «vinninga» i bestemt form; «vinningen» er bokmålsform."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    1
+   ],
+   "verse": "Han skal døma mellom mange folkeslag og skifta rett for mektige folkeslag langt borte. Dei skal smi sverda sine om til plogjern og spyda sine til vingardsknivar. Ikkje skal folkeslag lyfta sverd mot folkeslag, og dei skal ikkje lenger læra å føra krig.",
+   "type": "grammar",
+   "reason": "Det stod «skal smia», men infinitiven av verbet heiter «smi» på nynorsk. «Smia» er fortidsform.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Eg skal gjera den haltande til ein rest og den bortdrivne til eit mektig folkeslag. Herren skal vera konge over dei på Sion-fjellet frå no og til evig tid.",
+   "type": "grammar",
+   "reason": "Det stod «ei rest», men «rest» er hankjønn på nynorsk og skal ha artikkelen «ein».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    5
+   ],
+   "verse": "Reis deg og tresk, dotter Sion! For eg skal gjera horna dine til jern og klovene dine til kopar. Du skal knusa mange folkeslag, og du skal vigsla vinninga deira til Herren, rikdomen deira til han som er herre over heile jorda.",
+   "type": "grammar",
+   "reason": "Det stod «vinningen deira», men «vinning» er hokjønn på nynorsk og heiter «vinninga» i bunden form.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 13: «klovene» → «klauvene»: «Klovene» er bokmålsform; på nynorsk heiter det «klauv», i bunden form fleirtal «klauvene»."
+ ],
+ "appliedAt": "2026-12-28T15:45:34.099Z",
+ "appliedSignature": "514d7acd7ec77f72"
+}

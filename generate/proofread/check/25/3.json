@@ -1,0 +1,116 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:35:18.694Z",
+ "signature": "61ba0e3d69a0c50e",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 39,
+    "quote": "et menneske klage",
+    "replacement": "et levende menneske klage",
+    "type": "error",
+    "reason": "Ordet «levende» (חָי) i grunnteksten er utelatt i oversettelsen."
+   },
+   {
+    "text": "nb",
+    "verseId": 39,
+    "quote": "et menneske klage",
+    "replacement": "et levende menneske klage",
+    "type": "error",
+    "reason": "Ordet חָי («levende», «som lever») i grunnteksten er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 19,
+    "quote": "mi elende",
+    "replacement": "mitt elende",
+    "type": "grammar",
+    "reason": "«Elende» er inkjekjønn, så eigedomsordet skal vera «mitt»."
+   },
+   {
+    "verseId": 56,
+    "quote": "mi lette",
+    "replacement": "min lette",
+    "type": "grammar",
+    "reason": "«Lette» i tydinga lindring er hankjønn, så eigedomsordet skal vera «min»."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "mi elende",
+    "replacement": "mitt elende",
+    "type": "grammar",
+    "reason": "«Elende» er inkjekjønn på nynorsk, så eigedomsordet skal vere «mitt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "malurten",
+    "replacement": "malurta",
+    "type": "grammar",
+    "reason": "«Urt» og «malurt» er hokjønn på nynorsk, så bunden form er «malurta»."
+   },
+   {
+    "text": "nn",
+    "verseId": 41,
+    "quote": "lyfte",
+    "replacement": "lyfta",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv ellers (granska, venda, leggja), og e-infinitiv kan ikke blandes inn."
+   },
+   {
+    "text": "nn",
+    "verseId": 56,
+    "quote": "mi lette",
+    "replacement": "min lette",
+    "type": "grammar",
+    "reason": "«Lette» er hankjønn på nynorsk, så eigedomsordet skal vere «min»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 39,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Hvorfor skulle et levende menneske klage, en mann, over straffen for sine synder?",
+   "type": "error",
+   "reason": "I «et menneske klage» manglet ordet «levende», som står i den hebraiske teksten (חָי).",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    3,
+    4,
+    5
+   ],
+   "verse": "Kom i hug mi naud og mitt elende, malurta og gifta!",
+   "type": "grammar",
+   "reason": "«Elende» er inkjekjønn, så «mi elende» skal vera «mitt elende». «Malurt» er hokjønn, så «malurten» skal vera «malurta».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 56,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Du høyrde røysta mi. Lat ikkje øyret ditt vera lukka for min lette, mitt rop om hjelp!",
+   "type": "grammar",
+   "reason": "«Lette» i tydinga lindring er hankjønn, så «mi lette» skal vera «min lette».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 41: «lyfte» → «lyfta»: Teksten bruker a-infinitiv ellers (granska, venda, leggja), og e-infinitiv kan ikke blandes inn."
+ ],
+ "appliedAt": "2026-12-28T15:35:18.695Z",
+ "appliedSignature": "c7d841848dbe0437"
+}

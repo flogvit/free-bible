@@ -1,0 +1,106 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:38:46.942Z",
+ "signature": "7337928b90b16d8a",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 9,
+    "quote": "misunnet den",
+    "replacement": "misunte den",
+    "type": "grammar",
+    "reason": "Preteritum av «misunne» heter «misunte» på bokmål, ikke «misunnet»."
+   },
+   {
+    "verseId": 11,
+    "quote": "som den fortjener",
+    "replacement": "etter dens ondskap",
+    "type": "error",
+    "reason": "Grunnteksten sier uttrykkelig «etter dens ondskap» (כְּרִשְׁעוֹ), men ondskapen er utelatt i oversettelsen."
+   },
+   {
+    "text": "nb",
+    "verseId": 11,
+    "quote": "Jeg har støtt den bort",
+    "replacement": "For dens ondskaps skyld har jeg støtt den bort",
+    "type": "error",
+    "reason": "Grunntekstens «etter dens ondskap» (כְּרִשְׁעוֹ) er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 12,
+    "quote": "let han liggja",
+    "replacement": "lét han liggja",
+    "type": "grammar",
+    "reason": "Preteritum av «la/lata» skal skrivast «lét» på nynorsk, slik som «forlét» i same verset og «lét» i vers 15."
+   },
+   {
+    "verseId": 15,
+    "quote": "lét eg djupet sørgja over han.",
+    "replacement": "lét eg djupet sørgja, eg dekte det til over han.",
+    "type": "error",
+    "reason": "Verbet כִּסֵּתִי («eg dekte») er utelate; grunnteksten har både «eg lét sørgja» og «eg dekte djupet over han»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "til heile hans folkemengd",
+    "replacement": "til folkemengda hans",
+    "type": "error",
+    "reason": "«Heile» er lagt til; grunnteksten har berre «og til folkemengda hans» her, i motsetning til i vers 18."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "sørgja over han.",
+    "replacement": "sørgja over han. Eg dekte det til.",
+    "type": "error",
+    "reason": "Verbet «eg dekte til» (כִּסֵּתִי) om djupet manglar i omsetjinga."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 9,
+   "confirmed": [
+    1
+   ],
+   "verse": "Jeg gjorde den vakker med dens mange greiner, og alle Edens trær i Guds hage misunte den.",
+   "type": "grammar",
+   "reason": "Formen «misunnet» finnes ikke på bokmål. Fortid av «misunne» heter «misunte».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 11,
+   "confirmed": [
+    2
+   ],
+   "verse": "så overgir jeg den i hendene på en mektig hersker over folkene. Han skal gjøre med den som dens ondskap fortjener. Jeg har støtt den bort.",
+   "type": "error",
+   "reason": "Den hebraiske teksten nevner uttrykkelig treets ondskap som grunn til dommen. Det gamle «som den fortjener» utelot ordet «ondskap».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    4
+   ],
+   "verse": "Menneske, sei til farao, kongen av Egypt, og til folkemengda hans: Kven kan du samanliknast med i din stordom?",
+   "type": "error",
+   "reason": "I «til heile hans folkemengd» var ordet «heile» lagt til. Den hebraiske teksten har det ikkje her, berre i vers 18.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 11: «Jeg har støtt den bort» → «For dens ondskaps skyld har jeg støtt den bort»: Grunntekstens «etter dens ondskap» (כְּרִשְׁעוֹ) er utelatt.",
+  "nn 12: «let han liggja» → «lét han liggja»: Preteritum av «la/lata» skal skrivast «lét» på nynorsk, slik som «forlét» i same verset og «lét» i vers 15.",
+  "nn 15: «lét eg djupet sørgja over han.» → «lét eg djupet sørgja, eg dekte det til over han.»: Verbet כִּסֵּתִי («eg dekte») er utelate; grunnteksten har både «eg lét sørgja» og «eg dekte djupet over han».",
+  "nn 15: «sørgja over han.» → «sørgja over han. Eg dekte det til.»: Verbet «eg dekte til» (כִּסֵּתִי) om djupet manglar i omsetjinga."
+ ],
+ "appliedAt": "2026-12-28T15:38:46.943Z",
+ "appliedSignature": "a2ec280ca08ebd47"
+}

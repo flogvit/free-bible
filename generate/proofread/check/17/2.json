@@ -1,0 +1,128 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:59:02.560Z",
+ "signature": "47f5889969c04258",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 14,
+    "quote": "Sjaasgas",
+    "replacement": "Sjaasjgas",
+    "type": "error",
+    "reason": "Navnet er feil gjengitt: Hebraisk har sjin to ganger (Sja'asjgas), men den andre sj-lyden er blitt til s."
+   },
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "Da turen kom til Ester",
+    "replacement": "Da turen til å gå inn til kongen kom til Ester",
+    "type": "error",
+    "reason": "Leddet «å gå inn til kongen» (לָבוֹא אֶל־הַמֶּלֶךְ) er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "bortførd",
+    "replacement": "bortført",
+    "type": "grammar",
+    "reason": "Verbet «føra» har preteritum «førte» og partisippet «ført», så forma skal vera «bortført», ikkje «bortførd»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "forskjøninga",
+    "replacement": "forskjønninga",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet skrives med dobbel n på nynorsk (forskjønning, av skjønn)."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "forskjøninga",
+    "replacement": "forskjønninga",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet skrives med dobbel n på nynorsk (forskjønning, av skjønn)."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "forskjøninga",
+    "replacement": "forskjønninga",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet skrives med dobbel n på nynorsk (forskjønning, av skjønn)."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "forskjøna",
+    "replacement": "forskjønna",
+    "type": "grammar",
+    "reason": "Feilstaving: verbet skrives med dobbel n på nynorsk (forskjønna)."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    2
+   ],
+   "verse": "Da turen kom til Ester, datter av Abihajil, onkelen til Mordekai som hadde tatt henne til seg som sin datter, og hun skulle gå inn til kongen, ba hun ikke om noe annet enn det Hegai, kongens hoffmann som hadde ansvar for kvinnene, foreslo. Og Ester vant velvilje hos alle som så henne.",
+   "type": "error",
+   "reason": "Den gamle teksten sa bare «Da turen kom til Ester» og utelot at hun skulle gå inn til kongen, som står i den hebraiske teksten.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    3
+   ],
+   "verse": "Lat kongen setja inn tilsynsmenn i alle provinsar i riket sitt, så dei kan samla alle unge, vakre jomfruer til borga Susan, til kvinnehuset, under oppsyn av Hegai, hoffmannen til kongen som tek vare på kvinnene. Lat dei få det dei treng til forskjønninga si.",
+   "type": "grammar",
+   "reason": "«forskjøninga» var feil skrive. Ordet kjem av «forskjønna» og skal ha dobbel n.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    4
+   ],
+   "verse": "Han var bortført frå Jerusalem saman med dei landflyktige som vart førte bort med Jekonja, kongen i Juda, dei som Nebukadnesar, kongen i Babel, hadde ført i eksil.",
+   "type": "grammar",
+   "reason": "«bortførd» er ei feil bøying. Partisippet av «føra» er «ført», og då heiter det «bortført».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    5
+   ],
+   "verse": "Den unge kvinna fann velvilje hos han og vann gunsten hans. Han sørgde raskt for at ho fekk det ho trong til forskjønninga si og den maten ho skulle ha. Han gav henne sju utvalde tenestejenter frå kongens hus og flytta henne og tenestejentene hennar til den beste delen av kvinnehuset.",
+   "type": "grammar",
+   "reason": "«forskjøninga» var feil skrive. Ordet kjem av «forskjønna» og skal ha dobbel n.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Når turen kom til kvar enkelt ung kvinne å gå inn til kong Ahasveros, etter at ho i tolv månader hadde vore gjennom det som var fastsett for kvinnene – for så lang tid tok forskjønninga: seks månader med myrraolje og seks månader med velluktande salvar og andre ting til å forskjønna kvinnene –",
+   "type": "grammar",
+   "reason": "«forskjøninga» og «forskjøna» var feil skrivne. Både verbet «forskjønna» og substantivet «forskjønning» skal ha dobbel n.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 14: «Sjaasgas» → «Sjaasjgas»: Navnet er feil gjengitt: Hebraisk har sjin to ganger (Sja'asjgas), men den andre sj-lyden er blitt til s."
+ ],
+ "appliedAt": "2026-12-28T14:59:02.561Z",
+ "appliedSignature": "5ae1152d494fd7b3"
+}

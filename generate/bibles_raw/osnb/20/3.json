@@ -9,7 +9,7 @@
     "bookId": 20,
     "chapterId": 3,
     "verseId": 2,
-    "text": "For lange dager, mange leveår og fred skal de gi deg.",
+    "text": "For langt liv, mange leveår og fred skal de gi deg.",
     "versions": [
       {
         "text": "For de vil gi deg et langt liv, mange leveår og fred.",
@@ -20,6 +20,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "Mellom 'lange dager' og 'mange leveår' bør det stå komma i stedet for 'og', siden det er en oppramsing av tre elementer. I norsk bokmål brukes komma mellom leddene i en oppramsing, med 'og' bare før det siste leddet."
+      },
+      {
+        "text": "For lange dager, mange leveår og fred skal de gi deg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Lange dager» betyr på norsk at selve dagene er lange. Det hebraiske uttrykket «dagers lengde» betyr et langt liv, slik det også er gjengitt i vers 16.",
+        "alternative": false
       }
     ]
   },
@@ -223,7 +230,16 @@
     "bookId": 20,
     "chapterId": 3,
     "verseId": 31,
-    "text": "Misunne ikke en voldelig mann, og velg ikke noen av hans veier."
+    "text": "Misunn ikke en voldelig mann, og velg ikke noen av hans veier.",
+    "versions": [
+      {
+        "text": "Misunne ikke en voldelig mann, og velg ikke noen av hans veier.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Misunne» er infinitiv, men setningen er en oppfordring og krever imperativ: «misunn».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 20,

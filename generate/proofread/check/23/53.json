@@ -1,0 +1,167 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:26:15.364Z",
+ "signature": "d2fd6a48c99b50f7",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 11,
+    "quote": "skal han se lys og bli mettet",
+    "replacement": "skal han se det og bli mettet",
+    "type": "error",
+    "reason": "«Lys» er lagt til: den oppgitte hebraiske teksten har bare «han skal se, han skal mettes», mens «lys» kommer fra Qumran-håndskrifter og Septuaginta."
+   },
+   {
+    "text": "nb",
+    "verseId": 11,
+    "quote": "se lys og bli mettet",
+    "replacement": "se det og bli mettet",
+    "type": "error",
+    "reason": "«Lys» står ikke i den oppgitte hebraiske teksten, men er en lesemåte fra Qumran og Septuaginta; behold ordet bare hvis den lesemåten er et bevisst valg."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "ein spire",
+    "replacement": "ei spire",
+    "type": "grammar",
+    "reason": "«Spire» er hokjønn på nynorsk."
+   },
+   {
+    "verseId": 2,
+    "quote": "ikkje noko utsjånad",
+    "replacement": "ikkje nokon utsjånad",
+    "type": "grammar",
+    "reason": "«Utsjånad» er hankjønn, så det skal heita «nokon», ikkje «noko»."
+   },
+   {
+    "verseId": 6,
+    "quote": "syndeskylda",
+    "replacement": "syndeskulda",
+    "type": "grammar",
+    "reason": "«Skyld» i tydinga skuld er bokmål; på nynorsk heiter det «skuld»."
+   },
+   {
+    "verseId": 7,
+    "quote": "klipper henne",
+    "replacement": "klipper han",
+    "type": "grammar",
+    "reason": "«Sau» er hankjønn og skal visast til med «han», ikkje «henne»."
+   },
+   {
+    "verseId": 12,
+    "quote": "rekna blant brotsmenner",
+    "replacement": "rekna blant brotsmenn",
+    "type": "grammar",
+    "reason": "Ubunden fleirtal av «brotsmann» er «brotsmenn», ikkje «brotsmenner»."
+   },
+   {
+    "verseId": 12,
+    "quote": "forbøn for brotsmenner",
+    "replacement": "forbøn for brotsmenn",
+    "type": "grammar",
+    "reason": "Ubunden fleirtal av «brotsmann» er «brotsmenn», ikkje «brotsmenner»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "ein spire",
+    "replacement": "ei spire",
+    "type": "grammar",
+    "reason": "«Spire» er hunkjønn på nynorsk, så artikkelen skal være «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "klipper henne",
+    "replacement": "klipper han",
+    "type": "grammar",
+    "reason": "«Ein sau» er hankjønn og skal vises til med «han», ikke «henne»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "sjå lys og bli metta",
+    "replacement": "sjå det og bli metta",
+    "type": "error",
+    "reason": "«Lys» står ikke i den oppgitte hebraiske teksten, men er en lesemåte fra Qumran og Septuaginta; behold ordet bare hvis den lesemåten er et bevisst valg."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "rekna blant brotsmenner",
+    "replacement": "rekna blant brotsmenn",
+    "type": "grammar",
+    "reason": "Ubestemt flertall av «brotsmann» er «brotsmenn», ikke «brotsmenner»."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "forbøn for brotsmenner",
+    "replacement": "forbøn for brotsmenn",
+    "type": "grammar",
+    "reason": "Ubestemt flertall av «brotsmann» er «brotsmenn», ikke «brotsmenner»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    3,
+    5
+   ],
+   "verse": "Han voks opp som ei spire framfor han, som ei rot or ei turr jord. Han hadde ingen skapnad eller herlegdom, ikkje noko utsjånad som fekk oss til å ønskja han.",
+   "type": "grammar",
+   "reason": "Det stod «ein spire», men «spire» er hokjønn på nynorsk og skal ha artikkelen «ei».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    6
+   ],
+   "verse": "Vi fór alle vill som sauer, kvar ein vende seg til sin eigen veg. Men Herren la på han syndeskulda til oss alle.",
+   "type": "grammar",
+   "reason": "Det stod «syndeskylda», men i denne tydinga heiter ordet «skuld» på nynorsk, slik det òg står i «skuldoffer» i vers 10.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Han vart mishandla, og han audmjuka seg og opna ikkje munnen sin. Som eit lam som blir ført til slakting, og som ein sau som teier framfor dei som klipper han, slik opna han ikkje munnen sin.",
+   "type": "grammar",
+   "reason": "Det stod «ein sau … klipper henne», men «sau» er hankjønn, så pronomenet skal vera «han».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "verse": "Difor vil eg gje han del med dei mange, og med dei mektige skal han dela byte, fordi han tømde si sjel til døden og vart rekna blant brotsmenn. Men han bar synda til mange og gjekk i forbøn for brotsmenn.",
+   "type": "grammar",
+   "reason": "Det stod «brotsmenner» to gonger, men ubunden fleirtal av «brotsmann» er «brotsmenn».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 11: «skal han se lys og bli mettet» → «skal han se det og bli mettet»: «Lys» er lagt til: den oppgitte hebraiske teksten har bare «han skal se, han skal mettes», mens «lys» kommer fra Qumran-håndskrifter og Septuaginta.",
+  "nb 11: «se lys og bli mettet» → «se det og bli mettet»: «Lys» står ikke i den oppgitte hebraiske teksten, men er en lesemåte fra Qumran og Septuaginta; behold ordet bare hvis den lesemåten er et bevisst valg.",
+  "nn 2: «ikkje noko utsjånad» → «ikkje nokon utsjånad»: «Utsjånad» er hankjønn, så det skal heita «nokon», ikkje «noko».",
+  "nn 11: «sjå lys og bli metta» → «sjå det og bli metta»: «Lys» står ikke i den oppgitte hebraiske teksten, men er en lesemåte fra Qumran og Septuaginta; behold ordet bare hvis den lesemåten er et bevisst valg."
+ ],
+ "appliedAt": "2026-12-28T15:26:15.365Z",
+ "appliedSignature": "4ca3980481f009d4"
+}

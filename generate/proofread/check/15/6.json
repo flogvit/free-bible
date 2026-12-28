@@ -1,0 +1,130 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:56:35.760Z",
+ "signature": "5090cbbff22c0e3a",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "ei skriftrull",
+    "replacement": "ein skriftrull",
+    "type": "grammar",
+    "reason": "«Skriftrull» er hankjønn på nynorsk: ein skriftrull."
+   },
+   {
+    "verseId": 2,
+    "quote": "I ho stod",
+    "replacement": "I han stod",
+    "type": "grammar",
+    "reason": "Pronomenet viser til hankjønnsordet «skriftrull» og skal vera «han»."
+   },
+   {
+    "verseId": 11,
+    "quote": "ei bjelke",
+    "replacement": "ein bjelke",
+    "type": "grammar",
+    "reason": "«Bjelke» er hankjønn på nynorsk: ein bjelke."
+   },
+   {
+    "verseId": 11,
+    "quote": "spiddast på ho",
+    "replacement": "spiddast på han",
+    "type": "grammar",
+    "reason": "Pronomenet viser til hankjønnsordet «bjelke» og skal vera «han»."
+   },
+   {
+    "verseId": 12,
+    "quote": "Lat ho bli",
+    "replacement": "Lat han bli",
+    "type": "grammar",
+    "reason": "Pronomenet viser til hankjønnsordet «ordren» og skal vera «han»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "ei skriftrull. I ho",
+    "replacement": "ein skriftrull. I han",
+    "type": "grammar",
+    "reason": "«Rull» er hankjønn på nynorsk, så artikkelen skal være «ein» og pronomenet «han»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "stod det skrive",
+    "replacement": "stod dette skrive til minne",
+    "type": "error",
+    "reason": "Ordet דכרונה («til minne», «minneskriv») i originalen er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "ei bjelke",
+    "replacement": "ein bjelke",
+    "type": "grammar",
+    "reason": "«Bjelke» er hankjønn på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "spiddast på ho",
+    "replacement": "spiddast på han",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «bjelke», som er hankjønn, og skal derfor være «han»."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "Lat ho bli utført",
+    "replacement": "Lat han bli utført",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «denne ordren», som er hankjønn, og skal derfor være «han»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "verse": "I Ekbatana, borga i provinsen Media, fann dei ein skriftrull. I han stod dette skrive til minne:",
+   "type": "error",
+   "reason": "«Stod det skrive» utelét ordet i grunnteksten som seier at dette var skrive «til minne». Dessutan er «skriftrull» hankjønn, så «ei skriftrull» og «i ho» var feil.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "verse": "Vidare gjev eg ordre om at dersom nokon bryt dette påbodet, skal ein bjelke rivast ut av huset hans, og han skal reisast opp og spiddast på bjelken. Og huset hans skal gjerast til ein søppelhaug på grunn av dette.",
+   "type": "grammar",
+   "reason": "«Bjelke» er hankjønn, så «ei bjelke» og «på ho» var feil. Her står det no «på bjelken», så det ikkje blir uklart kven eller kva «han» viser til.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Måtte den Gud som har late namnet sitt bu der, slå ned kvar konge og kvart folk som strekkjer ut handa si for å bryta dette påbodet og øydeleggja dette Guds hus i Jerusalem. Eg, Dareios, har gjeve denne ordren. Lat han bli utført nøyaktig!",
+   "type": "grammar",
+   "reason": "I «Lat ho bli utført» viser pronomenet til «denne ordren», som er hankjønn. Då skal det heita «han», ikkje «ho».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:56:35.765Z",
+ "appliedSignature": "54b03a67260ea167"
+}

@@ -1,0 +1,51 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:17:55.050Z",
+ "signature": "13fbae09e8ae774e",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "held den tilbake",
+    "replacement": "held han tilbake",
+    "type": "grammar",
+    "reason": "«Vreide» er hankjønn, så pronomenet skal vera «han», ikkje «den»."
+   },
+   {
+    "verseId": 22,
+    "quote": "heitt i hugen",
+    "replacement": "heit i hugen",
+    "type": "grammar",
+    "reason": "Adjektivet skal samsvara med «ein som» (hankjønn) og heiter «heit», ikkje inkjekjønnsforma «heitt»."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "heitt i hugen",
+    "replacement": "heit i hugen",
+    "type": "grammar",
+    "reason": "Adjektivet skal samsvare med hankjønnssubjektet «ein som», altså «heit», ikke intetkjønnsformen «heitt»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Ein sint mann vekkjer strid, og ein som er heit i hugen, gjer mykje vondt.",
+   "type": "grammar",
+   "reason": "«Heitt i hugen» hadde inkjekjønnsforma av adjektivet, men ordet står til «ein som» og skal ha hankjønnsforma «heit».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 11: «held den tilbake» → «held han tilbake»: «Vreide» er hankjønn, så pronomenet skal vera «han», ikkje «den»."
+ ],
+ "appliedAt": "2026-12-28T15:17:55.050Z",
+ "appliedSignature": "eb5210bf1639435b"
+}

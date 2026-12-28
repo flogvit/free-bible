@@ -45,13 +45,20 @@
     "bookId": 10,
     "chapterId": 3,
     "verseId": 8,
-    "text": "Abner vart brennande harm over orda til Isjbosjet og sa: «Er eg eit hundehovud som høyrer til Juda? I dag viser eg truskap mot huset til Saul, far din, mot brørne hans og vennene hans, og eg har ikkje gjeve deg i hendene på David. Og no skuldast du meg for synd med denne kvinna!",
+    "text": "Abner vart brennande harm over orda til Isjbosjet og sa: «Er eg eit hundehovud som høyrer til Juda? I dag viser eg truskap mot huset til Saul, far din, mot brørne hans og vennene hans, og eg har ikkje gjeve deg i hendene på David. Og no skuldar du meg for synd med denne kvinna!",
     "versions": [
       {
         "text": "Abner vart brennande harm over orda til Isjbosjet og sa: «Er eg eit hundhovud som høyrer til Juda? I dag viser eg truskap mot huset til Saul, far din, mot brørne hans og vennene hans, og eg har ikkje gjeve deg i hendene på David. Og no skuldast du meg for synd med denne kvinna!",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Sluttpåføringssteiknet (») manglar for å lukke sitatet."
+      },
+      {
+        "text": "Abner vart brennande harm over orda til Isjbosjet og sa: «Er eg eit hundehovud som høyrer til Juda? I dag viser eg truskap mot huset til Saul, far din, mot brørne hans og vennene hans, og eg har ikkje gjeve deg i hendene på David. Og no skuldast du meg for synd med denne kvinna!",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«skuldast du meg» var feil verbform. Å skulda nokon for noko heiter «skuldar» i presens.",
+        "alternative": false
       }
     ]
   },
@@ -125,7 +132,16 @@
     "bookId": 10,
     "chapterId": 3,
     "verseId": 19,
-    "text": "Abner tala òg til Benjamin. Så drog Abner til Hebron for å fortelja David alt det Israel og heile Benjamins hus hadde samtykka i."
+    "text": "Abner tala òg til Benjamin. Så drog Abner til Hebron for å fortelja David alt det Israel og heile Benjamins hus hadde samtykt i.",
+    "versions": [
+      {
+        "text": "Abner tala òg til Benjamin. Så drog Abner til Hebron for å fortelja David alt det Israel og heile Benjamins hus hadde samtykka i.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«hadde samtykka i» hadde feil verbform, for «samtykka» er infinitiv. Etter «hadde» skal det stå «samtykt».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 10,
@@ -237,7 +253,16 @@
     "bookId": 10,
     "chapterId": 3,
     "verseId": 35,
-    "text": "Folket kom for å få David til å eta medan det enno var dag. Men David svor og sa: «Må Gud gjera så med meg, ja, endå meir, om eg smakar brød eller noko anna før sola går ned!»"
+    "text": "Heile folket kom for å få David til å eta medan det enno var dag. Men David svor og sa: «Må Gud gjera så med meg, ja, endå meir, om eg smakar brød eller noko anna før sola går ned!»",
+    "versions": [
+      {
+        "text": "Folket kom for å få David til å eta medan det enno var dag. Men David svor og sa: «Må Gud gjera så med meg, ja, endå meir, om eg smakar brød eller noko anna før sola går ned!»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Folket kom» utelét eit ord. Grunnteksten seier at heile folket kom.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 10,
@@ -269,6 +294,15 @@
     "bookId": 10,
     "chapterId": 3,
     "verseId": 39,
-    "text": "Eg er enno svak, sjølv om eg er salva til konge. Desse mennene, sønene til Seruja, er for harde for meg. Måtte Herren løna den som gjer vondt, etter hans vondskap!»"
+    "text": "Eg er i dag svak, sjølv om eg er salva til konge. Desse mennene, sønene til Seruja, er for harde for meg. Måtte Herren løna den som gjer vondt, etter hans vondskap!»",
+    "versions": [
+      {
+        "text": "Eg er enno svak, sjølv om eg er salva til konge. Desse mennene, sønene til Seruja, er for harde for meg. Måtte Herren løna den som gjer vondt, etter hans vondskap!»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Eg er enno svak» gav att det hebraiske ordet for «i dag» med «enno». Grunnteksten seier at David er svak i dag, ikkje at han framleis er det.",
+        "alternative": true
+      }
+    ]
   }
 ]

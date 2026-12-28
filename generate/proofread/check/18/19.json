@@ -1,0 +1,98 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:01:51.868Z",
+ "signature": "3e04e92c3a738c07",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 24,
+    "quote": "jerngriffelen",
+    "replacement": "jerngriffel",
+    "type": "grammar",
+    "reason": "Feil bestemt form: ingen bestemt griffel er nevnt, og ordet er sideordnet med ubestemt «bly», så det skal hete «med jerngriffel og bly»."
+   },
+   {
+    "text": "nb",
+    "verseId": 24,
+    "quote": "jerngriffelen",
+    "replacement": "jerngriffel",
+    "type": "grammar",
+    "reason": "Bestemt form er feil her; originalen har ubestemt form, og uttrykket er sideordnet med det ubestemte «bly»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "opphøya",
+    "replacement": "opphøgja",
+    "type": "grammar",
+    "reason": "«Opphøya» er laga etter bokmål «opphøye»; på nynorsk heiter verbet «opphøgja»."
+   },
+   {
+    "verseId": 24,
+    "quote": "hogge inn",
+    "replacement": "hogne inn",
+    "type": "grammar",
+    "reason": "Partisippet viser til «orda» (fleirtal) og skal samsvarsbøyast: «hogne», slik som «skrivne» i vers 23."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "eg bed om nåde frå mine eigne born",
+    "replacement": "eg vekkjer avsky hjå mine eigne born",
+    "type": "error",
+    "reason": "Verbet חַנֹּתִי (qal) er parallelt med «motbydeleg» og tyder her å vere frastøytande, ikkje å be om nåde, som ville vore hitpael slik som i vers 16."
+   },
+   {
+    "text": "nn",
+    "verseId": 24,
+    "quote": "hogge inn",
+    "replacement": "hogne inn",
+    "type": "grammar",
+    "reason": "Partisippet viser til «orda» i vers 23 og skal stå i fleirtal: hogne, slik som «skrivne»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 24,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Med jerngriffel og bly, hugget inn i klippen for alltid!",
+   "type": "grammar",
+   "reason": "«Med jerngriffelen og bly» blandet bestemt og ubestemt form, enda ingen bestemt griffel er nevnt. Det skal hete «med jerngriffel og bly».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    3
+   ],
+   "verse": "Om de verkeleg vil opphøgja dykk over meg og bruka mi skam som prov mot meg,",
+   "type": "grammar",
+   "reason": "«Opphøya» er laga etter bokmål «opphøye» og er ikkje ei nynorsk form. På nynorsk heiter verbet «opphøgja».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 24,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Med jerngriffel og bly, hogne inn i berget for alltid!",
+   "type": "grammar",
+   "reason": "«Hogge inn» stod i eintal, men viser til «orda» i vers 23. Partisippet skal difor stå i fleirtal, «hogne», slik som «skrivne».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 17: «eg bed om nåde frå mine eigne born» → «eg vekkjer avsky hjå mine eigne born»: Verbet חַנֹּתִי (qal) er parallelt med «motbydeleg» og tyder her å vere frastøytande, ikkje å be om nåde, som ville vore hitpael slik som i vers 16."
+ ],
+ "appliedAt": "2026-12-28T15:01:51.876Z",
+ "appliedSignature": "785c0e968167272e"
+}

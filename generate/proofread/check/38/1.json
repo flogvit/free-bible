@@ -1,0 +1,88 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:46:55.092Z",
+ "signature": "a62faffcb2d6ff87",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 8,
+    "quote": "dalddjupet",
+    "replacement": "daldjupet",
+    "type": "grammar",
+    "reason": "Skrivefeil: samansetjinga av «dal» og «djup» har berre éin d, «daldjupet»."
+   },
+   {
+    "verseId": 17,
+    "quote": "Rop ut og sei",
+    "replacement": "Rop endå ein gong ut og sei",
+    "type": "error",
+    "reason": "Det innleiande עוֹד («endå ein gong», «vidare») i grunnteksten er utelate."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "Sjebat",
+    "replacement": "sjebat",
+    "type": "grammar",
+    "reason": "Månadsnamn skal ha liten forbokstav på norsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "dalddjupet",
+    "replacement": "daldjupet",
+    "type": "grammar",
+    "reason": "Feilstaving: samansetjinga dal + djup har berre éin d mellom ledda."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "Rop ut og sei",
+    "replacement": "Rop ut endå ein gong og sei",
+    "type": "error",
+    "reason": "Det første עוֹד («endå ein gong») i grunnteksten er utelate."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    1
+   ],
+   "verse": "På den tjuefjerde dagen i den ellevte månaden, det er månaden sjebat, i det andre året til Dareios, kom Herrens ord til profeten Sakarja, son til Berekja, son til Iddo, og lydde så:",
+   "type": "grammar",
+   "reason": "Månadsnamnet «Sjebat» var skrive med stor forbokstav. Månadsnamn skal ha liten forbokstav på norsk.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Eg hadde eit syn om natta: Sjå, ein mann som reid på ein raud hest! Han stod mellom myrtetrea i daldjupet, og bak han var det raude, raudbrune og kvite hestar.",
+   "type": "grammar",
+   "reason": "«dalddjupet» var ein skrivefeil med éin d for mykje. Ordet er sett saman av «dal» og «djup» og skal skrivast «daldjupet».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Rop ut endå ein gong og sei: Så seier Herren over hærskarane: Byane mine skal endå ein gong fløyma over av det gode, og Herren skal endå ein gong trøysta Sion og endå ein gong velja ut Jerusalem.",
+   "type": "error",
+   "reason": "«Rop ut og sei» utelét det første ordet i den hebraiske teksten, som tyder «endå ein gong». Profeten får her påbod om å ropa ut på nytt, etter ropet i vers 14.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:46:55.095Z",
+ "appliedSignature": "a4c51c9067e7ec7a"
+}

@@ -85,7 +85,7 @@
     "bookId": 7,
     "chapterId": 17,
     "verseId": 10,
-    "text": "Mika sa til ham: «Bli hos meg og vær far og prest for meg. Jeg vil gi deg ti sølvstykker i året, klær og kost.» Og levitten gikk med på det.",
+    "text": "Mika sa til ham: «Bli hos meg og vær far og prest for meg. Jeg vil gi deg ti sølvstykker i året, klær og kost.» Og levitten gikk inn.",
     "versions": [
       {
         "text": "Mika sa til ham: «Bli hos meg og vær far og prest for meg. Jeg vil gi deg ti sølvstykker om året, klær og kost.» Og levitten gikk med ham.",
@@ -100,6 +100,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "Verset har allerede 2 revisjoner, men 'Da gikk levitten inn' er fortsatt noe uklar. Det hebraiske וַיֵּלֶךְ הַלֵּוִי betyr bokstavelig 'og levitten gikk' og fungerer som en overgang til neste vers der han samtykker. 'Gikk med på det' ville vært klarere, men dette er kun en mindre forbedring og verset er godt gjennomgått."
+      },
+      {
+        "text": "Mika sa til ham: «Bli hos meg og vær far og prest for meg. Jeg vil gi deg ti sølvstykker i året, klær og kost.» Og levitten gikk med på det.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Levitten gikk med på det» sa at han samtykket, men den hebraiske teksten sier her bare at levitten gikk. Samtykket kommer først i vers 11.",
+        "alternative": false
       }
     ]
   },

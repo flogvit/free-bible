@@ -1,0 +1,69 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:42:00.218Z",
+ "signature": "fda46fbea58597d7",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 1,
+    "quote": "I kong Kyros' tredje regjeringsår",
+    "replacement": "I perserkongen Kyros' tredje regjeringsår",
+    "type": "error",
+    "reason": "Grunnteksten har «Kyros, kongen av Persia», men «av Persia» er utelatt."
+   },
+   {
+    "verseId": 6,
+    "quote": "blankt bronse",
+    "replacement": "blank bronse",
+    "type": "grammar",
+    "reason": "«Bronse» er hankjønn, så adjektivet skal ikke ha intetkjønnsformen «blankt»."
+   },
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "I kong Kyros' tredje regjeringsår",
+    "replacement": "I perserkongen Kyros' tredje regjeringsår",
+    "type": "error",
+    "reason": "Grunnteksten har «Kyros, kongen av Persia», men «Persia» er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 6,
+    "quote": "blankt bronse",
+    "replacement": "blank bronse",
+    "type": "grammar",
+    "reason": "«Bronse» er hankjønn på bokmål, så adjektivet skal være «blank», ikke intetkjønnsformen «blankt»."
+   }
+  ],
+  "nn": []
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "I perserkongen Kyros' tredje regjeringsår ble et ord åpenbart for Daniel, han som ble kalt Beltsasar. Ordet var sant og handlet om en stor strid. Han forsto ordet, for han fikk forståelse gjennom synet.",
+   "type": "error",
+   "reason": "Grunnteksten har «Kyros, kongen av Persia», men «kong Kyros'» utelot at han var konge av Persia.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 6,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Kroppen hans var som krysolitt, ansiktet som lynet, øynene som flammende fakler, armene og føttene som blank bronse, og lyden av hans ord var som drønnet av en folkemengde.",
+   "type": "grammar",
+   "reason": "«Bronse» er hankjønn, så intetkjønnsformen i «blankt bronse» var feil. Det skal hete «blank bronse».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:42:00.227Z",
+ "appliedSignature": "5eca49bf0b2b1e15"
+}

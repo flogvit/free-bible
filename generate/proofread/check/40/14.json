@@ -1,0 +1,89 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:50:07.189Z",
+ "signature": "1bb1b1679c2aa13e",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 15,
+    "quote": "tiden er allerede langt på vei",
+    "replacement": "det er allerede sent",
+    "type": "error",
+    "reason": "«Langt på vei» betyr «i stor grad» eller «nesten», mens grunnteksten sier at timen alt er gått, altså at det er blitt sent."
+   },
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "tiden er allerede langt på vei",
+    "replacement": "det er allerede sent",
+    "type": "error",
+    "reason": "«Langt på vei» betyr «nesten» eller «i stor grad» og gir ikke meningen i grunnteksten, som sier at det alt er blitt sent."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 36,
+    "quote": "og dei bad om",
+    "replacement": "Og dei bad om",
+    "type": "grammar",
+    "reason": "Vers 35 sluttar med punktum, så den nye setninga må ha stor forbokstav."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "av brødstykke",
+    "replacement": "av brødstykka",
+    "type": "grammar",
+    "reason": "Bestemt form fleirtal krevst her (τῶν κλασμάτων), og «brødstykke» er ubestemt form."
+   },
+   {
+    "text": "nn",
+    "verseId": 36,
+    "quote": "og dei bad om",
+    "replacement": "Og dei bad han om",
+    "type": "error",
+    "reason": "Objektet «han» (αὐτόν) manglar, og setninga må ha stor forbokstav fordi vers 35 sluttar med punktum."
+   },
+   {
+    "text": "nn",
+    "verseId": 36,
+    "quote": "få røre ved",
+    "replacement": "få røra ved",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv elles (vera, koma, høyra), og nynorsk krev at infinitivsendinga er gjennomført."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Da det ble kveld, kom disiplene til ham og sa: «Stedet er øde, og det er allerede sent. Send folkemengdene fra deg, så de kan gå til landsbyene og kjøpe seg mat.»",
+   "type": "error",
+   "reason": "«Tiden er allerede langt på vei» var feil, for «langt på vei» betyr «nesten» eller «i stor grad». Grunnteksten sier at timen alt er gått, altså at det er blitt sent.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 36,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Og dei bad han om at dei berre måtte få røre ved dusken på kappa hans. Og alle som rørte ved han, vart heilt friske.",
+   "type": "error",
+   "reason": "I «og dei bad om» mangla «han», som står i grunnteksten: Det var Jesus dei bad. Setninga skal òg ha stor forbokstav, sidan vers 35 sluttar med punktum.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 20: «av brødstykke» → «av brødstykka»: Bestemt form fleirtal krevst her (τῶν κλασμάτων), og «brødstykke» er ubestemt form.",
+  "nn 36: «få røre ved» → «få røra ved»: Teksten bruker a-infinitiv elles (vera, koma, høyra), og nynorsk krev at infinitivsendinga er gjennomført."
+ ],
+ "appliedAt": "2026-12-28T15:50:07.192Z",
+ "appliedSignature": "6e50eb581ba1d83d"
+}

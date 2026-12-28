@@ -1,0 +1,90 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:51:50.071Z",
+ "signature": "1b701b066852091e",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 12,
+    "quote": "penger.",
+    "replacement": "penger",
+    "type": "grammar",
+    "reason": "Punktum deler setningen feilaktig, siden den fortsetter med «og sa» med liten forbokstav i vers 13."
+   },
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "som de ble fortalt",
+    "replacement": "som de hadde fått beskjed om",
+    "type": "grammar",
+    "reason": "«Gjorde som de ble fortalt» er en anglisisme; «fortelle» betyr ikke å instruere på norsk, slik grunnteksten krever."
+   },
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "Den Hellige Ånds",
+    "replacement": "Den hellige ånds",
+    "type": "grammar",
+    "reason": "I flerleddede navn skal bare første ord ha stor forbokstav etter gjeldende rettskrivning: «Den hellige ånd»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 14,
+    "quote": "uroe",
+    "replacement": "uroa",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv gjennomført (overtala, sørgja, fortelja, møta), så e-infinitiven «uroe» bryter med kravet om konsekvent infinitivsending."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "uroe",
+    "replacement": "uroa",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv ellers (overtala, sørgja, fara, halda), så infinitiven må også her ende på -a."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    1
+   ],
+   "verse": "Overprestene samlet seg med de eldste og holdt råd, og ga soldatene en stor sum penger",
+   "type": "grammar",
+   "reason": "Punktumet etter «penger.» delte setningen feil, for den fortsetter med «og sa» i vers 13.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    2
+   ],
+   "verse": "De tok imot pengene og gjorde som de hadde fått beskjed om. Og dette ryktet har spredt seg blant jødene helt til denne dag.",
+   "type": "grammar",
+   "reason": "«Gjorde som de ble fortalt» er en direkte overføring fra engelsk. På norsk betyr ikke «fortelle» å gi beskjed om hva noen skal gjøre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Og om dette kjem landshøvdingen for øyre, skal vi overtala han og sørgja for at de ikkje får noko å uroa dykk for.»",
+   "type": "grammar",
+   "reason": "Infinitiven «uroe» braut med a-infinitivane «overtala» og «sørgja» i same verset. Nynorsk skal ha same infinitivsending gjennom heile teksten.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 19: «Den Hellige Ånds» → «Den hellige ånds»: I flerleddede navn skal bare første ord ha stor forbokstav etter gjeldende rettskrivning: «Den hellige ånd»."
+ ],
+ "appliedAt": "2026-12-28T15:51:50.074Z",
+ "appliedSignature": "1f0ff9bf149b9d2d"
+}

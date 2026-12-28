@@ -1,0 +1,107 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:40:00.629Z",
+ "signature": "cd942a6ffd0a764f",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 13,
+    "quote": "for tre dager siden.»",
+    "replacement": "for tre dager siden.",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for egypterens replikk fortsetter i vers 14."
+   },
+   {
+    "verseId": 14,
+    "quote": "«Vi herjet",
+    "replacement": "Vi herjet",
+    "type": "grammar",
+    "reason": "Anførselstegnet åpnes på nytt midt i den samme replikken, som begynte i vers 13."
+   },
+   {
+    "verseId": 23,
+    "quote": "i vår hånd.»",
+    "replacement": "i vår hånd.",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for Davids replikk fortsetter i vers 24."
+   },
+   {
+    "verseId": 24,
+    "quote": "«Hvem vil",
+    "replacement": "Hvem vil",
+    "type": "grammar",
+    "reason": "Anførselstegnet åpnes på nytt midt i den samme replikken, som begynte i vers 23."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "kvinnene og alle som var der",
+    "replacement": "kvinnene som var der",
+    "type": "error",
+    "reason": "«og alle» er lagt til; grunnteksten nemner berre kvinnene som var i byen, frå liten til stor."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "som han hadde late bli att",
+    "replacement": "som dei hadde late bli att",
+    "type": "error",
+    "reason": "Verbet וַיֹּשִׁיבֻם står i fleirtal i grunnteksten: det var «dei», ikkje David åleine, som lét mennene bli att."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 13,
+   "confirmed": [
+    1
+   ],
+   "verse": "David spurte ham: «Hvem tilhører du, og hvor kommer du fra?» Han svarte: «Jeg er en egyptisk gutt, slave hos en amalekitt. Min herre forlot meg fordi jeg ble syk for tre dager siden.",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «for tre dager siden.» lukket replikken for tidlig. Egypteren fortsetter å snakke i vers 14.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    2
+   ],
+   "verse": "Vi herjet kreternes Negev, og det som tilhører Juda, og Kalebs Negev, og Siklag brente vi ned.»",
+   "type": "grammar",
+   "reason": "Anførselstegnet foran «Vi herjet» åpnet replikken på nytt, enda egypterens svar allerede begynte i vers 13.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 23,
+   "confirmed": [
+    3
+   ],
+   "verse": "Men David sa: «Slik skal dere ikke gjøre, mine brødre, med det Herren har gitt oss. Han har bevart oss og gitt den flokken som angrep oss, i vår hånd.",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «i vår hånd.» lukket replikken for tidlig. David fortsetter å snakke i vers 24.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 24,
+   "confirmed": [
+    4
+   ],
+   "verse": "Hvem vil høre på dere i denne saken? Som andelen er for den som drar ut i kamp, slik skal andelen være for den som blir igjen ved utstyret. De skal dele likt.»",
+   "type": "grammar",
+   "reason": "Anførselstegnet foran «Hvem vil» åpnet replikken på nytt, enda Davids tale allerede begynte i vers 23.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 2: «kvinnene og alle som var der» → «kvinnene som var der»: «og alle» er lagt til; grunnteksten nemner berre kvinnene som var i byen, frå liten til stor.",
+  "nn 21: «som han hadde late bli att» → «som dei hadde late bli att»: Verbet וַיֹּשִׁיבֻם står i fleirtal i grunnteksten: det var «dei», ikkje David åleine, som lét mennene bli att."
+ ],
+ "appliedAt": "2026-12-28T14:40:00.675Z",
+ "appliedSignature": "438510783e7250f7"
+}

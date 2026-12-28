@@ -3,11 +3,18 @@
     "bookId": 23,
     "chapterId": 35,
     "verseId": 1,
-    "text": "Ørkenen og det tørre landet skal gleda seg, audna skal jubla og bløma som ein lilje.",
+    "text": "Ørkenen og det tørre landet skal gleda seg, audna skal jubla og bløma som ei lilje.",
     "versions": [
       {
         "text": "Ørkenen og det turre landet skal gleda seg, audna skal jubla og bløma som ein lilje.",
         "explanation": "Rettskriving: 'turre' bør vera 'tørre' på nynorsk."
+      },
+      {
+        "text": "Ørkenen og det tørre landet skal gleda seg, audna skal jubla og bløma som ein lilje.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Lilje» er hokjønn på nynorsk, så «ein lilje» var feil. Det skal heita «ei lilje».",
+        "alternative": false
       }
     ]
   },
@@ -80,11 +87,18 @@
     "bookId": 23,
     "chapterId": 35,
     "verseId": 8,
-    "text": "Der skal det vera ein hovudveg, ein veg som skal kallast Den heilage vegen. Ingen urein skal gå på han, han er for folket hans. Ikkje eingong dårar skal gå seg vill.",
+    "text": "Der skal det vera ein hovudveg, ein veg som skal kallast Den heilage vegen. Ingen urein skal gå på han, han er for folket hans. Dei som vandrar på vegen, sjølv dårar, skal ikkje gå seg vill.",
     "versions": [
       {
         "text": "Der skal det vera ein hovudveg, ein veg som skal kallast Den heilage vegen. Ingen urein skal gå på han, han er for dei som går vegen. Ikkje eingong dårar skal gå seg vill.",
         "explanation": "Det hebraiske 'וְהוּא־לָמוֹ' tyder 'han er for dei' eller 'han er for folket hans' (dvs. Guds folk). 'Dei som går vegen' er ei tolking som ikkje fullt ut fangar den teologiske meininga om at vegen er reservert for Guds folk."
+      },
+      {
+        "text": "Der skal det vera ein hovudveg, ein veg som skal kallast Den heilage vegen. Ingen urein skal gå på han, han er for folket hans. Ikkje eingong dårar skal gå seg vill.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Den gamle teksten, «Ikkje eingong dårar skal gå seg vill», utelét orda om dei som vandrar på vegen. Dei står i den hebraiske teksten og er no tekne med.",
+        "alternative": false
       }
     ]
   },

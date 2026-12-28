@@ -1,0 +1,118 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:52:08.320Z",
+ "signature": "5e105588bf29ac0a",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 1,
+    "quote": "telling: Familieoverhodene",
+    "replacement": "telling: familieoverhodene",
+    "type": "grammar",
+    "reason": "Etter kolon skal det være liten forbokstav når det følger en oppramsing og ikke en hel setning."
+   },
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "telling: Familieoverhodene",
+    "replacement": "telling: familieoverhodene",
+    "type": "grammar",
+    "reason": "Etter kolon skal det være liten forbokstav når det følger en oppramsing og ikke en hel setning."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 30,
+    "quote": "ismaeliten",
+    "replacement": "ismaelitten",
+    "type": "grammar",
+    "reason": "Skrivefeil: ordet heiter «ismaelitt» med dobbel t, i bunden form «ismaelitten»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "serah-ætta",
+    "replacement": "Serah-ætta",
+    "type": "grammar",
+    "reason": "Eigennamn som førsteledd i samansetjing med bindestrek skal ha stor forbokstav, jf. «Peres-sønene» i vers 3."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "serah-ætta",
+    "replacement": "Serah-ætta",
+    "type": "grammar",
+    "reason": "Eigennamn som førsteledd i samansetjing med bindestrek skal ha stor forbokstav, jf. «Peres-sønene» i vers 3."
+   },
+   {
+    "text": "nn",
+    "verseId": 30,
+    "quote": "ismaeliten",
+    "replacement": "ismaelitten",
+    "type": "grammar",
+    "reason": "Skrivefeil: ordet heiter «ismaelitt», i bunden form «ismaelitten» med dobbel t."
+   },
+   {
+    "text": "nn",
+    "verseId": 30,
+    "quote": "Over esla",
+    "replacement": "Over eselhoppene",
+    "type": "error",
+    "reason": "Grunnteksten har hokjønnsordet for esel (אֲתֹנוֹת, eselhopper), men omsetjinga har berre «esla»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Dette er listen over israelittene etter deres telling: familieoverhodene, tusenmannsførerne og hundremannsførerne, og deres tilsynsmenn som tjente kongen i alt som gjaldt avdelingene som trådte inn og ut måned for måned gjennom alle årets måneder – hver avdeling talte tjuefire tusen mann.",
+   "type": "grammar",
+   "reason": "«Familieoverhodene» hadde stor forbokstav etter kolon. Det som følger, er en oppramsing og ikke en hel setning, og da skal det være liten forbokstav.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    3
+   ],
+   "verse": "Den åttande for den åttande månaden var Sibbekai, husjatitten, av Serah-ætta. I avdelinga hans var det tjuefire tusen mann.",
+   "type": "grammar",
+   "reason": "«serah-ætta» var skrive med liten forbokstav. Serah er eit personnamn og skal ha stor forbokstav framfor bindestreken, slik som i «Peres-sønene» i vers 3.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    4
+   ],
+   "verse": "Den tiande for den tiande månaden var Maharai frå Netofa, av Serah-ætta. I avdelinga hans var det tjuefire tusen mann.",
+   "type": "grammar",
+   "reason": "«serah-ætta» var skrive med liten forbokstav. Serah er eit personnamn og skal ha stor forbokstav framfor bindestreken, slik som i «Peres-sønene» i vers 3.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 30,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Over kamelane hadde Obil, ismaelitten, tilsyn. Over esla hadde Jehdeja frå Meronot tilsyn.",
+   "type": "grammar",
+   "reason": "«ismaeliten» var ein skrivefeil. Ordet heiter «ismaelitt», og i bunden form «ismaelitten» med dobbel t.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 30: «Over esla» → «Over eselhoppene»: Grunnteksten har hokjønnsordet for esel (אֲתֹנוֹת, eselhopper), men omsetjinga har berre «esla»."
+ ],
+ "appliedAt": "2026-12-28T14:52:08.322Z",
+ "appliedSignature": "08fb1a969f286919"
+}

@@ -1,0 +1,108 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:57:05.827Z",
+ "signature": "08aeab9bb0f667cd",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 4,
+    "quote": "ba for himmelens Gud",
+    "replacement": "ba til himmelens Gud",
+    "type": "error",
+    "reason": "«Be for» noen betyr å be på vegne av dem; grunnteksten sier at Nehemja ba framfor, altså til, himmelens Gud."
+   },
+   {
+    "verseId": 8,
+    "quote": "folkeslagene.'",
+    "replacement": "folkeslagene.",
+    "type": "grammar",
+    "reason": "Sitatet av Guds ord til Moses fortsetter i vers 9 og avsluttes der, så anførselstegnet skal ikke lukkes i vers 8."
+   },
+   {
+    "text": "nb",
+    "verseId": 4,
+    "quote": "ba for himmelens Gud",
+    "replacement": "ba til himmelens Gud",
+    "type": "error",
+    "reason": "«Ba for» betyr å be på vegne av Gud, men grunnteksten sier at han ba framfor/til himmelens Gud."
+   },
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "folkeslagene.'",
+    "replacement": "folkeslagene.",
+    "type": "grammar",
+    "reason": "Det indre sitatet lukkes for tidlig; Guds tale fortsetter i vers 9 og avsluttes først der."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "folka.'",
+    "replacement": "folka.",
+    "type": "grammar",
+    "reason": "Det indre sitatet lukkes for tidlig; Guds tale fortsetter gjennom vers 9."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "bu der.",
+    "replacement": "bu der.'",
+    "type": "grammar",
+    "reason": "Sluttegnet for det indre sitatet mangler; Guds tale slutter her, ikke i vers 8."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 4,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Da jeg hørte disse ordene, satte jeg meg ned og gråt. Jeg sørget i flere dager, og jeg fastet og ba til himmelens Gud.",
+   "type": "error",
+   "reason": "«Ba for himmelens Gud» betyr å be på vegne av Gud. Grunnteksten sier at Nehemja ba framfor Gud, altså til ham.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 8,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Husk det ordet du befalte din tjener Moses: 'Hvis dere er troløse, vil jeg spre dere blant folkeslagene.",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «folkeslagene.'» lukket sitatet for tidlig. Guds ord til Moses fortsetter i vers 9 og avsluttes der.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    5
+   ],
+   "verse": "Kom i hug det ordet du gav Moses, tenaren din, då du sa: 'Om de er trulause, vil eg spreie dykk mellom folka.",
+   "type": "grammar",
+   "reason": "Hermeteiknet etter «folka.'» lukka sitatet for tidleg. Guds ord til Moses held fram i vers 9 og sluttar der.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    6
+   ],
+   "verse": "Men om de vender attende til meg og held boda mine og gjer etter dei, då vil eg samle dykk, sjølv om dei bortdrivne mellom dykk er ved enden av himmelen, og eg vil føre dei derifrå til staden eg har valt ut for å la namnet mitt bu der.'",
+   "type": "grammar",
+   "reason": "Sluttteiknet mangla etter «bu der.». Sitatet av Guds ord til Moses, som tek til i vers 8, sluttar her.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:57:05.837Z",
+ "appliedSignature": "b523da90d8d57be1"
+}

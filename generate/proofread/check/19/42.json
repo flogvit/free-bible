@@ -1,0 +1,89 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:07:12.122Z",
+ "signature": "409f61183f07979e",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 6,
+    "quote": "ham – min frelse og min Gud",
+    "replacement": "ham for frelsen fra hans ansikt",
+    "type": "error",
+    "reason": "Grunnteksten har «frelsen fra hans ansikt» her; «min Gud» er lagt til fra vers 12 og hører til starten av vers 7, der det allerede er oversatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 6,
+    "quote": "ham – min frelse og min Gud",
+    "replacement": "ham for frelsen fra hans ansikt",
+    "type": "error",
+    "reason": "Grunnteksten har «frelsen fra hans ansikt»; «min Gud» står ikke i dette verset, men innleder vers 7, og «hans ansikt» er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "mi frelse og mitt andlet",
+    "replacement": "for frelsa frå hans andlet",
+    "type": "error",
+    "reason": "Grunnteksten har «frelsa frå hans andlet» (יְשׁוּעוֹת פָּנָיו, 3. person), ikkje «mi frelse og mitt andlet»."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "han, mi frelse og mitt andlet",
+    "replacement": "han for frelsa frå hans andlet",
+    "type": "error",
+    "reason": "Grunnteksten har «hans andlet» (tredje person), ikke «mitt andlet»."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "sin miskunn",
+    "replacement": "si miskunn",
+    "type": "grammar",
+    "reason": "«Miskunn» er hunkjønn på nynorsk og krever eiendomsordet «si»."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "min livs Gud",
+    "replacement": "mitt livs Gud",
+    "type": "grammar",
+    "reason": "«Liv» er intetkjønn og krever eiendomsordet «mitt»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Kvifor er du så nedbøygd, mi sjel, og kvifor er du så uroleg i meg? Vent på Gud! For eg skal atter prisa han for frelsa som kjem frå hans andlet.",
+   "type": "error",
+   "reason": "Den gamle teksten hadde «mi frelse og mitt andlet», som om Gud vart kalla «mitt andlet». Grunnteksten talar om frelsa som kjem frå Guds andlet: «hans andlet».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Om dagen sender Herren si miskunn, og om natta er songen hans hos meg, ei bøn til mitt livs Gud.",
+   "type": "grammar",
+   "reason": "«Miskunn» er hokjønn, så «sin miskunn» er retta til «si miskunn». «Liv» er inkjekjønn, så «min livs Gud» er retta til «mitt livs Gud».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 6: «ham – min frelse og min Gud» → «ham for frelsen fra hans ansikt»: Grunnteksten har «frelsen fra hans ansikt» her; «min Gud» er lagt til fra vers 12 og hører til starten av vers 7, der det allerede er oversatt.",
+  "nb 6: «ham – min frelse og min Gud» → «ham for frelsen fra hans ansikt»: Grunnteksten har «frelsen fra hans ansikt»; «min Gud» står ikke i dette verset, men innleder vers 7, og «hans ansikt» er utelatt."
+ ],
+ "appliedAt": "2026-12-28T15:07:12.127Z",
+ "appliedSignature": "29977c72cb73cb3a"
+}

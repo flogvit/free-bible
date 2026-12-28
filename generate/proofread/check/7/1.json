@@ -1,0 +1,115 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:34:08.245Z",
+ "signature": "2f6286670a29649a",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 14,
+    "quote": "oppmuntret han henne",
+    "replacement": "overtalte hun ham",
+    "type": "error",
+    "reason": "Rollene er byttet om: i den hebraiske teksten er det hun som overtaler ham, ikke omvendt."
+   },
+   {
+    "verseId": 31,
+    "quote": "Aklab",
+    "replacement": "Ahlab",
+    "type": "error",
+    "reason": "Stedsnavnet er feil gjengitt: hebraisk har het (Ahlab), som ellers i kapitlet skrives med h, som i Helba og Rehob."
+   },
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "oppmuntret han henne til",
+    "replacement": "oppmuntret hun ham til",
+    "type": "error",
+    "reason": "Grunnteksten har hunkjønnsform av verbet med hankjønnsobjekt: Det er hun som overtaler ham, ikke omvendt."
+   },
+   {
+    "text": "nb",
+    "verseId": 31,
+    "quote": "Aklab",
+    "replacement": "Ahlab",
+    "type": "error",
+    "reason": "Navnet er feil gjengitt: Grunnteksten har Ahlab med het, som ellers gjengis med h (Ahiman, Helba, Rehob)."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "tommelfingrene",
+    "replacement": "tommelfingrane",
+    "type": "grammar",
+    "reason": "Bokmålsending: «finger» er hankjønn og heiter «fingrane» i bunden form fleirtal på nynorsk."
+   },
+   {
+    "verseId": 7,
+    "quote": "smuler",
+    "replacement": "smular",
+    "type": "grammar",
+    "reason": "Bokmålsending: «smule» er hankjønn på nynorsk og heiter «smular» i ubunden form fleirtal."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "tommelfingrene",
+    "replacement": "tommelfingrane",
+    "type": "grammar",
+    "reason": "«Finger» er hankjønn og heter «fingrane» i bestemt form flertall på nynorsk; «-fingrene» er bokmål."
+   },
+   {
+    "text": "nn",
+    "verseId": 26,
+    "quote": "hettittlandet",
+    "replacement": "hetittlandet",
+    "type": "grammar",
+    "reason": "Skrivefeil: Folkenavnet «hetitt» skrives med én t etter e."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Adoni-Besek flykta, men dei forfølgde han, greip han og hogg av tommelfingrane og stortærne hans.",
+   "type": "grammar",
+   "reason": "«Tommelfingrene» er ei bokmålsform. På nynorsk er «finger» hankjønn og heiter «fingrane» i bunden form fleirtal.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    7
+   ],
+   "verse": "Då sa Adoni-Besek: «Sytti kongar med avhogne tommelfingrar og stortær har sanka smular under bordet mitt. Som eg har gjort, slik har Gud løna meg.» Dei førte han til Jerusalem, og der døydde han.",
+   "type": "grammar",
+   "reason": "«Smuler» er ei bokmålsform. På nynorsk er «smule» hankjønn og heiter «smular» i ubunden form fleirtal.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 26,
+   "confirmed": [
+    8
+   ],
+   "verse": "Mannen drog til hetittlandet og bygde ein by som han kalla Lus. Det er namnet på byen den dag i dag.",
+   "type": "grammar",
+   "reason": "«Hettittlandet» var ein skrivefeil. Folkenamnet «hetitt» har berre éin t etter e.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 14: «oppmuntret han henne» → «overtalte hun ham»: Rollene er byttet om: i den hebraiske teksten er det hun som overtaler ham, ikke omvendt.",
+  "nb 14: «oppmuntret han henne til» → «oppmuntret hun ham til»: Grunnteksten har hunkjønnsform av verbet med hankjønnsobjekt: Det er hun som overtaler ham, ikke omvendt.",
+  "nb 31: «Aklab» → «Ahlab»: Stedsnavnet er feil gjengitt: hebraisk har het (Ahlab), som ellers i kapitlet skrives med h, som i Helba og Rehob.",
+  "nb 31: «Aklab» → «Ahlab»: Navnet er feil gjengitt: Grunnteksten har Ahlab med het, som ellers gjengis med h (Ahiman, Helba, Rehob)."
+ ],
+ "appliedAt": "2026-12-28T14:34:08.247Z",
+ "appliedSignature": "4628bb96b5af7de1"
+}

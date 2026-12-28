@@ -1,0 +1,70 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:28:46.767Z",
+ "signature": "62eb9e8b8adf4d76",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "Alle sving av stad",
+    "replacement": "Alle svingar av stad",
+    "type": "grammar",
+    "reason": "Verbet «svinge» er eit a-verb og heiter «svingar» i presens, ikkje «sving»."
+   },
+   {
+    "verseId": 20,
+    "quote": "Skurdonnen",
+    "replacement": "Skurdonna",
+    "type": "grammar",
+    "reason": "«Onn» er hokjønn i nynorsk, så bunden form er «skurdonna»."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "sving av stad",
+    "replacement": "spring av stad",
+    "type": "grammar",
+    "reason": "«Sving» er ikkje ei gyldig presensform av «svinge» (svingar); meint er truleg «spring av stad»."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "Skurdonnen",
+    "replacement": "Skurdonna",
+    "type": "grammar",
+    "reason": "«Skurdonn» er hokjønn og heiter «skurdonna» i bunden form."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    1
+   ],
+   "verse": "Eg har lytta og høyrt, men dei talar ikkje rett. Ingen angrar det vonde han har gjort og seier: Kva har eg gjort? Alle svingar av stad i sitt eige laup, lik ein hest som stormar fram i striden.",
+   "type": "grammar",
+   "reason": "«Alle sving av stad» hadde feil verbform. Verbet «svinge» heiter «svingar» i notid.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Skurdonna er over, sommaren er slutt, men vi er ikkje frelste.",
+   "type": "grammar",
+   "reason": "«Skurdonnen» hadde feil kjønn. Ordet «skurdonn» er hokjønn og heiter «skurdonna» i bunden form.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 6: «sving av stad» → «spring av stad»: «Sving» er ikkje ei gyldig presensform av «svinge» (svingar); meint er truleg «spring av stad»."
+ ],
+ "appliedAt": "2026-12-28T15:28:46.769Z",
+ "appliedSignature": "91dcdefeb90521cd"
+}

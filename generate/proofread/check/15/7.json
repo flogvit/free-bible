@@ -1,0 +1,53 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:56:42.960Z",
+ "signature": "d54af1f7cea7bc91",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "fordi Guds gode hand",
+    "replacement": "fordi hans Guds gode hand",
+    "type": "error",
+    "reason": "Eiendomssuffikset i «hans Gud» (אֱלֹהָיו) er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "i Jerusalem!",
+    "replacement": "i Jerusalem,",
+    "type": "grammar",
+    "reason": "Setningen avsluttes med utropstegn, men fortsetter med liten bokstav og «og som lét meg» i vers 28, så her skal det være komma."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    1
+   ],
+   "verse": "For på den fyrste dagen i den fyrste månaden starta han ferda frå Babel, og på den fyrste dagen i den femte månaden kom han til Jerusalem, fordi hans Guds gode hand var over han.",
+   "type": "error",
+   "reason": "Grunnteksten seier «hans Gud», men den gamle teksten hadde berre «Guds gode hand» og utelét eigedomsordet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 27,
+   "confirmed": [
+    2
+   ],
+   "verse": "Lova vere Herren, våre fedrar sin Gud, som la dette i hjarta til kongen, så han ville æra Herrens hus i Jerusalem,",
+   "type": "grammar",
+   "reason": "Verset slutta med utropsteikn, «i Jerusalem!», men setninga held fram i vers 28 med «og som lét meg». Difor skal det stå komma.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:56:42.968Z",
+ "appliedSignature": "2dc02849fb1ce317"
+}

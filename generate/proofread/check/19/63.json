@@ -1,0 +1,106 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:09:00.020Z",
+ "signature": "9c3d08cc3858147b",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 1,
+    "quote": "Juda ørken",
+    "replacement": "Juda-ørkenen",
+    "type": "grammar",
+    "reason": "Genitiv uten -s («Juda ørken») er en foreldet form som ikke følger dagens bokmål."
+   },
+   {
+    "verseId": 3,
+    "quote": "søkt",
+    "replacement": "skuet",
+    "type": "error",
+    "reason": "Det hebraiske חֲזִיתִיךָ betyr «jeg har sett/skuet deg», ikke «søkt deg»."
+   },
+   {
+    "text": "nb",
+    "verseId": 3,
+    "quote": "søkt deg",
+    "replacement": "sett deg",
+    "type": "error",
+    "reason": "Hebraisk חֲזִיתִיךָ betyr «jeg har sett/skuet deg», ikke «søkt deg»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "ivrigt",
+    "replacement": "ivrig",
+    "type": "grammar",
+    "reason": "Adjektiv på -ig får ikkje -t i inkjekjønn eller som adverb; rett form er «ivrig»."
+   },
+   {
+    "verseId": 12,
+    "quote": "tagd",
+    "replacement": "lukka",
+    "type": "grammar",
+    "reason": "«Teia» er intransitivt og kan ikkje brukast slik i passiv («verta tagd»); grunnteksten seier at munnen skal verta stengd eller lukka."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "ivrigt",
+    "replacement": "ivrig",
+    "type": "grammar",
+    "reason": "Adjektiv på -ig får ikke -t i nøytrum eller som adverb på nynorsk; det heter «ivrig»."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "verta tagd",
+    "replacement": "verta lukka",
+    "type": "grammar",
+    "reason": "«Teia» er intransitivt og kan ikke brukes slik i passiv; hebraisk יִסָּכֵר betyr at munnen blir lukket."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 3,
+   "confirmed": [
+    2
+   ],
+   "verse": "Slik har jeg skuet deg i helligdommen, for å se din kraft og din herlighet.",
+   "type": "error",
+   "reason": "«Søkt deg» var feil: Det hebraiske ordet betyr å se eller skue, ikke å søke. Salmisten sier at han har skuet Gud i helligdommen.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Gud, du er min Gud, eg søkjer deg ivrig. Sjela mi tyrstar etter deg, kroppen min lengtar etter deg, i eit tørt og utmatta land utan vatn.",
+   "type": "grammar",
+   "reason": "«Ivrigt» er ikkje ei rett form på nynorsk. Adjektiv på -ig får ikkje -t, så det heiter «ivrig».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Men kongen skal gleda seg i Gud. Alle som sver ved han, skal rosa seg, for munnen til løgnarane skal verta lukka.",
+   "type": "grammar",
+   "reason": "«Verta tagd» er ikkje rett språkbruk, for «teia» tek ikkje objekt og kan ikkje stå slik i passiv. Grunnteksten seier at munnen skal verta lukka.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 1: «Juda ørken» → «Juda-ørkenen»: Genitiv uten -s («Juda ørken») er en foreldet form som ikke følger dagens bokmål.",
+  "nb 3: «søkt deg» → «sett deg»: Hebraisk חֲזִיתִיךָ betyr «jeg har sett/skuet deg», ikke «søkt deg»."
+ ],
+ "appliedAt": "2026-12-28T15:09:00.082Z",
+ "appliedSignature": "e6d002290435b5e7"
+}

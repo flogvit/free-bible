@@ -1,0 +1,97 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:24:39.376Z",
+ "signature": "3b8cec4d2c353690",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 24,
+    "quote": "dens fjerneste høyde, dens tette skog",
+    "replacement": "dets fjerneste høyde, dets tette skog",
+    "type": "grammar",
+    "reason": "Pronomenet viser til Libanon, og stedsnavn er intetkjønn på bokmål, så det skal være «dets»."
+   },
+   {
+    "verseId": 27,
+    "quote": "svidd av østenvind før",
+    "replacement": "svidd før",
+    "type": "error",
+    "reason": "«Av østenvind» er lagt til og står ikke i den hebraiske grunnteksten her."
+   },
+   {
+    "text": "nb",
+    "verseId": 24,
+    "quote": "dens fjerneste høyde, dens tette skog",
+    "replacement": "dets fjerneste høyde, dets tette skog",
+    "type": "grammar",
+    "reason": "Pronomenet viser til Libanon, som er intetkjønn som stedsnavn, og skal derfor være «dets»."
+   },
+   {
+    "text": "nb",
+    "verseId": 27,
+    "quote": "svidd av østenvind",
+    "replacement": "svidd",
+    "type": "error",
+    "reason": "«Av østenvind» er lagt til; grunnteksten nevner ingen vind."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 29,
+    "quote": "din overmod",
+    "replacement": "ditt overmot",
+    "type": "grammar",
+    "reason": "«Overmot» er inkjekjønn, så eigedomsordet må vera «ditt», ikkje «din»."
+   },
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "svidd av vinden",
+    "replacement": "svidd",
+    "type": "error",
+    "reason": "«Av vinden» er lagt til; grunnteksten nevner ingen vind."
+   },
+   {
+    "text": "nn",
+    "verseId": 29,
+    "quote": "din overmod",
+    "replacement": "overmotet ditt",
+    "type": "grammar",
+    "reason": "«Overmot» er inkjekjønn på nynorsk, så eigedomsordet skal vera «ditt», ikkje «din»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 24,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Gjennom dine tjenere har du hånet Herren og sagt: Med mine mange vogner har jeg steget opp på fjellenes høyder, til Libanons fjerneste steder. Jeg hogger ned de høyeste sedrene, de beste sypressene. Jeg når til dets fjerneste høyde, dets tette skog.",
+   "type": "grammar",
+   "reason": "Pronomenet i «dens fjerneste høyde, dens tette skog» viser til Libanon, som er intetkjønn som stedsnavn. Det skal derfor være «dets».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 29,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Fordi du rasar mot meg og overmotet ditt har nådd øyra mine, vil eg setja kroken min i nasen din og beislet mitt i leppene dine, og føra deg attende på den vegen du kom.",
+   "type": "grammar",
+   "reason": "«Din overmod» var feil form og feil kjønn. På nynorsk heiter ordet «overmot» og er inkjekjønn, så det skal vera «overmotet ditt».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 27: «svidd av østenvind før» → «svidd før»: «Av østenvind» er lagt til og står ikke i den hebraiske grunnteksten her.",
+  "nb 27: «svidd av østenvind» → «svidd»: «Av østenvind» er lagt til; grunnteksten nevner ingen vind.",
+  "nn 27: «svidd av vinden» → «svidd»: «Av vinden» er lagt til; grunnteksten nevner ingen vind."
+ ],
+ "appliedAt": "2026-12-28T15:24:39.378Z",
+ "appliedSignature": "15747d0da50e34a3"
+}

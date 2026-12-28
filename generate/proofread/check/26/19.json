@@ -1,0 +1,134 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:37:01.025Z",
+ "signature": "ad5d9dc9fa23aee5",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "ein festning",
+    "replacement": "ei festning",
+    "type": "grammar",
+    "reason": "«Festning» er hokjønn i nynorsk, så artikkelen skal vera «ei»."
+   },
+   {
+    "verseId": 11,
+    "quote": "herskarspirar",
+    "replacement": "herskarspir",
+    "type": "grammar",
+    "reason": "«Spir» (septer) er inkjekjønn og heiter «spir» i ubunden form fleirtal; «spirar» er fleirtal av «spire» (plantespire)."
+   },
+   {
+    "verseId": 14,
+    "quote": "ingen herskarspirar",
+    "replacement": "ikkje noko herskarspir",
+    "type": "grammar",
+    "reason": "«Spir» (septer) er inkjekjønn og kan ikkje heita «spirar», og grunnteksten har eintal."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "riva i bitar",
+    "replacement": "riva bytte",
+    "type": "error",
+    "reason": "Objektet «bytte» (טֶרֶף) i grunnteksten er utelatt, så verbet står uten objekt."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "riva i bitar",
+    "replacement": "riva bytte",
+    "type": "error",
+    "reason": "Objektet «bytte» (טֶרֶף) i grunnteksten er utelatt, så verbet står uten objekt."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "reiv ned borgene deira",
+    "replacement": "kjende enkjene deira",
+    "type": "error",
+    "reason": "Grunnteksten har «kjente» (וַיֵּדַע) og «enker» (אַלְמְנוֹתָיו), ikke «rev ned borgene», som bygger på en rettet tekst."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "ein festning",
+    "replacement": "ei festning",
+    "type": "grammar",
+    "reason": "«Festning» er hunkjønn på nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "herskarspirar",
+    "replacement": "herskarstavar",
+    "type": "grammar",
+    "reason": "«Spir» i betydningen septer er intetkjønn og heter «spir» i flertall, så «herskarspirar» er feil bøyd."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "ingen herskarspirar",
+    "replacement": "ingen herskarstav",
+    "type": "grammar",
+    "reason": "«Herskarspirar» er en feil bøyningsform av intetkjønnsordet «spir», og grunnteksten har dessuten entall (שֵׁבֶט)."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    1
+   ],
+   "verse": "Ho fostra opp ein av ungane sine, og han vart ei ung løve. Han lærte å riva bytte, og han åt menneske.",
+   "type": "error",
+   "reason": "Den gamle teksten hadde «riva i bitar» og sa ikkje kva løva reiv. Grunnteksten seier at ho lærte å riva bytte.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    2
+   ],
+   "verse": "Han gjekk omkring mellom løvene og vart ei ung løve. Han lærte å riva bytte, og han åt menneske.",
+   "type": "error",
+   "reason": "Den gamle teksten hadde «riva i bitar» og sa ikkje kva løva reiv. Grunnteksten seier at ho lærte å riva bytte.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    6
+   ],
+   "verse": "Det hadde sterke greiner, gode nok til herskarspir. Stammen voks høgt opp mellom det tjukke lauvverket, og det vart synleg i si høgd med sine mange skot.",
+   "type": "grammar",
+   "reason": "«Herskarspirar» var feil bøygd. «Spir» i tydinga kongsstav er inkjekjønn og heiter «spir» også i fleirtal.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    8
+   ],
+   "verse": "Eld gjekk ut frå greinene og fortærte frukta. Det var inga sterk grein att, ikkje noko herskarspir. Dette er ein klagesong, og det vart til ein klagesong.",
+   "type": "grammar",
+   "reason": "«Ingen herskarspirar» var feil bøygd, for «spir» i tydinga kongsstav er inkjekjønn. Grunnteksten har dessutan eintal.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 7: «reiv ned borgene deira» → «kjende enkjene deira»: Grunnteksten har «kjente» (וַיֵּדַע) og «enker» (אַלְמְנוֹתָיו), ikke «rev ned borgene», som bygger på en rettet tekst.",
+  "nn 9: «ein festning» → «ei festning»: «Festning» er hokjønn i nynorsk, så artikkelen skal vera «ei».",
+  "nn 9: «ein festning» → «ei festning»: «Festning» er hunkjønn på nynorsk og skal ha artikkelen «ei».",
+  "nn 11: «herskarspirar» → «herskarstavar»: «Spir» i betydningen septer er intetkjønn og heter «spir» i flertall, så «herskarspirar» er feil bøyd.",
+  "nn 14: «ingen herskarspirar» → «ingen herskarstav»: «Herskarspirar» er en feil bøyningsform av intetkjønnsordet «spir», og grunnteksten har dessuten entall (שֵׁבֶט)."
+ ],
+ "appliedAt": "2026-12-28T15:37:01.026Z",
+ "appliedSignature": "d4b6cb4b1d9566cc"
+}

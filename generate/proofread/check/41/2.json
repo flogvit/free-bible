@@ -1,0 +1,51 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:51:50.856Z",
+ "signature": "88bc148bfea103b4",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 26,
+    "quote": "Han gikk inn",
+    "replacement": "Hvordan han gikk inn",
+    "type": "error",
+    "reason": "Spørreordet πῶς («hvordan») er utelatt, slik at fortsettelsen av spørsmålet i vers 25 er blitt en påstand."
+   },
+   {
+    "text": "nb",
+    "verseId": 26,
+    "quote": "med ham.»",
+    "replacement": "med ham?»",
+    "type": "error",
+    "reason": "Verset er en del av spørsmålet fra vers 25 og skal ende med spørsmålstegn, ikke punktum."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 20,
+    "quote": "brudgomen",
+    "replacement": "brudgommen",
+    "type": "grammar",
+    "reason": "Feilstaving: bunden form av «brudgom» skal ha dobbel m, «brudgommen», slik det står i vers 19."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "brudgomen",
+    "replacement": "brudgommen",
+    "type": "grammar",
+    "reason": "Bunden form av «brudgom» skal ha dobbel m: «brudgommen», slik det òg står i vers 19."
+   }
+  ]
+ },
+ "rulings": [],
+ "refused": [
+  "nb 26: «Han gikk inn» → «Hvordan han gikk inn»: Spørreordet πῶς («hvordan») er utelatt, slik at fortsettelsen av spørsmålet i vers 25 er blitt en påstand.",
+  "nb 26: «med ham.»» → «med ham?»»: Verset er en del av spørsmålet fra vers 25 og skal ende med spørsmålstegn, ikke punktum.",
+  "nn 20: «brudgomen» → «brudgommen»: Feilstaving: bunden form av «brudgom» skal ha dobbel m, «brudgommen», slik det står i vers 19.",
+  "nn 20: «brudgomen» → «brudgommen»: Bunden form av «brudgom» skal ha dobbel m: «brudgommen», slik det òg står i vers 19."
+ ],
+ "appliedAt": "2026-12-28T15:51:50.859Z",
+ "appliedSignature": "88bc148bfea103b4"
+}

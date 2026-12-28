@@ -1,0 +1,95 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:39:31.996Z",
+ "signature": "08820704f9480649",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 2,
+    "quote": "fyrsten over Rosj, Mesjek og Tubal",
+    "replacement": "storfyrsten over Mesjek og Tubal",
+    "type": "error",
+    "reason": "Samme hebraiske uttrykk (נְשִׂיא רֹאשׁ מֶשֶׁךְ וְתֻבָל) er gjengitt med «storfyrste over Mesjek og Tubal» i vers 3, så her blir Rosj et ekstra land som mangler i neste vers."
+   },
+   {
+    "verseId": 19,
+    "quote": "I min brennende nidkjærhet har jeg talt",
+    "replacement": "I min nidkjærhet, i min brennende vrede, har jeg talt",
+    "type": "error",
+    "reason": "Leddet «i min vredes ild» (בְאֵשׁ־עֶבְרָתִי) er ikke fullt gjengitt; ordet for vrede mangler."
+   },
+   {
+    "text": "nb",
+    "verseId": 3,
+    "quote": "storfyrste over Mesjek og Tubal",
+    "replacement": "fyrste over Rosj, Mesjek og Tubal",
+    "type": "error",
+    "reason": "Navnet Rosj er falt ut, enda det samme hebraiske uttrykket er gjengitt med «fyrsten over Rosj, Mesjek og Tubal» i vers 2."
+   },
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "I min brennende nidkjærhet",
+    "replacement": "I min nidkjærhet og min brennende vrede",
+    "type": "error",
+    "reason": "Leddet «i min vredes ild» er utelatt; grunnteksten nevner både nidkjærhet og vrede."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 4,
+    "quote": "setje",
+    "replacement": "setja",
+    "type": "grammar",
+    "reason": "Forma er tillaten i seg sjølv, men teksten elles har a-infinitiv (koma, leggja, venda), og rettskrivinga krev gjennomført infinitivsending."
+   },
+   {
+    "verseId": 10,
+    "quote": "stige",
+    "replacement": "stiga",
+    "type": "grammar",
+    "reason": "E-infinitiv er blanda med a-infinitiv i same setning (leggja), og vers 18 har «stiga»; infinitivsendinga skal vera gjennomført."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "setje",
+    "replacement": "setja",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv ellers, og nynorsknormalen krever konsekvent infinitivsending."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "stige",
+    "replacement": "stiga",
+    "type": "grammar",
+    "reason": "E-infinitiv er blandet med a-infinitiv («leggja») i samme vers; vers 18 har «stiga»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "I min nidkjærhet og min brennende vrede har jeg talt: Sannelig, den dagen skal det bli et stort jordskjelv i Israels land.",
+   "type": "error",
+   "reason": "«I min brennende nidkjærhet» utelot ordet for vrede. Grunnteksten nevner både Guds nidkjærhet og hans vredes ild.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 2: «fyrsten over Rosj, Mesjek og Tubal» → «storfyrsten over Mesjek og Tubal»: Samme hebraiske uttrykk (נְשִׂיא רֹאשׁ מֶשֶׁךְ וְתֻבָל) er gjengitt med «storfyrste over Mesjek og Tubal» i vers 3, så her blir Rosj et ekstra land som mangler i neste vers.",
+  "nb 3: «storfyrste over Mesjek og Tubal» → «fyrste over Rosj, Mesjek og Tubal»: Navnet Rosj er falt ut, enda det samme hebraiske uttrykket er gjengitt med «fyrsten over Rosj, Mesjek og Tubal» i vers 2.",
+  "nn 4: «setje» → «setja»: Forma er tillaten i seg sjølv, men teksten elles har a-infinitiv (koma, leggja, venda), og rettskrivinga krev gjennomført infinitivsending.",
+  "nn 4: «setje» → «setja»: Teksten bruker a-infinitiv ellers, og nynorsknormalen krever konsekvent infinitivsending.",
+  "nn 10: «stige» → «stiga»: E-infinitiv er blanda med a-infinitiv i same setning (leggja), og vers 18 har «stiga»; infinitivsendinga skal vera gjennomført.",
+  "nn 10: «stige» → «stiga»: E-infinitiv er blandet med a-infinitiv («leggja») i samme vers; vers 18 har «stiga»."
+ ],
+ "appliedAt": "2026-12-28T15:39:31.998Z",
+ "appliedSignature": "4b6f8a11984d2732"
+}

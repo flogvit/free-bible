@@ -1,0 +1,118 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:17:29.464Z",
+ "signature": "9fd82d0aa62d6b1f",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 24,
+    "quote": "den som har født en vis sønn",
+    "replacement": "den som har fått en vis sønn",
+    "type": "error",
+    "reason": "Det hebraiske partisippet er hankjønn og gjelder faren som har avlet sønnen, mens «født» gjør det til moren, som først nevnes i vers 25."
+   },
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "hvis ditt hjerte er vis",
+    "replacement": "hvis ditt hjerte er vist",
+    "type": "grammar",
+    "reason": "«Hjerte» er intetkjønn, så adjektivet må ha formen «vist»."
+   },
+   {
+    "text": "nb",
+    "verseId": 21,
+    "quote": "blir fattig,",
+    "replacement": "blir fattige,",
+    "type": "grammar",
+    "reason": "Subjektet «drankeren og fråtseren» er flertall, så adjektivet må stå i flertall."
+   },
+   {
+    "text": "nb",
+    "verseId": 35,
+    "quote": "men jeg ble ikke syk",
+    "replacement": "men jeg kjente ingen smerte",
+    "type": "error",
+    "reason": "Det hebraiske verbet betyr her å kjenne smerte av slagene, ikke å bli syk."
+   },
+   {
+    "text": "nb",
+    "verseId": 35,
+    "quote": "søke etter det igjen",
+    "replacement": "søke etter vinen igjen",
+    "type": "error",
+    "reason": "Pronomenet i grunnteksten viser til vinen, men «det» viser ikke til «vinen» og høres ut som slagene."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "forakte",
+    "replacement": "forakta",
+    "type": "grammar",
+    "reason": "E-infinitiv i ein tekst som elles har a-infinitiv (føra, gleda, tala, leita); nynorsk krev at infinitivsendinga er gjennomført."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "sjela hans",
+    "replacement": "sjela til barnet",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «barnet» (v. 13), som er inkjekjønn og blir omtalt som «det» i same setning, så «hans» er feil kjønn."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    1
+   ],
+   "verse": "Min sønn, hvis ditt hjerte er vist, da vil også mitt hjerte glede seg.",
+   "type": "grammar",
+   "reason": "«Hjerte» er intetkjønn, så det måtte hete «vist» og ikke «vis» i «hvis ditt hjerte er vis».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 21,
+   "confirmed": [
+    2
+   ],
+   "verse": "For drankeren og fråtseren blir fattige, og søvnighet kler en i filler.",
+   "type": "grammar",
+   "reason": "«Drankeren og fråtseren» er to personer, så adjektivet må stå i flertall: «fattige», ikke «blir fattig».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 24,
+   "confirmed": [
+    3
+   ],
+   "verse": "En rettferdig manns far skal juble stort, og den som har fått en vis sønn, skal glede seg over ham.",
+   "type": "error",
+   "reason": "Grunnteksten har hankjønnsform og taler om faren til den vise sønnen. «Den som har født en vis sønn» gjorde det til moren, som først nevnes i vers 25.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 35,
+   "confirmed": [
+    4
+   ],
+   "verse": "«De slo meg, men jeg kjente ingen smerte. De banket meg, men jeg kjente det ikke. Når våkner jeg? Da vil jeg søke etter det igjen.»",
+   "type": "error",
+   "reason": "Det hebraiske verbet gjelder her smerten av slagene, ikke sykdom. «Men jeg ble ikke syk» ga derfor feil mening.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 35: «søke etter det igjen» → «søke etter vinen igjen»: Pronomenet i grunnteksten viser til vinen, men «det» viser ikke til «vinen» og høres ut som slagene.",
+  "nn 9: «forakte» → «forakta»: E-infinitiv i ein tekst som elles har a-infinitiv (føra, gleda, tala, leita); nynorsk krev at infinitivsendinga er gjennomført.",
+  "nn 14: «sjela hans» → «sjela til barnet»: Pronomenet viser til «barnet» (v. 13), som er inkjekjønn og blir omtalt som «det» i same setning, så «hans» er feil kjønn."
+ ],
+ "appliedAt": "2026-12-28T15:17:29.470Z",
+ "appliedSignature": "a3d6d9a718ef7797"
+}

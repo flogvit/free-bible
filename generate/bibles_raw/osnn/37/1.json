@@ -41,7 +41,7 @@
     "bookId": 37,
     "chapterId": 1,
     "verseId": 6,
-    "text": "De sår mykje, men haustar lite. De et, men blir ikkje mette. De drikk, men blir ikkje slokna. De kler dykk, men blir ikkje varme. Og den som tener løn, legg ho i ein pung med hol i.",
+    "text": "De sår mykje, men haustar lite. De et, men blir ikkje mette. De drikk, men blir ikkje drukne. De kler dykk, men blir ikkje varme. Og den som tener løn, legg ho i ein pung med hol i.",
     "versions": [
       {
         "text": "De sår mykje, men haustar lite. De et, men blir ikkje mette. De drikk, men blir ikkje utørste. De kler dykk, men blir ikkje varme. Og den som tener løn, legg ho i ein pung med hol i.",
@@ -52,6 +52,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "The word 'drukne' in Norwegian nynorsk is ambiguous and could be misread as 'drowned' (drukna). However, the version history shows the change was intentional from 'utørste' to 'drukne' with a clear reason explaining the Hebrew means 'to become drunk/intoxicated.' Since this was an intentional revision and the meaning is defensible, this is only a minor concern about potential ambiguity. Keeping as-is is acceptable."
+      },
+      {
+        "text": "De sår mykje, men haustar lite. De et, men blir ikkje mette. De drikk, men blir ikkje slokna. De kler dykk, men blir ikkje varme. Og den som tener løn, legg ho i ein pung med hol i.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Slokna» blir brukt om eld og lys som går ut, eller om nokon som sovnar, ikkje om folk som drikk. Grunnteksten seier at dei drikk utan å bli drukne.",
+        "alternative": false
       }
     ]
   },

@@ -1,0 +1,108 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:29:36.363Z",
+ "signature": "7b79b61295a819be",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 1,
+    "quote": "skallet",
+    "replacement": "skallete",
+    "type": "grammar",
+    "reason": "Adjektivet står til «dere» og må ha flertallsform: «skallete»."
+   },
+   {
+    "verseId": 13,
+    "quote": "gleden",
+    "replacement": "falken",
+    "type": "error",
+    "reason": "«Gleden» betyr i dagens bokmål følelsen glede og ikke en rovfugl, og glenten er alt nevnt i verset."
+   },
+   {
+    "text": "nb",
+    "verseId": 13,
+    "quote": "gleden",
+    "replacement": "falken",
+    "type": "error",
+    "reason": "«Gleden» er ikke et gangbart fuglenavn i dagens bokmål og blir hørt som «glede»; her skal det stå navnet på en rovfugl."
+   },
+   {
+    "text": "nb",
+    "verseId": 16,
+    "quote": "katuglen",
+    "replacement": "kattuglen",
+    "type": "grammar",
+    "reason": "Feilstavet; fuglen heter «kattugle» med to t-er på bokmål."
+   },
+   {
+    "text": "nb",
+    "verseId": 21,
+    "quote": "byen din",
+    "replacement": "byene dine",
+    "type": "error",
+    "reason": "Grunnteksten har flertall (בִּשְׁעָרֶיךָ), slik det også er gjengitt i vers 27, 28 og 29."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 21,
+    "quote": "sjølvdøydde dyr",
+    "replacement": "noko sjølvdaudt dyr",
+    "type": "grammar",
+    "reason": "Fleirtalet «dyr» samsvarar ikkje med «det» i resten av verset, og den vanlege nynorskforma er «sjølvdaud»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1
+   ],
+   "verse": "Dere er barn av Herren deres Gud. Dere skal ikke skjære dere eller rake dere skallete over pannen for en død.",
+   "type": "grammar",
+   "reason": "«Skallet» er entallsform, men ordet står til «dere» og må ha flertallsformen «skallete».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 13,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "glenten, svartgribben og falken etter sine slag,",
+   "type": "error",
+   "reason": "«Gleden» blir i dagens bokmål forstått som følelsen glede, ikke som en fugl. Grunnteksten nevner her en rovfugl, og «falken» er en vanlig gjengivelse.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 16,
+   "confirmed": [
+    4
+   ],
+   "verse": "kattuglen, hornuglen og sløruglen,",
+   "type": "grammar",
+   "reason": "«Katuglen» var feilstavet. Fuglen heter «kattugle», med to t-er.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    6
+   ],
+   "verse": "De skal ikkje eta noko sjølvdaudt dyr. Du kan gje det til innflyttaren som bur i byane dine, så han kan eta det, eller du kan selja det til ein utlending. For du er eit heilagt folk for Herren din Gud. Du skal ikkje koka eit kje i mjølka til mor si.",
+   "type": "grammar",
+   "reason": "Fleirtalsforma «sjølvdøydde dyr» samsvara ikkje med «det» i resten av verset. No står begge i eintal, med den vanlege nynorskforma «sjølvdaudt».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 21: «byen din» → «byene dine»: Grunnteksten har flertall (בִּשְׁעָרֶיךָ), slik det også er gjengitt i vers 27, 28 og 29."
+ ],
+ "appliedAt": "2026-12-28T14:29:36.368Z",
+ "appliedSignature": "a6e19ecd1e5a3c16"
+}

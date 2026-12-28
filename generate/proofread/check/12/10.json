@@ -1,0 +1,96 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:47:43.378Z",
+ "signature": "b4dec4465aa20b30",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 22,
+    "quote": "klesskammeret",
+    "replacement": "kleskammeret",
+    "type": "grammar",
+    "reason": "Skrivefeil: ordet er satt sammen av «kles-» og «kammer» og skal ha bare én s."
+   },
+   {
+    "verseId": 34,
+    "quote": "er skrevet i krøniken om Israels konger.",
+    "replacement": "er ikke det skrevet i krøniken om Israels konger?",
+    "type": "error",
+    "reason": "Grunnteksten har et spørsmål (הֲלוֹא, «er ikke …?»), men oversettelsen har gjort det til en påstand."
+   },
+   {
+    "text": "nb",
+    "verseId": 34,
+    "quote": "er skrevet i krøniken om Israels konger.",
+    "replacement": "er ikke det skrevet i krøniken om Israels konger?",
+    "type": "error",
+    "reason": "Grunnteksten har et spørsmål (הֲלוֹא, «er ikke …?»), men oversettelsen har gjort det til en påstand."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "eit andrebrev",
+    "replacement": "eit andre brev",
+    "type": "grammar",
+    "reason": "«Andrebrev» er feil samanskriving; ordenstalet «andre» skal stå som eige ord framfor «brev»."
+   },
+   {
+    "verseId": 27,
+    "quote": "eit latrin",
+    "replacement": "ein latrine",
+    "type": "grammar",
+    "reason": "Ordet heiter «latrine» og er ikkje inkjekjønn, så «eit latrin» har feil form og feil kjønn."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "eit andrebrev",
+    "replacement": "eit nytt brev",
+    "type": "grammar",
+    "reason": "«Andrebrev» er ikke et etablert nynorsk ord; det skal være «eit nytt brev»."
+   },
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "eit latrin",
+    "replacement": "ein latrine",
+    "type": "grammar",
+    "reason": "Ordet heter «latrine» på nynorsk og er ikke intetkjønn."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 22,
+   "confirmed": [
+    1
+   ],
+   "verse": "Han sa til den som hadde ansvar for kleskammeret: «Hent klær til alle Baals tjenere!» Og han hentet klærne til dem.",
+   "type": "grammar",
+   "reason": "«klesskammeret» var en skrivefeil. Ordet er satt sammen av «kles-» og «kammer» og skal ha bare én s.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 27,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Dei reiv ned steinstøtta til Baal og reiv ned Baal-tempelet og gjorde det til ein latrine, som det er den dag i dag.",
+   "type": "grammar",
+   "reason": "«eit latrin» hadde både feil form og feil kjønn. Ordet heiter «latrine» og er hankjønn eller hokjønn, ikkje inkjekjønn.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 34: «er skrevet i krøniken om Israels konger.» → «er ikke det skrevet i krøniken om Israels konger?»: Grunnteksten har et spørsmål (הֲלוֹא, «er ikke …?»), men oversettelsen har gjort det til en påstand.",
+  "nb 34: «er skrevet i krøniken om Israels konger.» → «er ikke det skrevet i krøniken om Israels konger?»: Grunnteksten har et spørsmål (הֲלוֹא, «er ikke …?»), men oversettelsen har gjort det til en påstand.",
+  "nn 6: «eit andrebrev» → «eit andre brev»: «Andrebrev» er feil samanskriving; ordenstalet «andre» skal stå som eige ord framfor «brev».",
+  "nn 6: «eit andrebrev» → «eit nytt brev»: «Andrebrev» er ikke et etablert nynorsk ord; det skal være «eit nytt brev»."
+ ],
+ "appliedAt": "2026-12-28T14:47:43.380Z",
+ "appliedSignature": "be6ac69104bacfef"
+}

@@ -1,0 +1,115 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:36:08.007Z",
+ "signature": "1fa86926c331185e",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 2,
+    "quote": "Men hennes yngre søster er vakrere enn henne.",
+    "replacement": "Er ikke hennes yngre søster vakrere enn henne?",
+    "type": "error",
+    "reason": "Grunnteksten har et spørsmål (הֲלֹא, «er ikke»), men oversettelsen har gjort det til en påstand."
+   },
+   {
+    "verseId": 8,
+    "quote": "søndre og sammen",
+    "replacement": "sønder og sammen",
+    "type": "grammar",
+    "reason": "Uttrykket heter «sønder og sammen»; «søndre» betyr «sørlige»."
+   },
+   {
+    "verseId": 19,
+    "quote": "Den ropende kilden i Leki",
+    "replacement": "Den ropendes kilde i Leki",
+    "type": "error",
+    "reason": "Navnet En-Hakkore betyr kilden til den som roper, altså Samson; det er ikke kilden som roper."
+   },
+   {
+    "text": "nb",
+    "verseId": 2,
+    "quote": "Men hennes yngre søster er vakrere enn henne.",
+    "replacement": "Er ikke hennes yngre søster vakrere enn henne?",
+    "type": "error",
+    "reason": "Grunnteksten har et spørsmål (הֲלֹא, «er ikke …?»), men oversettelsen har gjort det om til et utsagn."
+   },
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "søndre og sammen",
+    "replacement": "sønder og sammen",
+    "type": "grammar",
+    "reason": "Feilskriving: uttrykket heter «sønder og sammen», mens «søndre» betyr «sørlige»."
+   },
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "Den ropende kilden i Leki",
+    "replacement": "Den ropendes kilde i Leki",
+    "type": "error",
+    "reason": "En-Hakkore betyr kilden til den som roper; det er Samson som roper, ikke kilden."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 20,
+    "quote": "filistartida",
+    "replacement": "filistertida",
+    "type": "grammar",
+    "reason": "Samansetjinga skal byggjast på grunnforma «filister», som teksten elles bøyer «filistrane», så det heiter «filistertida»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "hadde vorte lei av henne",
+    "replacement": "hata henne",
+    "type": "error",
+    "reason": "Grunnteksten har det forsterkede verbet «hate» (שָׂנֹא שְׂנֵאתָהּ); «lei av» er en klart svakere betydning."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 8,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Han slo dem sønder og sammen og påførte dem et stort nederlag. Deretter dro han ned og slo seg ned i fjellkløften ved Etam.",
+   "type": "grammar",
+   "reason": "Det sto «søndre og sammen», men «søndre» betyr «sørlige». Uttrykket heter «sønder og sammen».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Da kløvde Gud fordypningen som er i Leki, og det strømmet vann ut av den. Han drakk, og kreftene vendte tilbake, og han livnet til. Derfor kalte han stedet «Den ropendes kilde i Leki», og det heter så den dag i dag.",
+   "type": "error",
+   "reason": "«Den ropende kilden» sa at det er kilden som roper. Det hebraiske navnet En-Hakkore betyr kilden til den som roper, altså Samson, som ropte til Herren.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    7
+   ],
+   "verse": "Far hennar sa: «Eg trudde verkeleg at du hata henne, så eg gav henne til vennen din. Er ikkje den yngre systera hennar endå vakrare? Lat henne verta di i staden.»",
+   "type": "error",
+   "reason": "«Hadde vorte lei av henne» var for svakt og sa noko anna enn grunnteksten. Der står det hebraiske verbet for «å hata», og det er attpåtil forsterka.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 2: «Men hennes yngre søster er vakrere enn henne.» → «Er ikke hennes yngre søster vakrere enn henne?»: Grunnteksten har et spørsmål (הֲלֹא, «er ikke»), men oversettelsen har gjort det til en påstand.",
+  "nb 2: «Men hennes yngre søster er vakrere enn henne.» → «Er ikke hennes yngre søster vakrere enn henne?»: Grunnteksten har et spørsmål (הֲלֹא, «er ikke …?»), men oversettelsen har gjort det om til et utsagn.",
+  "nn 20: «filistartida» → «filistertida»: Samansetjinga skal byggjast på grunnforma «filister», som teksten elles bøyer «filistrane», så det heiter «filistertida»."
+ ],
+ "appliedAt": "2026-12-28T14:36:08.009Z",
+ "appliedSignature": "08c12bf94d1de6fb"
+}

@@ -1,0 +1,134 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:40:36.489Z",
+ "signature": "6f06851c1aa2d98c",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 2,
+    "quote": "Nabals enke fra Karmel",
+    "replacement": "enken etter Nabal fra Karmel",
+    "type": "error",
+    "reason": "«Karmelitten» står i hankjønn på hebraisk og beskriver Nabal, men oversettelsen knytter «fra Karmel» til enken."
+   },
+   {
+    "text": "nb",
+    "verseId": 2,
+    "quote": "Nabals enke fra Karmel",
+    "replacement": "enken etter Nabal fra Karmel",
+    "type": "error",
+    "reason": "I grunnteksten er det Nabal som er karmelitt (hankjønnsform), men her blir det enken som er fra Karmel."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "denne truskap",
+    "replacement": "denne truskapen",
+    "type": "grammar",
+    "reason": "Etter «denne» skal substantivet stå i bunden form på nynorsk."
+   },
+   {
+    "verseId": 21,
+    "quote": "rustningen",
+    "replacement": "rustninga",
+    "type": "grammar",
+    "reason": "«Rustning» er hokjønn på nynorsk, så bunden form er «rustninga»; «rustningen» er bokmålsform."
+   },
+   {
+    "verseId": 31,
+    "quote": "slege ned",
+    "replacement": "slege i hel",
+    "type": "error",
+    "reason": "Grunnteksten seier uttrykkjeleg at dei 360 mennene døydde (מֵתוּ), men det manglar i omsetjinga."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "denne truskap",
+    "replacement": "denne truskapen",
+    "type": "grammar",
+    "reason": "Nynorsk krever dobbel bestemming, altså bestemt form av substantivet etter «denne»."
+   },
+   {
+    "text": "nn",
+    "verseId": 24,
+    "quote": "ovanfor Giah",
+    "replacement": "overfor Giah",
+    "type": "error",
+    "reason": "«Ovanfor» betyr høyere oppe enn, mens grunnteksten sier at haugen ligger rett imot Giah."
+   },
+   {
+    "text": "nn",
+    "verseId": 31,
+    "quote": "slege ned",
+    "replacement": "slege i hel",
+    "type": "error",
+    "reason": "Grunnteksten sier uttrykkelig at de 360 mennene døde, men «slege ned» sier bare at de ble slått over ende."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Så dro David dit opp sammen med sine to koner, Akinoam fra Jisreel og Abigajil, enken etter Nabal fra Karmel.",
+   "type": "error",
+   "reason": "«Nabals enke fra Karmel» knyttet «fra Karmel» til enken. I grunnteksten står «karmelitten» i hankjønn og beskriver Nabal.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "David sende bod til mennene i Jabesj i Gilead og sa til dei: «Velsigna vere de av Herren, fordi de viste denne truskapen mot herren dykkar, mot Saul, og gravla han.",
+   "type": "grammar",
+   "reason": "«denne truskap» hadde substantivet i ubunden form. På nynorsk skal det stå i bunden form etter «denne»: «denne truskapen».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    5
+   ],
+   "verse": "Då sa Abner til han: «Bøyg av til høgre eller venstre, tak ein av dei unge mennene og ta rustninga hans!» Men Asael ville ikkje gje opp å forfølgja han.",
+   "type": "grammar",
+   "reason": "«rustningen» er ei bokmålsform. Ordet er hokjønn på nynorsk og heiter «rustninga» i bunden form.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 24,
+   "confirmed": [
+    6
+   ],
+   "verse": "Men Joab og Abisjai sette etter Abner. Då sola gjekk ned, kom dei til Amma-haugen, som ligg overfor Giah på vegen til øydemarka ved Gibeon.",
+   "type": "error",
+   "reason": "«ovanfor Giah» tyder høgare oppe enn Giah. Grunnteksten seier at haugen ligg midt imot Giah, altså «overfor».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 31,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Men Davids menn hadde slege i hel tre hundre og seksti mann av benjaminittane og mennene til Abner.",
+   "type": "error",
+   "reason": "«slege ned» sa berre at mennene vart slegne over ende. Grunnteksten seier uttrykkjeleg at dei tre hundre og seksti mennene døydde.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:40:36.491Z",
+ "appliedSignature": "4051a94564547bf8"
+}

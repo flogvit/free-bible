@@ -1,0 +1,71 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:54:32.554Z",
+ "signature": "ac4ac61575318132",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 34,
+    "quote": "Hananis sønns krønike",
+    "replacement": "Hananis sønns, krønike",
+    "type": "grammar",
+    "reason": "Apposisjonen «Hananis sønns» må ha komma både foran og bak; det avsluttende kommaet mangler."
+   },
+   {
+    "text": "nb",
+    "verseId": 34,
+    "quote": "Jehus, Hananis sønns krønike,",
+    "replacement": "krøniken til Jehu, sønn av Hanani,",
+    "type": "grammar",
+    "reason": "Apposisjonen «Hananis sønns» mangler avsluttende komma, så genitivskonstruksjonen blir ugrammatisk."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 34,
+    "quote": "er skrive opp",
+    "replacement": "er skriven opp",
+    "type": "grammar",
+    "reason": "Partisippet av det sterke verbet «skriva» skal samsvara med hankjønnssubjektet «resten» etter «er»."
+   },
+   {
+    "text": "nn",
+    "verseId": 34,
+    "quote": "er skrive opp",
+    "replacement": "er skriven opp",
+    "type": "grammar",
+    "reason": "Partisippet av det sterke verbet «skriva» skal samsvarsbøyast etter «vera»: «resten» er hankjønn, altså «skriven»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 34,
+   "confirmed": [
+    2
+   ],
+   "verse": "Resten av Josjafats historie, fra først til sist, er nedskrevet i krøniken til Jehu, sønn av Hanani, som er tatt inn i boken om Israels konger.",
+   "type": "grammar",
+   "reason": "I «Jehus, Hananis sønns krønike» manglet kommaet etter innskuddet «Hananis sønns», så setningen hang ikke sammen. Den er skrevet om til «krøniken til Jehu, sønn av Hanani,».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 34,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Resten av soga om Josjafat, frå først til sist, er skriven opp i krønikene til Jehu, son til Hanani, som er tekne inn i boka om Israels kongar.",
+   "type": "grammar",
+   "reason": "I «er skrive opp» stod partisippet i inkjekjønn, men subjektet «resten» er hankjønn. Etter «er» skal det difor heita «skriven».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 34: «Hananis sønns krønike» → «Hananis sønns, krønike»: Apposisjonen «Hananis sønns» må ha komma både foran og bak; det avsluttende kommaet mangler."
+ ],
+ "appliedAt": "2026-12-28T14:54:32.558Z",
+ "appliedSignature": "3bea4a2e8eb45713"
+}

@@ -1,0 +1,146 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:45:09.470Z",
+ "signature": "7232d13367997a37",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 13,
+    "quote": "Du skulle ikke sett",
+    "replacement": "Heller ikke du skulle sett",
+    "type": "error",
+    "reason": "Grunnteksten har «også du» (גַם־אַתָּה), men dette er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "nokre ettersankarar",
+    "replacement": "nokre druer til ettersanking",
+    "type": "error",
+    "reason": "Hebraisk «olelot» er druene som blir hengande att etter innhaustinga, ikkje personane som sankar dei."
+   },
+   {
+    "verseId": 7,
+    "quote": "inga forstand",
+    "replacement": "ingen forstand",
+    "type": "grammar",
+    "reason": "«Forstand» er hankjønn i nynorsk, så det må heita «ingen», ikkje «inga»."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "nokre ettersankarar",
+    "replacement": "nokre druer til ettersanking",
+    "type": "error",
+    "reason": "Grunnteksten (עֹלֵלוֹת) talar om druene som blir att til ettersanking, ikkje om personar som sankar."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "inga forstand",
+    "replacement": "ingen forstand",
+    "type": "grammar",
+    "reason": "«Forstand» er hankjønn i nynorsk og skal ha «ingen», ikkje «inga»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "då var du som ein av dei",
+    "replacement": "då var du òg som ein av dei",
+    "type": "error",
+    "reason": "Grunnteksten har «også du» (גַּם־אַתָּה), men «òg» manglar."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "Du skulle ikkje ha sett",
+    "replacement": "Heller ikkje du skulle ha sett",
+    "type": "error",
+    "reason": "Grunnteksten har «også du» (גַם־אַתָּה), men dette er utelate."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "strekkjer seg til kanaanearane",
+    "replacement": "er mellom kanaanearane",
+    "type": "error",
+    "reason": "Grunnteksten seier ikkje at dei bortførte «strekkjer seg til» kanaanearane, men at dei er hos dei, heilt til Sarepta."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 13,
+   "confirmed": [
+    1
+   ],
+   "verse": "Du skulle ikke gått inn gjennom mitt folks port på deres ulykkes dag. Heller ikke du skulle sett med skadefryd på hans nød på hans ulykkes dag. Du skulle ikke lagt hånd på hans eiendom på hans ulykkes dag.",
+   "type": "error",
+   "reason": "Grunnteksten sier «også du» i den andre setningen, men «Du skulle ikke sett» utelot dette. Nå står det «Heller ikke du skulle sett».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Om tjuvar kom til deg, eller ransmenn om natta – å, kor øydelagd du er! – ville dei ikkje berre stela det dei trong? Om vinhaustfolk kom til deg, ville dei ikkje la det bli att nokre druer til ettersanking?",
+   "type": "error",
+   "reason": "«Nokre ettersankarar» tyder personar som sankar, men det hebraiske ordet gjeld druene som blir hengande att etter innhaustinga.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Alle dine forbundsfeller har drive deg heilt til grensa. Dei du levde i fred med, har narra deg og overmanna deg. Dei som åt brødet ditt, har lagt ei felle under deg. Det finst ingen forstand i han.",
+   "type": "grammar",
+   "reason": "«Forstand» er hankjønn, så «inga forstand» var feil bøying. Det heiter «ingen forstand».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    6
+   ],
+   "verse": "Den dagen du stod på avstand, den dagen framande førte bort hæren hans og utlendingar gjekk inn gjennom portane hans og kasta lodd om Jerusalem, då var du òg som ein av dei.",
+   "type": "error",
+   "reason": "Grunnteksten seier «også du», men «då var du som ein av dei» utelét dette. Difor er «òg» teke med.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    7
+   ],
+   "verse": "Du skulle ikkje ha gått inn gjennom porten til folket mitt den dagen dei var i ulukke. Heller ikkje du skulle ha sett på elendet deira den dagen dei var i ulukke. Du skulle ikkje ha lagt hand på rikdomen deira den dagen dei var i ulukke.",
+   "type": "error",
+   "reason": "Grunnteksten seier «også du» i den andre setninga, men «Du skulle ikkje ha sett» utelét dette. No står det «Heller ikkje du skulle ha sett».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    8
+   ],
+   "verse": "Dei bortførte frå denne hæren av Israels born, som er mellom kanaanearane heilt til Sarepta, og dei bortførte frå Jerusalem som er i Sefarad, skal ta byane i Negev i eige.",
+   "type": "error",
+   "reason": "Grunnteksten seier ikkje at dei bortførte «strekkjer seg til kanaanearane». Meininga er at dei er mellom kanaanearane, heilt til Sarepta.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:45:09.480Z",
+ "appliedSignature": "e0497facede6c20a"
+}

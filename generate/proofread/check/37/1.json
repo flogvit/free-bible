@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:46:47.675Z",
+ "signature": "ca9de0926081e16b",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "blir ikkje slokna",
+    "replacement": "blir ikkje utørste",
+    "type": "error",
+    "reason": "«Slokna» tyder at eld eller lys har gått ut, eller at nokon har sovna, og kan ikkje brukast om folk som får drikka nok."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "slokna",
+    "replacement": "drukne",
+    "type": "error",
+    "reason": "«Slokna» tyder at noko har slutta å brenna eller at nokon har sovna; grunnteksten seier at dei ikkje blir drukne."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "olivenoljen",
+    "replacement": "olivenolja",
+    "type": "grammar",
+    "reason": "«Olje» er hokjønn i nynorsk, så bunden form er «olivenolja»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    2
+   ],
+   "verse": "De sår mykje, men haustar lite. De et, men blir ikkje mette. De drikk, men blir ikkje drukne. De kler dykk, men blir ikkje varme. Og den som tener løn, legg ho i ein pung med hol i.",
+   "type": "error",
+   "reason": "«Slokna» blir brukt om eld og lys som går ut, eller om nokon som sovnar, ikkje om folk som drikk. Grunnteksten seier at dei drikk utan å bli drukne.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 6: «blir ikkje slokna» → «blir ikkje utørste»: «Slokna» tyder at eld eller lys har gått ut, eller at nokon har sovna, og kan ikkje brukast om folk som får drikka nok.",
+  "nn 11: «olivenoljen» → «olivenolja»: «Olje» er hokjønn i nynorsk, så bunden form er «olivenolja»."
+ ],
+ "appliedAt": "2026-12-28T15:46:47.676Z",
+ "appliedSignature": "517f6eafb5fe8c7e"
+}

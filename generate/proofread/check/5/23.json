@@ -1,0 +1,106 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:30:11.245Z",
+ "signature": "b6c76d657461f61a",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "avdekkja kappe til far sin",
+    "replacement": "avdekkja kappa til far sin",
+    "type": "grammar",
+    "reason": "Substantivet må stå i bunden form framfor «til far sin»: «kappa», ikkje «kappe»."
+   },
+   {
+    "verseId": 11,
+    "quote": "utsæd om natta",
+    "replacement": "sæduttømming om natta",
+    "type": "error",
+    "reason": "«Utsæd» tyder såkorn og er feil ord; grunnteksten talar om ei ufriviljug nattleg hending, altså sæduttømming."
+   },
+   {
+    "verseId": 22,
+    "quote": "oppfylla det, for Herren din Gud vil krevja det av deg",
+    "replacement": "oppfylla han, for Herren din Gud vil krevja han av deg",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «ein lovnad», som er hankjønn, og må vera «han», ikkje «det»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "avdekkja kappe til far sin",
+    "replacement": "avdekkja kappa til far sin",
+    "type": "grammar",
+    "reason": "Substantivet må stå i bunden form framfor «til far sin»: kappa, ikkje kappe."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "utsæd om natta",
+    "replacement": "sæduttømming om natta",
+    "type": "error",
+    "reason": "«Utsæd» tyder såkorn, medan grunnteksten talar om ei nattleg sæduttømming."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "ein hundemann",
+    "replacement": "ein hund",
+    "type": "error",
+    "reason": "Grunnteksten har «hund» (kelev), og «hundemann» er eit laga ord som gjev feil meining."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Ein mann skal ikkje ta kona til far sin, og han skal ikkje avdekkja kappa til far sin.",
+   "type": "grammar",
+   "reason": "«kappe til far sin» hadde substantivet i ubunden form. Framfor «til far sin» må det stå i bunden form: «kappa».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Om det er ein mann blant dykk som er urein på grunn av nattleg utløysing, skal han gå ut av leiren. Han skal ikkje koma inn i leiren.",
+   "type": "error",
+   "reason": "«utsæd om natta» var feil ord, for «utsæd» tyder såkorn. Grunnteksten talar om noko som hender ein mann om natta, altså nattleg utløysing.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    5
+   ],
+   "verse": "Du skal ikkje bera løna til ei hore eller betalinga for ein hund inn i huset til Herren din Gud som gåve for nokon lovnad, for begge delar er avskyelege for Herren din Gud.",
+   "type": "error",
+   "reason": "«ein hundemann» blir forstått som ein mann som held hundar, og det står ikkje i grunnteksten. Det hebraiske ordet tyder «hund».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    6
+   ],
+   "verse": "Når du gjev ein lovnad til Herren din Gud, skal du ikkje drøya med å oppfylla han, for Herren din Gud vil krevja det av deg, og det vil bli synd på deg.",
+   "type": "grammar",
+   "reason": "I «oppfylla det» viste «det» til «ein lovnad», som er hankjønn. Pronomenet må då vera «han».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:30:11.246Z",
+ "appliedSignature": "e8d16ae42adfdbe9"
+}

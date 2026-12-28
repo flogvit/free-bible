@@ -1,0 +1,40 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:35:51.599Z",
+ "signature": "5c868a83bf0924f7",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 20,
+    "quote": "Men Sihon lét ikkje Israel dra gjennom området sitt.",
+    "replacement": "Men Sihon stolte ikkje på Israel og lét dei ikkje dra gjennom området sitt.",
+    "type": "error",
+    "reason": "Grunnteksten seier at Sihon ikkje stolte på Israel (לֹא־הֶאֱמִין), og dette leddet er utelate."
+   },
+   {
+    "verseId": 39,
+    "quote": "var gått",
+    "replacement": "var gåtte",
+    "type": "grammar",
+    "reason": "Partisippet av det sterke verbet «gå» skal samsvara med fleirtalssubjektet «to månader» etter «vera»."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "Men Sihon lét ikkje Israel dra",
+    "replacement": "Men Sihon stolte ikkje på Israel og lét dei ikkje dra",
+    "type": "error",
+    "reason": "Grunnteksten seier at Sihon ikkje stolte på Israel (לֹא־הֶאֱמִין); dette leddet er utelate i nynorsk."
+   }
+  ]
+ },
+ "rulings": [],
+ "refused": [
+  "nn 20: «Men Sihon lét ikkje Israel dra gjennom området sitt.» → «Men Sihon stolte ikkje på Israel og lét dei ikkje dra gjennom området sitt.»: Grunnteksten seier at Sihon ikkje stolte på Israel (לֹא־הֶאֱמִין), og dette leddet er utelate.",
+  "nn 20: «Men Sihon lét ikkje Israel dra» → «Men Sihon stolte ikkje på Israel og lét dei ikkje dra»: Grunnteksten seier at Sihon ikkje stolte på Israel (לֹא־הֶאֱמִין); dette leddet er utelate i nynorsk.",
+  "nn 39: «var gått» → «var gåtte»: Partisippet av det sterke verbet «gå» skal samsvara med fleirtalssubjektet «to månader» etter «vera»."
+ ],
+ "appliedAt": "2026-12-28T14:35:51.600Z",
+ "appliedSignature": "5c868a83bf0924f7"
+}

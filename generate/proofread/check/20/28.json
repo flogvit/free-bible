@@ -1,0 +1,108 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:18:09.777Z",
+ "signature": "cfd415938e006625",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 24,
+    "quote": "galt,» er",
+    "replacement": "galt», er",
+    "type": "grammar",
+    "reason": "På norsk skal kommaet stå etter det avsluttende anførselstegnet, ikke foran det."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "gjennomskådar",
+    "replacement": "gjennomskodar",
+    "type": "grammar",
+    "reason": "Verbet heiter «gjennomskoda» på nynorsk; «gjennomskåda» er ikkje ei offisiell form."
+   },
+   {
+    "verseId": 24,
+    "quote": "raner",
+    "replacement": "ranar",
+    "type": "grammar",
+    "reason": "«Rana» er a-verb på nynorsk og heiter «ranar» i presens; «raner» er bokmål."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "ulastelig",
+    "replacement": "ulasteleg",
+    "type": "grammar",
+    "reason": "«Ulastelig» er bokmål; på nynorsk endar ordet på -leg: «ulasteleg»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "gjennomskådar",
+    "replacement": "gjennomskodar",
+    "type": "grammar",
+    "reason": "Feil skrivemåte; verbet heiter «gjennomskoda» på nynorsk, presens «gjennomskodar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "ulastelig",
+    "replacement": "ulasteleg",
+    "type": "grammar",
+    "reason": "«Ulastelig» er bokmål; på nynorsk endar ordet på -leg: «ulasteleg»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 24,
+   "confirmed": [
+    1
+   ],
+   "verse": "Den som raner sin far og mor og sier: «Det er ikke noe galt», er en kamerat av ødeleggeren.",
+   "type": "grammar",
+   "reason": "Kommaet sto foran det avsluttende anførselstegnet i «galt,» er». På norsk skal det stå etter anførselstegnet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    2
+   ],
+   "verse": "Betre å vera fattig og leva ulasteleg enn å vera rik og gå på krokete vegar.",
+   "type": "grammar",
+   "reason": "«Ulastelig» er bokmål. På nynorsk heiter det «ulasteleg».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Ein rik mann er vis i eigne auge, men ein fattig med forstand gjennomskodar han.",
+   "type": "grammar",
+   "reason": "«Gjennomskådar» er feil skrivemåte. Verbet heiter «gjennomskoda» på nynorsk, i presens «gjennomskodar».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    5
+   ],
+   "verse": "Den som lever ulasteleg, skal bli frelst, men den som går krokete vegar, skal falla med eitt.",
+   "type": "grammar",
+   "reason": "«Ulastelig» er bokmål. På nynorsk heiter det «ulasteleg».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 24: «raner» → «ranar»: «Rana» er a-verb på nynorsk og heiter «ranar» i presens; «raner» er bokmål."
+ ],
+ "appliedAt": "2026-12-28T15:18:09.778Z",
+ "appliedSignature": "63e3fd99c8a92da2"
+}

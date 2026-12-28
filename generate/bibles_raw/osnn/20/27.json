@@ -21,7 +21,16 @@
     "bookId": 20,
     "chapterId": 27,
     "verseId": 4,
-    "text": "Vreide er grufull og sinne er som ei flaum, men kven kan stå imot sjalusi?"
+    "text": "Vreide er grufull og sinne er som ein flaum, men kven kan stå imot sjalusi?",
+    "versions": [
+      {
+        "text": "Vreide er grufull og sinne er som ei flaum, men kven kan stå imot sjalusi?",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det stod «ei flaum», men «flaum» er hankjønn og skal ha artikkelen «ein».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 20,
@@ -173,11 +182,18 @@
     "bookId": 20,
     "chapterId": 27,
     "verseId": 22,
-    "text": "Om du knuser ein dåre i ein mortar med ei støyt saman med korn, vil ikkje dårskapen hans vika frå han.",
+    "text": "Om du knuser ein dåre i ein mortar med ein støytar saman med korn, vil ikkje dårskapen hans vika frå han.",
     "versions": [
       {
         "text": "Om du knuser ein dåre i ein mortar med ei støytar saman med korn, vil ikkje dårskapen hans vika frå han.",
         "explanation": "Grammatisk feil: 'ei støytar' er feil bøying. Det skal vera 'ei støyt' (hokjønn eintal) for å passa med artikkelen 'ei'."
+      },
+      {
+        "text": "Om du knuser ein dåre i ein mortar med ei støyt saman med korn, vil ikkje dårskapen hans vika frå han.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Det stod «ei støyt», men «støyt» er hankjønn og tyder slag eller dunk. Grunnteksten nemner reiskapen ein knuser med i mortaren, og han heiter «støytar».",
+        "alternative": false
       }
     ]
   },

@@ -1,0 +1,79 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:24:03.575Z",
+ "signature": "ccd6a69e477cce1e",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "ein lilje",
+    "replacement": "ei lilje",
+    "type": "grammar",
+    "reason": "«Lilje» er hokjønn på nynorsk, så artikkelen skal vera «ei»."
+   },
+   {
+    "verseId": 8,
+    "quote": "han er for folket hans",
+    "replacement": "han er for dei som vandrar på vegen",
+    "type": "error",
+    "reason": "Leddet «den som går på vegen» (הֹלֵךְ דֶּרֶךְ) manglar, og «folket hans» står ikkje i grunnteksten, som berre har «for dei» (לָמוֹ)."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "ein lilje",
+    "replacement": "ei lilje",
+    "type": "grammar",
+    "reason": "«Lilje» er hokjønn på nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "øyro",
+    "replacement": "øyra",
+    "type": "grammar",
+    "reason": "«Øyro» er ikke lenger tillatt i offisiell nynorsk; bestemt form flertall av «øyre» er «øyra»."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "Ikkje eingong dårar skal gå seg vill.",
+    "replacement": "Dei som vandrar på vegen, sjølv dårar, skal ikkje gå seg vill.",
+    "type": "error",
+    "reason": "Leddet «de som vandrer på veien» (הֹלֵךְ דֶּרֶךְ) er utelatt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Ørkenen og det tørre landet skal gleda seg, audna skal jubla og bløma som ei lilje.",
+   "type": "grammar",
+   "reason": "«Lilje» er hokjønn på nynorsk, så «ein lilje» var feil. Det skal heita «ei lilje».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    5
+   ],
+   "verse": "Der skal det vera ein hovudveg, ein veg som skal kallast Den heilage vegen. Ingen urein skal gå på han, han er for folket hans. Dei som vandrar på vegen, sjølv dårar, skal ikkje gå seg vill.",
+   "type": "error",
+   "reason": "Den gamle teksten, «Ikkje eingong dårar skal gå seg vill», utelét orda om dei som vandrar på vegen. Dei står i den hebraiske teksten og er no tekne med.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 5: «øyro» → «øyra»: «Øyro» er ikke lenger tillatt i offisiell nynorsk; bestemt form flertall av «øyre» er «øyra».",
+  "nn 8: «han er for folket hans» → «han er for dei som vandrar på vegen»: Leddet «den som går på vegen» (הֹלֵךְ דֶּרֶךְ) manglar, og «folket hans» står ikkje i grunnteksten, som berre har «for dei» (לָמוֹ)."
+ ],
+ "appliedAt": "2026-12-28T15:24:03.576Z",
+ "appliedSignature": "91ef84394f0a0f11"
+}

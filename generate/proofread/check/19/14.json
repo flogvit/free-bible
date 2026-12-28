@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:05:08.416Z",
+ "signature": "a1d909d91f8f88fa",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "Dei vil gjera",
+    "replacement": "De vil gjera",
+    "type": "error",
+    "reason": "Verbet תָבִישׁוּ står i 2. person fleirtal (tiltale til dei som gjer urett), men omsetjinga har 3. person."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "Ein salme av David.",
+    "replacement": "Av David.",
+    "type": "error",
+    "reason": "Grunnteksten har bare «לְדָוִד» (av David); ordet «salme» står ikke der og er lagt til."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "Dei vil gjera den fattige til skam for råda hans",
+    "replacement": "De vil gjera planane til den fattige til skamme",
+    "type": "error",
+    "reason": "Verbet «תָבִישׁוּ» er 2. person flertall («de», ikke «dei»), og det er den fattiges råd som gjøres til skamme, ikke den fattige selv."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "De vil gjera planane åt den fattige til skamme, men Herren er vernet hans.",
+   "type": "error",
+   "reason": "Grunnteksten talar direkte til dei som gjer urett («de»), men omsetjinga hadde «Dei vil». Det er òg planane åt den fattige som blir gjorde til skamme, ikkje den fattige sjølv, slik «gjera den fattige til skam for råda hans» sa.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 1: «Ein salme av David.» → «Av David.»: Grunnteksten har bare «לְדָוִד» (av David); ordet «salme» står ikke der og er lagt til."
+ ],
+ "appliedAt": "2026-12-28T15:05:08.422Z",
+ "appliedSignature": "ba601d3fa93002d5"
+}

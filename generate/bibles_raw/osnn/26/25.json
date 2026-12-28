@@ -95,13 +95,20 @@
     "bookId": 26,
     "chapterId": 25,
     "verseId": 10,
-    "text": "Eg gjev det til folka frå aust saman med ammonittane som eigedom, så ammonittane ikkje lenger skal minnast mellom folkeslaga.",
+    "text": "Eg gjev det til folka frå aust saman med ammonittane som eigedom, så ammonittane ikkje lenger skal bli hugsa mellom folkeslaga.",
     "versions": [
       {
         "text": "Eg gjev det til folka frå aust saman med ammonittane som eigedom, så ammonittane ikkje lenger skal bli hugsa mellom folkeslaga.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'bli hugsa' er bokmålsnært passiv. 'minnast' er meir idiomatisk nynorsk for det hebraiske 'תִזָּכֵר' (nifal av זכר)."
+      },
+      {
+        "text": "Eg gjev det til folka frå aust saman med ammonittane som eigedom, så ammonittane ikkje lenger skal minnast mellom folkeslaga.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Minnast» tyder «hugsa», så «ammonittane ikkje lenger skal minnast» sa at ammonittane sjølve ikkje skulle hugsa. Grunnteksten seier at dei ikkje lenger skal bli hugsa.",
+        "alternative": false
       }
     ]
   },
@@ -160,7 +167,16 @@
     "bookId": 26,
     "chapterId": 25,
     "verseId": 16,
-    "text": "difor, så seier Herren Gud: Sjå, eg retter handa mi ut mot filistrane og ryddar ut keretittane og utsletter dei som er att ved havkysten."
+    "text": "difor, så seier Herren Gud: Sjå, eg retter handa mi ut mot filistrane og ryddar ut keretittane og utslettar dei som er att ved havkysten.",
+    "versions": [
+      {
+        "text": "difor, så seier Herren Gud: Sjå, eg retter handa mi ut mot filistrane og ryddar ut keretittane og utsletter dei som er att ved havkysten.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Utsletter» er ei bokmålsform. På nynorsk heiter verbet «utslettar» i presens.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 26,

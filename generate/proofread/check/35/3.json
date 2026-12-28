@@ -1,0 +1,104 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:46:29.683Z",
+ "signature": "2eaa4a753565e15b",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "Ein bøn",
+    "replacement": "Ei bøn",
+    "type": "grammar",
+    "reason": "«Bøn» er hokjønn på nynorsk, så artikkelen skal vera «ei»."
+   },
+   {
+    "verseId": 10,
+    "quote": "vrider",
+    "replacement": "vrid",
+    "type": "grammar",
+    "reason": "«Vrider» er bokmålsform; presens på nynorsk er «vrid» (eller «vrir»)."
+   },
+   {
+    "verseId": 16,
+    "quote": "Rotne trengjer",
+    "replacement": "Råte trengjer",
+    "type": "grammar",
+    "reason": "«Rotne» er ikkje eit substantiv, men ei form av verbet «rotna» eller adjektivet «roten»; substantivet er «råte»."
+   },
+   {
+    "verseId": 16,
+    "quote": "åtakar oss",
+    "replacement": "går til åtak på oss",
+    "type": "grammar",
+    "reason": "«Åtakar» er ikkje ei gyldig presensform av noko verb på nynorsk; det heiter «går til åtak på»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "Ein bøn",
+    "replacement": "Ei bøn",
+    "type": "grammar",
+    "reason": "«Bøn» er hokjønn på nynorsk, så artikkelen skal vere «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "vrider seg",
+    "replacement": "vrid seg",
+    "type": "grammar",
+    "reason": "«Vrida» er et sterkt verb med presens «vrid»; «vrider» er bokmålsform."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "Rotne trengjer",
+    "replacement": "Rote trengjer",
+    "type": "grammar",
+    "reason": "«Rotne» er verb eller bøyd adjektiv, ikke substantiv; substantivet heter «rote»."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "som åtakar oss",
+    "replacement": "som går til åtak på oss",
+    "type": "grammar",
+    "reason": "«Åtakar» er et substantiv (angriper) og ikke en gyldig presensform; på nynorsk heter det «går til åtak på»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Ei bøn av profeten Habakkuk. Etter Sjigjonot-melodien.",
+   "type": "grammar",
+   "reason": "«Bøn» er hokjønn på nynorsk, så «Ein bøn» hadde feil artikkel. Det skal vera «Ei bøn».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    5,
+    6,
+    8
+   ],
+   "verse": "Eg høyrde det, og det dirra i magen min, ved lyden skalv leppene mine. Råte trengjer inn i beina mine, og eg skjelv der eg står. Men eg vil venta i ro på trengselsdagen, på at han kjem mot det folket som går til åtak på oss.",
+   "type": "grammar",
+   "reason": "«Rotne» er ei form av eit verb eller adjektiv og ikkje eit substantiv; det heiter «råte». «Åtakar» er eit substantiv og kan ikkje stå som verb i «som åtakar oss»; det heiter «går til åtak på».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 10: «vrider» → «vrid»: «Vrider» er bokmålsform; presens på nynorsk er «vrid» (eller «vrir»).",
+  "nn 10: «vrider seg» → «vrid seg»: «Vrida» er et sterkt verb med presens «vrid»; «vrider» er bokmålsform.",
+  "nn 16: «Rotne trengjer» → «Rote trengjer»: «Rotne» er verb eller bøyd adjektiv, ikke substantiv; substantivet heter «rote»."
+ ],
+ "appliedAt": "2026-12-28T15:46:29.685Z",
+ "appliedSignature": "a670fd56cfaa5ad1"
+}

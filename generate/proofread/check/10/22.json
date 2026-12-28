@@ -1,0 +1,139 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:43:44.049Z",
+ "signature": "7f1efbeec00f3bc3",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 42,
+    "quote": "De ropte",
+    "replacement": "De så etter hjelp",
+    "type": "error",
+    "reason": "Grunnteksten har יִשְׁעוּ, «de så/speidet», ikke «de ropte», som er ordlyden i parallellen i Salme 18."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "klippen",
+    "replacement": "klippa",
+    "type": "grammar",
+    "reason": "«Klippe» er hokjønn i nynorsk (ei klippe – klippa), slik vers 32 òg har det."
+   },
+   {
+    "verseId": 14,
+    "quote": "torna",
+    "replacement": "tora",
+    "type": "grammar",
+    "reason": "Verbet for torevêr heiter «tore» på nynorsk, i fortid «tora»; «torna» høyrer til «torne», som tyder å tørka."
+   },
+   {
+    "verseId": 42,
+    "quote": "Dei ropa, men det var ingen som frelste dei. Dei ropa til Herren",
+    "replacement": "Dei såg seg om, men det var ingen som frelste dei. Dei såg til Herren",
+    "type": "error",
+    "reason": "Grunnteksten har יִשְׁעוּ, «dei såg (etter hjelp)», ikkje «dei ropa», som er lesemåten i Salme 18 og Septuaginta."
+   },
+   {
+    "verseId": 47,
+    "quote": "klippen min",
+    "replacement": "klippa mi",
+    "type": "grammar",
+    "reason": "«Klippe» er hokjønn i nynorsk, så det skal heita «klippa mi»."
+   },
+   {
+    "verseId": 47,
+    "quote": "klippen som",
+    "replacement": "klippa som",
+    "type": "grammar",
+    "reason": "«Klippe» er hokjønn i nynorsk, og bunden form er «klippa»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "klippen",
+    "replacement": "klippa",
+    "type": "grammar",
+    "reason": "«Klippe» er hokjønn i nynorsk (ei klippe – klippa), slik òg vers 32 har det."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "torna",
+    "replacement": "tora",
+    "type": "grammar",
+    "reason": "Verbet heiter «tore» på nynorsk, med fortidsforma «tora»."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "mi reinleik",
+    "replacement": "min reinleik",
+    "type": "grammar",
+    "reason": "Substantiv på -leik er hankjønn, så eigedomsordet skal vere «min»."
+   },
+   {
+    "text": "nn",
+    "verseId": 44,
+    "quote": "du sette meg til hovding",
+    "replacement": "du tok vare på meg som hovding",
+    "type": "error",
+    "reason": "Grunnteksten har «tishmereni», «du bevarte meg», ikkje «du sette meg» som i Salme 18."
+   },
+   {
+    "text": "nn",
+    "verseId": 47,
+    "quote": "klippen min",
+    "replacement": "klippa mi",
+    "type": "grammar",
+    "reason": "«Klippe» er hokjønn i nynorsk, så det skal heite «klippa mi»."
+   },
+   {
+    "text": "nn",
+    "verseId": 47,
+    "quote": "klippen som",
+    "replacement": "klippa som",
+    "type": "grammar",
+    "reason": "«Klippe» er hokjønn i nynorsk, så bunden form er «klippa»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Herren tora frå himmelen, Den høgste lét røysta si lyda.",
+   "type": "grammar",
+   "reason": "«Torna» var feil ord: «torne» tyder å tørka på nynorsk. Verbet for torevêr er «tore», i fortid «tora».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    6
+   ],
+   "verse": "Herren løna meg etter mi rettferd, etter min reinleik for auga hans.",
+   "type": "grammar",
+   "reason": "«Mi reinleik» hadde feil kjønn. «Reinleik» er hankjønn, så det skal heita «min reinleik».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 42: «De ropte» → «De så etter hjelp»: Grunnteksten har יִשְׁעוּ, «de så/speidet», ikke «de ropte», som er ordlyden i parallellen i Salme 18.",
+  "nn 3: «klippen» → «klippa»: «Klippe» er hokjønn i nynorsk (ei klippe – klippa), slik vers 32 òg har det.",
+  "nn 3: «klippen» → «klippa»: «Klippe» er hokjønn i nynorsk (ei klippe – klippa), slik òg vers 32 har det.",
+  "nn 42: «Dei ropa, men det var ingen som frelste dei. Dei ropa til Herren» → «Dei såg seg om, men det var ingen som frelste dei. Dei såg til Herren»: Grunnteksten har יִשְׁעוּ, «dei såg (etter hjelp)», ikkje «dei ropa», som er lesemåten i Salme 18 og Septuaginta.",
+  "nn 44: «du sette meg til hovding» → «du tok vare på meg som hovding»: Grunnteksten har «tishmereni», «du bevarte meg», ikkje «du sette meg» som i Salme 18.",
+  "nn 47: «klippen min» → «klippa mi»: «Klippe» er hokjønn i nynorsk, så det skal heita «klippa mi».",
+  "nn 47: «klippen som» → «klippa som»: «Klippe» er hokjønn i nynorsk, og bunden form er «klippa».",
+  "nn 47: «klippen min» → «klippa mi»: «Klippe» er hokjønn i nynorsk, så det skal heite «klippa mi».",
+  "nn 47: «klippen som» → «klippa som»: «Klippe» er hokjønn i nynorsk, så bunden form er «klippa»."
+ ],
+ "appliedAt": "2026-12-28T14:43:44.050Z",
+ "appliedSignature": "482fca87bd0cce6f"
+}

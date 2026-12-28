@@ -75,11 +75,18 @@
     "bookId": 13,
     "chapterId": 17,
     "verseId": 9,
-    "text": "Eg skal fastsetja ein stad for folket mitt Israel og planta dei der, så dei kan bu trygt og ikkje bli uroa meir. Urettferdige menneske skal ikkje lenger plaga dei slik som før,",
+    "text": "Eg skal fastsetja ein stad for folket mitt Israel og planta dei der, så dei kan bu på sin eigen stad og ikkje bli uroa meir. Urettferdige menneske skal ikkje lenger plaga dei slik som før,",
     "versions": [
       {
         "text": "Eg skal gje folket mitt Israel ein stad der eg skal planta dei, så dei kan bu der og ikkje bli uroa meir. Urettferdige menneske skal ikkje lenger plaga dei slik som før,",
         "explanation": "Hebraisk 'וְשַׂמְתִּי מָקוֹם' tyder 'eg skal fastsetja/bestemma ein stad', ikkje 'gje ein stad'. 'Planta dei' bør stå som eigen handling, ikkje underordna 'stad'. Legg til 'trygt' for betre flyt basert på konteksten."
+      },
+      {
+        "text": "Eg skal fastsetja ein stad for folket mitt Israel og planta dei der, så dei kan bu trygt og ikkje bli uroa meir. Urettferdige menneske skal ikkje lenger plaga dei slik som før,",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten seier at folket skal bu på sin eigen stad. I «bu trygt» var «trygt» lagt til, og den eigne staden mangla.",
+        "alternative": false
       }
     ]
   },
@@ -153,7 +160,16 @@
     "bookId": 13,
     "chapterId": 17,
     "verseId": 19,
-    "text": "Herre, for tenaren din skuld og etter din eigen vilje har du gjort alt dette store og kunngjort alle desse storverk."
+    "text": "Herre, for tenaren din si skuld og etter din eigen vilje har du gjort alt dette store og kunngjort alle desse storverka.",
+    "versions": [
+      {
+        "text": "Herre, for tenaren din skuld og etter din eigen vilje har du gjort alt dette store og kunngjort alle desse storverk.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «for tenaren din skuld» mangla eigedomsordet «si». I «desse storverk» skal substantivet stå i bunden form etter «desse»: «storverka».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 13,
@@ -207,6 +223,15 @@
     "bookId": 13,
     "chapterId": 17,
     "verseId": 27,
-    "text": "Så må det no behaga deg å velsigna huset til tenaren din, så det står til evig tid framfor deg. For du, Herre, har velsigna det, og det skal vera velsigna til evig tid.»"
+    "text": "No har du villa velsigna huset til tenaren din, så det står til evig tid framfor deg. For du, Herre, har velsigna det, og det skal vera velsigna til evig tid.»",
+    "versions": [
+      {
+        "text": "Så må det no behaga deg å velsigna huset til tenaren din, så det står til evig tid framfor deg. For du, Herre, har velsigna det, og det skal vera velsigna til evig tid.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Så må det no behaga deg å velsigna» gjorde utsegna til ei bøn. Grunnteksten seier her at Gud alt har villa velsigna huset.",
+        "alternative": false
+      }
+    ]
   }
 ]

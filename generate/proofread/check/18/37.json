@@ -1,0 +1,79 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:03:52.202Z",
+ "signature": "24f444aa7fa6c34b",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 20,
+    "quote": "ville han sannelig",
+    "replacement": "ville det sannelig",
+    "type": "grammar",
+    "reason": "Pronomenet viser til intetkjønnsordet «et menneske» og skal være «det», ikke «han»."
+   },
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "spredevindene",
+    "replacement": "nordavindene",
+    "type": "grammar",
+    "reason": "«Spredevindene» er et oppdiktet ord som ikke finnes i bokmål; det etablerte ordet her er «nordavindene»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "slepper han det laus",
+    "replacement": "slepper han det laust",
+    "type": "grammar",
+    "reason": "Adjektivet skal samsvara med inkjekjønnsordet «det»: laust, ikkje laus."
+   },
+   {
+    "verseId": 9,
+    "quote": "kulden",
+    "replacement": "kulda",
+    "type": "grammar",
+    "reason": "«Kulde» er hokjønn på nynorsk, så bunden form er «kulda»; «kulden» er bokmål."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "Om eit menneske talar, ville",
+    "replacement": "Om eit menneske tala, ville",
+    "type": "grammar",
+    "reason": "Presens «talar» stemmer ikkje med «ville» i hovudsetninga; det tenkte vilkåret krev preteritum «tala»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    3
+   ],
+   "verse": "Under heile himmelen slepper han det laust, og lyset sitt over endane av jorda.",
+   "type": "grammar",
+   "reason": "«Slepper han det laus» hadde feil bøying: Adjektivet skal retta seg etter inkjekjønnsordet «det» og heita «laust».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    5
+   ],
+   "verse": "Skal det meldast til han at eg vil tala? Om eit menneske tala, ville han sanneleg bli oppslukt!",
+   "type": "grammar",
+   "reason": "«Om eit menneske talar, ville han» blanda notid og fortid i eit tenkt vilkår. Når hovudsetninga har «ville», skal vilkåret stå i fortid: «tala».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 9: «spredevindene» → «nordavindene»: «Spredevindene» er et oppdiktet ord som ikke finnes i bokmål; det etablerte ordet her er «nordavindene».",
+  "nb 20: «ville han sannelig» → «ville det sannelig»: Pronomenet viser til intetkjønnsordet «et menneske» og skal være «det», ikke «han».",
+  "nn 9: «kulden» → «kulda»: «Kulde» er hokjønn på nynorsk, så bunden form er «kulda»; «kulden» er bokmål."
+ ],
+ "appliedAt": "2026-12-28T15:03:52.203Z",
+ "appliedSignature": "9d11228b01dd4e81"
+}

@@ -1,0 +1,42 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:44:46.647Z",
+ "signature": "c25b851005a44e2a",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "rop ut mot henne",
+    "replacement": "rop ut mot han",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «byen», som er hankjønn, og skal då vera «han», ikkje «henne»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "mot henne",
+    "replacement": "mot han",
+    "type": "grammar",
+    "reason": "«By» er hankjønn i nynorsk (ein by – byen), så pronomenet må vera «han», ikkje «henne»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "«Stå opp og gå til Ninive, den store byen, og rop ut mot han, for vondskapen deira har stige opp for mitt åsyn.»",
+   "type": "grammar",
+   "reason": "Det stod «rop ut mot henne», men pronomenet viser til «den store byen». «By» er hankjønn, og då skal det heita «han».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:44:46.651Z",
+ "appliedSignature": "2b2b13536af510f7"
+}

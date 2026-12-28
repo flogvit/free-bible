@@ -1,0 +1,72 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:39:02.216Z",
+ "signature": "447bad026d6301ff",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 10,
+    "quote": "gjetning",
+    "replacement": "gjeting",
+    "type": "grammar",
+    "reason": "«Gjetning» kommer av «gjette» og betyr antakelse; substantivet til «gjete» heter «gjeting»."
+   },
+   {
+    "text": "nb",
+    "verseId": 10,
+    "quote": "deres gjetning",
+    "replacement": "deres gjeting",
+    "type": "grammar",
+    "reason": "«Gjetning» betyr antakelse (av «gjette»); det å gjete dyr heter «gjeting»."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "sauene gjet de ikkje",
+    "replacement": "sauene gjeter de ikkje",
+    "type": "grammar",
+    "reason": "Verbet «gjeta» (passe dyr) er svakt (gjeter, gjette, gjett) og heter «gjeter» i presens; «gjet» er en sterk presensform som ikke hører til dette verbet."
+   },
+   {
+    "text": "nn",
+    "verseId": 23,
+    "quote": "over dei, tenaren min David",
+    "replacement": "over dei, og han skal gjeta dei: tenaren min David",
+    "type": "error",
+    "reason": "Leddet «og han skal gjeta dei» (וְרָעָה אֶתְהֶן) foran «tenaren min David» er utelatt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 10,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Så sier Herren Gud: Se, jeg kommer mot hyrdene og vil kreve sauene mine fra deres hånd. Jeg gjør slutt på deres gjeting, og hyrdene skal ikke lenger gjete seg selv. Jeg vil redde sauene mine fra deres gap, så de ikke lenger blir til føde for dem.",
+   "type": "grammar",
+   "reason": "«Gjetning» kommer av «gjette» og betyr antakelse. Det å gjete sauer heter «gjeting».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 23,
+   "confirmed": [
+    4
+   ],
+   "verse": "Eg vil setja éin gjetar over dei, og han skal gjeta dei: tenaren min David. Han skal gjeta dei og vera gjetaren deira.",
+   "type": "error",
+   "reason": "Grunnteksten seier to gonger at han skal gjeta dei, men «over dei, tenaren min David» hoppa over det første leddet, «og han skal gjeta dei».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 3: «sauene gjet de ikkje» → «sauene gjeter de ikkje»: Verbet «gjeta» (passe dyr) er svakt (gjeter, gjette, gjett) og heter «gjeter» i presens; «gjet» er en sterk presensform som ikke hører til dette verbet."
+ ],
+ "appliedAt": "2026-12-28T15:39:02.217Z",
+ "appliedSignature": "6a88312e6452f50b"
+}

@@ -1,0 +1,164 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:18:15.419Z",
+ "signature": "c0c3886eeb0a7489",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "å legge en stein i en slynge",
+    "replacement": "å binde en stein fast i en slynge",
+    "type": "error",
+    "reason": "Grunnteksten sier å binde steinen fast (צרר); «legge» er vanlig bruk av slyngen, så poenget med det meningsløse går tapt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 19,
+    "quote": "sviker",
+    "replacement": "svik",
+    "type": "grammar",
+    "reason": "«Svika» er eit sterkt verb og heiter «svik» i presens på nynorsk; «sviker» er bokmål."
+   },
+   {
+    "verseId": 21,
+    "quote": "stridslyndt",
+    "replacement": "stridslynt",
+    "type": "grammar",
+    "reason": "Feilstaving: adjektiv på «-lynt» skal ikkje ha d."
+   },
+   {
+    "verseId": 22,
+    "quote": "godbit,",
+    "replacement": "godbitar,",
+    "type": "grammar",
+    "reason": "Substantivet må stå i fleirtal, slik subjektet «orda» og grunnteksten har det."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "Den som sender bod",
+    "replacement": "Å senda bod",
+    "type": "grammar",
+    "reason": "Setningsbrot: «Den som sender …» kan ikkje takast opp att med «det er som å hogga»."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "sviker",
+    "replacement": "svik",
+    "type": "grammar",
+    "reason": "«Svika» er eit sterkt verb og heiter «svik» i presens på nynorsk; «sviker» er bokmål."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "godbit",
+    "replacement": "godbitar",
+    "type": "grammar",
+    "reason": "Substantivet er teljeleg og må stå i fleirtal når det viser til «orda»."
+   },
+   {
+    "text": "nn",
+    "verseId": 23,
+    "quote": "glitrande slagg",
+    "replacement": "sølvslagg",
+    "type": "error",
+    "reason": "Grunnteksten har «sølv» (כסף סיגים), som er utelate, medan «glitrande» er lagt til."
+   },
+   {
+    "text": "nn",
+    "verseId": 28,
+    "quote": "knusar",
+    "replacement": "knuser",
+    "type": "grammar",
+    "reason": "«Knusa» er e-verb (knuser, knuste) og heiter «knuser» i presens."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 8,
+   "confirmed": [
+    1
+   ],
+   "verse": "Som å binde en stein fast i en slynge, slik er det å gi ære til en dåre.",
+   "type": "error",
+   "reason": "«Å legge en stein i en slynge» er vanlig bruk av slyngen, men grunnteksten taler om å binde steinen fast. Da kan den ikke slynges ut, og det er det meningsløse i bildet.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    2
+   ],
+   "verse": "Å senda bod med ein dåre, det er som å hogga av sine eigne føter og drikka vald.",
+   "type": "grammar",
+   "reason": "Setninga hang ikkje saman: «Den som sender bod» er ein person og kan ikkje takast opp att med «det er som å hogga».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "slik er den som svik nesten sin og seier: «Eg spøkte jo berre!»",
+   "type": "grammar",
+   "reason": "«Sviker» er ei bokmålsform. På nynorsk heiter verbet «svik» i presens.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    5
+   ],
+   "verse": "Kol til glør og ved til eld, og ein stridslynt mann til å eggja opp kiv.",
+   "type": "grammar",
+   "reason": "«Stridslyndt» var feil stava. Adjektiv på «-lynt» skal ikkje ha d.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Orda til ein baktalar er som godbitar, dei går ned i dei djupaste romma i magen.",
+   "type": "grammar",
+   "reason": "«Godbit» stod i eintal utan artikkel, men viser til «orda» og må stå i fleirtal: «godbitar».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 23,
+   "confirmed": [
+    8
+   ],
+   "verse": "Som sølvslagg drege over leirkar, slik er brennande lepper og eit vondt hjarte.",
+   "type": "error",
+   "reason": "«Glitrande slagg» utelét sølvet, som grunnteksten nemner, og la til «glitrande», som ikkje står der.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 28,
+   "confirmed": [
+    9
+   ],
+   "verse": "Ei falsk tunge hatar dei ho knuser, og ein sleisk munn valdar fall.",
+   "type": "grammar",
+   "reason": "«Knusar» er feil presensform. Verbet «knusa» heiter «knuser» i presens.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:18:15.419Z",
+ "appliedSignature": "b5aa70e5b0bd11ea"
+}

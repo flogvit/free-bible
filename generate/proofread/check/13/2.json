@@ -1,0 +1,71 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:49:49.224Z",
+ "signature": "ab1e65e79cf0324b",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "Darda",
+    "replacement": "Dara",
+    "type": "error",
+    "reason": "Grunnteksten har namnet Dara (דָרַע), ikkje Darda."
+   },
+   {
+    "text": "nn",
+    "verseId": 42,
+    "quote": "og Maresja, far til Hebron",
+    "replacement": "og sønene til Maresja, far til Hebron",
+    "type": "error",
+    "reason": "«Sønene til» (וּבְנֵי) framfor Maresja er utelate, så Maresja feilaktig vert son til Kaleb."
+   },
+   {
+    "text": "nn",
+    "verseId": 50,
+    "quote": "Kaleb, son til Hur, den førstefødde til Efrata: Sjobal",
+    "replacement": "Kaleb. Sønene til Hur, den førstefødde til Efrata, var Sjobal",
+    "type": "error",
+    "reason": "Kaleb vert gjord til son til Hur, men etter vers 18–19 er han son til Hesron og far til Hur."
+   },
+   {
+    "text": "nn",
+    "verseId": 52,
+    "quote": "Manahot-folket",
+    "replacement": "Menuhot-folket",
+    "type": "error",
+    "reason": "Namnet er feil attgjeve; grunnteksten har Menuhot (הַמְּנֻחוֹת)."
+   },
+   {
+    "text": "nn",
+    "verseId": 54,
+    "quote": "soratittane",
+    "replacement": "sorittane",
+    "type": "error",
+    "reason": "Grunnteksten har her sorittane (הַצָּרְעִי), ei anna nemning enn soratittane i vers 53."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 54,
+   "confirmed": [
+    5
+   ],
+   "verse": "Etterkomarane til Salma var Betlehem, netofatittane, Atrot-Bet-Joab, halvparten av manahtittane og sorittane.",
+   "type": "error",
+   "reason": "Det stod «soratittane», same namnet som i vers 53. Grunnteksten har her ei anna namneform, «sorittane» (הַצָּרְעִי), og skil mellom dei to.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [
+  "nn 6: «Darda» → «Dara»: Grunnteksten har namnet Dara (דָרַע), ikkje Darda.",
+  "nn 42: «og Maresja, far til Hebron» → «og sønene til Maresja, far til Hebron»: «Sønene til» (וּבְנֵי) framfor Maresja er utelate, så Maresja feilaktig vert son til Kaleb.",
+  "nn 50: «Kaleb, son til Hur, den førstefødde til Efrata: Sjobal» → «Kaleb. Sønene til Hur, den førstefødde til Efrata, var Sjobal»: Kaleb vert gjord til son til Hur, men etter vers 18–19 er han son til Hesron og far til Hur.",
+  "nn 52: «Manahot-folket» → «Menuhot-folket»: Namnet er feil attgjeve; grunnteksten har Menuhot (הַמְּנֻחוֹת)."
+ ],
+ "appliedAt": "2026-12-28T14:49:49.225Z",
+ "appliedSignature": "f116cd65dcbb3915"
+}

@@ -1,0 +1,126 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:15:48.574Z",
+ "signature": "3a8fd38a75a3a3bd",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 17,
+    "quote": "duftet",
+    "replacement": "parfymert",
+    "type": "grammar",
+    "reason": "«Dufte» er intransitivt (gi fra seg duft) og kan ikke ha «mitt leie» som objekt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "i nattens mørke og kolsvarte natt",
+    "replacement": "midt på natta, i stummande mørker",
+    "type": "grammar",
+    "reason": "«Nattens» er bokmål; «natt» er hokjønn på nynorsk og heiter «natta» i bunden form, og «natt» er dessutan teke opp att i same leddet."
+   },
+   {
+    "verseId": 17,
+    "quote": "aloë",
+    "replacement": "aloe",
+    "type": "grammar",
+    "reason": "Den offisielle skrivemåten er «aloe», utan trema."
+   },
+   {
+    "verseId": 23,
+    "quote": "gjennomborer",
+    "replacement": "gjennomborar",
+    "type": "grammar",
+    "reason": "«Gjennombora» er eit a-verb på nynorsk og heiter «gjennomborar» i presens."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "nattens",
+    "replacement": "nattas",
+    "type": "grammar",
+    "reason": "«Natt» er hunkjønn og heter «natta» i bestemt form på nynorsk; «nattens» er bokmål."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "dufta",
+    "replacement": "parfymert",
+    "type": "grammar",
+    "reason": "«Dufte» er intransitivt (gi fra seg duft) og kan ikke ha «leiet mitt» som objekt."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "aloë",
+    "replacement": "aloe",
+    "type": "grammar",
+    "reason": "Ordet skrives «aloe» uten trema i offisiell nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "som ein hjort som spring mot snara,",
+    "replacement": "som ein dåre i fotlenkjer til tukt.",
+    "type": "error",
+    "reason": "Grunnteksten har en dåre (אויל) i fotlenker på vei til tukt, ikke en hjort som springer mot en snare."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 17,
+   "confirmed": [
+    1
+   ],
+   "verse": "Jeg har parfymert mitt leie med myrra, aloe og kanel.",
+   "type": "grammar",
+   "reason": "«Duftet mitt leie» var feil språkbruk: «dufte» betyr å gi fra seg duft og kan ikke ha «mitt leie» som objekt.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "I skumringa, då kvelden kom, midt på natta, i kolsvarte mørkret.",
+   "type": "grammar",
+   "reason": "«Nattens» er bokmål og ikkje ei nynorsk form. I «i nattens mørke og kolsvarte natt» var natta dessutan nemnd to gonger i same leddet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    4,
+    5,
+    6
+   ],
+   "verse": "Eg har parfymert leiet mitt med myrra, aloe og kanel.",
+   "type": "grammar",
+   "reason": "«Dufta leiet mitt» var feil språkbruk: «dufta» tyder å gje frå seg ange og kan ikkje ha «leiet mitt» som objekt. «Aloë» skal skrivast «aloe», utan trema.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 23,
+   "confirmed": [
+    8
+   ],
+   "verse": "Til ei pil gjennomborar levra hans, lik ein fugl som skyndar seg mot snara, utan å vita at det gjeld livet hans.",
+   "type": "grammar",
+   "reason": "«Gjennomborer» er ikkje ei nynorsk form. Verbet er eit a-verb og heiter «gjennomborar» i presens.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 22: «som ein hjort som spring mot snara,» → «som ein dåre i fotlenkjer til tukt.»: Grunnteksten har en dåre (אויל) i fotlenker på vei til tukt, ikke en hjort som springer mot en snare."
+ ],
+ "appliedAt": "2026-12-28T15:15:48.576Z",
+ "appliedSignature": "6ff86a567d3c353a"
+}

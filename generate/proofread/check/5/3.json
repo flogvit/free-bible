@@ -1,0 +1,44 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:27:59.323Z",
+ "signature": "0a14a29ce8bb0580",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "bomar",
+    "replacement": "bommar",
+    "type": "grammar",
+    "reason": "Feilskriving: «bom» heiter «bommar» i fleirtal på nynorsk, med dobbel m."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "vart kalla refaittlandet",
+    "replacement": "vert kalla refaittlandet",
+    "type": "error",
+    "reason": "Feil tid: Grunnteksten har imperfektum (yiqqare, «blir kalla»), ikkje fortid."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    1
+   ],
+   "verse": "Alle desse byane var befesta med høge murar, portar og bommar, i tillegg til svært mange landsbyar utan murar.",
+   "type": "grammar",
+   "reason": "«bomar» var feilskrive. Fleirtal av «bom» heiter «bommar» på nynorsk, med dobbel m.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 13: «vart kalla refaittlandet» → «vert kalla refaittlandet»: Feil tid: Grunnteksten har imperfektum (yiqqare, «blir kalla»), ikkje fortid."
+ ],
+ "appliedAt": "2026-12-28T14:27:59.324Z",
+ "appliedSignature": "3c1e7176f83d9399"
+}

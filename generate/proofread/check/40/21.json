@@ -1,0 +1,97 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:50:43.979Z",
+ "signature": "7015a47fc61419a5",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 42,
+    "quote": "øyne'?»",
+    "replacement": "øyne'?",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for Jesu tale fortsetter i vers 43 og 44."
+   },
+   {
+    "verseId": 44,
+    "quote": "støv.",
+    "replacement": "støv.»",
+    "type": "grammar",
+    "reason": "Det avsluttende anførselstegnet mangler her, der Jesu tale slutter."
+   },
+   {
+    "text": "nb",
+    "verseId": 42,
+    "quote": "øyne'?»",
+    "replacement": "øyne'?",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for Jesu tale fortsetter uten nytt åpningstegn i vers 43 og 44."
+   },
+   {
+    "text": "nb",
+    "verseId": 44,
+    "quote": "støv.",
+    "replacement": "støv.»",
+    "type": "grammar",
+    "reason": "Jesu tale slutter her, men det avsluttende anførselstegnet mangler."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 8,
+    "quote": "Ein stor folkemengd",
+    "replacement": "Ei stor folkemengd",
+    "type": "grammar",
+    "reason": "«Folkemengd» er hokjønn på nynorsk, så artikkelen skal vera «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "Ein stor folkemengd",
+    "replacement": "Ei stor folkemengd",
+    "type": "grammar",
+    "reason": "«Folkemengd» er hokjønn på nynorsk, så artikkelen skal vere «ei»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 42,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Jesus sa til dem: «Har dere aldri lest i Skriftene: 'Steinen som bygningsmennene vraket, den er blitt hjørnestein. Dette er Herrens verk, og underfullt er det i våre øyne'?",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «øyne'?»» lukket Jesu tale for tidlig. Talen fortsetter i vers 43 og 44.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 44,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Den som faller på denne steinen, skal bli knust, og den som steinen faller på, skal den knuse til støv.»",
+   "type": "grammar",
+   "reason": "Jesu tale slutter her, men det avsluttende anførselstegnet manglet etter «støv.».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Ei stor folkemengd breidde kappene sine på vegen, andre hogg greiner av trea og strødde på vegen.",
+   "type": "grammar",
+   "reason": "«Folkemengd» er hokjønn, så «Ein stor folkemengd» hadde feil artikkel. Det skal vera «Ei stor folkemengd».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:50:43.980Z",
+ "appliedSignature": "6b5550b324f994d3"
+}

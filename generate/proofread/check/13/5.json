@@ -1,0 +1,88 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:49:54.695Z",
+ "signature": "12d355b5e77170ea",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 16,
+    "quote": "dens nabobyer",
+    "replacement": "dets nabobyer",
+    "type": "grammar",
+    "reason": "Stedsnavn som Basan er intetkjønn på bokmål, så eiendomsordet skal være «dets»."
+   },
+   {
+    "verseId": 27,
+    "quote": "Gersjom",
+    "replacement": "Gersjon",
+    "type": "error",
+    "reason": "Grunnteksten har navnet Gersjon (גֵּרְשׁוֹן) i dette verset, ikke Gersjom."
+   },
+   {
+    "text": "nb",
+    "verseId": 27,
+    "quote": "Gersjom",
+    "replacement": "Gersjon",
+    "type": "error",
+    "reason": "Feil navn: grunnteksten har Gersjon (גֵּרְשׁוֹן), ikke Gersjom."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 22,
+    "quote": "landflyktinga",
+    "replacement": "landflykta",
+    "type": "grammar",
+    "reason": "«Landflykting» er ein person i eksil; sjølve eksilet heiter «landflykt», i bunden form «landflykta» (jf. «landflykt» i vers 41)."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "landflyktinga",
+    "replacement": "landflykta",
+    "type": "grammar",
+    "reason": "Feil ord: «landflykting» er ein person i eksil, medan sjølve eksilet heiter «landflykt», i bunden form «landflykta»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 16,
+   "confirmed": [
+    1
+   ],
+   "verse": "De bodde i Gilead, i Basan og dets nabobyer, og på alle Sarons beitemarker så langt de strakte seg.",
+   "type": "grammar",
+   "reason": "«dens nabobyer» hadde feil kjønn. Landskapsnavnet Basan er intetkjønn, så det skal hete «dets nabobyer».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 27,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Levis sønner var Gersjon, Kehat og Merari.",
+   "type": "error",
+   "reason": "«Gersjom» var feil navneform her. Grunnteksten har Gersjon i dette verset.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "For mange fall drepne, fordi krigen var frå Gud. Og dei budde der i staden deira heilt til landflykta.",
+   "type": "grammar",
+   "reason": "«landflyktinga» var feil ord. Ein landflykting er ein person som er driven bort, medan sjølve bortføringa heiter «landflykta».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:49:54.699Z",
+ "appliedSignature": "186772f6ccc53d6b"
+}

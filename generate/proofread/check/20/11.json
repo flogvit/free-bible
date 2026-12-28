@@ -1,0 +1,160 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:16:23.918Z",
+ "signature": "09bc3246e73c07eb",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "sin falskheit",
+    "replacement": "si falskheit",
+    "type": "grammar",
+    "reason": "«Falskheit» er hokjønn, så eigedomsordet skal vera «si»."
+   },
+   {
+    "verseId": 5,
+    "quote": "si eiga vondskap",
+    "replacement": "sin eigen vondskap",
+    "type": "grammar",
+    "reason": "«Vondskap» er hankjønn, så det skal heita «sin eigen»."
+   },
+   {
+    "verseId": 16,
+    "quote": "valdsmenner",
+    "replacement": "valdsmenn",
+    "type": "grammar",
+    "reason": "Ubunden fleirtal av «valdsmann» er «valdsmenn», ikkje «valdsmenner»."
+   },
+   {
+    "verseId": 17,
+    "quote": "grustame",
+    "replacement": "grusame",
+    "type": "grammar",
+    "reason": "Skrivefeil: ordet heiter «grusam», i bunden form «grusame»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "sin falskheit",
+    "replacement": "si falskheit",
+    "type": "grammar",
+    "reason": "«Falskheit» er hunkjønn på nynorsk, så eiendomsordet skal være «si»."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "si eiga vondskap",
+    "replacement": "sin eigen vondskap",
+    "type": "grammar",
+    "reason": "«Vondskap» er hankjønn på nynorsk, så det skal hete «sin eigen»."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "sitt eige svik",
+    "replacement": "sitt eige begjær",
+    "type": "error",
+    "reason": "Hebraisk «havva» betyr her begjær eller grådighet, ikke svik."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "nådefull",
+    "replacement": "yndefull",
+    "type": "error",
+    "reason": "Hebraisk «hen» betyr her ynde, mens «nådefull» betyr full av nåde."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "valdsmenner",
+    "replacement": "valdsmenn",
+    "type": "grammar",
+    "reason": "Ubestemt flertall av «valdsmann» er «valdsmenn»."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "grustame",
+    "replacement": "grusame",
+    "type": "grammar",
+    "reason": "Skrivefeil: ordet heter «grusam», i bestemt form «grusame»."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "gåvmilde sjel",
+    "replacement": "gåvmilde sjela",
+    "type": "grammar",
+    "reason": "Nynorsk krever dobbel bestemmelse etter «den» + adjektiv: «den gåvmilde sjela»."
+   },
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "finn velvilje",
+    "replacement": "søkjer velvilje",
+    "type": "error",
+    "reason": "Grunnteksten har «jevaqqesj», som betyr «søker», ikke «finner»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Dei rettvise blir leia av si rettskaffenheit, men dei trulause blir øydelagde av si falskheit.",
+   "type": "grammar",
+   "reason": "«Falskheit» er hokjønn, så eigedomsordet skal vera «si», ikkje «sin» som i «sin falskheit».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Den rettskafne si rettferd jamnar vegen hans, men den gudlause fell ved sin eigen vondskap.",
+   "type": "grammar",
+   "reason": "«Vondskap» er hankjønn, så «si eiga vondskap» er retta til «sin eigen vondskap».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    6,
+    8
+   ],
+   "verse": "Ei nådefull kvinne vinn ære, medan valdsmenn berre held fast på rikdom.",
+   "type": "grammar",
+   "reason": "Ubunden fleirtal av «valdsmann» er «valdsmenn». Forma «valdsmenner» finst ikkje.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Ein mann som viser godleik, gjer vel mot seg sjølv, men den hardhjarta skadar sin eigen kropp.",
+   "type": "grammar",
+   "reason": "«Grustame» var ein skrivefeil og er ikkje noko norsk ord. Det er bytt ut med «hardhjarta», som gjev att meininga i grunnteksten: ein grusam og ubarmhjartig mann.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 6: «sitt eige svik» → «sitt eige begjær»: Hebraisk «havva» betyr her begjær eller grådighet, ikke svik.",
+  "nn 16: «nådefull» → «yndefull»: Hebraisk «hen» betyr her ynde, mens «nådefull» betyr full av nåde.",
+  "nn 25: «gåvmilde sjel» → «gåvmilde sjela»: Nynorsk krever dobbel bestemmelse etter «den» + adjektiv: «den gåvmilde sjela».",
+  "nn 27: «finn velvilje» → «søkjer velvilje»: Grunnteksten har «jevaqqesj», som betyr «søker», ikke «finner»."
+ ],
+ "appliedAt": "2026-12-28T15:16:23.919Z",
+ "appliedSignature": "0ce7675b05d48192"
+}

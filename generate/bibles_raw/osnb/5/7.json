@@ -51,13 +51,20 @@
     "bookId": 5,
     "chapterId": 7,
     "verseId": 8,
-    "text": "Det var fordi Herren elsket dere og holdt eden han hadde sverget til fedrene deres. Derfor førte Herren dere ut med sterk hånd og fridde dere ut fra trellehuset, fra faraos hånd, kongen av Egypt.",
+    "text": "Det var fordi Herren elsket dere og holdt eden han hadde sverget til fedrene deres. Derfor førte Herren dere ut med sterk hånd og fridde dere ut fra trellehuset, fra hånden til farao, kongen av Egypt.",
     "versions": [
       {
         "text": "Det var fordi Herren elsket dere og ville holde eden han hadde sverget til fedrene deres. Derfor førte Herren dere ut med sterk hånd og løste dere ut fra trellehuset, fra faraos hånd, kongen av Egypt.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Hebraisk וּמִשָּׁמְרוֹ (umishomro) betyr 'og fordi han holdt/bevarte', ikke 'ville holde'. Det er en konstatering, ikke en intensjon. Også וַֽיִּפְדְּךָ֙ (vayyifdekha) betyr 'fridde ut/løste ut' – 'fridde ut' er mer tradisjonelt og presist for פדה."
+      },
+      {
+        "text": "Det var fordi Herren elsket dere og holdt eden han hadde sverget til fedrene deres. Derfor førte Herren dere ut med sterk hånd og fridde dere ut fra trellehuset, fra faraos hånd, kongen av Egypt.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «fra faraos hånd, kongen av Egypt» ble «kongen av Egypt» knyttet til «hånd» i stedet for til farao. Nå står tilføyelsen rett etter «farao», som den forklarer.",
+        "alternative": false
       }
     ]
   },
@@ -97,11 +104,18 @@
     "bookId": 5,
     "chapterId": 7,
     "verseId": 12,
-    "text": "Når dere hører disse lovene og holder dem og lever etter dem, da skal Herren din Gud holde pakten og vise den miskunn som han sverget til fedrene deres.",
+    "text": "Når dere hører disse lovene og holder dem og lever etter dem, da skal Herren din Gud holde pakten med deg og vise den miskunn som han sverget til fedrene deres.",
     "versions": [
       {
         "text": "Når dere hører disse lovene og holder dem og lever etter dem, da skal Herren din Gud holde pakten og vise den miskunn som han sverget til fedrene dine.",
         "explanation": "Verset begynner med 'dere' (flertall), men avslutter med 'fedrene dine' (entall). For konsistens bør det være 'fedrene deres' siden subjektet er flertall gjennom hele verset."
+      },
+      {
+        "text": "Når dere hører disse lovene og holder dem og lever etter dem, da skal Herren din Gud holde pakten og vise den miskunn som han sverget til fedrene deres.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Holde pakten» utelot ordet i grunnteksten som sier hvem pakten holdes med. Den hebraiske teksten har «for deg», altså «med deg».",
+        "alternative": false
       }
     ]
   },
@@ -201,6 +215,15 @@
     "bookId": 5,
     "chapterId": 7,
     "verseId": 26,
-    "text": "Du skal ikke bringe noen styggedom inn i ditt hus, så du selv blir viet til tilintetgjørelse som den. Du skal avsky det fullstendig og forakte det helt, for det er viet til tilintetgjørelse."
+    "text": "Du skal ikke bringe noen styggedom inn i ditt hus, så du selv blir viet til tilintetgjørelse som den. Du skal avsky den fullstendig og forakte den helt, for den er viet til tilintetgjørelse.",
+    "versions": [
+      {
+        "text": "Du skal ikke bringe noen styggedom inn i ditt hus, så du selv blir viet til tilintetgjørelse som den. Du skal avsky det fullstendig og forakte det helt, for det er viet til tilintetgjørelse.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Styggedom» er hankjønn og ble først omtalt som «den», men deretter som «det» i «avsky det» og «forakte det». Pronomenet er nå det samme i hele verset.",
+        "alternative": false
+      }
+    ]
   }
 ]

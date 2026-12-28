@@ -9,7 +9,7 @@
     "bookId": 15,
     "chapterId": 6,
     "verseId": 2,
-    "text": "I Ekbatana, borga i provinsen Media, fann dei ei skriftrull. I ho stod det skrive:",
+    "text": "I Ekbatana, borga i provinsen Media, fann dei ein skriftrull. I han stod dette skrive til minne:",
     "versions": [
       {
         "text": "I Akmeта, borga i provinsen Media, fann dei ei skriftrull. I henne stod det skrive:",
@@ -28,6 +28,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "Det arameiske 'אַחְמְתָא' er det historiske byen Ekbatana (moderne Hamadan). 'Akmeta' er ei uvanleg transkripsjon. Dei fleste norske bibelomsetjingar brukar 'Ekbatana'. Men sidan dette verset har 3+ revisjonar, og dette ikkje er ein kritisk feil, kan dette vurderast som eit forslag."
+      },
+      {
+        "text": "I Ekbatana, borga i provinsen Media, fann dei ei skriftrull. I ho stod det skrive:",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Stod det skrive» utelét ordet i grunnteksten som seier at dette var skrive «til minne». Dessutan er «skriftrull» hankjønn, så «ei skriftrull» og «i ho» var feil.",
+        "alternative": false
       }
     ]
   },
@@ -97,7 +104,7 @@
     "bookId": 15,
     "chapterId": 6,
     "verseId": 11,
-    "text": "Vidare gjev eg ordre om at dersom nokon bryt dette påbodet, skal ei bjelke rivast ut av huset hans, og han skal reisast opp og spiddast på ho. Og huset hans skal gjerast til ein søppelhaug på grunn av dette.",
+    "text": "Vidare gjev eg ordre om at dersom nokon bryt dette påbodet, skal ein bjelke rivast ut av huset hans, og han skal reisast opp og spiddast på bjelken. Og huset hans skal gjerast til ein søppelhaug på grunn av dette.",
     "versions": [
       {
         "text": "Vidare gjev eg ordre om at dersom nokon bryt dette påbodet, skal ei bjelke rivast ut av huset hans, og han skal lyftast opp og naglast fast på henne. Og huset hans skal gjerast til ein ruin på grunn av dette.",
@@ -108,6 +115,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "Det arameiske 'זְקִיף יִתְמְחֵא עֲלֹהִי' tyder at personen skal spiddast/naglast på den oppreiste bjelken. 'Reisast opp og spiddast' er meir presist enn 'lyftast opp og naglast fast' - bjelken blir reist opp og personen blir hengt/spidda på ho. Uttrykket skildrar ei form for henging/spidding."
+      },
+      {
+        "text": "Vidare gjev eg ordre om at dersom nokon bryt dette påbodet, skal ei bjelke rivast ut av huset hans, og han skal reisast opp og spiddast på ho. Og huset hans skal gjerast til ein søppelhaug på grunn av dette.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Bjelke» er hankjønn, så «ei bjelke» og «på ho» var feil. Her står det no «på bjelken», så det ikkje blir uklart kven eller kva «han» viser til.",
+        "alternative": false
       }
     ]
   },
@@ -115,11 +129,18 @@
     "bookId": 15,
     "chapterId": 6,
     "verseId": 12,
-    "text": "Måtte den Gud som har late namnet sitt bu der, slå ned kvar konge og kvart folk som strekkjer ut handa si for å bryta dette påbodet og øydeleggja dette Guds hus i Jerusalem. Eg, Dareios, har gjeve denne ordren. Lat ho bli utført nøyaktig!",
+    "text": "Måtte den Gud som har late namnet sitt bu der, slå ned kvar konge og kvart folk som strekkjer ut handa si for å bryta dette påbodet og øydeleggja dette Guds hus i Jerusalem. Eg, Dareios, har gjeve denne ordren. Lat han bli utført nøyaktig!",
     "versions": [
       {
         "text": "Måtte den Gud som har late namnet sitt bu der, slå ned kvar konge og kvart folk som strekkjer ut handa si for å bryta dette påbodet og øydeleggja dette Guds hus i Jerusalem. Eg, Dareios, har gjeve denne ordren. Lat henne bli utført nøyaktig!",
         "explanation": "Pronomenet 'henne' bør vera 'ho' på nynorsk når det viser til eit hokjønnsord (ordren). Dette er same grammatiske prinsipp som vart brukt i vers 2 og 11."
+      },
+      {
+        "text": "Måtte den Gud som har late namnet sitt bu der, slå ned kvar konge og kvart folk som strekkjer ut handa si for å bryta dette påbodet og øydeleggja dette Guds hus i Jerusalem. Eg, Dareios, har gjeve denne ordren. Lat ho bli utført nøyaktig!",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «Lat ho bli utført» viser pronomenet til «denne ordren», som er hankjønn. Då skal det heita «han», ikkje «ho».",
+        "alternative": false
       }
     ]
   },

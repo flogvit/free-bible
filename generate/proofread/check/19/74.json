@@ -1,0 +1,80 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:09:50.069Z",
+ "signature": "6fde9a091ef430f2",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 2,
+    "quote": "som du frikjøpte",
+    "replacement": "stammen som du frikjøpte",
+    "type": "error",
+    "reason": "Ordet «stamme» (שֵׁבֶט) i grunnteksten er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "ryker",
+    "replacement": "ryk",
+    "type": "grammar",
+    "reason": "«Ryke» er eit sterkt verb og heiter «ryk» i presens på nynorsk; «ryker» er bokmål."
+   },
+   {
+    "verseId": 18,
+    "quote": "dårlegt",
+    "replacement": "dårleg",
+    "type": "grammar",
+    "reason": "Adjektiv på -leg får ikkje -t i inkjekjønn på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "dårlegt folk",
+    "replacement": "dåraktig folk",
+    "type": "grammar",
+    "reason": "Adjektiv på -leg får ikke -t i intetkjønn, og «dårleg» betyr dessuten «av lav kvalitet», mens נָבָל betyr «dåraktig»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 2,
+   "confirmed": [
+    1
+   ],
+   "verse": "Husk din menighet som du vant deg i fordums tid, stammen som du frikjøpte til å være din arvedel, Sion-fjellet der du har tatt bolig.",
+   "type": "error",
+   "reason": "«som du frikjøpte til å være din arvedel» utelot ordet «stamme», som står i grunnteksten. Nå står det «stammen som du frikjøpte».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    2
+   ],
+   "verse": "Ein læresalme av Asaf. Kvifor, Gud, har du støytt oss bort for alltid? Kvifor ryk vreiden din mot sauene på beitet ditt?",
+   "type": "grammar",
+   "reason": "«ryker» er ikkje ei nynorsk form. Verbet «ryke» heiter «ryk» i presens.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Kom i hug dette: Fienden spottar, Herre, og eit folk av dårar vanærar namnet ditt.",
+   "type": "error",
+   "reason": "«dårlegt» er feil bøygd, for adjektiv på -leg får ikkje -t i inkjekjønn. «Eit dårlegt folk» gav dessutan feil meining: Grunnteksten talar om eit folk som er dåraktig, med same ordet som er omsett med «dåren» i vers 22.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:09:50.073Z",
+ "appliedSignature": "f05ec6903b6b1a29"
+}

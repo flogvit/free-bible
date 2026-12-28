@@ -1,0 +1,188 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:23:58.458Z",
+ "signature": "48abdfe6f79117b6",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 4,
+    "quote": "en gjenferd",
+    "replacement": "et gjenferd",
+    "type": "grammar",
+    "reason": "«Gjenferd» er intetkjønn og skal ha artikkelen «et»."
+   },
+   {
+    "verseId": 9,
+    "quote": "Bland dere",
+    "replacement": "Blind dere",
+    "type": "error",
+    "reason": "Hebraisk הִשְׁתַּעַשְׁעוּ betyr her å gjøre seg blind, mens «bland dere» betyr å blande seg."
+   },
+   {
+    "verseId": 17,
+    "quote": "Om bare en kort tid skal Libanon forvandles til fruktbar mark, og den fruktbare marken regnes som skog.",
+    "replacement": "Skal ikke Libanon om bare en kort tid forvandles til fruktbar mark, og den fruktbare marken regnes som skog?",
+    "type": "error",
+    "reason": "Grunnteksten er et spørsmål innledet med הֲלוֹא («er det ikke»), men er gjengitt som en påstand."
+   },
+   {
+    "text": "nb",
+    "verseId": 4,
+    "quote": "en gjenferd",
+    "replacement": "et gjenferd",
+    "type": "grammar",
+    "reason": "«Gjenferd» er intetkjønn og skal ha artikkelen «et»."
+   },
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "Bland dere",
+    "replacement": "Blind dere",
+    "type": "error",
+    "reason": "Skrivefeil som endrer meningen: grunnteksten sier «gjør dere blinde», ikke «bland dere»."
+   },
+   {
+    "text": "nb",
+    "verseId": 17,
+    "quote": "Om bare en kort tid skal Libanon forvandles til fruktbar mark, og den fruktbare marken regnes som skog.",
+    "replacement": "Skal ikke Libanon om bare en kort tid forvandles til fruktbar mark, og den fruktbare marken regnes som skog?",
+    "type": "error",
+    "reason": "Grunnteksten er et spørsmål (הֲלוֹא), men er gjort om til en påstand."
+   },
+   {
+    "text": "nb",
+    "verseId": 21,
+    "quote": "den som taler i porten",
+    "replacement": "den som taler rett i porten",
+    "type": "error",
+    "reason": "Grunnteksten (מוֹכִיחַ) gjelder den som refser eller forsvarer retten i porten, ikke enhver som taler der."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "eit altareld",
+    "replacement": "ein altareld",
+    "type": "grammar",
+    "reason": "«Eld» er hankjønn, så artikkelen skal vera «ein», ikkje «eit»."
+   },
+   {
+    "verseId": 17,
+    "quote": "stund at før",
+    "replacement": "stund att før",
+    "type": "grammar",
+    "reason": "Skrivefeil: adverbet «att» (igjen) er skrive som subjunksjonen «at»."
+   },
+   {
+    "verseId": 22,
+    "quote": "blekna",
+    "replacement": "bleikna",
+    "type": "grammar",
+    "reason": "«Blekna» er bokmålsform; på nynorsk heiter verbet «bleikna», av «bleik»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "eit altareld",
+    "replacement": "ein altareld",
+    "type": "grammar",
+    "reason": "«Eld» er hankjønn på nynorsk, så artikkelen må vera «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "Då skal du tala lågt frå jorda",
+    "replacement": "Då skal du verta audmjuka og tala frå jorda",
+    "type": "error",
+    "reason": "Verbet «du skal bli fornedret» (וְשָׁפַלְתְּ) er falt bort og gjort om til en måte å tale på."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "De er drukne, men ikkje av vin; de ravlar",
+    "replacement": "Dei er drukne, men ikkje av vin; dei ravlar",
+    "type": "error",
+    "reason": "Grunnteksten har tredje person flertall («de er drukne»), men nynorsk «de» betyr «dere»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 4,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Da skal du bli ydmyket og tale nede fra jorden, og fra støvet skal din tale komme dempet. Din stemme skal lyde som et gjenferd fra jorden, og fra støvet skal dine ord hviske.",
+   "type": "grammar",
+   "reason": "Det sto «en gjenferd», men «gjenferd» er intetkjønn og skal ha artikkelen «et».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 9,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Nøl og bli forundret! Blind dere og bli blinde! De er drukne, men ikke av vin. De raver, men ikke av sterk drikk.",
+   "type": "error",
+   "reason": "Det sto «Bland dere», som betyr å blande seg. Grunnteksten sier at de skal gjøre seg blinde.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 21,
+   "confirmed": [
+    7
+   ],
+   "verse": "de som får mennesker dømt for et ord, som setter feller for den som taler rettens sak i porten, og som med tomhet fører den rettferdige på avveier.",
+   "type": "error",
+   "reason": "Det sto bare «den som taler i porten». Det hebraiske ordet gjelder den som irettesetter eller taler rettens sak der, ikke enhver som taler.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Men eg vil trengja Ariel, og det skal verta klage og sorg. Ho skal verta for meg som ein altareld.",
+   "type": "grammar",
+   "reason": "Det stod «eit altareld», men «eld» er hankjønn og skal ha artikkelen «ein».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    11
+   ],
+   "verse": "Dryg og ver forundra! Gjer dykk blinde og ver blinde! Dei er drukne, men ikkje av vin; dei ravlar, men ikkje av sterk drikk.",
+   "type": "error",
+   "reason": "Det stod «De er drukne» og «de ravlar», og «de» tyder «dykk som blir tala til» på nynorsk. Grunnteksten har tredje person: «dei».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    13
+   ],
+   "verse": "Difor seier Herren til Jakobs hus, han som fria ut Abraham: No skal Jakob ikkje lenger skjemmast, og no skal ikkje andletet hans lenger bleikna.",
+   "type": "grammar",
+   "reason": "Det stod «blekna», som ikkje er ei nynorsk form. På nynorsk heiter verbet «bleikna».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 17: «Om bare en kort tid skal Libanon forvandles til fruktbar mark, og den fruktbare marken regnes som skog.» → «Skal ikke Libanon om bare en kort tid forvandles til fruktbar mark, og den fruktbare marken regnes som skog?»: Grunnteksten er et spørsmål innledet med הֲלוֹא («er det ikke»), men er gjengitt som en påstand.",
+  "nb 17: «Om bare en kort tid skal Libanon forvandles til fruktbar mark, og den fruktbare marken regnes som skog.» → «Skal ikke Libanon om bare en kort tid forvandles til fruktbar mark, og den fruktbare marken regnes som skog?»: Grunnteksten er et spørsmål (הֲלוֹא), men er gjort om til en påstand.",
+  "nn 4: «Då skal du tala lågt frå jorda» → «Då skal du verta audmjuka og tala frå jorda»: Verbet «du skal bli fornedret» (וְשָׁפַלְתְּ) er falt bort og gjort om til en måte å tale på.",
+  "nn 17: «stund at før» → «stund att før»: Skrivefeil: adverbet «att» (igjen) er skrive som subjunksjonen «at»."
+ ],
+ "appliedAt": "2026-12-28T15:23:58.459Z",
+ "appliedSignature": "f743394907de7998"
+}

@@ -1,0 +1,169 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:46:53.363Z",
+ "signature": "5974aa59751deece",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "Finst det ikkje ein profet for Herren her",
+    "replacement": "Finst det ikkje endå ein profet for Herren her",
+    "type": "error",
+    "reason": "Ordet עוד («enno ein», «fleire») er utelate, så spørsmålet om endå ein profet kjem ikkje fram."
+   },
+   {
+    "verseId": 10,
+    "quote": "kvar på sin trone",
+    "replacement": "kvar på si trone",
+    "type": "grammar",
+    "reason": "«Trone» er hokjønn i nynorsk og skal ha «si», slik òg vers 19 har «trona si»."
+   },
+   {
+    "verseId": 46,
+    "quote": "dei stordådar han gjorde",
+    "replacement": "dei stordådene han gjorde",
+    "type": "grammar",
+    "reason": "«Dåd» er hokjønn med fleirtal «dåder, dådene», og etter «dei» skal substantivet stå i bunden form."
+   },
+   {
+    "verseId": 47,
+    "quote": "tempelprostituerande",
+    "replacement": "tempelprostituerte",
+    "type": "grammar",
+    "reason": "«Tempelprostituerande» er ei feillaga form; det rette ordet er «tempelprostituerte»."
+   },
+   {
+    "verseId": 51,
+    "quote": "i Davidsbyen",
+    "replacement": "i byen til David, far sin",
+    "type": "error",
+    "reason": "Grunnteksten har «David, far hans» (אביו), og «far hans» er utelate."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "ikkje ein profet",
+    "replacement": "ikkje enno ein profet",
+    "type": "error",
+    "reason": "«עוד» (enda en/flere) er utelatt, slik at Josjafat ikke lenger spør etter en profet i tillegg til de fire hundre."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "på sin trone",
+    "replacement": "på si trone",
+    "type": "grammar",
+    "reason": "«Trone» er hunkjønn på nynorsk (jf. «trona si» i vers 19), så eiendomsordet skal være «si»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "kledde i klede",
+    "replacement": "kledde i kongeklede",
+    "type": "error",
+    "reason": "«Kledde i klede» er meningstomt; grunnteksten sikter til kongenes embetsdrakt."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "Bodbæraren",
+    "replacement": "Bodberaren",
+    "type": "grammar",
+    "reason": "«Bærar» er bokmålspåvirket; på nynorsk heter det «bodberar», av «bera»."
+   },
+   {
+    "text": "nn",
+    "verseId": 46,
+    "quote": "dei stordådar",
+    "replacement": "dei storverka",
+    "type": "grammar",
+    "reason": "«Dei stordådar» har feil bøyning: «dåd» får ikke flertall på -ar, og bestemt form kreves etter «dei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 47,
+    "quote": "tempelprostituerande",
+    "replacement": "tempelprostituerte",
+    "type": "grammar",
+    "reason": "«Prostituerande» er en feil form; substantivet er perfektum partisipp, «prostituerte»."
+   },
+   {
+    "text": "nn",
+    "verseId": 51,
+    "quote": "i Davidsbyen",
+    "replacement": "i byen til David, far hans",
+    "type": "error",
+    "reason": "«Hans far» (אָבִיו) om David er utelatt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Men Josjafat spurde: «Finst det ikkje endå ein profet for Herren her som vi kan spørja?»",
+   "type": "error",
+   "reason": "«Finst det ikkje ein profet» utelét det hebraiske ordet for «endå». Josjafat spør etter endå ein profet, i tillegg til dei fire hundre.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Israels-kongen og Josjafat, Juda-kongen, sat kvar på si trone, kledde i klede, på treskjeplassen ved inngangen til Samaria-porten, og alle profetane stod framfor dei og profeterte.",
+   "type": "grammar",
+   "reason": "«Trone» er hokjønn på nynorsk, så «på sin trone» skal vera «på si trone», slik det òg står «trona si» i vers 19.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    6
+   ],
+   "verse": "Bodberaren som gjekk for å henta Mikaja, sa til han: «Høyr no, profetane talar samrøystes godt til kongen. Lat ordet ditt vera som ordet til ein av dei, og tal godt.»",
+   "type": "grammar",
+   "reason": "«Bodbæraren» er ei bokmålsprega form. På nynorsk heiter det «bodberaren», av verbet «bera».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 47,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Resten av dei tempelprostituerte som hadde vore att frå tida til far hans Asa, jaga han ut or landet.",
+   "type": "grammar",
+   "reason": "«Tempelprostituerande» er feil laga. Ordet for desse personane er «prostituerte», altså «tempelprostituerte».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 51,
+   "confirmed": [
+    11,
+    12
+   ],
+   "verse": "Josjafat la seg til kvile hos fedrane sine og vart gravlagd hos dei i byen til David, far sin. Joram, son hans, vart konge etter han.",
+   "type": "error",
+   "reason": "«I Davidsbyen» utelét at grunnteksten kallar David far til Josjafat: «i byen til David, far sin».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 10: «kledde i klede» → «kledde i kongeklede»: «Kledde i klede» er meningstomt; grunnteksten sikter til kongenes embetsdrakt.",
+  "nn 46: «dei stordådar han gjorde» → «dei stordådene han gjorde»: «Dåd» er hokjønn med fleirtal «dåder, dådene», og etter «dei» skal substantivet stå i bunden form.",
+  "nn 46: «dei stordådar» → «dei storverka»: «Dei stordådar» har feil bøyning: «dåd» får ikke flertall på -ar, og bestemt form kreves etter «dei»."
+ ],
+ "appliedAt": "2026-12-28T14:46:53.364Z",
+ "appliedSignature": "45746fac2791d45c"
+}

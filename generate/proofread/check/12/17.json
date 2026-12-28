@@ -1,0 +1,180 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:48:58.524Z",
+ "signature": "1a84cb6baa4edcd0",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 14,
+    "quote": "stivnakket",
+    "replacement": "stivnakkede",
+    "type": "grammar",
+    "reason": "Adjektivet må stå i flertall når subjektet er «de»."
+   },
+   {
+    "verseId": 15,
+    "quote": "folkeslagene rundt dem",
+    "replacement": "folkeslagene rundt seg",
+    "type": "grammar",
+    "reason": "Pronomenet viser tilbake til subjektet «de» og må være refleksivt: «seg»."
+   },
+   {
+    "verseId": 34,
+    "quote": "De frykter ikke virkelig Herren",
+    "replacement": "De frykter ikke Herren",
+    "type": "error",
+    "reason": "«Virkelig» står ikke i grunnteksten og svekker den klare nektelsen."
+   },
+   {
+    "verseId": 34,
+    "quote": "Jakobs barn, han som ga dem navnet Israel",
+    "replacement": "barna til Jakob, han som Herren hadde gitt navnet Israel",
+    "type": "error",
+    "reason": "I grunnteksten er det Jakob som får navnet Israel, ikke barna hans."
+   },
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "ting som ikke var rett,",
+    "replacement": "ting som ikke var rette,",
+    "type": "grammar",
+    "reason": "Adjektivet skal stå i flertall når det viser til «ting» i flertall."
+   },
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "De var stivnakket",
+    "replacement": "De var stivnakkede",
+    "type": "grammar",
+    "reason": "Adjektivet «stivnakket» skal bøyes i flertall etter «de»."
+   },
+   {
+    "text": "nb",
+    "verseId": 18,
+    "quote": "Bare Juda stamme",
+    "replacement": "Bare Juda-stammen",
+    "type": "grammar",
+    "reason": "Genitiv uten -s («Juda stamme») er foreldet; i dag heter det «Juda-stammen»."
+   },
+   {
+    "text": "nb",
+    "verseId": 34,
+    "quote": "De frykter ikke virkelig Herren",
+    "replacement": "De frykter ikke Herren",
+    "type": "error",
+    "reason": "«Virkelig» er lagt til og svekker nektelsen; grunnteksten sier bare at de ikke frykter Herren."
+   },
+   {
+    "text": "nb",
+    "verseId": 34,
+    "quote": "han som ga dem navnet Israel",
+    "replacement": "han som Herren ga navnet Israel",
+    "type": "error",
+    "reason": "I grunnteksten er det Jakob selv (entall) som får navnet Israel, ikke barna hans."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "ved Habor ved elva Gosan",
+    "replacement": "ved Habor, elva i Gosan",
+    "type": "error",
+    "reason": "Habor er sjølve elva og Gosan er området ho renn gjennom (נְהַר גּוֹזָן), men omsetjinga gjer Gosan til namnet på elva."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "ved Habor ved elva Gosan",
+    "replacement": "ved Habor, elva i Gosan",
+    "type": "error",
+    "reason": "Habor er elva og Gosan er landområdet; omsetjinga gjer Gosan til namnet på elva."
+   },
+   {
+    "text": "nn",
+    "verseId": 28,
+    "quote": "som var bortført frå",
+    "replacement": "som var bortførte frå",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvara med «prestane» i fleirtal etter «var»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 9,
+   "confirmed": [
+    1
+   ],
+   "verse": "Israels barn tilsløret ting som ikke var rette, mot Herren sin Gud. De bygde seg offerhauger i alle sine byer, fra vakttårn til festningsby.",
+   "type": "grammar",
+   "reason": "I «ting som ikke var rett» sto adjektivet i entall, men «ting» er flertall her. Det skal hete «rette».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Men de ville ikke høre. De var stivnakkede som sine fedre, som ikke hadde trodd på Herren sin Gud.",
+   "type": "grammar",
+   "reason": "I «De var stivnakket» sto adjektivet i entall, men subjektet «de» er flertall. Det skal hete «stivnakkede».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    4
+   ],
+   "verse": "De forkastet hans forskrifter og pakten han hadde sluttet med deres fedre, og vitnesbyrdene han hadde gitt dem. De fulgte det tomme og ble selv tomme. De etterlignet folkeslagene rundt seg, som Herren hadde forbudt dem å gjøre som.",
+   "type": "grammar",
+   "reason": "I «De etterlignet folkeslagene rundt dem» viser pronomenet tilbake til subjektet «de» i samme setning. Da skal det hete «rundt seg».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 34,
+   "confirmed": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "verse": "Den dag i dag følger de sine gamle skikker. De frykter ikke Herren og handler ikke etter hans forskrifter og regler, etter den loven og de budene som Herren ga barna til Jakob, han som Herren hadde gitt navnet Israel.",
+   "type": "error",
+   "reason": "Ordet «virkelig» i «frykter ikke virkelig Herren» står ikke i grunnteksten og svekket nektelsen. «Han som ga dem navnet Israel» lot barna få navnet, men i grunnteksten er det Jakob selv som får det.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    10,
+    11
+   ],
+   "verse": "I det niande året til Hosea tok assyrarkongen Samaria og førte israelittane bort til Assyria. Han let dei busetja seg i Halah og ved Habor, elva i Gosan, og i byane i Media.",
+   "type": "error",
+   "reason": "«Ved Habor ved elva Gosan» gjorde Gosan til namnet på elva. I grunnteksten er Habor sjølve elva, og Gosan er området ho renn gjennom.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 28,
+   "confirmed": [
+    12
+   ],
+   "verse": "Så kom ein av prestane som var bortførte frå Samaria, og han busette seg i Betel og lærte dei korleis dei skulle æra Herren.",
+   "type": "grammar",
+   "reason": "I «prestane som var bortført» stod partisippet i eintal, men det viser til «prestane» i fleirtal. Det skal heita «bortførte», slik det òg står i vers 33.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 18: «Bare Juda stamme» → «Bare Juda-stammen»: Genitiv uten -s («Juda stamme») er foreldet; i dag heter det «Juda-stammen»."
+ ],
+ "appliedAt": "2026-12-28T14:48:58.525Z",
+ "appliedSignature": "daf217d47815f847"
+}

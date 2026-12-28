@@ -1,0 +1,199 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:43:12.898Z",
+ "signature": "f6bed016341f6cc0",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 6,
+    "quote": "Tennene deres er",
+    "replacement": "Tennene er",
+    "type": "grammar",
+    "reason": "«Deres» (flertall) samsvarer ikke med «et folk», som omtales som «det» i samme setning («kjever har det»)."
+   },
+   {
+    "text": "nb",
+    "verseId": 7,
+    "quote": "min vinmark",
+    "replacement": "min vinstokk",
+    "type": "error",
+    "reason": "Grunnteksten har «gefen», vinstokk, ikke vinmark."
+   },
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "Hellige en faste",
+    "replacement": "Hellig en faste",
+    "type": "grammar",
+    "reason": "Imperativ av verbet «hellige» er «hellig», uten -e."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 4,
+    "quote": "gnagetaren",
+    "replacement": "skadedyret",
+    "type": "grammar",
+    "reason": "«Gnagetaren» er ikkje eit norsk ord; det fjerde insektnamnet (hasil) må ha eit verkeleg ord som skil seg frå «gnagaren»."
+   },
+   {
+    "verseId": 7,
+    "quote": "kasta henne bort",
+    "replacement": "kasta han bort",
+    "type": "grammar",
+    "reason": "«Bork» er hankjønn på nynorsk, så pronomenet må vere «han», ikkje «henne»."
+   },
+   {
+    "verseId": 13,
+    "quote": "er halde tilbake",
+    "replacement": "er haldne tilbake",
+    "type": "grammar",
+    "reason": "Partisippet av det sterke verbet «halde» skal samsvare med fleirtalssubjektet «grødeoffer og drikkoffer» etter «er»."
+   },
+   {
+    "verseId": 17,
+    "quote": "Sådkorna",
+    "replacement": "Såkorna",
+    "type": "grammar",
+    "reason": "Ordet heiter «såkorn» på nynorsk; «sådkorn» er ikkje normert skrivemåte."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "gnagetaren",
+    "replacement": "øydeleggjaren",
+    "type": "grammar",
+    "reason": "«Gnagetaren» er ikkje eit norsk ord, og det liknar dessutan forvekslande på «gnagaren» tidlegare i verset."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "kasta henne bort",
+    "replacement": "kasta han bort",
+    "type": "grammar",
+    "reason": "«Borken» er hankjønn og skal visast til med «han», ikkje «henne»."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "alle tre på marka",
+    "replacement": "alle trea på marka",
+    "type": "grammar",
+    "reason": "Bunden form fleirtal «trea» manglar, og «alle tre» blir høyrt som talordet tre."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "er halde tilbake",
+    "replacement": "er haldne tilbake",
+    "type": "grammar",
+    "reason": "Partisippet av det sterke verbet «halde» skal samsvarsbøyast i fleirtal etter «er»."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "Sådkorna",
+    "replacement": "Såkorna",
+    "type": "grammar",
+    "reason": "Ordet heiter «såkorn» i dagens nynorsk, utan d."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "ber skuld",
+    "replacement": "lid",
+    "type": "error",
+    "reason": "Verbet tyder her at sauene lid under straffa, ikkje at dei er skuldige."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 7,
+   "confirmed": [
+    2
+   ],
+   "verse": "Det har lagt min vinstokk øde og knekket mine fikentrær. Det har flådd dem helt nakne og kastet dem fra seg, så grenene står hvite.",
+   "type": "error",
+   "reason": "Den gamle teksten hadde «min vinmark», men grunnteksten har ordet for vinstokk (gefen), ikke vinmark. Det er vinstokken og fikentreet som blir ødelagt og flådd.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    3
+   ],
+   "verse": "Hellig en faste, utrop en høytidssamling! Samle de eldste og alle som bor i landet, til Herren deres Guds hus, og rop til Herren!",
+   "type": "grammar",
+   "reason": "«Hellige en faste» hadde feil verbform. Imperativ av «å hellige» er «hellig», uten -e.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 4,
+   "confirmed": [
+    5
+   ],
+   "verse": "Det gnagaren lét att, åt grashoppa opp. Det grashoppa lét att, åt larva opp. Det larva lét att, åt øydeleggjaren opp.",
+   "type": "grammar",
+   "reason": "«Gnagetaren» er ikkje eit norsk ord, og det var lett å blande saman med «gnagaren» tidlegare i verset. Det fjerde namnet i grunnteksten er eit anna ord enn det fyrste.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Det har lagt vinstokken min øyde og fikentreet mitt til spelde. Det har flekt av borken og kasta han bort; greinene har vorte kvite.",
+   "type": "grammar",
+   "reason": "«Borken» er hankjønn, men vart vist til med hokjønnspronomenet «henne» i «kasta henne bort». Det rette er «han».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    8
+   ],
+   "verse": "Vinstokken har tørka, og fikentreet visnar. Granateple, palme og epletre – alle trea på marka har tørka inn. Ja, gleda har tørka bort frå menneskeborna.",
+   "type": "grammar",
+   "reason": "«Alle tre på marka» mangla bunden form og vart lett oppfatta som talordet tre, sidan tre slag tre er nemnde rett før. Meininga er alle trea på marka.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Kle dykk i sekkestrie og syrg, de prestar! Jamra dykk, de som gjer teneste ved altaret! Kom og ligg natta over i sekkestrie, de som tener min Gud! For grødeoffer og drikkoffer er haldne tilbake frå dykkar Guds hus.",
+   "type": "grammar",
+   "reason": "I «er halde tilbake» var partisippet ikkje samsvarsbøygd. Etter «er» skal det stå i fleirtal, «haldne», fordi subjektet er «grødeoffer og drikkoffer».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    11,
+    12
+   ],
+   "verse": "Såkorna rotnar under jordklumpane. Lagerhusa ligg øyde, løene er rivne ned, for kornet har slege feil.",
+   "type": "grammar",
+   "reason": "«Sådkorna» var feil skrivemåte. Ordet heiter «såkorn» på nynorsk, utan d.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 6: «Tennene deres er» → «Tennene er»: «Deres» (flertall) samsvarer ikke med «et folk», som omtales som «det» i samme setning («kjever har det»).",
+  "nn 4: «gnagetaren» → «skadedyret»: «Gnagetaren» er ikkje eit norsk ord; det fjerde insektnamnet (hasil) må ha eit verkeleg ord som skil seg frå «gnagaren».",
+  "nn 18: «ber skuld» → «lid»: Verbet tyder her at sauene lid under straffa, ikkje at dei er skuldige."
+ ],
+ "appliedAt": "2026-12-28T15:43:12.914Z",
+ "appliedSignature": "ee4720bd00c55a96"
+}

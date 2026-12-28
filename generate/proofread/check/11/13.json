@@ -1,0 +1,61 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:45:12.211Z",
+ "signature": "1c4522ebffd83639",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "Bønnfall",
+    "replacement": "Bønfall",
+    "type": "grammar",
+    "reason": "«Bønnfall» er bokmålsforma; på nynorsk heiter verbet «bønfalla», med éin n (jf. «bønfall» seinare i verset)."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "Bønnfall",
+    "replacement": "Bønfall",
+    "type": "grammar",
+    "reason": "Verbet heiter «bønfalla» på nynorsk (av «bøn»); «bønnfall» er bokmålsform, og same verset har rett «bønfall» seinare."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "Sønene hans kom",
+    "replacement": "Ein av sønene hans kom",
+    "type": "error",
+    "reason": "Grunnteksten har eintal her (בְּנוֹ, «son hans kom»), ikkje fleirtal."
+   },
+   {
+    "text": "nn",
+    "verseId": 28,
+    "quote": "fann liket hans liggja slengt",
+    "replacement": "fann liket hans liggjande slengt",
+    "type": "grammar",
+    "reason": "Etter «finna» med objekt skal det stå presens partisipp «liggjande», ikkje infinitiv."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 28,
+   "confirmed": [
+    4
+   ],
+   "verse": "Han drog av stad og fann liket hans liggjande slengt på vegen. Eselet og løva stod attmed liket. Løva hadde ikkje ete av liket og ikkje rive sund eselet.",
+   "type": "grammar",
+   "reason": "«Fann liket hans liggja» hadde infinitiv etter «finna». Her skal det stå presens partisipp, «liggjande», slik som «fann han sitjande» i vers 14.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 6: «Bønnfall» → «Bønfall»: «Bønnfall» er bokmålsforma; på nynorsk heiter verbet «bønfalla», med éin n (jf. «bønfall» seinare i verset).",
+  "nn 6: «Bønnfall» → «Bønfall»: Verbet heiter «bønfalla» på nynorsk (av «bøn»); «bønnfall» er bokmålsform, og same verset har rett «bønfall» seinare.",
+  "nn 11: «Sønene hans kom» → «Ein av sønene hans kom»: Grunnteksten har eintal her (בְּנוֹ, «son hans kom»), ikkje fleirtal."
+ ],
+ "appliedAt": "2026-12-28T14:45:12.212Z",
+ "appliedSignature": "da6575c8584fcc67"
+}

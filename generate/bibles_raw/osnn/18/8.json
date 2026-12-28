@@ -147,13 +147,20 @@
     "bookId": 18,
     "chapterId": 8,
     "verseId": 17,
-    "text": "Røtene hans flettar seg rundt steinrøysa; dei ser eit hus av stein.",
+    "text": "Røtene hans flettar seg rundt steinrøysa; han ser eit hus av stein.",
     "versions": [
       {
         "text": "Røtene hans snoar seg rundt steinrøysa og søkjer tak mellom steinane.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske יֶחֱזֶה tyder 'ser' eller 'skoder'. בֵּית אֲבָנִים tyder 'eit hus av stein'. Poenget er at røtene 'ser' (grip tak i / tek seg inn i) ein steinmur, ikkje at dei 'søkjer tak mellom steinane'. 'Søkjer tak mellom steinane' er ei fri tolking som ikkje speglar originalen nøyaktig."
+      },
+      {
+        "text": "Røtene hans flettar seg rundt steinrøysa; dei ser eit hus av stein.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Dei ser» gjorde røtene til subjekt, men verbet i grunnteksten står i eintal og viser til han som røtene høyrer til. Difor skal det vera «han ser».",
+        "alternative": false
       }
     ]
   },

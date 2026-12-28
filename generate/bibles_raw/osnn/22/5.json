@@ -3,7 +3,7 @@
     "bookId": 22,
     "chapterId": 5,
     "verseId": 1,
-    "text": "Eg har kome til hagen min, syster mi, brud! Eg har hausta myrrha mi saman med balsamen min, eg har ete honningkaka mi med honningen min, eg har drukke vinen min med mjølka mi. Et, vener, drikk og rus dykk på kjærleik!",
+    "text": "Eg har kome til hagen min, syster mi, brud! Eg har hausta myrraen min saman med balsamen min, eg har ete honningkaka mi med honningen min, eg har drukke vinen min med mjølka mi. Et, vener, drikk og rus dykk på kjærleik!",
     "versions": [
       {
         "text": "Eg har plukka myrrha mi saman med balsamen min, eg har ete honningkaka mi med honningen min, eg har drukke vinen min med mjølka mi. Et, vener, drikk og rus dykk på kjærleik!",
@@ -16,6 +16,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske אָרִיתִי (frå ארה) betyr 'hausta/samla', ikkje berre 'plukka'. 'Hausta' gjev eit betre bilete av innhaustinga."
+      },
+      {
+        "text": "Eg har kome til hagen min, syster mi, brud! Eg har hausta myrrha mi saman med balsamen min, eg har ete honningkaka mi med honningen min, eg har drukke vinen min med mjølka mi. Et, vener, drikk og rus dykk på kjærleik!",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«myrrha mi» hadde feil skrivemåte og feil kjønn. Ordet heiter «myrra» på nynorsk og er hankjønn: «myrraen min».",
+        "alternative": false
       }
     ]
   },
@@ -23,11 +30,18 @@
     "bookId": 22,
     "chapterId": 5,
     "verseId": 2,
-    "text": "Eg søv, men hjartet mitt vaker. Høyr! Den eg elskar bankar på: «Lat opp for meg, syster mi, kjærasten min, dua mi, du fullkomne! For hovudet mitt er fullt av dogg, og lokkane mine av nattens dropar.»",
+    "text": "Eg søv, men hjartet mitt vaker. Høyr! Den eg elskar, bankar på: «Lat opp for meg, syster mi, kjærasten min, dua mi, du fullkomne! For hovudet mitt er fullt av dogg, og lokkane mine av dropane frå natta.»",
     "versions": [
       {
         "text": "Eg søv, men hjartet mitt vaker. Høyr! Den eg elskar bankar på: «Lat meg opp, syster mi, kjærasten min, dua mi, du fullkomne! For hovudet mitt er fullt av dogg, og lokkane mine av nattens dropar.»",
         "explanation": "Det hebraiske פִּתְחִי־לִי betyr 'opna for meg', og 'Lat opp for meg' er meir naturleg norsk nynorsk enn 'Lat meg opp', som kan verka uklart."
+      },
+      {
+        "text": "Eg søv, men hjartet mitt vaker. Høyr! Den eg elskar bankar på: «Lat opp for meg, syster mi, kjærasten min, dua mi, du fullkomne! For hovudet mitt er fullt av dogg, og lokkane mine av nattens dropar.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«nattens» er ei bokmålsform; på nynorsk heiter det «natta». I «Den eg elskar bankar på» mangla det komma etter leddsetninga.",
+        "alternative": false
       }
     ]
   },
@@ -41,11 +55,18 @@
     "bookId": 22,
     "chapterId": 5,
     "verseId": 4,
-    "text": "Den eg elskar rekte handa si gjennom opninga, og det storma i meg for hans skuld.",
+    "text": "Den eg elskar, rekte handa si gjennom opninga, og det storma i meg for hans skuld.",
     "versions": [
       {
         "text": "Den eg elskar rekte handa si gjennom opninga, og det rørte seg i meg.",
         "explanation": "Det hebraiske הָמוּ (frå המה) uttrykkjer ei sterkare rørsle - 'brusa/storma' - og עָלָיו betyr 'for han/over han', noko som viser at reaksjonen er retta mot han. 'Det rørte seg i meg' er for svakt."
+      },
+      {
+        "text": "Den eg elskar rekte handa si gjennom opninga, og det storma i meg for hans skuld.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «Den eg elskar rekte» mangla det komma etter leddsetninga «eg elskar».",
+        "alternative": false
       }
     ]
   },
@@ -53,7 +74,16 @@
     "bookId": 22,
     "chapterId": 5,
     "verseId": 5,
-    "text": "Eg stod opp for å opna for den eg elskar, og hendene mine draup av myrrha, fingrane mine av flytande myrrha, over handtaka på låsen."
+    "text": "Eg stod opp for å opna for den eg elskar, og hendene mine draup av myrra, fingrane mine av flytande myrra, over handtaka på låsen.",
+    "versions": [
+      {
+        "text": "Eg stod opp for å opna for den eg elskar, og hendene mine draup av myrrha, fingrane mine av flytande myrrha, over handtaka på låsen.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«myrrha» var feil skrivemåte begge stadene. Ordet heiter «myrra» på nynorsk.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 22,
@@ -85,13 +115,31 @@
     "bookId": 22,
     "chapterId": 5,
     "verseId": 9,
-    "text": "Kva er den du elskar meir enn andre, du vakraste av kvinner? Kva er den du elskar meir enn andre, sidan du tek oss i eid slik?"
+    "text": "Kva er den du elskar, framfor andre, du vakraste av kvinner? Kva er den du elskar, framfor andre, sidan du tek oss i eid slik?",
+    "versions": [
+      {
+        "text": "Kva er den du elskar meir enn andre, du vakraste av kvinner? Kva er den du elskar meir enn andre, sidan du tek oss i eid slik?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«den du elskar meir enn andre» las ein lett som at ho elskar han høgare enn andre. Grunnteksten spør kva den elska er framfor andre.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 22,
     "chapterId": 5,
     "verseId": 10,
-    "text": "Den eg elskar er strålande og raudleitt, han skil seg ut blant ti tusen."
+    "text": "Den eg elskar, er strålande og raudleitt, han skil seg ut blant ti tusen.",
+    "versions": [
+      {
+        "text": "Den eg elskar er strålande og raudleitt, han skil seg ut blant ti tusen.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «Den eg elskar er» mangla det komma etter leddsetninga «eg elskar».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 22,
@@ -121,7 +169,16 @@
     "bookId": 22,
     "chapterId": 5,
     "verseId": 13,
-    "text": "Kinna hans er som krydderbed, fulle av velluktande urter. Leppene hans er som liljer som dryp av flytande myrrha."
+    "text": "Kinna hans er som krydderbed, fulle av velluktande urter. Leppene hans er som liljer som dryp av flytande myrra.",
+    "versions": [
+      {
+        "text": "Kinna hans er som krydderbed, fulle av velluktande urter. Leppene hans er som liljer som dryp av flytande myrrha.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«myrrha» var feil skrivemåte. Ordet heiter «myrra» på nynorsk.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 22,

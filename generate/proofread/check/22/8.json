@@ -1,0 +1,116 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:20:26.319Z",
+ "signature": "d0854578afa3d83c",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "Kom raskt",
+    "replacement": "Skynd deg bort",
+    "type": "error",
+    "reason": "Verbet בְּרַח betyr «flykt, skynd deg bort», ikke «kom», så retningen er snudd."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "saft av granateple",
+    "replacement": "saft av granateplet mitt",
+    "type": "error",
+    "reason": "Eigedomssuffikset «mitt» i רִמֹּנִי (granateplet mitt) er utelate."
+   },
+   {
+    "verseId": 6,
+    "quote": "eldgneister",
+    "replacement": "eldgneistar",
+    "type": "grammar",
+    "reason": "«Gneiste» er hankjønn og heiter «gneistar» i fleirtal, jamfør «Gneistane» i same verset."
+   },
+   {
+    "verseId": 14,
+    "quote": "ei gasell",
+    "replacement": "ein gasell",
+    "type": "grammar",
+    "reason": "«Gasell» er hankjønn på nynorsk og skal ha artikkelen «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "saft av granateple",
+    "replacement": "saft av granatepla mine",
+    "type": "error",
+    "reason": "Eigedomsordet «mine» manglar; grunnteksten har «mitt granateple» (רִמֹּנִי)."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "vekte eg deg til live",
+    "replacement": "vekte eg deg",
+    "type": "error",
+    "reason": "«Til live» er lagt til; grunnteksten seier berre «vekte eg deg»."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "eldgneister",
+    "replacement": "eldgneistar",
+    "type": "grammar",
+    "reason": "«Gneiste» er hankjønn og heiter «gneistar» i ubunden form fleirtal."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "ei gasell",
+    "replacement": "ein gasell",
+    "type": "grammar",
+    "reason": "«Gasell» er hankjønn på nynorsk."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    3
+   ],
+   "verse": "Eg ville leia deg og føra deg til huset åt mor mi, ho som lærte meg opp. Eg ville gje deg krydra vin å drikka, saft av granatepla mine.",
+   "type": "error",
+   "reason": "«Saft av granateple» utelét eigedomsordet. Grunnteksten seier at det er hennar eigen frukt ho byr den elska.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    4
+   ],
+   "verse": "Kven er ho som kjem opp frå øydemarka, lent mot sin elska? Under apalen vekte eg deg. Der var det mor di fekk fødselsrier, der fekk ho rier og fødde deg.",
+   "type": "error",
+   "reason": "«Til live» i «vekte eg deg til live» var lagt til. Grunnteksten seier berre «vekte eg deg».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Set meg som eit segl på hjarta ditt, som eit segl på armen din. For kjærleiken er sterk som døden, lidenskapen er hard som dødsriket. Gneistane frå han er eldgneistar, ein veldig loge.",
+   "type": "grammar",
+   "reason": "«Eldgneister» var feil bøying. Ordet er hankjønn og heiter «eldgneistar» i fleirtal, slik «Gneistane» i same verset viser.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 14: «Kom raskt» → «Skynd deg bort»: Verbet בְּרַח betyr «flykt, skynd deg bort», ikke «kom», så retningen er snudd.",
+  "nn 2: «saft av granateple» → «saft av granateplet mitt»: Eigedomssuffikset «mitt» i רִמֹּנִי (granateplet mitt) er utelate.",
+  "nn 14: «ei gasell» → «ein gasell»: «Gasell» er hankjønn på nynorsk og skal ha artikkelen «ein».",
+  "nn 14: «ei gasell» → «ein gasell»: «Gasell» er hankjønn på nynorsk."
+ ],
+ "appliedAt": "2026-12-28T15:20:26.320Z",
+ "appliedSignature": "49e89daac608c833"
+}

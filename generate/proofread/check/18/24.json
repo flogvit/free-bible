@@ -1,0 +1,135 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:02:37.904Z",
+ "signature": "8b2b3a41d473d661",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 15,
+    "quote": "Ekteskapsbryteres øye",
+    "replacement": "Ekteskapsbryterens øye",
+    "type": "grammar",
+    "reason": "Originalen har entall, og «han» i fortsettelsen krever bestemt form entall, ikke flertallsgenitiv."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "den farlause barnet",
+    "replacement": "det farlause barnet frå morsbrystet",
+    "type": "error",
+    "reason": "«Frå brystet» (מִשֹּׁד) er utelate, og «barnet» er inkjekjønn og krev «det», ikkje «den»."
+   },
+   {
+    "verseId": 20,
+    "quote": "han skal ikkje lenger minnast",
+    "replacement": "ingen skal lenger minnast han",
+    "type": "error",
+    "reason": "«Minnast» tyder «hugse», så setninga seier at han ikkje skal hugse, medan grunnteksten seier at han ikkje skal bli hugsa."
+   },
+   {
+    "verseId": 25,
+    "quote": "Kven kan då prove",
+    "replacement": "Om det ikkje er slik, kven kan då prove",
+    "type": "error",
+    "reason": "Vilkårsleddet «om det ikkje er slik» (וְאִם־לֹא) er utelate."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "røvar den farlause barnet",
+    "replacement": "riv den farlause frå morsbrystet",
+    "type": "error",
+    "reason": "«Frå brystet» (מִשֹּׁד) er utelatt, og «den farlause barnet» har i tillegg feil samsvar."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "vegane hans og held seg ikkje på stigane hans",
+    "replacement": "vegane til lyset og held seg ikkje på stigane til lyset",
+    "type": "grammar",
+    "reason": "«Lyset» er inkjekjønn og kan ikke vises til med «hans»."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "han skal ikkje lenger minnast",
+    "replacement": "ingen skal lenger minnast han",
+    "type": "error",
+    "reason": "«Minnast» betyr «å huske», så setningen sier at han ikke skal huske, mens originalen sier at han ikke blir husket."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "Kven kan då",
+    "replacement": "Er det ikkje slik? Kven kan då",
+    "type": "error",
+    "reason": "Innledningen «og om det ikke er slik» (וְאִם־לֹא) er utelatt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 15,
+   "confirmed": [
+    1
+   ],
+   "verse": "Ekteskapsbryterens øye venter på skumringen. Han sier: 'Ingen skal se meg,' og han dekker til ansiktet sitt.",
+   "type": "grammar",
+   "reason": "«Ekteskapsbryteres» er ubestemt flertall og passer ikke med «Han sier» i fortsettelsen. Grunnteksten har entall, derfor «Ekteskapsbryterens».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Dei riv det farlause barnet frå morsbrystet, og tek pant frå den fattige.",
+   "type": "error",
+   "reason": "«Dei røvar den farlause barnet» utelét at barnet blir rive frå brystet, som står i grunnteksten. «Den farlause barnet» hadde òg feil samsvar, for «barnet» er inkjekjønn.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    4
+   ],
+   "verse": "Dei høyrer til dei som gjer opprør mot lyset, dei kjenner ikkje vegane til lyset og held seg ikkje på stigane til lyset.",
+   "type": "grammar",
+   "reason": "«Vegane hans» og «stigane hans» skulle vise til «lyset», men «lyset» er inkjekjønn og kan ikkje visast til med «hans».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Morsliv skal gløyme han, makken skal nyte han søtt, ingen skal lenger minnast han. Slik blir urett knekt som eit tre.",
+   "type": "error",
+   "reason": "«Minnast» tyder «hugse», så «han skal ikkje lenger minnast» sa at han sjølv ikkje skal hugse. Grunnteksten seier at han ikkje lenger blir hugsa.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Er det ikkje slik? Kven kan då prove at eg tek feil, og gjere orda mine til inkjes?",
+   "type": "error",
+   "reason": "Verset byrja rett på «Kven kan då prove» og utelét innleiinga i grunnteksten, «om det ikkje er slik». No er ho med.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:02:37.908Z",
+ "appliedSignature": "1c39100b4855448b"
+}

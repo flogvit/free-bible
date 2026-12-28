@@ -33,13 +33,20 @@
     "bookId": 11,
     "chapterId": 7,
     "verseId": 6,
-    "text": "Han laga søylehallen, femti alnar lang og tretti alnar brei. Framfor henne var det ein forhall med søyler og eit tak over dei.",
+    "text": "Han laga søylehallen, femti alnar lang og tretti alnar brei. Framfor hallen var det ein forhall med søyler og eit tak over dei.",
     "versions": [
       {
         "text": "Han laga søylehallen, femti alnar lang og tretti alnar brei. Framfor han var det ein forhall med søyler og eit tak over dei.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "'Han' er brukt som pronomen for 'søylehallen', men 'hall' er hokjønn på nynorsk og bør refererast til med 'henne'."
+      },
+      {
+        "text": "Han laga søylehallen, femti alnar lang og tretti alnar brei. Framfor henne var det ein forhall med søyler og eit tak over dei.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Søylehallen» er hankjønn, så «Framfor henne» var feil. Vi skriv «Framfor hallen», for «han» kunne ha vorte forstått som Salomo.",
+        "alternative": false
       }
     ]
   },
@@ -47,13 +54,20 @@
     "bookId": 11,
     "chapterId": 7,
     "verseId": 7,
-    "text": "Han laga tronhallen der han skulle døma, domshallen, og han kledde henne med sedertre frå golv til tak.",
+    "text": "Han laga tronhallen der han skulle døma, domshallen, og han kledde hallen med sedertre frå golv til tak.",
     "versions": [
       {
         "text": "Han laga tronhallen der han skulle døma, domshallen, og han kledde han med sedertre frå golv til golv.",
         "type": "error",
         "severity": "major",
         "explanation": "Det hebraiske 'מֵהַקַּרְקַע עַד־הַקַּרְקָע' er vanlegvis forstått som 'frå golv til tak' (taket som eit anna golv/flate). 'Frå golv til golv' gjev ikkje god meining på norsk. I tillegg bør pronomenet vera 'henne' sidan 'hallen' er hokjønn."
+      },
+      {
+        "text": "Han laga tronhallen der han skulle døma, domshallen, og han kledde henne med sedertre frå golv til tak.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Tronhallen» og «domshallen» er hankjønn, så «kledde henne» var feil. Vi skriv «kledde hallen» for å unngå det uklare «han kledde han».",
+        "alternative": false
       }
     ]
   },
@@ -147,13 +161,31 @@
     "bookId": 11,
     "chapterId": 7,
     "verseId": 20,
-    "text": "Søylehovuda på dei to søylene hadde òg, ovafor ved den buka delen som var ved nettverket, to hundre granateple i rader rundt om, på begge søylehovuda."
+    "text": "Søylehovuda på dei to søylene hadde òg, ovafor ved den buka delen som var ved nettverket, to hundre granateple i rader rundt det andre søylehovudet.",
+    "versions": [
+      {
+        "text": "Søylehovuda på dei to søylene hadde òg, ovafor ved den buka delen som var ved nettverket, to hundre granateple i rader rundt om, på begge søylehovuda.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har eintal, «det andre søylehovudet», ikkje «begge søylehovuda». Den gamle ordlyden kunne òg forståast som to hundre granateple til saman, medan vers 42 har fire hundre.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 11,
     "chapterId": 7,
     "verseId": 21,
-    "text": "Han reiste søylene ved forhallen til tempelet. Han reiste den høgre søyla og kalla han Jakin, og han reiste den venstre søyla og kalla han Boas."
+    "text": "Han reiste søylene ved forhallen til tempelet. Han reiste den høgre søyla og kalla henne Jakin, og han reiste den venstre søyla og kalla henne Boas.",
+    "versions": [
+      {
+        "text": "Han reiste søylene ved forhallen til tempelet. Han reiste den høgre søyla og kalla han Jakin, og han reiste den venstre søyla og kalla han Boas.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Søyla» er hokjønn, så «kalla han» var feil begge stadene. Det skal vera «kalla henne».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 11,
@@ -245,7 +277,16 @@
     "bookId": 11,
     "chapterId": 7,
     "verseId": 35,
-    "text": "På toppen av vogna var det eit rundt stativ, ei halv aln høgt. På toppen av vogna var handtaka og siderammene i eitt med han."
+    "text": "På toppen av vogna var det eit rundt stativ, ei halv aln høgt. På toppen av vogna var handtaka og siderammene i eitt med henne.",
+    "versions": [
+      {
+        "text": "På toppen av vogna var det eit rundt stativ, ei halv aln høgt. På toppen av vogna var handtaka og siderammene i eitt med han.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Pronomenet viser til «vogna», som er hokjønn. Difor var «i eitt med han» feil, og det skal vera «i eitt med henne».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 11,
@@ -275,13 +316,31 @@
     "bookId": 11,
     "chapterId": 7,
     "verseId": 40,
-    "text": "Hiram laga kara, skovlane og skålene. Så fullførte Hiram alt arbeidet han gjorde for kong Salomo til Herrens hus:"
+    "text": "Hiram laga kara, skovlene og skålene. Så fullførte Hiram alt arbeidet han gjorde for kong Salomo til Herrens hus:",
+    "versions": [
+      {
+        "text": "Hiram laga kara, skovlane og skålene. Så fullførte Hiram alt arbeidet han gjorde for kong Salomo til Herrens hus:",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Skovl» er hokjønn og heiter «skovlene» i bunden form fleirtal, ikkje «skovlane».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 11,
     "chapterId": 7,
     "verseId": 41,
-    "text": "Dei to søylene og dei to skålforma søylehovuda på toppen av søylene, dei to nettverka til å dekkja dei to skålforma søylehovuda på toppen av søylene,"
+    "text": "dei to søylene og dei to skålforma søylehovuda på toppen av søylene, dei to nettverka til å dekkja dei to skålforma søylehovuda på toppen av søylene,",
+    "versions": [
+      {
+        "text": "Dei to søylene og dei to skålforma søylehovuda på toppen av søylene, dei to nettverka til å dekkja dei to skålforma søylehovuda på toppen av søylene,",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Verset held fram oppramsinga etter kolonet i vers 40. Difor skal «Dei to søylene» ha liten forbokstav, slik som resten av lista.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 11,
@@ -305,7 +364,16 @@
     "bookId": 11,
     "chapterId": 7,
     "verseId": 45,
-    "text": "grytene, skovlane og skålene. Alle desse kara som Hiram laga for kong Salomo til Herrens hus, var av pussa kopar."
+    "text": "grytene, skovlene og skålene. Alle desse kara som Hiram laga for kong Salomo til Herrens hus, var av pussa kopar.",
+    "versions": [
+      {
+        "text": "grytene, skovlane og skålene. Alle desse kara som Hiram laga for kong Salomo til Herrens hus, var av pussa kopar.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Skovl» er hokjønn og heiter «skovlene» i bunden form fleirtal, ikkje «skovlane».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 11,
@@ -329,13 +397,20 @@
     "bookId": 11,
     "chapterId": 7,
     "verseId": 49,
-    "text": "lysestakane, fem på høgre sida og fem på venstre sida framfor det inste rommet, av reint gull, og blomane, lampene og tangene av gull.",
+    "text": "lysestakane, fem på høgre sida og fem på venstre sida framfor det inste rommet, av reint gull, og blomane, lampene og tengene av gull,",
     "versions": [
       {
         "text": "lysestakane, fem på høgre sida og fem på venstre sida framfor det inste rommet, av reint gull, og blomane, lampene og ljossakene av gull,",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske 'מֶלְקָחַיִם' tyder 'tenger/klypetenger' – eit verktøy for å handtera vekene eller glør. 'Ljossakser' vert brukt om 'מְזַמְּרוֹת' i v. 50. Her bør ein skilja mellom dei to ulike reiskapane."
+      },
+      {
+        "text": "lysestakane, fem på høgre sida og fem på venstre sida framfor det inste rommet, av reint gull, og blomane, lampene og tangene av gull.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Verktøyet «tong» heiter «tengene» i bunden form fleirtal, ikkje «tangene». Oppramsinga held fram i vers 50, så det skal vera komma og ikkje punktum etter «av gull».",
+        "alternative": false
       }
     ]
   },
@@ -343,13 +418,20 @@
     "bookId": 11,
     "chapterId": 7,
     "verseId": 50,
-    "text": "fata, ljossakene, skålene, bollane og glopannene av reint gull, og hengslene til dørene i det indre rommet, Det høgheilage, og til dørene i tempelhallen, av gull.",
+    "text": "fata, ljossaksene, skålene, bollane og glopannene av reint gull, og hengslene til dørene i det indre rommet, Det høgheilage, og til dørene i tempelhallen, av gull.",
     "versions": [
       {
         "text": "fatene, knivane, skålene, bolla og glopannene av reint gull, og hengslene til dørene i det indre rommet, Det høgheilage, og til dørene i tempelhallen, av gull.",
         "type": "error",
         "severity": "major",
         "explanation": "Det hebraiske 'מְזַמְּרוֹת' tyder 'ljossakser/veketenger' (instrument for å trimma lampeveken), ikkje 'knivar'. Ordet 'knivane' er ei feiltolking. I tillegg er 'כַּפּוֹת' omsett med 'bolla' (eintal), men det er fleirtal og bør vera 'bollene'."
+      },
+      {
+        "text": "fata, ljossakene, skålene, bollane og glopannene av reint gull, og hengslene til dørene i det indre rommet, Det høgheilage, og til dørene i tempelhallen, av gull.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Ljossakene» var ein skrivefeil. Reiskapen heiter «ljossaks», i bunden form fleirtal «ljossaksene».",
+        "alternative": false
       }
     ]
   },

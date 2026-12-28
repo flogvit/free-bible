@@ -1,0 +1,132 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:44:56.901Z",
+ "signature": "48312b6563be2150",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 2,
+    "quote": "som Herren hadde sagt til Israels barn",
+    "replacement": "som Herren hadde talt om da han sa til Israels barn",
+    "type": "grammar",
+    "reason": "Relativsetningen er ufullstendig: «folkeslagene som Herren hadde sagt» mangler preposisjonen «om»."
+   },
+   {
+    "verseId": 20,
+    "quote": "avvendte",
+    "replacement": "avvente",
+    "type": "grammar",
+    "reason": "Preteritum av «avvenne» (slutte å amme) er «avvente»; «avvendte» er preteritum av «avvende» (avverge)."
+   },
+   {
+    "verseId": 33,
+    "quote": "For han har forlatt meg",
+    "replacement": "For de har forlatt meg",
+    "type": "error",
+    "reason": "Den hebraiske teksten har flertall (עֲזָבוּנִי, «de har forlatt meg»), ikke entall."
+   },
+   {
+    "verseId": 33,
+    "quote": "Han har ikke vandret",
+    "replacement": "De har ikke vandret",
+    "type": "error",
+    "reason": "Den hebraiske teksten har flertall (הָלְכוּ, «de har vandret»), ikke entall."
+   },
+   {
+    "text": "nb",
+    "verseId": 20,
+    "quote": "avvendte ham",
+    "replacement": "avvente ham",
+    "type": "grammar",
+    "reason": "Preteritum av «avvenne» er «avvente»; «avvendte» er bøyning av «avvende», som betyr å avverge."
+   },
+   {
+    "text": "nb",
+    "verseId": 33,
+    "quote": "For han har forlatt meg",
+    "replacement": "For de har forlatt meg",
+    "type": "error",
+    "reason": "Verbene i grunnteksten står i flertall («de har forlatt meg og tilbedt»), ikke entall."
+   },
+   {
+    "text": "nb",
+    "verseId": 33,
+    "quote": "Han har ikke vandret",
+    "replacement": "De har ikke vandret",
+    "type": "error",
+    "reason": "Verbet i grunnteksten står i flertall («de har ikke vandret»), ikke entall."
+   },
+   {
+    "text": "nb",
+    "verseId": 40,
+    "quote": "Sjisak",
+    "replacement": "Sjisjak",
+    "type": "error",
+    "reason": "Navnet er feil gjengitt: det hebraiske navnet har sj-lyd to ganger, altså Sjisjak."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 7,
+    "quote": "ein offerhøgd",
+    "replacement": "ei offerhøgd",
+    "type": "grammar",
+    "reason": "«Høgd» er hokjønn i nynorsk, så artikkelen skal vera «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "ein offerhøgd",
+    "replacement": "ei offerhøgd",
+    "type": "grammar",
+    "reason": "«Høgd» er hokjønn på nynorsk, så artikkelen skal vere «ei»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 2,
+   "confirmed": [
+    1
+   ],
+   "verse": "De kom fra de folkeslagene som Herren hadde talt om da han sa til Israels barn: «Dere skal ikke gå inn til dem, og de skal ikke komme inn til dere, for de vil visselig vende hjertene deres mot sine guder.» Til disse holdt Salomo seg i kjærlighet.",
+   "type": "grammar",
+   "reason": "Setningen «de folkeslagene som Herren hadde sagt til Israels barn» var ufullstendig, for den manglet ordet «om». Nå står det at Herren hadde talt om disse folkeslagene.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 20,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Takpenes' søster fødte ham sønnen Genubat, og Takpenes avvente ham i faraos hus. Genubat vokste opp i faraos hus blant faraos sønner.",
+   "type": "grammar",
+   "reason": "«Avvendte» er fortid av «avvende», som betyr å avverge. Her er det tale om å avvenne et barn fra brystet, og da heter fortidsformen «avvente».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Då bygde Salomo ei offerhøgd for Kemosj, den avskyelege avguden til Moab, på fjellet aust for Jerusalem, og for Molok, den avskyelege avguden til ammonittane.",
+   "type": "grammar",
+   "reason": "Det stod «ein offerhøgd», men «høgd» er hokjønn på nynorsk. Då skal det heita «ei offerhøgd».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 33: «For han har forlatt meg» → «For de har forlatt meg»: Den hebraiske teksten har flertall (עֲזָבוּנִי, «de har forlatt meg»), ikke entall.",
+  "nb 33: «Han har ikke vandret» → «De har ikke vandret»: Den hebraiske teksten har flertall (הָלְכוּ, «de har vandret»), ikke entall.",
+  "nb 33: «For han har forlatt meg» → «For de har forlatt meg»: Verbene i grunnteksten står i flertall («de har forlatt meg og tilbedt»), ikke entall.",
+  "nb 33: «Han har ikke vandret» → «De har ikke vandret»: Verbet i grunnteksten står i flertall («de har ikke vandret»), ikke entall.",
+  "nb 40: «Sjisak» → «Sjisjak»: Navnet er feil gjengitt: det hebraiske navnet har sj-lyd to ganger, altså Sjisjak."
+ ],
+ "appliedAt": "2026-12-28T14:44:56.902Z",
+ "appliedSignature": "9523e1157df990f1"
+}

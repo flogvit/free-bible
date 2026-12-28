@@ -1,0 +1,117 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:19:05.500Z",
+ "signature": "da3ebdbd5c91cbbc",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 26,
+    "quote": "snarer og garn",
+    "replacement": "snarer, hvis hjerte er som garn",
+    "type": "error",
+    "reason": "Ordet «hjerte» (לִבָּהּ) er utelatt; grunnteksten sier at kvinnens hjerte er garn."
+   },
+   {
+    "text": "nb",
+    "verseId": 26,
+    "quote": "snarer og garn, og hvis hender",
+    "replacement": "snarer, hvis hjerte er som garn, og hvis hender",
+    "type": "error",
+    "reason": "Kvinnens hjerte (לִבָּהּ) er utelatt; i grunnteksten er det hjertet hennes som er garn."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "og ho er til gagn",
+    "replacement": "og han er til gagn",
+    "type": "grammar",
+    "reason": "«Visdom» er hankjønn på nynorsk, så pronomenet skal vera «han», ikkje «ho»."
+   },
+   {
+    "verseId": 21,
+    "quote": "alle ord",
+    "replacement": "alle ord som folk seier",
+    "type": "error",
+    "reason": "Leddsetninga «som dei seier» (אֲשֶׁר יְדַבֵּרוּ) er utelaten i omsetjinga."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "i gledehuset",
+    "replacement": "i huset med glede",
+    "type": "error",
+    "reason": "«Gledehus» betyr bordell på norsk, mens grunnteksten taler om et hus der det er glede og fest."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "krokt",
+    "replacement": "krokete",
+    "type": "grammar",
+    "reason": "«Krokt» er ikke en offisiell nynorskform; adjektivet heter «krokete»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 26,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Og jeg finner mer bitter enn døden den kvinnen som er som snarer, hvis hjerte er som garn, og hvis hender er som lenker. Den som behager Gud, skal slippe unna henne, men synderen blir fanget av henne.",
+   "type": "error",
+   "reason": "I «som er som snarer og garn» manglet kvinnens hjerte. Grunnteksten sier at hjertet hennes er som garn.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 4,
+   "confirmed": [
+    3
+   ],
+   "verse": "Dei vise har hjartet i sørgjehuset, men dårane har hjartet i huset der det er glede.",
+   "type": "error",
+   "reason": "«Gledehuset» tyder til vanleg bordell på norsk. Grunnteksten talar om eit hus der det er glede og fest.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    4
+   ],
+   "verse": "Visdom er god saman med arv, og han er til gagn for dei som ser sola.",
+   "type": "grammar",
+   "reason": "«Visdom» er hankjønn på nynorsk, så pronomenet «ho» var feil. Det skal vera «han».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    5
+   ],
+   "verse": "Sjå på Guds verk! Kven kan retta ut det han har gjort krokete?",
+   "type": "grammar",
+   "reason": "«Krokt» er ikkje ei gyldig nynorskform. Adjektivet heiter «krokete», også i inkjekjønn.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    6
+   ],
+   "verse": "Legg heller ikkje alle ord som folk seier, på hjartet, så slepp du å høyra tenaren din forbanna deg.",
+   "type": "error",
+   "reason": "I «alle ord» mangla leddsetninga frå grunnteksten, som talar om alle ord «som folk seier».",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:19:05.505Z",
+ "appliedSignature": "389c06a5da4e7e6c"
+}

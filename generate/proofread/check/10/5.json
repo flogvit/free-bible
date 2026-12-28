@@ -1,0 +1,88 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:40:45.678Z",
+ "signature": "19c1d29b81d18028",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 23,
+    "quote": "Gå rundt",
+    "replacement": "Gå rundt bak dem",
+    "type": "error",
+    "reason": "Leddet «אֶל־אַחֲרֵיהֶם» (bak dem) er utelatt; David skal gå rundt til baksiden av filisterne."
+   },
+   {
+    "text": "nb",
+    "verseId": 6,
+    "quote": "hit uten å fjerne de blinde og lamme",
+    "replacement": "hit; selv de blinde og lamme vil holde deg borte",
+    "type": "error",
+    "reason": "I grunnteksten er de blinde og lamme subjekt og David objekt: det er de som driver ham bort, ikke han som må fjerne dem."
+   },
+   {
+    "text": "nb",
+    "verseId": 23,
+    "quote": "Gå rundt",
+    "replacement": "Gå rundt bak dem",
+    "type": "error",
+    "reason": "Leddet «bak dem» (אֶל־אַחֲרֵיהֶם) i grunnteksten er utelatt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "rundt heile",
+    "replacement": "heile vegen rundt",
+    "type": "grammar",
+    "reason": "«Rundt heile» er ufullstendig, for «heile» manglar eit substantiv å stå til."
+   },
+   {
+    "verseId": 12,
+    "quote": "for Israel, folket hans, skuld",
+    "replacement": "av omsyn til Israel, folket sitt",
+    "type": "grammar",
+    "reason": "Folket er Herrens, og han er subjektet, så det må vera refleksivt «sitt»; «for Israel … skuld» manglar dessutan genitiv."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "for Israel, folket hans, skuld",
+    "replacement": "av omsyn til Israel, folket sitt",
+    "type": "grammar",
+    "reason": "Subjektet er Herren, så eigedomsordet må vera refleksivt («sitt»); «hans» viser til David, og «skuld» heng laust etter innskotet."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 23,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "David spurte Herren, og han svarte: «Du skal ikke dra rett opp. Gå rundt bak dem og kom mot dem fra den siden hvor bakatrærne står.",
+   "type": "error",
+   "reason": "«Gå rundt» utelot et ledd i grunnteksten: David skal gå rundt «bak dem», altså til baksiden av filisterne.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Då skjøna David at Herren hadde stadfest han som konge over Israel, og at han hadde opphøgd riket hans av omsyn til Israel, folket sitt.",
+   "type": "grammar",
+   "reason": "I «for Israel, folket hans, skuld» hang «skuld» laust etter innskotet. Folket er Herrens, og han er subjektet i setninga, så det må heita «folket sitt», ikkje «folket hans».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 6: «hit uten å fjerne de blinde og lamme» → «hit; selv de blinde og lamme vil holde deg borte»: I grunnteksten er de blinde og lamme subjekt og David objekt: det er de som driver ham bort, ikke han som må fjerne dem.",
+  "nn 9: «rundt heile» → «heile vegen rundt»: «Rundt heile» er ufullstendig, for «heile» manglar eit substantiv å stå til."
+ ],
+ "appliedAt": "2026-12-28T14:40:45.680Z",
+ "appliedSignature": "3f5251edcf28000e"
+}

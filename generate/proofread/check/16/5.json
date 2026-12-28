@@ -1,0 +1,106 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T14:57:52.401Z",
+ "signature": "b6cf2c560f333ccc",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 9,
+    "quote": "Det dere gjør er ikke rett.",
+    "replacement": "Det dere gjør, er ikke rett.",
+    "type": "grammar",
+    "reason": "Det mangler komma etter den innskutte leddsetningen «dere gjør»."
+   },
+   {
+    "verseId": 9,
+    "quote": "håne oss?»",
+    "replacement": "håne oss?",
+    "type": "grammar",
+    "reason": "Sitatet lukkes for tidlig, for Nehemjas tale fortsetter i vers 10 og 11."
+   },
+   {
+    "verseId": 11,
+    "quote": "krevd av dem som rente.",
+    "replacement": "krevd av dem som rente.»",
+    "type": "grammar",
+    "reason": "Nehemjas tale slutter her, men avsluttende anførselstegn mangler."
+   },
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "Det dere gjør er ikke rett.",
+    "replacement": "Det dere gjør, er ikke rett.",
+    "type": "grammar",
+    "reason": "Det mangler komma etter den innskutte relativsetningen «dere gjør»."
+   },
+   {
+    "text": "nb",
+    "verseId": 9,
+    "quote": "håne oss?»",
+    "replacement": "håne oss?",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for Nehemjas tale fortsetter gjennom vers 10 og 11."
+   },
+   {
+    "text": "nb",
+    "verseId": 11,
+    "quote": "som rente.",
+    "replacement": "som rente.»",
+    "type": "grammar",
+    "reason": "Avsluttende anførselstegn mangler der talen som begynte i vers 9, slutter."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "skaffa vin i store mengder",
+    "replacement": "skaffa alle slag vin i store mengder",
+    "type": "error",
+    "reason": "Grunnteksten har «all slags vin» (בְּכָל־יַיִן), men «alle slag» er utelatt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 9,
+   "confirmed": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "verse": "Jeg sa: «Det dere gjør, er ikke rett. Burde dere ikke vandre i frykt for vår Gud, så hedningene, våre fiender, ikke får grunn til å håne oss?",
+   "type": "grammar",
+   "reason": "Det manglet komma etter leddsetningen i «Det dere gjør er ikke rett». Anførselstegnet etter «håne oss?» lukket talen for tidlig, for Nehemja taler videre til og med vers 11.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 11,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Gi dem i dag tilbake åkrene, vingårdene, olivenlundene og husene deres, og den hundredelen av pengene, kornet, vinen og oljen som dere har krevd av dem som rente.»",
+   "type": "grammar",
+   "reason": "Nehemjas tale, som begynner i vers 9, slutter her, men det manglet avsluttende anførselstegn etter «som rente.».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    7
+   ],
+   "verse": "Det som vart laga til for kvar dag, var ein okse, seks utvalde sauer og fuglar. Og kvar tiande dag vart det skaffa alle slag vin i store mengder. Likevel kravde eg ikkje landshøvdingens kost, for arbeidet låg tungt på dette folket.",
+   "type": "error",
+   "reason": "Grunnteksten talar om all slags vin, men «skaffa vin i store mengder» hadde berre med mengda og utelét «alle slag».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T14:57:52.409Z",
+ "appliedSignature": "9a860c8191bcd4e6"
+}

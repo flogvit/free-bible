@@ -1,0 +1,116 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:18:59.844Z",
+ "signature": "ab0374379df7aeb2",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 3,
+    "quote": "solen: At alle",
+    "replacement": "solen: at alle",
+    "type": "grammar",
+    "reason": "Etter kolon skal det være liten forbokstav når det som følger er en leddsetning og ikke en helsetning."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "nokon løn",
+    "replacement": "noka løn",
+    "type": "grammar",
+    "reason": "«Løn» er hokjønn på nynorsk, så det skal heita «noka løn»."
+   },
+   {
+    "verseId": 14,
+    "quote": "kom mot henne, kringsette henne og bygde store beleiringsvollar mot henne",
+    "replacement": "kom mot han, kringsette han og bygde store beleiringsvollar mot han",
+    "type": "grammar",
+    "reason": "«By» er hankjønn (ein liten by), så pronomenet skal vera «han», ikkje «henne»."
+   },
+   {
+    "verseId": 17,
+    "quote": "sagt i ro",
+    "replacement": "sagde i ro",
+    "type": "grammar",
+    "reason": "Partisippet av «seia» skal samsvara med fleirtalsordet «orda»: «sagde»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "Dei vise får ikkje alltid brød, dei kloke ikkje alltid rikdom, og dei kunnige ikkje alltid velvilje.",
+    "replacement": "Det er ikkje dei vise som får brød, ikkje dei kloke som får rikdom, og ikkje dei kunnige som får velvilje.",
+    "type": "error",
+    "reason": "«Alltid» er lagt til tre ganger; grunnteksten har den samme rene nektelsen i alle fem leddene."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "mot henne, kringsette henne og bygde store beleiringsvollar mot henne",
+    "replacement": "mot han, kringsette han og bygde store beleiringsvollar mot han",
+    "type": "grammar",
+    "reason": "«By» er hankjønn på nynorsk (ein by) og må vises til med «han», ikke «henne»."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "sagt i ro",
+    "replacement": "sagde i ro",
+    "type": "grammar",
+    "reason": "Partisippet skal samsvarsbøyes med flertallsordet «orda»: «sagde»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 3,
+   "confirmed": [
+    1
+   ],
+   "verse": "Dette er det onde ved alt som skjer under solen: at alle har samme skjebne. Dessuten er menneskenes hjerte fullt av ondskap, og galskap fyller deres hjerte så lenge de lever. Og deretter går de til de døde.",
+   "type": "grammar",
+   "reason": "«At alle har samme skjebne» hadde stor forbokstav etter kolon. Det er en leddsetning og ikke en helsetning, og skal derfor ha liten forbokstav.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    3
+   ],
+   "verse": "Eg vende meg og såg under sola: Det er ikkje dei raske som vinn løpet, og ikkje dei sterke som vinn krigen. Det er ikkje dei vise som får brød, ikkje dei kloke som får rikdom, og ikkje dei kunnige som får velvilje. For tid og hendingar råkar dei alle.",
+   "type": "error",
+   "reason": "«Ikkje alltid» stod tre gonger, men grunnteksten har ikkje noko ord for «alltid». Han har den same reine nektinga i alle fem ledda.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Det var ein liten by med få folk i. Ein mektig konge kom mot han, kringsette han og bygde store beleiringsvollar mot han.",
+   "type": "grammar",
+   "reason": "«Henne» viste til «ein liten by», men «by» er hankjønn på nynorsk. Pronomenet skal difor vera «han».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Orda til dei vise, sagde i ro, blir meir høyrde enn skriket frå ein herskar mellom dårar.",
+   "type": "grammar",
+   "reason": "«Sagt i ro» stod i eintal, men partisippet skal samsvara med fleirtalsordet «orda», slik «høyrde» gjer i same verset. Difor «sagde».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 5: «nokon løn» → «noka løn»: «Løn» er hokjønn på nynorsk, så det skal heita «noka løn»."
+ ],
+ "appliedAt": "2026-12-28T15:18:59.847Z",
+ "appliedSignature": "92264d1d486a9aef"
+}

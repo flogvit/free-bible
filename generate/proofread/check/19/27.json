@@ -1,0 +1,44 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:05:56.972Z",
+ "signature": "66e4118350c69bde",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 4,
+    "quote": "søker: Å få bo",
+    "replacement": "søker: å få bo",
+    "type": "grammar",
+    "reason": "Etter kolon skal det være liten forbokstav når det som følger, er en infinitivsfrase og ikke en helsetning eller et sitat."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "over til motstandarane mine!",
+    "replacement": "over til viljen åt motstandarane mine!",
+    "type": "error",
+    "reason": "Ordet «vilje» (hebraisk nefesh, begjær/vilje) i grunnteksten er utelatt; nb har det med."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 4,
+   "confirmed": [
+    1
+   ],
+   "verse": "Én ting har jeg bedt Herren om, det er det jeg søker: å få bo i Herrens hus alle mine levedager, for å skue Herrens liflighet og søke ham i hans tempel.",
+   "type": "grammar",
+   "reason": "Det sto «søker: Å få bo» med stor forbokstav etter kolon. Det som følger, er en infinitivsfrase og ikke en helsetning eller et sitat, og da skal det være liten forbokstav.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 12: «over til motstandarane mine!» → «over til viljen åt motstandarane mine!»: Ordet «vilje» (hebraisk nefesh, begjær/vilje) i grunnteksten er utelatt; nb har det med."
+ ],
+ "appliedAt": "2026-12-28T15:05:56.976Z",
+ "appliedSignature": "74a025892266e83b"
+}

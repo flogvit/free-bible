@@ -1,0 +1,61 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:49:32.658Z",
+ "signature": "52eadbfc444d8236",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 26,
+    "quote": "lite troende",
+    "replacement": "litetroende",
+    "type": "grammar",
+    "reason": "Særskrivingsfeil: «litetroende» er ett ord på bokmål."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 10,
+    "quote": "Ikkje eingong i Israel har eg funne",
+    "replacement": "Hjå ingen i Israel har eg funne",
+    "type": "error",
+    "reason": "Grunnteksten har «παρʼ οὐδενὶ … ἐν τῷ Ἰσραὴλ» (hjå ingen i Israel); «hjå ingen» manglar, og «ikkje eingong» er lagt til."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "spedalsken sin",
+    "replacement": "den spedalske sjukdomen sin",
+    "type": "grammar",
+    "reason": "«Spedalsk» er eit adjektiv, og «spedalsken» er ikkje eit normert substantiv for sjukdomen på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "Ikkje eingong i Israel",
+    "replacement": "Hos ingen i Israel",
+    "type": "error",
+    "reason": "Grunnteksten har παρʼ οὐδενὶ, «hos ingen», ikkje «ikkje eingong»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    2
+   ],
+   "verse": "Då rekte han ut handa og rørte ved han og sa: «Eg vil. Bli rein!» Og straks vart han reinsa frå den spedalske sjukdomen sin.",
+   "type": "grammar",
+   "reason": "«Spedalsken» er ikkje eit normert substantiv på nynorsk; «spedalsk» er eit adjektiv. Difor er «spedalsken sin» retta til «den spedalske sjukdomen sin».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 26: «lite troende» → «litetroende»: Særskrivingsfeil: «litetroende» er ett ord på bokmål.",
+  "nn 10: «Ikkje eingong i Israel har eg funne» → «Hjå ingen i Israel har eg funne»: Grunnteksten har «παρʼ οὐδενὶ … ἐν τῷ Ἰσραὴλ» (hjå ingen i Israel); «hjå ingen» manglar, og «ikkje eingong» er lagt til.",
+  "nn 10: «Ikkje eingong i Israel» → «Hos ingen i Israel»: Grunnteksten har παρʼ οὐδενὶ, «hos ingen», ikkje «ikkje eingong»."
+ ],
+ "appliedAt": "2026-12-28T15:49:32.660Z",
+ "appliedSignature": "7c6671b7c7121ffc"
+}

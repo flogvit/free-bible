@@ -1,0 +1,87 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:48:04.697Z",
+ "signature": "f38accb35ef496b4",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "ei brennande fakkel",
+    "replacement": "ein brennande fakkel",
+    "type": "grammar",
+    "reason": "«Fakkel» er hankjønn på nynorsk og skal ha artikkelen «ein»."
+   },
+   {
+    "verseId": 10,
+    "quote": "bønens",
+    "replacement": "bønas",
+    "type": "grammar",
+    "reason": "«Bøn» er hokjønn på nynorsk (bøna), så «bønens» har feil kjønnsbøying."
+   },
+   {
+    "verseId": 10,
+    "quote": "ause ut",
+    "replacement": "ausa ut",
+    "type": "grammar",
+    "reason": "Teksten elles har a-infinitiv (gjera, verta, sørgja), og rettskrivinga krev same infinitivsending gjennom heile teksten."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "ei brennande fakkel",
+    "replacement": "ein brennande fakkel",
+    "type": "grammar",
+    "reason": "«Fakkel» er hankjønn på nynorsk og skal ha artikkelen «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "ause ut",
+    "replacement": "ausa ut",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv ellers (gjera, lyfta, sørgja), og nynorsknormen krever at infinitivsendelsen er konsekvent."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "bønens",
+    "replacement": "bønas",
+    "type": "grammar",
+    "reason": "«Bøn» er hunkjønn på nynorsk med bestemt form «bøna», så «bønens» er feil bøyning."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Den dagen skal eg gjera leiarane i Juda som ei eldpanne mellom ved, og som ein brennande fakkel mellom kornband. Dei skal fortæra alle folka rundt omkring, til høgre og til venstre. Og Jerusalem skal framleis verta buande på sin plass, i Jerusalem.",
+   "type": "grammar",
+   "reason": "«ei brennande fakkel» hadde feil kjønn. «Fakkel» er hankjønn og skal ha artikkelen «ein».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    3,
+    6
+   ],
+   "verse": "Og eg skal ause ut over Davids hus og over dei som bur i Jerusalem, nådens og bønas Ande. Då skal dei sjå opp til meg, han som dei har gjennombora. Dei skal sørgja over han som ein sørgjer over einaste barnet sitt, og klaga bittert over han som ein klagar over den førstefødde.",
+   "type": "grammar",
+   "reason": "«bønens» var bøygd som hankjønn. «Bøn» er hokjønn på nynorsk og heiter «bøna» i bunden form, så genitiven er «bønas».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 10: «ause ut» → «ausa ut»: Teksten elles har a-infinitiv (gjera, verta, sørgja), og rettskrivinga krev same infinitivsending gjennom heile teksten.",
+  "nn 10: «ause ut» → «ausa ut»: Teksten bruker a-infinitiv ellers (gjera, lyfta, sørgja), og nynorsknormen krever at infinitivsendelsen er konsekvent."
+ ],
+ "appliedAt": "2026-12-28T15:48:04.700Z",
+ "appliedSignature": "28b61d55c9591167"
+}
