@@ -49,6 +49,21 @@ purpose**: 10,000+ files and a multi-day run.
 > If you add a directory to `CONTENT_DIRS`: go through every field and ask
 > whether it is something a *human* reads or something *code* looks up.
 
+### Groups of people
+
+The apostles, the Pharisees, the Levites and the others are person files too, with
+two fields more:
+
+- `kind: "group"`
+- `members`: the ids of those we know by name, in the order they are shown. It can
+  be empty: Luke does not name the seventy-two.
+
+`references` are the verses the **group** is in, not every verse with the word:
+«disciples» can be John's, and «twelve» can be baskets. When you add a group, write
+it in both `nb` and `en` with the same ids and verses, and run
+`bun test tests/persons-groups.test.ts`. The files are written by hand;
+`bible-persons.ts` does not make them.
+
 ---
 
 ## Dependencies
