@@ -1,4 +1,5 @@
 import type { UkvnMapper } from './ukvn-mapper.js';
+import { divideVerse } from './ukvn-text-slicer.js';
 import { UKVN_PART_SIZE, ukvnDecode } from './ukvn-types.js';
 
 export interface CrossMapResult {
@@ -24,7 +25,7 @@ export class CrossMapper {
   /**
    * Every whole verse of the target that a verse of the source stands in, in
    * order, however the two divide it. More than one: the text is divided between
-   * them, `sliceVersePart(text, i + 1, places.length)`.
+   * them, see `divide`.
    */
   places(sourceTkvn: number): number[] {
     const places: number[] = [];
@@ -36,5 +37,12 @@ export class CrossMapper {
       }
     }
     return places;
+  }
+
+  /** The text of a verse at the verses of the target it stands in. */
+  divide(sourceTkvn: number, text: string): { tkvn: number; text: string }[] {
+    const places = this.places(sourceTkvn);
+    const pieces = divideVerse(text, places.length, Math.max(0, places.indexOf(sourceTkvn)), this.source.allOf(sourceTkvn).length > 1);
+    return places.map((tkvn, i) => ({ tkvn, text: pieces[i]! }));
   }
 }

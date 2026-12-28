@@ -129,6 +129,8 @@ And these rows pointed at the wrong verse:
 - osnb and those like it (90 and 78 mappings): Ex 21:36 and 1 Chr 12:40 were
   divided, though the second half has a verse of its own in osmain. osnb, osnn:
   Neh 7:72 and 2 Cor 13:13 lacked their own verse.
+- 80 mappings with 40 verses in Neh 10 (`hebrew` and `wlc` among them): 10:1
+  is osmain 9:38, and pointed at 10:40.
 - The Norwegian editions: Gen 43:1, Num 25:19, 1 Sam 20:43, Neh 7:68–73, Isa 64:1.
   1 Sam 9:9–11 was rotated in all but `dnb2011_nb`, Rom 9 shuffled in `dnb2024_*`.
 - `english_kj`: a psalm without its title is the last part of osmain verse 1, not

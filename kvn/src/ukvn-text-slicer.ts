@@ -21,6 +21,21 @@ export function sliceVersePart(
   return splitBySentences(text, part, totalParts);
 }
 
+/**
+ * The text of a verse that stands in `count` verses, one piece for each, with
+ * `sliceVersePart`. Text that cannot be divided is kept whole, in the verse with
+ * number `own` of them: Revelation 13:1 is one sentence in the KJV, and stays in
+ * 13:1 with 12:18 empty. `joined` is a verse that holds several osmain verses: it
+ * is divided only when it has one sentence for each. With more or fewer, which
+ * sentence belongs to which verse is a guess, and some land on the verse beside.
+ */
+export function divideVerse(text: string, count: number, own = 0, joined = false): string[] {
+  const pieces = Array.from({ length: count }, (_, i) => (count > 1 ? sliceVersePart(text, i + 1, count) : text));
+  const sentences = breaksOf(text, SENTENCE_BREAK).length - 1;
+  if (count > 1 && (pieces.filter(Boolean).length < 2 || (joined && sentences !== count))) return pieces.map((_, i) => (i === own ? text : ''));
+  return pieces;
+}
+
 function splitByReference(text: string, part: number, refTexts: string[]): string {
   const boundaries = [0];
 
