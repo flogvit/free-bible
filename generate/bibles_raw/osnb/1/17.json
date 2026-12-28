@@ -3,7 +3,7 @@
     "bookId": 1,
     "chapterId": 17,
     "verseId": 1,
-    "text": "Da Abram var nittini år gammel, viste Herren seg for ham og sa: «Jeg er Den Allmektige Gud. Vandre for mitt ansikt og vær hel i din ferd.",
+    "text": "Da Abram var nittini år gammel, viste Herren seg for ham og sa: «Jeg er Den Allmektige Gud. Vandre for mitt ansikt og vær uklanderlig.",
     "versions": [
       {
         "text": "Da Abram var nittini år gammel, viste Herren seg for ham og sa: «Jeg er Gud Den Allmektige. Vandre for mitt ansikt og vær hel i din ferd.",
@@ -14,6 +14,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "«Gud Den Allmektige» er litt uvant ordstilling på norsk. «Den Allmektige Gud» er mer naturlig og er den vanlige norske gjengivelsen av אֵל שַׁדַּי. Alternativt kunne man beholde «El Shaddai» som egennavn, men «Den Allmektige Gud» er den etablerte oversettelsen."
+      },
+      {
+        "text": "Da Abram var nittini år gammel, viste Herren seg for ham og sa: «Jeg er Den Allmektige Gud. Vandre for mitt ansikt og vær hel i din ferd.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«uklanderlig» gjengir תָמִים alene, mens «hel i din ferd» legger til «i din ferd», som ikke står i grunnteksten.",
+        "alternative": false
       }
     ]
   },
@@ -118,7 +125,16 @@
     "bookId": 1,
     "chapterId": 17,
     "verseId": 13,
-    "text": "Omskjæres skal han, både den som er født i ditt hus og den som er kjøpt for dine penger. Slik skal min pakt være i deres kjød, en evig pakt."
+    "text": "Omskjæres skal både den som er født i ditt hus, og den som er kjøpt for dine penger. Slik skal min pakt være i deres kjød, en evig pakt.",
+    "versions": [
+      {
+        "text": "Omskjæres skal han, både den som er født i ditt hus og den som er kjøpt for dine penger. Slik skal min pakt være i deres kjød, en evig pakt.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Endringen gir bedre flyt, men det mangler komma etter leddsetningen, slik det er satt i 17:27.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -130,7 +146,16 @@
     "bookId": 1,
     "chapterId": 17,
     "verseId": 15,
-    "text": "Gud sa til Abraham: «Sarai, din kone, skal du ikke lenger kalle Sarai. Sara skal hennes navn være."
+    "text": "Gud sa til Abraham: «Sarai, din kone, skal du ikke lenger kalle Sarai, for Sara skal hennes navn være.",
+    "versions": [
+      {
+        "text": "Gud sa til Abraham: «Sarai, din kone, skal du ikke lenger kalle Sarai. Sara skal hennes navn være.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«for Sara skal hennes navn være» bevarer bindeordet כִּי, som går tapt når «Sara skal hennes navn være» står som egen setning.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -218,6 +243,15 @@
     "bookId": 1,
     "chapterId": 17,
     "verseId": 27,
-    "text": "Og alle menn i hans hus, både de som var født i huset og de som var kjøpt for penger fra fremmede, ble omskåret sammen med ham."
+    "text": "Og alle menn i hans hus, både de som var født i huset, og de som var kjøpt for penger fra fremmede, ble omskåret sammen med ham.",
+    "versions": [
+      {
+        "text": "Og alle menn i hans hus, både de som var født i huset og de som var kjøpt for penger fra fremmede, ble omskåret sammen med ham.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Ordlyden er lik, men «født i huset, og de som» har det kommaet som norsk krever etter leddsetningen, mens «født i huset og de som» mangler det.",
+        "alternative": true
+      }
+    ]
   }
 ]

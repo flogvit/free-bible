@@ -27,7 +27,7 @@
     "bookId": 10,
     "chapterId": 8,
     "verseId": 4,
-    "text": "David tok fra ham ett tusen og sju hundre ryttere og tjue tusen fotfolk. David skar over hasene på alle vognhestene, men sparte hundre vogner.",
+    "text": "David tok fra ham ett tusen og sju hundre ryttere og tjue tusen fotfolk. David skar over hasene på alle vognhestene, men sparte hundre vognspann.",
     "versions": [
       {
         "text": "David tok fra ham ett tusen og sju hundre ryttere og tjue tusen fotfolk. David lamslo alle vognhestene, men sparte hundre vogner.",
@@ -35,6 +35,13 @@
         "severity": "major",
         "explanation": "«Lamslo» betyr helst å gjøre forferdet eller handlingslammet. Det hebraiske ordet betyr å skjære over hasene på hestene, så de ikke lenger kan brukes i krig.",
         "alternative": false
+      },
+      {
+        "text": "David tok fra ham ett tusen og sju hundre ryttere og tjue tusen fotfolk. David skar over hasene på alle vognhestene, men sparte hundre vogner.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Hundre vognspann» omfatter hestene som ble spart, mens «sparte hundre vogner» henger dårlig sammen med at hasene ble skåret over på hestene.",
+        "alternative": true
       }
     ]
   },
@@ -42,7 +49,16 @@
     "bookId": 10,
     "chapterId": 8,
     "verseId": 5,
-    "text": "Arameerne fra Damaskus kom for å hjelpe Hadadeser, kongen av Soba, men David slo tjueto tusen mann av arameerne."
+    "text": "Arameerne fra Damaskus kom for å hjelpe Hadadeser, kongen av Soba, men David felte tjueto tusen mann av arameerne.",
+    "versions": [
+      {
+        "text": "Arameerne fra Damaskus kom for å hjelpe Hadadeser, kongen av Soba, men David slo tjueto tusen mann av arameerne.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Felte tjueto tusen mann» sier tydelig at de ble drept, slik verbet betyr her, mens «slo» også kan forstås som bare å beseire.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 10,
@@ -60,7 +76,16 @@
     "bookId": 10,
     "chapterId": 8,
     "verseId": 8,
-    "text": "Fra Betah og Berotai, byer som tilhørte Hadadeser, tok kong David en stor mengde bronse."
+    "text": "Fra Betah og Berotai, Hadadesers byer, tok kong David en svært stor mengde bronse.",
+    "versions": [
+      {
+        "text": "Fra Betah og Berotai, byer som tilhørte Hadadeser, tok kong David en stor mengde bronse.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«En svært stor mengde» gjengir forsterkningen i הַרְבֵּה מְאֹד, mens «en stor mengde» mister den.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 10,

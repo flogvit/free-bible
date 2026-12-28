@@ -169,13 +169,20 @@
     "bookId": 5,
     "chapterId": 1,
     "verseId": 20,
-    "text": "Da sa jeg til dere: Nå er dere kommet til amorittenes fjelland, som Herren vår Gud gir oss.",
+    "text": "Da sa jeg til dere: Dere er kommet til amorittenes fjelland, som Herren vår Gud gir oss.",
     "versions": [
       {
         "text": "Da sa jeg til dere: Nå er dere kommet til amorittenes fjellland, som Herren vår Gud gir oss.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "«fjellland» var feilstavet. Tre like konsonanter på rad skrives som to i sammensatte ord, altså «fjelland».",
+        "alternative": false
+      },
+      {
+        "text": "Da sa jeg til dere: Nå er dere kommet til amorittenes fjelland, som Herren vår Gud gir oss.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Nå» står ikke i grunnteksten, mens «Dere er kommet til» gjengir בָּאתֶם uten tillegg.",
         "alternative": false
       }
     ]
@@ -184,13 +191,20 @@
     "bookId": 5,
     "chapterId": 1,
     "verseId": 21,
-    "text": "Se, Herren din Gud har lagt landet foran deg. Dra opp og ta det i eie, slik Herren, dine fedres Gud, har sagt deg. Vær ikke redd og mist ikke motet!",
+    "text": "Se, Herren din Gud har lagt landet foran deg. Dra opp og ta det i eie, slik Herren, dine fedres Gud, har sagt til deg. Vær ikke redd og mist ikke motet!",
     "versions": [
       {
         "text": "Se, Herren din Gud har lagt landet foran deg. Dra opp og ta det i eie, slik Herren, dine fedres Gud, har sagt deg. Frykt ikke og vær ikke redd!",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "De to hebraiske uttrykkene אַל־תִּירָא (frykt ikke) og אַל־תֵּחָת (mist ikke motet/bli ikke motløs) har ulik betydning. חתת handler om å miste motet eller bli forskrekket, ikke bare om frykt. 'Frykt ikke og vær ikke redd' er nærmest synonymt. 'Vær ikke redd og mist ikke motet' gjengir bedre forskjellen mellom de to verbene."
+      },
+      {
+        "text": "Se, Herren din Gud har lagt landet foran deg. Dra opp og ta det i eie, slik Herren, dine fedres Gud, har sagt deg. Vær ikke redd og mist ikke motet!",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Meningen er den samme, men «har sagt til deg» er naturlig norsk, mens «har sagt deg» er stivt.",
+        "alternative": true
       }
     ]
   },
@@ -246,7 +260,16 @@
     "bookId": 5,
     "chapterId": 1,
     "verseId": 29,
-    "text": "Da sa jeg til dere: Vær ikke redde og frykt ikke for dem!"
+    "text": "Da sa jeg til dere: La dere ikke skremme, og vær ikke redde for dem!",
+    "versions": [
+      {
+        "text": "Da sa jeg til dere: Vær ikke redde og frykt ikke for dem!",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«frykt ikke for dem» betyr på norsk å være redd på deres vegne, mens «La dere ikke skremme, og vær ikke redde for dem» gjengir begge verbene rett.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 5,
@@ -282,7 +305,16 @@
     "bookId": 5,
     "chapterId": 1,
     "verseId": 35,
-    "text": "Ikke én eneste av mennene i denne onde slekten skal få se det gode landet som jeg med ed lovet å gi deres fedre –"
+    "text": "Ikke én av disse mennene, av denne onde slekten, skal få se det gode landet som jeg med ed lovet å gi deres fedre –",
+    "versions": [
+      {
+        "text": "Ikke én eneste av mennene i denne onde slekten skal få se det gode landet som jeg med ed lovet å gi deres fedre –",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«disse mennene, av denne onde slekten» beholder begge de påpekende leddene, mens «mennene i denne onde slekten» mister «disse».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 5,
@@ -372,7 +404,16 @@
     "bookId": 5,
     "chapterId": 1,
     "verseId": 45,
-    "text": "Dere vendte tilbake og gråt for Herrens åsyn, men Herren hørte ikke på deres røst og vendte ikke sitt øre til dere."
+    "text": "Dere vendte tilbake og gråt for Herrens åsyn, men Herren hørte ikke på stemmen deres og lyttet ikke til dere.",
+    "versions": [
+      {
+        "text": "Dere vendte tilbake og gråt for Herrens åsyn, men Herren hørte ikke på deres røst og vendte ikke sitt øre til dere.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«deres røst» og «vendte ikke sitt øre til» er høytidelig og billednært, «stemmen deres» og «lyttet ikke til» er enklere, men meningen er lik.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 5,

@@ -85,13 +85,20 @@
     "bookId": 14,
     "chapterId": 17,
     "verseId": 11,
-    "text": "Filisterne brakte gaver til Josjafat og sølv som tributt. Også araberne kom til ham med småfe: sju tusen sju hundre værer og sju tusen sju hundre bukker.",
+    "text": "Noen av filisterne brakte gaver til Josjafat og sølv som tributt. Også araberne brakte småfe til ham: sju tusen sju hundre værer og sju tusen sju hundre bukker.",
     "versions": [
       {
         "text": "Filisterne brakte gaver og sølv som tributt til Josjafat. Også araberne kom til ham med småfe: sju tusen sju hundre værer og sju tusen sju hundre bukker.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "I den hebraiske teksten er מִנְחָה (gaver/tributt) og כֶּסֶף מַשָּׂא (sølv som last/tributt) to separate ting. Nåværende oversettelse grupperer 'gaver og sølv' sammen som om begge er 'tributt', men det er מִנְחָה (gave/tributtgave) pluss sølv som מַשָּׂא (last/tributt). En omstrukturering gir bedre nøyaktighet."
+      },
+      {
+        "text": "Filisterne brakte gaver til Josjafat og sølv som tributt. Også araberne kom til ham med småfe: sju tusen sju hundre værer og sju tusen sju hundre bukker.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Noen av filisterne» gjengir det partitive וּמִן־פְּלִשְׁתִּים, mens «Filisterne» gjør det til hele folket.",
+        "alternative": false
       }
     ]
   },

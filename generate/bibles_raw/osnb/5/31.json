@@ -34,7 +34,16 @@
     "bookId": 5,
     "chapterId": 31,
     "verseId": 3,
-    "text": "Herren din Gud går selv over foran deg. Han skal utslette disse folkeslagene for deg, så du kan ta landet deres i eie. Josva skal gå over foran deg, slik Herren har sagt."
+    "text": "Herren din Gud går selv over foran deg. Han skal utslette disse folkene for deg, så du kan ta landet deres i eie. Josva går over foran deg, slik Herren har sagt.",
+    "versions": [
+      {
+        "text": "Herren din Gud går selv over foran deg. Han skal utslette disse folkeslagene for deg, så du kan ta landet deres i eie. Josva skal gå over foran deg, slik Herren har sagt.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«går over» gjentar verbformen fra første ledd slik grunnteksten gjør, men «skal gå over» gir samme mening, og «folkeslagene» og «folkene» er likeverdige.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 5,
@@ -52,7 +61,7 @@
     "bookId": 5,
     "chapterId": 31,
     "verseId": 6,
-    "text": "Vær sterke og modige! Frykt ikke og vær ikke redde for dem, for Herren din Gud går selv med deg. Han skal ikke slippe deg og ikke forlate deg.»",
+    "text": "Vær sterke og modige! Vær ikke redde, og la dere ikke skremme av dem, for Herren din Gud går selv med deg. Han skal ikke slippe deg og ikke forlate deg.»",
     "versions": [
       {
         "text": "Vær sterke og modige! Frykt ikke og vær ikke redde for dem, for Herren din Gud går selv med deg. Han skal ikke slippe deg og ikke forlate deg.",
@@ -60,6 +69,13 @@
         "severity": "minor",
         "explanation": "Talen som Moses begynner i vers 2, slutter her, men det manglet anførselstegn etter «ikke forlate deg.»",
         "alternative": false
+      },
+      {
+        "text": "Vær sterke og modige! Frykt ikke og vær ikke redde for dem, for Herren din Gud går selv med deg. Han skal ikke slippe deg og ikke forlate deg.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«la dere ikke skremme av dem» får fram det sterkere andre verbet, mens «Frykt ikke og vær ikke redde» sier det samme to ganger.",
+        "alternative": true
       }
     ]
   },
@@ -130,13 +146,31 @@
     "bookId": 5,
     "chapterId": 31,
     "verseId": 15,
-    "text": "Da viste Herren seg i teltet i en skysøyle, og skysøylen ble stående ved inngangen til teltet."
+    "text": "Da viste Herren seg i teltet i en skysøyle, og skysøylen sto ved inngangen til teltet.",
+    "versions": [
+      {
+        "text": "Da viste Herren seg i teltet i en skysøyle, og skysøylen ble stående ved inngangen til teltet.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Sto» er godt, men «Da» hindrer at to setninger på rad begynner med «Så» etter vers 14.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 5,
     "chapterId": 31,
     "verseId": 16,
-    "text": "Herren sa til Moses: «Se, du skal snart hvile hos dine fedre. Da skal dette folket reise seg og drive hor med fremmede guder i det landet de kommer til. De skal forlate meg og bryte pakten jeg har sluttet med dem."
+    "text": "Herren sa til Moses: «Se, snart legger du deg til hvile hos dine fedre. Da skal dette folket reise seg og drive hor med fremmede guder i det landet de kommer inn i. De skal forlate meg og bryte min pakt, som jeg har sluttet med dem.",
+    "versions": [
+      {
+        "text": "Herren sa til Moses: «Se, du skal snart hvile hos dine fedre. Da skal dette folket reise seg og drive hor med fremmede guder i det landet de kommer til. De skal forlate meg og bryte pakten jeg har sluttet med dem.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«min pakt, som jeg har sluttet» bevarer eiendomsordet i grunnteksten, mens «pakten jeg har sluttet» mister det.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 5,
@@ -212,13 +246,20 @@
     "bookId": 5,
     "chapterId": 31,
     "verseId": 26,
-    "text": "«Ta denne lovboken og legg den ved siden av Herren deres Guds paktsark. Der skal den være som et vitne mot dere.",
+    "text": "«Ta denne lovboken og legg den ved siden av paktsarken til Herren deres Gud. Der skal den være som et vitne mot deg.",
     "versions": [
       {
         "text": "«Ta denne lovboken og legg den ved siden av Herren deres Guds paktsark. Der skal den være som et vitne mot deg.",
         "type": "error",
         "severity": "major",
         "explanation": "The word בְּךָ here is addressed collectively, as Moses is speaking to the Levites (plural, see v.25). While the Hebrew uses singular 'you' (common when addressing the community as a whole), the preceding context addresses the Levites with plural forms (v.25-26 וְשַׂמְתֶּם, אֱלֹהֵיכֶם). The Norwegian 'deg' (singular) is inconsistent with the plural context and should be 'dere' for consistency."
+      },
+      {
+        "text": "«Ta denne lovboken og legg den ved siden av Herren deres Guds paktsark. Der skal den være som et vitne mot dere.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«paktsarken til Herren deres Gud» flyter bedre enn det tunge «Herren deres Guds paktsark», og «mot deg» beholder entallsformen i grunnteksten.",
+        "alternative": true
       }
     ]
   },
@@ -226,7 +267,16 @@
     "bookId": 5,
     "chapterId": 31,
     "verseId": 27,
-    "text": "For jeg kjenner din gjenstridighet og din stive nakke. Se, mens jeg ennå lever blant dere i dag, har dere vært gjenstridige mot Herren. Hvor mye mer da etter min død!"
+    "text": "For jeg vet hvor opprørsk og stivnakket du er. Se, mens jeg ennå lever blant dere i dag, har dere vært opprørske mot Herren. Hvor mye mer da etter min død!",
+    "versions": [
+      {
+        "text": "For jeg kjenner din gjenstridighet og din stive nakke. Se, mens jeg ennå lever blant dere i dag, har dere vært gjenstridige mot Herren. Hvor mye mer da etter min død!",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«opprørsk» treffer det hebraiske ordet for opprør mer presist enn «gjenstridighet», og «hvor opprørsk og stivnakket du er» er mer naturlig norsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 5,

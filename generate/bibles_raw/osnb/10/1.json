@@ -39,7 +39,16 @@
     "bookId": 10,
     "chapterId": 1,
     "verseId": 7,
-    "text": "Han snudde seg og fikk øye på meg og ropte på meg. Jeg svarte: Her er jeg."
+    "text": "Han snudde seg og så meg, og han ropte på meg. Jeg svarte: Her er jeg.",
+    "versions": [
+      {
+        "text": "Han snudde seg og fikk øye på meg og ropte på meg. Jeg svarte: Her er jeg.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«fikk øye på meg» og «så meg» gjengir begge verbet for å se riktig, og resten er i praksis likt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 10,
@@ -99,19 +108,46 @@
     "bookId": 10,
     "chapterId": 1,
     "verseId": 15,
-    "text": "David kalte på en av sine menn og sa: «Gå frem og hugg ham ned!» Han slo ham i hjel."
+    "text": "Så ropte David på en av sine menn og sa: «Gå frem og hugg ham ned!» Mannen slo ham i hjel.",
+    "versions": [
+      {
+        "text": "David kalte på en av sine menn og sa: «Gå frem og hugg ham ned!» Han slo ham i hjel.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Mannen slo ham i hjel» gjør det klart hvem som slår, mens «Han slo ham i hjel» kan leses som om David selv gjorde det.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 10,
     "chapterId": 1,
     "verseId": 16,
-    "text": "David sa til ham: «Ditt blod kommer over ditt eget hode, for din egen munn har vitnet mot deg da du sa: Jeg drepte Herrens salvede.»"
+    "text": "David sa til ham: «Ditt blod kommer over ditt eget hode, for din egen munn vitnet mot deg da du sa: Jeg drepte Herrens salvede.»",
+    "versions": [
+      {
+        "text": "David sa til ham: «Ditt blod kommer over ditt eget hode, for din egen munn har vitnet mot deg da du sa: Jeg drepte Herrens salvede.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«vitnet mot deg da du sa» har riktig tid, mens «har vitnet mot deg da du sa» blander perfektum med et bestemt tidspunkt i fortiden.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 10,
     "chapterId": 1,
     "verseId": 17,
-    "text": "David stemte i denne klagesangen over Saul og hans sønn Jonatan."
+    "text": "David sang denne klagesangen over Saul og hans sønn Jonatan.",
+    "versions": [
+      {
+        "text": "David stemte i denne klagesangen over Saul og hans sønn Jonatan.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«sang» er enkelt og «stemte i» mer høytidelig, men begge sier at David framførte klagesangen.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 10,
@@ -161,7 +197,16 @@
     "bookId": 10,
     "chapterId": 1,
     "verseId": 23,
-    "text": "Saul og Jonatan, så elsket og avholdt i livet, ble heller ikke i døden skilt fra hverandre. Raskere var de enn ørner, sterkere enn løver."
+    "text": "Saul og Jonatan, elsket og avholdt i livet, ble ikke skilt i døden. Raskere var de enn ørner, sterkere enn løver.",
+    "versions": [
+      {
+        "text": "Saul og Jonatan, så elsket og avholdt i livet, ble heller ikke i døden skilt fra hverandre. Raskere var de enn ørner, sterkere enn løver.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«elsket og avholdt i livet, ble ikke skilt i døden» følger grunnteksten knapt, mens «så elsket» legger til en forsterkning som ikke står der.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 10,

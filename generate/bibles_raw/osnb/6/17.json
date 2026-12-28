@@ -35,13 +35,20 @@
     "bookId": 6,
     "chapterId": 17,
     "verseId": 5,
-    "text": "Slik falt ti lodd på Manasse, foruten Gilead og Basan som ligger på den andre siden av Jordan.",
+    "text": "Slik falt ti lodd på Manasse, foruten Gilead-landet og Basan, som ligger på den andre siden av Jordan.",
     "versions": [
       {
         "text": "Slik falt ti lodder på Manasse, foruten Gilead og Basan som ligger på den andre siden av Jordan.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske 'חַבְלֵי' betyr 'snorer/deler' (jordstykker), og det norske flertall av 'lodd' er 'lodd' (ikke 'lodder'). 'Ti lodd' er grammatisk korrekt norsk bokmål."
+      },
+      {
+        "text": "Slik falt ti lodd på Manasse, foruten Gilead og Basan som ligger på den andre siden av Jordan.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Gilead-landet og Basan» gjengir אֶרֶץ («landet»), som faller bort i bare «Gilead og Basan», og kommaet foran «som ligger» gjør leddsetningen riktig unødvendig.",
+        "alternative": false
       }
     ]
   },

@@ -15,11 +15,18 @@
     "bookId": 1,
     "chapterId": 40,
     "verseId": 2,
-    "text": "Farao ble harm på sine to hoffmenn, på den øverste munnskjenken og på den øverste bakeren.",
+    "text": "Farao ble harm på de to hoffmennene sine, den øverste munnskjenken og den øverste bakeren.",
     "versions": [
       {
         "text": "Farao ble harm på sine to hoffmenn, på den øverste mundskjenken og på den øverste bakeren.",
         "explanation": "Korrekt norsk rettskrivning er 'munnskjenk' med dobbel-n."
+      },
+      {
+        "text": "Farao ble harm på sine to hoffmenn, på den øverste munnskjenken og på den øverste bakeren.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Meningen er den samme, men «de to hoffmennene sine, den øverste munnskjenken og den øverste bakeren» flyter bedre enn det tunge, gjentatte «på … på … på», som kan leses som en oppramsing av flere personer.",
+        "alternative": true
       }
     ]
   },
@@ -125,7 +132,16 @@
     "bookId": 1,
     "chapterId": 40,
     "verseId": 14,
-    "text": "Bare husk på meg når det går deg godt, og vis meg godhet: Nevn meg for farao og få meg ut av dette huset."
+    "text": "Bare husk på meg når det går deg godt. Vær så snill å vise meg godhet, nevne meg for farao og få meg ut av dette huset.",
+    "versions": [
+      {
+        "text": "Bare husk på meg når det går deg godt, og vis meg godhet: Nevn meg for farao og få meg ut av dette huset.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Vær så snill å vise meg godhet» får med den bønnfallende partikkelen נָא, mens den går tapt i «og vis meg godhet:», der kolonet dessuten gjør resten til en forklaring av godheten.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,

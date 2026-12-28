@@ -3,11 +3,18 @@
     "bookId": 10,
     "chapterId": 19,
     "verseId": 1,
-    "text": "Kongen skalv av sorg. Han gikk opp i rommet over porten og gråt. Mens han gikk, sa han: «Min sønn Absalom! Min sønn, min sønn Absalom! Å, om jeg kunne dø i ditt sted, Absalom, min sønn, min sønn!»",
+    "text": "Kongen ble rystet. Han gikk opp i rommet over porten og gråt. Mens han gikk, sa han: «Min sønn Absalom! Min sønn, min sønn Absalom! Hadde bare jeg fått dø i ditt sted, Absalom, min sønn, min sønn!»",
     "versions": [
       {
         "text": "Kongen skalv av sorg. Han gikk opp i rommet over porten og gråt. Mens han gikk, sa han: «Min sønn Absalom! Min sønn, min sønn Absalom! Hvem gir meg at jeg kunne dø i ditt sted, Absalom, min sønn, min sønn!»",
         "explanation": "Det hebraiske uttrykket מִי־יִתֵּן ('mi yitten') er en idiomatisk ønskeformel som betyr 'å, om bare' eller 'gid'. 'Hvem gir meg at jeg kunne' er en svært bokstavelig oversettelse som lyder unaturlig på norsk og bryter flyten i muntlig lesning."
+      },
+      {
+        "text": "Kongen skalv av sorg. Han gikk opp i rommet over porten og gråt. Mens han gikk, sa han: «Min sønn Absalom! Min sønn, min sønn Absalom! Å, om jeg kunne dø i ditt sted, Absalom, min sønn, min sønn!»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«av sorg» er lagt til, mens «ble rystet» dekker verbet, og «Hadde bare jeg fått dø» får fram det uoppfyllelige ønsket bedre enn «om jeg kunne dø».",
+        "alternative": false
       }
     ]
   },
@@ -33,7 +40,16 @@
     "bookId": 10,
     "chapterId": 19,
     "verseId": 5,
-    "text": "Kongen hadde dekket ansiktet sitt og ropte med høy røst: «Min sønn Absalom! Absalom, min sønn, min sønn!»"
+    "text": "Kongen hadde dekket ansiktet og ropte høyt: «Min sønn Absalom! Absalom, min sønn, min sønn!»",
+    "versions": [
+      {
+        "text": "Kongen hadde dekket ansiktet sitt og ropte med høy røst: «Min sønn Absalom! Absalom, min sønn, min sønn!»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«ropte høyt» og «ropte med høy røst» gir samme mening, og begge er godt norsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 10,
@@ -185,13 +201,31 @@
     "bookId": 10,
     "chapterId": 19,
     "verseId": 21,
-    "text": "For din tjener vet at jeg har syndet. Se, i dag er jeg kommet først av hele Josefs hus for å møte min herre kongen.»"
+    "text": "For din tjener vet at jeg har syndet. Og se, i dag er jeg kommet ned som den første av hele Josefs hus for å møte min herre kongen.»",
+    "versions": [
+      {
+        "text": "For din tjener vet at jeg har syndet. Se, i dag er jeg kommet først av hele Josefs hus for å møte min herre kongen.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«kommet ned som den første» får med verbet for å dra ned, mens «kommet først av» utelater det og er klossete.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 10,
     "chapterId": 19,
     "verseId": 22,
-    "text": "Da tok Abisjai, sønn av Seruja, til orde og sa: «Skal ikke Sjimi dø for dette, han som forbannet Herrens salvede?»"
+    "text": "Da tok Abisjai, sønn av Seruja, til orde og sa: «Skal ikke Sjimi drepes for dette, han som forbannet Herrens salvede?»",
+    "versions": [
+      {
+        "text": "Da tok Abisjai, sønn av Seruja, til orde og sa: «Skal ikke Sjimi dø for dette, han som forbannet Herrens salvede?»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Verbet er passivt og betyr å bli drept, og det gjengir «drepes», mens «dø» mister at noen skal henrette ham.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 10,
@@ -297,25 +331,61 @@
     "bookId": 10,
     "chapterId": 19,
     "verseId": 37,
-    "text": "Din tjener vil bare følge kongen et lite stykke over Jordan. Hvorfor skulle kongen gi meg en slik belønning?"
+    "text": "Din tjener vil bare dra et lite stykke over Jordan med kongen. Hvorfor skulle kongen gi meg en slik belønning?",
+    "versions": [
+      {
+        "text": "Din tjener vil bare følge kongen et lite stykke over Jordan. Hvorfor skulle kongen gi meg en slik belønning?",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«dra et lite stykke over Jordan med kongen» og «følge kongen et lite stykke over Jordan» gir samme mening og er like gode.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 10,
     "chapterId": 19,
     "verseId": 38,
-    "text": "La din tjener vende tilbake, så jeg kan dø i min egen by, ved min fars og mors grav. Men se, her er din tjener Kimham. La ham dra over med min herre kongen, og gjør for ham det som er godt i dine øyne.»"
+    "text": "La din tjener få vende tilbake, så jeg kan dø i min egen by, ved min fars og mors grav. Men her er din tjener Kimham. La ham dra over med min herre kongen, og gjør for ham det som er godt i dine øyne.»",
+    "versions": [
+      {
+        "text": "La din tjener vende tilbake, så jeg kan dø i min egen by, ved min fars og mors grav. Men se, her er din tjener Kimham. La ham dra over med min herre kongen, og gjør for ham det som er godt i dine øyne.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Få vende tilbake» er bedre, men «min egen by» passer bedre til tonen og til «min fars og mors grav» enn «byen min».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 10,
     "chapterId": 19,
     "verseId": 39,
-    "text": "Kongen svarte: «Kimham skal dra over med meg, og jeg skal gjøre for ham det som er godt i dine øyne. Alt du ber meg om, skal jeg gjøre for deg.»"
+    "text": "Kongen svarte: «Kimham skal dra over med meg, og jeg skal gjøre for ham det som er godt i dine øyne. Alt du ønsker av meg, skal jeg gjøre for deg.»",
+    "versions": [
+      {
+        "text": "Kongen svarte: «Kimham skal dra over med meg, og jeg skal gjøre for ham det som er godt i dine øyne. Alt du ber meg om, skal jeg gjøre for deg.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Verbet betyr å velge, og «ønsker av meg» ligger nærmere det enn «ber meg om», som gjør valget til en bønn.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 10,
     "chapterId": 19,
     "verseId": 40,
-    "text": "Så gikk hele folket over Jordan, og kongen gikk over. Kongen kysset Barsillai og velsignet ham, og han vendte tilbake til sitt hjem."
+    "text": "Så gikk hele folket over Jordan, og kongen gikk også over. Kongen kysset Barsillai og velsignet ham, og Barsillai vendte tilbake til hjemstedet sitt.",
+    "versions": [
+      {
+        "text": "Så gikk hele folket over Jordan, og kongen gikk over. Kongen kysset Barsillai og velsignet ham, og han vendte tilbake til sitt hjem.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Barsillai vendte tilbake til hjemstedet sitt» gjør det klart hvem som drar, mens «han vendte tilbake» også kan leses om kongen.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 10,

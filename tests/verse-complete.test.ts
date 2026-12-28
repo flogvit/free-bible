@@ -18,6 +18,7 @@ const READ_AND_COMPLETE = new Set<string>([
   'osnb 5:11:30',
   'osnb 14:34:29',
   'osnb 18:13:19',
+  'osnb 26:8:14',
   'osnb 43:5:4',
   'osnb 43:8:9',
   'osnn 2:34:19',

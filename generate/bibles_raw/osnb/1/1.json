@@ -33,7 +33,16 @@
     "bookId": 1,
     "chapterId": 1,
     "verseId": 5,
-    "text": "Gud kalte lyset dag, og mørket kalte han natt. Det ble kveld, og det ble morgen – den første dagen."
+    "text": "Gud kalte lyset dag, og mørket kalte han natt. Det ble kveld, og det ble morgen – dag én.",
+    "versions": [
+      {
+        "text": "Gud kalte lyset dag, og mørket kalte han natt. Det ble kveld, og det ble morgen – den første dagen.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har grunntallet uten artikkel, som «dag én» bevarer, mens «den første dagen» gjør det til et bestemt ordenstall.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -75,7 +84,16 @@
     "bookId": 1,
     "chapterId": 1,
     "verseId": 10,
-    "text": "Gud kalte det tørre landet jord, og vannmassene kalte han hav. Og Gud så at det var godt."
+    "text": "Gud kalte det tørre landet jord, og vannet som hadde samlet seg, kalte han hav. Og Gud så at det var godt.",
+    "versions": [
+      {
+        "text": "Gud kalte det tørre landet jord, og vannmassene kalte han hav. Og Gud så at det var godt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«vannet som hadde samlet seg» bevarer samlingen i grunnteksten og knytter an til verset før, mens «vannmassene» bare uttrykker mengde.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -118,13 +136,20 @@
     "bookId": 1,
     "chapterId": 1,
     "verseId": 14,
-    "text": "Gud sa: «La det bli lysgivere på himmelhvelvingen til å skille dagen fra natten. De skal være tegn for høytider, dager og år.",
+    "text": "Gud sa: «La det bli lysgivere på himmelhvelvingen til å skille dagen fra natten. De skal være tegn og markere faste tider, dager og år.",
     "versions": [
       {
         "text": "Gud sa: «La det bli lys på himmelhvelvingen til å skille dagen fra natten. De skal være tegn for høytider, dager og år.",
         "type": "error",
         "severity": "major",
         "explanation": "Hebraisk מְאֹרֹת (me'orot) betyr 'lysgivere/lyskilder', ikke bare 'lys' (som er אוֹר). Distinksjonen er viktig fordi lyset (אוֹר) allerede ble skapt i vers 3, mens dette er lysgiverne/lysbærerne som plasseres på himmelhvelvingen. Samme ord brukes i vers 15-16 der det oversettes 'lys' (i betydningen lyskilder). 'Lysgivere' gjør distinksjonen tydeligere."
+      },
+      {
+        "text": "Gud sa: «La det bli lysgivere på himmelhvelvingen til å skille dagen fra natten. De skal være tegn for høytider, dager og år.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«tegn og markere faste tider» holder tegn og tider fra hverandre som i grunnteksten, mens «tegn for høytider» slår dem sammen og snevrer inn tidene.",
+        "alternative": false
       }
     ]
   },

@@ -97,7 +97,16 @@
     "bookId": 4,
     "chapterId": 11,
     "verseId": 11,
-    "text": "Moses sa til Herren: «Hvorfor har du handlet så ondt mot din tjener? Hvorfor har jeg ikke funnet nåde i dine øyne, siden du legger byrden av hele dette folket på meg?"
+    "text": "Moses sa til Herren: «Hvorfor har du handlet ondt mot din tjener? Hvorfor har jeg ikke funnet nåde i dine øyne, siden du legger byrden av hele dette folket på meg?",
+    "versions": [
+      {
+        "text": "Moses sa til Herren: «Hvorfor har du handlet så ondt mot din tjener? Hvorfor har jeg ikke funnet nåde i dine øyne, siden du legger byrden av hele dette folket på meg?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«handlet ondt» gjengir הֲרֵעֹתָ nøyaktig, mens «så ondt» legger til en forsterkning som ikke står i grunnteksten.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 4,
@@ -139,13 +148,20 @@
     "bookId": 4,
     "chapterId": 11,
     "verseId": 18,
-    "text": "Til folket skal du si: Hellige dere til i morgen, så skal dere få kjøtt å spise. For dere har grått for Herrens ører og sagt: Hvem kan gi oss kjøtt? Vi hadde det bedre i Egypt! Herren skal gi dere kjøtt, og dere skal spise.",
+    "text": "Til folket skal du si: Hellige dere til i morgen, så skal dere få kjøtt å spise. For dere har grått for Herrens ører og sagt: Hvem kan gi oss kjøtt å spise? Vi hadde det godt i Egypt! Herren skal gi dere kjøtt, og dere skal spise.",
     "versions": [
       {
         "text": "Til folket skal du si: Hellige dere til i morgen, så skal dere få kjøtt å spise. For dere har gråtende ropt til Herren: Hvem kan gi oss kjøtt? Vi hadde det bedre i Egypt! Herren skal gi dere kjøtt, og dere skal spise.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske בְּאָזְנֵי יְהוָה betyr bokstavelig 'for Herrens ører', som er et viktigere uttrykk enn bare 'gråtende ropt til Herren'. Uttrykket 'for Herrens ører' understreker at Gud har hørt deres klager direkte og matcher vers 1."
+      },
+      {
+        "text": "Til folket skal du si: Hellige dere til i morgen, så skal dere få kjøtt å spise. For dere har grått for Herrens ører og sagt: Hvem kan gi oss kjøtt? Vi hadde det bedre i Egypt! Herren skal gi dere kjøtt, og dere skal spise.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Vi hadde det godt» gjengir טוֹב direkte og «kjøtt å spise» bevarer יַאֲכִלֵנוּ, mens «bedre» innfører en sammenligning og «gi oss kjøtt» mister spisingen.",
+        "alternative": false
       }
     ]
   },
@@ -263,6 +279,15 @@
     "bookId": 4,
     "chapterId": 11,
     "verseId": 35,
-    "text": "Fra Kibrot-Hattaava brøt folket opp til Haserot, og de ble i Haserot."
+    "text": "Fra Kibrot-Hattaava dro folket videre til Haserot, og de ble værende i Haserot.",
+    "versions": [
+      {
+        "text": "Fra Kibrot-Hattaava brøt folket opp til Haserot, og de ble i Haserot.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«dro folket videre til» og «ble værende i» flyter naturlig og dekker נָסְעוּ og וַיִּהְיוּ, mens «brøt folket opp til Haserot» er klønete.",
+        "alternative": true
+      }
+    ]
   }
 ]

@@ -71,13 +71,20 @@
     "bookId": 38,
     "chapterId": 2,
     "verseId": 10,
-    "text": "Ve! Ve! Flykt fra landet i nord, sier Herren. For jeg har spredt dere mot himmelens fire vinder, sier Herren.",
+    "text": "Ve! Ve! Flykt fra landet i nord, sier Herren. For jeg har spredt dere som himmelens fire vinder, sier Herren.",
     "versions": [
       {
         "text": "Kom! Kom! Flykt fra landet i nord, sier Herren. For jeg har spredt dere som himmelens fire vinder, sier Herren.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Hebraisk 'הוֹי' (hoy) er et utrop som betyr 'Ve!' snarere enn 'Kom!' Det er et varslende utrop. Dessuten sier teksten 'כְּאַרְבַּע רוּחוֹת' – 'som/mot de fire vinder', altså at Gud har spredt dem i fire retninger (mot de fire vindretningene), ikke 'som vindene'."
+      },
+      {
+        "text": "Ve! Ve! Flykt fra landet i nord, sier Herren. For jeg har spredt dere mot himmelens fire vinder, sier Herren.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Hebraisken har sammenligningen כְּ, «som himmelens fire vinder», mens «mot himmelens fire vinder» gjør den til en retning.",
+        "alternative": false
       }
     ]
   },

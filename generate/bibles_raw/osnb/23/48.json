@@ -33,7 +33,16 @@
     "bookId": 23,
     "chapterId": 48,
     "verseId": 4,
-    "text": "Fordi jeg visste at du er sta, din nakke er en jernsene, og din panne er av bronse."
+    "text": "For jeg visste at du er sta; din nakke er en sene av jern, og din panne er av bronse.",
+    "versions": [
+      {
+        "text": "Fordi jeg visste at du er sta, din nakke er en jernsene, og din panne er av bronse.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«For jeg visste at du er sta;» gir årsaken i en hel setning, mens «Fordi jeg visste …» blir hengende som en leddsetning uten hovedsetning.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 23,
@@ -125,13 +134,20 @@
     "bookId": 23,
     "chapterId": 48,
     "verseId": 16,
-    "text": "Kom nær til meg og hør dette! Fra begynnelsen har jeg ikke talt i det skjulte; fra den tid det skjedde, har jeg vært der. Og nå har Herren Gud sendt meg med sin Ånd.",
+    "text": "Kom hit til meg, hør dette! Fra begynnelsen har jeg ikke talt i det skjulte; fra den tiden det ble til, har jeg vært der. Og nå har Herren Gud sendt meg og sin Ånd.",
     "versions": [
       {
         "text": "Kom nær til meg og hør dette! Fra begynnelsen har jeg ikke talt i det skjulte; fra den tid det skjedde, har jeg vært der. Og nå har Herren Gud sendt meg og sin Ånd.",
         "type": "theological",
         "severity": "major",
         "explanation": "Det hebraiske וְרוּחוֹ kan leses som 'og hans Ånd' (som et tilleggsobjekt som ble sendt) eller 'med hans Ånd' (som ledsagelse). Den nåværende oversettelsen 'sendt meg og sin Ånd' antyder at Ånden er sendt som et separat objekt ved siden av taleren. Mange kommentatorer forstår dette som at Ånden ledsager den som er sendt, altså 'sendt meg med sin Ånd'. Begge tolkninger er mulige, men 'med sin Ånd' er mer naturlig norsk og teologisk mer presis."
+      },
+      {
+        "text": "Kom nær til meg og hør dette! Fra begynnelsen har jeg ikke talt i det skjulte; fra den tid det skjedde, har jeg vært der. Og nå har Herren Gud sendt meg med sin Ånd.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«sendt meg og sin Ånd» følger וְרוּחוֹ, mens «med sin Ånd» bytter ut «og» med en tolkning.",
+        "alternative": false
       }
     ]
   },

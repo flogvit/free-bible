@@ -21,13 +21,20 @@
     "bookId": 9,
     "chapterId": 19,
     "verseId": 4,
-    "text": "Jonatan talte vel om David til sin far Saul og sa til ham: «Kongen må ikke synde mot sin tjener David, for han har ikke syndet mot deg, og det han har gjort, har vært til stor nytte for deg.",
+    "text": "Jonatan talte godt om David til sin far Saul og sa til ham: «Kongen må ikke synde mot sin tjener David, for han har ikke syndet mot deg, og det han har gjort, har vært til stor nytte for deg.",
     "versions": [
       {
         "text": "Jonatan talte vel om David til sin far Saul og sa til ham: «Kongen må ikke synde mot sin tjener David, for han har ikke syndet mot deg, og det han har gjort, har vært til stor gagn for deg.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "'Gagn' er et intetkjønnsord og bør brukes med 'stor nytte' eller 'stort gagn'. 'Stor gagn' er grammatisk feil. 'Stor nytte' er mer idiomatisk på norsk bokmål."
+      },
+      {
+        "text": "Jonatan talte vel om David til sin far Saul og sa til ham: «Kongen må ikke synde mot sin tjener David, for han har ikke syndet mot deg, og det han har gjort, har vært til stor nytte for deg.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Begge gjengir «טוב», men «talte godt om» er naturlig norsk i dag, mens «talte vel om» er gammelmodig.",
+        "alternative": true
       }
     ]
   },
@@ -47,7 +54,16 @@
     "bookId": 9,
     "chapterId": 19,
     "verseId": 7,
-    "text": "Jonatan kalte på David og fortalte ham alt dette. Så førte Jonatan David til Saul, og han var hos ham som før."
+    "text": "Jonatan kalte på David og fortalte ham alt dette. Så tok Jonatan ham med til Saul, og David var hos ham som før.",
+    "versions": [
+      {
+        "text": "Jonatan kalte på David og fortalte ham alt dette. Så førte Jonatan David til Saul, og han var hos ham som før.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«David var hos ham som før» gjør det klart hvem som var hos hvem, mens «han var hos ham» er uklart.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 9,
@@ -59,11 +75,18 @@
     "bookId": 9,
     "chapterId": 19,
     "verseId": 9,
-    "text": "En ond ånd fra Herren kom over Saul mens han satt i huset sitt med spydet i hånden, og David spilte for ham.",
+    "text": "En ond ånd fra Herren kom over Saul mens han satt hjemme med spydet i hånden og David spilte på strengene.",
     "versions": [
       {
         "text": "En ond ånd fra Herren kom over Saul mens han satt i huset sitt med spydet i hånden, og David spilte på harpen.",
         "explanation": "Det hebraiske 'מְנַגֵּן בְּיָד' betyr bokstavelig 'spilte med hånden' og refererer til å spille et strengeinstrument. Originalen spesifiserer ikke harpe, selv om det er en rimelig tolkning. 'Spilte for ham' er mer tro mot originalen og flyter bedre muntlig."
+      },
+      {
+        "text": "En ond ånd fra Herren kom over Saul mens han satt i huset sitt med spydet i hånden, og David spilte for ham.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«spilte på strengene» får fram strengespillet i «מנגן ביד», mens «for ham» ikke står i grunnteksten; «hjemme» dekker «i huset sitt».",
+        "alternative": false
       }
     ]
   },
@@ -141,7 +164,16 @@
     "bookId": 9,
     "chapterId": 19,
     "verseId": 19,
-    "text": "Det ble meldt til Saul: «David er i Najot ved Rama.»"
+    "text": "Saul fikk beskjed: «David er i Najot ved Rama.»",
+    "versions": [
+      {
+        "text": "Det ble meldt til Saul: «David er i Najot ved Rama.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Saul fikk beskjed» er litt ledigere og «Det ble meldt til Saul» litt nærmere «ויגד לשאול», men meningen er den samme.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 9,

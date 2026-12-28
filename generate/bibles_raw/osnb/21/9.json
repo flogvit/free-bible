@@ -54,11 +54,18 @@
     "bookId": 21,
     "chapterId": 9,
     "verseId": 5,
-    "text": "De levende vet i det minste at de skal dø, men de døde vet ingenting. De har ingen lønn i vente, for minnet om dem er glemt.",
+    "text": "For de levende vet at de skal dø, men de døde vet ingenting. De får ikke lenger noen lønn, for minnet om dem er glemt.",
     "versions": [
       {
         "text": "De levende vet i det minste at de skal dø, men de døde vet ingenting. De har ingen lønn mer å vente, for minnet om dem er glemt.",
         "explanation": "Frasen 'ingen lønn mer å vente' er litt tung. 'Ingen lønn i vente' er mer idiomatisk norsk og formidler samme mening."
+      },
+      {
+        "text": "De levende vet i det minste at de skal dø, men de døde vet ingenting. De har ingen lønn i vente, for minnet om dem er glemt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«i det minste» er lagt til uten dekning i grunnteksten, og «i vente» mister «ikke lenger», som gjengir אֵין־עוֹד.",
+        "alternative": false
       }
     ]
   },
@@ -126,7 +133,16 @@
     "bookId": 21,
     "chapterId": 9,
     "verseId": 14,
-    "text": "Det var en liten by med få innbyggere. En mektig konge kom mot den, omringet den og bygde store beleiringsvoller mot den."
+    "text": "Det var en liten by med få mennesker i. En stor konge kom mot den, omringet den og bygde store beleiringsvoller mot den.",
+    "versions": [
+      {
+        "text": "Det var en liten by med få innbyggere. En mektig konge kom mot den, omringet den og bygde store beleiringsvoller mot den.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«få innbyggere» flyter litt bedre enn «få mennesker i», men «stor konge» bevarer gjentakelsen av גדול som «mektig konge» mister, så det jevner seg ut.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 21,

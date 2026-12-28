@@ -66,7 +66,16 @@
     "bookId": 5,
     "chapterId": 14,
     "verseId": 9,
-    "text": "Dette kan dere spise av alt som lever i vannet: Alt som har finner og skjell, kan dere spise."
+    "text": "Dette kan dere spise av alt som er i vannet: Alt som har finner og skjell, kan dere spise.",
+    "versions": [
+      {
+        "text": "Dette kan dere spise av alt som lever i vannet: Alt som har finner og skjell, kan dere spise.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Hebraisken har ingen verb i «אֲשֶׁר בַּמָּיִם», så både «lever i vannet» og «er i vannet» fyller ut naturlig uten å endre meningen.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 5,
@@ -184,7 +193,16 @@
     "bookId": 5,
     "chapterId": 14,
     "verseId": 20,
-    "text": "Alle rene fugler kan dere spise."
+    "text": "Alle rene dyr som flyr, kan dere spise.",
+    "versions": [
+      {
+        "text": "Alle rene fugler kan dere spise.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«עוֹף» betyr det som flyr og er samme ord som i «flygende kryp» i verset før, så «dyr som flyr» dekker det, mens «fugler» snevrer inn.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 5,

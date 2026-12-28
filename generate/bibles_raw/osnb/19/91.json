@@ -35,7 +35,16 @@
     "bookId": 19,
     "chapterId": 91,
     "verseId": 4,
-    "text": "Med sine vinger dekker han deg, under hans fjær finner du ly. Hans trofasthet er skjold og vern."
+    "text": "Med sine fjær dekker han deg, under hans vinger finner du ly. Hans trofasthet er skjold og vern.",
+    "versions": [
+      {
+        "text": "Med sine vinger dekker han deg, under hans fjær finner du ly. Hans trofasthet er skjold og vern.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Med sine fjær … under hans vinger» følger grunnteksten, mens «Med sine vinger … under hans fjær» bytter om de to leddene.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -61,13 +70,31 @@
     "bookId": 19,
     "chapterId": 91,
     "verseId": 7,
-    "text": "Om tusen faller ved din side, ti tusen ved din høyre hånd – deg skal det ikke ramme."
+    "text": "Om tusen faller ved din side, ti tusen ved din høyre hånd – det skal ikke komme nær deg.",
+    "versions": [
+      {
+        "text": "Om tusen faller ved din side, ti tusen ved din høyre hånd – deg skal det ikke ramme.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Verbet יגש betyr å nærme seg, som i «ikke komme nær deg», mens «ikke ramme» forskyver meningen til å bli truffet.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 19,
     "chapterId": 91,
     "verseId": 8,
-    "text": "Du skal bare se det med dine øyne, se hvordan de ugudelige får sin lønn."
+    "text": "Du skal bare betrakte det med egne øyne og se at de ugudelige får sin lønn.",
+    "versions": [
+      {
+        "text": "Du skal bare se det med dine øyne, se hvordan de ugudelige får sin lønn.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«se hvordan» og «betrakte … og se at» gir samme mening, og begge er godt norsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -107,17 +134,33 @@
     "bookId": 19,
     "chapterId": 91,
     "verseId": 12,
-    "text": "De skal bære deg på hendene, så du ikke støter foten mot stein."
+    "text": "De skal bære deg på hendene, så du ikke slår foten mot en stein.",
+    "versions": [
+      {
+        "text": "De skal bære deg på hendene, så du ikke støter foten mot stein.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Begge gjengir verbet riktig, men «slår foten mot en stein» er mer naturlig norsk enn «støter foten mot stein» uten artikkel.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
     "chapterId": 91,
     "verseId": 13,
-    "text": "Du skal tråkke på løve og slange, trampe på ungløve og drage.",
+    "text": "Du skal tråkke på løve og giftslange, trampe ned ungløve og drage.",
     "versions": [
       {
         "text": "Du skal tråkke på løve og slange, trampe på ungløve og sjøorm.",
         "explanation": "Hebraisk 'tannin' kan bety sjøorm, drage eller havuhyre. I denne poetiske konteksten med farlige dyr på land er 'drage' mer passende enn 'sjøorm', og gir bedre rytme og teologisk resonans med ondskapens symbolikk."
+      },
+      {
+        "text": "Du skal tråkke på løve og slange, trampe på ungløve og drage.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "פתן er en giftig slange, så «giftslange» treffer, mens «slange» mister det farlige, og «trampe ned» er kraftigere enn «trampe på».",
+        "alternative": false
       }
     ]
   },

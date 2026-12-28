@@ -107,7 +107,16 @@
     "bookId": 18,
     "chapterId": 29,
     "verseId": 15,
-    "text": "Jeg var øyne for den blinde og føtter for den lamme."
+    "text": "Jeg var øyne for den blinde og føtter for den halte.",
+    "versions": [
+      {
+        "text": "Jeg var øyne for den blinde og føtter for den lamme.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "פסח betyr en som halter, så «den halte» er presist, mens «den lamme» forskyver meningen mot lammelse.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -189,11 +198,18 @@
     "bookId": 18,
     "chapterId": 29,
     "verseId": 24,
-    "text": "Når jeg smilte til dem, kunne de knapt tro det, og de lot ikke lyset fra mitt ansikt falle.",
+    "text": "Når jeg smilte til dem, kunne de ikke tro det, og de lot ikke lyset i mitt ansikt slukne.",
     "versions": [
       {
         "text": "Når jeg smilte til dem, kunne de knapt tro det, og lyset fra mitt ansikt lot de ikke falle til jorden.",
         "explanation": "Formuleringen 'lot de ikke falle til jorden' er litt klønete på norsk. 'De lot ikke lyset fra mitt ansikt falle' er mer naturlig og beholder betydningen at de verdsatte hans velvilje høyt."
+      },
+      {
+        "text": "Når jeg smilte til dem, kunne de knapt tro det, og de lot ikke lyset fra mitt ansikt falle.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Ikke tro det» bevarer nektelsen som «knapt» svekker, og «lyset i mitt ansikt slukne» gir bildet klarere på norsk enn det stive «lyset fra mitt ansikt falle».",
+        "alternative": false
       }
     ]
   },

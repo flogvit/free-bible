@@ -9,7 +9,16 @@
     "bookId": 12,
     "chapterId": 18,
     "verseId": 2,
-    "text": "Han var tjuefem år gammel da han ble konge, og han regjerte i tjueni år i Jerusalem. Hans mor het Abi, datter av Sakarja."
+    "text": "Han var tjuefem år gammel da han ble konge, og han regjerte tjueni år i Jerusalem. Hans mor het Abi og var datter av Sakarja.",
+    "versions": [
+      {
+        "text": "Han var tjuefem år gammel da han ble konge, og han regjerte i tjueni år i Jerusalem. Hans mor het Abi, datter av Sakarja.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«het Abi og var datter av Sakarja» er en hel og naturlig setning, mens «het Abi, datter av Sakarja» henger løst.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 12,
@@ -161,13 +170,31 @@
     "bookId": 12,
     "chapterId": 18,
     "verseId": 22,
-    "text": "Og om dere sier til meg: Vi setter vår lit til Herren vår Gud – er det ikke hans offerhauger og altere Hiskia har fjernet da han sa til Juda og Jerusalem: Foran dette alteret i Jerusalem skal dere tilbe?"
+    "text": "Og hvis dere sier til meg: Vi setter vår lit til Herren vår Gud – var det ikke hans offerhauger og altere Hiskia fjernet da han sa til Juda og Jerusalem: Foran dette alteret i Jerusalem skal dere tilbe?",
+    "versions": [
+      {
+        "text": "Og om dere sier til meg: Vi setter vår lit til Herren vår Gud – er det ikke hans offerhauger og altere Hiskia har fjernet da han sa til Juda og Jerusalem: Foran dette alteret i Jerusalem skal dere tilbe?",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«var det ikke … Hiskia fjernet da han sa» har riktig tidsfølge, mens «har fjernet da han sa» skurrer på norsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 12,
     "chapterId": 18,
     "verseId": 23,
-    "text": "Så inngå nå et veddemål med min herre, assyrerkongen: Jeg gir deg to tusen hester hvis du kan skaffe ryttere til dem."
+    "text": "Så inngå nå et veddemål med min herre, assyrerkongen: Jeg gir deg to tusen hester hvis du kan sette ryttere på dem.",
+    "versions": [
+      {
+        "text": "Så inngå nå et veddemål med min herre, assyrerkongen: Jeg gir deg to tusen hester hvis du kan skaffe ryttere til dem.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«sette ryttere på dem» får med «på dem», mens «skaffe ryttere til dem» får med at han selv må stille med dem, og meningen er den samme.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 12,
@@ -191,7 +218,7 @@
     "bookId": 12,
     "chapterId": 18,
     "verseId": 27,
-    "text": "Men Rabsjake svarte dem: «Er det til din herre og til deg min herre har sendt meg for å tale disse ordene? Er det ikke til mennene som sitter på muren og må spise sin egen avføring og drikke sin egen urin sammen med dere?»",
+    "text": "Men Rabsjake sa til dem: «Er det til din herre og til deg min herre har sendt meg for å si disse ordene? Er det ikke til mennene som sitter på muren og må spise sin egen avføring og drikke sin egen urin sammen med dere?»",
     "versions": [
       {
         "text": "Men Rabsjake svarte dem: «Er det til din herre og til deg min herre har sendt meg for å tale disse ordene? Er det ikke til mennene som sitter på muren og må spise sin egen avføring og drikke sitt eget urin sammen med dere?»",
@@ -199,6 +226,13 @@
         "severity": "minor",
         "explanation": "«Urin» er hankjønn, så «sitt eget urin» hadde feil kjønn. Det skal hete «sin egen urin».",
         "alternative": false
+      },
+      {
+        "text": "Men Rabsjake svarte dem: «Er det til din herre og til deg min herre har sendt meg for å tale disse ordene? Er det ikke til mennene som sitter på muren og må spise sin egen avføring og drikke sin egen urin sammen med dere?»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«si disse ordene» er naturlig norsk, mens «tale disse ordene» er stivt og uidiomatisk.",
+        "alternative": true
       }
     ]
   },
@@ -230,11 +264,18 @@
     "bookId": 12,
     "chapterId": 18,
     "verseId": 32,
-    "text": "inntil jeg kommer og tar dere med til et land som ligner deres eget, et land med korn og vin, et land med brød og vinmarker, et land med oliventrær og honning. Da skal dere leve og ikke dø. Hør ikke på Hiskia når han forfører dere og sier: Herren skal redde oss.",
+    "text": "helt til jeg kommer og tar dere med til et land som ligner deres eget, et land med korn og ny vin, et land med brød og vinmarker, et land med olivenolje og honning. Da skal dere leve og ikke dø. Hør ikke på Hiskia når han villeder dere og sier: Herren skal redde oss.",
     "versions": [
       {
         "text": "inntil jeg kommer og tar dere med til et land som ligner deres eget, et land med korn og vin, et land med brød og vinmarker, et land med olivenolje og honning. Da skal dere leve og ikke dø. Hør ikke på Hiskia når han forfører dere og sier: Herren skal redde oss.",
         "explanation": "זֵית יִצְהָר betyr bokstavelig 'oliventrær med olje' - det handler om trærne som produserer olje, ikke oljen selv. 'Oliventrær' gjenspeiler bedre parallellen med 'vinmarker'."
+      },
+      {
+        "text": "inntil jeg kommer og tar dere med til et land som ligner deres eget, et land med korn og vin, et land med brød og vinmarker, et land med oliventrær og honning. Da skal dere leve og ikke dø. Hør ikke på Hiskia når han forfører dere og sier: Herren skal redde oss.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«olivenolje» og «ny vin» får med oljen og den ferske vinen i grunnteksten, og «villeder» treffer bedre enn «forfører», mens «oliventrær» mister oljen.",
+        "alternative": false
       }
     ]
   },

@@ -143,13 +143,20 @@
     "bookId": 13,
     "chapterId": 12,
     "verseId": 22,
-    "text": "De hjalp David mot streifbandene, for de var alle tapre krigere og ble hærførere.",
+    "text": "De hjalp David mot røverbanden, for de var alle tapre krigere, og de ble førere i hæren.",
     "versions": [
       {
         "text": "De hjalp David mot røverbandene, for de var alle tapre krigere og ble hærførere.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske הַגְּדוּד refererer til plyndrende streifbånd (jf. 1 Sam 30 der amalekittene plyndret Siklag). 'Røverbander' er akseptabelt men 'streifbander' er mer presist i denne sammenhengen og er den tradisjonelle norske gjengivelsen."
+      },
+      {
+        "text": "De hjalp David mot streifbandene, for de var alle tapre krigere og ble hærførere.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Entallsformen «røverbanden» følger grunnteksten, mens «streifbandene» skifter til flertall.",
+        "alternative": false
       }
     ]
   },
@@ -157,7 +164,16 @@
     "bookId": 13,
     "chapterId": 12,
     "verseId": 23,
-    "text": "Dag etter dag kom det folk til David for å hjelpe ham, til det ble en stor hær, som en Guds hær."
+    "text": "Dag etter dag kom det folk til David for å hjelpe ham, til det ble en stor hær, som Guds hær.",
+    "versions": [
+      {
+        "text": "Dag etter dag kom det folk til David for å hjelpe ham, til det ble en stor hær, som en Guds hær.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Begge er mulige gjengivelser, men «som Guds hær» er naturlig norsk, mens «som en Guds hær» er klosset.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 13,
@@ -267,7 +283,16 @@
     "bookId": 13,
     "chapterId": 12,
     "verseId": 39,
-    "text": "Alle disse krigsmenn, rustet til kamp, kom med oppriktig hjerte til Hebron for å gjøre David til konge over hele Israel. Også resten av Israel var samstemt om å gjøre David til konge."
+    "text": "Alle disse krigsmennene, som stilte opp i slagorden, kom med et helt hjerte til Hebron for å gjøre David til konge over hele Israel. Også hele resten av Israel var samstemt om å gjøre David til konge.",
+    "versions": [
+      {
+        "text": "Alle disse krigsmenn, rustet til kamp, kom med oppriktig hjerte til Hebron for å gjøre David til konge over hele Israel. Også resten av Israel var samstemt om å gjøre David til konge.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Boken ellers har «et helt hjerte» (28:9, 29:9, 29:19), og «ett i hjertet om å» er stivt norsk.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 13,
@@ -279,6 +304,15 @@
     "bookId": 13,
     "chapterId": 12,
     "verseId": 41,
-    "text": "Også de som bodde i nærheten, helt til Jissakar, Sebulon og Naftali, kom med mat på esler, kameler, muldyr og okser: mel, fikenbrød, rosinkaker, vin, olje, storfe og småfe i mengder, for det var glede i Israel."
+    "text": "Også de som bodde nær dem, helt til Jissakar, Sebulon og Naftali, kom med mat på esler, kameler, muldyr og okser: mel, fikenkaker, rosinkaker, vin, olje, storfe og småfe i mengder, for det var glede i Israel.",
+    "versions": [
+      {
+        "text": "Også de som bodde i nærheten, helt til Jissakar, Sebulon og Naftali, kom med mat på esler, kameler, muldyr og okser: mel, fikenbrød, rosinkaker, vin, olje, storfe og småfe i mengder, for det var glede i Israel.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«nær dem» bevarer pronomenet i grunnteksten, og «fikenkaker» treffer de pressede fikenene bedre enn «fikenbrød», som leder tanken til brød.",
+        "alternative": true
+      }
+    ]
   }
 ]

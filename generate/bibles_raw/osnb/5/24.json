@@ -54,11 +54,18 @@
     "bookId": 5,
     "chapterId": 24,
     "verseId": 6,
-    "text": "Ingen skal ta håndkvern eller øvre kvernstein i pant, for da tar han livet i pant.",
+    "text": "Ingen skal ta håndkvern eller øvre kvernstein i pant, for da tar han et liv i pant.",
     "versions": [
       {
         "text": "Ingen skal ta håndkvern eller kvernstein i pant, for da tar han livet i pant.",
         "explanation": "Det hebraiske רָכֶב (rekhev) refererer spesifikt til den øvre kvernsteinen (løperen) som beveges under maling. 'Øvre kvernstein' er mer presist enn bare 'kvernstein' og viser at begge delene av kvernen er beskyttet."
+      },
+      {
+        "text": "Ingen skal ta håndkvern eller øvre kvernstein i pant, for da tar han livet i pant.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«et liv i pant» gjengir det ubestemte ordet i grunnteksten og er klart, mens «livet i pant» lar det være uklart hvem sitt liv det gjelder.",
+        "alternative": true
       }
     ]
   },
@@ -160,7 +167,16 @@
     "bookId": 5,
     "chapterId": 24,
     "verseId": 16,
-    "text": "Fedre skal ikke lide døden for barnas skyld, og barn skal ikke lide døden for fedrenes skyld. Hver skal dø for sin egen synd."
+    "text": "Fedre skal ikke lide døden for barna sine, og barn skal ikke lide døden for fedrene sine. Hver skal lide døden for sin egen synd.",
+    "versions": [
+      {
+        "text": "Fedre skal ikke lide døden for barnas skyld, og barn skal ikke lide døden for fedrenes skyld. Hver skal dø for sin egen synd.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Hver skal lide døden» beholder det samme verbet om å bli henrettet alle tre gangene, mens «Hver skal dø» svekker det til bare å dø.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 5,

@@ -21,11 +21,18 @@
     "bookId": 13,
     "chapterId": 5,
     "verseId": 4,
-    "text": "Joels sønn var Sjemaja, hans sønn var Gog, hans sønn var Sjimi,",
+    "text": "Joels etterkommere: Hans sønn var Sjemaja, hans sønn var Gog, hans sønn var Sjimi,",
     "versions": [
       {
         "text": "Joels sønner var: Sjemaja, hans sønn, Gog, hans sønn, Sjimi, hans sønn,",
         "explanation": "Det hebraiske 'בְּנֵי' kan bety 'sønner' eller 'etterkommere', men strukturen her viser en genealogisk linje (sønn-sønnesønn-oldesønn), ikke flere sønner samtidig. Den nåværende formuleringen er også litt kronglete med kolonet og kommaene."
+      },
+      {
+        "text": "Joels sønn var Sjemaja, hans sønn var Gog, hans sønn var Sjimi,",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Joels etterkommere:» bevarer flertallsformen og overskriften i grunnteksten, mens «Joels sønn var» gjør den om til entall.",
+        "alternative": false
       }
     ]
   },
@@ -119,13 +126,20 @@
     "bookId": 13,
     "chapterId": 5,
     "verseId": 16,
-    "text": "De bodde i Gilead, i Basan og dets nabobyer, og på alle Sarons beitemarker så langt de strakte seg.",
+    "text": "De bodde i Gilead, i Basan og småbyene der, og på alle Sarons beitemarker så langt de strakte seg.",
     "versions": [
       {
         "text": "De bodde i Gilead, i Basan og dens nabobyer, og på alle Sarons beitemarker så langt de strakte seg.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "«dens nabobyer» hadde feil kjønn. Landskapsnavnet Basan er intetkjønn, så det skal hete «dets nabobyer».",
+        "alternative": false
+      },
+      {
+        "text": "De bodde i Gilead, i Basan og dets nabobyer, og på alle Sarons beitemarker så langt de strakte seg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Hebraisk «døtre» betyr underliggende småbyer i området, som «småbyene der» får fram, mens «nabobyer» peker på byer utenfor Basan.",
         "alternative": false
       }
     ]
@@ -154,7 +168,16 @@
     "bookId": 13,
     "chapterId": 5,
     "verseId": 19,
-    "text": "De førte krig mot hagrittene, mot Jetur, Nafisj og Nodab."
+    "text": "De førte krig mot hagrittene og mot Jetur, Nafisj og Nodab.",
+    "versions": [
+      {
+        "text": "De førte krig mot hagrittene, mot Jetur, Nafisj og Nodab.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«og mot Jetur» gjengir grunntekstens «og» og viser at dette er flere fiender, mens «hagrittene, mot Jetur» kan leses som en forklaring av hvem hagrittene var.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 13,

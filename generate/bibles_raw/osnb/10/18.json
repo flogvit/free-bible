@@ -72,7 +72,16 @@
     "bookId": 10,
     "chapterId": 18,
     "verseId": 11,
-    "text": "Joab sa til mannen som fortalte ham dette: «Så du det? Hvorfor slo du ham ikke ned til jorden med det samme? Da ville jeg gitt deg ti sekel sølv og et belte.»"
+    "text": "Joab sa til mannen som meldte dette til ham: «Du så ham altså! Hvorfor slo du ham ikke til jorden på stedet? Da skulle jeg ha gitt deg ti sekel sølv og et belte.»",
+    "versions": [
+      {
+        "text": "Joab sa til mannen som fortalte ham dette: «Så du det? Hvorfor slo du ham ikke ned til jorden med det samme? Da ville jeg gitt deg ti sekel sølv og et belte.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Du så ham altså!» og «på stedet» gjengir utropet og שָׁם, mens «Så du det?» blir et spørsmål og «med det samme» bytter sted med tid.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 10,
@@ -170,13 +179,20 @@
     "bookId": 10,
     "chapterId": 18,
     "verseId": 21,
-    "text": "Joab sa til en mann fra Kusj: «Gå og meld kongen det du har sett.» Kusjitten bøyde seg for Joab og løp av sted.",
+    "text": "Joab sa til en kusjitt: «Gå og fortell kongen hva du har sett.» Kusjitten bøyde seg for Joab og løp av sted.",
     "versions": [
       {
         "text": "Joab sa til en mann fra Kusj: «Gå og meld kongen det du har sett.» Kusjiten bøyde seg for Joab og løp av sted.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "«Kusjiten» var feilskrevet. Folkenavn på -itt har dobbel t: «kusjitten», som i «levitten» og «hetitten».",
+        "alternative": false
+      },
+      {
+        "text": "Joab sa til en mann fra Kusj: «Gå og meld kongen det du har sett.» Kusjitten bøyde seg for Joab og løp av sted.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Replikken er bedre, men mannen er ikke nevnt før og må innføres i ubestemt form.",
         "alternative": false
       }
     ]
@@ -251,7 +267,16 @@
     "bookId": 10,
     "chapterId": 18,
     "verseId": 30,
-    "text": "Kongen sa: «Gå til side og stå der.» Så gikk han til side og ble stående."
+    "text": "Kongen sa: «Gå til side og still deg her.» Han gikk til side og ble stående.",
+    "versions": [
+      {
+        "text": "Kongen sa: «Gå til side og stå der.» Så gikk han til side og ble stående.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«still deg her» treffer både verbet og כֹּה, mens «stå der» gjør «her» til «der».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 10,
@@ -272,13 +297,20 @@
     "bookId": 10,
     "chapterId": 18,
     "verseId": 32,
-    "text": "Kongen spurte kusjitten: «Står det vel til med den unge mannen, med Absalom?» Kusjitten svarte: «Måtte det gå min herre kongens fiender og alle som reiser seg mot deg for å gjøre ondt, slik som det gikk den unge mannen.»",
+    "text": "Kongen spurte kusjitten: «Står det vel til med den unge mannen, med Absalom?» Kusjitten svarte: «Måtte det gå min herre kongens fiender og alle som har reist seg mot deg for å gjøre ondt, slik som det gikk den unge mannen.»",
     "versions": [
       {
         "text": "Kongen spurte kusjiten: «Står det vel til med den unge mannen, med Absalom?» Kusjiten svarte: «Måtte det gå mine herre kongens fiender og alle som reiser seg mot deg for å gjøre ondt, slik som det gikk den unge mannen.»",
         "type": "grammar",
         "severity": "minor",
         "explanation": "I «mine herre kongens fiender» hører eiendomsordet til «herre» og skal være «min». «Kusjiten» var feilskrevet for «kusjitten».",
+        "alternative": false
+      },
+      {
+        "text": "Kongen spurte kusjitten: «Står det vel til med den unge mannen, med Absalom?» Kusjitten svarte: «Måtte det gå min herre kongens fiender og alle som reiser seg mot deg for å gjøre ondt, slik som det gikk den unge mannen.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "קָמוּ er perfektum om dem som alt har gjort opprør, så «har reist seg» er rett, mens «reiser seg» gjør det allment.",
         "alternative": false
       }
     ]

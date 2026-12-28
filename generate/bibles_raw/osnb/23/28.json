@@ -45,11 +45,18 @@
     "bookId": 23,
     "chapterId": 28,
     "verseId": 6,
-    "text": "Han skal være en rettens ånd for den som sitter til doms, og en styrke for dem som driver fienden tilbake ved porten.",
+    "text": "Han skal være rettens ånd for den som sitter til doms, og styrke for dem som driver angrepet tilbake til porten.",
     "versions": [
       {
         "text": "Han skal være en rettferdighetens ånd for den som sitter til doms, og en styrke for dem som driver fienden tilbake ved porten.",
         "explanation": "Det hebraiske «רוּחַ מִשְׁפָּט» betyr «rettens ånd» eller «dommens ånd», ikke «rettferdighetens ånd». «Mishpat» refererer til rett/dom, ikke rettferdighet (som ville vært «tsedakah»)."
+      },
+      {
+        "text": "Han skal være en rettens ånd for den som sitter til doms, og en styrke for dem som driver fienden tilbake ved porten.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«driver angrepet tilbake til porten» bevarer kamphandlingen og retningen mot porten, mens «fienden tilbake ved porten» endrer begge deler.",
+        "alternative": false
       }
     ]
   },
@@ -75,13 +82,20 @@
     "bookId": 23,
     "chapterId": 28,
     "verseId": 9,
-    "text": "«Hvem vil han lære kunnskap? Hvem vil han forklare budskapet for? De som nettopp er avvent fra melk, som nylig er tatt fra brystet?",
+    "text": "«Hvem vil han lære kunnskap? Hvem vil han få til å forstå budskapet? Dem som nettopp er avvent fra melk, dem som er tatt fra brystet?",
     "versions": [
       {
         "text": "«Hvem vil han lære kunnskap? Hvem vil han forklare budskapet for? Er det for barn som nettopp er avvent fra melk, som nylig er tatt fra brystet?",
         "type": "grammar",
         "severity": "minor",
         "explanation": "I den hebraiske teksten er 'avvent fra melk' og 'tatt fra brystet' ikke formulert som et spørsmål med 'Er det for barn...', men som en retorisk apposisjon – spottende beskrivelse av dem man forsøker å belære. Formuleringen 'Er det for barn' legger til innhold som ikke er i originalteksten. Dessuten mangler avsluttende anførselstegn."
+      },
+      {
+        "text": "«Hvem vil han lære kunnskap? Hvem vil han forklare budskapet for? De som nettopp er avvent fra melk, som nylig er tatt fra brystet?",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«få til å forstå budskapet» treffer kausativen יָבִין mer presist enn «forklare budskapet for», og «Dem som … dem som» gir riktig objektsform uten det ekstra «nylig».",
+        "alternative": true
       }
     ]
   },
@@ -109,13 +123,31 @@
     "bookId": 23,
     "chapterId": 28,
     "verseId": 12,
-    "text": "Han sa til dem: «Her er hvilen, la den trette hvile, her er ro.» Men de ville ikke lytte."
+    "text": "Han sa til dem: «Dette er hvilen, gi den trette hvile! Dette er roen.» Men de ville ikke lytte.",
+    "versions": [
+      {
+        "text": "Han sa til dem: «Her er hvilen, la den trette hvile, her er ro.» Men de ville ikke lytte.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«gi den trette hvile! Dette er roen» gjengir oppfordringen הָנִיחוּ og den bestemte formen mer nøyaktig enn «la den trette hvile, her er ro».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 23,
     "chapterId": 28,
     "verseId": 13,
-    "text": "Derfor skal Herrens ord bli for dem: bud på bud, bud på bud, regel på regel, regel på regel, litt her, litt der – så de skal gå og falle bakover og bli knust, fanget i snarer og tatt til fange."
+    "text": "Så skal Herrens ord bli for dem: tsav til tsav, tsav til tsav, kav til kav, kav til kav, litt her, litt der – så de skal gå og snuble baklengs og bli knust, fanget i snarer og tatt til fange.",
+    "versions": [
+      {
+        "text": "Derfor skal Herrens ord bli for dem: bud på bud, bud på bud, regel på regel, regel på regel, litt her, litt der – så de skal gå og falle bakover og bli knust, fanget i snarer og tatt til fange.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«tsav til tsav» bevarer den stammende lyden som sammenhengen krever, og «snuble baklengs» treffer כָּשַׁל bedre enn «falle bakover».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 23,
@@ -169,7 +201,16 @@
     "bookId": 23,
     "chapterId": 28,
     "verseId": 20,
-    "text": "For sengen er for kort til å strekke seg ut på, og teppet er for smalt til å svøpe seg i."
+    "text": "For sengen er for kort til å strekke seg ut på, og teppet er for smalt til å pakke seg inn i.",
+    "versions": [
+      {
+        "text": "For sengen er for kort til å strekke seg ut på, og teppet er for smalt til å svøpe seg i.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«svøpe seg i» og «pakke seg inn i» gjengir הִתְכַּנֵּס like godt, og begge er naturlig norsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 23,

@@ -33,7 +33,16 @@
     "bookId": 19,
     "chapterId": 101,
     "verseId": 4,
-    "text": "Et falskt hjerte skal vike fra meg, det onde vil jeg ikke kjenne."
+    "text": "Et vrangt hjerte skal vike fra meg, det onde vil jeg ikke vite av.",
+    "versions": [
+      {
+        "text": "Et falskt hjerte skal vike fra meg, det onde vil jeg ikke kjenne.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«vrangt» treffer עִקֵּשׁ (kroket, forvrengt), mens «falskt» forskyver meningen mot uærlighet; både «kjenne» og «vite av» dekker אֵדָע.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -57,13 +66,20 @@
     "bookId": 19,
     "chapterId": 101,
     "verseId": 6,
-    "text": "Mine øyne søker de trofaste i landet, så de kan bo hos meg. Den som vandrer på den fullkomne vei, han skal tjene meg.",
+    "text": "Mine øyne er vendt mot de trofaste i landet, så de kan bo hos meg. Den som vandrer på den fullkomne vei, han skal tjene meg.",
     "versions": [
       {
         "text": "Mine øyne er vendt mot de trofaste i landet, så de kan bo hos meg. Den som vandrer på den fullkomne vei, han skal tjene meg.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'Mine øyne er vendt mot' er noe stivt på norsk. 'Mine øyne søker' er mer naturlig og gir bedre flyt, samtidig som det beholder den hebraiske billedbruken om øynene som aktivt ser etter de trofaste."
+      },
+      {
+        "text": "Mine øyne søker de trofaste i landet, så de kan bo hos meg. Den som vandrer på den fullkomne vei, han skal tjene meg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten sier bare at øynene er på de trofaste, og det dekker «er vendt mot», mens «søker» legger til en leting som ikke står der.",
+        "alternative": false
       }
     ]
   },

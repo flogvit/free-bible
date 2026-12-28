@@ -21,13 +21,20 @@
     "bookId": 20,
     "chapterId": 8,
     "verseId": 4,
-    "text": "Til dere, mennesker, roper jeg, min røst lyder til menneskenes barn.",
+    "text": "Til dere, mennesker, roper jeg, og min røst går ut til menneskenes barn.",
     "versions": [
       {
         "text": "Til dere, menn, roper jeg, min røst lyder til menneskenes barn.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Hebraisk אִישִׁים kan bety 'menn' men brukes her i en bred betydning om alle mennesker, parallelt med בְּנֵי אָדָם. 'Mennesker' er mer inkluderende og gjenspeiler bedre den universelle appellen i konteksten."
+      },
+      {
+        "text": "Til dere, mennesker, roper jeg, min røst lyder til menneskenes barn.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Hebraisken mangler verb i andre ledd, og både «lyder til» og «går ut til» fyller det ut uten å endre meningen.",
+        "alternative": true
       }
     ]
   },
@@ -95,7 +102,16 @@
     "bookId": 20,
     "chapterId": 8,
     "verseId": 15,
-    "text": "Ved meg regjerer konger, og fyrster fastsetter det som er rett."
+    "text": "Ved meg regjerer konger, og fyrster gir rettferdige lover.",
+    "versions": [
+      {
+        "text": "Ved meg regjerer konger, og fyrster fastsetter det som er rett.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «fastsetter det som er rett» og «gir rettferdige lover» dekker det å forordne rettferd, og begge er godt norsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 20,
@@ -172,13 +188,20 @@
     "bookId": 20,
     "chapterId": 8,
     "verseId": 24,
-    "text": "Da dypene ikke fantes, ble jeg født, da det ennå ikke var kilder rike på vann.",
+    "text": "Da dypene ikke fantes, ble jeg født, da det ikke fantes kilder rike på vann.",
     "versions": [
       {
         "text": "Da dypene ikke fantes, ble jeg født, da det ikke var kilder fulle av vann.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "נִכְבַּדֵּי־מָיִם betyr 'tunge/rike på vann' – 'rike på vann' er mer presist enn 'fulle av vann', da det hebraiske כבד betyr 'tung/rik'."
+      },
+      {
+        "text": "Da dypene ikke fantes, ble jeg født, da det ennå ikke var kilder rike på vann.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«ikke fantes» bevarer gjentakelsen i hebraisken, mens «ennå ikke var» varierer uten å endre meningen.",
+        "alternative": true
       }
     ]
   },
@@ -198,7 +221,16 @@
     "bookId": 20,
     "chapterId": 8,
     "verseId": 27,
-    "text": "Da han grunnla himmelen, var jeg der. Da han tegnet en sirkel over dypet,"
+    "text": "Da han satte himmelen på plass, var jeg der. Da han risset en sirkel over dypet,",
+    "versions": [
+      {
+        "text": "Da han grunnla himmelen, var jeg der. Da han tegnet en sirkel over dypet,",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«satte himmelen på plass» og «grunnla himmelen» dekker samme verb, og både «risset» og «tegnet» passer til sirkelen.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 20,
@@ -224,11 +256,18 @@
     "bookId": 20,
     "chapterId": 8,
     "verseId": 30,
-    "text": "da var jeg hos ham som en mesterbygger. Jeg var hans glede dag etter dag, og jeg frydet meg alltid for hans ansikt.",
+    "text": "da var jeg hos ham som en mesterbygger. Jeg var til glede dag etter dag, og jeg frydet meg foran ham hele tiden.",
     "versions": [
       {
         "text": "da var jeg hos ham som hans håndverker. Jeg var hans glede dag etter dag, og jeg frydet meg alltid for hans ansikt.",
         "explanation": "Det hebraiske אָמוֹן kan bety 'håndverker', men mer presist 'mesterbygger' eller 'arkitekt' - en som arbeider ved siden av og har en ledende rolle i skapelsen. 'Mesterbygger' gir bedre gjenklang med visdomslitteraturen der visdommen har en aktiv rolle i skapelsen."
+      },
+      {
+        "text": "da var jeg hos ham som en mesterbygger. Jeg var hans glede dag etter dag, og jeg frydet meg alltid for hans ansikt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Hebraisken har ikke noe eiendomsord ved gleden, så «var til glede» holder det åpent, mens «hans glede» legger til hvem den gjelder.",
+        "alternative": false
       }
     ]
   },

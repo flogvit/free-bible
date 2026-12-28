@@ -71,7 +71,16 @@
     "bookId": 18,
     "chapterId": 27,
     "verseId": 10,
-    "text": "Kan han glede seg i den Allmektige? Kan han påkalle Gud til enhver tid?"
+    "text": "Kan han glede seg i den Allmektige og kalle på Gud til enhver tid?",
+    "versions": [
+      {
+        "text": "Kan han glede seg i den Allmektige? Kan han påkalle Gud til enhver tid?",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «Kan han påkalle Gud» som eget spørsmål og «og kalle på Gud» gjengir יקרא אלוה riktig, og forskjellen er bare stilistisk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -145,7 +154,7 @@
     "bookId": 18,
     "chapterId": 27,
     "verseId": 19,
-    "text": "Han legger seg rik, men det blir ikke gjentatt. Han åpner øynene, og alt er borte.",
+    "text": "Rik legger han seg, men han blir ikke samlet til sine. Han åpner øynene, og så er han ikke mer.",
     "versions": [
       {
         "text": "Han legger seg rik, men blir ikke samlet inn. Han åpner øynene, og alt er borte.",
@@ -156,6 +165,13 @@
         "type": "suggestion",
         "severity": "major",
         "explanation": "Den nåværende formuleringen 'gjør det ikke igjen' er grammatisk tvetydig – det er uklart hva 'det' refererer til. Det hebraiske 'וְלֹא יֵאָסֵף' betyr bokstavelig 'og han blir ikke samlet/gjort igjen', dvs. rikdommen samles ikke igjen, eller tilstanden gjentas ikke. 'Det blir ikke gjentatt' er klarere og unngår den tidligere versjonens formulering."
+      },
+      {
+        "text": "Han legger seg rik, men det blir ikke gjentatt. Han åpner øynene, og alt er borte.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«blir ikke samlet til sine» følger יֵאָסֵף slik det står, og «så er han ikke mer» gjengir ואיננו, mens «det blir ikke gjentatt» forutsetter en annen lesemåte og er klønete.",
+        "alternative": false
       }
     ]
   },

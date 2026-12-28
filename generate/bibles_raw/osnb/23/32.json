@@ -42,13 +42,20 @@
     "bookId": 23,
     "chapterId": 32,
     "verseId": 5,
-    "text": "Dåren skal ikke lenger kalles edel, og gjerrigknarken skal ikke kalles fornem.",
+    "text": "Dåren skal ikke lenger kalles edel, og bedrageren skal ikke kalles fornem.",
     "versions": [
       {
         "text": "Dåren skal ikke lenger kalles edel, og bedrageren skal ikke kalles fornem.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske ordet כִּילַי (kilay) betyr 'gjerrigknark/gniere', ikke 'bedrager'. 'Bedrager' brukes i vers 7 for כֵלַי (kelay), som er et annet ord. כִּילַי refererer spesifikt til en gjerrig/påholden person."
+      },
+      {
+        "text": "Dåren skal ikke lenger kalles edel, og gjerrigknarken skal ikke kalles fornem.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Bedrageren» passer med כילי, som i vers 7 legger onde planer med løgn, mens «gjerrigknarken» forskyver meningen til gnieraktighet og er for folkelig i tonen.",
+        "alternative": false
       }
     ]
   },
@@ -134,7 +141,16 @@
     "bookId": 23,
     "chapterId": 32,
     "verseId": 13,
-    "text": "Over mitt folks jord skal torner og tistler vokse opp, ja, over alle gledens hus i den jublende byen."
+    "text": "På mitt folks jord skal torner og tistler vokse opp, ja, over alle gledens hus i den jublende byen.",
+    "versions": [
+      {
+        "text": "Over mitt folks jord skal torner og tistler vokse opp, ja, over alle gledens hus i den jublende byen.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«På mitt folks jord skal torner og tistler vokse opp» er naturlig norsk, mens «Over mitt folks jord … vokse opp» er skjevt og kan leses som fortsatt sorg «over» markene.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 23,
@@ -158,7 +174,16 @@
     "bookId": 23,
     "chapterId": 32,
     "verseId": 16,
-    "text": "Rett skal bo i ørkenen, og rettferdighet skal ha sitt hjem i den fruktbare marken."
+    "text": "Rett skal bo i ørkenen, og rettferdighet skal bli boende på den fruktbare marken.",
+    "versions": [
+      {
+        "text": "Rett skal bo i ørkenen, og rettferdighet skal ha sitt hjem i den fruktbare marken.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Bli boende på den fruktbare marken» har riktig preposisjon og gjengir תשב godt, mens «i den fruktbare marken» er klosset og høres ut som nede i jorden.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 23,
@@ -182,6 +207,15 @@
     "bookId": 23,
     "chapterId": 32,
     "verseId": 20,
-    "text": "Salige er dere som sår ved alle vann og lar oksen og eselet gå fritt omkring."
+    "text": "Salige er dere som sår ved alle vann og lar okse og esel gå fritt.",
+    "versions": [
+      {
+        "text": "Salige er dere som sår ved alle vann og lar oksen og eselet gå fritt omkring.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Saligprisningene lyder «Salig(e) er» ellers i boken (30:18 og 56:2), mens resten av endringen er god.",
+        "alternative": true
+      }
+    ]
   }
 ]

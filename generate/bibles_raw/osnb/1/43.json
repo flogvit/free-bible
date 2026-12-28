@@ -9,7 +9,16 @@
     "bookId": 1,
     "chapterId": 43,
     "verseId": 2,
-    "text": "Da de hadde spist opp kornet de hadde hentet fra Egypt, sa faren til dem: «Dra tilbake og kjøp litt mat til oss.»"
+    "text": "Da de hadde spist opp kornet de hadde tatt med fra Egypt, sa faren til dem: «Dra tilbake og kjøp litt mat til oss.»",
+    "versions": [
+      {
+        "text": "Da de hadde spist opp kornet de hadde hentet fra Egypt, sa faren til dem: «Dra tilbake og kjøp litt mat til oss.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«tatt med fra» ligger litt nærmere verbet for å bringe, men «hentet fra» dekker også at kornet ble brakt hjem, og begge er god norsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -216,13 +225,20 @@
     "bookId": 1,
     "chapterId": 43,
     "verseId": 25,
-    "text": "De gjorde gaven klar til Josef kom hjem ved middagstid, for de hadde hørt at de skulle spise måltid der.",
+    "text": "De gjorde gaven klar til Josef kom ved middagstid, for de hadde hørt at de skulle spise der.",
     "versions": [
       {
         "text": "De gjorde gaven klar til Josef kom hjem ved middagstid, for de hadde hørt at de skulle spise der.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske לֶחֶם betyr her 'måltid' (brød/mat). 'Spise der' fungerer, men 'spise måltid der' gjengir det hebraiske uttrykket לֶחֶם mer fullstendig."
+      },
+      {
+        "text": "De gjorde gaven klar til Josef kom hjem ved middagstid, for de hadde hørt at de skulle spise måltid der.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Endringen er god, men «ved middagstid» bør beholdes fordi det viser tilbake til Josefs ord i 43:16.",
+        "alternative": false
       }
     ]
   },

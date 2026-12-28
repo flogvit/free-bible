@@ -9,7 +9,16 @@
     "bookId": 23,
     "chapterId": 49,
     "verseId": 2,
-    "text": "Han gjorde min munn som et skarpt sverd, i skyggen av sin hånd skjulte han meg. Han gjorde meg til en blank pil, i sitt kogger gjemte han meg."
+    "text": "Han gjorde min munn lik et skarpt sverd, i skyggen av sin hånd gjemte han meg. Han gjorde meg til en polert pil, i sitt kogger skjulte han meg.",
+    "versions": [
+      {
+        "text": "Han gjorde min munn som et skarpt sverd, i skyggen av sin hånd skjulte han meg. Han gjorde meg til en blank pil, i sitt kogger gjemte han meg.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «blank pil» og «polert pil» dekker בָּרוּר, og «som» og «lik» gjengir sammenligningen like godt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 23,
@@ -47,7 +56,16 @@
     "bookId": 23,
     "chapterId": 49,
     "verseId": 6,
-    "text": "han sier: «Det er for lite at du er min tjener bare for å gjenreise Jakobs stammer og føre tilbake de bevarte av Israel. Jeg gjør deg til et lys for folkeslagene, så min frelse kan nå til jordens ende.»"
+    "text": "han sier: «Det er for lite at du er min tjener for å gjenreise Jakobs stammer og føre tilbake dem av Israel som er bevart. Jeg gjør deg til et lys for folkeslagene, for at min frelse skal nå til jordens ende.»",
+    "versions": [
+      {
+        "text": "han sier: «Det er for lite at du er min tjener bare for å gjenreise Jakobs stammer og føre tilbake de bevarte av Israel. Jeg gjør deg til et lys for folkeslagene, så min frelse kan nå til jordens ende.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«For at min frelse skal nå» gjengir hensikten klarere enn «så min frelse kan nå», og «bare» står ikke i grunnteksten.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 23,
@@ -164,7 +182,7 @@
     "bookId": 23,
     "chapterId": 49,
     "verseId": 21,
-    "text": "Da skal du si i ditt hjerte: 'Hvem har født meg disse? Jeg var jo barnløs og ufruktbar, landflyktig og fordrevet. Hvem har fostret disse? Se, jeg var igjen alene. Hvor kom disse fra?'»",
+    "text": "Da skal du si i ditt hjerte: 'Hvem har født meg disse? Jeg var barnløs og ufruktbar, landflyktig og forstøtt. Hvem har fostret disse? Se, jeg var igjen alene. Disse – hvor var de?'»",
     "versions": [
       {
         "text": "Da skal du si i ditt hjerte: 'Hvem har født meg disse? Jeg var jo barnløs og ufruktbar, bortført og forstøtt. Hvem har fostret disse? Se, jeg var igjen alene. Hvor kom disse fra?'»",
@@ -177,6 +195,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "Herrens tale, som begynner i vers 15, slutter her, men etter «Hvor kom disse fra?'» manglet det avsluttende anførselstegnet.",
+        "alternative": false
+      },
+      {
+        "text": "Da skal du si i ditt hjerte: 'Hvem har født meg disse? Jeg var jo barnløs og ufruktbar, landflyktig og fordrevet. Hvem har fostret disse? Se, jeg var igjen alene. Hvor kom disse fra?'»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "אֵיפֹה spør hvor de var, slik «hvor var de?» sier, mens «Hvor kom disse fra?» forskyver spørsmålet til opphav.",
         "alternative": false
       }
     ]
@@ -227,6 +252,15 @@
     "bookId": 23,
     "chapterId": 49,
     "verseId": 26,
-    "text": "Jeg lar dine undertrykkere ete sitt eget kjøtt, og av sitt eget blod skal de bli drukne som av vin. Da skal alt kjød kjenne at jeg er Herren, din frelser, og din gjenløser, Jakobs Mektige.»"
+    "text": "Jeg lar dine undertrykkere ete sitt eget kjøtt, og de skal bli drukne av sitt eget blod som av ny vin. Da skal alle mennesker kjenne at jeg, Herren, er din frelser og din gjenløser, Jakobs Mektige.»",
+    "versions": [
+      {
+        "text": "Jeg lar dine undertrykkere ete sitt eget kjøtt, og av sitt eget blod skal de bli drukne som av vin. Da skal alt kjød kjenne at jeg er Herren, din frelser, og din gjenløser, Jakobs Mektige.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "עָסִיס er fersk, søt vin og treffes av «ny vin», mens «vin» mister dette, og «alle mennesker» er klarere norsk enn «alt kjød».",
+        "alternative": false
+      }
+    ]
   }
 ]

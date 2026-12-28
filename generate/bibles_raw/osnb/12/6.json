@@ -21,7 +21,16 @@
     "bookId": 12,
     "chapterId": 6,
     "verseId": 4,
-    "text": "Så gikk han med dem. Da de kom til Jordan, begynte de å hogge ned trær."
+    "text": "Så gikk han med dem. Da de kom til Jordan, hogg de ned trær.",
+    "versions": [
+      {
+        "text": "Så gikk han med dem. Da de kom til Jordan, begynte de å hogge ned trær.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«begynte de å hogge» tolker verbet som en begynnelse, noe neste vers støtter, mens «hogg de ned trær» er mer direkte, og begge er godt norsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 12,
@@ -59,7 +68,16 @@
     "bookId": 12,
     "chapterId": 6,
     "verseId": 9,
-    "text": "Men gudsmannen sendte bud til Israels konge: «Vokt deg for å dra forbi dette stedet, for arameerne har slått leir der.»"
+    "text": "Men gudsmannen sendte bud til Israels konge: «Vokt deg for å dra forbi dette stedet, for arameerne er på vei ned dit.»",
+    "versions": [
+      {
+        "text": "Men gudsmannen sendte bud til Israels konge: «Vokt deg for å dra forbi dette stedet, for arameerne har slått leir der.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten sier at arameerne drar ned, som i «er på vei ned dit», mens «har slått leir der» endrer både handlingen og tidspunktet.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 12,
@@ -218,13 +236,20 @@
     "bookId": 12,
     "chapterId": 6,
     "verseId": 33,
-    "text": "Mens han ennå talte med dem, kom kongen ned til ham og sa: «Se, denne ulykken er fra Herren. Hvorfor skal jeg vente på Herren lenger?»",
+    "text": "Mens han ennå talte med dem, kom budbringeren ned til ham, og kongen sa: «Se, denne ulykken kommer fra Herren. Hvorfor skulle jeg vente på Herren lenger?»",
     "versions": [
       {
         "text": "Mens han ennå talte med dem, kom budbringeren ned til ham. Han sa: «Se, denne ulykken er fra Herren. Hvorfor skal jeg vente på Herren lenger?»",
         "type": "theological",
         "severity": "major",
         "explanation": "Hvem som sier dette i vers 33 er omdiskutert, men המלאך (budbringeren/sendebudet) som 'kom ned' etterfulgt av 'han sa' refererer mest sannsynlig til kongen selv (som fulgte like bak, jf. v.32). Mange oversettelser forstår dette som at det er kongen som kommer og taler. Å skrive 'kongen' gjør det klarere for leseren. Uansett bør det tydeliggjøres at taleren sannsynligvis er kongen, ikke budbringeren."
+      },
+      {
+        "text": "Mens han ennå talte med dem, kom kongen ned til ham og sa: «Se, denne ulykken er fra Herren. Hvorfor skal jeg vente på Herren lenger?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Budbringeren» er riktig, men «han sa» gjør taleren uklar; 7:2 og 7:17 viser at kongen var til stede.",
+        "alternative": false
       }
     ]
   }

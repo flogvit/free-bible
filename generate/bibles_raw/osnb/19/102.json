@@ -27,7 +27,16 @@
     "bookId": 19,
     "chapterId": 102,
     "verseId": 5,
-    "text": "Mitt hjerte er slått og visnet som gress, for jeg har glemt å ete mitt brød."
+    "text": "Mitt hjerte er slått og visnet som gress, for jeg har glemt å spise mitt brød.",
+    "versions": [
+      {
+        "text": "Mitt hjerte er slått og visnet som gress, for jeg har glemt å ete mitt brød.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Begge gjengir מֵאֲכֹל riktig, men «spise mitt brød» er naturlig bokmål, mens «ete» lett virker grovt eller gammelmodig om et menneske.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -77,11 +86,18 @@
     "bookId": 19,
     "chapterId": 102,
     "verseId": 10,
-    "text": "For jeg eter aske som brød og blander min drikk med tårer.",
+    "text": "For jeg spiser aske som brød og blander min drikk med tårer.",
     "versions": [
       {
         "text": "For jeg eter aske som brød og blander min drikk med tårer,",
         "explanation": "Verset avsluttes med komma, men bør ha punktum siden vers 11 starter en ny setning med egen grammatisk struktur ('på grunn av'). Alternativt kan de leses sammen, men da bør strukturen justeres."
+      },
+      {
+        "text": "For jeg eter aske som brød og blander min drikk med tårer.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Meningen er den samme, men «spiser aske» er nøytralt og naturlig bokmål, mens «eter» gir en grov eller gammelmodig tone som grunnteksten ikke har.",
+        "alternative": true
       }
     ]
   },
@@ -221,13 +237,20 @@
     "bookId": 19,
     "chapterId": 102,
     "verseId": 28,
-    "text": "Men du er den samme, og dine år tar aldri slutt.",
+    "text": "Men du er den samme, og dine år tar ikke slutt.",
     "versions": [
       {
         "text": "Men du er den samme, og dine år tar aldri slutt.",
         "type": "grammar",
         "severity": "major",
         "explanation": "Skrivefeil: 'aldri' er korrekt norsk bokmål. Vent – 'aldri' er faktisk korrekt bokmål. La meg se igjen. Nei, 'aldri' er riktig norsk bokmål. Denne er OK."
+      },
+      {
+        "text": "Men du er den samme, og dine år tar aldri slutt.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Tar ikke slutt» er mest ordrett for לֹא יִתָּמּוּ, men «tar aldri slutt» uttrykker den samme uendeligheten og er like naturlig.",
+        "alternative": true
       }
     ]
   },

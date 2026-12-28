@@ -280,13 +280,20 @@
     "bookId": 2,
     "chapterId": 12,
     "verseId": 27,
-    "text": "da skal dere svare: 'Det er et påskeoffer for Herren, han som gikk forbi israelittenes hus i Egypt da han slo egypterne, men sparte våre hus.'» Da bøyde folket seg ned og tilba.",
+    "text": "da skal dere svare: 'Det er et påskeoffer for Herren, han som gikk forbi israelittenes hus i Egypt da han slo egypterne, men berget våre hus.'» Da bøyde folket seg ned og tilba.",
     "versions": [
       {
         "text": "da skal dere svare: 'Det er påskeoffer for Herren, som gikk forbi israelittenes hus i Egypt da han slo egypterne, men sparte våre hus.'» Da bøyde folket seg ned og tilba.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Små forbedringer: 'et påskeoffer' er grammatisk mer korrekt med ubestemt artikkel. 'Han som' gjør det tydeligere at det er Herren som er subjektet."
+      },
+      {
+        "text": "da skal dere svare: 'Det er et påskeoffer for Herren, han som gikk forbi israelittenes hus i Egypt da han slo egypterne, men sparte våre hus.'» Da bøyde folket seg ned og tilba.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Verbet betyr å redde eller fri ut, og det gjengir «berget», mens «sparte» svekker det til å la være å ramme.",
+        "alternative": false
       }
     ]
   },
@@ -370,13 +377,20 @@
     "bookId": 2,
     "chapterId": 12,
     "verseId": 37,
-    "text": "Israelittene brøt opp fra Ramses og dro til Sukkot, omkring seks hundre tusen mann til fots, foruten kvinner og barn.",
+    "text": "Israelittene brøt opp fra Ramses og dro til Sukkot, omkring seks hundre tusen mann til fots, foruten barna.",
     "versions": [
       {
         "text": "Israelittene brøt opp fra Ramses og dro til Sukkot, omkring seks hundre tusen mann til fots, foruten barna.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Hebraisk טַף (taf) refererer til de som er avhengige – kvinner, barn og andre som ikke er stridsdyktige menn (גְּבָרִים). Mange oversettelser presiserer dette. Imidlertid kan 'barn' også forsvares som en snever tolkning av טַף. En mulig forbedring for klarhet."
+      },
+      {
+        "text": "Israelittene brøt opp fra Ramses og dro til Sukkot, omkring seks hundre tusen mann til fots, foruten kvinner og barn.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten nevner bare de små, som i «foruten barna», mens «kvinner og barn» legger til kvinnene.",
+        "alternative": false
       }
     ]
   },
@@ -432,13 +446,20 @@
     "bookId": 2,
     "chapterId": 12,
     "verseId": 46,
-    "text": "Den skal spises i ett og samme hus. Du skal ikke ta noe av kjøttet ut av huset, og dere skal ikke bryte noe ben på det.",
+    "text": "Den skal spises i ett og samme hus. Du skal ikke ta noe av kjøttet med ut av huset, og dere skal ikke bryte noe ben på lammet.",
     "versions": [
       {
         "text": "Den skal spises i ett og samme hus. Du skal ikke ta noe av kjøttet ut av huset, og dere skal ikke bryte noe ben på den.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Pronomenet 'den' i siste ledd refererer til påskelammet (et lam). 'På det' (på lammet/dyret) er mer naturlig norsk enn 'på den'. Alternativt kan 'på det' vise til påskeofferet som noe nøytralt."
+      },
+      {
+        "text": "Den skal spises i ett og samme hus. Du skal ikke ta noe av kjøttet ut av huset, og dere skal ikke bryte noe ben på det.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«på lammet» gir en klar henvisning, mens «ben på det» blir uklart og klønete etter «kjøttet» og «huset».",
+        "alternative": true
       }
     ]
   },

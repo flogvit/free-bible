@@ -67,13 +67,31 @@
     "bookId": 11,
     "chapterId": 4,
     "verseId": 9,
-    "text": "Ben-Deker i Makas, Sjaalbim, Bet-Sjemesj, Elon og Bet-Hanan."
+    "text": "Ben-Deker i Makas, Sjaalbim, Bet-Sjemesj og Elon-Bet-Hanan.",
+    "versions": [
+      {
+        "text": "Ben-Deker i Makas, Sjaalbim, Bet-Sjemesj, Elon og Bet-Hanan.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Hebraisk har ikke noe «og» mellom Elon og Bet-Hanan, så «Elon-Bet-Hanan» følger teksten, mens «Elon og Bet-Hanan» deler navnet i to steder.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 11,
     "chapterId": 4,
     "verseId": 10,
-    "text": "Ben-Hesed i Arubbot. Han hadde også Soko og hele Hefer-landet."
+    "text": "Ben-Hesed i Arubbot. Han hadde Soko og hele Hefer-landet.",
+    "versions": [
+      {
+        "text": "Ben-Hesed i Arubbot. Han hadde også Soko og hele Hefer-landet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Han hadde Soko» svarer til «לו שכה», mens «også» er et tillegg uten dekning i grunnteksten.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 11,
@@ -85,7 +103,16 @@
     "bookId": 11,
     "chapterId": 4,
     "verseId": 12,
-    "text": "Baana, sønn av Ahilud, over Taanak og Megiddo og hele Bet-Sjean som ligger ved Saretan nedenfor Jisreel, fra Bet-Sjean til Abel-Mehola og videre forbi Jokmeam."
+    "text": "Baana, sønn av Ahilud, over Taanak og Megiddo og hele Bet-Sjean, som ligger ved Saretan nedenfor Jisreel, fra Bet-Sjean til Abel-Mehola og videre forbi Jokmeam.",
+    "versions": [
+      {
+        "text": "Baana, sønn av Ahilud, over Taanak og Megiddo og hele Bet-Sjean som ligger ved Saretan nedenfor Jisreel, fra Bet-Sjean til Abel-Mehola og videre forbi Jokmeam.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Kommaet i «hele Bet-Sjean, som ligger ved Saretan» er riktig fordi leddsetningen bare gir tilleggsopplysning om et entydig sted.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 11,
@@ -148,7 +175,7 @@
     "bookId": 11,
     "chapterId": 4,
     "verseId": 20,
-    "text": "Juda og Israel var tallrike som sanden ved havet, i mengde. De spiste og drakk og var glade.",
+    "text": "Juda og Israel var mange, like tallrike som sanden ved havet. De spiste og drakk og var glade.",
     "versions": [
       {
         "text": "Juda og Israel var tallrike som sanden ved havet. De spiste og drakk og var glade.",
@@ -159,6 +186,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "Kommaet etter 'tallrike' bryter den naturlige sammenligningen. Kommaet bør heller plasseres etter 'havet' for å la sammenligningen flyte bedre, med 'i mengde' som en forsterkende tilføyelse."
+      },
+      {
+        "text": "Juda og Israel var tallrike som sanden ved havet, i mengde. De spiste og drakk og var glade.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«mange, like tallrike som sanden ved havet» gjengir både «רבים» og «לרב» flytende, mens det etterhengte «i mengde» er klossete.",
+        "alternative": true
       }
     ]
   }

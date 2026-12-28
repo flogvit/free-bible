@@ -27,13 +27,20 @@
     "bookId": 2,
     "chapterId": 20,
     "verseId": 5,
-    "text": "Du skal ikke tilbe dem og ikke dyrke dem. For jeg, Herren din Gud, er en nidkjær Gud som lar fedrenes synd ramme barna i tredje og fjerde ledd, dem som hater meg,",
+    "text": "Du skal ikke tilbe dem og ikke dyrke dem. For jeg, Herren din Gud, er en nidkjær Gud som lar fedrenes skyld ramme barna i tredje og fjerde ledd av dem som hater meg,",
     "versions": [
       {
         "text": "Du skal ikke tilbe dem og ikke dyrke dem. For jeg, Herren din Gud, er en nidkjær Gud som straffer fedres synd på barn i tredje og fjerde ledd, når de hater meg,",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "The Hebrew לְשֹׂנְאָֽי ('those who hate me') refers to those who hate God, not specifically contingent on timing ('når de hater meg'). 'Dem som hater meg' is more accurate. Also 'fedrenes' is more natural than 'fedres' in modern Norwegian, and 'lar...ramme' is a slightly more precise rendering of פֹּקֵד עֲוֺן...עַל than 'straffer...på'."
+      },
+      {
+        "text": "Du skal ikke tilbe dem og ikke dyrke dem. For jeg, Herren din Gud, er en nidkjær Gud som lar fedrenes synd ramme barna i tredje og fjerde ledd, dem som hater meg,",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «skyld» og «synd» dekker עָוֺן, og både «av dem som hater meg» og «dem som hater meg» er mulige tolkninger av לְשֹׂנְאָי.",
+        "alternative": true
       }
     ]
   },
@@ -47,7 +54,16 @@
     "bookId": 2,
     "chapterId": 20,
     "verseId": 7,
-    "text": "Du skal ikke misbruke Herren din Guds navn, for Herren vil ikke holde den uskyldig som misbruker hans navn."
+    "text": "Du skal ikke misbruke Herren din Guds navn, for Herren vil ikke la den gå fri som misbruker hans navn.",
+    "versions": [
+      {
+        "text": "Du skal ikke misbruke Herren din Guds navn, for Herren vil ikke holde den uskyldig som misbruker hans navn.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«la den gå fri» gjengir יְנַקֶּה på naturlig norsk, mens «holde den uskyldig» er en klosset oversettelseslånt vending.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 2,
@@ -65,7 +81,16 @@
     "bookId": 2,
     "chapterId": 20,
     "verseId": 10,
-    "text": "men den sjuende dagen er sabbat for Herren din Gud. Da skal du ikke gjøre noe arbeid, verken du eller din sønn eller din datter, din tjener eller din tjenestekvinne, din buskap eller den fremmede som bor hos deg."
+    "text": "men den sjuende dagen er sabbat for Herren din Gud. Da skal du ikke gjøre noe arbeid, verken du eller din sønn eller din datter, din tjener eller din tjenestekvinne, din buskap eller den fremmede innenfor dine porter.",
+    "versions": [
+      {
+        "text": "men den sjuende dagen er sabbat for Herren din Gud. Da skal du ikke gjøre noe arbeid, verken du eller din sønn eller din datter, din tjener eller din tjenestekvinne, din buskap eller den fremmede som bor hos deg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«innenfor dine porter» gjengir בִּשְׁעָרֶיךָ, mens «som bor hos deg» mister portene og forskyver meningen mot husstanden.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 2,
@@ -151,7 +176,16 @@
     "bookId": 2,
     "chapterId": 20,
     "verseId": 23,
-    "text": "Dere skal ikke lage dere guder ved siden av meg. Guder av sølv eller guder av gull skal dere ikke lage dere."
+    "text": "Dere skal ikke lage guder ved siden av meg. Guder av sølv eller guder av gull skal dere ikke lage dere.",
+    "versions": [
+      {
+        "text": "Dere skal ikke lage dere guder ved siden av meg. Guder av sølv eller guder av gull skal dere ikke lage dere.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«lage guder ved siden av meg» følger grunnteksten, mens «lage dere guder» legger til et «dere» som først kommer i siste ledd, og gir tung gjentakelse.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 2,

@@ -15,13 +15,20 @@
     "bookId": 24,
     "chapterId": 9,
     "verseId": 3,
-    "text": "Vokt dere for vennen, og stol ikke på noen bror! For hver bror er en bedrager, og hver venn går omkring med sladder.",
+    "text": "Vokt dere, hver for sin venn, og stol ikke på noen bror! For sannelig, hver bror bedrar, og hver venn går omkring med baktalelser.",
     "versions": [
       {
         "text": "Vokt dere for vennen, og stol ikke på noen bror! For hver bror vil bedra som Jakob, og hver venn går omkring med sladder.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske עָקוֹב יַעְקֹב er et ordspill på navnet Jakob (Ya'akov) og verbet 'å bedra/lure' (aqov ya'aqov). 'Vil bedra som Jakob' introduserer en eksplisitt sammenligning med patriarken Jakob som ikke er i originalteksten. Uttrykket betyr snarere 'bedrar fullstendig' eller 'er en ekte bedrager'. Et alternativ som bevarer ordspillet uten å gjøre det til en direkte sammenligning ville vært bedre."
+      },
+      {
+        "text": "Vokt dere for vennen, og stol ikke på noen bror! For hver bror er en bedrager, og hver venn går omkring med sladder.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«hver for sin venn» gjengir אִישׁ מֵרֵעֵהוּ, «sannelig» får fram forsterkningen i עָקוֹב יַעְקֹב, og «baktalelser» treffer רָכִיל bedre enn «sladder».",
+        "alternative": false
       }
     ]
   },
@@ -41,17 +48,33 @@
     "bookId": 24,
     "chapterId": 9,
     "verseId": 6,
-    "text": "Derfor sier Herren over hærskarene: Se, jeg vil smelte dem og prøve dem. For hva annet kan jeg gjøre med mitt folks datter?"
+    "text": "Derfor sier Herren over hærskarene: Se, jeg vil smelte dem og prøve dem. For hvordan skal jeg ellers handle overfor mitt folks datter?",
+    "versions": [
+      {
+        "text": "Derfor sier Herren over hærskarene: Se, jeg vil smelte dem og prøve dem. For hva annet kan jeg gjøre med mitt folks datter?",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«hvordan skal jeg ellers handle overfor» ligger nærmere אֵיךְ אֶעֱשֶׂה מִפְּנֵי enn «hva annet kan jeg gjøre med».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 24,
     "chapterId": 9,
     "verseId": 7,
-    "text": "Tungen deres er en slipt pil, den taler svik. Med munnen taler de fred til sin neste, men i hjertet legger de bakhold.",
+    "text": "Tungen deres er en slipt pil, den taler svik. Med munnen taler de fred til sin neste, men i sitt indre legger de bakhold for ham.",
     "versions": [
       {
         "text": "Tungen deres er en dødelig pil, den taler svik. Med munnen taler de fred til sin neste, men i hjertet legger de bakhold.",
         "explanation": "Det hebraiske חֵץ שָׁחוּט betyr bokstavelig 'en slepen/skjerpet pil'. 'Dødelig' er en tolkende oversettelse, men 'skjerpet' er mer nøyaktig til originalteksten."
+      },
+      {
+        "text": "Tungen deres er en slipt pil, den taler svik. Med munnen taler de fred til sin neste, men i hjertet legger de bakhold.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«i sitt indre» svarer direkte til בְּקִרְבּוֹ, og «for ham» tar vare på suffikset i אָרְבּוֹ, som faller bort i «i hjertet legger de bakhold».",
+        "alternative": true
       }
     ]
   },
@@ -119,7 +142,16 @@
     "bookId": 24,
     "chapterId": 9,
     "verseId": 15,
-    "text": "Jeg vil spre dem blant folkeslag som verken de eller deres fedre har kjent, og jeg vil sende sverdet etter dem til jeg har gjort ende på dem."
+    "text": "Jeg vil spre dem blant folkeslag som verken de eller deres fedre har kjent, og sende sverdet etter dem til jeg har gjort ende på dem.",
+    "versions": [
+      {
+        "text": "Jeg vil spre dem blant folkeslag som verken de eller deres fedre har kjent, og jeg vil sende sverdet etter dem til jeg har gjort ende på dem.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Forskjellen mellom «og jeg vil sende» og «og sende» er bare stilistisk, og begge er god norsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 24,
@@ -195,13 +227,20 @@
     "bookId": 24,
     "chapterId": 9,
     "verseId": 24,
-    "text": "Se, dager kommer, sier Herren, da jeg vil straffe alle som er omskåret, men likevel uomskårne.",
+    "text": "Se, dager kommer, sier Herren, da jeg vil straffe alle som er omskåret og likevel uomskåret:",
     "versions": [
       {
         "text": "Se, dager kommer, sier Herren, da jeg vil straffe alle som er omskåret bare på kroppen:",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske כָּל־מוּל בְּעָרְלָה betyr bokstavelig 'alle omskårne i forhud' – altså de som er omskåret i kjødet men likevel er uomskårne (i hjertet). 'Bare på kroppen' er en tolkende tilføyelse som ikke finnes i originalen. En mer nøyaktig oversettelse bevarer paradokset i uttrykket."
+      },
+      {
+        "text": "Se, dager kommer, sier Herren, da jeg vil straffe alle som er omskåret, men likevel uomskårne.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Lik bøyning av «omskåret» og «uomskåret» er bedre, men kolon trengs fordi 9:25 fortsetter med oppramsingen av folkene.",
+        "alternative": true
       }
     ]
   },

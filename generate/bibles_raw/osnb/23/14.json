@@ -145,19 +145,35 @@
     "bookId": 23,
     "chapterId": 14,
     "verseId": 17,
-    "text": "Han som gjorde verden til en ørken og la byene i grus, som aldri lot sine fanger vende hjem."
+    "text": "Han som gjorde verden til en ørken og rev ned byene der, han som ikke slapp fangene sine hjem?",
+    "versions": [
+      {
+        "text": "Han som gjorde verden til en ørken og la byene i grus, som aldri lot sine fanger vende hjem.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«byene der» tar vare på eiendomsleddet i עריו, og «ikke slapp fangene sine hjem» gjengir לא־פתח nøkternt, mens «aldri lot … vende hjem» forsterker nektelsen og mister bildet av å åpne.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 23,
     "chapterId": 14,
     "verseId": 18,
-    "text": "Alle folkenes konger, alle sammen, ligger med ære, hver i sin grav.",
+    "text": "Alle folkenes konger, alle som en, ligger i ære, hver i sitt gravhus.",
     "versions": [
       {
         "text": "Alle folkenes konger, alle sammen, ligger med ære, hver i sitt gravhus.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "בְּבֵיתוֹ betyr bokstavelig 'i sitt hus', her brukt som metafor for gravsted/grav. 'Gravhus' er et uvanlig norsk ord. 'Grav' er mer naturlig norsk og formidler meningen godt."
+      },
+      {
+        "text": "Alle folkenes konger, alle sammen, ligger med ære, hver i sin grav.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«gravhus» beholder huset i ביתו og viser samtidig at det er en grav, mens «sin grav» mister bildet.",
+        "alternative": false
       }
     ]
   },

@@ -53,7 +53,16 @@
     "bookId": 26,
     "chapterId": 41,
     "verseId": 8,
-    "text": "Jeg så at huset hadde en forhøyning rundt omkring. Sidekamrenes grunnmur var en hel målestang, seks alen til kanten."
+    "text": "Jeg så at huset hadde en forhøyning rundt omkring. Sidekamrenes grunnmur var på en hel målestang, seks alen til kanten.",
+    "versions": [
+      {
+        "text": "Jeg så at huset hadde en forhøyning rundt omkring. Sidekamrenes grunnmur var en hel målestang, seks alen til kanten.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Meningen er den samme, men «var på en hel målestang» er naturlig norsk for mål, mens «grunnmur var en hel målestang» lyder som om muren var selve stangen.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 26,
@@ -180,13 +189,20 @@
     "bookId": 26,
     "chapterId": 41,
     "verseId": 22,
-    "text": "Alteret var av tre, tre alen høyt og to alen langt. Det hadde hjørner, og dets sokkel og vegger var av tre. Han sa til meg: «Dette er bordet som står for Herrens ansikt.»",
+    "text": "Alteret var av tre, tre alen høyt og to alen langt. Det hadde hjørner, og både langsidene og veggene var av tre. Han sa til meg: «Dette er bordet som står for Herrens ansikt.»",
     "versions": [
       {
         "text": "som et alter av tre, tre alen høyt og to alen langt. Det hadde hjørner, og sokkelen og veggene var av tre. Han sa til meg: «Dette er bordet som står for Herrens ansikt.»",
         "type": "error",
         "severity": "major",
         "explanation": "Verset begynner med 'som et alter' men det hebraiske har ingen sammenligningspartikkel – det er en direkte beskrivelse: 'Alteret var av tre'. Også er וְאָרְכּוֹ her bedre forstått som 'dets sokkel/underlag' snarere enn en gjentakelse av 'lengde'. Verset skal stå som en selvstendig setning, ikke knyttet til forrige vers med 'som'."
+      },
+      {
+        "text": "Alteret var av tre, tre alen høyt og to alen langt. Det hadde hjørner, og dets sokkel og vegger var av tre. Han sa til meg: «Dette er bordet som står for Herrens ansikt.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har «אָרְכּוֹ» (lengden), som «langsidene» bevarer, mens «sokkel» bygger på en annen lesemåte enn den hebraiske teksten som er gitt.",
+        "alternative": false
       }
     ]
   },

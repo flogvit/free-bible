@@ -105,7 +105,16 @@
     "bookId": 5,
     "chapterId": 25,
     "verseId": 14,
-    "text": "Du skal ikke ha to slags efa-mål i ditt hus, et stort og et lite."
+    "text": "Du skal ikke ha to slags efa-mål i huset ditt, et stort og et lite.",
+    "versions": [
+      {
+        "text": "Du skal ikke ha to slags efa-mål i ditt hus, et stort og et lite.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Meningen er den samme, men «i huset ditt» er mer naturlig bokmål enn «i ditt hus» og svarer til «i pungen din» i verset foran.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 5,
@@ -141,11 +150,18 @@
     "bookId": 5,
     "chapterId": 25,
     "verseId": 19,
-    "text": "Når Herren din Gud gir deg ro for alle dine fiender rundt omkring, i det landet Herren din Gud gir deg som arv til eiendom, da skal du utslette minnet om Amalek under himmelen. Glem det ikke!",
+    "text": "Når Herren din Gud gir deg ro for alle dine fiender rundt omkring, i det landet Herren din Gud gir deg som arv, så du kan ta det i eie, da skal du utslette minnet om Amalek under himmelen. Du skal ikke glemme det!",
     "versions": [
       {
         "text": "Når Herren din Gud gir deg ro for alle dine fiender rundt omkring, i det landet Herren din Gud gir deg som arv til eiendom, da skal du utslette minnet om Amalek fra jorden under himmelen. Glem det ikke!",
         "explanation": "Hebraisk 'מִתַּחַת הַשָּׁמָיִם' betyr bokstavelig 'fra under himmelen' - 'jorden' er ikke i originalteksten. Det er en idiomatisk frase som betyr 'fra hele verden/overalt'."
+      },
+      {
+        "text": "Når Herren din Gud gir deg ro for alle dine fiender rundt omkring, i det landet Herren din Gud gir deg som arv til eiendom, da skal du utslette minnet om Amalek under himmelen. Glem det ikke!",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«så du kan ta det i eie» gjengir verbet i לְרִשְׁתָּהּ, mens «som arv til eiendom» mister handlingen og blir tungt og dobbelt.",
+        "alternative": false
       }
     ]
   }
