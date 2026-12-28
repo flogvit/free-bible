@@ -431,7 +431,7 @@ Din oppgave er å verifisere:
 - At era er korrekt tidsepoke
 - At lifespan er rimelig
 - At summary er teologisk korrekt, godt formulert og informativt
-- At roles er korrekte og fullstendige
+- At roles er det Bibelen sier om personen. En tom liste er riktig når Bibelen ikke gir noen rolle, og for Gud, engler, Satan og avguder (kind)
 - At family-relasjoner er korrekte (bruk lowercase id-er)
 - At keyEvents er korrekte med riktige bibelreferanser (bookId: GT 1-39, NT 40-66)
 - At fotnoter dekker interessante historiske, arkeologiske, lingvistiske eller teologiske detaljer
@@ -544,7 +544,7 @@ The profile should follow this exact JSON structure:
   "era": "<en av: creation, patriarchs, exodus, conquest, judges, united-kingdom, divided-kingdom, exile, return, intertestamental, jesus, early-church>",
   "lifespan": "<omtrentlig levetid hvis kjent, f.eks. 'ca. 2000 f.Kr.' eller '?'>",
   "summary": "<2-3 setninger som oppsummerer personen og deres betydning>",
-  "roles": [<liste med roller fra: profet, konge, dommer, prest, apostel, disippel, leder, matriark, patriark, martyr, kriger, vismann>],
+  "roles": [<det Bibelen sier at personen var, med det ordet som passer: konge, profet, prest, levitt, dommer, apostel, hærfører, høvding, stamfar, fisker … Tom liste når Bibelen ikke gir noen rolle, som for et navn i en slektstavle>],
   "family": {
     "father": "<fars id eller null>",
     "mother": "<mors id eller null>",
@@ -568,6 +568,8 @@ Important guidelines:
 3. For keyEvents verses, use accurate book IDs: OT books 1-39, NT books 40-66
 4. All descriptions and text should be in Norwegian bokmål
 5. Be historically and biblically accurate
+   - Say only what the verses say. A father in a list did not himself return, build or lead what his descendants did, and two men with one name are two people.
+   - God, angels, Satan and idols are not people: give no roles and no lifespan. Such an article gets a "kind" (god, angel, satan, idol) by hand, see tests/persons-beings.test.ts.
 6. Include both OT and NT references where relevant (e.g., for Abraham include Hebrews references)
 `;
 
