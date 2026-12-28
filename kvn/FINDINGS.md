@@ -121,11 +121,14 @@ The mapper read two things in the mapping files wrongly:
 And these rows pointed at the wrong verse:
 
 - Ps 54 in osnb and 109 others: the title is two verses, but the rows had only the
-  second of them and the text.
+  second of them and the text. osmain 54:1 is therefore three parts, not two: the
+  17 translations without titles have part c, and about 100 with nine verses, which
+  had no rows for the psalm at all, have them now.
 - Ps 13, 51 and 60 in `dnb1978_nb`, `nb88_nb`, `nb94_nn`, `norwegian1938`,
   `norwegian_bgo`: one verse out, as #164 fixed for Bibelselskapet's newer editions.
-- osnb, osnn: Ex 21:36 and 1 Chr 12:40 were divided, though the second half has a
-  verse of its own in osmain; Neh 7:72 and 2 Cor 13:13 lacked their own verse.
+- osnb and those like it (90 and 78 mappings): Ex 21:36 and 1 Chr 12:40 were
+  divided, though the second half has a verse of its own in osmain. osnb, osnn:
+  Neh 7:72 and 2 Cor 13:13 lacked their own verse.
 - The Norwegian editions: Gen 43:1, Num 25:19, 1 Sam 20:43, Neh 7:68–73, Isa 64:1.
   1 Sam 9:9–11 was rotated in all but `dnb2011_nb`, Rom 9 shuffled in `dnb2024_*`.
 - `english_kj`: a psalm without its title is the last part of osmain verse 1, not
