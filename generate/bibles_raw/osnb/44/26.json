@@ -132,7 +132,7 @@
     "bookId": 44,
     "chapterId": 26,
     "verseId": 16,
-    "text": "Men reis deg opp og stå på føttene dine! For jeg har vist meg for deg for å utvelge deg til tjener og vitne, både om det du har sett av meg, og det jeg skal åpenbare for deg.",
+    "text": "Men reis deg og stå på føttene dine! For jeg har vist meg for deg for å utvelge deg til tjener og vitne, både om det du har sett av meg, og om det du skal få se når jeg viser meg for deg.",
     "versions": [
       {
         "text": "'Men reis deg opp og stå på føttene dine! For jeg har vist meg for deg for å utvelge deg til tjener og vitne, både om det du har sett og det jeg skal vise deg.",
@@ -150,6 +150,13 @@
         "severity": "minor",
         "explanation": "Anførselstegnet foran «'Men reis deg opp» åpnet sitatet på nytt midt i en tale som allerede begynte i vers 15.",
         "alternative": false
+      },
+      {
+        "text": "Men reis deg opp og stå på føttene dine! For jeg har vist meg for deg for å utvelge deg til tjener og vitne, både om det du har sett av meg, og det jeg skal åpenbare for deg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«når jeg viser meg for deg» bevarer at Jesus selv skal vise seg (ὀφθήσομαι), mens «det jeg skal åpenbare for deg» forskyver det til at noe annet blir åpenbart.",
+        "alternative": false
       }
     ]
   },
@@ -163,13 +170,20 @@
     "bookId": 44,
     "chapterId": 26,
     "verseId": 18,
-    "text": "for å åpne øynene deres, så de vender seg fra mørke til lys og fra Satans makt til Gud, for at de ved troen på meg skal få tilgivelse for syndene og en arvedel blant dem som er helliget.'",
+    "text": "for å åpne øynene deres, så de vender om fra mørke til lys og fra Satans makt til Gud, for at de skal få tilgivelse for syndene og en arvedel blant dem som er helliget ved troen på meg.'",
     "versions": [
       {
         "text": "for å åpne øynene deres, så de vender seg fra mørke til lys og fra Satans makt til Gud, og ved troen på meg får tilgivelse for syndene og arv sammen med dem som er helliget.'",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Gresk 'κλῆρον' betyr 'arvedel/lodd' snarere enn bare 'arv'. 'En arvedel blant' er mer presist enn 'arv sammen med'. Også 'τοῦ λαβεῖν' (formålsinfinitiv) gjengis bedre med 'for at de skal få' enn det løsere 'og får'."
+      },
+      {
+        "text": "for å åpne øynene deres, så de vender seg fra mørke til lys og fra Satans makt til Gud, for at de ved troen på meg skal få tilgivelse for syndene og en arvedel blant dem som er helliget.'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«helliget ved troen på meg» følger den nære koblingen i ἡγιασμένοις πίστει, mens «ved troen på meg skal få tilgivelse» flytter troen til et annet ledd.",
+        "alternative": false
       }
     ]
   },
@@ -263,13 +277,31 @@
     "bookId": 44,
     "chapterId": 26,
     "verseId": 30,
-    "text": "Da reiste kongen seg, og med ham landshøvdingen og Berenike og de som satt der sammen med dem."
+    "text": "Så reiste de seg, kongen og landshøvdingen og Berenike og de som satt sammen med dem.",
+    "versions": [
+      {
+        "text": "Da reiste kongen seg, og med ham landshøvdingen og Berenike og de som satt der sammen med dem.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Så reiste de seg, kongen og landshøvdingen» og «Da reiste kongen seg, og med ham landshøvdingen» gir samme innhold på god norsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 44,
     "chapterId": 26,
     "verseId": 31,
-    "text": "De trakk seg tilbake og snakket med hverandre og sa: «Denne mannen gjør ikke noe som fortjener død eller lenker.»"
+    "text": "Da de hadde trukket seg tilbake, snakket de med hverandre og sa: «Denne mannen gjør ikke noe som fortjener død eller lenker.»",
+    "versions": [
+      {
+        "text": "De trakk seg tilbake og snakket med hverandre og sa: «Denne mannen gjør ikke noe som fortjener død eller lenker.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«De trakk seg tilbake og snakket» og «Da de hadde trukket seg tilbake, snakket de» gjengir begge partisippet ἀναχωρήσαντες riktig og naturlig.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 44,

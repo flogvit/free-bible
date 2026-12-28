@@ -9,7 +9,16 @@
     "bookId": 59,
     "chapterId": 5,
     "verseId": 2,
-    "text": "Rikdommen deres er råtnet, og klærne deres er blitt møllspist."
+    "text": "Rikdommen deres har råtnet, og klærne deres er møllspist.",
+    "versions": [
+      {
+        "text": "Rikdommen deres er råtnet, og klærne deres er blitt møllspist.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «er møllspist» og «er blitt møllspist» gjengir tilstanden i γέγονεν, og «har/er råtnet» er likeverdige.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 59,
@@ -41,13 +50,20 @@
     "bookId": 59,
     "chapterId": 5,
     "verseId": 5,
-    "text": "Dere har levd i luksus og overflod på jorden. Dere har gjødd hjertene deres for slaktedagen.",
+    "text": "Dere har levd i luksus og overflod på jorden. Dere har fetet opp hjertene deres på slaktedagen.",
     "versions": [
       {
         "text": "Dere har levd i luksus og overflod på jorden. Dere har feitet hjertene deres på slaktedagen.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'Feitet' er et uvanlig ord på norsk. 'Gjødd' er mer idiomatisk og fanger bedre bildet av å fø/gjøde seg opp. Dessuten kan 'ἐν ἡμέρᾳ σφαγῆς' forstås som 'for/til slaktedagen' (dere har gjødd dere selv som dyr klare til slakt), ikke nødvendigvis 'på slaktedagen' som et tidspunkt."
+      },
+      {
+        "text": "Dere har levd i luksus og overflod på jorden. Dere har gjødd hjertene deres for slaktedagen.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«på slaktedagen» gjengir ἐν ἡμέρᾳ σφαγῆς, mens «for slaktedagen» gjør tidspunktet til et formål.",
+        "alternative": false
       }
     ]
   },
@@ -159,11 +175,18 @@
     "bookId": 59,
     "chapterId": 5,
     "verseId": 16,
-    "text": "Bekjenn derfor syndene deres for hverandre og be for hverandre, så dere kan bli helbredet. En rettferdig manns bønn har stor kraft og virkning.",
+    "text": "Bekjenn derfor syndene deres for hverandre og be for hverandre, så dere kan bli helbredet. Bønnen fra en rettferdig er virksom og utretter mye.",
     "versions": [
       {
         "text": "Bekjenn derfor syndene for hverandre og be for hverandre, så dere kan bli helbredet. En rettferdig manns bønn har stor kraft og virkning.",
         "explanation": "Det greske 'τὰς ἁμαρτίας' refererer til deres egne synder. Å legge til 'deres' gjør setningen mer naturlig og tydelig på norsk."
+      },
+      {
+        "text": "Bekjenn derfor syndene deres for hverandre og be for hverandre, så dere kan bli helbredet. En rettferdig manns bønn har stor kraft og virkning.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«er virksom og utretter mye» følger ἐνεργουμένη og πολὺ ἰσχύει tett, mens «manns» er lagt til og snevrer inn δικαίου.",
+        "alternative": false
       }
     ]
   },
@@ -195,11 +218,18 @@
     "bookId": 59,
     "chapterId": 5,
     "verseId": 20,
-    "text": "da skal han vite at den som fører en synder tilbake fra hans villfarende vei, frelser en sjel fra døden og skjuler en mengde synder.",
+    "text": "da skal han vite at den som fører en synder tilbake fra villveien han er på, skal redde hans sjel fra døden og skjule en mengde synder.",
     "versions": [
       {
         "text": "da skal han vite at den som fører en synder tilbake fra hans villfarende vei, skal frelse hans sjel fra døden og skjule en mengde synder.",
         "explanation": "Det greske 'ψυχὴν αὐτοῦ' kan referere til synderens sjel. Oversettelsen 'hans sjel' er korrekt, men bruken av 'skal frelse' og 'skal skjule' (futurum) kan endres til presens 'frelser' og 'skjuler' for bedre flyt ved muntlig lesning, da det greske er i futurum men uttrykker en generell sannhet."
+      },
+      {
+        "text": "da skal han vite at den som fører en synder tilbake fra hans villfarende vei, frelser en sjel fra døden og skjuler en mengde synder.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«redde hans sjel» får med αὐτοῦ og futurum, mens «en sjel» mister eieren og «hans villfarende vei» er klumpete.",
+        "alternative": false
       }
     ]
   }

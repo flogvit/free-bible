@@ -3,7 +3,7 @@
     "bookId": 55,
     "chapterId": 4,
     "verseId": 1,
-    "text": "Jeg formaner deg høytidelig innfor Gud og Kristus Jesus, som skal dømme levende og døde, ved hans komme og hans rike:",
+    "text": "Jeg formaner deg høytidelig innfor Gud og Kristus Jesus, som skal dømme levende og døde, og ved hans komme og hans rike:",
     "versions": [
       {
         "text": "Jeg formaner deg innfor Gud og Kristus Jesus, som skal dømme levende og døde, og ved hans komme og hans rike:",
@@ -14,6 +14,13 @@
         "type": "theological",
         "severity": "major",
         "explanation": "Det greske Διαμαρτύρομαι er et sterkere ord enn vanlig 'formane' – det betyr å vitne høytidelig, å pålegge med stort alvor. 'Formaner deg høytidelig' gjengir denne intensiteten bedre."
+      },
+      {
+        "text": "Jeg formaner deg høytidelig innfor Gud og Kristus Jesus, som skal dømme levende og døde, ved hans komme og hans rike:",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«og ved hans komme» gjengir καὶ og knytter leddet til formaningen, mens «ved hans komme» uten «og» lett leses som tidspunktet for dommen.",
+        "alternative": false
       }
     ]
   },
@@ -21,7 +28,16 @@
     "bookId": 55,
     "chapterId": 4,
     "verseId": 2,
-    "text": "Forkynn ordet, vær klar i tide og utide, overbevis, irettesett og forman med all tålmodighet og lære."
+    "text": "Forkynn ordet, stå klar i tide og utide, overbevis, irettesett og forman med all tålmodighet og undervisning.",
+    "versions": [
+      {
+        "text": "Forkynn ordet, vær klar i tide og utide, overbevis, irettesett og forman med all tålmodighet og lære.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«stå klar» ligger nær ἐπίστηθι, og «undervisning» passer bedre som måte å formane på enn det uklare «med all tålmodighet og lære».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 55,
@@ -63,13 +79,20 @@
     "bookId": 55,
     "chapterId": 4,
     "verseId": 8,
-    "text": "Nå ligger rettferdighetens krans klar for meg, den som Herren, den rettferdige dommer, skal gi meg på den dagen – og ikke bare meg, men alle som har lengtet etter hans komme.",
+    "text": "Nå ligger rettferdighetens krans klar for meg, den som Herren, den rettferdige dommer, skal gi meg på den dagen – og ikke bare meg, men også alle som har elsket hans komme.",
     "versions": [
       {
         "text": "Nå ligger rettferdighetens krans klar for meg, den som Herren, den rettferdige dommer, skal gi meg på den dagen – og ikke bare meg, men alle som har elsket hans komme.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske ἠγαπηκόσι τὴν ἐπιφάνειαν ('elsket hans tilsynekomst') handler om å elske/lengte etter Jesu gjenkomst. 'Lengtet etter' formidler bedre den eskatologiske forventningen som ligger i uttrykket, snarere enn det mer statiske 'elsket'."
+      },
+      {
+        "text": "Nå ligger rettferdighetens krans klar for meg, den som Herren, den rettferdige dommer, skal gi meg på den dagen – og ikke bare meg, men alle som har lengtet etter hans komme.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«men også alle som har elsket» får med både καὶ og ἠγαπηκόσι, mens «lengtet etter» forskyver verbet og «også» mangler.",
+        "alternative": false
       }
     ]
   },
@@ -93,7 +116,7 @@
     "bookId": 55,
     "chapterId": 4,
     "verseId": 10,
-    "text": "For Demas har forlatt meg fordi han fikk kjærlighet til den nåværende verden, og har dratt til Tessalonika. Kreskes har dratt til Galatia, og Titus til Dalmatia.",
+    "text": "For Demas har forlatt meg fordi han elsket den nåværende verden, og har dratt til Tessalonika. Kreskes har dratt til Galatia, Titus til Dalmatia.",
     "versions": [
       {
         "text": "For Demas har forlatt meg fordi han fikk kjærlighet til den nåværende verden, og han har dratt til Tessalonika. Kreskens har dratt til Galatia, og Titus til Dalmatia.",
@@ -104,6 +127,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske καὶ ἐπορεύθη har ikke eget subjektspronomen – subjektet er fortsatt Demas. Å fjerne 'han' gir bedre flyt og unngår å gjenta subjektet unødvendig."
+      },
+      {
+        "text": "For Demas har forlatt meg fordi han fikk kjærlighet til den nåværende verden, og har dratt til Tessalonika. Kreskes har dratt til Galatia, og Titus til Dalmatia.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«fordi han elsket» gjengir ἀγαπήσας enkelt og direkte, mens «fikk kjærlighet til» er en mulig, men tyngre og mer tolkende omskrivning.",
+        "alternative": true
       }
     ]
   },
@@ -111,7 +141,16 @@
     "bookId": 55,
     "chapterId": 4,
     "verseId": 11,
-    "text": "Bare Lukas er hos meg. Ta med deg Markus når du kommer, for han er nyttig for meg i tjenesten."
+    "text": "Bare Lukas er hos meg. Hent Markus og ta ham med deg, for han er nyttig for meg i tjenesten.",
+    "versions": [
+      {
+        "text": "Bare Lukas er hos meg. Ta med deg Markus når du kommer, for han er nyttig for meg i tjenesten.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Hent Markus og ta ham med deg» gjengir både ἀναλαβὼν og ἄγε, mens «når du kommer» er lagt til og hentingen er falt bort.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 55,

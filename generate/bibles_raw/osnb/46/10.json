@@ -96,7 +96,7 @@
     "bookId": 46,
     "chapterId": 10,
     "verseId": 9,
-    "text": "La oss heller ikke friste Kristus, slik noen av dem fristet ham og ble drept av slanger.",
+    "text": "La oss heller ikke sette Kristus på prøve, slik noen av dem gjorde og ble drept av slangene.",
     "versions": [
       {
         "text": "La oss heller ikke friste Kristus, slik noen av dem fristet ham og ble drept av slanger.",
@@ -107,6 +107,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Version history shows this was changed FROM 'La oss heller ikke' TO 'Og la oss ikke' for consistency with v.8. But v.8 was changed in the opposite direction - from 'Og la oss ikke' to 'La oss heller ikke'. So now v.8 says 'La oss heller ikke' while v.9 says 'Og la oss ikke', which is inconsistent. However, since the version history explicitly states the reason was for consistency, and the previous version is listed as 'do not suggest', I will skip this. Actually - the instruction says not to suggest text matching previous versions. 'La oss heller ikke friste Kristus...' IS the previous version. So I must skip this."
+      },
+      {
+        "text": "La oss heller ikke friste Kristus, slik noen av dem fristet ham og ble drept av slanger.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«sette på prøve» treffer ἐκπειράζωμεν, mens «friste» trekker mot å lokke, og «slangene» beholder den bestemte formen som «slanger» mister.",
+        "alternative": false
       }
     ]
   },
@@ -114,11 +121,18 @@
     "bookId": 46,
     "chapterId": 10,
     "verseId": 10,
-    "text": "Og knurr ikke, slik noen av dem knurret og ble drept av ødeleggeren.",
+    "text": "Knurr heller ikke, slik noen av dem gjorde og ble drept av ødeleggeren.",
     "versions": [
       {
         "text": "Knurr heller ikke, slik noen av dem knurret og ble drept av ødeleggeren.",
         "explanation": "For konsistens med de foregående versene og for bedre flyt ved muntlig lesning, bør dette starte med 'Og knurr ikke'."
+      },
+      {
+        "text": "Og knurr ikke, slik noen av dem knurret og ble drept av ødeleggeren.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Knurr heller ikke» gjengir μηδέ bedre enn «Og knurr ikke», og «gjorde» dekker det gjentatte verbet uten tap av mening.",
+        "alternative": true
       }
     ]
   },
@@ -138,7 +152,16 @@
     "bookId": 46,
     "chapterId": 10,
     "verseId": 12,
-    "text": "Derfor, den som tror han står, må passe seg så han ikke faller."
+    "text": "Derfor må den som tror han står, passe på at han ikke faller.",
+    "versions": [
+      {
+        "text": "Derfor, den som tror han står, må passe seg så han ikke faller.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Derfor må den som tror han står» er en hel og naturlig setning, mens «Derfor, den som tror han står, må» har brutt og klossete ordstilling.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 46,
@@ -182,7 +205,16 @@
     "bookId": 46,
     "chapterId": 10,
     "verseId": 17,
-    "text": "Fordi det er ett brød, er vi som er mange, én kropp. For vi har alle del i det ene brødet."
+    "text": "Fordi det er ett brød, er vi én kropp, vi som er mange. For vi har alle del i det ene brødet.",
+    "versions": [
+      {
+        "text": "Fordi det er ett brød, er vi som er mange, én kropp. For vi har alle del i det ene brødet.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«er vi én kropp, vi som er mange» følger grunntekstens rekkefølge og er lett å lese, mens «er vi som er mange, én kropp» er tungt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 46,
@@ -299,7 +331,16 @@
     "bookId": 46,
     "chapterId": 10,
     "verseId": 31,
-    "text": "Enten dere spiser eller drikker eller hva dere enn gjør, gjør alt til Guds ære."
+    "text": "Enten dere altså spiser eller drikker eller hva dere enn gjør, så gjør alt til Guds ære.",
+    "versions": [
+      {
+        "text": "Enten dere spiser eller drikker eller hva dere enn gjør, gjør alt til Guds ære.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«altså» gjengir οὖν og knytter verset til det foregående, mens «Enten dere spiser» uten dette ordet mister slutningen.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 46,

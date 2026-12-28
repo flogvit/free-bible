@@ -23,11 +23,18 @@
     "bookId": 66,
     "chapterId": 14,
     "verseId": 3,
-    "text": "Og de synger det som er en ny sang foran tronen og foran de fire livsvesener og de eldste. Og ingen kunne lære seg sangen unntatt de hundre og førtifire tusen, de som er kjøpt fri fra jorden.",
+    "text": "Og de synger noe som lyder som en ny sang foran tronen og foran de fire livsvesenene og de eldste. Og ingen kunne lære seg sangen unntatt de hundre og førtifire tusen, de som er kjøpt fri fra jorden.",
     "versions": [
       {
         "text": "Og de synger en ny sang foran tronen og foran de fire livsvesener og de eldste. Og ingen kunne lære seg sangen unntatt de hundre og førtifire tusen, de som er kjøpt fri fra jorden.",
         "explanation": "Det greske 'ὡς ᾠδὴν καινὴν' betyr 'som en ny sang' eller 'det som er en ny sang'. Partikkelen 'ὡς' indikerer en sammenligning eller karakterisering som kunne gjenspeiles tydeligere. Imidlertid er den nåværende oversettelsen akseptabel for muntlig lesning."
+      },
+      {
+        "text": "Og de synger det som er en ny sang foran tronen og foran de fire livsvesener og de eldste. Og ingen kunne lære seg sangen unntatt de hundre og førtifire tusen, de som er kjøpt fri fra jorden.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«noe som lyder som en ny sang» bevarer ὡς, mens «det som er en ny sang» gjør sammenligningen til en ren identifikasjon.",
+        "alternative": false
       }
     ]
   },
@@ -73,7 +80,7 @@
     "bookId": 66,
     "chapterId": 14,
     "verseId": 8,
-    "text": "Og en annen engel, den andre, fulgte etter og sa: «Falt, falt er Babylon den store, hun som har gitt alle folkeslag å drikke av sitt horelivs vredesvin.»",
+    "text": "Og en annen engel, den andre, fulgte etter og sa: «Falt, falt er Babylon den store, hun som har gitt alle folkeslag å drikke av vredesvinen fra sitt horeliv.»",
     "versions": [
       {
         "text": "Og en annen engel, den andre, fulgte etter og sa: «Falt, falt er Babylon den store, hun som har gitt alle folkeslag å drikke av sin horelivs vredes-vin.»",
@@ -85,6 +92,13 @@
         "severity": "minor",
         "explanation": "I «sin horelivs vredesvin» hører eiendomsordet til «horeliv», som er intetkjønn. Det skal derfor hete «sitt horelivs».",
         "alternative": false
+      },
+      {
+        "text": "Og en annen engel, den andre, fulgte etter og sa: «Falt, falt er Babylon den store, hun som har gitt alle folkeslag å drikke av sitt horelivs vredesvin.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«vredesvinen fra sitt horeliv» løser opp genitivkjeden forståelig, mens «sitt horelivs vredesvin» er tungt og klumpete.",
+        "alternative": true
       }
     ]
   },
@@ -92,7 +106,16 @@
     "bookId": 66,
     "chapterId": 14,
     "verseId": 9,
-    "text": "Og en annen engel, den tredje, fulgte etter dem og sa med høy røst: «Om noen tilber dyret og dets bilde og tar imot merket på pannen sin eller på hånden sin,"
+    "text": "Og en annen engel, den tredje, fulgte etter dem og sa med høy røst: «Om noen tilber dyret og dets bilde og tar imot et merke på pannen eller på hånden,",
+    "versions": [
+      {
+        "text": "Og en annen engel, den tredje, fulgte etter dem og sa med høy røst: «Om noen tilber dyret og dets bilde og tar imot merket på pannen sin eller på hånden sin,",
+        "type": "error",
+        "severity": "major",
+        "explanation": "χάραγμα står uten artikkel, så «et merke» er rett der «merket» er bestemt, og «på pannen eller på hånden» er mer naturlig enn gjentatt «sin».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 66,
@@ -150,11 +173,18 @@
     "bookId": 66,
     "chapterId": 14,
     "verseId": 15,
-    "text": "Og en annen engel kom ut fra tempelet og ropte med høy røst til ham som satt på skyen: «Send ut sigden din og høst, for timen for å høste er kommet, for jordens grøde er tørket inn.»",
+    "text": "Og en annen engel kom ut fra tempelet og ropte med høy røst til ham som satt på skyen: «Send ut sigden din og høst, for timen for å høste er kommet, for jordens avling er fullmoden.»",
     "versions": [
       {
         "text": "Og en annen engel kom ut fra tempelet og ropte med høy røst til ham som satt på skyen: «Send ut sigden din og høst, for timen for å høste er kommet, for jordens grøde er moden.»",
         "explanation": "Det greske 'ἐξηράνθη' (fra ξηραίνω) betyr 'er tørket' eller 'har visnet', ikke 'er moden'. Dette refererer til at kornet har tørket og er klart for høsting. 'Tørket inn' er mer nøyaktig enn 'moden', selv om 'moden' formidler den generelle meningen."
+      },
+      {
+        "text": "Og en annen engel kom ut fra tempelet og ropte med høy røst til ham som satt på skyen: «Send ut sigden din og høst, for timen for å høste er kommet, for jordens grøde er tørket inn.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "ἐξηράνθη sier her at kornet er tørt og høsteklart, som «fullmoden» får fram, mens «tørket inn» antyder en ødelagt grøde.",
+        "alternative": false
       }
     ]
   },

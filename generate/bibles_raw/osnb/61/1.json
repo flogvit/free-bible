@@ -145,11 +145,18 @@
     "bookId": 61,
     "chapterId": 1,
     "verseId": 16,
-    "text": "For det var ikke kløktig uttenkte myter vi fulgte da vi kunngjorde for dere vår Herre Jesu Kristi kraft og komme, men vi hadde vært øyenvitner til hans storhet.",
+    "text": "For det var ikke snedig uttenkte myter vi fulgte da vi kunngjorde for dere vår Herre Jesu Kristi kraft og komme. Nei, vi hadde vært øyenvitner til hans storhet.",
     "versions": [
       {
         "text": "For det var ikke kløktig uttenkte myter vi fulgte da vi kunngjorde for dere vår Herre Jesu Kristi kraft og komme, men vi var øyenvitner til hans storhet.",
         "explanation": "Gresk γενηθέντες (aorist partisipp) indikerer at de 'ble/hadde blitt' øyenvitner - en handling som skjedde før forkynnelsen. 'Vi hadde vært øyenvitner' gjengir denne tidsfølgen bedre enn 'vi var øyenvitner'."
+      },
+      {
+        "text": "For det var ikke kløktig uttenkte myter vi fulgte da vi kunngjorde for dere vår Herre Jesu Kristi kraft og komme, men vi hadde vært øyenvitner til hans storhet.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Nei, vi hadde vært øyenvitner» gir ἀλλά som en klar motsetning, mens «det var ikke … myter vi fulgte …, men vi hadde vært» henger dårlig sammen syntaktisk.",
+        "alternative": true
       }
     ]
   },
@@ -169,13 +176,20 @@
     "bookId": 61,
     "chapterId": 1,
     "verseId": 18,
-    "text": "Og denne røsten hørte vi komme fra himmelen da vi var sammen med ham på det hellige fjellet.",
+    "text": "Og denne røsten hørte vi selv komme fra himmelen da vi var sammen med ham på det hellige fjellet.",
     "versions": [
       {
         "text": "Denne røsten hørte vi komme fra himmelen da vi var sammen med ham på det hellige fjellet.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Verset begynner med καὶ ('og'), som knytter dette til det foregående og bør gjengis for å bevare tekstflyten."
+      },
+      {
+        "text": "Og denne røsten hørte vi komme fra himmelen da vi var sammen med ham på det hellige fjellet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«hørte vi selv» får fram det trykksterke ἡμεῖς, som går tapt i bare «hørte vi».",
+        "alternative": false
       }
     ]
   },

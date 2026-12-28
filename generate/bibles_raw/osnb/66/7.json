@@ -27,7 +27,16 @@
     "bookId": 66,
     "chapterId": 7,
     "verseId": 4,
-    "text": "Og jeg hørte tallet på dem som var beseglet: hundre og førtifire tusen, beseglet fra alle Israels barns stammer."
+    "text": "Og jeg hørte tallet på dem som var beseglet: hundre og førtifire tusen, beseglet fra alle stammene blant Israels barn.",
+    "versions": [
+      {
+        "text": "Og jeg hørte tallet på dem som var beseglet: hundre og førtifire tusen, beseglet fra alle Israels barns stammer.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«alle stammene blant Israels barn» er klart og ledig, mens den doble genitiven i «alle Israels barns stammer» er tung og kan misforstås.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 66,
@@ -91,7 +100,16 @@
     "bookId": 66,
     "chapterId": 7,
     "verseId": 13,
-    "text": "Da tok en av de eldste til orde og sa til meg: «Disse som er kledd i hvite kapper, hvem er de, og hvor kommer de fra?»"
+    "text": "Da tok en av de eldste til orde og sa til meg: «Disse som er kledd i de hvite kappene, hvem er de, og hvor kom de fra?»",
+    "versions": [
+      {
+        "text": "Da tok en av de eldste til orde og sa til meg: «Disse som er kledd i hvite kapper, hvem er de, og hvor kommer de fra?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«de hvite kappene» og «hvor kom de fra» følger artikkelen og aoristen ἦλθον, mens «hvite kapper» og «kommer de fra» gjør teksten ubestemt og nåtidig.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 66,
@@ -128,11 +146,18 @@
     "bookId": 66,
     "chapterId": 7,
     "verseId": 16,
-    "text": "De skal ikke lenger sulte og ikke lenger tørste, solen skal ikke brenne på dem, og ingen brennende hete.",
+    "text": "De skal ikke sulte mer og ikke tørste mer. Solen skal ikke ramme dem, og heller ikke noen brennende hete.",
     "versions": [
       {
         "text": "De skal ikke lenger sulte og ikke lenger tørste, solen skal ikke falle på dem, og ingen brennende hete.",
         "explanation": "«Solen skal ikke falle på dem» er en svært bokstavelig oversettelse av «πέσῃ ἐπʼ αὐτοὺς ὁ ἥλιος». På norsk er «brenne på» eller «steke på» mer naturlig når det gjelder solens virkning. Betydningen er at solen ikke skal plage dem med sin hete."
+      },
+      {
+        "text": "De skal ikke lenger sulte og ikke lenger tørste, solen skal ikke brenne på dem, og ingen brennende hete.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«ramme dem» ligger nærmere πέσῃ ἐπʼ αὐτούς og passer til både sol og hete, mens «brenne på dem, og ingen brennende hete» er haltende og gjentakende.",
+        "alternative": true
       }
     ]
   },
@@ -140,11 +165,18 @@
     "bookId": 66,
     "chapterId": 7,
     "verseId": 17,
-    "text": "For Lammet midt foran tronen skal være deres hyrde og lede dem til livets vannkilder. Og Gud skal tørke bort hver tåre fra deres øyne.»",
+    "text": "For Lammet midt på tronen skal gjete dem og lede dem til livets vannkilder. Og Gud skal tørke bort hver tåre fra deres øyne.»",
     "versions": [
       {
         "text": "For Lammet som er midt foran tronen, skal være deres hyrde og lede dem til livets vannkilder. Og Gud skal tørke bort hver tåre fra deres øyne.»",
         "explanation": "«Som er» kan fjernes for bedre flyt ved muntlig lesning. Det greske har en enklere konstruksjon uten relativsetning, og «Lammet midt foran tronen» gir naturlig rytme."
+      },
+      {
+        "text": "For Lammet midt foran tronen skal være deres hyrde og lede dem til livets vannkilder. Og Gud skal tørke bort hver tåre fra deres øyne.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«midt på tronen» gjengir ἀνὰ μέσον τοῦ θρόνου som et sted i tronens midte, mens «midt foran tronen» flytter Lammet ut foran den.",
+        "alternative": false
       }
     ]
   }

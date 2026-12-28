@@ -3,11 +3,18 @@
     "bookId": 60,
     "chapterId": 1,
     "verseId": 1,
-    "text": "Peter, Jesu Kristi apostel, til de utvalgte som lever som fremmede, spredt rundt i Pontos, Galatia, Kappadokia, Asia og Bitynia,",
+    "text": "Peter, Jesu Kristi apostel, til de utvalgte som er fremmede og bor spredt i Pontos, Galatia, Kappadokia, Asia og Bitynia,",
     "versions": [
       {
         "text": "Peter, Jesu Kristi apostel, til de utvalgte som lever som fremmede, spredt omkring i Pontos, Galatia, Kappadokia, Asia og Bitynia,",
         "explanation": "«Spredt omkring» er litt tungvint. «Spredt rundt» eller bare «spredt» er mer naturlig moderne norsk."
+      },
+      {
+        "text": "Peter, Jesu Kristi apostel, til de utvalgte som lever som fremmede, spredt rundt i Pontos, Galatia, Kappadokia, Asia og Bitynia,",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«lever som fremmede, spredt rundt i» og «er fremmede og bor spredt i» gjengir begge παρεπιδήμοις διασπορᾶς fullt ut og på god norsk.",
+        "alternative": true
       }
     ]
   },
@@ -15,7 +22,16 @@
     "bookId": 60,
     "chapterId": 1,
     "verseId": 2,
-    "text": "etter Gud Faders forutviten, ved Åndens helliggjørelse, til lydighet og til å bli renset ved Jesu Kristi blod: Må nåde og fred bli gitt dere i rikt mål."
+    "text": "etter det Gud Far visste på forhånd, helliget av Ånden, til lydighet og til å bli stenket med Jesu Kristi blod: Må nåde og fred bli gitt dere i rikt mål.",
+    "versions": [
+      {
+        "text": "etter Gud Faders forutviten, ved Åndens helliggjørelse, til lydighet og til å bli renset ved Jesu Kristi blod: Må nåde og fred bli gitt dere i rikt mål.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«stenket med Jesu Kristi blod» gjengir ῥαντισμόν, mens «renset ved» bytter ut bildet med virkningen.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 60,
@@ -171,7 +187,16 @@
     "bookId": 60,
     "chapterId": 1,
     "verseId": 18,
-    "text": "For dere vet at det ikke var med forgjengelige ting som sølv eller gull dere ble løskjøpt fra det tomme livet dere arvet fra fedrene,"
+    "text": "For dere vet at det ikke var med forgjengelige ting, sølv eller gull, dere ble løskjøpt fra den tomme levemåten dere hadde arvet fra fedrene,",
+    "versions": [
+      {
+        "text": "For dere vet at det ikke var med forgjengelige ting som sølv eller gull dere ble løskjøpt fra det tomme livet dere arvet fra fedrene,",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«den tomme levemåten» treffer ἀναστροφῆς mer presist enn «det tomme livet», som kan forstås som selve livet man arver.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 60,
@@ -230,12 +255,30 @@
     "bookId": 60,
     "chapterId": 1,
     "verseId": 24,
-    "text": "For «alt kjød er som gress, og all dets herlighet som blomsten på gresset. Gresset visner, og blomsten faller av,"
+    "text": "For «alt kjød er som gress, og all dets prakt som blomsten på gresset. Gresset tørker bort, og blomsten faller av,",
+    "versions": [
+      {
+        "text": "For «alt kjød er som gress, og all dets herlighet som blomsten på gresset. Gresset visner, og blomsten faller av,",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«herlighet» og «prakt» dekker begge δόξα, og «visner» og «tørker bort» dekker begge ἐξηράνθη.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 60,
     "chapterId": 1,
     "verseId": 25,
-    "text": "men Herrens ord blir stående til evig tid.» Dette er det ordet som er blitt forkynt for dere i evangeliet."
+    "text": "men Herrens ord består til evig tid.» Dette er det ordet som er forkynt for dere som evangelium.",
+    "versions": [
+      {
+        "text": "men Herrens ord blir stående til evig tid.» Dette er det ordet som er blitt forkynt for dere i evangeliet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«forkynt for dere som evangelium» får fram at ordet selv er det gode budskapet i εὐαγγελισθέν, mens «i evangeliet» gjør evangeliet til stedet der ordet finnes.",
+        "alternative": false
+      }
+    ]
   }
 ]

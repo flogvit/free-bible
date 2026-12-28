@@ -27,7 +27,16 @@
     "bookId": 40,
     "chapterId": 16,
     "verseId": 4,
-    "text": "En ond og utro slekt krever tegn, men den skal ikke få noe annet tegn enn Jonas-tegnet.» Så forlot han dem og gikk bort."
+    "text": "En ond og utro slekt krever tegn, men den skal ikke få noe annet tegn enn Jonas-tegnet.» Så forlot han dem og gikk sin vei.",
+    "versions": [
+      {
+        "text": "En ond og utro slekt krever tegn, men den skal ikke få noe annet tegn enn Jonas-tegnet.» Så forlot han dem og gikk bort.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«gikk sin vei» og «gikk bort» gjengir ἀπῆλθεν like godt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -51,17 +60,33 @@
     "bookId": 40,
     "chapterId": 16,
     "verseId": 7,
-    "text": "De snakket seg imellom og sa: «Det er fordi vi ikke tok med brød.»"
+    "text": "De snakket med hverandre og sa: «Det er fordi vi ikke tok med brød.»",
+    "versions": [
+      {
+        "text": "De snakket seg imellom og sa: «Det er fordi vi ikke tok med brød.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«snakket med hverandre» og «snakket seg imellom» er likeverdige gjengivelser av διελογίζοντο ἐν ἑαυτοῖς.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
     "chapterId": 16,
     "verseId": 8,
-    "text": "Men Jesus visste det og sa: «Hvorfor snakker dere dere imellom om at dere ikke har brød, dere lite troende?",
+    "text": "Men Jesus merket det og sa: «Hvorfor snakker dere med hverandre om at dere ikke tok med brød, dere lite troende?",
     "versions": [
       {
         "text": "Jesus visste det og sa: «Hvorfor snakker dere om at dere ikke har brød, dere lite troende?",
         "explanation": "Originalen har 'δὲ' (men/da) som gir en bedre overgang. Også 'διαλογίζεσθε ἐν ἑαυτοῖς' betyr 'snakker/resonnerer dere imellom' som gir bedre sammenheng med vers 7."
+      },
+      {
+        "text": "Men Jesus visste det og sa: «Hvorfor snakker dere dere imellom om at dere ikke har brød, dere lite troende?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«ikke tok med brød» gjengir ἐλάβετε, mens «ikke har brød» forskyver meningen og «dere dere imellom» er klossete.",
+        "alternative": false
       }
     ]
   },
@@ -173,7 +198,16 @@
     "bookId": 40,
     "chapterId": 16,
     "verseId": 20,
-    "text": "Deretter påla han disiplene ikke å si til noen at han var Messias."
+    "text": "Så ga han disiplene streng beskjed om ikke å si til noen at han var Messias.",
+    "versions": [
+      {
+        "text": "Deretter påla han disiplene ikke å si til noen at han var Messias.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «ga streng beskjed om» og «påla» dekker διεστείλατο, som betyr å gi uttrykkelig påbud.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -197,11 +231,18 @@
     "bookId": 40,
     "chapterId": 16,
     "verseId": 23,
-    "text": "Men han snudde seg og sa til Peter: «Vik bak meg, Satan! Du er en snublestein for meg. Du har ikke tanke for det som Gud vil, bare for det som mennesker vil.»",
+    "text": "Men han snudde seg og sa til Peter: «Vik bak meg, Satan! Du er en snublestein for meg, fordi du ikke har tanke for det som Gud vil, men for det som mennesker vil.»",
     "versions": [
       {
         "text": "Men Jesus snudde seg og sa til Peter: «Vik bak meg, Satan! Du er en snublestein for meg. Du har ikke tanke for det som Gud vil, bare for det som mennesker vil.»",
         "explanation": "Originalen har bare 'ὁ δὲ' (men han), ikke 'Jesus'. Navnet er ikke i grunnteksten her, og å bruke 'han' gir bedre flyt i muntlig lesning siden konteksten er klar."
+      },
+      {
+        "text": "Men han snudde seg og sa til Peter: «Vik bak meg, Satan! Du er en snublestein for meg. Du har ikke tanke for det som Gud vil, bare for det som mennesker vil.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«fordi du ikke har tanke for» bevarer begrunnelsen i ὅτι, mens den andre teksten mister den og legger til «bare».",
+        "alternative": false
       }
     ]
   },

@@ -113,13 +113,20 @@
     "bookId": 66,
     "chapterId": 1,
     "verseId": 12,
-    "text": "Jeg snudde meg for å se hvem det var som talte til meg. Da jeg snudde meg, så jeg sju lysestaker av gull.",
+    "text": "Jeg snudde meg for å se røsten som talte til meg. Da jeg snudde meg, så jeg sju lysestaker av gull.",
     "versions": [
       {
         "text": "Jeg snudde meg for å se røsten som talte til meg. Da jeg snudde meg, så jeg sju lysestaker av gull.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske βλέπειν τὴν φωνήν ('se røsten') er et uvanlig uttrykk. Å 'se røsten' er meningsløst på norsk. Å oversette med 'se hvem det var som talte' formidler meningen naturlig, nemlig at Johannes ville se kilden til røsten."
+      },
+      {
+        "text": "Jeg snudde meg for å se hvem det var som talte til meg. Da jeg snudde meg, så jeg sju lysestaker av gull.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«se røsten som talte» beholder det slående bildet i βλέπειν τὴν φωνήν, mens «hvem det var som talte» mister røsten.",
+        "alternative": false
       }
     ]
   },
@@ -178,7 +185,16 @@
     "bookId": 66,
     "chapterId": 1,
     "verseId": 17,
-    "text": "Da jeg så ham, falt jeg ned for føttene hans som død. Men han la sin høyre hånd på meg og sa: «Frykt ikke! Jeg er den første og den siste,"
+    "text": "Da jeg så ham, falt jeg ned for føttene hans som død. Men han la sin høyre hånd på meg og sa: «Vær ikke redd! Jeg er den første og den siste,",
+    "versions": [
+      {
+        "text": "Da jeg så ham, falt jeg ned for føttene hans som død. Men han la sin høyre hånd på meg og sa: «Frykt ikke! Jeg er den første og den siste,",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Begge dekker Μὴ φοβοῦ, men «Vær ikke redd» er naturlig levende norsk tiltale, mens «Frykt ikke» er stivt og gammelmodig.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 66,

@@ -82,13 +82,22 @@
     "bookId": 43,
     "chapterId": 5,
     "verseId": 11,
-    "text": "Han svarte dem: «Han som gjorde meg frisk, sa til meg: Ta båren din og gå!»"
+    "text": "Men han svarte dem: «Han som gjorde meg frisk, han sa til meg: Ta båren din og gå!»",
+    "versions": [
+      {
+        "text": "Han svarte dem: «Han som gjorde meg frisk, sa til meg: Ta båren din og gå!»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Men han» gjengir motsetningen i ὃς δὲ, og «han sa til meg» får fram det trykksterke ἐκεῖνος, mens «Han svarte» mister begge deler.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
     "chapterId": 5,
     "verseId": 12,
-    "text": "De spurte ham: «Hvem er den mannen som sa til deg: Ta den opp og gå?»",
+    "text": "Da spurte de ham: «Hvem er den mannen som sa til deg: Ta den og gå?»",
     "versions": [
       {
         "text": "De spurte ham: «Hvem er den mannen som sa til deg: Ta båren din og gå?»",
@@ -101,6 +110,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "«Ta opp og gå» manglet objekt, for «ta opp» må på norsk ha med hva som skal tas opp. «Den» viser til båren i vers 11.",
+        "alternative": false
+      },
+      {
+        "text": "De spurte ham: «Hvem er den mannen som sa til deg: Ta den opp og gå?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Da spurte de» gjengir οὖν, som mangler i «De spurte».",
         "alternative": false
       }
     ]
@@ -145,13 +161,22 @@
     "bookId": 43,
     "chapterId": 5,
     "verseId": 18,
-    "text": "Derfor ville jødene enda mer drepe ham, fordi han ikke bare brøt sabbaten, men også kalte Gud sin egen Far og gjorde seg selv lik Gud."
+    "text": "Derfor var jødene enda mer oppsatt på å drepe ham, fordi han ikke bare brøt sabbaten, men også kalte Gud sin egen Far og gjorde seg selv lik Gud.",
+    "versions": [
+      {
+        "text": "Derfor ville jødene enda mer drepe ham, fordi han ikke bare brøt sabbaten, men også kalte Gud sin egen Far og gjorde seg selv lik Gud.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«enda mer oppsatt på å drepe» får fram den aktive streben i ἐζήτουν og er bedre norsk enn det klossete «ville enda mer drepe».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
     "chapterId": 5,
     "verseId": 19,
-    "text": "Jesus svarte og sa til dem: «Sannelig, sannelig, jeg sier dere: Sønnen kan ikke gjøre noe av seg selv, men bare det han ser Faderen gjøre. For det Faderen gjør, det gjør også Sønnen på samme måte.",
+    "text": "Da svarte Jesus og sa til dem: «Sannelig, sannelig, jeg sier dere: Sønnen kan ikke gjøre noe av seg selv, men bare det han ser Faderen gjøre. For det Faderen gjør, det gjør også Sønnen på samme måte.",
     "versions": [
       {
         "text": "Jesus svarte og sa til dem: «Sannelig, sannelig, jeg sier dere: Sønnen kan ikke gjøre noe av seg selv, men bare det han ser Faderen gjøre. For det Faderen gjør, det gjør også Sønnen.",
@@ -162,6 +187,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske 'ὁμοίως' (likeledes, på samme måte) er utelatt i oversettelsen. Dette er et viktig ord som understreker at Sønnen gjør det samme på nøyaktig samme måte – det handler om identisk handling, ikke bare tilsvarende."
+      },
+      {
+        "text": "Jesus svarte og sa til dem: «Sannelig, sannelig, jeg sier dere: Sønnen kan ikke gjøre noe av seg selv, men bare det han ser Faderen gjøre. For det Faderen gjør, det gjør også Sønnen på samme måte.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Da svarte Jesus» gjengir οὖν og knytter svaret til anklagen, mens «Jesus svarte» mister koblingen.",
+        "alternative": false
       }
     ]
   },
@@ -193,7 +225,16 @@
     "bookId": 43,
     "chapterId": 5,
     "verseId": 24,
-    "text": "Sannelig, sannelig, jeg sier dere: Den som hører mitt ord og tror på ham som har sendt meg, har evig liv og kommer ikke for dommen, men er gått over fra døden til livet."
+    "text": "Sannelig, sannelig, jeg sier dere: Den som hører mitt ord og tror ham som har sendt meg, har evig liv og kommer ikke for dommen, men er gått over fra døden til livet.",
+    "versions": [
+      {
+        "text": "Sannelig, sannelig, jeg sier dere: Den som hører mitt ord og tror på ham som har sendt meg, har evig liv og kommer ikke for dommen, men er gått over fra døden til livet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Dativen i πιστεύων τῷ πέμψαντί με betyr å feste lit til det han sier, altså «tror ham», mens «tror på ham» forskyver meningen.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -223,11 +264,18 @@
     "bookId": 43,
     "chapterId": 5,
     "verseId": 29,
-    "text": "og gå ut – de som har gjort det gode, til livets oppstandelse, og de som har gjort det onde, til dommens oppstandelse.",
+    "text": "og komme ut. De som har gjort det gode, skal stå opp til liv, og de som har gjort det onde, skal stå opp til dom.",
     "versions": [
       {
         "text": "og gå ut – de som har gjort det gode, til livets oppstandelse, men de som har gjort det onde, til dommens oppstandelse.",
         "explanation": "Det greske 'δὲ' er her en svak konjunksjon som markerer overgang, ikke sterk motsetning. 'Og' gir bedre flyt ved høytlesning enn 'men', og begge grupper presenteres som parallelle utfall."
+      },
+      {
+        "text": "og gå ut – de som har gjort det gode, til livets oppstandelse, og de som har gjort det onde, til dommens oppstandelse.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«skal stå opp til liv» og «til dom» gir klar mening på norsk, mens «dommens oppstandelse» er en uklar og stiv genitiv.",
+        "alternative": true
       }
     ]
   },
@@ -273,7 +321,16 @@
     "bookId": 43,
     "chapterId": 5,
     "verseId": 34,
-    "text": "Jeg tar ikke imot vitnesbyrd fra mennesker, men jeg sier dette for at dere skal bli frelst."
+    "text": "Selv tar jeg ikke imot vitnesbyrd fra noe menneske, men jeg sier dette for at dere skal bli frelst.",
+    "versions": [
+      {
+        "text": "Jeg tar ikke imot vitnesbyrd fra mennesker, men jeg sier dette for at dere skal bli frelst.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Selv tar jeg ikke imot» får fram det trykksterke ἐγὼ δὲ, og «noe menneske» følger entallet, mens «Jeg tar ikke imot» mister kontrasten.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -285,7 +342,16 @@
     "bookId": 43,
     "chapterId": 5,
     "verseId": 36,
-    "text": "Men jeg har et vitnesbyrd som er større enn det Johannes ga. For de gjerninger Faderen har gitt meg å fullføre – selve gjerningene jeg gjør – de vitner om meg at Faderen har sendt meg."
+    "text": "Men jeg har et vitnesbyrd som er større enn det Johannes ga. For de gjerningene Faderen har gitt meg å fullføre, nettopp de gjerningene jeg gjør, vitner om meg at Faderen har sendt meg.",
+    "versions": [
+      {
+        "text": "Men jeg har et vitnesbyrd som er større enn det Johannes ga. For de gjerninger Faderen har gitt meg å fullføre – selve gjerningene jeg gjør – de vitner om meg at Faderen har sendt meg.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«nettopp de gjerningene jeg gjør, vitner» treffer αὐτὰ τὰ ἔργα og flyter godt, mens «– selve gjerningene jeg gjør – de vitner» er oppstykket og mindre presist.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -297,7 +363,16 @@
     "bookId": 43,
     "chapterId": 5,
     "verseId": 38,
-    "text": "og hans ord blir ikke værende i dere, for dere tror ikke på ham som han har sendt."
+    "text": "og hans ord blir ikke værende i dere, for den han har sendt, ham tror dere ikke.",
+    "versions": [
+      {
+        "text": "og hans ord blir ikke værende i dere, for dere tror ikke på ham som han har sendt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«den han har sendt, ham tror dere ikke» gjengir både dativen og den trykksterke ordstillingen, mens «tror ikke på ham» forskyver meningen.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -357,7 +432,16 @@
     "bookId": 43,
     "chapterId": 5,
     "verseId": 46,
-    "text": "Hadde dere trodd Moses, hadde dere trodd meg, for det var om meg han skrev."
+    "text": "For hvis dere trodde Moses, ville dere tro meg, for det var om meg han skrev.",
+    "versions": [
+      {
+        "text": "Hadde dere trodd Moses, hadde dere trodd meg, for det var om meg han skrev.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For hvis dere trodde» gjengir γὰρ og det nåtidige vilkåret, mens «Hadde dere trodd» utelater γὰρ og trekker det mot fortid.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,

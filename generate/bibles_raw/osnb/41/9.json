@@ -3,13 +3,20 @@
     "bookId": 41,
     "chapterId": 9,
     "verseId": 1,
-    "text": "Han sa til dem: «Sannelig, jeg sier dere: Noen av dem som står her, skal ikke smake døden før de ser Guds rike komme med kraft.»",
+    "text": "Han sa til dem: «Sannelig, jeg sier dere: Noen av dem som står her, skal ikke smake døden før de ser at Guds rike er kommet med kraft.»",
     "versions": [
       {
         "text": "Og han sa til dem: «Sannelig, jeg sier dere: Noen av dem som står her, skal ikke smake døden før de ser Guds rike komme med kraft.»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske καὶ ἔλεγεν αὐτοῖς er en vanlig narrativ innledning. 'Og han sa' er litt tungt på norsk som kapittelstart. 'Han sa' er mer naturlig og flytende som åpning."
+      },
+      {
+        "text": "Han sa til dem: «Sannelig, jeg sier dere: Noen av dem som står her, skal ikke smake døden før de ser Guds rike komme med kraft.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Perfektum partisipp ἐληλυθυῖαν betyr at riket alt er kommet, og det gjengis av «er kommet», mens «komme» gjør det til noe som pågår.",
+        "alternative": false
       }
     ]
   },
@@ -17,7 +24,16 @@
     "bookId": 41,
     "chapterId": 9,
     "verseId": 2,
-    "text": "Seks dager senere tok Jesus med seg Peter, Jakob og Johannes og førte dem opp på et høyt fjell, bare dem alene. Der ble han forvandlet for øynene deres."
+    "text": "Seks dager senere tok Jesus med seg Peter, Jakob og Johannes og førte dem opp på et høyt fjell, der de var helt for seg selv. Og han ble forvandlet for øynene på dem.",
+    "versions": [
+      {
+        "text": "Seks dager senere tok Jesus med seg Peter, Jakob og Johannes og førte dem opp på et høyt fjell, bare dem alene. Der ble han forvandlet for øynene deres.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Første del er bedre nå, men «for øynene på dem» er mer naturlig enn «foran dem» og svarer til 2:12.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 41,
@@ -65,11 +81,18 @@
     "bookId": 41,
     "chapterId": 9,
     "verseId": 8,
-    "text": "Og plutselig, da de så seg omkring, så de ikke lenger noen hos seg uten Jesus alene.",
+    "text": "Og plutselig, da de så seg omkring, så de ikke lenger noen andre hos seg, bare Jesus.",
     "versions": [
       {
         "text": "Og med ett, da de så seg omkring, så de ikke lenger noen hos seg uten Jesus alene.",
         "explanation": "Det greske ἐξάπινα betyr 'plutselig' og er mer presist enn 'med ett'. 'Plutselig' er også mer naturlig i muntlig norsk."
+      },
+      {
+        "text": "Og plutselig, da de så seg omkring, så de ikke lenger noen hos seg uten Jesus alene.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«noen andre hos seg, bare Jesus» er klart og naturlig, mens «uten Jesus alene» er stivt og lett å misforstå.",
+        "alternative": true
       }
     ]
   },
@@ -107,7 +130,16 @@
     "bookId": 41,
     "chapterId": 9,
     "verseId": 13,
-    "text": "Men jeg sier dere: Elia er allerede kommet, og de gjorde med ham som de ville, slik det står skrevet om ham.»"
+    "text": "Men jeg sier dere: Også Elia er kommet, og de gjorde med ham alt de ville, slik det står skrevet om ham.»",
+    "versions": [
+      {
+        "text": "Men jeg sier dere: Elia er allerede kommet, og de gjorde med ham som de ville, slik det står skrevet om ham.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Også Elia» og «alt de ville» gjengir καί og ὅσα, mens «allerede» er lagt til og «som de ville» svekker ὅσα.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 41,
@@ -291,13 +323,20 @@
     "bookId": 41,
     "chapterId": 9,
     "verseId": 33,
-    "text": "De kom til Kapernaum. Da han var inne i huset, spurte han dem: «Hva var det dere diskuterte på veien?»",
+    "text": "De kom til Kapernaum. Vel inne i huset spurte han dem: «Hva var det dere diskuterte på veien?»",
     "versions": [
       {
         "text": "De kom til Kapernaum. Da han var inne i huset, spurte han dem: «Hva var det dere snakket om på veien?»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske διελογίζεσθε (fra dialogizomai) betyr 'drøftet/diskuterte', som er sterkere enn 'snakket om'. I vers 34 brukes også 'diskutert' (διελέχθησαν), så konsistens tilsier 'diskuterte' også her."
+      },
+      {
+        "text": "De kom til Kapernaum. Da han var inne i huset, spurte han dem: «Hva var det dere diskuterte på veien?»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Da han var inne i huset» og «Vel inne i huset» gjengir begge γενόμενος riktig og på god norsk.",
+        "alternative": true
       }
     ]
   },
@@ -317,7 +356,16 @@
     "bookId": 41,
     "chapterId": 9,
     "verseId": 35,
-    "text": "Han satte seg ned, kalte de tolv til seg og sa: «Om noen vil være den første, må han være den siste av alle og tjener for alle.»"
+    "text": "Han satte seg ned, kalte de tolv til seg og sa: «Om noen vil være den første, skal han være den siste av alle og alles tjener.»",
+    "versions": [
+      {
+        "text": "Han satte seg ned, kalte de tolv til seg og sa: «Om noen vil være den første, må han være den siste av alle og tjener for alle.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«skal han være» følger futurum ἔσται tettere enn «må han være», og «alles tjener» er strammere enn «tjener for alle».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 41,
@@ -329,7 +377,16 @@
     "bookId": 41,
     "chapterId": 9,
     "verseId": 37,
-    "text": "«Den som tar imot et slikt lite barn i mitt navn, tar imot meg. Og den som tar imot meg, tar ikke imot meg, men ham som har sendt meg.»"
+    "text": "«Den som tar imot ett slikt lite barn i mitt navn, tar imot meg. Og den som tar imot meg, tar ikke imot meg, men ham som sendte meg.»",
+    "versions": [
+      {
+        "text": "«Den som tar imot et slikt lite barn i mitt navn, tar imot meg. Og den som tar imot meg, tar ikke imot meg, men ham som har sendt meg.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«ett slikt lite barn» får fram tallordet ἕν, som blir borte i «et slikt lite barn».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 41,
@@ -355,7 +412,16 @@
     "bookId": 41,
     "chapterId": 9,
     "verseId": 40,
-    "text": "Den som ikke er mot oss, er for oss."
+    "text": "For den som ikke er mot oss, er for oss.",
+    "versions": [
+      {
+        "text": "Den som ikke er mot oss, er for oss.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For den som» tar med γάρ og begrunnelsen, som mangler når setningen begynner med bare «Den som».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 41,
@@ -367,7 +433,16 @@
     "bookId": 41,
     "chapterId": 9,
     "verseId": 42,
-    "text": "Men den som lokker til fall en av disse små som tror på meg, for ham var det bedre om en kvernstein var hengt om halsen hans og han var kastet i havet."
+    "text": "Men den som får en av disse små som tror på meg, til å falle, for ham var det bedre om en stor kvernstein var hengt om halsen hans og han var kastet i havet.",
+    "versions": [
+      {
+        "text": "Men den som lokker til fall en av disse små som tror på meg, for ham var det bedre om en kvernstein var hengt om halsen hans og han var kastet i havet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«en stor kvernstein» får fram ὀνικός, den store steinen et esel drar, mens «en kvernstein» mister dette.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 41,
@@ -417,7 +492,16 @@
     "bookId": 41,
     "chapterId": 9,
     "verseId": 45,
-    "text": "Og om foten din lokker deg til fall, så hugg den av! Det er bedre for deg å gå halt inn til livet enn å ha begge føtter og bli kastet i Gehenna."
+    "text": "Og om foten din får deg til å falle, så hogg den av! Det er bedre for deg å gå halt inn til livet enn å ha begge føttene og bli kastet i helvete,",
+    "versions": [
+      {
+        "text": "Og om foten din lokker deg til fall, så hugg den av! Det er bedre for deg å gå halt inn til livet enn å ha begge føtter og bli kastet i Gehenna.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Gehenna» bevarer navnet i grunnteksten og «helvete» er lettere å forstå, mens «lokker deg til fall» og «får deg til å falle» begge dekker σκανδαλίζῃ.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 41,
@@ -435,7 +519,16 @@
     "bookId": 41,
     "chapterId": 9,
     "verseId": 47,
-    "text": "Og om øyet ditt lokker deg til fall, så riv det ut! Det er bedre for deg å gå enøyd inn i Guds rike enn å ha begge øyne og bli kastet i Gehenna,"
+    "text": "Og om øyet ditt får deg til å falle, så riv det ut! Det er bedre for deg å gå enøyd inn i Guds rike enn å ha begge øynene og bli kastet i helvete,",
+    "versions": [
+      {
+        "text": "Og om øyet ditt lokker deg til fall, så riv det ut! Det er bedre for deg å gå enøyd inn i Guds rike enn å ha begge øyne og bli kastet i Gehenna,",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Gehenna» er nærmere ordet i grunnteksten og «helvete» lettere å forstå, mens «lokker deg til fall» og «får deg til å falle» er likeverdige.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 41,
@@ -459,13 +552,20 @@
     "bookId": 41,
     "chapterId": 9,
     "verseId": 50,
-    "text": "Salt er godt. Men om saltet mister sin kraft, hvordan skal dere gjøre det salt igjen? Ha salt i dere selv, og hold fred med hverandre!»",
+    "text": "Salt er godt. Men om saltet mister sin kraft, hva skal dere da gjøre det salt med? Ha salt i dere selv, og hold fred med hverandre!»",
     "versions": [
       {
         "text": "Salt er godt. Men om saltet mister sin kraft, hvordan skal dere da få det salt igjen? Ha salt i dere selv, og hold fred med hverandre!»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske ἀρτύσετε betyr 'krydre/gjøre salt igjen' (make salty). 'Få det salt igjen' er akseptabelt, men 'gjøre det salt igjen' er en noe mer presis gjengivelse av det greske verbet og flyter bedre på norsk."
+      },
+      {
+        "text": "Salt er godt. Men om saltet mister sin kraft, hvordan skal dere gjøre det salt igjen? Ha salt i dere selv, og hold fred med hverandre!»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«hva skal dere da gjøre det salt med» er nærmere ἐν τίνι, men «hvordan skal dere gjøre det salt igjen» gir samme mening og flyter lettere.",
+        "alternative": true
       }
     ]
   }

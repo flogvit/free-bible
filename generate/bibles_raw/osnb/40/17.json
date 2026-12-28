@@ -61,19 +61,37 @@
     "bookId": 40,
     "chapterId": 17,
     "verseId": 7,
-    "text": "Men Jesus kom bort til dem, rørte ved dem og sa: «Reis dere, og frykt ikke!»"
+    "text": "Da kom Jesus bort til dem, rørte ved dem og sa: «Reis dere, og frykt ikke!»",
+    "versions": [
+      {
+        "text": "Men Jesus kom bort til dem, rørte ved dem og sa: «Reis dere, og frykt ikke!»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "καί er nøytralt, og både «Men» og «Da» er rimelige overganger etter disiplenes frykt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
     "chapterId": 17,
     "verseId": 8,
-    "text": "Og da de løftet blikket, så de ingen andre enn Jesus alene."
+    "text": "Da de løftet blikket, så de ingen andre enn Jesus alene.",
+    "versions": [
+      {
+        "text": "Og da de løftet blikket, så de ingen andre enn Jesus alene.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Bare «Og» skiller, og det svake δέ kan like gjerne gjengis med «Og da» som med «Da».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
     "chapterId": 17,
     "verseId": 9,
-    "text": "Da de gikk ned fra fjellet, ga Jesus dem dette påbudet: «Fortell ikke noen om dette synet før Menneskesønnen har stått opp fra de døde.»",
+    "text": "Mens de gikk ned fra fjellet, påla Jesus dem dette: «Fortell ingen om dette synet før Menneskesønnen har stått opp fra de døde.»",
     "versions": [
       {
         "text": "Da de gikk ned fra fjellet, ga Jesus dem dette påbudet: «Fortell ikke noen om dette synet før Menneskesønnen er reist opp fra de døde.»",
@@ -84,6 +102,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'Er stått opp' er grammatisk mulig men uvanlig på moderne norsk bokmål. 'Har stått opp' er mer idiomatisk og naturlig i denne konteksten (perfektum med 'ha' som hjelpeverb er standard for de fleste verb på bokmål)."
+      },
+      {
+        "text": "Da de gikk ned fra fjellet, ga Jesus dem dette påbudet: «Fortell ikke noen om dette synet før Menneskesønnen har stått opp fra de døde.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Mens de gikk ned» treffer den pågående handlingen bedre enn «Da», og «Fortell ingen» er bedre norsk enn «Fortell ikke noen».",
+        "alternative": true
       }
     ]
   },
@@ -157,11 +182,18 @@
     "bookId": 40,
     "chapterId": 17,
     "verseId": 17,
-    "text": "Jesus svarte: «Å, du vantro og villfarne slekt! Hvor lenge skal jeg være hos dere? Hvor lenge skal jeg holde ut med dere? Bring ham hit til meg.»",
+    "text": "Jesus svarte: «Å, du vantro og fordervede slekt! Hvor lenge skal jeg være hos dere? Hvor lenge skal jeg holde ut med dere? Bring ham hit til meg.»",
     "versions": [
       {
         "text": "Jesus svarte: «Du vantro og villfarne slekt! Hvor lenge skal jeg være hos dere? Hvor lenge skal jeg holde ut med dere? Bring ham hit til meg.»",
         "explanation": "Det greske 'Ὦ' er et utrop som uttrykker sterk følelse. Å legge til 'Å' på norsk fanger denne emosjonelle tonen bedre og gir mer naturlig muntlig rytme."
+      },
+      {
+        "text": "Jesus svarte: «Å, du vantro og villfarne slekt! Hvor lenge skal jeg være hos dere? Hvor lenge skal jeg holde ut med dere? Bring ham hit til meg.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "διεστραμμένη betyr forvrengt eller fordervet, som «fordervede» dekker, mens «villfarne» svekker det til å ha gått seg vill.",
+        "alternative": false
       }
     ]
   },
@@ -189,7 +221,7 @@
     "bookId": 40,
     "chapterId": 17,
     "verseId": 20,
-    "text": "Han sa til dem: «På grunn av deres svake tro. Sannelig, jeg sier dere: Om dere har tro som et sennepsfrø, kan dere si til dette fjellet: 'Flytt deg herfra dit bort!' – og det skal flytte seg. Ingenting skal være umulig for dere.",
+    "text": "Han sa til dem: «Fordi troen deres er liten. For sannelig, jeg sier dere: Om dere har tro som et sennepsfrø, kan dere si til dette fjellet: 'Flytt deg herfra dit bort!' – og det skal flytte seg. Ingenting skal være umulig for dere.",
     "versions": [
       {
         "text": "Han sa til dem: «På grunn av deres svake tro. Sannelig, jeg sier dere: Om dere har tro som et sennepsfrø, kan dere si til dette fjellet: 'Flytt deg herfra og dit!' – og det skal flytte seg. Ingenting skal være umulig for dere.»",
@@ -201,6 +233,13 @@
         "severity": "minor",
         "explanation": "Anførselstegnet etter «umulig for dere.» avsluttet Jesu tale for tidlig. Talen fortsetter i vers 21.",
         "alternative": false
+      },
+      {
+        "text": "Han sa til dem: «På grunn av deres svake tro. Sannelig, jeg sier dere: Om dere har tro som et sennepsfrø, kan dere si til dette fjellet: 'Flytt deg herfra dit bort!' – og det skal flytte seg. Ingenting skal være umulig for dere.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«troen deres er liten» og «For sannelig» gjengir ὀλιγοπιστία og γάρ, mens «svake tro» forskyver bildet og «Sannelig» mister begrunnelsen.",
+        "alternative": false
       }
     ]
   },
@@ -208,7 +247,7 @@
     "bookId": 40,
     "chapterId": 17,
     "verseId": 21,
-    "text": "Men dette slaget farer ikke ut uten ved bønn og faste.»",
+    "text": "Men dette slaget kommer ikke ut annet enn ved bønn og faste.»",
     "versions": [
       {
         "text": "Men denne arten drives ikke ut uten ved bønn og faste.",
@@ -224,6 +263,13 @@
         "severity": "minor",
         "explanation": "Verset hører med til Jesu tale, men det avsluttende anførselstegnet manglet etter «bønn og faste.»",
         "alternative": false
+      },
+      {
+        "text": "Men dette slaget farer ikke ut uten ved bønn og faste.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Meningen er den samme, men «kommer ikke ut annet enn ved» er klarere norsk enn det klumpete «farer ikke ut uten ved».",
+        "alternative": true
       }
     ]
   },
@@ -261,7 +307,16 @@
     "bookId": 40,
     "chapterId": 17,
     "verseId": 25,
-    "text": "«Jo», svarte han. Da han kom inn i huset, kom Jesus ham i forkjøpet og sa: «Hva mener du, Simon? Hvem er det kongene på jorden krever toll og skatt av – av sine egne sønner eller av de fremmede?»"
+    "text": "«Jo», sa han. Da han kom inn i huset, kom Jesus ham i forkjøpet og sa: «Hva mener du, Simon? Hvem er det kongene på jorden krever toll eller skatt av? Av sine sønner eller av de fremmede?»",
+    "versions": [
+      {
+        "text": "«Jo», svarte han. Da han kom inn i huset, kom Jesus ham i forkjøpet og sa: «Hva mener du, Simon? Hvem er det kongene på jorden krever toll og skatt av – av sine egne sønner eller av de fremmede?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«toll eller skatt» gjengir ἤ riktig, mens «toll og skatt» endrer det og «av – av» er klumpete.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -279,13 +334,20 @@
     "bookId": 40,
     "chapterId": 17,
     "verseId": 27,
-    "text": "Men for at vi ikke skal støte dem, gå til sjøen og kast ut en krok. Ta den første fisken som kommer opp, og når du åpner munnen på den, vil du finne en stater. Ta den og gi dem for meg og deg.»",
+    "text": "Men for at vi ikke skal støte dem, så gå til sjøen og kast ut en krok. Ta den første fisken som kommer opp, og når du åpner munnen på den, vil du finne en stater. Ta den, og gi den til dem for meg og deg.»",
     "versions": [
       {
         "text": "Men for at vi ikke skal støte dem, gå ned til sjøen og kast ut en krok. Ta den første fisken som kommer opp, og når du åpner munnen på den, vil du finne en stater. Ta den og gi dem for meg og deg.»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske 'πορευθεὶς εἰς' betyr simpelthen 'gå til', ikke 'gå ned til'. Verbet inneholder ingen indikasjon om retning nedover. 'Gå til sjøen' er mer nøyaktig og unngår å legge til informasjon som ikke finnes i originalen."
+      },
+      {
+        "text": "Men for at vi ikke skal støte dem, gå til sjøen og kast ut en krok. Ta den første fisken som kommer opp, og når du åpner munnen på den, vil du finne en stater. Ta den og gi dem for meg og deg.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«gi den til dem» sier tydelig hva som gis, mens «gi dem for meg og deg» mangler objekt og lett misforstås.",
+        "alternative": true
       }
     ]
   }

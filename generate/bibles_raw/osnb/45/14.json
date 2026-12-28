@@ -21,13 +21,31 @@
     "bookId": 45,
     "chapterId": 14,
     "verseId": 3,
-    "text": "Den som spiser, skal ikke se ned på den som ikke spiser, og den som ikke spiser, skal ikke dømme den som spiser, for Gud har tatt imot ham."
+    "text": "Den som spiser, skal ikke forakte den som ikke spiser, og den som ikke spiser, skal ikke dømme den som spiser, for Gud har tatt imot ham.",
+    "versions": [
+      {
+        "text": "Den som spiser, skal ikke se ned på den som ikke spiser, og den som ikke spiser, skal ikke dømme den som spiser, for Gud har tatt imot ham.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «se ned på» og «forakte» dekker ἐξουθενείτω, og resten er likt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 45,
     "chapterId": 14,
     "verseId": 4,
-    "text": "Hvem er du som dømmer en annens tjener? Det er for sin egen herre han står eller faller. Og han skal bli stående, for Herren har makt til å holde ham oppe."
+    "text": "Hvem er du som dømmer en annens tjener? Det er for sin egen herre han står eller faller. Men han skal bli stående, for Herren er i stand til å holde ham oppe.",
+    "versions": [
+      {
+        "text": "Hvem er du som dømmer en annens tjener? Det er for sin egen herre han står eller faller. Og han skal bli stående, for Herren har makt til å holde ham oppe.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Men» og «Og» er begge mulige for δέ, og «er i stand til» og «har makt til» dekker begge δυνατεῖ.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 45,
@@ -71,7 +89,16 @@
     "bookId": 45,
     "chapterId": 14,
     "verseId": 10,
-    "text": "Men du, hvorfor dømmer du din bror? Eller du, hvorfor ser du ned på din bror? For vi skal alle stå fram for Guds domstol."
+    "text": "Men du, hvorfor dømmer du din bror? Eller du, hvorfor forakter du din bror? For vi skal alle stå fram for Guds domstol.",
+    "versions": [
+      {
+        "text": "Men du, hvorfor dømmer du din bror? Eller du, hvorfor ser du ned på din bror? For vi skal alle stå fram for Guds domstol.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Forakter» er riktig og svarer til 14:3, men «Eller du også» er stivt og bryter parallellen i spørsmålene.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 45,
@@ -83,11 +110,18 @@
     "bookId": 45,
     "chapterId": 14,
     "verseId": 12,
-    "text": "Altså skal hver enkelt av oss avlegge regnskap for seg selv for Gud.",
+    "text": "Altså skal hver av oss avlegge regnskap for seg selv.",
     "versions": [
       {
         "text": "Altså skal hver enkelt av oss avlegge regnskap for seg selv.",
         "explanation": "Det greske 'δώσει' (skal gi) sammen med konteksten fra vers 11 (innfor Gud) antyder at regnskapet avlegges for Gud. Mange oversettelser inkluderer 'for Gud' her basert på tekstkritiske varianter, og det gir bedre flyt med foregående vers."
+      },
+      {
+        "text": "Altså skal hver enkelt av oss avlegge regnskap for seg selv for Gud.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«for Gud» står ikke i den oppgitte grunnteksten, mens «avlegge regnskap for seg selv» gjengir den fullt ut.",
+        "alternative": false
       }
     ]
   },
@@ -158,7 +192,16 @@
     "bookId": 45,
     "chapterId": 14,
     "verseId": 18,
-    "text": "Den som tjener Kristus på denne måten, er til behag for Gud og respektert av mennesker."
+    "text": "For den som tjener Kristus slik, er til behag for Gud og anerkjent av mennesker.",
+    "versions": [
+      {
+        "text": "Den som tjener Kristus på denne måten, er til behag for Gud og respektert av mennesker.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For den som tjener» bevarer γάρ, som mangler i «Den som tjener», og «anerkjent» treffer δόκιμος bedre enn «respektert».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 45,
@@ -228,6 +271,15 @@
     "bookId": 45,
     "chapterId": 14,
     "verseId": 23,
-    "text": "Men den som tviler og likevel spiser, er fordømt, fordi det ikke skjer i tro. For alt som ikke skjer i tro, er synd."
+    "text": "Men den som tviler, er fordømt hvis han spiser, fordi det ikke skjer av tro. Og alt som ikke skjer av tro, er synd.",
+    "versions": [
+      {
+        "text": "Men den som tviler og likevel spiser, er fordømt, fordi det ikke skjer i tro. For alt som ikke skjer i tro, er synd.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«hvis han spiser», «av tro» og «Og alt» følger ἐάν, ἐκ og δέ, mens «likevel» er lagt til og «For alt» gjør setningen til en begrunnelse.",
+        "alternative": false
+      }
+    ]
   }
 ]

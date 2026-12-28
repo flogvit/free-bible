@@ -68,11 +68,18 @@
     "bookId": 66,
     "chapterId": 13,
     "verseId": 8,
-    "text": "Alle som bor på jorden, skal tilbe det – alle som ikke har fått navnet sitt skrevet i livets bok hos Lammet som ble slaktet fra verdens grunnleggelse.",
+    "text": "Alle som bor på jorden, skal tilbe det – alle som ikke har fått navnet sitt skrevet i livets bok hos Lammet som er slaktet fra verdens grunnleggelse.",
     "versions": [
       {
         "text": "Alle som bor på jorden, skal tilbe det – alle som ikke har fått navnet sitt skrevet i livets bok hos Lammet som ble slaktet, fra verden ble grunnlagt.",
         "explanation": "Frasen 'fra verden ble grunnlagt' er litt klumpete. 'Fra verdens grunnleggelse' er mer naturlig norsk og flyter bedre ved høytlesning, samtidig som det bevarer den teologiske betydningen."
+      },
+      {
+        "text": "Alle som bor på jorden, skal tilbe det – alle som ikke har fått navnet sitt skrevet i livets bok hos Lammet som ble slaktet fra verdens grunnleggelse.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«er slaktet» gjengir perfektum ἐσφαγμένου som en varig tilstand og passer med «fra verdens grunnleggelse», mens «ble slaktet fra» skurrer på norsk.",
+        "alternative": true
       }
     ]
   },
@@ -158,7 +165,16 @@
     "bookId": 66,
     "chapterId": 13,
     "verseId": 16,
-    "text": "Det tvinger alle – små og store, rike og fattige, frie og slaver – til å ta et merke på sin høyre hånd eller på pannen."
+    "text": "Det sørger for at alle – små og store, rike og fattige, frie og slaver – får et merke på sin høyre hånd eller på pannen.",
+    "versions": [
+      {
+        "text": "Det tvinger alle – små og store, rike og fattige, frie og slaver – til å ta et merke på sin høyre hånd eller på pannen.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«sørger for at alle … får et merke» svarer til at merket blir gitt dem, mens «tvinger alle … til å ta» legger til tvang og gjør mottakerne til de handlende.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 66,

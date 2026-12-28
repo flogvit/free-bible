@@ -75,13 +75,20 @@
     "bookId": 41,
     "chapterId": 10,
     "verseId": 9,
-    "text": "Det som Gud har sammenføyd, skal et menneske ikke skille.»",
+    "text": "Derfor skal ikke noe menneske skille det som Gud har sammenføyd.»",
     "versions": [
       {
         "text": "Det som Gud har sammenføyd, skal mennesker ikke skille.»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske 'ἄνθρωπος' er entall (et menneske), ikke flertall (mennesker). Entallsformen understreker at ingen enkeltperson har rett til å skille det Gud har føyd sammen."
+      },
+      {
+        "text": "Det som Gud har sammenføyd, skal et menneske ikke skille.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Derfor» gjengir οὖν, som mangler i «skal et menneske ikke skille».",
+        "alternative": false
       }
     ]
   },
@@ -151,11 +158,18 @@
     "bookId": 41,
     "chapterId": 10,
     "verseId": 17,
-    "text": "Da han gikk ut på veien, kom det en mann løpende. Han falt på kne foran ham og spurte: «Gode mester, hva skal jeg gjøre for å arve evig liv?»",
+    "text": "Da han gikk ut på veien, løp en mann bort til ham, falt på kne foran ham og spurte: «Gode mester, hva skal jeg gjøre for å arve evig liv?»",
     "versions": [
       {
         "text": "Da han gikk ut på veien, kom en mann løpende, falt på kne foran ham og spurte: «Gode mester, hva skal jeg gjøre for å arve evig liv?»",
         "explanation": "For bedre muntlig rytme og flyt kan setningen deles opp. 'Det en mann' er også mer naturlig norsk enn 'en mann' alene i denne konteksten."
+      },
+      {
+        "text": "Da han gikk ut på veien, kom det en mann løpende. Han falt på kne foran ham og spurte: «Gode mester, hva skal jeg gjøre for å arve evig liv?»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«løp en mann bort til ham» får med retningen i προσδραμών, og setningen unngår det uklare «Han falt på kne foran ham».",
+        "alternative": true
       }
     ]
   },
@@ -190,17 +204,33 @@
     "bookId": 41,
     "chapterId": 10,
     "verseId": 20,
-    "text": "Han sa til ham: «Mester, alt dette har jeg holdt fra jeg var ung.»"
+    "text": "Mannen sa til ham: «Mester, alt dette har jeg holdt fra jeg var ung.»",
+    "versions": [
+      {
+        "text": "Han sa til ham: «Mester, alt dette har jeg holdt fra jeg var ung.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Mannen» og «Han» gjengir begge ὁ δέ, og resten er likt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 41,
     "chapterId": 10,
     "verseId": 21,
-    "text": "Jesus så på ham med kjærlighet og sa til ham: «Én ting mangler du: Gå bort, selg alt du eier, og gi det til de fattige. Da skal du ha en skatt i himmelen. Kom så og følg meg!»",
+    "text": "Jesus så på ham og fikk ham kjær, og sa til ham: «Én ting mangler du: Gå bort, selg alt du eier, og gi det til de fattige. Da skal du ha en skatt i himmelen. Kom så og følg meg!»",
     "versions": [
       {
         "text": "Jesus så på ham og fikk ham kjær. Han sa til ham: «Én ting mangler du: Gå bort, selg alt du eier, og gi det til de fattige. Da skal du ha en skatt i himmelen. Kom så og følg meg!»",
         "explanation": "'Fikk ham kjær' kan misforstås som om Jesus ikke hadde kjærlighet til ham før. 'Så på ham med kjærlighet' formidler bedre den umiddelbare, varme følelsen i øyeblikket."
+      },
+      {
+        "text": "Jesus så på ham med kjærlighet og sa til ham: «Én ting mangler du: Gå bort, selg alt du eier, og gi det til de fattige. Da skal du ha en skatt i himmelen. Kom så og følg meg!»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Rett å gjengi kjærligheten med eget verb, men «elsket ham, og han sa til ham» er tungt og litt uklart, og «fikk ham kjær» er mer idiomatisk.",
+        "alternative": false
       }
     ]
   },
@@ -250,7 +280,16 @@
     "bookId": 41,
     "chapterId": 10,
     "verseId": 28,
-    "text": "Peter tok til orde og sa: «Se, vi har forlatt alt og fulgt deg.»"
+    "text": "Peter tok til orde og sa til ham: «Se, vi har forlatt alt og fulgt deg.»",
+    "versions": [
+      {
+        "text": "Peter tok til orde og sa: «Se, vi har forlatt alt og fulgt deg.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«sa til ham» gjengir αὐτῷ, som mangler i «tok til orde og sa».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 41,
@@ -298,13 +337,31 @@
     "bookId": 41,
     "chapterId": 10,
     "verseId": 34,
-    "text": "De skal håne ham og spytte på ham, piske ham og drepe ham. Og tre dager etter skal han oppstå.»"
+    "text": "De skal håne ham og spytte på ham, piske ham og drepe ham. Og etter tre dager skal han oppstå.»",
+    "versions": [
+      {
+        "text": "De skal håne ham og spytte på ham, piske ham og drepe ham. Og tre dager etter skal han oppstå.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«etter tre dager» og «tre dager etter» gir samme tidsangivelse for μετὰ τρεῖς ἡμέρας.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 41,
     "chapterId": 10,
     "verseId": 35,
-    "text": "Jakob og Johannes, sønnene til Sebedeus, kom til ham og sa: «Mester, vi vil at du skal gjøre for oss det vi ber deg om.»"
+    "text": "Jakob og Johannes, sønnene til Sebedeus, kom til ham og sa: «Mester, vi vil at du skal gjøre for oss hva vi enn ber deg om.»",
+    "versions": [
+      {
+        "text": "Jakob og Johannes, sønnene til Sebedeus, kom til ham og sa: «Mester, vi vil at du skal gjøre for oss det vi ber deg om.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«hva vi enn ber deg om» gjengir det ubegrensede ὃ ἐάν, som går tapt i «det vi ber deg om».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 41,
@@ -328,13 +385,22 @@
     "bookId": 41,
     "chapterId": 10,
     "verseId": 39,
-    "text": "«Det kan vi,» sa de. Jesus sa til dem: «Det begeret jeg drikker, skal dere drikke, og den dåpen jeg døpes med, skal dere døpes med."
+    "text": "De sa til ham: «Det kan vi.» Jesus sa til dem: «Det begeret jeg drikker, skal dere drikke, og den dåpen jeg døpes med, skal dere døpes med.",
+    "versions": [
+      {
+        "text": "«Det kan vi,» sa de. Jesus sa til dem: «Det begeret jeg drikker, skal dere drikke, og den dåpen jeg døpes med, skal dere døpes med.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«De sa til ham» gjengir αὐτῷ, som mangler i «sa de».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 41,
     "chapterId": 10,
     "verseId": 40,
-    "text": "Men å sitte ved min høyre eller venstre side er det ikke mitt å gi bort – det gis til dem det er beredt for.»",
+    "text": "Men å sitte ved min høyre eller venstre side er ikke mitt å gi – det gis til dem det er gjort i stand for.»",
     "versions": [
       {
         "text": "Men hvem som skal sitte ved min høyre eller venstre side, er det ikke min sak å avgjøre. Det tilhører dem det er gjort i stand for.»",
@@ -351,6 +417,13 @@
         "type": "error",
         "severity": "major",
         "explanation": "Den nåværende versjonen sier 'min sak å gi' som er nær den andre forkastede versjonen ('min sak å avgjøre'). Det greske 'οὐκ ἔστιν ἐμὸν δοῦναι' er bokstavelig 'er ikke mitt å gi'. I tillegg betyr 'ἀλλʼ οἷς ἡτοίμασται' 'men (det gis) til dem det er beredt for' – ikke 'det tilhører dem'. Det handler om at plassene gis til dem Gud har beredt dem for, ikke at plassene 'tilhører' noen."
+      },
+      {
+        "text": "Men å sitte ved min høyre eller venstre side er det ikke mitt å gi bort – det gis til dem det er beredt for.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«gjort i stand for» og «beredt for» gjengir begge ἡτοίμασται, og «å gi» og «å gi bort» dekker begge δοῦναι.",
+        "alternative": true
       }
     ]
   },
@@ -376,7 +449,7 @@
     "bookId": 41,
     "chapterId": 10,
     "verseId": 43,
-    "text": "Men slik er det ikke blant dere. Den som vil bli stor blant dere, skal være deres tjener,",
+    "text": "Men slik er det ikke blant dere. Nei, den som vil bli stor blant dere, skal være deres tjener,",
     "versions": [
       {
         "text": "Men slik skal det ikke være blant dere. Den som vil bli stor blant dere, skal være deres tjener.",
@@ -384,6 +457,13 @@
         "severity": "major",
         "explanation": "Grunnteksten sier at det «er» ikke slik blant dem (ἐστιν), men «slik skal det ikke være» gjør konstateringen om til et påbud.",
         "alternative": true
+      },
+      {
+        "text": "Men slik er det ikke blant dere. Den som vil bli stor blant dere, skal være deres tjener,",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Nei, den som vil» får fram motsetningen i ἀλλά, som faller bort i «Den som vil».",
+        "alternative": false
       }
     ]
   },
@@ -470,11 +550,18 @@
     "bookId": 41,
     "chapterId": 10,
     "verseId": 52,
-    "text": "Jesus sa til ham: «Gå, din tro har frelst deg.» Straks kunne han se, og han fulgte ham på veien.",
+    "text": "Jesus sa til ham: «Gå, din tro har frelst deg.» Straks kunne han se igjen, og han fulgte ham på veien.",
     "versions": [
       {
         "text": "Jesus sa til ham: «Gå, din tro har frelst deg.» Straks kunne han se, og han fulgte Jesus på veien.",
         "explanation": "The Greek uses the pronoun 'αὐτῷ' (him), not the name 'Jesus'. For oral reading, 'ham' is natural here since the context is clear, and it avoids unnecessary repetition of the name 'Jesus' which doesn't appear in the original at this point."
+      },
+      {
+        "text": "Jesus sa til ham: «Gå, din tro har frelst deg.» Straks kunne han se, og han fulgte ham på veien.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«se igjen» gjengir ἀνέβλεψεν og svarer til mannens bønn, mens «kunne han se» mister at synet kom tilbake.",
+        "alternative": false
       }
     ]
   }

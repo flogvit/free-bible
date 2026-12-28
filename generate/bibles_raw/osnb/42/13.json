@@ -25,7 +25,16 @@
     "bookId": 42,
     "chapterId": 13,
     "verseId": 3,
-    "text": "Nei, sier jeg dere! Men hvis dere ikke omvender dere, skal dere alle gå til grunne på samme måte."
+    "text": "Nei, sier jeg dere! Men hvis dere ikke vender om, skal dere alle gå til grunne på lignende vis.",
+    "versions": [
+      {
+        "text": "Nei, sier jeg dere! Men hvis dere ikke omvender dere, skal dere alle gå til grunne på samme måte.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «på samme måte» og «på lignende vis» dekker ὁμοίως, og «omvender dere» og «vender om» er likeverdige for μετανοῆτε.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -37,11 +46,18 @@
     "bookId": 42,
     "chapterId": 13,
     "verseId": 5,
-    "text": "Nei, sier jeg dere! Men hvis dere ikke omvender dere, skal dere alle gå til grunne på lignende vis.»",
+    "text": "Nei, sier jeg dere! Men hvis dere ikke vender om, skal dere alle gå til grunne på samme måte.»",
     "versions": [
       {
         "text": "Nei, sier jeg dere! Men hvis dere ikke omvender dere, skal dere alle gå til grunne på samme måte.»",
         "explanation": "I vers 3 brukes ὁμοίως ('på samme måte'), mens vers 5 bruker ὡσαύτως ('på lignende vis/likeså'). Det greske skiller mellom disse to ordene, og oversettelsen kunne reflektere denne nyanseforskjellen for å være mer presis."
+      },
+      {
+        "text": "Nei, sier jeg dere! Men hvis dere ikke omvender dere, skal dere alle gå til grunne på lignende vis.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "ὡσαύτως betyr «på samme måte», mens «på lignende vis» svekker likheten.",
+        "alternative": false
       }
     ]
   },
@@ -55,13 +71,31 @@
     "bookId": 42,
     "chapterId": 13,
     "verseId": 7,
-    "text": "Da sa han til gartneren: 'I tre år har jeg nå kommet og lett etter frukt på dette fikentreet uten å finne noe. Hogg det ned! Hvorfor skal det stå her og utarme jorden?'"
+    "text": "Da sa han til vingartneren: 'Se, i tre år har jeg kommet og lett etter frukt på dette fikentreet uten å finne noe. Hogg det ned! Hvorfor skal det i tillegg stå og utarme jorden?'",
+    "versions": [
+      {
+        "text": "Da sa han til gartneren: 'I tre år har jeg nå kommet og lett etter frukt på dette fikentreet uten å finne noe. Hogg det ned! Hvorfor skal det stå her og utarme jorden?'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Endringen er riktig, men «i tillegg» henger løst til slutt og bør flyttes fram.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
     "chapterId": 13,
     "verseId": 8,
-    "text": "Men gartneren svarte: 'Herre, la det stå enda dette året, så skal jeg grave rundt det og gjødsle det."
+    "text": "Men han svarte: 'Herre, la det stå dette året også, til jeg har gravd rundt det og gjødslet det.",
+    "versions": [
+      {
+        "text": "Men gartneren svarte: 'Herre, la det stå enda dette året, så skal jeg grave rundt det og gjødsle det.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«til jeg har gravd» gjengir tidsleddet ἕως ὅτου, mens «så skal jeg grave» gjør det om til et løfte.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -136,7 +170,16 @@
     "bookId": 42,
     "chapterId": 13,
     "verseId": 16,
-    "text": "Men denne kvinnen, en Abrahams datter som Satan har holdt bundet i atten år, skulle ikke hun bli løst fra disse lenkene på sabbatsdagen?»"
+    "text": "Men denne kvinnen, en Abrahams datter som Satan har holdt bundet i hele atten år, skulle ikke hun bli løst fra denne lenken på sabbatsdagen?»",
+    "versions": [
+      {
+        "text": "Men denne kvinnen, en Abrahams datter som Satan har holdt bundet i atten år, skulle ikke hun bli løst fra disse lenkene på sabbatsdagen?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«hele atten år» fanger ettertrykket i ἰδού, og «denne lenken» holder på entallet i δεσμοῦ τούτου.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -178,11 +221,18 @@
     "bookId": 42,
     "chapterId": 13,
     "verseId": 21,
-    "text": "Det ligner en surdeig som en kvinne tok og gjemte i tre mål mel, til alt var gjennomsyret.»",
+    "text": "Det ligner en surdeig som en kvinne tok og gjemte i tre mål mel, til det hele var gjennomsyret.»",
     "versions": [
       {
         "text": "Det ligner en surdeig som en kvinne tok og blandet inn i tre mål mel, til alt var gjennomsyret.»",
         "explanation": "Det greske ἔκρυψεν (ekrypsen) betyr 'gjemte' eller 'skjulte', ikke bare 'blandet inn'. Dette fanger bedre bildet av hvordan surdeigen arbeider usynlig innenfra."
+      },
+      {
+        "text": "Det ligner en surdeig som en kvinne tok og gjemte i tre mål mel, til alt var gjennomsyret.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«det hele» og «alt» gjengir ὅλον like godt.",
+        "alternative": true
       }
     ]
   },
@@ -202,17 +252,33 @@
     "bookId": 42,
     "chapterId": 13,
     "verseId": 24,
-    "text": "«Kjemp for å komme inn gjennom den trange døren! For mange, sier jeg dere, skal forsøke å komme inn, men ikke klare det."
+    "text": "«Kjemp for å komme inn gjennom den trange døren! For mange, sier jeg dere, skal prøve å komme inn, men ikke klare det.",
+    "versions": [
+      {
+        "text": "«Kjemp for å komme inn gjennom den trange døren! For mange, sier jeg dere, skal forsøke å komme inn, men ikke klare det.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«forsøke» og «prøve» er likeverdige for ζητήσουσιν.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
     "chapterId": 13,
     "verseId": 25,
-    "text": "Når husets herre har reist seg og stengt døren, og dere står utenfor og banker på døren og sier: 'Herre, lukk opp for oss!' – da skal han svare: 'Jeg vet ikke hvor dere er fra.'",
+    "text": "Når husets herre har reist seg og stengt døren, og dere blir stående utenfor og banker på døren og sier: 'Herre, lukk opp for oss!' – da skal han svare dere: 'Jeg vet ikke hvor dere er fra.'",
     "versions": [
       {
         "text": "Når husets herre har reist seg og stengt døren, og dere blir stående utenfor og banker på og sier: 'Herre, lukk opp for oss!' – da skal han svare: 'Jeg vet ikke hvor dere er fra.'",
         "explanation": "Det greske har 'κρούειν τὴν θύραν' (banker på døren). 'Blir stående' er også litt tungt; 'står' flyter bedre muntlig."
+      },
+      {
+        "text": "Når husets herre har reist seg og stengt døren, og dere står utenfor og banker på døren og sier: 'Herre, lukk opp for oss!' – da skal han svare: 'Jeg vet ikke hvor dere er fra.'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«svare dere» tar med ὑμῖν, og «blir stående» ligger nærmere ἄρξησθε ἑστάναι enn «står».",
+        "alternative": false
       }
     ]
   },
@@ -234,13 +300,31 @@
     "bookId": 42,
     "chapterId": 13,
     "verseId": 27,
-    "text": "Men han skal svare: 'Jeg vet ikke hvor dere er fra. Gå bort fra meg, alle dere som gjør urett!'"
+    "text": "Men han skal svare dere: 'Jeg vet ikke hvor dere er fra. Gå bort fra meg, alle dere som gjør urett!'",
+    "versions": [
+      {
+        "text": "Men han skal svare: 'Jeg vet ikke hvor dere er fra. Gå bort fra meg, alle dere som gjør urett!'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«svare dere» tar med ὑμῖν, som mangler i det korte «svare».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
     "chapterId": 13,
     "verseId": 28,
-    "text": "Der skal det være gråt og tenners gnissel, når dere ser Abraham, Isak og Jakob og alle profetene i Guds rike, mens dere selv blir kastet utenfor."
+    "text": "Der skal det være gråt og tenners gnissel, når dere ser Abraham, Isak og Jakob og alle profetene i Guds rike, mens dere selv blir kastet ut.",
+    "versions": [
+      {
+        "text": "Der skal det være gråt og tenners gnissel, når dere ser Abraham, Isak og Jakob og alle profetene i Guds rike, mens dere selv blir kastet utenfor.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«kastet ut» er naturlig norsk for ἐκβαλλομένους ἔξω, mens «kastet utenfor» er klossete.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -264,11 +348,18 @@
     "bookId": 42,
     "chapterId": 13,
     "verseId": 32,
-    "text": "Han svarte dem: «Gå og si til den reven: 'Se, jeg driver ut onde ånder og utfører helbredelser i dag og i morgen, og den tredje dagen fullfører jeg mitt verk.'",
+    "text": "Han svarte dem: «Gå og si til den reven: 'Se, jeg driver ut demoner og utfører helbredelser i dag og i morgen, og den tredje dagen er jeg ved målet.'",
     "versions": [
       {
         "text": "Han svarte dem: «Gå og si til den reven: 'Se, jeg driver ut onde ånder og helbreder i dag og i morgen, og den tredje dagen fullfører jeg mitt verk.'",
         "explanation": "Det greske ἰάσεις ἀποτελῶ er mer bokstavelig 'utfører helbredelser' (substantiv + verb), som gir en mer presis gjengivelse og bedre parallell struktur med 'driver ut onde ånder'."
+      },
+      {
+        "text": "Han svarte dem: «Gå og si til den reven: 'Se, jeg driver ut onde ånder og utfører helbredelser i dag og i morgen, og den tredje dagen fullfører jeg mitt verk.'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«er jeg ved målet» gjengir τελειοῦμαι om personen selv, mens «fullfører jeg mitt verk» legger til et objekt.",
+        "alternative": false
       }
     ]
   },
@@ -276,11 +367,18 @@
     "bookId": 42,
     "chapterId": 13,
     "verseId": 33,
-    "text": "Men i dag, i morgen og dagen etter må jeg dra videre, for det går ikke an at en profet går til grunne utenfor Jerusalem.",
+    "text": "Men i dag, i morgen og dagen etter må jeg dra videre, for det kan ikke skje at en profet går til grunne utenfor Jerusalem.",
     "versions": [
       {
         "text": "Men i dag, i morgen og dagen etter må jeg dra videre, for en profet kan ikke miste livet andre steder enn i Jerusalem.",
         "explanation": "ἀπολέσθαι (samme ord som i v.3 og 5 'gå til grunne') og οὐκ ἐνδέχεται ('det er ikke mulig/går ikke an') gir en sterkere formulering. 'Miste livet' er en mildere omskrivning som mister noe av den teologiske tyngden og forbindelsen til de tidligere versene om å 'gå til grunne'."
+      },
+      {
+        "text": "Men i dag, i morgen og dagen etter må jeg dra videre, for det går ikke an at en profet går til grunne utenfor Jerusalem.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«det kan ikke skje» uttrykker umuligheten i οὐκ ἐνδέχεται klart, mens «det går ikke an at en profet går» lyder som en regel og gjentar «går».",
+        "alternative": true
       }
     ]
   },
@@ -288,7 +386,7 @@
     "bookId": 42,
     "chapterId": 13,
     "verseId": 34,
-    "text": "Jerusalem, Jerusalem, du som dreper profetene og steiner dem som er sendt til deg! Hvor ofte har jeg ikke villet samle barna dine, slik en høne samler sitt kull under vingene sine. Men dere ville ikke.",
+    "text": "Jerusalem, Jerusalem, du som dreper profetene og steiner dem som er sendt til deg! Hvor ofte har jeg villet samle barna dine, slik en høne samler kullet sitt under vingene! Men dere ville ikke.",
     "versions": [
       {
         "text": "Jerusalem, Jerusalem, du som dreper profetene og steiner dem som er sendt til deg! Hvor ofte ville jeg ikke samle barna dine, slik en høne samler kyllingene under vingene sine. Men dere ville ikke.",
@@ -306,6 +404,13 @@
         "severity": "minor",
         "explanation": "«sitt kulle» var feil form. En flokk med kyllinger heter «et kull», så det skal stå «sitt kull».",
         "alternative": false
+      },
+      {
+        "text": "Jerusalem, Jerusalem, du som dreper profetene og steiner dem som er sendt til deg! Hvor ofte har jeg ikke villet samle barna dine, slik en høne samler sitt kull under vingene sine. Men dere ville ikke.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Hvor ofte har jeg villet» er entydig som ποσάκις ἠθέλησα, mens «har jeg ikke villet» med punktum kan misforstås og skurrer mot «dere ville ikke».",
+        "alternative": true
       }
     ]
   },
@@ -313,6 +418,15 @@
     "bookId": 42,
     "chapterId": 13,
     "verseId": 35,
-    "text": "Se, huset deres blir forlatt! Jeg sier dere: Dere skal ikke se meg før den tid kommer da dere sier: 'Velsignet være han som kommer i Herrens navn!'»"
+    "text": "Se, huset deres blir overlatt til dere selv. Og jeg sier dere: Dere skal ikke se meg før den tiden kommer da dere sier: 'Velsignet være han som kommer i Herrens navn!'»",
+    "versions": [
+      {
+        "text": "Se, huset deres blir forlatt! Jeg sier dere: Dere skal ikke se meg før den tid kommer da dere sier: 'Velsignet være han som kommer i Herrens navn!'»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«overlatt til dere selv» tar med ὑμῖν, og «Og» gjengir δέ, mens begge deler mangler i «blir forlatt! Jeg sier dere».",
+        "alternative": false
+      }
+    ]
   }
 ]

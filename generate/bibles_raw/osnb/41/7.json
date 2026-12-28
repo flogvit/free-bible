@@ -9,7 +9,16 @@
     "bookId": 41,
     "chapterId": 7,
     "verseId": 2,
-    "text": "De la merke til at noen av disiplene hans spiste brød med urene hender, det vil si uvaskede."
+    "text": "De så at noen av disiplene hans spiste brød med urene hender, det vil si uvaskede.",
+    "versions": [
+      {
+        "text": "De la merke til at noen av disiplene hans spiste brød med urene hender, det vil si uvaskede.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «la merke til at» og «så at» gjengir ἰδόντες riktig, og resten er likt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 41,
@@ -77,7 +86,16 @@
     "bookId": 41,
     "chapterId": 7,
     "verseId": 8,
-    "text": "Dere har forlatt Guds bud og holder fast ved menneskers overlevering.»"
+    "text": "Dere har gitt slipp på Guds bud og holder fast ved menneskers overlevering.»",
+    "versions": [
+      {
+        "text": "Dere har forlatt Guds bud og holder fast ved menneskers overlevering.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Gitt slipp på» gjengir ἀφέντες presist og får fram motsetningen til «holder fast ved», som blir svakere med «forlatt».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 41,
@@ -119,7 +137,16 @@
     "bookId": 41,
     "chapterId": 7,
     "verseId": 13,
-    "text": "Slik setter dere Guds ord ut av kraft ved den overleveringen dere har gitt videre. Og mye annet av samme slag gjør dere.»"
+    "text": "Slik setter dere Guds ord ut av kraft med deres egen overlevering, som dere har gitt videre. Og mye av samme slag gjør dere.»",
+    "versions": [
+      {
+        "text": "Slik setter dere Guds ord ut av kraft ved den overleveringen dere har gitt videre. Og mye annet av samme slag gjør dere.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Deres egen overlevering» tar vare på ὑμῶν, mens «den overleveringen dere har gitt videre» mister at overleveringen er deres.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 41,
@@ -271,11 +298,18 @@
     "bookId": 41,
     "chapterId": 7,
     "verseId": 27,
-    "text": "Men han sa til henne: «La først barna bli mette. Det er ikke rett å ta barnas brød og kaste det til de små hundene.»",
+    "text": "Han sa til henne: «La først barna bli mette, for det er ikke rett å ta barnas brød og kaste det til de små hundene.»",
     "versions": [
       {
         "text": "Men han sa til henne: «La først barna bli mette. Det er ikke rett å ta barnas brød og kaste det til hundene.»",
         "explanation": "Grunnteksten bruker κυναρίοις (diminutiv: små hunder/hvalper), som er mildere enn det vanlige ordet for hunder (κύνες). Dette nyanserer Jesu utsagn og samsvarer med kvinnens svar i vers 28."
+      },
+      {
+        "text": "Men han sa til henne: «La først barna bli mette. Det er ikke rett å ta barnas brød og kaste det til de små hundene.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For det er ikke rett» bevarer begrunnelsen i γάρ, mens «Det er ikke rett» utelater den og «Men» legger til en motsetning for καί.",
+        "alternative": false
       }
     ]
   },
@@ -342,7 +376,16 @@
     "bookId": 41,
     "chapterId": 7,
     "verseId": 34,
-    "text": "Så løftet han blikket mot himmelen, sukket og sa til ham: «Effata!» – det betyr: «Åpne deg!»"
+    "text": "Han så opp mot himmelen, sukket og sa til ham: «Effata!» – det betyr: «Åpne deg!»",
+    "versions": [
+      {
+        "text": "Så løftet han blikket mot himmelen, sukket og sa til ham: «Effata!» – det betyr: «Åpne deg!»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Løftet han blikket mot himmelen» og «så opp mot himmelen» gjengir ἀναβλέψας like godt og er begge god norsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 41,
@@ -366,6 +409,15 @@
     "bookId": 41,
     "chapterId": 7,
     "verseId": 37,
-    "text": "Og de var overvettes forundret og sa: «Alt han har gjort, er godt. Han får de døve til å høre og de stumme til å tale.»"
+    "text": "Og de var over all måte forundret og sa: «Alt han har gjort, er godt gjort. Han får både døve til å høre og stumme til å tale.»",
+    "versions": [
+      {
+        "text": "Og de var overvettes forundret og sa: «Alt han har gjort, er godt. Han får de døve til å høre og de stumme til å tale.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Godt gjort» og «både døve … og stumme» gjengir καλῶς og καὶ … καί, mens «er godt» flytter vekten fra måten til resultatet og «overvettes» er foreldet.",
+        "alternative": false
+      }
+    ]
   }
 ]

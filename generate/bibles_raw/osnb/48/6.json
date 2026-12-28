@@ -69,13 +69,20 @@
     "bookId": 48,
     "chapterId": 6,
     "verseId": 7,
-    "text": "Ta ikke feil! Gud lar seg ikke spotte. For det et menneske sår, skal det også høste.",
+    "text": "La dere ikke villede! Gud lar seg ikke spotte. For det et menneske sår, skal det også høste.",
     "versions": [
       {
         "text": "Ta ikke feil, Gud lar seg ikke spotte. For det et menneske sår, skal det også høste.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Et utropstegn etter 'Ta ikke feil' gir sterkere advarsel, i tråd med imperativformen μὴ πλανᾶσθε, og skaper et naturlig brudd før neste utsagn."
+      },
+      {
+        "text": "Ta ikke feil! Gud lar seg ikke spotte. For det et menneske sår, skal det også høste.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Ta ikke feil» og «La dere ikke villede» dekker begge μὴ πλανᾶσθε, som kan bety både å ta feil og å bli ført vill, og resten er likt.",
+        "alternative": true
       }
     ]
   },
@@ -95,7 +102,16 @@
     "bookId": 48,
     "chapterId": 6,
     "verseId": 9,
-    "text": "La oss ikke bli trette av å gjøre det gode, for når tiden er inne, skal vi høste, bare vi ikke gir opp."
+    "text": "La oss ikke bli trette av å gjøre det gode, for i rette tid skal vi høste, hvis vi ikke gir opp.",
+    "versions": [
+      {
+        "text": "La oss ikke bli trette av å gjøre det gode, for når tiden er inne, skal vi høste, bare vi ikke gir opp.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«når tiden er inne» og «i rette tid» gjengir begge καιρῷ ἰδίῳ, og både «bare vi ikke gir opp» og «hvis vi ikke gir opp» uttrykker vilkåret i μὴ ἐκλυόμενοι.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 48,
@@ -150,11 +166,18 @@
     "bookId": 48,
     "chapterId": 6,
     "verseId": 14,
-    "text": "Men jeg vil aldri rose meg av noe annet enn vår Herre Jesu Kristi kors, ved hvilket verden er korsfestet for meg og jeg for verden.",
+    "text": "Men måtte jeg aldri rose meg av noe annet enn vår Herre Jesu Kristi kors! Gjennom det er verden korsfestet for meg og jeg for verden.",
     "versions": [
       {
         "text": "Men jeg vil aldri rose meg av noe annet enn vår Herre Jesu Kristi kors. Ved det er verden blitt korsfestet for meg, og jeg for verden.",
         "explanation": "Originalen har én sammenhengende setning der 'διʼ οὗ' (ved hvilket/gjennom hvilket) knytter korset direkte til korsfestelsen. Den nåværende oversettelsen bryter setningen og mister denne tette forbindelsen. Alternativt kan 'Ved det korset' brukes for å bevare flyten."
+      },
+      {
+        "text": "Men jeg vil aldri rose meg av noe annet enn vår Herre Jesu Kristi kors, ved hvilket verden er korsfestet for meg og jeg for verden.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«måtte jeg aldri» bevarer ønsket i μὴ γένοιτο, mens «jeg vil aldri» gjør det til et forsett, og «ved hvilket» er stivt norsk.",
+        "alternative": false
       }
     ]
   },

@@ -9,11 +9,18 @@
     "bookId": 42,
     "chapterId": 15,
     "verseId": 2,
-    "text": "Men fariseerne og de skriftlærde murret og sa: «Denne mannen tar imot syndere og spiser sammen med dem.»",
+    "text": "Og både fariseerne og de skriftlærde murret og sa: «Denne mannen tar imot syndere og spiser sammen med dem.»",
     "versions": [
       {
         "text": "Fariseerne og de skriftlærde murret og sa: «Denne mannen tar imot syndere og spiser sammen med dem.»",
         "explanation": "Det greske 'καὶ' i begynnelsen av vers 2 fungerer her som en kontrast til vers 1 (tollere og syndere kom for å høre vs. fariseerne murret). Et 'Men' ville gjøre denne kontrasten tydeligere på norsk."
+      },
+      {
+        "text": "Men fariseerne og de skriftlærde murret og sa: «Denne mannen tar imot syndere og spiser sammen med dem.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Og både … og» gjengir καὶ … τε … καί, mens «Men» legger inn en motsetning som ikke står i teksten.",
+        "alternative": true
       }
     ]
   },
@@ -27,7 +34,7 @@
     "bookId": 42,
     "chapterId": 15,
     "verseId": 4,
-    "text": "«Hvem av dere som har hundre sauer og mister én av dem, vil ikke forlate de nittini i ødemarken og lete etter den som er tapt, til han finner den?",
+    "text": "«Hvem av dere som har hundre sauer og mister én av dem, forlater ikke de nittini i ødemarken og går etter den som er tapt, til han finner den?",
     "versions": [
       {
         "text": "«Om noen av dere har hundre sauer og mister én av dem, vil han ikke da forlate de nittini i ødemarken og lete etter den som er tapt til han finner den?",
@@ -36,6 +43,13 @@
       {
         "text": "«Hvem av dere som har hundre sauer og mister én av dem, vil ikke forlate de nittini i ødemarken og lete etter den som er tapt til han finner den?",
         "explanation": "Det bør være komma før 'til han finner den' for bedre lesbarhet og korrekt norsk tegnsetting ved temporal leddsetning."
+      },
+      {
+        "text": "«Hvem av dere som har hundre sauer og mister én av dem, vil ikke forlate de nittini i ødemarken og lete etter den som er tapt, til han finner den?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«går etter» gjengir πορεύεται ἐπί, mens «lete etter» bytter ut bevegelsen med leting.",
+        "alternative": false
       }
     ]
   },
@@ -153,11 +167,18 @@
     "bookId": 42,
     "chapterId": 15,
     "verseId": 17,
-    "text": "Da kom han til seg selv og sa: 'Hvor mange av min fars leiearbeidere har mat i overflod, mens jeg går her og sulter i hjel!",
+    "text": "Da kom han til seg selv og sa: 'Hvor mange av min fars leiearbeidere har mer enn nok brød, mens jeg dør av sult her!",
     "versions": [
       {
         "text": "Da kom han til seg selv og sa: 'Hvor mange av min fars dagarbeidere har mat i overflod, mens jeg går her og sulter i hjel!",
         "explanation": "Det greske μίσθιοι betyr 'leiearbeidere' eller 'lønnede arbeidere'. 'Dagarbeidere' antyder arbeid bare for én dag, mens 'leiearbeidere' er mer nøytralt og dekker μίσθιοι bedre. Samme ord brukes i vers 19."
+      },
+      {
+        "text": "Da kom han til seg selv og sa: 'Hvor mange av min fars leiearbeidere har mat i overflod, mens jeg går her og sulter i hjel!",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«mer enn nok brød» og «mat i overflod» er begge dekkende, og «dør av sult» og «sulter i hjel» betyr det samme.",
+        "alternative": true
       }
     ]
   },
@@ -171,11 +192,18 @@
     "bookId": 42,
     "chapterId": 15,
     "verseId": 19,
-    "text": "Jeg er ikke lenger verdig til å kalles din sønn. La meg få være som en av leiearbeiderne dine.'",
+    "text": "Jeg er ikke lenger verdig til å bli kalt din sønn. La meg få være som en av leiearbeiderne dine.'",
     "versions": [
       {
         "text": "Jeg er ikke lenger verdig til å kalles din sønn. La meg få være som en av dagarbeiderne dine.'",
         "explanation": "For konsistens med foreslått endring i vers 17, bør μισθίων også her oversettes som 'leiearbeidere'."
+      },
+      {
+        "text": "Jeg er ikke lenger verdig til å kalles din sønn. La meg få være som en av leiearbeiderne dine.'",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«å kalles» og «å bli kalt» er likeverdige passivformer for κληθῆναι.",
+        "alternative": true
       }
     ]
   },
@@ -189,7 +217,16 @@
     "bookId": 42,
     "chapterId": 15,
     "verseId": 21,
-    "text": "Sønnen sa til ham: 'Far, jeg har syndet mot himmelen og mot deg. Jeg er ikke lenger verdig til å kalles din sønn.'"
+    "text": "Sønnen sa til ham: 'Far, jeg har syndet mot himmelen og mot deg. Jeg er ikke lenger verdig til å bli kalt din sønn.'",
+    "versions": [
+      {
+        "text": "Sønnen sa til ham: 'Far, jeg har syndet mot himmelen og mot deg. Jeg er ikke lenger verdig til å kalles din sønn.'",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Bare «å kalles» og «å bli kalt» skiller, og begge gjengir κληθῆναι like godt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -209,7 +246,16 @@
     "bookId": 42,
     "chapterId": 15,
     "verseId": 23,
-    "text": "Hent gjøkalven og slakt den, så vi kan spise og glede oss!"
+    "text": "Hent gjøkalven og slakt den, og la oss spise og feire!",
+    "versions": [
+      {
+        "text": "Hent gjøkalven og slakt den, så vi kan spise og glede oss!",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«la oss spise og feire» bevarer oppfordringen i εὐφρανθῶμεν, mens «så vi kan» gjør den til en hensikt.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -245,7 +291,16 @@
     "bookId": 42,
     "chapterId": 15,
     "verseId": 27,
-    "text": "Tjeneren svarte: 'Broren din er kommet hjem, og faren din har slaktet gjøkalven fordi han har fått ham tilbake i god behold.'"
+    "text": "Tjeneren svarte: 'Broren din er kommet, og faren din har slaktet gjøkalven fordi han har fått ham tilbake i god behold.'",
+    "versions": [
+      {
+        "text": "Tjeneren svarte: 'Broren din er kommet hjem, og faren din har slaktet gjøkalven fordi han har fått ham tilbake i god behold.'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "ἥκει sier bare «er kommet», mens «hjem» er lagt til.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -269,13 +324,20 @@
     "bookId": 42,
     "chapterId": 15,
     "verseId": 30,
-    "text": "Men da denne sønnen din kom, han som har sløst bort formuen din på skjøger, da slaktet du gjøkalven for ham!'",
+    "text": "Men da denne sønnen din kom, han som har spist opp eiendommen din sammen med skjøger, da slaktet du gjøkalven for ham!'",
     "versions": [
       {
         "text": "Men når denne sønnen din kommer, han som har sløst bort formuen din på skjøger, da slakter du gjøkalven for ham!'",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Det greske ὅτε med aorist (ἦλθεν, ἔθυσας) angir en bestemt hendelse i fortid. 'Når ... kommer ... slakter du' er presens/fremtid, men dette er noe som allerede har skjedd. Det bør være 'da ... kom ... slaktet du' i fortid."
+      },
+      {
+        "text": "Men da denne sønnen din kom, han som har sløst bort formuen din på skjøger, da slaktet du gjøkalven for ham!'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«spist opp … sammen med skjøger» bevarer bildet i καταφαγών og μετά, mens «sløst bort … på skjøger» mister bildet og endrer forholdet.",
+        "alternative": false
       }
     ]
   },

@@ -15,11 +15,18 @@
     "bookId": 40,
     "chapterId": 18,
     "verseId": 2,
-    "text": "Da kalte han til seg et barn og stilte det midt iblant dem,",
+    "text": "Han kalte til seg et barn, stilte det midt iblant dem",
     "versions": [
       {
         "text": "Da kalte han til seg et barn og stilte det midt iblant dem",
         "explanation": "For bedre flyt mot vers 3 bør det være komma etter setningen, da vers 3 fortsetter med 'og sa'. Dette skaper en naturlig overgang i muntlig opplesning."
+      },
+      {
+        "text": "Da kalte han til seg et barn og stilte det midt iblant dem,",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Da kalte han … og stilte» og «Han kalte …, stilte» gir samme handling, og begge lar setningen fortsette naturlig i neste vers.",
+        "alternative": true
       }
     ]
   },
@@ -51,7 +58,16 @@
     "bookId": 40,
     "chapterId": 18,
     "verseId": 5,
-    "text": "Og den som tar imot et slikt barn i mitt navn, tar imot meg."
+    "text": "Og den som tar imot ett slikt barn i mitt navn, tar imot meg.",
+    "versions": [
+      {
+        "text": "Og den som tar imot et slikt barn i mitt navn, tar imot meg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«ett slikt barn» bevarer tallordet ἕν, mens «et slikt barn» bare leses som ubestemt artikkel.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -89,7 +105,7 @@
     "bookId": 40,
     "chapterId": 18,
     "verseId": 8,
-    "text": "Om hånden eller foten din fører deg til fall, hugg den av og kast den fra deg. Det er bedre for deg å gå lemlestet eller halt inn til livet enn å ha begge hender og begge føtter og bli kastet i den evige ild.",
+    "text": "Om hånden eller foten din fører deg til fall, hugg den av og kast den fra deg. Det er bedre for deg å gå lemlestet eller halt inn til livet enn å ha begge hender eller begge føtter og bli kastet i den evige ild.",
     "versions": [
       {
         "text": "Om din hånd eller fot fører deg til fall, hogg den av og kast den fra deg. Det er bedre for deg å gå lemlestet eller halt inn til livet enn å ha begge hender eller begge føtter og bli kastet i den evige ild.",
@@ -100,6 +116,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Verbet 'hogge' i imperativ bør være 'hugg' (som i 'hugg av'), ikke 'hogg'. 'Hugg' er korrekt imperativform på moderne norsk bokmål."
+      },
+      {
+        "text": "Om hånden eller foten din fører deg til fall, hugg den av og kast den fra deg. Det er bedre for deg å gå lemlestet eller halt inn til livet enn å ha begge hender og begge føtter og bli kastet i den evige ild.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har ἤ, altså «begge hender eller begge føtter», mens «begge hender og begge føtter» gjør alternativet til en sum.",
+        "alternative": false
       }
     ]
   },
@@ -155,7 +178,16 @@
     "bookId": 40,
     "chapterId": 18,
     "verseId": 13,
-    "text": "Og om han finner den, sannelig, jeg sier dere: Da gleder han seg mer over den ene enn over de nittini som ikke gikk seg vill."
+    "text": "Og om han finner den, sannelig, jeg sier dere: Da gleder han seg mer over den ene enn over de nittini som ikke har gått seg vill.",
+    "versions": [
+      {
+        "text": "Og om han finner den, sannelig, jeg sier dere: Da gleder han seg mer over den ene enn over de nittini som ikke gikk seg vill.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«ikke har gått seg vill» svarer til perfektum i πεπλανημένοις og passer til presens «gleder», mens «gikk» bryter tidsrammen.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -175,13 +207,20 @@
     "bookId": 40,
     "chapterId": 18,
     "verseId": 15,
-    "text": "Om din bror synder mot deg, gå til ham og tal ham til rette på tomannshånd. Hører han på deg, har du vunnet din bror tilbake.",
+    "text": "Hvis din bror synder mot deg, så gå og tal ham til rette på tomannshånd. Hører han på deg, har du vunnet din bror.",
     "versions": [
       {
         "text": "Om din bror synder mot deg, gå da og tal ham til rette på tomannshånd. Hører han på deg, har du vunnet din bror tilbake.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske 'ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου' innebærer at man skal gå til vedkommende. 'Gå da og tal ham til rette' er akseptabelt, men 'gå til ham og tal ham til rette' formidler tydeligere det personlige møtet som teksten forutsetter."
+      },
+      {
+        "text": "Om din bror synder mot deg, gå til ham og tal ham til rette på tomannshånd. Hører han på deg, har du vunnet din bror tilbake.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "ἐκέρδησας betyr «har du vunnet», og «tilbake» er et tillegg uten dekning i grunnteksten.",
+        "alternative": false
       }
     ]
   },
@@ -201,7 +240,16 @@
     "bookId": 40,
     "chapterId": 18,
     "verseId": 17,
-    "text": "Nekter han å høre på dem, så si det til menigheten. Vil han heller ikke høre på menigheten, skal han være for deg som en hedning og en toller."
+    "text": "Nekter han å høre på dem, så si det til menigheten. Nekter han også å høre på menigheten, skal han være for deg som en hedning og en toller.",
+    "versions": [
+      {
+        "text": "Nekter han å høre på dem, så si det til menigheten. Vil han heller ikke høre på menigheten, skal han være for deg som en hedning og en toller.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Vil han heller ikke høre» flyter lett, mens «Nekter han også å høre» bevarer gjentakelsen av παρακούσῃ, så det jevner seg ut.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -291,7 +339,16 @@
     "bookId": 40,
     "chapterId": 18,
     "verseId": 26,
-    "text": "Da kastet tjeneren seg ned for ham og bønnfalt ham: 'Ha tålmodighet med meg, så skal jeg betale deg alt sammen!'"
+    "text": "Da kastet tjeneren seg ned for ham og sa: 'Ha tålmodighet med meg, så skal jeg betale deg alt sammen!'",
+    "versions": [
+      {
+        "text": "Da kastet tjeneren seg ned for ham og bønnfalt ham: 'Ha tålmodighet med meg, så skal jeg betale deg alt sammen!'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "λέγων betyr «sa», mens «bønnfalt ham» legger inn et sterkere verb som ikke står i dette verset.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -333,7 +390,16 @@
     "bookId": 40,
     "chapterId": 18,
     "verseId": 32,
-    "text": "Da kalte herren ham til seg og sa: 'Du onde tjener! Hele gjelden etterga jeg deg fordi du bønnfalt meg."
+    "text": "Da kalte herren ham til seg og sa: 'Du onde tjener! Hele den gjelden etterga jeg deg fordi du bønnfalt meg.",
+    "versions": [
+      {
+        "text": "Da kalte herren ham til seg og sa: 'Du onde tjener! Hele gjelden etterga jeg deg fordi du bønnfalt meg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Hele den gjelden» tar med det påpekende ἐκείνην, som faller bort i «Hele gjelden».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
