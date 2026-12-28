@@ -1,0 +1,98 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:36:06.735Z",
+ "signature": "74e0d458b3f399c9",
+ "findings": {
+  "en": [
+   {
+    "verseId": 16,
+    "quote": "and you will see me.",
+    "replacement": "and you will see me.\"",
+    "type": "grammar",
+    "reason": "Jesus' speech ends here, before the narration in verse 17, but the closing quotation mark is missing."
+   },
+   {
+    "verseId": 6,
+    "quote": "I have said these things",
+    "replacement": "I have said these things to you",
+    "type": "error",
+    "reason": "The original has ὑμῖν (\"to you\"), which is left out of the translation.",
+    "text": "en"
+   },
+   {
+    "verseId": 16,
+    "quote": "you will see me.",
+    "replacement": "you will see me.\"",
+    "type": "grammar",
+    "reason": "Jesus' speech ends here, before the narrative in verse 17, but the closing quotation mark is missing.",
+    "text": "en"
+   },
+   {
+    "verseId": 25,
+    "quote": "\"I have spoken",
+    "replacement": "I have spoken",
+    "type": "grammar",
+    "reason": "The speech that opened in verse 19 is still running and was never closed, so a new opening quotation mark is wrong here.",
+    "text": "en"
+   },
+   {
+    "verseId": 30,
+    "quote": "that no one needs to question you",
+    "replacement": "that you do not need anyone to question you",
+    "type": "error",
+    "reason": "The subject of οὐ χρείαν ἔχεις is \"you\": it is Jesus who has no need, not other people.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 6,
+   "confirmed": [
+    1
+   ],
+   "verse": "Instead, because I have said these things to you, grief has filled your hearts.",
+   "type": "error",
+   "reason": "The old wording \"I have said these things\" left out \"to you,\" which the Greek states.",
+   "oldDefensible": true
+  },
+  {
+   "text": "en",
+   "verseId": 16,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "A little while, and you will no longer see me; and again a little while, and you will see me.\"",
+   "type": "grammar",
+   "reason": "Jesus' speech ends with \"and you will see me,\" but the closing quotation mark was missing.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 25,
+   "confirmed": [
+    4
+   ],
+   "verse": "I have spoken to you of these things in figures of speech. The hour is coming when I will no longer speak to you in figures, but will tell you plainly about the Father.",
+   "type": "grammar",
+   "reason": "The speech that opens in verse 19 is still going on here, so the new opening quotation mark before \"I have spoken\" was wrong.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 30,
+   "confirmed": [
+    5
+   ],
+   "verse": "Now we know that you know everything, and that you do not need anyone to question you. Because of this we believe that you came from God.\"",
+   "type": "error",
+   "reason": "The old wording \"no one needs to question you\" spoke of the need of other people. In the Greek it is Jesus who has no need: \"you do not need anyone to question you.\"",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:36:06.736Z",
+ "appliedSignature": "579945ca176cc8a2"
+}

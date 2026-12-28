@@ -381,13 +381,20 @@
     "bookId": 42,
     "chapterId": 22,
     "verseId": 59,
-    "text": "About an hour later another insisted, \"This man certainly was with him — after all, he is a Galilean.\"",
+    "text": "About an hour later another insisted, \"This man certainly was with him too — after all, he is a Galilean.\"",
     "versions": [
       {
         "text": "About an hour later another insisted, \"This man certainly was with him — he is a Galilean.\"",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "The Greek καὶ γάρ is causal: the man's Galilean origin is offered as the reason for the claim. The bare dash loses the logical connection; a light connective preserves it without harming the spoken rhythm."
+      },
+      {
+        "text": "About an hour later another insisted, \"This man certainly was with him — after all, he is a Galilean.\"",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The old wording \"was with him\" left out the Greek word for \"also\". The speaker says that Peter too was with Jesus, as in verses 56 and 58.",
+        "alternative": false
       }
     ]
   },

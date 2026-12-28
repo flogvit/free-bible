@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:35:13.221Z",
+ "signature": "739f0de2036485cb",
+ "findings": {
+  "en": [
+   {
+    "verseId": 42,
+    "quote": "If you had only known",
+    "replacement": "If you, even you, had only known",
+    "type": "error",
+    "reason": "The emphatic \"even you\" (καὶ σύ) addressed to the city is left out."
+   },
+   {
+    "verseId": 42,
+    "quote": "If you had only known on this day",
+    "replacement": "If you, even you, had only known on this day",
+    "type": "error",
+    "reason": "The emphatic \"καὶ σύ\" (\"even you\" or \"you too\") in the original is left out.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 42,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "saying, \"If you, even you, had only known on this day what would bring you peace! But now it is hidden from your eyes.",
+   "type": "error",
+   "reason": "The old wording, \"If you had only known,\" left out the emphatic Greek words \"even you\" (καὶ σύ), with which Jesus addresses the city.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:35:13.222Z",
+ "appliedSignature": "10c0d81a1024a6aa"
+}

@@ -127,13 +127,20 @@
     "bookId": 5,
     "chapterId": 21,
     "verseId": 19,
-    "text": "his father and mother shall take hold of him and bring him out to the elders of his town, to the gate where they gather,",
+    "text": "his father and mother shall take hold of him and bring him out to the elders of his town, to the gate of the place where he lives,",
     "versions": [
       {
         "text": "his father and mother shall take hold of him and bring him out to the elders of his town, at the gate of his place,",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "\"at the gate of his place\" is a literalism that sounds vague and awkward in English. Rendering שַׁעַר מְקֹמוֹ as the town gate where the elders sit preserves the legal setting and reads more naturally aloud."
+      },
+      {
+        "text": "his father and mother shall take hold of him and bring him out to the elders of his town, to the gate where they gather,",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The Hebrew says \"the gate of his place.\" The old wording \"where they gather\" added something the original does not say and left out that the gate belongs to the son's own town.",
+        "alternative": false
       }
     ]
   },

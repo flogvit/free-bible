@@ -1,0 +1,42 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:34:35.962Z",
+ "signature": "ed20be6f7bbbdee4",
+ "findings": {
+  "en": [
+   {
+    "verseId": 39,
+    "quote": "will be able to turn around and speak evil of me",
+    "replacement": "will be able to speak evil of me soon afterward",
+    "type": "error",
+    "reason": "The Greek adverb ταχύ (\"soon, quickly\") is left out, which turns \"not soon afterward\" into an absolute \"never.\""
+   },
+   {
+    "verseId": 42,
+    "quote": "\"And whoever",
+    "replacement": "And whoever",
+    "type": "grammar",
+    "reason": "Jesus' speech, opened in verse 39, is still open after verse 41, so a new opening quotation mark here is wrong.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 42,
+   "confirmed": [
+    2
+   ],
+   "verse": "And whoever causes one of these little ones who believe in me to stumble—it would be better for him to be thrown into the sea with a large millstone hung around his neck.",
+   "type": "grammar",
+   "reason": "The old text had an extra opening quotation mark in «\"And whoever». Jesus' speech opens in verse 39 and runs without a break to the end of verse 50, so it should not be opened again here.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 39: «will be able to turn around and speak evil of me» → «will be able to speak evil of me soon afterward»: The Greek adverb ταχύ (\"soon, quickly\") is left out, which turns \"not soon afterward\" into an absolute \"never.\""
+ ],
+ "appliedAt": "2026-12-28T16:34:35.967Z",
+ "appliedSignature": "a873043319124f4b"
+}

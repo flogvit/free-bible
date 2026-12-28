@@ -1,0 +1,43 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:33:57.576Z",
+ "signature": "d7787007078da356",
+ "findings": {
+  "en": [
+   {
+    "verseId": 12,
+    "quote": "born that way",
+    "replacement": "born that way from their mother's womb",
+    "type": "error",
+    "reason": "The phrase \"from their mother's womb\" (ἐκ κοιλίας μητρὸς) is left out.",
+    "text": "en"
+   },
+   {
+    "verseId": 30,
+    "quote": "will be first.",
+    "replacement": "will be first.\"",
+    "type": "grammar",
+    "reason": "The speech Jesus begins in verse 28 is never closed with a quotation mark.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 30,
+   "confirmed": [
+    2
+   ],
+   "verse": "But many who are first will be last, and many who are last will be first.\"",
+   "type": "grammar",
+   "reason": "The speech Jesus begins in verse 28 was never closed: \"will be first.\" lacked its closing quotation mark.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 12: «born that way» → «born that way from their mother's womb»: The phrase \"from their mother's womb\" (ἐκ κοιλίας μητρὸς) is left out."
+ ],
+ "appliedAt": "2026-12-28T16:33:57.577Z",
+ "appliedSignature": "39b7b8e6e1d62f0f"
+}

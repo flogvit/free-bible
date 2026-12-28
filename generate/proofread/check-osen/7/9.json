@@ -1,0 +1,51 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:14:39.327Z",
+ "signature": "ae85c233f6105f65",
+ "findings": {
+  "en": [
+   {
+    "verseId": 33,
+    "quote": "whatever your hand finds to do.",
+    "replacement": "whatever your hand finds to do.\"",
+    "type": "grammar",
+    "reason": "Zebul's message, which opens in verse 31, ends here but its closing quotation mark is missing."
+   },
+   {
+    "verseId": 51,
+    "quote": "women, all the leading citizens, fled",
+    "replacement": "women and all the leading citizens fled",
+    "type": "error",
+    "reason": "The Hebrew has \"and all the leaders of the city\" as a further group, but the missing \"and\" makes the leading citizens identical with all the men and women.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 33,
+   "confirmed": [
+    1
+   ],
+   "verse": "In the morning, at sunrise, set out early and sweep down on the city. And when Gaal and the men with him come out against you, do to him whatever your hand finds to do.\"",
+   "type": "grammar",
+   "reason": "Zebul's message opens in verse 31 and ends here with \"whatever your hand finds to do,\" but the closing quotation mark was missing.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 51,
+   "confirmed": [
+    2
+   ],
+   "verse": "But there was a strong tower inside the city, and all the men and women and all the leading citizens fled to it. They shut themselves in and went up on the roof of the tower.",
+   "type": "error",
+   "reason": "The Hebrew says \"and all the leaders of the city,\" naming them alongside the men and women. The old wording, \"all the men and women, all the leading citizens,\" left out the \"and\" and made it sound as if all the men and women were leading citizens.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:14:39.328Z",
+ "appliedSignature": "1fd420464f85101c"
+}

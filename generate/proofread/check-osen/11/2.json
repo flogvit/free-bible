@@ -1,0 +1,43 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:16:53.697Z",
+ "signature": "9d6959cc194fe959",
+ "findings": {
+  "en": [
+   {
+    "verseId": 22,
+    "quote": "why do you ask Abishag",
+    "replacement": "why do you ask for Abishag",
+    "type": "error",
+    "reason": "Without \"for,\" the sentence says that Bathsheba is putting the request to Abishag, whereas in the Hebrew Abishag is the one being requested.",
+    "text": "en"
+   },
+   {
+    "verseId": 22,
+    "quote": "Ask the kingdom for him",
+    "replacement": "Ask for the kingdom for him",
+    "type": "grammar",
+    "reason": "In current American English, requesting a thing such as a kingdom requires \"ask for,\" and the bare object is archaic.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 22,
+   "confirmed": [
+    1
+   ],
+   "verse": "King Solomon answered his mother, \"And why do you ask for Abishag the Shunammite for Adonijah? Ask the kingdom for him as well—he is my older brother—yes, for him, and for Abiathar the priest, and for Joab son of Zeruiah!\"",
+   "type": "error",
+   "reason": "The old wording \"why do you ask Abishag\" sounded as if Bathsheba were putting a question to Abishag. In the Hebrew, Abishag is the one being requested for Adonijah, so it now reads \"ask for Abishag.\"",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [
+  "en 22: «Ask the kingdom for him» → «Ask for the kingdom for him»: In current American English, requesting a thing such as a kingdom requires \"ask for,\" and the bare object is archaic."
+ ],
+ "appliedAt": "2026-12-28T16:16:53.710Z",
+ "appliedSignature": "bff81d4dfb050a19"
+}

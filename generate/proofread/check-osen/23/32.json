@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:26:57.091Z",
+ "signature": "a9a0a09f1d1256ab",
+ "findings": {
+  "en": [
+   {
+    "verseId": 7,
+    "quote": "and to deny justice to the needy",
+    "replacement": "even when the needy plead a just cause",
+    "type": "error",
+    "reason": "The Hebrew says \"even when the needy one speaks what is right\"; the translation drops the needy person's speaking and substitutes a denial of justice that is not in the text."
+   },
+   {
+    "verseId": 7,
+    "quote": "and to deny justice to the needy",
+    "replacement": "even when the plea of the needy is just",
+    "type": "error",
+    "reason": "The Hebrew says \"even when the needy speaks what is right\"; it has no verb for denying justice, and the needy person's just plea has been left out.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 7,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "The scoundrel's methods are wicked; he devises schemes to destroy the poor with lying words, even when the plea of the needy is just.",
+   "type": "error",
+   "reason": "The old wording \"and to deny justice to the needy\" left out that the needy person speaks and is in the right. The Hebrew says \"even when the needy one speaks what is right.\"",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:26:57.097Z",
+ "appliedSignature": "edad7e8d97944c0a"
+}

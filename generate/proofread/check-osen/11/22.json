@@ -1,0 +1,51 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:17:34.102Z",
+ "signature": "f4aacb2bc6ec5a84",
+ "findings": {
+  "en": [
+   {
+    "verseId": 3,
+    "quote": "\"You know that Ramoth Gilead belongs to us, yet we do nothing to take it back from the hand of the king of Aram.\"",
+    "replacement": "\"Do you not know that Ramoth Gilead belongs to us, yet we do nothing to take it back from the hand of the king of Aram?\"",
+    "type": "error",
+    "reason": "The Hebrew has an interrogative (הַיְדַעְתֶּם), but the translation turns the king's question into a statement."
+   },
+   {
+    "verseId": 3,
+    "quote": "You know that Ramoth Gilead belongs to us, yet we do nothing to take it back from the hand of the king of Aram.",
+    "replacement": "Don't you know that Ramoth Gilead belongs to us, yet we do nothing to take it back from the hand of the king of Aram?",
+    "type": "error",
+    "reason": "The Hebrew opens with an interrogative (הַיְדַעְתֶּם), so the king's question has been turned into a statement.",
+    "text": "en"
+   },
+   {
+    "verseId": 26,
+    "quote": "hand him over to Amon",
+    "replacement": "take him back to Amon",
+    "type": "error",
+    "reason": "The Hebrew וַהֲשִׁיבֵהוּ means \"return him\" or \"take him back,\" and the sense of returning is lost in \"hand him over.\"",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 26,
+   "confirmed": [
+    3
+   ],
+   "verse": "The king of Israel then ordered, \"Take Micaiah and return him to Amon the governor of the city and to Joash the king's son,",
+   "type": "error",
+   "reason": "The Hebrew says that Micaiah is to be taken back to Amon and Joash. The old wording \"hand him over\" left out the sense of returning him.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 3: «\"You know that Ramoth Gilead belongs to us, yet we do nothing to take it back from the hand of the king of Aram.\"» → «\"Do you not know that Ramoth Gilead belongs to us, yet we do nothing to take it back from the hand of the king of Aram?\"»: The Hebrew has an interrogative (הַיְדַעְתֶּם), but the translation turns the king's question into a statement.",
+  "en 3: «You know that Ramoth Gilead belongs to us, yet we do nothing to take it back from the hand of the king of Aram.» → «Don't you know that Ramoth Gilead belongs to us, yet we do nothing to take it back from the hand of the king of Aram?»: The Hebrew opens with an interrogative (הַיְדַעְתֶּם), so the king's question has been turned into a statement."
+ ],
+ "appliedAt": "2026-12-28T16:17:34.104Z",
+ "appliedSignature": "6213c65396ceb174"
+}

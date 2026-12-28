@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:20:20.489Z",
+ "signature": "5a9fc0e5b81f6506",
+ "findings": {
+  "en": [
+   {
+    "verseId": 5,
+    "quote": "all the appointed festivals",
+    "replacement": "all the appointed sacred festivals",
+    "type": "error",
+    "reason": "The Hebrew word for \"sacred\" (hamequddashim), which describes the LORD's festivals, is left out."
+   },
+   {
+    "verseId": 5,
+    "quote": "all the appointed festivals of the LORD",
+    "replacement": "all the sacred appointed festivals of the LORD",
+    "type": "error",
+    "reason": "The Hebrew word הַמְקֻדָּשִׁים (\"sacred, consecrated\"), which describes the festivals, is left out.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 5,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "and after that the regular daily offerings, the offerings for the new moons and for all the appointed sacred festivals of the LORD, as well as the freewill offerings brought to the LORD.",
+   "type": "error",
+   "reason": "The old wording, \"all the appointed festivals of the LORD,\" left out the Hebrew word that calls these festivals \"sacred.\"",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:20:20.493Z",
+ "appliedSignature": "4ef4b271b2a1ab44"
+}

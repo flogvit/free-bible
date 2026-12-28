@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:10:38.202Z",
+ "signature": "ce76313b057d4e6d",
+ "findings": {
+  "en": [
+   {
+    "verseId": 2,
+    "quote": "Speak to the Israelites",
+    "replacement": "\"Speak to the Israelites",
+    "type": "grammar",
+    "reason": "The LORD's speech, introduced by the colon in verse 1, begins here without its opening quotation mark.",
+    "text": "en"
+   },
+   {
+    "verseId": 17,
+    "quote": "a pleasing aroma to the LORD.",
+    "replacement": "a pleasing aroma to the LORD.\"",
+    "type": "grammar",
+    "reason": "The LORD's speech that begins in verse 2 ends here without its closing quotation mark.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 2,
+   "confirmed": [
+    1
+   ],
+   "verse": "\"Speak to the Israelites and say to them: When any of you brings an offering to the LORD, you shall bring your offering from the livestock, from the herd or from the flock.",
+   "type": "grammar",
+   "reason": "The LORD's speech begins with \"Speak to the Israelites\", but the opening quotation mark was missing.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 17,
+   "confirmed": [
+    2
+   ],
+   "verse": "He shall tear it open by its wings without severing it completely, and the priest shall burn it on the altar, on the wood that is on the fire. It is a burnt offering, a food offering, a pleasing aroma to the LORD.\"",
+   "type": "grammar",
+   "reason": "The LORD's speech that opens in verse 2 had no closing quotation mark after \"a pleasing aroma to the LORD.\" at the end of the chapter.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:10:38.212Z",
+ "appliedSignature": "405be66469728caa"
+}

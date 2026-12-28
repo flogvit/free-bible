@@ -1,0 +1,113 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:26:22.768Z",
+ "signature": "151aef0b54121c9b",
+ "findings": {
+  "en": [
+   {
+    "verseId": 6,
+    "quote": "\"Let us march",
+    "replacement": "'Let us march",
+    "type": "grammar",
+    "reason": "The enemies' words are quoted inside the LORD's speech that opened in verse 3, so they need a single opening quotation mark."
+   },
+   {
+    "verseId": 6,
+    "quote": "throne\"—",
+    "replacement": "throne'—",
+    "type": "grammar",
+    "reason": "The speech inside the LORD's speech must close with a single quotation mark, not a double one."
+   },
+   {
+    "verseId": 9,
+    "quote": "you will not stand at all.",
+    "replacement": "you will not stand at all.\"",
+    "type": "grammar",
+    "reason": "The LORD's speech that opened in verse 3 ends here but is never closed with a quotation mark."
+   },
+   {
+    "verseId": 25,
+    "quote": "sheep run free.",
+    "replacement": "sheep run free.\"",
+    "type": "grammar",
+    "reason": "Isaiah's speech that opened in verse 13 runs to the end of the chapter but is never closed with a quotation mark."
+   },
+   {
+    "verseId": 6,
+    "quote": "\"Let us march",
+    "replacement": "'Let us march",
+    "type": "grammar",
+    "reason": "The enemies' words are quoted inside the LORD's speech that opened in verse 3, so they need a single opening quotation mark.",
+    "text": "en"
+   },
+   {
+    "verseId": 6,
+    "quote": "throne\"—",
+    "replacement": "throne'—",
+    "type": "grammar",
+    "reason": "The quotation inside the LORD's speech must close with a single quotation mark, not a double one.",
+    "text": "en"
+   },
+   {
+    "verseId": 9,
+    "quote": "you will not stand at all.",
+    "replacement": "you will not stand at all.\"",
+    "type": "grammar",
+    "reason": "The LORD's speech that opened in verse 3 ends here but is never closed.",
+    "text": "en"
+   },
+   {
+    "verseId": 17,
+    "quote": "he will bring the king of Assyria.",
+    "replacement": "he will bring the king of Assyria.\"",
+    "type": "grammar",
+    "reason": "Isaiah's speech that opened in verse 13 ends here but is never closed.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 6,
+   "confirmed": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "verse": "'Let us march against Judah, tear it apart, and divide it among ourselves, and set the son of Tabeel on its throne'—",
+   "type": "grammar",
+   "reason": "The enemies' words, from \"Let us march\" to \"on its throne\", are quoted inside the LORD's speech that opened in verse 3. A quotation within a quotation takes single marks, not double ones.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 9,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "The head of Ephraim is Samaria, and the head of Samaria is the son of Remaliah. If you do not stand firm in faith, you will not stand at all.\"",
+   "type": "grammar",
+   "reason": "The LORD's speech that opened in verse 3 ends with \"you will not stand at all.\" but the closing quotation mark was missing.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 17,
+   "confirmed": [
+    7
+   ],
+   "verse": "The LORD will bring on you and on your people and on your father's house such days as have not come since Ephraim broke away from Judah—he will bring the king of Assyria.\"",
+   "type": "grammar",
+   "reason": "Isaiah's speech to the house of David, which opened in verse 13, ends with \"he will bring the king of Assyria.\" but the closing quotation mark was missing.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 25: «sheep run free.» → «sheep run free.\"»: Isaiah's speech that opened in verse 13 runs to the end of the chapter but is never closed with a quotation mark."
+ ],
+ "appliedAt": "2026-12-28T16:26:22.769Z",
+ "appliedSignature": "2f7a7b10c1be83f8"
+}

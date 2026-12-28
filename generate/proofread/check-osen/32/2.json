@@ -1,0 +1,32 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:32:10.840Z",
+ "signature": "3470535b49268076",
+ "findings": {
+  "en": [
+   {
+    "verseId": 2,
+    "quote": "his God:",
+    "replacement": "his God.",
+    "type": "grammar",
+    "reason": "With the missing \"He said\" restored at the start of verse 3, this sentence must end with a period, not a colon.",
+    "text": "en"
+   },
+   {
+    "verseId": 3,
+    "quote": "\"In my distress",
+    "replacement": "He said, \"In my distress",
+    "type": "error",
+    "reason": "The opening verb \"and he said\" (וַיֹּאמֶר) is left out of the translation.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [],
+ "refused": [
+  "en 2: «his God:» → «his God.»: With the missing \"He said\" restored at the start of verse 3, this sentence must end with a period, not a colon.",
+  "en 3: «\"In my distress» → «He said, \"In my distress»: The opening verb \"and he said\" (וַיֹּאמֶר) is left out of the translation."
+ ],
+ "appliedAt": "2026-12-28T16:32:10.841Z",
+ "appliedSignature": "3470535b49268076"
+}

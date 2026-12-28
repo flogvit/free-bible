@@ -21,7 +21,16 @@
     "bookId": 24,
     "chapterId": 7,
     "verseId": 4,
-    "text": "Do not trust in deceptive words, chanting, \"The temple of the LORD, the temple of the LORD, the temple of the LORD!\""
+    "text": "Do not trust in deceptive words, chanting, \"This is the temple of the LORD, the temple of the LORD, the temple of the LORD!\"",
+    "versions": [
+      {
+        "text": "Do not trust in deceptive words, chanting, \"The temple of the LORD, the temple of the LORD, the temple of the LORD!\"",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The old wording, \"The temple of the LORD,\" left out the closing Hebrew word that makes the saying a claim about the buildings: \"This is the temple of the LORD.\"",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 24,
@@ -163,13 +172,20 @@
     "bookId": 24,
     "chapterId": 7,
     "verseId": 25,
-    "text": "From the day your fathers came out of the land of Egypt until this day, I sent you all my servants the prophets, sending them again and again, day after day, early and late.",
+    "text": "From the day your fathers came out of the land of Egypt until this day, I sent you all my servants the prophets, sending them again and again, day after day.",
     "versions": [
       {
         "text": "From the day your fathers came out of the land of Egypt until this day, I sent you all my servants the prophets, sending them again and again, day after day.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Minor rhythm note: \"again and again, day after day\" already renders יוֹם הַשְׁכֵּם וְשָׁלֹחַ twice over and sounds slightly redundant when read aloud. If the fuller idiom is wanted, a single tightened phrase is preferable; otherwise consider trimming to \"sending them again and again, day after day\" only once (e.g. drop \"again and again\")."
+      },
+      {
+        "text": "From the day your fathers came out of the land of Egypt until this day, I sent you all my servants the prophets, sending them again and again, day after day, early and late.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The words \"early and late\" were an addition. The Hebrew idiom of rising early and sending is already expressed by \"sending them again and again,\" and the original says nothing about \"late.\"",
+        "alternative": true
       }
     ]
   },

@@ -1,0 +1,82 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:34:14.165Z",
+ "signature": "84f1150a32a6d335",
+ "findings": {
+  "en": [
+   {
+    "verseId": 1,
+    "quote": "Jesus Christ, the Son of God.",
+    "replacement": "Jesus Christ.",
+    "type": "error",
+    "reason": "\"The Son of God\" is not in the original text given here, which ends with \"Jesus Christ\"; the words come from a variant reading."
+   },
+   {
+    "verseId": 2,
+    "quote": "your way\"—",
+    "replacement": "your way—",
+    "type": "grammar",
+    "reason": "The quotation from the prophet continues into verse 3, so it should not be closed here."
+   },
+   {
+    "verseId": 3,
+    "quote": "\"A voice",
+    "replacement": "A voice",
+    "type": "grammar",
+    "reason": "The quotation opened in verse 2 is still running, so it should not be opened again here."
+   },
+   {
+    "verseId": 41,
+    "quote": "Moved with compassion",
+    "replacement": "Moved with anger",
+    "type": "error",
+    "reason": "The original text given here reads \"ὀργισθεὶς\" (becoming angry), not the variant that means \"moved with compassion.\""
+   },
+   {
+    "verseId": 1,
+    "quote": "Jesus Christ, the Son of God.",
+    "replacement": "Jesus Christ.",
+    "type": "error",
+    "reason": "The words \"the Son of God\" are added; the original text given here ends with \"Jesus Christ.\"",
+    "text": "en"
+   },
+   {
+    "verseId": 2,
+    "quote": "your way\"—",
+    "replacement": "your way—",
+    "type": "grammar",
+    "reason": "The quotation from Isaiah continues into verse 3, so it should not be closed here.",
+    "text": "en"
+   },
+   {
+    "verseId": 3,
+    "quote": "\"A voice",
+    "replacement": "a voice",
+    "type": "grammar",
+    "reason": "The quotation that began in verse 2 is still running, so it should not be opened again in the middle.",
+    "text": "en"
+   },
+   {
+    "verseId": 41,
+    "quote": "Moved with compassion",
+    "replacement": "Moved with anger",
+    "type": "error",
+    "reason": "The original reads ὀργισθείς, \"having become angry,\" not \"moved with compassion.\"",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [],
+ "refused": [
+  "en 1: «Jesus Christ, the Son of God.» → «Jesus Christ.»: \"The Son of God\" is not in the original text given here, which ends with \"Jesus Christ\"; the words come from a variant reading.",
+  "en 1: «Jesus Christ, the Son of God.» → «Jesus Christ.»: The words \"the Son of God\" are added; the original text given here ends with \"Jesus Christ.\"",
+  "en 2: «your way\"—» → «your way—»: The quotation from the prophet continues into verse 3, so it should not be closed here.",
+  "en 2: «your way\"—» → «your way—»: The quotation from Isaiah continues into verse 3, so it should not be closed here.",
+  "en 3: «\"A voice» → «A voice»: The quotation opened in verse 2 is still running, so it should not be opened again here.",
+  "en 3: «\"A voice» → «a voice»: The quotation that began in verse 2 is still running, so it should not be opened again in the middle.",
+  "en 41: «Moved with compassion» → «Moved with anger»: The original text given here reads \"ὀργισθεὶς\" (becoming angry), not the variant that means \"moved with compassion.\"",
+  "en 41: «Moved with compassion» → «Moved with anger»: The original reads ὀργισθείς, \"having become angry,\" not \"moved with compassion.\""
+ ],
+ "appliedAt": "2026-12-28T16:34:14.165Z",
+ "appliedSignature": "84f1150a32a6d335"
+}

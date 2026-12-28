@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:29:59.203Z",
+ "signature": "62d37032ce2da31c",
+ "findings": {
+  "en": [
+   {
+    "verseId": 17,
+    "quote": "to their nose!\"",
+    "replacement": "to their nose!",
+    "type": "grammar",
+    "reason": "The LORD's speech continues through verse 18, so the quotation must not close at the end of verse 17."
+   },
+   {
+    "verseId": 18,
+    "quote": "I will not listen to them.",
+    "replacement": "I will not listen to them.\"",
+    "type": "grammar",
+    "reason": "The LORD's speech that begins in verse 17 ends here, so the closing quotation mark is missing."
+   },
+   {
+    "verseId": 17,
+    "quote": "to their nose!\"",
+    "replacement": "to their nose!",
+    "type": "grammar",
+    "reason": "The closing quotation mark ends God's speech too early, since the same speech continues through verse 18.",
+    "text": "en"
+   },
+   {
+    "verseId": 18,
+    "quote": "I will not listen to them.",
+    "replacement": "I will not listen to them.\"",
+    "type": "grammar",
+    "reason": "God's speech, begun in verse 17, ends here and needs its closing quotation mark.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 17,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "And he said to me, \"Do you see, son of man? Is it too small a thing for the house of Judah to commit the abominations they are committing here, that they should also fill the land with violence and provoke me again and again? Look how they thrust the branch to their nose!",
+   "type": "grammar",
+   "reason": "The closing quotation mark after \"to their nose!\" ended the LORD's speech too early. The same speech continues through verse 18.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 18,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "So I too will act in wrath. My eye will not spare, nor will I show pity. Though they cry in my ears with a loud voice, I will not listen to them.\"",
+   "type": "grammar",
+   "reason": "The closing quotation mark was missing after \"I will not listen to them.\" The LORD's speech that begins in verse 17 ends here.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:29:59.206Z",
+ "appliedSignature": "9ab8d686f59a16a0"
+}

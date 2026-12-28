@@ -1,0 +1,51 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:24:08.201Z",
+ "signature": "aa80360c5213ce63",
+ "findings": {
+  "en": [
+   {
+    "verseId": 10,
+    "quote": "The wicked sees it",
+    "replacement": "The wicked man sees it",
+    "type": "grammar",
+    "reason": "\"The wicked\" used as a noun is plural in standard American English and cannot take the singular verb \"sees\" or the pronoun \"he\"; the singular Hebrew noun needs a singular noun phrase."
+   },
+   {
+    "verseId": 6,
+    "quote": "He will never be shaken",
+    "replacement": "For he will never be shaken",
+    "type": "error",
+    "reason": "The opening conjunction כִּי (\"for\"), which ties this verse to the preceding one as its reason, is left out.",
+    "text": "en"
+   },
+   {
+    "verseId": 10,
+    "quote": "The wicked sees it",
+    "replacement": "The wicked man sees it",
+    "type": "grammar",
+    "reason": "In standard American English \"the wicked\" used as a noun is plural and cannot take the singular verb \"sees\"; the Hebrew singular needs a singular noun.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 10,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "The wicked man sees it and is angered; he grinds his teeth and melts away. The desire of the wicked will perish.",
+   "type": "grammar",
+   "reason": "\"The wicked\" used as a noun is plural in standard American English, so \"The wicked sees it\" did not agree with its verb or with the \"he\" that follows. The Hebrew speaks here of a single wicked person.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 6: «He will never be shaken» → «For he will never be shaken»: The opening conjunction כִּי (\"for\"), which ties this verse to the preceding one as its reason, is left out."
+ ],
+ "appliedAt": "2026-12-28T16:24:08.203Z",
+ "appliedSignature": "b8929361f1a9ef56"
+}

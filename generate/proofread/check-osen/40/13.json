@@ -1,0 +1,96 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:33:43.117Z",
+ "signature": "adbb8eba1d7645fe",
+ "findings": {
+  "en": [
+   {
+    "verseId": 14,
+    "quote": "never perceive.'",
+    "replacement": "never perceive.",
+    "type": "grammar",
+    "reason": "The Isaiah quotation continues through verse 15, so the single quotation mark must not close here."
+   },
+   {
+    "verseId": 15,
+    "quote": "I would heal them.",
+    "replacement": "I would heal them.'",
+    "type": "grammar",
+    "reason": "The Isaiah quotation that opens in verse 14 ends here and needs its closing single quotation mark."
+   },
+   {
+    "verseId": 50,
+    "quote": "gnashing of teeth.",
+    "replacement": "gnashing of teeth.\"",
+    "type": "grammar",
+    "reason": "The speech that opens in verse 37 is never closed before a new quotation opens in verse 51."
+   },
+   {
+    "verseId": 14,
+    "quote": "never perceive.'",
+    "replacement": "never perceive.",
+    "type": "grammar",
+    "reason": "The Isaiah quotation continues through verse 15, so the single quotation mark must not close here.",
+    "text": "en"
+   },
+   {
+    "verseId": 15,
+    "quote": "I would heal them.",
+    "replacement": "I would heal them.'",
+    "type": "grammar",
+    "reason": "The Isaiah quotation that opens in verse 14 ends here and needs its closing single quotation mark.",
+    "text": "en"
+   },
+   {
+    "verseId": 51,
+    "quote": "\"Have you understood",
+    "replacement": "Have you understood",
+    "type": "grammar",
+    "reason": "Jesus' speech from verse 37 is still open at the end of verse 50, so a new opening quotation mark here is wrong.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 14,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "In them the prophecy of Isaiah is fulfilled: 'You will listen and listen, but never understand; you will look and look, but never perceive.",
+   "type": "grammar",
+   "reason": "The quotation from Isaiah was closed after \"never perceive,\" although it continues through verse 15. The closing quotation mark has been moved to the end of that verse.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 15,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "For this people's heart has grown calloused; they hear with difficulty, and they have shut their eyes—otherwise they might see with their eyes, hear with their ears, understand with their heart, and turn, and I would heal them.'",
+   "type": "grammar",
+   "reason": "The quotation from Isaiah that begins in verse 14 ends with \"I would heal them,\" but the closing quotation mark was missing here.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 50,
+   "confirmed": [
+    5
+   ],
+   "verse": "and throw them into the blazing furnace, where there will be weeping and gnashing of teeth.\"",
+   "type": "grammar",
+   "reason": "Jesus' speech that begins in verse 37 was never closed. The closing quotation mark was missing after \"gnashing of teeth,\" before the new quotation opens in verse 51.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 51: «\"Have you understood» → «Have you understood»: Jesus' speech from verse 37 is still open at the end of verse 50, so a new opening quotation mark here is wrong."
+ ],
+ "appliedAt": "2026-12-28T16:33:43.119Z",
+ "appliedSignature": "82605e28e9a4c629"
+}

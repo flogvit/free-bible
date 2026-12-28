@@ -1,0 +1,77 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:15:47.364Z",
+ "signature": "49e358d849a222cd",
+ "findings": {
+  "en": [
+   {
+    "verseId": 22,
+    "quote": "belong to him!",
+    "replacement": "belong to him!\"",
+    "type": "grammar",
+    "reason": "David's speech, opened in verse 21, ends here but the closing quotation mark is missing."
+   },
+   {
+    "verseId": 25,
+    "quote": "\"Fool\"",
+    "replacement": "'Fool'",
+    "type": "grammar",
+    "reason": "A quotation inside Abigail's ongoing speech must take single quotation marks, not double."
+   },
+   {
+    "verseId": 31,
+    "quote": "remember your servant.",
+    "replacement": "remember your servant.\"",
+    "type": "grammar",
+    "reason": "Abigail's speech, opened in verse 24, ends here but the closing quotation mark is missing."
+   },
+   {
+    "verseId": 25,
+    "quote": "\"Fool\"",
+    "replacement": "'Fool'",
+    "type": "grammar",
+    "reason": "Abigail's speech is already in double quotation marks (opened in verse 24, closed in verse 31), so the quoted word inside it needs single quotation marks.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 22,
+   "confirmed": [
+    1
+   ],
+   "verse": "May God deal harshly with David's enemies, and worse still, if by morning I leave even one male alive of all who belong to him!\"",
+   "type": "grammar",
+   "reason": "David's speech opens in verse 21 and ends here, but the closing quotation mark was missing after \"belong to him!\".",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 25,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Let my lord pay no attention to that worthless man Nabal. He is just what his name says: Nabal, 'Fool'—and folly goes with him. But I, your servant, did not see the young men my lord sent.",
+   "type": "grammar",
+   "reason": "The word \"Fool\" stands inside Abigail's speech, which is already in double quotation marks, so it needs single quotation marks.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 31,
+   "confirmed": [
+    4
+   ],
+   "verse": "then my lord will have no cause for grief or remorse over having shed blood without cause and having taken vengeance himself. And when the LORD has dealt well with my lord, remember your servant.\"",
+   "type": "grammar",
+   "reason": "Abigail's speech opens in verse 24 and ends here, but the closing quotation mark was missing after \"remember your servant.\"",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:15:47.366Z",
+ "appliedSignature": "60a1c85e2f910dea"
+}

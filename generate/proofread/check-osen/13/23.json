@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:19:05.969Z",
+ "signature": "c44625f93f0e964d",
+ "findings": {
+  "en": [
+   {
+    "verseId": 4,
+    "quote": "Of these, twenty-four thousand",
+    "replacement": "\"Of these, twenty-four thousand",
+    "type": "grammar",
+    "reason": "David's speech closes with a quotation mark at the end of verse 5 but is never opened, so the opening quotation mark is missing here."
+   },
+   {
+    "verseId": 4,
+    "quote": "Of these,",
+    "replacement": "\"Of these,",
+    "type": "grammar",
+    "reason": "David's speech (\"I have made\") closes with a quotation mark at the end of verse 5 but is never opened, so the opening mark is missing here.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 4,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "\"Of these, twenty-four thousand were to oversee the work of the house of the LORD, six thousand were officers and judges,",
+   "type": "grammar",
+   "reason": "David's speech closes with a quotation mark at the end of verse 5 (\"I have made for praise\"), but it was never opened. The opening quotation mark was missing before \"Of these, twenty-four thousand.\"",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:19:05.970Z",
+ "appliedSignature": "f1296d484057acfb"
+}

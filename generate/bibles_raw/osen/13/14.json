@@ -71,13 +71,20 @@
     "bookId": 13,
     "chapterId": 14,
     "verseId": 11,
-    "text": "So they went up to Baal-perazim, and there David struck them down. David said, \"God has broken through my enemies by my hand like a bursting flood.\" That is why they named the place Baal-perazim, which means \"the lord of breakthroughs.\"",
+    "text": "So they went up to Baal-perazim, and there David struck them down. David said, \"God has broken through my enemies by my hand like a bursting flood.\" That is why they named the place Baal-perazim.",
     "versions": [
       {
         "text": "So they went up to Baal-perazim, and there David struck them down. David said, \"God has broken through my enemies by my hand like a bursting flood.\" That is why they named the place Baal-perazim.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "The wordplay between David's words (\"broken through\") and the place name is invisible to English hearers. A brief in-text gloss (or a footnote reading \"Baal-perazim means 'lord of breakthroughs'\") preserves the sense of the naming formula."
+      },
+      {
+        "text": "So they went up to Baal-perazim, and there David struck them down. David said, \"God has broken through my enemies by my hand like a bursting flood.\" That is why they named the place Baal-perazim, which means \"the lord of breakthroughs.\"",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The words \"which means 'the lord of breakthroughs'\" are an added explanation that is not in the Hebrew. The verse ends with the name Baal-perazim.",
+        "alternative": false
       }
     ]
   },

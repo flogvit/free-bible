@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:09:54.563Z",
+ "signature": "c54325a7700c7d44",
+ "findings": {
+  "en": [
+   {
+    "verseId": 15,
+    "quote": "given you to eat.\"",
+    "replacement": "given you to eat.",
+    "type": "grammar",
+    "reason": "Moses' speech continues through verse 16, where it closes, so the closing quotation mark here is wrong and leaves the one in verse 16 without an opening."
+   },
+   {
+    "verseId": 15,
+    "quote": "given you to eat.\"",
+    "replacement": "given you to eat.",
+    "type": "grammar",
+    "reason": "Moses' speech continues through verse 16, which has no opening quotation mark, so the speech must not close here.",
+    "text": "en"
+   },
+   {
+    "verseId": 22,
+    "quote": "the leaders of the community",
+    "replacement": "all the leaders of the community",
+    "type": "error",
+    "reason": "The Hebrew says \"all the leaders of the community\" (כָּל־נְשִׂיאֵי הָעֵדָה), and \"all\" has been left out.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 15,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "When the Israelites saw it, they said to one another, \"What is it?\"—for they did not know what it was. Moses said to them, \"It is the bread the LORD has given you to eat.",
+   "type": "grammar",
+   "reason": "The closing quotation mark after \"given you to eat.\" ended Moses' speech too early. He is still speaking in verse 16, where the speech closes.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 22,
+   "confirmed": [
+    3
+   ],
+   "verse": "On the sixth day they gathered twice as much—two omers for each person—and all the leaders of the community came and reported it to Moses.",
+   "type": "error",
+   "reason": "The old wording, \"the leaders of the community,\" left out the word \"all.\" The Hebrew says that all the leaders came to Moses.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:09:54.570Z",
+ "appliedSignature": "5b80a7a44c658279"
+}

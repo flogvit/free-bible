@@ -97,7 +97,7 @@
     "bookId": 12,
     "chapterId": 19,
     "verseId": 14,
-    "text": "Hezekiah took the letters from the hand of the messengers and read them. Then he went up to the house of the LORD and spread it out before the LORD.",
+    "text": "Hezekiah took the letters from the hand of the messengers and read them. Then he went up to the house of the LORD and spread them out before the LORD.",
     "versions": [
       {
         "text": "Hezekiah took the letter from the hand of the messengers and read it. Then he went up to the house of the LORD and spread it out before the LORD.",
@@ -111,6 +111,13 @@
         "severity": "minor",
         "explanation": "While the earlier nouns and verb suffix are plural (\"the letters ... read them\"), the final verb has a third masculine singular suffix (\"spread it out\"), treating the correspondence as a single document laid before the LORD. Keeping the plural in the first clause but the singular here reflects the Hebrew exactly.",
         "alternative": true
+      },
+      {
+        "text": "Hezekiah took the letters from the hand of the messengers and read them. Then he went up to the house of the LORD and spread it out before the LORD.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "The singular \"it\" in \"spread it out\" did not agree with \"the letters,\" which the same verse had already called \"them.\"",
+        "alternative": false
       }
     ],
     "checked": {
@@ -157,7 +164,16 @@
     "bookId": 12,
     "chapterId": 19,
     "verseId": 21,
-    "text": "This is the word the LORD has spoken against him: \"The virgin daughter of Zion despises you and mocks you; the daughter of Jerusalem shakes her head as you flee."
+    "text": "This is the word the LORD has spoken against him: The virgin daughter of Zion despises you and mocks you; the daughter of Jerusalem shakes her head as you flee.",
+    "versions": [
+      {
+        "text": "This is the word the LORD has spoken against him: \"The virgin daughter of Zion despises you and mocks you; the daughter of Jerusalem shakes her head as you flee.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "The quotation mark before \"The virgin daughter\" opened a new speech inside the one already running from verse 20, and it was never closed.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 12,
@@ -228,13 +244,20 @@
     "bookId": 12,
     "chapterId": 19,
     "verseId": 29,
-    "text": "\"And this will be the sign for you: This year you will eat what grows by itself, and the second year what springs from that. But in the third year sow and reap, plant vineyards and eat their fruit.",
+    "text": "And this will be the sign for you: This year you will eat what grows by itself, and the second year what springs from that. But in the third year sow and reap, plant vineyards and eat their fruit.",
     "versions": [
       {
         "text": "\"And this will be the sign for you, Hezekiah: This year you will eat what grows by itself, and the second year what springs from that. But in the third year sow and reap, plant vineyards and eat their fruit.",
         "type": "error",
         "severity": "minor",
         "explanation": "The name \"Hezekiah\" is not in the Hebrew text; the addressee is already clear from the context."
+      },
+      {
+        "text": "\"And this will be the sign for you: This year you will eat what grows by itself, and the second year what springs from that. But in the third year sow and reap, plant vineyards and eat their fruit.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "The quotation mark before \"And this will be the sign\" opened the speech again, although the speech from verse 20 had not yet closed.",
+        "alternative": false
       }
     ],
     "checked": {
@@ -257,7 +280,16 @@
     "bookId": 12,
     "chapterId": 19,
     "verseId": 32,
-    "text": "Therefore this is what the LORD says about the king of Assyria: \"He will not enter this city or shoot an arrow here. He will not come before it with a shield or build a siege ramp against it."
+    "text": "Therefore this is what the LORD says about the king of Assyria: He will not enter this city or shoot an arrow here. He will not come before it with a shield or build a siege ramp against it.",
+    "versions": [
+      {
+        "text": "Therefore this is what the LORD says about the king of Assyria: \"He will not enter this city or shoot an arrow here. He will not come before it with a shield or build a siege ramp against it.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "The quotation mark before \"He will not enter\" opened a new speech inside the one running from verse 20 to verse 34, which has only one closing mark.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 12,

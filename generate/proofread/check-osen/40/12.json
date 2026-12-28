@@ -1,0 +1,33 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:33:45.306Z",
+ "signature": "a11b3276d6b0b4cb",
+ "findings": {
+  "en": [
+   {
+    "verseId": 4,
+    "quote": "but only for the priests.",
+    "replacement": "but only for the priests?",
+    "type": "error",
+    "reason": "The verse continues Jesus' question from verse 3 and is a question in the original, but the period turns it into a statement.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 4,
+   "confirmed": [
+    1
+   ],
+   "verse": "How he entered the house of God, and they ate the bread of the Presence, which was not lawful for him or his companions to eat, but only for the priests?",
+   "type": "grammar",
+   "reason": "The words \"How he entered the house of God\" depend on the question \"Haven't you read\" in verse 3, so the sentence is still part of that question. The old text ended \"but only for the priests.\" with a period instead of a question mark.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:33:45.308Z",
+ "appliedSignature": "88b01208a784a134"
+}

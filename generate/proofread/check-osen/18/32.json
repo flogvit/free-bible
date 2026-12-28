@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:22:05.651Z",
+ "signature": "eec0068582a51b40",
+ "findings": {
+  "en": [
+   {
+    "verseId": 6,
+    "quote": "said: I am young",
+    "replacement": "said: \"I am young",
+    "type": "grammar",
+    "reason": "Elihu's speech begins here without the opening quotation mark the text's convention requires; the speech runs on past this chapter, so no closing mark belongs in it."
+   },
+   {
+    "verseId": 7,
+    "quote": "Let age speak; let many years teach wisdom.",
+    "replacement": "'Let age speak; let many years teach wisdom.'",
+    "type": "grammar",
+    "reason": "The quoted thought inside Elihu's speech lacks the single quotation marks the convention requires."
+   },
+   {
+    "verseId": 13,
+    "quote": "We have found wisdom; let God refute him, not man.",
+    "replacement": "'We have found wisdom; let God refute him, not man.'",
+    "type": "grammar",
+    "reason": "The words attributed to the friends inside Elihu's speech lack the single quotation marks the convention requires."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 6,
+   "confirmed": [
+    1
+   ],
+   "verse": "So Elihu son of Barachel the Buzite spoke up and said: \"I am young in years, and you are old; that is why I held back, afraid to tell you what I know.",
+   "type": "grammar",
+   "reason": "Elihu's speech began at \"I am young in years\" without an opening quotation mark. The speech continues into the next chapter, so no closing mark belongs here.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 7,
+   "confirmed": [
+    2
+   ],
+   "verse": "I thought, 'Let age speak; let many years teach wisdom.'",
+   "type": "grammar",
+   "reason": "The thought Elihu quotes, \"Let age speak; let many years teach wisdom,\" lacked the single quotation marks needed for a quotation within his speech.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 13,
+   "confirmed": [
+    3
+   ],
+   "verse": "So do not say, 'We have found wisdom; let God refute him, not man.'",
+   "type": "grammar",
+   "reason": "The words Elihu attributes to the friends, \"We have found wisdom; let God refute him, not man,\" lacked the single quotation marks needed for a quotation within his speech.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:22:05.652Z",
+ "appliedSignature": "b389ef17b1a6eb58"
+}

@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:36:32.743Z",
+ "signature": "eff42b033b3788c0",
+ "findings": {
+  "en": [
+   {
+    "verseId": 41,
+    "quote": "even if someone told you.'",
+    "replacement": "even if someone told you.'\"",
+    "type": "grammar",
+    "reason": "Paul's speech, opened with a double quotation mark in verse 16, ends here but is never closed."
+   },
+   {
+    "verseId": 41,
+    "quote": "told you.'",
+    "replacement": "told you.'\"",
+    "type": "grammar",
+    "reason": "Paul's speech, opened with a double quotation mark in verse 16, ends here but is never closed.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 41,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "'Look, you scoffers—marvel and perish! For I am doing a work in your days, a work you would never believe, even if someone told you.'\"",
+   "type": "grammar",
+   "reason": "Paul's speech opens with a double quotation mark in verse 16 and ends here, but \"told you.'\" closed only the inner quotation from the prophet. The closing double quotation mark was missing.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:36:32.743Z",
+ "appliedSignature": "ab603ff10cf44178"
+}

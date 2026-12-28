@@ -1,0 +1,51 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:24:50.758Z",
+ "signature": "bbef07792f877ced",
+ "findings": {
+  "en": [
+   {
+    "verseId": 8,
+    "quote": "LORD God,",
+    "replacement": "LORD, my Lord,",
+    "type": "error",
+    "reason": "The original has the divine name followed by Adonai, which this text renders as \"Lord\"; the word \"God\" is not in the verse."
+   },
+   {
+    "verseId": 8,
+    "quote": "LORD God,",
+    "replacement": "LORD, my Lord,",
+    "type": "error",
+    "reason": "The Hebrew has the divine name followed by Adonai, which this translation renders as \"Lord,\" not \"God.\"",
+    "text": "en"
+   },
+   {
+    "verseId": 12,
+    "quote": "the man of violence",
+    "replacement": "the man of violence, blow upon blow",
+    "type": "error",
+    "reason": "The final Hebrew word לְמַדְחֵפֹת (\"blow upon blow\" or \"to his overthrow\") is left untranslated.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 12,
+   "confirmed": [
+    3
+   ],
+   "verse": "Let the slanderer find no footing in the land; let disaster hunt down the man of violence, blow upon blow.",
+   "type": "error",
+   "reason": "The old wording ended at \"hunt down the man of violence\" and left out the last word of the Hebrew verse, which describes thrust after thrust. \"Blow upon blow\" restores it.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 8: «LORD God,» → «LORD, my Lord,»: The original has the divine name followed by Adonai, which this text renders as \"Lord\"; the word \"God\" is not in the verse.",
+  "en 8: «LORD God,» → «LORD, my Lord,»: The Hebrew has the divine name followed by Adonai, which this translation renders as \"Lord,\" not \"God.\""
+ ],
+ "appliedAt": "2026-12-28T16:24:50.758Z",
+ "appliedSignature": "e7acb28421d6ed7c"
+}

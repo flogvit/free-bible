@@ -1,0 +1,42 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:26:56.014Z",
+ "signature": "ae141e83414040c3",
+ "findings": {
+  "en": [
+   {
+    "verseId": 14,
+    "quote": "Therefore I will astound",
+    "replacement": "therefore I will astound",
+    "type": "grammar",
+    "reason": "The sentence begun with \"Because\" in verse 13 continues here after a dash, so \"therefore\" must not be capitalized."
+   },
+   {
+    "verseId": 15,
+    "quote": "Who knows?",
+    "replacement": "Who knows us?",
+    "type": "error",
+    "reason": "The Hebrew has the object \"us\" (yod'enu), and without it the question becomes the English idiom for \"no one can tell.\"",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 14,
+   "confirmed": [
+    1
+   ],
+   "verse": "therefore I will astound this people once more with wonder upon wonder. The wisdom of their wise will perish, and the understanding of their clever ones will vanish.\"",
+   "type": "grammar",
+   "reason": "The sentence that begins with \"Because\" in verse 13 continues here after a dash, so the capital letter in \"Therefore\" was wrong in the middle of the sentence.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 15: «Who knows?» → «Who knows us?»: The Hebrew has the object \"us\" (yod'enu), and without it the question becomes the English idiom for \"no one can tell.\""
+ ],
+ "appliedAt": "2026-12-28T16:26:56.016Z",
+ "appliedSignature": "30da72b8a72ac5e4"
+}

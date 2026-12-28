@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:12:10.501Z",
+ "signature": "688bbc8e0a9987dc",
+ "findings": {
+  "en": [
+   {
+    "verseId": 65,
+    "quote": "to them, \"You shall surely die",
+    "replacement": "of them, \"They shall surely die",
+    "type": "error",
+    "reason": "The Hebrew verb is third person plural (\"they shall surely die\"), so the LORD is speaking about them, not addressing them as \"you.\""
+   },
+   {
+    "verseId": 65,
+    "quote": "had said to them, \"You shall surely die",
+    "replacement": "had said of them, \"They shall surely die",
+    "type": "error",
+    "reason": "The Hebrew verb is third person (\"they shall surely die\"), a statement about that generation, but the translation turns it into a second-person address.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 65,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "for the LORD had said of them, \"They shall surely die in the wilderness.\" So not one of them was left except Caleb son of Jephunneh and Joshua son of Nun.",
+   "type": "error",
+   "reason": "The old wording, \"said to them, 'You shall surely die,'\" made this a direct address. The Hebrew verb is third person, \"they shall surely die,\" so the LORD is speaking about that generation.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:12:10.506Z",
+ "appliedSignature": "e56afbcd966c3151"
+}

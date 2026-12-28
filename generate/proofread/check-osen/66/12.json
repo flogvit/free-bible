@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:40:28.269Z",
+ "signature": "e0c1e9b2c288a6d0",
+ "findings": {
+  "en": [
+   {
+    "verseId": 5,
+    "quote": "to his throne,",
+    "replacement": "to his throne.",
+    "type": "grammar",
+    "reason": "The sentence is complete and the next verse begins a new one with \"Then,\" so it must end with a period, not a comma."
+   },
+   {
+    "verseId": 5,
+    "quote": "to his throne,",
+    "replacement": "to his throne.",
+    "type": "grammar",
+    "reason": "The sentence ends here, since verse 6 begins a new sentence with \"Then the woman fled,\" so a period is required instead of a comma.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 5,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "She gave birth to a son, a male child, who is to shepherd all the nations with a rod of iron. And her child was caught up to God and to his throne.",
+   "type": "grammar",
+   "reason": "The verse ended with a comma after \"to his throne,\" although the sentence is complete and the next verse begins a new one with \"Then.\" It now ends with a period.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:40:28.270Z",
+ "appliedSignature": "015ccd1d01316e91"
+}

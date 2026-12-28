@@ -1,0 +1,97 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:10:59.454Z",
+ "signature": "6c3d558485dbebaf",
+ "findings": {
+  "en": [
+   {
+    "verseId": 45,
+    "quote": "\"Unclean! Unclean!\"",
+    "replacement": "'Unclean! Unclean!'",
+    "type": "grammar",
+    "reason": "This cry is quoted inside the LORD's speech, which opened in verse 2, so it needs single quotation marks."
+   },
+   {
+    "verseId": 59,
+    "quote": "clean or unclean.",
+    "replacement": "clean or unclean.\"",
+    "type": "grammar",
+    "reason": "The LORD's speech that opens in verse 2 ends here but is never closed with a quotation mark."
+   },
+   {
+    "verseId": 45,
+    "quote": "\"Unclean! Unclean!\"",
+    "replacement": "'Unclean! Unclean!'",
+    "type": "grammar",
+    "reason": "The cry stands inside the LORD's speech that opened in verse 2, so it needs single quotation marks.",
+    "text": "en"
+   },
+   {
+    "verseId": 57,
+    "quote": "must be burned",
+    "replacement": "must be burned in the fire",
+    "type": "error",
+    "reason": "The Hebrew \"in the fire\" (בָּאֵשׁ) is left out, though it is translated in verses 52 and 55.",
+    "text": "en"
+   },
+   {
+    "verseId": 58,
+    "quote": "has disappeared, must",
+    "replacement": "has disappeared must",
+    "type": "grammar",
+    "reason": "A single comma wrongly separates the subject from its verb.",
+    "text": "en"
+   },
+   {
+    "verseId": 59,
+    "quote": "clean or unclean.",
+    "replacement": "clean or unclean.\"",
+    "type": "grammar",
+    "reason": "The LORD's speech that opened in verse 2 is never closed with a quotation mark.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 45,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Anyone with such a defiling disease must wear torn clothes, let his hair hang loose, cover the lower part of his face, and call out, 'Unclean! Unclean!'",
+   "type": "grammar",
+   "reason": "The cry \"Unclean! Unclean!\" stands inside the LORD's speech, which opened in verse 2, so it takes single quotation marks instead of double ones.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 58,
+   "confirmed": [
+    4
+   ],
+   "verse": "Any garment, woven or knitted material, or leather article that has been washed and from which the contamination has disappeared must be washed a second time, and it will be clean.",
+   "type": "grammar",
+   "reason": "The comma in \"has disappeared, must be washed\" wrongly separated the subject from its verb.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 59,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "These are the instructions concerning contamination by mildew in woolen or linen garments, in woven or knitted material, or in any leather article, for pronouncing them clean or unclean.\"",
+   "type": "grammar",
+   "reason": "The LORD's speech that opened in verse 2 ends with \"clean or unclean.\" but had no closing quotation mark.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 57: «must be burned» → «must be burned in the fire»: The Hebrew \"in the fire\" (בָּאֵשׁ) is left out, though it is translated in verses 52 and 55."
+ ],
+ "appliedAt": "2026-12-28T16:10:59.456Z",
+ "appliedSignature": "4a58119882d0d1ef"
+}

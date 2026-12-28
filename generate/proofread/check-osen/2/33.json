@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:10:15.418Z",
+ "signature": "ad2fef50d0b88f38",
+ "findings": {
+  "en": [
+   {
+    "verseId": 19,
+    "quote": "to whom I will show mercy.",
+    "replacement": "to whom I will show mercy.\"",
+    "type": "grammar",
+    "reason": "The speech is never closed, although verse 20 begins with narration and opens a new speech."
+   },
+   {
+    "verseId": 19,
+    "quote": "to whom I will show mercy.",
+    "replacement": "to whom I will show mercy.\"",
+    "type": "grammar",
+    "reason": "The LORD's speech is never closed, although verse 20 resumes with narration (\"But he said\") and opens a new quotation.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 19,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "And the LORD said, \"I will make all my goodness pass before you, and I will proclaim the name of the LORD before you. I will be gracious to whom I will be gracious, and I will show mercy to whom I will show mercy.\"",
+   "type": "grammar",
+   "reason": "The closing quotation mark was missing after \"to whom I will show mercy.\" The LORD's speech ends there, since verse 20 returns to narration with \"But he said\" and opens a new quotation.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:10:15.424Z",
+ "appliedSignature": "04d8bcae8e0346ba"
+}

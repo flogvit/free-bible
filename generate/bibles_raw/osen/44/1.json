@@ -21,13 +21,20 @@
     "bookId": 44,
     "chapterId": 1,
     "verseId": 4,
-    "text": "While he was eating with them, he ordered them not to leave Jerusalem, but to wait for what the Father had promised: \"This is what you have heard me speak about.\"",
+    "text": "While he was eating with them, he ordered them not to leave Jerusalem, but to wait for what the Father had promised: \"This is what you have heard me speak about.",
     "versions": [
       {
         "text": "While he was eating with them, he ordered them not to leave Jerusalem, but to wait for what the Father had promised — the promise you have heard me speak of.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "The current wording repeats \"promised/promise\" in consecutive clauses, and it obscures the shift into Jesus' direct speech (\"which you heard from me\"), which also makes the transition into the quotation marks in verse 5 abrupt."
+      },
+      {
+        "text": "While he was eating with them, he ordered them not to leave Jerusalem, but to wait for what the Father had promised: \"This is what you have heard me speak about.\"",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "The quotation was closed after \"speak about,\" although Jesus' speech continues into verse 5. The closing quotation mark now stands only at the end of verse 5.",
+        "alternative": false
       }
     ]
   },
@@ -35,7 +42,16 @@
     "bookId": 44,
     "chapterId": 1,
     "verseId": 5,
-    "text": "\"For John baptized with water, but in a few days you will be baptized with the Holy Spirit.\""
+    "text": "For John baptized with water, but in a few days you will be baptized with the Holy Spirit.\"",
+    "versions": [
+      {
+        "text": "\"For John baptized with water, but in a few days you will be baptized with the Holy Spirit.\"",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "A new quotation was opened before \"For John,\" although the speech that began in verse 4 is still running. The extra opening quotation mark has been removed.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 44,
@@ -71,7 +87,16 @@
     "bookId": 44,
     "chapterId": 1,
     "verseId": 11,
-    "text": "\"Men of Galilee,\" they said, \"why do you stand here looking into the sky? This same Jesus, who has been taken from you into heaven, will come back in the same way you have seen him go.\""
+    "text": "\"Men of Galilee,\" they said, \"why do you stand here looking into the sky? This same Jesus, who has been taken from you into heaven, will come back in the same way you have seen him go into heaven.\"",
+    "versions": [
+      {
+        "text": "\"Men of Galilee,\" they said, \"why do you stand here looking into the sky? This same Jesus, who has been taken from you into heaven, will come back in the same way you have seen him go.\"",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The old wording ended with \"seen him go\" and left out the closing words \"into heaven,\" which the Greek repeats at the end of the verse.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 44,

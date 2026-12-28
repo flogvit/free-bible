@@ -1,0 +1,87 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:29:02.349Z",
+ "signature": "89ae4aa661002070",
+ "findings": {
+  "en": [
+   {
+    "verseId": 4,
+    "quote": "\"'Zedekiah king of Judah",
+    "replacement": "Zedekiah king of Judah",
+    "type": "grammar",
+    "reason": "The speech opened in verse 3 is still open, so the quotation marks must not be opened again in the middle of it."
+   },
+   {
+    "verseId": 44,
+    "quote": "declares the LORD.",
+    "replacement": "declares the LORD.\"",
+    "type": "grammar",
+    "reason": "The LORD's speech that opens with a quotation mark in verse 27 ends here but is never closed."
+   },
+   {
+    "verseId": 4,
+    "quote": "\"'Zedekiah king",
+    "replacement": "Zedekiah king",
+    "type": "grammar",
+    "reason": "The speech opened in verse 3 is still running, so the quotation marks must not be opened again in the middle of it.",
+    "text": "en"
+   },
+   {
+    "verseId": 7,
+    "quote": "Hanamel son of Shallum your uncle is coming to you to say, \"Buy my field at Anathoth, for you have the right of redemption to buy it.\"",
+    "replacement": "\"Hanamel son of Shallum your uncle is coming to you to say, 'Buy my field at Anathoth, for you have the right of redemption to buy it.'\"",
+    "type": "grammar",
+    "reason": "The LORD's speech to Jeremiah lacks its quotation marks, and Hanamel's words inside it need single marks.",
+    "text": "en"
+   },
+   {
+    "verseId": 44,
+    "quote": "declares the LORD.",
+    "replacement": "declares the LORD.\"",
+    "type": "grammar",
+    "reason": "The LORD's speech that opens in verse 27 ends here but is never closed with a quotation mark.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 4,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Zedekiah king of Judah will not escape the hands of the Chaldeans, but will surely be handed over to the king of Babylon. He will speak with him face to face and see him with his own eyes.",
+   "type": "grammar",
+   "reason": "The quotation that opens in verse 3 runs on through verse 5, so the marks before \"Zedekiah king of Judah\" wrongly opened it a second time.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 7,
+   "confirmed": [
+    3
+   ],
+   "verse": "\"Hanamel son of Shallum your uncle is coming to you to say, 'Buy my field at Anathoth, for you have the right of redemption to buy it.'\"",
+   "type": "grammar",
+   "reason": "The LORD's words to Jeremiah, beginning \"Hanamel son of Shallum,\" had no quotation marks. Hanamel's words within them, \"Buy my field at Anathoth,\" therefore take single marks.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 44,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Fields will be bought with silver, deeds will be written, sealed, and witnessed—in the land of Benjamin, in the places around Jerusalem, in the towns of Judah, in the towns of the hill country, of the western foothills, and of the Negev—for I will restore their fortunes, declares the LORD.\"",
+   "type": "grammar",
+   "reason": "The LORD's speech that opens in verse 27 ends here with \"declares the LORD,\" but the closing quotation mark was missing.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:29:02.350Z",
+ "appliedSignature": "d4bb9e78f093fb26"
+}

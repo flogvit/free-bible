@@ -1,0 +1,51 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:26:27.195Z",
+ "signature": "a8b73c498e098c5a",
+ "findings": {
+  "en": [
+   {
+    "verseId": 25,
+    "quote": "my anger will turn to their destruction.",
+    "replacement": "my anger will turn to their destruction.\"",
+    "type": "grammar",
+    "reason": "The LORD's speech that opens in verse 24 is never closed; the closing quotation mark is missing where the first-person speech ends, before verse 26 speaks of the LORD in the third person."
+   },
+   {
+    "verseId": 12,
+    "quote": "he will punish",
+    "replacement": "I will punish",
+    "type": "error",
+    "reason": "The Hebrew verb אֶפְקֹד is first person, \"I will punish,\" with God speaking, not third person.",
+    "text": "en"
+   },
+   {
+    "verseId": 25,
+    "quote": "to their destruction.",
+    "replacement": "to their destruction.\"",
+    "type": "grammar",
+    "reason": "The LORD's speech that opens with a quotation mark in verse 24 is never closed; it ends here, before verse 26 speaks of the LORD in the third person.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 25,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "For in a very little while my fury will be spent, and my anger will turn to their destruction.\"",
+   "type": "grammar",
+   "reason": "The LORD's speech that opens in verse 24 was never closed. The closing quotation mark was missing after \"to their destruction.\", where the speech ends before verse 26 speaks of the LORD in the third person.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 12: «he will punish» → «I will punish»: The Hebrew verb אֶפְקֹד is first person, \"I will punish,\" with God speaking, not third person."
+ ],
+ "appliedAt": "2026-12-28T16:26:27.196Z",
+ "appliedSignature": "6a69b767cf5848b1"
+}

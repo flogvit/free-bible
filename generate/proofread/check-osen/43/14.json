@@ -1,0 +1,59 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:35:58.635Z",
+ "signature": "0c866a4f35ba9634",
+ "findings": {
+  "en": [
+   {
+    "verseId": 7,
+    "quote": "you have seen him.",
+    "replacement": "you have seen him.\"",
+    "type": "grammar",
+    "reason": "The closing quotation mark is missing where Jesus' speech ends before Philip speaks in verse 8."
+   },
+   {
+    "verseId": 25,
+    "quote": "\"I have told you",
+    "replacement": "I have told you",
+    "type": "grammar",
+    "reason": "The speech that opened in verse 23 is still open, so a second opening quotation mark in the middle of it is wrong."
+   },
+   {
+    "verseId": 7,
+    "quote": "you have seen him.",
+    "replacement": "you have seen him.\"",
+    "type": "grammar",
+    "reason": "Jesus' speech that opens in verse 6 ends here, before Philip speaks in verse 8, but the closing quotation mark is missing.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 7,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "If you had known me, you would have known my Father also. From now on you do know him, and you have seen him.\"",
+   "type": "grammar",
+   "reason": "Jesus' speech that opens in verse 6 ends with \"you have seen him.\", before Philip speaks in verse 8, but the closing quotation mark was missing.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 25,
+   "confirmed": [
+    3
+   ],
+   "verse": "I have told you these things while I am still with you.",
+   "type": "grammar",
+   "reason": "The speech that opens in verse 23 is still going on, so the second opening quotation mark before \"I have told you\" did not belong there.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:35:58.636Z",
+ "appliedSignature": "2993a1a2d2807c86"
+}

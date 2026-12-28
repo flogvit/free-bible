@@ -1,0 +1,87 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:12:03.409Z",
+ "signature": "712f6cf5ca9886f4",
+ "findings": {
+  "en": [
+   {
+    "verseId": 22,
+    "quote": "takes you captive?",
+    "replacement": "takes you captive?\"",
+    "type": "grammar",
+    "reason": "The speech opened in verse 21 is never closed, although a new speech opens in verse 23."
+   },
+   {
+    "verseId": 24,
+    "quote": "come to destruction.",
+    "replacement": "come to destruction.\"",
+    "type": "grammar",
+    "reason": "The speech opened in verse 23 is never closed before the narrative resumes in verse 25."
+   },
+   {
+    "verseId": 21,
+    "quote": "took up his oracle:",
+    "replacement": "took up his oracle and said:",
+    "type": "error",
+    "reason": "The Hebrew verb \"and said\" (וַיֹּאמַר) is left out, though it is translated in the parallel verses.",
+    "text": "en"
+   },
+   {
+    "verseId": 22,
+    "quote": "captive?",
+    "replacement": "captive?\"",
+    "type": "grammar",
+    "reason": "The speech opened in verse 21 ends here but is never closed with a quotation mark.",
+    "text": "en"
+   },
+   {
+    "verseId": 24,
+    "quote": "come to destruction.",
+    "replacement": "come to destruction.\"",
+    "type": "grammar",
+    "reason": "The speech opened in verse 23 ends here but is never closed with a quotation mark.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 21,
+   "confirmed": [
+    1
+   ],
+   "verse": "He looked at the Kenites and took up his oracle and said: \"Your dwelling is secure, your nest is set in the rock;",
+   "type": "error",
+   "reason": "The old wording \"took up his oracle:\" left out the Hebrew verb \"and said,\" which is translated in the same formula in verses 3, 15, 20, and 23.",
+   "oldDefensible": true
+  },
+  {
+   "text": "en",
+   "verseId": 22,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "yet Kain shall be laid waste. How long before Asshur takes you captive?\"",
+   "type": "grammar",
+   "reason": "The speech that opens in verse 21 ends with \"takes you captive?\" but the closing quotation mark was missing.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 24,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Ships shall come from the coast of Kittim; they shall afflict Asshur and afflict Eber, and he too shall come to destruction.\"",
+   "type": "grammar",
+   "reason": "The speech that opens in verse 23 ends with \"come to destruction.\" but the closing quotation mark was missing.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:12:03.416Z",
+ "appliedSignature": "2bd90d3be42303c8"
+}

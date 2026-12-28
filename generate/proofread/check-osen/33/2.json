@@ -1,0 +1,51 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:32:33.472Z",
+ "signature": "673f3c86b1176f1a",
+ "findings": {
+  "en": [
+   {
+    "verseId": 8,
+    "quote": "you have risen up against my people as an enemy",
+    "replacement": "my people have risen up as an enemy",
+    "type": "error",
+    "reason": "In the Hebrew \"my people\" is the subject that rises up as an enemy, not the victim of someone else's attack."
+   },
+   {
+    "verseId": 4,
+    "quote": "he takes it away from me and parcels out our fields to the traitor.",
+    "replacement": "how he takes it away from me! He parcels out our fields to the traitor.",
+    "type": "error",
+    "reason": "The exclamation \"how\" (אֵיךְ) in the lament is left out, turning the outcry into a plain statement.",
+    "text": "en"
+   },
+   {
+    "verseId": 8,
+    "quote": "you have risen up against my people as an enemy",
+    "replacement": "my people have risen up as an enemy",
+    "type": "error",
+    "reason": "In the Hebrew, \"my people\" is the subject that rises up as an enemy, not the one being attacked.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 4,
+   "confirmed": [
+    1
+   ],
+   "verse": "On that day they will taunt you with this saying, and wail this bitter lament: \"We are utterly ruined! He exchanges the portion of my people; how he takes it away from me! He parcels out our fields to the traitor.\"",
+   "type": "error",
+   "reason": "The old wording \"he takes it away from me\" left out the Hebrew exclamation \"how\" and turned the cry of lament into a plain statement.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [
+  "en 8: «you have risen up against my people as an enemy» → «my people have risen up as an enemy»: In the Hebrew \"my people\" is the subject that rises up as an enemy, not the victim of someone else's attack.",
+  "en 8: «you have risen up against my people as an enemy» → «my people have risen up as an enemy»: In the Hebrew, \"my people\" is the subject that rises up as an enemy, not the one being attacked."
+ ],
+ "appliedAt": "2026-12-28T16:32:33.473Z",
+ "appliedSignature": "35308f32d89b447e"
+}

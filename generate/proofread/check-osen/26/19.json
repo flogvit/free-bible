@@ -1,0 +1,43 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:30:25.199Z",
+ "signature": "47d495399aa9c41c",
+ "findings": {
+  "en": [
+   {
+    "verseId": 7,
+    "quote": "He broke down their strongholds",
+    "replacement": "He knew their widows",
+    "type": "error",
+    "reason": "The Hebrew reads \"he knew\" (וַיֵּדַע) and \"widows\" (אַלְמְנוֹתָיו); \"broke down their strongholds\" follows a conjectural emendation, not the given text.",
+    "text": "en"
+   },
+   {
+    "verseId": 14,
+    "quote": "and a lament it shall remain",
+    "replacement": "and it has become a lament",
+    "type": "error",
+    "reason": "The Hebrew וַתְּהִי is a past narrative form, \"and it became,\" not a future statement that it shall remain.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 14,
+   "confirmed": [
+    2
+   ],
+   "verse": "Fire went out from the stem of its branches and consumed its fruit, and no strong rod was left in it, no scepter for ruling. This is a lament, and it has become a lament.",
+   "type": "error",
+   "reason": "The old wording \"a lament it shall remain\" made the closing words a statement about the future. The Hebrew uses a past narrative form: \"it has become a lament.\"",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [
+  "en 7: «He broke down their strongholds» → «He knew their widows»: The Hebrew reads \"he knew\" (וַיֵּדַע) and \"widows\" (אַלְמְנוֹתָיו); \"broke down their strongholds\" follows a conjectural emendation, not the given text."
+ ],
+ "appliedAt": "2026-12-28T16:30:25.201Z",
+ "appliedSignature": "f30bf46b1e4cd1ba"
+}

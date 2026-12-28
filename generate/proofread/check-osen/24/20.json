@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:28:31.434Z",
+ "signature": "143b5bd0cc99c685",
+ "findings": {
+  "en": [
+   {
+    "verseId": 3,
+    "quote": "Terror on Every Side.\"",
+    "replacement": "Terror on Every Side.",
+    "type": "grammar",
+    "reason": "Jeremiah's speech continues through verse 6, where it is closed, so the closing quotation mark here ends it too early and leaves the one in verse 6 unmatched."
+   },
+   {
+    "verseId": 3,
+    "quote": "Terror on Every Side.\"",
+    "replacement": "Terror on Every Side.",
+    "type": "grammar",
+    "reason": "Jeremiah's speech continues without a break through verse 6, where it closes, so the closing quotation mark here ends it too early and leaves the one in verse 6 without an opening mark.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 3,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "The next morning, when Pashhur released him from the stocks, Jeremiah said to him: \"The LORD does not call you Pashhur, but Terror on Every Side.",
+   "type": "grammar",
+   "reason": "The closing quotation mark after \"Terror on Every Side.\" ended Jeremiah's speech too early. He goes on speaking through verse 6, where the quotation is closed.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:28:31.435Z",
+ "appliedSignature": "ce7d1b77a1883dad"
+}

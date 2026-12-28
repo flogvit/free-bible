@@ -1,0 +1,51 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:36:47.311Z",
+ "signature": "ebda7a470b5df6e2",
+ "findings": {
+  "en": [
+   {
+    "verseId": 16,
+    "quote": "\"'After this",
+    "replacement": "'After this",
+    "type": "grammar",
+    "reason": "James's speech, opened in verse 13, is still open, so the double quotation mark wrongly opens it a second time; only the single mark for the inner quotation belongs here."
+   },
+   {
+    "verseId": 23,
+    "quote": "the brothers among the Gentiles",
+    "replacement": "the Gentile brothers",
+    "type": "error",
+    "reason": "The Greek τοῖς ἐξ ἐθνῶν means brothers who come from the Gentiles, that is, Gentile believers, not brothers living among the Gentiles.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 16,
+   "confirmed": [
+    1
+   ],
+   "verse": "'After this I will return and rebuild the fallen tent of David; I will rebuild its ruins and set it up again,",
+   "type": "grammar",
+   "reason": "The verse began with \"'After this\", but James's speech, opened in verse 13, is still open, so the double quotation mark opened it a second time. Only the single mark for the quoted prophecy belongs here.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 23,
+   "confirmed": [
+    2
+   ],
+   "verse": "They sent this letter with them: \"The apostles and the elders, your brothers, to the Gentile brothers in Antioch, Syria, and Cilicia: Greetings.",
+   "type": "error",
+   "reason": "\"The brothers among the Gentiles\" sounds like brothers living among Gentiles. The Greek means brothers who come from the Gentiles, that is, Gentile believers.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:36:47.312Z",
+ "appliedSignature": "53e56ec9cfa05256"
+}

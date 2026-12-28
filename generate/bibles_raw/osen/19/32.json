@@ -60,13 +60,20 @@
     "bookId": 19,
     "chapterId": 32,
     "verseId": 6,
-    "text": "So let all the faithful pray to you at a time when you may be found; surely when the mighty waters overflow, they will not reach him.",
+    "text": "So let everyone who is faithful pray to you at a time when you may be found; surely when the mighty waters overflow, they will not reach him.",
     "versions": [
       {
         "text": "So let all the faithful pray to you while you may be found; when the mighty waters rise, they will not reach them.",
         "type": "error",
         "severity": "major",
         "explanation": "The Hebrew has raq ('surely/only'), which is unrepresented, and the pronouns in the second clause are singular ('to him'), matching 'all the faithful' as a collective singular. 'At a time when you may be found' better reflects le'et metzo."
+      },
+      {
+        "text": "So let all the faithful pray to you at a time when you may be found; surely when the mighty waters overflow, they will not reach him.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "The plural \"all the faithful\" did not agree with the singular \"him\" that refers back to it at the end of the verse. The Hebrew is singular in both places, so the verse now reads \"everyone who is faithful.\"",
+        "alternative": false
       }
     ],
     "checked": {

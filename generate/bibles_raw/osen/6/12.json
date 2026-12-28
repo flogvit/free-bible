@@ -41,13 +41,20 @@
     "bookId": 6,
     "chapterId": 12,
     "verseId": 6,
-    "text": "Moses, the servant of the LORD, and the Israelites defeated them, and Moses gave their land as a possession to the Reubenites, the Gadites, and the half-tribe of Manasseh.",
+    "text": "Moses, the servant of the LORD, and the Israelites defeated them, and Moses, the servant of the LORD, gave their land as a possession to the Reubenites, the Gadites, and the half-tribe of Manasseh.",
     "versions": [
       {
         "text": "Moses, the servant of the LORD, and the Israelites defeated them, and Moses, the servant of the LORD, gave their land as a possession to the Reubenites, the Gadites, and the half-tribe of Manasseh.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "The full title is repeated in Hebrew, but in English the double \"Moses, the servant of the LORD\" within one breath group makes the sentence heavy for reading aloud; the second occurrence can be shortened without loss of meaning. (If the repetition is wanted for emphasis, the verse may be left as is.)"
+      },
+      {
+        "text": "Moses, the servant of the LORD, and the Israelites defeated them, and Moses gave their land as a possession to the Reubenites, the Gadites, and the half-tribe of Manasseh.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The Hebrew calls Moses \"the servant of the LORD\" twice in this verse. The old wording \"and Moses gave their land\" left out the second occurrence.",
+        "alternative": true
       }
     ]
   },

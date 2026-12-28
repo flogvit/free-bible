@@ -1,0 +1,42 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:22:43.245Z",
+ "signature": "41bf7f5ce4a60a70",
+ "findings": {
+  "en": [
+   {
+    "verseId": 6,
+    "quote": "all the faithful pray",
+    "replacement": "everyone who is faithful pray",
+    "type": "grammar",
+    "reason": "The plural \"all the faithful\" does not agree with the singular \"him\" that refers back to it at the end of the verse; the Hebrew is singular throughout."
+   },
+   {
+    "verseId": 6,
+    "quote": "reach him",
+    "replacement": "reach them",
+    "type": "grammar",
+    "reason": "The singular pronoun \"him\" does not agree with its plural antecedent \"all the faithful.\"",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 6,
+   "confirmed": [
+    1
+   ],
+   "verse": "So let everyone who is faithful pray to you at a time when you may be found; surely when the mighty waters overflow, they will not reach him.",
+   "type": "grammar",
+   "reason": "The plural \"all the faithful\" did not agree with the singular \"him\" that refers back to it at the end of the verse. The Hebrew is singular in both places, so the verse now reads \"everyone who is faithful.\"",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 6: «reach him» → «reach them»: The singular pronoun \"him\" does not agree with its plural antecedent \"all the faithful.\""
+ ],
+ "appliedAt": "2026-12-28T16:22:43.252Z",
+ "appliedSignature": "f2dde4da1ebb2ec9"
+}

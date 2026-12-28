@@ -1,0 +1,69 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:13:49.508Z",
+ "signature": "10340d672c004c97",
+ "findings": {
+  "en": [
+   {
+    "verseId": 22,
+    "quote": "We live far away from you",
+    "replacement": "We live very far away from you",
+    "type": "error",
+    "reason": "The intensifier \"very\" (מְאֹד) in the Gibeonites' quoted claim is left out."
+   },
+   {
+    "verseId": 24,
+    "quote": "So we feared for our lives",
+    "replacement": "So we feared greatly for our lives",
+    "type": "error",
+    "reason": "The intensifier \"greatly\" (מְאֹד), which modifies the fear, is left out."
+   },
+   {
+    "verseId": 22,
+    "quote": "We live far away from you",
+    "replacement": "We live very far away from you",
+    "type": "error",
+    "reason": "The Hebrew intensifier מְאֹד (\"very\") is left out.",
+    "text": "en"
+   },
+   {
+    "verseId": 23,
+    "quote": "you will never cease to serve as woodcutters",
+    "replacement": "you will never cease to be slaves, woodcutters",
+    "type": "error",
+    "reason": "The Hebrew noun עֶבֶד (\"slave\"), which states the content of the curse, is left out and reduced to \"serve as.\"",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 22,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Then Joshua summoned them and said, \"Why did you deceive us by saying, 'We live very far away from you,' while in fact you live right among us?",
+   "type": "error",
+   "reason": "The old wording, \"We live far away from you,\" left out the Hebrew word for \"very\" in the Gibeonites' claim.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 24,
+   "confirmed": [
+    4
+   ],
+   "verse": "They answered Joshua, \"Your servants were clearly told how the LORD your God had commanded his servant Moses to give you the whole land and to destroy all its inhabitants before you. So we feared greatly for our lives because of you, and that is why we did this.",
+   "type": "error",
+   "reason": "The old wording, \"So we feared for our lives,\" left out the Hebrew word for \"greatly,\" which tells how strong their fear was.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 23: «you will never cease to serve as woodcutters» → «you will never cease to be slaves, woodcutters»: The Hebrew noun עֶבֶד (\"slave\"), which states the content of the curse, is left out and reduced to \"serve as.\""
+ ],
+ "appliedAt": "2026-12-28T16:13:49.513Z",
+ "appliedSignature": "618039a588966175"
+}

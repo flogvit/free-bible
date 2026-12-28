@@ -1,0 +1,78 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:15:55.310Z",
+ "signature": "9bd2d106df9de8b4",
+ "findings": {
+  "en": [
+   {
+    "verseId": 3,
+    "quote": "no fault in him.",
+    "replacement": "no fault in him.\"",
+    "type": "grammar",
+    "reason": "Achish's speech ends here, but the closing quotation mark is missing."
+   },
+   {
+    "verseId": 4,
+    "quote": "these men of ours?\"",
+    "replacement": "these men of ours?",
+    "type": "grammar",
+    "reason": "The commanders' speech continues through verse 5, where it closes, so it must not be closed here."
+   },
+   {
+    "verseId": 3,
+    "quote": "This is David, the servant of Saul king of Israel.",
+    "replacement": "Isn't this David, the servant of Saul king of Israel?",
+    "type": "error",
+    "reason": "The Hebrew has a question (הֲלוֹא־זֶה דָוִד, \"Is this not David\"), which the translation turns into a statement.",
+    "text": "en"
+   },
+   {
+    "verseId": 3,
+    "quote": "no fault in him.",
+    "replacement": "no fault in him.\"",
+    "type": "grammar",
+    "reason": "Achish's speech ends here, but the closing quotation mark is missing.",
+    "text": "en"
+   },
+   {
+    "verseId": 4,
+    "quote": "these men of ours?\"",
+    "replacement": "these men of ours?",
+    "type": "grammar",
+    "reason": "The commanders' speech continues through verse 5, where it closes without being reopened, so it must not close here.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 3,
+   "confirmed": [
+    1,
+    3
+   ],
+   "verse": "The Philistine commanders asked, \"What are these Hebrews doing here?\" Achish answered them, \"This is David, the servant of Saul king of Israel. He has been with me now for days, even years, and from the day he deserted to me until now I have found no fault in him.\"",
+   "type": "grammar",
+   "reason": "Achish's speech ends with \"no fault in him.\" but the closing quotation mark was missing.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 4,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "But the Philistine commanders were angry with him and said, \"Send the man back. Let him return to the place you assigned him. He must not go into battle with us, or he will turn against us in the fighting. How better could he win back his master's favor than with the heads of these men of ours?",
+   "type": "grammar",
+   "reason": "The commanders' speech was closed after \"these men of ours?\" although it continues through verse 5, where it is closed. The extra closing quotation mark has been removed.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 3: «This is David, the servant of Saul king of Israel.» → «Isn't this David, the servant of Saul king of Israel?»: The Hebrew has a question (הֲלוֹא־זֶה דָוִד, \"Is this not David\"), which the translation turns into a statement."
+ ],
+ "appliedAt": "2026-12-28T16:15:55.316Z",
+ "appliedSignature": "b3eac4c8f289fc63"
+}

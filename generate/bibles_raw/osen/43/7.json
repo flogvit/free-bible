@@ -23,19 +23,35 @@
     "bookId": 43,
     "chapterId": 7,
     "verseId": 3,
-    "text": "so his brothers said to him, \"Leave here and go to Judea, so that your disciples can see the works you are doing."
+    "text": "so his brothers said to him, \"Leave here and go to Judea, so that your disciples also can see the works you are doing.",
+    "versions": [
+      {
+        "text": "so his brothers said to him, \"Leave here and go to Judea, so that your disciples can see the works you are doing.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The old wording \"so that your disciples can see\" left out the Greek word for \"also\" before \"your disciples.\"",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
     "chapterId": 7,
     "verseId": 4,
-    "text": "For no one acts in secret while wanting to be known in public. If you are doing these things, show yourself to the world.",
+    "text": "For no one acts in secret while wanting to be known in public. If you are doing these things, show yourself to the world.\"",
     "versions": [
       {
         "text": "No one who wants to be known in public works in secret. If you are doing these things, show yourself to the world.\"",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "The Greek begins with γάρ, giving the brothers' reason, and moves from \"acting in secret\" to \"seeking to be in the open.\" The current wording drops the connective and inverts the clause order, which flattens the argument and reads awkwardly aloud."
+      },
+      {
+        "text": "For no one acts in secret while wanting to be known in public. If you are doing these things, show yourself to the world.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "The brothers' speech that opens in verse 3 ends with \"show yourself to the world,\" but the closing quotation mark was missing.",
+        "alternative": false
       }
     ]
   },

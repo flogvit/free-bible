@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:20:10.960Z",
+ "signature": "8497e11de6e7b368",
+ "findings": {
+  "en": [
+   {
+    "verseId": 21,
+    "quote": "written in this book.",
+    "replacement": "written in this book.\"",
+    "type": "grammar",
+    "reason": "The king's speech that opens with \"Go, inquire\" ends here but is never closed with a quotation mark."
+   },
+   {
+    "verseId": 21,
+    "quote": "written in this book.",
+    "replacement": "written in this book.\"",
+    "type": "grammar",
+    "reason": "The king's speech ends here, but the closing quotation mark is missing before the narrative resumes in verse 22.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 21,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "\"Go, inquire of the LORD for me and for those who remain in Israel and Judah concerning the words of the book that has been found. For great is the wrath of the LORD that has been poured out on us, because our fathers did not keep the word of the LORD by doing everything written in this book.\"",
+   "type": "grammar",
+   "reason": "The king's speech, which opens with \"Go, inquire,\" ends at \"written in this book.\" but had no closing quotation mark.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:20:10.961Z",
+ "appliedSignature": "4f8ec6138fe206d7"
+}

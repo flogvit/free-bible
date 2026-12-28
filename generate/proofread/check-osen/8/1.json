@@ -1,0 +1,51 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:14:57.724Z",
+ "signature": "0ab6b3f02ca687d7",
+ "findings": {
+  "en": [
+   {
+    "verseId": 19,
+    "quote": "the whole town was stirred",
+    "replacement": "the whole town was stirred because of them",
+    "type": "error",
+    "reason": "The Hebrew עֲלֵיהֶן (\"because of them\") is left out, so the cause of the town's stir is missing."
+   },
+   {
+    "verseId": 19,
+    "quote": "the whole town was stirred,",
+    "replacement": "the whole town was stirred because of them,",
+    "type": "error",
+    "reason": "The Hebrew עֲלֵיהֶן (\"because of them\") is left out.",
+    "text": "en"
+   },
+   {
+    "verseId": 21,
+    "quote": "The LORD has afflicted me;",
+    "replacement": "The LORD has testified against me;",
+    "type": "error",
+    "reason": "The Hebrew עָנָה בִי (qal with the preposition בְּ) means \"has testified against me,\" not \"has afflicted me.\"",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 19,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "So the two of them went on until they came to Bethlehem. And when they arrived in Bethlehem, the whole town was stirred because of them, and the women said, \"Can this be Naomi?\"",
+   "type": "error",
+   "reason": "The old wording, \"the whole town was stirred,\" left out the Hebrew word that means \"because of them,\" so it did not say why the town was stirred.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 21: «The LORD has afflicted me;» → «The LORD has testified against me;»: The Hebrew עָנָה בִי (qal with the preposition בְּ) means \"has testified against me,\" not \"has afflicted me.\""
+ ],
+ "appliedAt": "2026-12-28T16:14:57.730Z",
+ "appliedSignature": "0fc06b259e932130"
+}

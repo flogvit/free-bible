@@ -1,0 +1,122 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:18:18.493Z",
+ "signature": "3edc3b4d4a5fb087",
+ "findings": {
+  "en": [
+   {
+    "verseId": 14,
+    "quote": "spread it out",
+    "replacement": "spread them out",
+    "type": "grammar",
+    "reason": "The singular pronoun \"it\" does not agree with its antecedent \"the letters,\" which the same verse has already called \"them.\""
+   },
+   {
+    "verseId": 21,
+    "quote": "against him: \"The virgin",
+    "replacement": "against him: The virgin",
+    "type": "grammar",
+    "reason": "Isaiah's speech opened in verse 20 is still running, so a second double quotation mark opens here that is never closed."
+   },
+   {
+    "verseId": 29,
+    "quote": "\"And this",
+    "replacement": "And this",
+    "type": "grammar",
+    "reason": "The speech that began in verse 20 has not closed, so it must not be opened again in the middle."
+   },
+   {
+    "verseId": 32,
+    "quote": "king of Assyria: \"He will",
+    "replacement": "king of Assyria: He will",
+    "type": "grammar",
+    "reason": "A double quotation mark opens again inside the speech still running from verse 20, leaving more opening marks than the single closing mark in verse 34."
+   },
+   {
+    "verseId": 14,
+    "quote": "spread it out",
+    "replacement": "spread them out",
+    "type": "grammar",
+    "reason": "The pronoun refers to \"the letters,\" already called \"them\" in the same verse, so the singular \"it\" does not agree.",
+    "text": "en"
+   },
+   {
+    "verseId": 21,
+    "quote": "him: \"The virgin",
+    "replacement": "him: The virgin",
+    "type": "grammar",
+    "reason": "Isaiah's message opened in verse 20 is still running, so a new double quotation mark here opens a speech that is never closed.",
+    "text": "en"
+   },
+   {
+    "verseId": 29,
+    "quote": "\"And this will be",
+    "replacement": "And this will be",
+    "type": "grammar",
+    "reason": "The speech from verse 20 has not been closed, so it cannot be opened again with a new double quotation mark here.",
+    "text": "en"
+   },
+   {
+    "verseId": 32,
+    "quote": "Assyria: \"He will",
+    "replacement": "Assyria: He will",
+    "type": "grammar",
+    "reason": "The message that began in verse 20 runs through verse 34, so this extra opening quotation mark has no matching close.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 14,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Hezekiah took the letters from the hand of the messengers and read them. Then he went up to the house of the LORD and spread them out before the LORD.",
+   "type": "grammar",
+   "reason": "The singular \"it\" in \"spread it out\" did not agree with \"the letters,\" which the same verse had already called \"them.\"",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 21,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "This is the word the LORD has spoken against him: The virgin daughter of Zion despises you and mocks you; the daughter of Jerusalem shakes her head as you flee.",
+   "type": "grammar",
+   "reason": "The quotation mark before \"The virgin daughter\" opened a new speech inside the one already running from verse 20, and it was never closed.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 29,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "And this will be the sign for you: This year you will eat what grows by itself, and the second year what springs from that. But in the third year sow and reap, plant vineyards and eat their fruit.",
+   "type": "grammar",
+   "reason": "The quotation mark before \"And this will be the sign\" opened the speech again, although the speech from verse 20 had not yet closed.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 32,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Therefore this is what the LORD says about the king of Assyria: He will not enter this city or shoot an arrow here. He will not come before it with a shield or build a siege ramp against it.",
+   "type": "grammar",
+   "reason": "The quotation mark before \"He will not enter\" opened a new speech inside the one running from verse 20 to verse 34, which has only one closing mark.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:18:18.494Z",
+ "appliedSignature": "8834313764e0affa"
+}

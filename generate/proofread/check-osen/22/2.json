@@ -1,0 +1,50 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:26:01.600Z",
+ "signature": "96c4f018e42abbd4",
+ "findings": {
+  "en": [
+   {
+    "verseId": 10,
+    "quote": "Rise up",
+    "replacement": "\"Rise up",
+    "type": "grammar",
+    "reason": "The direct speech introduced by \"said to me:\" is missing its opening quotation mark."
+   },
+   {
+    "verseId": 13,
+    "quote": "come away.",
+    "replacement": "come away.\"",
+    "type": "grammar",
+    "reason": "The beloved's speech that begins in verse 10 is missing its closing quotation mark where it ends."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 10,
+   "confirmed": [
+    1
+   ],
+   "verse": "My beloved spoke and said to me: \"Rise up, my darling, my beautiful one, and come away.",
+   "type": "grammar",
+   "reason": "The beloved's direct speech after \"said to me:\" had no opening quotation mark before \"Rise up\". The speech runs on through verse 13, where it is closed.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 13,
+   "confirmed": [
+    2
+   ],
+   "verse": "The fig tree ripens its early fruit, and the blossoming vines give off their fragrance. Rise up, my darling, my beautiful one, and come away.\"",
+   "type": "grammar",
+   "reason": "The beloved's speech that begins in verse 10 had no closing quotation mark after \"come away.\", where the repeated call brings it to an end.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:26:01.601Z",
+ "appliedSignature": "ee7b369407e890f3"
+}

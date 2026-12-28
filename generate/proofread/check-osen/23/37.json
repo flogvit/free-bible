@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:27:21.358Z",
+ "signature": "e115c16587c94c80",
+ "findings": {
+  "en": [
+   {
+    "verseId": 35,
+    "quote": "David my servant.",
+    "replacement": "David my servant.\"",
+    "type": "grammar",
+    "reason": "Isaiah's message, opened with a double quotation mark in verse 21, ends here but is never closed."
+   },
+   {
+    "verseId": 9,
+    "quote": "So he sent messengers again to Hezekiah",
+    "replacement": "When he heard this, he sent messengers to Hezekiah",
+    "type": "error",
+    "reason": "The Hebrew here repeats \"he heard\" (וַיִּשְׁמַע) and has no word for \"again\", which comes from the parallel in 2 Kings 19:9.",
+    "text": "en"
+   },
+   {
+    "verseId": 18,
+    "quote": "every land of theirs",
+    "replacement": "their own land",
+    "type": "error",
+    "reason": "The Hebrew אֶת־אַרְצָם is singular, \"their land\", and has no \"every\" with it.",
+    "text": "en"
+   },
+   {
+    "verseId": 35,
+    "quote": "David my servant.",
+    "replacement": "David my servant.\"",
+    "type": "grammar",
+    "reason": "Isaiah's message opened with a quotation mark in verse 21 ends here but is never closed before the narrative resumes in verse 36.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 35,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "I will defend this city and save it, for my own sake and for the sake of David my servant.\"",
+   "type": "grammar",
+   "reason": "Isaiah's message opens with a quotation mark in verse 21 and ends here, but there was no closing quotation mark after \"David my servant.\"",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 9: «So he sent messengers again to Hezekiah» → «When he heard this, he sent messengers to Hezekiah»: The Hebrew here repeats \"he heard\" (וַיִּשְׁמַע) and has no word for \"again\", which comes from the parallel in 2 Kings 19:9.",
+  "en 18: «every land of theirs» → «their own land»: The Hebrew אֶת־אַרְצָם is singular, \"their land\", and has no \"every\" with it."
+ ],
+ "appliedAt": "2026-12-28T16:27:21.359Z",
+ "appliedSignature": "c48c01cc6448efbc"
+}

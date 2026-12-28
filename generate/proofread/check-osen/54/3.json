@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:39:12.303Z",
+ "signature": "fc9db6ada8ab04bb",
+ "findings": {
+  "en": [
+   {
+    "verseId": 15,
+    "quote": "delayed, you may know",
+    "replacement": "delayed, I am writing so that you may know",
+    "type": "error",
+    "reason": "The purpose conjunction ἵνα (\"so that\") is left out, so Paul's reason for writing is lost and the sentence wrongly says that his delay is what lets Timothy know."
+   },
+   {
+    "verseId": 15,
+    "quote": "if I am delayed, you may know",
+    "replacement": "if I am delayed, I am writing so that you may know",
+    "type": "error",
+    "reason": "The purpose clause (ἵνα εἰδῇς, \"so that you may know\") has been lost, so the verse wrongly makes the delay itself the condition for knowing instead of stating why Paul writes.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 15,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "But I am writing so that, if I am delayed, you may know how people ought to conduct themselves in God's household, which is the church of the living God, the pillar and foundation of the truth.",
+   "type": "error",
+   "reason": "The old wording \"if I am delayed, you may know\" left out the Greek \"so that\" and made the delay itself the reason Timothy would know. Paul is stating his purpose in writing: \"so that, if I am delayed, you may know.\"",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:39:12.304Z",
+ "appliedSignature": "141fa664a1124e0c"
+}

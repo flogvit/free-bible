@@ -1,0 +1,86 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:33:46.851Z",
+ "signature": "6e37978e4c5b1eb9",
+ "findings": {
+  "en": [
+   {
+    "verseId": 20,
+    "quote": "impossible for you.\"",
+    "replacement": "impossible for you.",
+    "type": "grammar",
+    "reason": "The closing quotation mark ends Jesus' speech too early, since the same speech continues in verse 21."
+   },
+   {
+    "verseId": 21,
+    "quote": "\"But this kind",
+    "replacement": "But this kind",
+    "type": "grammar",
+    "reason": "The opening quotation mark wrongly restarts a speech that is still running from verse 20."
+   },
+   {
+    "verseId": 27,
+    "quote": "for me and for you.",
+    "replacement": "for me and for you.\"",
+    "type": "grammar",
+    "reason": "The speech that opens in verse 26 is never closed; the closing quotation mark is missing."
+   },
+   {
+    "verseId": 20,
+    "quote": "impossible for you.\"",
+    "replacement": "impossible for you.",
+    "type": "grammar",
+    "reason": "Jesus' speech continues into verse 21, so the quotation must not close here.",
+    "text": "en"
+   },
+   {
+    "verseId": 21,
+    "quote": "\"But this kind",
+    "replacement": "But this kind",
+    "type": "grammar",
+    "reason": "The speech from verse 20 simply continues, so no new opening quotation mark belongs here.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 20,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "He told them, \"Because your faith is so small. Truly I tell you, if you have faith like a mustard seed, you will say to this mountain, 'Move from here to there,' and it will move; nothing will be impossible for you.",
+   "type": "grammar",
+   "reason": "The closing quotation mark after \"impossible for you.\" ended Jesus' speech too early, since he is still speaking in verse 21.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 21,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "But this kind does not go out except by prayer and fasting.\"",
+   "type": "grammar",
+   "reason": "The opening quotation mark before \"But this kind\" wrongly started a new speech, although Jesus' words simply continue from verse 20.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 27,
+   "confirmed": [
+    5
+   ],
+   "verse": "But so that we do not offend them, go to the sea and cast a hook, and take the first fish that comes up. Open its mouth and you will find a coin. Take it and give it to them for me and for you.\"",
+   "type": "grammar",
+   "reason": "The speech that opens in verse 26 with \"Then the sons are exempt\" was never closed; the closing quotation mark was missing after \"for me and for you.\"",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:33:46.852Z",
+ "appliedSignature": "abc316e3b939932d"
+}

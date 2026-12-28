@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:34:14.179Z",
+ "signature": "a5c5472025c2e1c3",
+ "findings": {
+  "en": [
+   {
+    "verseId": 73,
+    "quote": "You really are one of them;",
+    "replacement": "You too really are one of them;",
+    "type": "error",
+    "reason": "The Greek καὶ σύ (\"you too\") is left out, although the same phrase is translated \"You too\" in verse 69."
+   },
+   {
+    "verseId": 73,
+    "quote": "You really are one of them;",
+    "replacement": "You really are one of them too;",
+    "type": "error",
+    "reason": "The Greek καὶ σύ (\"you too\") is left out, although the same phrase is translated in verse 69.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 73,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "A little later those standing there came up to Peter and said, \"You really are one of them too; your accent gives you away.\"",
+   "type": "error",
+   "reason": "The old wording, \"You really are one of them,\" left out the word \"too.\" The Greek says \"you too,\" just as in verse 69.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:34:14.180Z",
+ "appliedSignature": "36f779ebac7f6dda"
+}

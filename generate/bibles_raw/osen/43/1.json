@@ -250,13 +250,20 @@
     "bookId": 43,
     "chapterId": 1,
     "verseId": 34,
-    "text": "And I have seen it, and I have testified that this is the Chosen One of God.",
+    "text": "And I have seen it, and I have testified that this is the Chosen One of God.\"",
     "versions": [
       {
         "text": "And I have seen it, and I testify that this is the Chosen One of God.\"",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Both verbs are perfect ('ἑώρακα... μεμαρτύρηκα'); the shift to the present 'I testify' breaks the parallel between the two clauses that the Greek deliberately sets up."
+      },
+      {
+        "text": "And I have seen it, and I have testified that this is the Chosen One of God.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "John's speech, which opens in verse 32, ends with \"the Chosen One of God.\" but the closing quotation mark was missing.",
+        "alternative": false
       }
     ]
   },
@@ -384,13 +391,20 @@
     "bookId": 43,
     "chapterId": 1,
     "verseId": 50,
-    "text": "Jesus answered him, \"You believe because I told you I saw you under the fig tree? You will see far greater things than that.\"",
+    "text": "Jesus answered him, \"You believe because I told you I saw you under the fig tree? You will see greater things than that.\"",
     "versions": [
       {
         "text": "Jesus said, \"You believe because I told you I saw you under the fig tree? You will see far greater things than that.\"",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "The Greek has the full formula \"answered and said to him\"; \"answered him\" better reflects that this is a response to Nathanael's confession and restores the omitted αὐτῷ."
+      },
+      {
+        "text": "Jesus answered him, \"You believe because I told you I saw you under the fig tree? You will see far greater things than that.\"",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The old wording said \"far greater things,\" but the Greek says only \"greater things\"; the word \"far\" was added.",
+        "alternative": false
       }
     ]
   },

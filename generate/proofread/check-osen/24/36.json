@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:29:00.069Z",
+ "signature": "634596022778280d",
+ "findings": {
+  "en": [
+   {
+    "verseId": 30,
+    "quote": "\"He will have",
+    "replacement": "He will have",
+    "type": "grammar",
+    "reason": "A double quotation mark opens again inside the speech that began in verse 28 and is still open, leaving the quotation marks unbalanced."
+   },
+   {
+    "verseId": 30,
+    "quote": "\"He will have no one",
+    "replacement": "He will have no one",
+    "type": "grammar",
+    "reason": "The LORD's speech opened in verse 28 is still open and closes in verse 31, so a second opening double quotation mark in the middle of it is wrong.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 30,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Therefore this is what the LORD says about Jehoiakim king of Judah: He will have no one to sit on David's throne; his body will be thrown out, exposed to the heat by day and the frost by night.",
+   "type": "grammar",
+   "reason": "The LORD's speech that opens in verse 28 runs through verse 31, so the second opening quotation mark in \"He will have no one\" was one too many and left the marks unbalanced.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:29:00.070Z",
+ "appliedSignature": "1a09f4938645194b"
+}

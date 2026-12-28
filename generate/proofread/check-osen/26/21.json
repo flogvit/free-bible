@@ -1,0 +1,59 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:30:36.861Z",
+ "signature": "0d9e27174982924a",
+ "findings": {
+  "en": [
+   {
+    "verseId": 14,
+    "quote": "Thus says the Lord:",
+    "replacement": "Thus says the Lord: Say:",
+    "type": "error",
+    "reason": "The second command to speak, \"Say\" (אֱמֹר), which stands before \"A sword, a sword\" in the Hebrew, is left out."
+   },
+   {
+    "verseId": 34,
+    "quote": "to lay it on the necks",
+    "replacement": "to lay you on the necks",
+    "type": "error",
+    "reason": "The Hebrew object is \"you\" (אוֹתָךְ), the one addressed in the verse, not \"it.\""
+   },
+   {
+    "verseId": 14,
+    "quote": "Thus says the Lord:",
+    "replacement": "Thus says the Lord: Say:",
+    "type": "error",
+    "reason": "The second command \"Say\" (אֱמֹר) after the messenger formula is left out.",
+    "text": "en"
+   },
+   {
+    "verseId": 34,
+    "quote": "to lay it on the necks",
+    "replacement": "to lay you on the necks",
+    "type": "error",
+    "reason": "The Hebrew object is \"you\" (אוֹתָךְ), the one addressed, not \"it\".",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 14,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Son of man, prophesy and say: Thus says the Lord: Say: A sword, a sword—sharpened and also polished!",
+   "type": "error",
+   "reason": "The old wording went straight from \"Thus says the Lord:\" to \"A sword, a sword\" and left out the second command, \"Say,\" which stands in the Hebrew.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [
+  "en 34: «to lay it on the necks» → «to lay you on the necks»: The Hebrew object is \"you\" (אוֹתָךְ), the one addressed in the verse, not \"it.\"",
+  "en 34: «to lay it on the necks» → «to lay you on the necks»: The Hebrew object is \"you\" (אוֹתָךְ), the one addressed, not \"it\"."
+ ],
+ "appliedAt": "2026-12-28T16:30:36.869Z",
+ "appliedSignature": "307d67defd025670"
+}

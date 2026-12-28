@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:19:51.674Z",
+ "signature": "1756280547559d25",
+ "findings": {
+  "en": [
+   {
+    "verseId": 25,
+    "quote": "hand him over to Amon",
+    "replacement": "return him to Amon",
+    "type": "error",
+    "reason": "The Hebrew verb וַהֲשִׁיבֻהוּ means \"bring him back,\" and the translation loses the sense of returning Micaiah to Amon.",
+    "text": "en"
+   },
+   {
+    "verseId": 34,
+    "quote": "was propped up",
+    "replacement": "propped himself up",
+    "type": "error",
+    "reason": "The Hebrew here has the active participle מַעֲמִיד (unlike the passive in 1 Kings 22:35), so the king held himself upright rather than being propped up by others.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 25,
+   "confirmed": [
+    1
+   ],
+   "verse": "The king of Israel ordered, \"Take Micaiah and return him to Amon the governor of the city and to Joash the king's son,",
+   "type": "error",
+   "reason": "The Hebrew verb means \"bring back\" or \"return.\" The old wording, \"hand him over to Amon,\" left out that Micaiah was being sent back.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 34,
+   "confirmed": [
+    2
+   ],
+   "verse": "The fighting raged all that day, and the king of Israel propped himself up in his chariot facing the Arameans until evening. At sunset he died.",
+   "type": "error",
+   "reason": "The Hebrew verb here is active: the king kept himself upright. The old wording, \"was propped up,\" matches the passive form in 1 Kings 22:35, not the text of this verse.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:19:51.675Z",
+ "appliedSignature": "14dd1bedb4236b86"
+}

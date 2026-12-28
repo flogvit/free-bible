@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:11:12.324Z",
+ "signature": "43b045b2a0dc87c5",
+ "findings": {
+  "en": [
+   {
+    "verseId": 10,
+    "quote": "an Israelite woman whose father was an Egyptian went out",
+    "replacement": "an Israelite woman and an Egyptian man went out",
+    "type": "error",
+    "reason": "\"Whose\" attaches to the woman and makes her father the Egyptian, but in the Hebrew it is the son who has an Egyptian father."
+   },
+   {
+    "verseId": 10,
+    "quote": "the son of an Israelite woman whose father was an Egyptian",
+    "replacement": "a man whose mother was an Israelite and whose father was an Egyptian",
+    "type": "error",
+    "reason": "As worded, \"whose father\" attaches to the woman and makes her father the Egyptian, but in the Hebrew it is the son who has an Egyptian father.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 10,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Now the son of an Israelite woman and an Egyptian man went out among the Israelites, and a fight broke out in the camp between him and an Israelite.",
+   "type": "error",
+   "reason": "The old wording, \"an Israelite woman whose father was an Egyptian,\" made the woman's father the Egyptian. In the Hebrew it is her son who has an Egyptian father.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:11:12.331Z",
+ "appliedSignature": "effcc55c46e64e73"
+}

@@ -430,13 +430,20 @@
     "bookId": 4,
     "chapterId": 26,
     "verseId": 65,
-    "text": "for the LORD had said to them, \"You shall surely die in the wilderness.\" So not one of them was left except Caleb son of Jephunneh and Joshua son of Nun.",
+    "text": "for the LORD had said of them, \"They shall surely die in the wilderness.\" So not one of them was left except Caleb son of Jephunneh and Joshua son of Nun.",
     "versions": [
       {
         "text": "for the LORD had said of them, \"They shall surely die in the wilderness.\" Not one of them was left except Caleb son of Jephunneh and Joshua son of Nun.",
         "type": "error",
         "severity": "minor",
         "explanation": "The Hebrew לָהֶם is normally \"to them,\" marking direct address to the condemned generation; \"of them\" weakens this. Adjusting the quoted words to second person matches the direct address, and \"So\" links the consequence smoothly for oral reading."
+      },
+      {
+        "text": "for the LORD had said to them, \"You shall surely die in the wilderness.\" So not one of them was left except Caleb son of Jephunneh and Joshua son of Nun.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "The old wording, \"said to them, 'You shall surely die,'\" made this a direct address. The Hebrew verb is third person, \"they shall surely die,\" so the LORD is speaking about that generation.",
+        "alternative": true
       }
     ],
     "checked": {

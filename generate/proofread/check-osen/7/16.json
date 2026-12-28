@@ -1,0 +1,67 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:14:50.889Z",
+ "signature": "cbd9a94935974416",
+ "findings": {
+  "en": [
+   {
+    "verseId": 16,
+    "quote": "day after day until",
+    "replacement": "day after day and kept urging him until",
+    "type": "error",
+    "reason": "The second verb of the original, \"and she urged him,\" is left out."
+   },
+   {
+    "verseId": 29,
+    "quote": "braced himself against the two central pillars on which the temple stood,",
+    "replacement": "took hold of the two central pillars on which the temple stood and braced himself against them,",
+    "type": "error",
+    "reason": "The first verb of the original, Samson grasping the pillars, is left out, and only the bracing is translated."
+   },
+   {
+    "verseId": 29,
+    "quote": "on the other,",
+    "replacement": "on the other.",
+    "type": "grammar",
+    "reason": "The sentence is complete and the next verse begins a new sentence with a capital letter, so it must end with a period, not a comma."
+   },
+   {
+    "verseId": 29,
+    "quote": "braced himself against the two central pillars on which the temple stood, his",
+    "replacement": "grasped the two central pillars on which the temple stood and braced himself against them, his",
+    "type": "error",
+    "reason": "The first verb of the verse, that Samson grasped the pillars (וַיִּלְפֹּת), is left out; only the bracing is translated.",
+    "text": "en"
+   },
+   {
+    "verseId": 29,
+    "quote": "the other,",
+    "replacement": "the other.",
+    "type": "grammar",
+    "reason": "The verse ends with a comma although the next verse begins a new sentence with a capital \"And\", so a period is required.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 29,
+   "confirmed": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "verse": "Then Samson took hold of the two central pillars on which the temple stood and braced himself against them, his right hand on one and his left hand on the other.",
+   "type": "error",
+   "reason": "The old wording, \"braced himself against the two central pillars,\" left out the first verb of the original, that Samson took hold of the pillars. The comma after \"on the other\" was also wrong, since the sentence ends there.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 16: «day after day until» → «day after day and kept urging him until»: The second verb of the original, \"and she urged him,\" is left out."
+ ],
+ "appliedAt": "2026-12-28T16:14:50.890Z",
+ "appliedSignature": "f2a3b62d52864bda"
+}

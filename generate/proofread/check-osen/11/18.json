@@ -1,0 +1,51 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:17:28.923Z",
+ "signature": "559ba8257969de1c",
+ "findings": {
+  "en": [
+   {
+    "verseId": 17,
+    "quote": "So it's you—the troubler of Israel!",
+    "replacement": "Is it really you, the troubler of Israel?",
+    "type": "error",
+    "reason": "The Hebrew is a question (the same construction as in verse 7), but the translation turns it into a statement."
+   },
+   {
+    "verseId": 17,
+    "quote": "So it's you—the troubler of Israel!",
+    "replacement": "Is it really you, the troubler of Israel?",
+    "type": "error",
+    "reason": "The Hebrew has the interrogative particle (הַאַתָּה זֶה), the same question as in verse 7, but the translation turns Ahab's question into a statement.",
+    "text": "en"
+   },
+   {
+    "verseId": 34,
+    "quote": "on the offering",
+    "replacement": "on the burnt offering",
+    "type": "error",
+    "reason": "The Hebrew הָעֹלָה means specifically the burnt offering, as rendered in verse 38, and \"burnt\" has been left out.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 34,
+   "confirmed": [
+    3
+   ],
+   "verse": "Then he said, \"Fill four jars with water and pour it on the burnt offering and on the wood.\" \"Do it again,\" he said, and they did it again. \"Do it a third time,\" he said, and they did it a third time.",
+   "type": "error",
+   "reason": "The old wording \"on the offering\" left out that this was a burnt offering, which is what the Hebrew word means. The same word is translated \"burnt offering\" in verse 38.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [
+  "en 17: «So it's you—the troubler of Israel!» → «Is it really you, the troubler of Israel?»: The Hebrew is a question (the same construction as in verse 7), but the translation turns it into a statement.",
+  "en 17: «So it's you—the troubler of Israel!» → «Is it really you, the troubler of Israel?»: The Hebrew has the interrogative particle (הַאַתָּה זֶה), the same question as in verse 7, but the translation turns Ahab's question into a statement."
+ ],
+ "appliedAt": "2026-12-28T16:17:28.925Z",
+ "appliedSignature": "1c62997bb28ca526"
+}

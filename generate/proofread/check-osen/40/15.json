@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:33:43.293Z",
+ "signature": "310b2322a396596a",
+ "findings": {
+  "en": [
+   {
+    "verseId": 16,
+    "quote": "understanding?\"",
+    "replacement": "understanding?",
+    "type": "grammar",
+    "reason": "Jesus' speech continues through verse 20, so the quotation must not close here."
+   },
+   {
+    "verseId": 17,
+    "quote": "\"Do you not see",
+    "replacement": "Do you not see",
+    "type": "grammar",
+    "reason": "The speech that began in verse 16 is still going on, so no new opening quotation mark belongs here."
+   },
+   {
+    "verseId": 16,
+    "quote": "understanding?\"",
+    "replacement": "understanding?",
+    "type": "grammar",
+    "reason": "Jesus' speech continues without a break through verse 20, so the closing quotation mark here is wrong.",
+    "text": "en"
+   },
+   {
+    "verseId": 17,
+    "quote": "\"Do you",
+    "replacement": "Do you",
+    "type": "grammar",
+    "reason": "The speech that began in verse 16 is still going on, so it must not be opened again here.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 16,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Jesus said, \"Are you also still without understanding?",
+   "type": "grammar",
+   "reason": "The closing quotation mark after \"understanding?\" ended Jesus' speech too early. He goes on speaking without a break through verse 20.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 17,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Do you not see that whatever goes into the mouth passes into the stomach and is then expelled?",
+   "type": "grammar",
+   "reason": "The opening quotation mark before \"Do you not see\" started a new speech, though Jesus is still speaking from verse 16. The speech opens there and closes in verse 20.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:33:43.294Z",
+ "appliedSignature": "339622bbfca9cc4b"
+}

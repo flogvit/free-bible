@@ -1,0 +1,42 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:09:01.136Z",
+ "signature": "cd8509c6566ad75a",
+ "findings": {
+  "en": [
+   {
+    "verseId": 19,
+    "quote": "the sons of Esau, and these were their chiefs — that is, Edom.",
+    "replacement": "the sons of Esau, that is, Edom, and these were their chiefs.",
+    "type": "error",
+    "reason": "The Hebrew singular \"he is Edom\" identifies Esau, but the translation attaches \"that is, Edom\" to the chiefs."
+   },
+   {
+    "verseId": 19,
+    "quote": "their chiefs — that is, Edom.",
+    "replacement": "their chiefs. Esau is Edom.",
+    "type": "error",
+    "reason": "The Hebrew \"he is Edom\" identifies Esau (singular) as Edom, but the English attaches the phrase to the chiefs.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 19,
+   "confirmed": [
+    1
+   ],
+   "verse": "These were the sons of Esau, that is, Edom, and these were their chiefs.",
+   "type": "error",
+   "reason": "The Hebrew says \"he is Edom,\" which refers to Esau. The old wording, \"these were their chiefs — that is, Edom,\" tied the name to the chiefs instead.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 19: «their chiefs — that is, Edom.» → «their chiefs. Esau is Edom.»: The Hebrew \"he is Edom\" identifies Esau (singular) as Edom, but the English attaches the phrase to the chiefs."
+ ],
+ "appliedAt": "2026-12-28T16:09:01.139Z",
+ "appliedSignature": "8904d4e3812a99fb"
+}

@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:19:29.465Z",
+ "signature": "07ac8d0c8546705b",
+ "findings": {
+  "en": [
+   {
+    "verseId": 10,
+    "quote": "waist.'",
+    "replacement": "waist.",
+    "type": "grammar",
+    "reason": "The inner quotation closes too early, since the words Rehoboam is told to say continue through verse 11."
+   },
+   {
+    "verseId": 11,
+    "quote": "scorpions.\"",
+    "replacement": "scorpions.'\"",
+    "type": "grammar",
+    "reason": "The inner quotation that begins in verse 10 ends here, so its closing single quotation mark is missing; without it, \"my father\" would refer to the young men's father."
+   },
+   {
+    "verseId": 10,
+    "quote": "waist.'",
+    "replacement": "waist.",
+    "type": "grammar",
+    "reason": "The inner speech that Rehoboam is told to deliver continues through verse 11, so the single quotation mark must not close here.",
+    "text": "en"
+   },
+   {
+    "verseId": 11,
+    "quote": "scorpions.\"",
+    "replacement": "scorpions.'\"",
+    "type": "grammar",
+    "reason": "The inner speech begun in verse 10 ends here, so the closing single quotation mark is missing before the double one.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 10,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "The young men who had grown up with him replied, \"This is what you should say to the people who told you, 'Your father made our yoke heavy; now lighten it for us.' Tell them: 'My little finger is thicker than my father's waist.",
+   "type": "grammar",
+   "reason": "The quotation mark after \"waist.'\" closed Rehoboam's intended answer too early. The words he is told to say continue through verse 11.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 11,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Now, my father laid a heavy yoke on you; I will make it heavier still. My father disciplined you with whips; I will use scorpions.'\"",
+   "type": "grammar",
+   "reason": "The answer Rehoboam is told to give begins in verse 10 and ends here, but \"scorpions.\"\" closed only the young men's speech. The single quotation mark that closes the inner speech was missing.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:19:29.466Z",
+ "appliedSignature": "8b274330810e732c"
+}

@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:16:26.380Z",
+ "signature": "9074d36b36b472ab",
+ "findings": {
+  "en": [
+   {
+    "verseId": 14,
+    "quote": "will surely die.",
+    "replacement": "will surely die.\"",
+    "type": "grammar",
+    "reason": "Nathan's speech, which opens in verse 13, ends here, but the closing quotation mark is missing."
+   },
+   {
+    "verseId": 14,
+    "quote": "will surely die.",
+    "replacement": "will surely die.\"",
+    "type": "grammar",
+    "reason": "Nathan's speech, opened in verse 13, ends here but the closing quotation mark is missing.",
+    "text": "en"
+   },
+   {
+    "verseId": 21,
+    "quote": "now that the child is dead",
+    "replacement": "when the child died",
+    "type": "grammar",
+    "reason": "The present-tense \"now that the child is dead\" clashes with the past-tense \"you got up and ate,\" and the Hebrew says \"when the child died.\"",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 14,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Nevertheless, because by this deed you have shown utter contempt for the LORD, the son born to you will surely die.\"",
+   "type": "grammar",
+   "reason": "Nathan's speech, which opens in verse 13, ends with \"will surely die.\" but the closing quotation mark was missing.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 21,
+   "confirmed": [
+    3
+   ],
+   "verse": "His servants said to him, \"What is this you have done? While the child was alive you fasted and wept, but when the child died you got up and ate food.\"",
+   "type": "grammar",
+   "reason": "The present-tense \"now that the child is dead\" did not agree with the past-tense \"you got up and ate food.\" The Hebrew says \"when the child died.\"",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:16:26.384Z",
+ "appliedSignature": "9daf6d5409769fc7"
+}

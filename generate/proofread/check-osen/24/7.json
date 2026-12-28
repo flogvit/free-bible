@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:28:23.015Z",
+ "signature": "f2708fd979df833c",
+ "findings": {
+  "en": [
+   {
+    "verseId": 4,
+    "quote": "\"The temple of the LORD",
+    "replacement": "\"This is the temple of the LORD",
+    "type": "error",
+    "reason": "The Hebrew closes with the predicate הֵמָּה (\"these are\"), which makes the words a claim about the buildings, and the translation leaves it out.",
+    "text": "en"
+   },
+   {
+    "verseId": 25,
+    "quote": "day after day, early and late",
+    "replacement": "day after day",
+    "type": "error",
+    "reason": "The Hebrew idiom הַשְׁכֵּם וְשָׁלֹחַ is already rendered by \"sending them again and again,\" so \"early and late\" is an addition, and nothing in the original says \"late.\"",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 4,
+   "confirmed": [
+    1
+   ],
+   "verse": "Do not trust in deceptive words, chanting, \"This is the temple of the LORD, the temple of the LORD, the temple of the LORD!\"",
+   "type": "error",
+   "reason": "The old wording, \"The temple of the LORD,\" left out the closing Hebrew word that makes the saying a claim about the buildings: \"This is the temple of the LORD.\"",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 25,
+   "confirmed": [
+    2
+   ],
+   "verse": "From the day your fathers came out of the land of Egypt until this day, I sent you all my servants the prophets, sending them again and again, day after day.",
+   "type": "error",
+   "reason": "The words \"early and late\" were an addition. The Hebrew idiom of rising early and sending is already expressed by \"sending them again and again,\" and the original says nothing about \"late.\"",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:28:23.016Z",
+ "appliedSignature": "1ecaa9384768b249"
+}

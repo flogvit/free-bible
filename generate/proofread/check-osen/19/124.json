@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:24:28.947Z",
+ "signature": "796e6cf343a61ded",
+ "findings": {
+  "en": [
+   {
+    "verseId": 7,
+    "quote": "the fowler's snare",
+    "replacement": "the fowlers' snare",
+    "type": "error",
+    "reason": "The Hebrew yoqshim is plural (\"fowlers\"), but the translation has a singular possessive."
+   },
+   {
+    "verseId": 5,
+    "quote": "over us would",
+    "replacement": "then over us would",
+    "type": "error",
+    "reason": "The Hebrew opens this verse with a third \"then\" (אֲזַי), parallel to verses 3 and 4, and the translation leaves it out.",
+    "text": "en"
+   },
+   {
+    "verseId": 7,
+    "quote": "fowler's",
+    "replacement": "fowlers'",
+    "type": "error",
+    "reason": "The Hebrew יוֹקְשִׁים is plural, \"fowlers,\" but the translation makes it a single fowler.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 5,
+   "confirmed": [
+    1
+   ],
+   "verse": "then over us would have swept the raging waters.",
+   "type": "error",
+   "reason": "The Hebrew opens this verse with a third \"then,\" matching verses 3 and 4. The old wording, \"over us would have swept,\" left it out.",
+   "oldDefensible": true
+  },
+  {
+   "text": "en",
+   "verseId": 7,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "We have escaped like a bird from the fowlers' snare; the snare is broken, and we have escaped.",
+   "type": "error",
+   "reason": "The Hebrew word is plural, \"fowlers,\" but the old wording, \"the fowler's snare,\" spoke of only one.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:24:28.948Z",
+ "appliedSignature": "f7e0650f00644213"
+}

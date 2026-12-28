@@ -1,0 +1,42 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:16:22.274Z",
+ "signature": "e064517457000bfa",
+ "findings": {
+  "en": [
+   {
+    "verseId": 20,
+    "quote": "faithfulness go with you.",
+    "replacement": "faithfulness go with you.\"",
+    "type": "grammar",
+    "reason": "The king's speech to Ittai, opened in verse 19, ends here but the closing quotation mark is missing."
+   },
+   {
+    "verseId": 7,
+    "quote": "four years",
+    "replacement": "forty years",
+    "type": "error",
+    "reason": "The Hebrew original given here reads \"forty years\" (אַרְבָּעִים שָׁנָה); \"four\" follows a variant found in some ancient versions, not this text.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 20,
+   "confirmed": [
+    2
+   ],
+   "verse": "You came only yesterday. Should I make you wander with us today, when I am going wherever I can? Go back, and take your countrymen with you, and may steadfast love and faithfulness go with you.\"",
+   "type": "grammar",
+   "reason": "The king's speech to Ittai, which opens in verse 19, was never closed: the quotation mark was missing after \"faithfulness go with you.\"",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "en 7: «four years» → «forty years»: The Hebrew original given here reads \"forty years\" (אַרְבָּעִים שָׁנָה); \"four\" follows a variant found in some ancient versions, not this text."
+ ],
+ "appliedAt": "2026-12-28T16:16:22.281Z",
+ "appliedSignature": "474ed5d01f128beb"
+}

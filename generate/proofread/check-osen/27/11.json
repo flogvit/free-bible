@@ -1,0 +1,51 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:31:58.091Z",
+ "signature": "c9b16c63db93b32e",
+ "findings": {
+  "en": [
+   {
+    "verseId": 30,
+    "quote": "vent his fury against the holy covenant.",
+    "replacement": "vent his fury against the holy covenant and take action.",
+    "type": "error",
+    "reason": "The verb וְעָשָׂה (\"and he will act\"), rendered \"take action\" in verses 28 and 32, is left out here."
+   },
+   {
+    "verseId": 29,
+    "quote": "the outcome will not be as it was the first time, nor as it will be at the last",
+    "replacement": "this last time the outcome will not be as it was the first time",
+    "type": "error",
+    "reason": "The Hebrew idiom compares the latter campaign with the former one (\"the last will not be as the first\"), but the translation introduces a third, still future event.",
+    "text": "en"
+   },
+   {
+    "verseId": 30,
+    "quote": "vent his fury against the holy covenant",
+    "replacement": "vent his fury against the holy covenant and take action",
+    "type": "error",
+    "reason": "The verb וְעָשָׂה (\"and he will act\") is left out, although the same verb is translated in verses 28 and 32.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 30,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Ships of Kittim will come against him, and he will lose heart. Then he will turn back, vent his fury against the holy covenant, and take action. He will return and show favor to those who forsake the holy covenant.",
+   "type": "error",
+   "reason": "The old wording, \"vent his fury against the holy covenant,\" did not separately express the Hebrew verb that follows, \"and he will act.\" The same verb is rendered \"take action\" in verses 28 and 32.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [
+  "en 29: «the outcome will not be as it was the first time, nor as it will be at the last» → «this last time the outcome will not be as it was the first time»: The Hebrew idiom compares the latter campaign with the former one (\"the last will not be as the first\"), but the translation introduces a third, still future event."
+ ],
+ "appliedAt": "2026-12-28T16:31:58.092Z",
+ "appliedSignature": "029339a34e3258ff"
+}

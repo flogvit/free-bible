@@ -1,0 +1,69 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:17:59.081Z",
+ "signature": "ef982577b00c9394",
+ "findings": {
+  "en": [
+   {
+    "verseId": 37,
+    "quote": "\"Jezebel's corpse",
+    "replacement": "Jezebel's corpse",
+    "type": "grammar",
+    "reason": "Jehu's speech from verse 36 is still open, so the opening quotation mark here wrongly opens it a second time."
+   },
+   {
+    "verseId": 36,
+    "quote": "flesh.'",
+    "replacement": "flesh.",
+    "type": "grammar",
+    "reason": "The quoted oracle continues into verse 37, so the inner quotation must not close here.",
+    "text": "en"
+   },
+   {
+    "verseId": 37,
+    "quote": "\"Jezebel's corpse",
+    "replacement": "Jezebel's corpse",
+    "type": "grammar",
+    "reason": "Jehu's speech was never closed in verse 36, so it cannot be opened again in the middle of the oracle.",
+    "text": "en"
+   },
+   {
+    "verseId": 37,
+    "quote": "'This is Jezebel.'\"",
+    "replacement": "\"This is Jezebel.\"'\"",
+    "type": "grammar",
+    "reason": "The words are a quotation inside the oracle inside Jehu's speech, so they need double marks, followed by the closing marks of the oracle and of the speech.",
+    "text": "en"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "en",
+   "verseId": 36,
+   "confirmed": [
+    1
+   ],
+   "verse": "They went back and told Jehu, who said, \"This is the word of the LORD that he spoke through his servant Elijah the Tishbite: 'On the plot of ground at Jezreel dogs will devour Jezebel's flesh.",
+   "type": "grammar",
+   "reason": "The LORD's word through Elijah continues into verse 37, so the closing quotation mark after \"flesh.'\" came too early.",
+   "oldDefensible": false
+  },
+  {
+   "text": "en",
+   "verseId": 37,
+   "confirmed": [
+    2,
+    3,
+    4
+   ],
+   "verse": "Jezebel's corpse will lie like dung on the open field in the plot at Jezreel, so that no one can say, \"This is Jezebel.\"'\"",
+   "type": "grammar",
+   "reason": "Jehu's speech from verse 36 is still open, so the quotation mark before \"Jezebel's corpse\" opened it a second time. The words \"This is Jezebel\" are a quotation within the oracle, and the oracle and Jehu's speech both close after them.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:17:59.084Z",
+ "appliedSignature": "5c32d89e8c236470"
+}
