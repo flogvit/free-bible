@@ -65,3 +65,19 @@ test('romanToArabic', () => {
     expect(['iii', 'iv', 'xxix', 'xl', 'cl', '12', 'word'].map(romanToArabic))
         .toEqual(['3', '4', '29', '40', '150', '12', 'word']);
 });
+
+test('a chapter named by its ordinal, and a side that is not a page (#163: Ezekiel 4, 8 and 19)', () => {
+    expect(blocking('continued to the close of the 11th chapter.', 'fortsetter til slutten av kapittel 11.')).toEqual([]);
+    expect(blocking('the same with that of the 17th, to foretel', 'samme sikte som kapittel 17: å forutsi')).toEqual([]);
+    expect(blocking('the same with that of the 17th, to foretel', 'samme sikte som kapittel 18: å forutsi')).toEqual(['chapter']);
+    expect(blocking('to lie on his left side 390 <i>days</i>', 'ligge på venstre side i 390 <i>dager</i>')).toEqual([]);
+    expect(blocking('see p. 329', 'se s. 392')).toEqual(['page']);
+});
+
+test('a verse number that stands unmarked in the source may be marked in the rendering (#163: Matthew to Acts)', () => {
+    expect(blocking('<sup>22</sup> Jesus said, 23 And they shall kill him', '<sup>22</sup> sa Jesus, <sup>23</sup> og de skal drepe ham')).toEqual([]);
+    expect(blocking('<sup>22</sup> Jesus said, 23 And they shall kill him', '<sup>22</sup> sa Jesus, <sup>24</sup> og de skal drepe ham')).toEqual(['verse']);
+    expect(blocking('Tertullian, Apol. cap, 39', 'Tertullian, Apol. kap. 39')).toEqual([]);
+    expect(blocking('Hist. l. 1, sect. 3, 43', 'Hist. bok 1, § 3, 43')).toEqual([]);
+    expect(blocking('Hist. l. 1, sect. 3, 43', 'Hist. bok 1, § 4, 43')).toEqual(['section']);
+});
