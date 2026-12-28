@@ -15,7 +15,16 @@
     "bookId": 43,
     "chapterId": 2,
     "verseId": 3,
-    "text": "Da vinen tok slutt, sa Jesu mor til ham: «De har ikke mer vin.»"
+    "text": "Da vinen tok slutt, sa Jesu mor til ham: «De har ikke vin.»",
+    "versions": [
+      {
+        "text": "Da vinen tok slutt, sa Jesu mor til ham: «De har ikke mer vin.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«ikke mer vin» legger til «mer», mens «De har ikke vin» gjengir Οἶνον οὐκ ἔχουσιν nøyaktig og er like god norsk.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -33,7 +42,16 @@
     "bookId": 43,
     "chapterId": 2,
     "verseId": 5,
-    "text": "Moren hans sa til tjenerne: «Det han sier til dere, skal dere gjøre.»"
+    "text": "Moren hans sa til tjenerne: «Hva han enn sier til dere, så gjør det.»",
+    "versions": [
+      {
+        "text": "Moren hans sa til tjenerne: «Det han sier til dere, skal dere gjøre.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Uansett hva» er riktig i sak, men setningen blir tung, og en direkte oppfordring er mer naturlig.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -63,11 +81,18 @@
     "bookId": 43,
     "chapterId": 2,
     "verseId": 8,
-    "text": "Så sa han til dem: «Øs nå opp og bær det til kjøkemesteren.» Og de gjorde det.",
+    "text": "Så sa han til dem: «Øs nå opp og bær det til kjøkemesteren.» Og de bar det dit.",
     "versions": [
       {
         "text": "Så sa han til dem: «Øs nå opp og bær det til kjøkemesteren.» Det gjorde de.",
         "explanation": "Det greske 'οἱ δὲ ἤνεγκαν' har en konjunksjon (δὲ) som binder setningen sammen. 'Og de gjorde det' gir bedre flyt ved muntlig lesning enn 'Det gjorde de' som kan høres litt abrupt ut."
+      },
+      {
+        "text": "Så sa han til dem: «Øs nå opp og bær det til kjøkemesteren.» Og de gjorde det.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«de bar det dit» gjentar verbet slik ἤνεγκαν gjentar φέρετε, mens «de gjorde det» erstatter det med et allment uttrykk.",
+        "alternative": true
       }
     ]
   },
@@ -109,11 +134,18 @@
     "bookId": 43,
     "chapterId": 2,
     "verseId": 12,
-    "text": "Deretter dro han ned til Kapernaum sammen med moren sin, brødrene sine og disiplene sine. Der ble de noen få dager.",
+    "text": "Deretter dro han ned til Kapernaum sammen med moren, brødrene og disiplene sine. Der ble de noen få dager.",
     "versions": [
       {
         "text": "Deretter dro han ned til Kapernaum sammen med sin mor, brødrene sine og disiplene sine. Der ble de noen få dager.",
         "explanation": "For konsistens i eiendomsformene bør 'sin mor' endres til 'moren sin' (etterstilt eiendomspronomen som brukes ellers i verset)."
+      },
+      {
+        "text": "Deretter dro han ned til Kapernaum sammen med moren sin, brødrene sine og disiplene sine. Der ble de noen få dager.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Meningen er den samme, men «moren, brødrene og disiplene sine» flyter bedre enn det tunge «moren sin, brødrene sine og disiplene sine».",
+        "alternative": true
       }
     ]
   },
@@ -139,17 +171,33 @@
     "bookId": 43,
     "chapterId": 2,
     "verseId": 16,
-    "text": "Til dem som solgte duer, sa han: «Få dette bort herfra! Gjør ikke min Fars hus til en markedsplass!»"
+    "text": "Til dem som solgte duer, sa han: «Ta dette bort herfra! Gjør ikke min Fars hus til et hus for handel!»",
+    "versions": [
+      {
+        "text": "Til dem som solgte duer, sa han: «Få dette bort herfra! Gjør ikke min Fars hus til en markedsplass!»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«min Fars hus til et hus for handel» bevarer gjentakelsen av οἶκον, som går tapt i «en markedsplass».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
     "chapterId": 2,
     "verseId": 17,
-    "text": "Disiplene hans husket at det står skrevet: «Iver for ditt hus skal fortære meg.»",
+    "text": "Disiplene hans husket at det står skrevet: «Iveren for ditt hus skal fortære meg.»",
     "versions": [
       {
         "text": "Disiplene hans husket at det står skrevet: «Brennende iver for ditt hus skal fortære meg.»",
         "explanation": "Det greske 'ὁ ζῆλος' betyr simpelthen 'iveren' eller 'nidkjærheten'. 'Brennende' er et tillegg som ikke finnes i originalen. Selv om det er en poetisk forsterkning, er det teknisk sett et tillegg til grunnteksten."
+      },
+      {
+        "text": "Disiplene hans husket at det står skrevet: «Iver for ditt hus skal fortære meg.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Iveren for ditt hus» gjengir den bestemte formen Ὁ ζῆλος og er mer naturlig norsk enn det nakne «Iver for ditt hus».",
+        "alternative": true
       }
     ]
   },
@@ -181,25 +229,52 @@
     "bookId": 43,
     "chapterId": 2,
     "verseId": 21,
-    "text": "Men det tempelet han talte om, var hans eget legeme."
+    "text": "Men tempelet han talte om, var kroppen hans.",
+    "versions": [
+      {
+        "text": "Men det tempelet han talte om, var hans eget legeme.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«kroppen hans» svarer rett til τοῦ σώματος αὐτοῦ, mens «hans eget legeme» legger til «eget» og bruker et gammelmodig ord.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
     "chapterId": 2,
     "verseId": 22,
-    "text": "Da han var stått opp fra de døde, husket disiplene hans at han hadde sagt dette, og de trodde Skriften og ordet Jesus hadde talt."
+    "text": "Da han var reist opp fra de døde, husket disiplene hans at han hadde sagt dette, og de trodde Skriften og ordet Jesus hadde sagt.",
+    "versions": [
+      {
+        "text": "Da han var stått opp fra de døde, husket disiplene hans at han hadde sagt dette, og de trodde Skriften og ordet Jesus hadde talt.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«reist opp» gjengir passivformen ἠγέρθη og holder på forbindelsen til «reise det opp» om tempelet, som «stått opp» mister.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
     "chapterId": 2,
     "verseId": 23,
-    "text": "Mens han var i Jerusalem under påskefesten, kom mange til tro på hans navn da de så de tegnene han gjorde."
+    "text": "Mens han var i Jerusalem under påskefesten, kom mange til tro på hans navn da de så tegnene han gjorde.",
+    "versions": [
+      {
+        "text": "Mens han var i Jerusalem under påskefesten, kom mange til tro på hans navn da de så de tegnene han gjorde.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Tegnene han gjorde» er bedre, men «kom mange til tro» er den faste vendingen i boken, som i 7:31, 8:30 og 10:42.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
     "chapterId": 2,
     "verseId": 24,
-    "text": "Men Jesus betrodde seg ikke til dem, for han kjente dem alle.",
+    "text": "Men Jesus selv betrodde seg ikke til dem, for han kjente alle.",
     "versions": [
       {
         "text": "Men Jesus selv betrodde seg ikke til dem, fordi han kjente alle.",
@@ -213,6 +288,13 @@
         "severity": "major",
         "explanation": "«stolte ikke på dem» endrer meningen: grunnteksten sier at Jesus ikke betrodde seg til dem, ikke at han manglet tillit til dem.",
         "alternative": false
+      },
+      {
+        "text": "Men Jesus betrodde seg ikke til dem, for han kjente dem alle.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Betrodde ikke seg selv til dem» er stivt, mens «Jesus selv» bevarer trykket i grunnteksten, og «alle» er riktig.",
+        "alternative": false
       }
     ]
   },
@@ -220,6 +302,15 @@
     "bookId": 43,
     "chapterId": 2,
     "verseId": 25,
-    "text": "Han trengte ikke at noen skulle vitne om mennesket, for han visste selv hva som bodde i mennesket."
+    "text": "Og han trengte ikke at noen skulle vitne om mennesket, for han visste selv hva som bodde i mennesket.",
+    "versions": [
+      {
+        "text": "Han trengte ikke at noen skulle vitne om mennesket, for han visste selv hva som bodde i mennesket.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Og han trengte ikke» bevarer καὶ og knytter begrunnelsen til setningen før, mens «Han trengte ikke» dropper bindeleddet.",
+        "alternative": false
+      }
+    ]
   }
 ]

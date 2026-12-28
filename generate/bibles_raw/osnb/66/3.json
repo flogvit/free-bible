@@ -9,7 +9,7 @@
     "bookId": 66,
     "chapterId": 3,
     "verseId": 2,
-    "text": "Våkn opp og styrk det som er igjen, det som var i ferd med å dø! For jeg har ikke funnet dine gjerninger fullbrakt for min Guds ansikt.",
+    "text": "Våkn opp og styrk det som er igjen, det som holdt på å dø! For jeg har ikke funnet dine gjerninger fullført innfor min Gud.",
     "versions": [
       {
         "text": "Våkn opp og styrk det som er igjen og som holder på å dø! For jeg har ikke funnet dine gjerninger fullkomne for min Guds ansikt.",
@@ -18,6 +18,13 @@
       {
         "text": "Våkn opp og styrk det som er igjen, det som var i ferd med å dø! For jeg har ikke funnet dine gjerninger fullkomne for min Guds ansikt.",
         "explanation": "πεπληρωμένα betyr 'fullført', 'fullbrakt' eller 'fullstendig gjennomført' - ikke 'fullkomne' (som ville vært τέλειος). 'Fullbrakt' formidler bedre at gjerningene ikke er gjennomført/avsluttet snarere enn at de mangler kvalitet."
+      },
+      {
+        "text": "Våkn opp og styrk det som er igjen, det som var i ferd med å dø! For jeg har ikke funnet dine gjerninger fullbrakt for min Guds ansikt.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«innfor min Gud» gjengir ἐνώπιον direkte og enkelt, mens «fullbrakt for min Guds ansikt» er tyngre og legger inn et bilde som ikke står i grunnteksten.",
+        "alternative": true
       }
     ]
   },
@@ -25,7 +32,16 @@
     "bookId": 66,
     "chapterId": 3,
     "verseId": 3,
-    "text": "Husk derfor hvordan du har mottatt og hørt, og hold fast ved det og omvend deg! Hvis du ikke våkner, skal jeg komme som en tyv, og du skal ikke vite hvilken time jeg kommer over deg."
+    "text": "Husk derfor hvordan du har tatt imot og hørt, og hold fast ved det og omvend deg! Hvis du ikke våkner, skal jeg komme som en tyv, og du skal ikke vite hvilken time jeg kommer over deg.",
+    "versions": [
+      {
+        "text": "Husk derfor hvordan du har mottatt og hørt, og hold fast ved det og omvend deg! Hvis du ikke våkner, skal jeg komme som en tyv, og du skal ikke vite hvilken time jeg kommer over deg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Tatt imot» er bra, men «Så hvis» er tungt etter «derfor» og bør strykes.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 66,
@@ -127,11 +143,18 @@
     "bookId": 66,
     "chapterId": 3,
     "verseId": 15,
-    "text": "Jeg kjenner dine gjerninger: Du er verken kald eller varm. Gid du var kald eller varm!",
+    "text": "Jeg kjenner dine gjerninger: Du er verken kald eller varm. Jeg skulle ønske du var kald eller varm!",
     "versions": [
       {
         "text": "Jeg kjenner dine gjerninger: Du er verken kald eller varm. Jeg skulle ønske du var kald eller varm!",
         "explanation": "ὄφελον uttrykker et sterkt ønske/sukk, ofte oversatt 'gid' på norsk. 'Gid' er mer konsist og har en sterkere retorisk effekt for muntlig lesning enn 'Jeg skulle ønske'."
+      },
+      {
+        "text": "Jeg kjenner dine gjerninger: Du er verken kald eller varm. Gid du var kald eller varm!",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «Jeg skulle ønske du var» og «Gid du var» uttrykker ønsket i ὄφελον fullt ut.",
+        "alternative": true
       }
     ]
   },
@@ -145,7 +168,7 @@
     "bookId": 66,
     "chapterId": 3,
     "verseId": 17,
-    "text": "For du sier: «Jeg er rik, jeg har samlet rikdom og mangler ingenting.» Men du vet ikke at du er elendig og ynkelig, fattig, blind og naken.",
+    "text": "For du sier: «Jeg er rik, jeg har samlet rikdom og trenger ingenting.» Men du vet ikke at du er elendig og ynkelig og fattig og blind og naken.",
     "versions": [
       {
         "text": "For du sier: Jeg er rik, jeg har samlet rikdom og mangler ingenting. Men du vet ikke at du er elendig og ynkelig, fattig, blind og naken.",
@@ -156,6 +179,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det første ὅτι gir en begrunnelse for spyingen i vers 16 og bør oversettes 'For'. Versjonshistorikken viser at 'For' ble fjernet fordi det ble ansett som 'forvirrende', men den kausale forbindelsen til vers 16 er viktig. Med anførselstegnene som nå er lagt til (noe som løser forvirringsproblemet), kan 'For' gjeninnføres uten tvetydighet."
+      },
+      {
+        "text": "For du sier: «Jeg er rik, jeg har samlet rikdom og mangler ingenting.» Men du vet ikke at du er elendig og ynkelig, fattig, blind og naken.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«trenger ingenting» treffer χρείαν ἔχω bedre enn «mangler ingenting», og «og fattig og blind og naken» bevarer den hamrende gjentakelsen av καί.",
+        "alternative": false
       }
     ]
   },
@@ -187,7 +217,16 @@
     "bookId": 66,
     "chapterId": 3,
     "verseId": 21,
-    "text": "Den som seirer, ham vil jeg gi å sitte med meg på min trone, slik jeg selv har seiret og satt meg med min Far på hans trone."
+    "text": "Den som seirer, ham vil jeg la sitte med meg på min trone, slik også jeg har seiret og satt meg med min Far på hans trone.",
+    "versions": [
+      {
+        "text": "Den som seirer, ham vil jeg gi å sitte med meg på min trone, slik jeg selv har seiret og satt meg med min Far på hans trone.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«la sitte med meg» er naturlig norsk der «gi å sitte» er klumpete, og «også jeg» gjengir κἀγώ mer nøyaktig enn «jeg selv».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 66,

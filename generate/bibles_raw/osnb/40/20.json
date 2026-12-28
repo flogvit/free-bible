@@ -17,7 +17,16 @@
     "bookId": 40,
     "chapterId": 20,
     "verseId": 2,
-    "text": "Han ble enig med arbeiderne om en denar for dagen og sendte dem til vingården."
+    "text": "Han ble enig med arbeiderne om en denar for dagen og sendte dem til vingården sin.",
+    "versions": [
+      {
+        "text": "Han ble enig med arbeiderne om en denar for dagen og sendte dem til vingården.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«vingården sin» gjengir αὐτοῦ, mens «vingården» alene utelater det.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -65,7 +74,16 @@
     "bookId": 40,
     "chapterId": 20,
     "verseId": 7,
-    "text": "De svarte: «Fordi ingen har leid oss.» Han sa til dem: «Gå også dere til vingården.»"
+    "text": "De sa til ham: «Fordi ingen har leid oss.» Han sa til dem: «Gå også dere til vingården.»",
+    "versions": [
+      {
+        "text": "De svarte: «Fordi ingen har leid oss.» Han sa til dem: «Gå også dere til vingården.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«De sa til ham» er mer ordrett, men «De svarte» rommer det samme i en replikk som svarer på et spørsmål.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -100,7 +118,16 @@
     "bookId": 40,
     "chapterId": 20,
     "verseId": 10,
-    "text": "Da de første kom fram, trodde de at de skulle få mer. Men også de fikk en denar hver."
+    "text": "Da de første kom fram, regnet de med å få mer. Men også de fikk en denar hver.",
+    "versions": [
+      {
+        "text": "Da de første kom fram, trodde de at de skulle få mer. Men også de fikk en denar hver.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «regnet de med å få mer» og «trodde de at de skulle få mer» dekker ἐνόμισαν og er god norsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -125,7 +152,7 @@
     "bookId": 40,
     "chapterId": 20,
     "verseId": 12,
-    "text": "og sa: «Disse siste har arbeidet bare én time, og du har stilt dem likt med oss, som har båret dagens byrde og hete.»",
+    "text": "og sa: «Disse siste har arbeidet én time, og du har stilt dem likt med oss, som har båret dagens byrde og hete.»",
     "versions": [
       {
         "text": "og sa: «Disse siste har bare arbeidet én time, og du har stilt dem likt med oss som har båret dagens byrde og hete.»",
@@ -138,6 +165,13 @@
         "type": "grammar",
         "severity": "major",
         "explanation": "«gjort dem likestilt» mangler flertallsbøyning og skal være «likestilte», fordi adjektivet viser til «dem».",
+        "alternative": false
+      },
+      {
+        "text": "og sa: «Disse siste har arbeidet bare én time, og du har stilt dem likt med oss, som har båret dagens byrde og hete.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«bare én time» legger til et «bare» som ikke står i grunnteksten, mens «én time» svarer til μίαν ὥραν.",
         "alternative": false
       }
     ]
@@ -296,13 +330,20 @@
     "bookId": 40,
     "chapterId": 20,
     "verseId": 28,
-    "text": "For heller ikke Menneskesønnen kom for å la seg tjene, men for selv å tjene og gi sitt liv som løsepenge for mange.»",
+    "text": "Slik er det også med Menneskesønnen: Han kom ikke for å la seg tjene, men for selv å tjene og gi sitt liv som løsepenge for mange.»",
     "versions": [
       {
         "text": "Slik kom heller ikke Menneskesønnen for å la seg tjene, men for selv å tjene og gi sitt liv som løsepenge for mange.»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'ὥσπερ' betyr 'på samme måte som / liksom' og innleder en sammenligning. 'Slik' kan fungere, men 'For' fanger bedre den begrunnende funksjonen - Jesus gir seg selv som eksempel og grunn for tjenerskapet. 'Heller ikke Menneskesønnen kom' gir bedre norsk ordstilling enn 'kom heller ikke Menneskesønnen'."
+      },
+      {
+        "text": "For heller ikke Menneskesønnen kom for å la seg tjene, men for selv å tjene og gi sitt liv som løsepenge for mange.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Slik er det også med Menneskesønnen» gjengir sammenligningen i ὥσπερ klart, mens «For heller ikke» gjør den til en begrunnelse.",
+        "alternative": false
       }
     ]
   },
@@ -346,12 +387,30 @@
     "bookId": 40,
     "chapterId": 20,
     "verseId": 33,
-    "text": "De svarte: «Herre, at øynene våre må bli åpnet.»"
+    "text": "De sa til ham: «Herre, la øynene våre bli åpnet.»",
+    "versions": [
+      {
+        "text": "De svarte: «Herre, at øynene våre må bli åpnet.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«la øynene våre bli åpnet» er en naturlig bønn, mens «at øynene våre må bli åpnet» er en klossete, ufullstendig setning.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
     "chapterId": 20,
     "verseId": 34,
-    "text": "Jesus fikk inderlig medynk, rørte ved øynene deres, og straks kunne de se. Og de fulgte ham."
+    "text": "Jesus fikk inderlig medfølelse med dem og rørte ved øynene deres. Straks kunne de se, og de fulgte ham.",
+    "versions": [
+      {
+        "text": "Jesus fikk inderlig medynk, rørte ved øynene deres, og straks kunne de se. Og de fulgte ham.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Setningsdelingen er god, men uttrykket bør være «fikk inderlig medfølelse» som i 9:36 og 18:27.",
+        "alternative": true
+      }
+    ]
   }
 ]

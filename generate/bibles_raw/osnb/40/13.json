@@ -29,7 +29,16 @@
     "bookId": 40,
     "chapterId": 13,
     "verseId": 4,
-    "text": "Og da han sådde, falt noe ved veien, og fuglene kom og åt det opp."
+    "text": "Og da han sådde, falt noe ved veien, og fuglene kom og spiste det opp.",
+    "versions": [
+      {
+        "text": "Og da han sådde, falt noe ved veien, og fuglene kom og åt det opp.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«åt det opp» og «spiste det opp» gjengir κατέφαγεν like presist, og begge er god norsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -77,11 +86,18 @@
     "bookId": 40,
     "chapterId": 13,
     "verseId": 11,
-    "text": "Han svarte dem: «Dere er det gitt å kjenne himmelrikets hemmeligheter, men de andre er det ikke gitt.",
+    "text": "Han svarte dem: «Dere er det gitt å kjenne himmelrikets hemmeligheter, men dem er det ikke gitt.",
     "versions": [
       {
         "text": "Han svarte dem: «Dere er det gitt å kjenne himmelrikets hemmeligheter, men dem er det ikke gitt.",
         "explanation": "«dem» er grammatisk korrekt, men «de andre» gjør det tydeligere hvem Jesus refererer til (folkemengden i motsetning til disiplene) og flyter bedre på norsk."
+      },
+      {
+        "text": "Han svarte dem: «Dere er det gitt å kjenne himmelrikets hemmeligheter, men de andre er det ikke gitt.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«dem» gjengir ἐκείνοις direkte og viser tydelig hvem det ikke er gitt, mens «de andre» er friere og først kan leses som subjekt.",
+        "alternative": true
       }
     ]
   },
@@ -145,7 +161,16 @@
     "bookId": 40,
     "chapterId": 13,
     "verseId": 17,
-    "text": "Sannelig, jeg sier dere: Mange profeter og rettferdige lengtet etter å se det dere ser, men fikk ikke se det, og høre det dere hører, men fikk ikke høre det."
+    "text": "For sannelig, jeg sier dere: Mange profeter og rettferdige lengtet etter å se det dere ser, men fikk ikke se det, og høre det dere hører, men fikk ikke høre det.",
+    "versions": [
+      {
+        "text": "Sannelig, jeg sier dere: Mange profeter og rettferdige lengtet etter å se det dere ser, men fikk ikke se det, og høre det dere hører, men fikk ikke høre det.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For sannelig» får med γάρ og begrunnelsen for det foregående, mens bare «Sannelig» mister den.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -362,13 +387,31 @@
     "bookId": 40,
     "chapterId": 13,
     "verseId": 39,
-    "text": "Fienden som sådde det, er djevelen. Høsten er verdens ende. Innhøsterne er englene."
+    "text": "Fienden som sådde det, er djevelen. Høsten er verdens ende. Innhøsterne er engler.",
+    "versions": [
+      {
+        "text": "Fienden som sådde det, er djevelen. Høsten er verdens ende. Innhøsterne er englene.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "ἄγγελοι står uten artikkel, så «engler» treffer, mens «englene» legger til en bestemthet som ikke er uttrykt.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
     "chapterId": 13,
     "verseId": 40,
-    "text": "Og slik som ugresset blir sanket sammen og brent i ild, slik skal det være ved verdens ende."
+    "text": "Slik som ugresset blir sanket sammen og brent i ild, slik skal det altså være ved verdens ende.",
+    "versions": [
+      {
+        "text": "Og slik som ugresset blir sanket sammen og brent i ild, slik skal det være ved verdens ende.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«altså» gjengir slutningen i οὖν, mens «Og slik som» gjør den til en ren tilføyelse.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,

@@ -45,13 +45,20 @@
     "bookId": 43,
     "chapterId": 18,
     "verseId": 6,
-    "text": "Da han sa til dem: «Det er jeg», rygget de tilbake og falt til jorden.",
+    "text": "Da han sa til dem: «Det er meg», rygget de tilbake og falt til jorden.",
     "versions": [
       {
         "text": "Da han sa til dem: «Jeg er han», rygget de tilbake og falt til jorden.",
         "type": "theological",
         "severity": "minor",
         "explanation": "I vers 5 oversettes 'Ἐγώ εἰμι' som 'Det er jeg', men i vers 6 er det oversatt som 'Jeg er han'. For konsistens innenfor samme samtale bør begge versene bruke samme oversettelse."
+      },
+      {
+        "text": "Da han sa til dem: «Det er jeg», rygget de tilbake og falt til jorden.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Det er meg» er naturlig norsk og gjentar ordrett det Jesus nettopp sa, mens «Det er jeg» bryter med sitatet i verset før.",
+        "alternative": true
       }
     ]
   },
@@ -65,7 +72,16 @@
     "bookId": 43,
     "chapterId": 18,
     "verseId": 8,
-    "text": "Jesus svarte: «Jeg sa dere at jeg er han. Hvis det er meg dere leter etter, så la disse gå.»"
+    "text": "Jesus svarte: «Jeg sa dere at det er meg. Hvis det er meg dere leter etter, så la disse gå.»",
+    "versions": [
+      {
+        "text": "Jesus svarte: «Jeg sa dere at jeg er han. Hvis det er meg dere leter etter, så la disse gå.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«det er meg» er naturlig norsk og viser tilbake til det han faktisk sa, mens «jeg er han» er stivt og ikke stemmer med det tidligere svaret.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -123,7 +139,16 @@
     "bookId": 43,
     "chapterId": 18,
     "verseId": 15,
-    "text": "Simon Peter og en annen disippel fulgte etter Jesus. Denne disippelen var kjent med øverstepresten og gikk inn med Jesus i øversteprestens gård."
+    "text": "Simon Peter og en annen disippel fulgte etter Jesus. Denne disippelen var kjent med øverstepresten og gikk sammen med Jesus inn på øversteprestens gårdsplass.",
+    "versions": [
+      {
+        "text": "Simon Peter og en annen disippel fulgte etter Jesus. Denne disippelen var kjent med øverstepresten og gikk inn med Jesus i øversteprestens gård.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«gårdsplass» gjengir αὐλή entydig, mens «gikk inn med Jesus i øversteprestens gård» er tyngre og kan forstås som en bondegård.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -171,7 +196,16 @@
     "bookId": 43,
     "chapterId": 18,
     "verseId": 22,
-    "text": "Da han sa dette, ga en av vaktene som sto der, Jesus et slag i ansiktet og sa: «Er det slik du svarer øverstepresten?»"
+    "text": "Da han hadde sagt dette, ga en av vaktene som sto der, Jesus et slag i ansiktet og sa: «Er det slik du svarer øverstepresten?»",
+    "versions": [
+      {
+        "text": "Da han sa dette, ga en av vaktene som sto der, Jesus et slag i ansiktet og sa: «Er det slik du svarer øverstepresten?»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Da han hadde sagt dette» gjengir aoristen εἰπόντος som avsluttet før slaget, mens «Da han sa dette» gjør det mer samtidig.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -207,11 +241,18 @@
     "bookId": 43,
     "chapterId": 18,
     "verseId": 28,
-    "text": "De førte Jesus fra Kaifas til landshøvdingens borg. Det var tidlig om morgenen. Selv gikk de ikke inn i borgen, for de ville ikke bli urene, slik at de kunne spise påskemåltidet.",
+    "text": "Så førte de Jesus fra Kaifas til landshøvdingens borg. Det var tidlig om morgenen. Selv gikk de ikke inn i borgen, for at de ikke skulle bli urene, men kunne spise påskemåltidet.",
     "versions": [
       {
         "text": "De førte Jesus fra Kaifas til landshøvdingens borg. Det var tidlig om morgenen. Selv gikk de ikke inn i borgen, for de ville ikke bli urene, men kunne spise påskemåltidet.",
         "explanation": "Formuleringen 'men kunne spise' er litt uklar. Gresk 'ἀλλὰ φάγωσιν' viser hensikten: de unngikk urenhet *for at* de skulle kunne spise påskemåltidet. 'slik at de kunne' gjør dette klarere."
+      },
+      {
+        "text": "De førte Jesus fra Kaifas til landshøvdingens borg. Det var tidlig om morgenen. Selv gikk de ikke inn i borgen, for de ville ikke bli urene, slik at de kunne spise påskemåltidet.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«for at de ikke skulle bli urene, men kunne spise» følger ἵνα μὴ … ἀλλά, mens «for de ville ikke bli urene, slik at de kunne spise» forskyver leddforholdet og er uklart.",
+        "alternative": true
       }
     ]
   },
@@ -237,7 +278,16 @@
     "bookId": 43,
     "chapterId": 18,
     "verseId": 31,
-    "text": "Pilatus sa da til dem: «Ta ham dere og døm ham etter deres egen lov.» Jødene svarte ham: «Vi har ikke lov til å henrette noen.»"
+    "text": "Pilatus sa da til dem: «Ta ham dere og døm ham etter deres lov.» Jødene sa til ham: «Vi har ikke lov til å henrette noen.»",
+    "versions": [
+      {
+        "text": "Pilatus sa da til dem: «Ta ham dere og døm ham etter deres egen lov.» Jødene svarte ham: «Vi har ikke lov til å henrette noen.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«deres lov» og «sa til ham» svarer til ὑμῶν og εἶπον, mens «egen» er lagt til og «svarte» ikke står i grunnteksten.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -279,11 +329,18 @@
     "bookId": 43,
     "chapterId": 18,
     "verseId": 37,
-    "text": "Pilatus sa da til ham: «Så du er altså konge?» Jesus svarte: «Du sier at jeg er konge. Til dette er jeg født, og til dette er jeg kommet til verden: for å vitne om sannheten. Hver den som er fra sannheten, hører min røst.»",
+    "text": "Pilatus sa da til ham: «Du er altså konge?» Jesus svarte: «Du sier at jeg er konge. Til dette er jeg født, og til dette er jeg kommet til verden: for å vitne om sannheten. Hver den som er fra sannheten, hører min røst.»",
     "versions": [
       {
         "text": "Pilatus sa da til ham: «Så du er altså konge?» Jesus svarte: «Du sier at jeg er konge. Til dette er jeg født, og til dette er jeg kommet til verden: for å vitne om sannheten. Hver den som er av sannheten, hører min røst.»",
         "explanation": "For konsistens med vers 36 hvor 'ἐκ' oversettes 'fra' (som markerer opprinnelse), bør samme prinsipp anvendes her. 'Ὁ ὢν ἐκ τῆς ἀληθείας' indikerer opprinnelse/tilhørighet til sannheten."
+      },
+      {
+        "text": "Pilatus sa da til ham: «Så du er altså konge?» Jesus svarte: «Du sier at jeg er konge. Til dette er jeg født, og til dette er jeg kommet til verden: for å vitne om sannheten. Hver den som er fra sannheten, hører min røst.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Du er altså konge?» gjengir οὐκοῦν én gang og rent, mens «Så du er altså konge?» er dobbelt opp med både «så» og «altså».",
+        "alternative": true
       }
     ]
   },

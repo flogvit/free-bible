@@ -33,7 +33,16 @@
     "bookId": 43,
     "chapterId": 9,
     "verseId": 4,
-    "text": "Vi må gjøre gjerningene til ham som har sendt meg, så lenge det er dag. Natten kommer da ingen kan arbeide."
+    "text": "Vi må gjøre gjerningene til ham som har sendt meg, så lenge det er dag. Det kommer en natt da ingen kan arbeide.",
+    "versions": [
+      {
+        "text": "Vi må gjøre gjerningene til ham som har sendt meg, så lenge det er dag. Natten kommer da ingen kan arbeide.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Det kommer en natt» er bedre, men den faste vendingen «ham som har sendt meg» bør beholdes som ellers i boken.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -78,11 +87,18 @@
     "bookId": 43,
     "chapterId": 9,
     "verseId": 8,
-    "text": "Naboene og de som før hadde sett at han var en tigger, sa: «Er ikke dette han som satt og tigget?»",
+    "text": "Naboene og de som før hadde sett ham som tigger, sa: «Er ikke dette han som satt og tigget?»",
     "versions": [
       {
         "text": "Naboene og de som før hadde sett ham som tigger, sa: «Er ikke dette han som satt og tigget?»",
         "explanation": "Det greske 'ὅτι προσαίτης ἦν' betyr 'at han var en tigger', ikke 'som tigger'. Liten nyanseforskjell, men mer presis oversettelse."
+      },
+      {
+        "text": "Naboene og de som før hadde sett at han var en tigger, sa: «Er ikke dette han som satt og tigget?»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«sett at han var en tigger» følger ὅτι-setningen, mens «sett ham som tigger» er smidigere og tar med αὐτόν, så det jevner seg ut.",
+        "alternative": true
       }
     ]
   },
@@ -108,7 +124,16 @@
     "bookId": 43,
     "chapterId": 9,
     "verseId": 11,
-    "text": "Han svarte: «Mannen som heter Jesus, laget leire og smurte den på øynene mine og sa til meg: Gå til Siloa og vask deg. Så gikk jeg dit og vasket meg, og da kunne jeg se.»"
+    "text": "Han svarte: «Mannen som heter Jesus, laget leire og smurte den på øynene mine og sa til meg: Gå til Siloa og vask deg. Så gikk jeg dit og vasket meg, og da fikk jeg synet.»",
+    "versions": [
+      {
+        "text": "Han svarte: «Mannen som heter Jesus, laget leire og smurte den på øynene mine og sa til meg: Gå til Siloa og vask deg. Så gikk jeg dit og vasket meg, og da kunne jeg se.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «da fikk jeg synet» og «da kunne jeg se» dekker ἀνέβλεψα godt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -126,11 +151,18 @@
     "bookId": 43,
     "chapterId": 9,
     "verseId": 14,
-    "text": "Nå var det sabbat den dagen da Jesus laget leiren og åpnet øynene hans.",
+    "text": "Nå var det sabbat den dagen Jesus laget leiren og åpnet øynene hans.",
     "versions": [
       {
         "text": "Det var sabbat den dagen Jesus laget leiren og åpnet øynene hans.",
         "explanation": "Det greske 'ἦν δὲ' har en forklarende funksjon som introduserer bakgrunnsinformasjon. 'Nå var det' eller 'Det var nemlig' fanger bedre denne nyanseringen og gir bedre flyt ved høytlesning."
+      },
+      {
+        "text": "Nå var det sabbat den dagen da Jesus laget leiren og åpnet øynene hans.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«den dagen Jesus» og «den dagen da Jesus» er like riktige og betyr det samme.",
+        "alternative": true
       }
     ]
   },
@@ -138,7 +170,16 @@
     "bookId": 43,
     "chapterId": 9,
     "verseId": 15,
-    "text": "Også fariseerne spurte ham hvordan han hadde fått synet. Han sa til dem: «Han la leire på øynene mine, jeg vasket meg, og nå ser jeg.»"
+    "text": "Så spurte også fariseerne ham igjen hvordan han hadde fått synet. Han sa til dem: «Han la leire på øynene mine, jeg vasket meg, og nå ser jeg.»",
+    "versions": [
+      {
+        "text": "Også fariseerne spurte ham hvordan han hadde fått synet. Han sa til dem: «Han la leire på øynene mine, jeg vasket meg, og nå ser jeg.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«igjen» gjengir πάλιν, som mangler i «Også fariseerne spurte ham».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -238,7 +279,16 @@
     "bookId": 43,
     "chapterId": 9,
     "verseId": 29,
-    "text": "Vi vet at Gud har talt til Moses, men denne mannen vet vi ikke hvor er fra.»"
+    "text": "Vi vet at Gud har talt til Moses, men hvor denne mannen er fra, vet vi ikke.»",
+    "versions": [
+      {
+        "text": "Vi vet at Gud har talt til Moses, men denne mannen vet vi ikke hvor er fra.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«hvor denne mannen er fra, vet vi ikke» er klar norsk, mens «denne mannen vet vi ikke hvor er fra» har klossete setningsbygning.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -278,23 +328,48 @@
     "bookId": 43,
     "chapterId": 9,
     "verseId": 33,
-    "text": "Var ikke denne mannen fra Gud, kunne han ikke gjøre noe.»"
+    "text": "Var ikke denne mannen fra Gud, kunne han ikke gjøre noen ting.»",
+    "versions": [
+      {
+        "text": "Var ikke denne mannen fra Gud, kunne han ikke gjøre noe.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«ikke gjøre noe» og «ikke gjøre noen ting» gjengir begge οὐδέν, bare med litt ulikt trykk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
     "chapterId": 9,
     "verseId": 34,
-    "text": "De svarte ham: «Du er helt og fullt født i synd, og så vil du lære oss?» Og de kastet ham ut."
+    "text": "De svarte ham: «Du er født i synd, hele du, og så vil du lære oss?» Og de kastet ham ut.",
+    "versions": [
+      {
+        "text": "De svarte ham: «Du er helt og fullt født i synd, og så vil du lære oss?» Og de kastet ham ut.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«hele du» knytter ὅλος til personen slik grunnteksten gjør, mens «helt og fullt født» gjør det til en litt underlig grad av å være født.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
     "chapterId": 9,
     "verseId": 35,
-    "text": "Jesus fikk høre at de hadde kastet ham ut. Da han fant ham, spurte han: «Tror du på Menneskesønnen?»",
+    "text": "Jesus fikk høre at de hadde kastet ham ut. Da han fant ham, sa han: «Tror du på Menneskesønnen?»",
     "versions": [
       {
         "text": "Jesus fikk høre at de hadde kastet ham ut. Da han fant ham, sa han: «Tror du på Menneskesønnen?»",
         "explanation": "Den kritiske tekstvarianten har 'υἱὸν τοῦ ἀνθρώπου' (Menneskesønnen), som er korrekt oversatt. Endringen fra 'sa han' til 'spurte han' gjør det tydeligere at dette er et spørsmål og gir bedre flyt ved høytlesning."
+      },
+      {
+        "text": "Jesus fikk høre at de hadde kastet ham ut. Da han fant ham, spurte han: «Tror du på Menneskesønnen?»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«sa han» er ordrett for εἶπεν, mens «spurte han» passer naturlig foran et spørsmål, uten forskjell i mening.",
+        "alternative": true
       }
     ]
   },

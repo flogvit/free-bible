@@ -45,11 +45,18 @@
     "bookId": 43,
     "chapterId": 4,
     "verseId": 6,
-    "text": "Der var Jakobs kilde. Jesus var sliten etter reisen og satte seg ned ved kilden. Det var omkring den sjette time.",
+    "text": "Der var Jakobs kilde. Jesus var sliten etter vandringen og satte seg ned ved kilden. Det var omkring den sjette time.",
     "versions": [
       {
         "text": "Der var Jakobs brønn. Jesus var sliten etter reisen og satte seg ned ved brønnen. Det var omkring den sjette time.",
         "explanation": "Det greske ordet 'πηγή' betyr 'kilde' (naturlig vannkilde), ikke 'brønn' (gravd). Senere i teksten (v. 11-12) brukes 'φρέαρ' som betyr 'brønn'. Denne distinksjonen bør bevares for nøyaktighet og for å gjenspeile at Johannes bruker begge ordene bevisst."
+      },
+      {
+        "text": "Der var Jakobs kilde. Jesus var sliten etter reisen og satte seg ned ved kilden. Det var omkring den sjette time.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Vandringen» er godt, men «satte seg rett ned» er uklart og forstyrrer lesningen.",
+        "alternative": true
       }
     ]
   },
@@ -69,7 +76,16 @@
     "bookId": 43,
     "chapterId": 4,
     "verseId": 9,
-    "text": "Den samaritanske kvinnen sa til ham: «Hvordan kan du som er jøde, be meg, en samaritansk kvinne, om noe å drikke?» For jøder har ikke omgang med samaritanere."
+    "text": "Da sa den samaritanske kvinnen til ham: «Hvordan kan du som er jøde, be meg, en samaritansk kvinne, om noe å drikke?» For jøder omgås ikke samaritanere.",
+    "versions": [
+      {
+        "text": "Den samaritanske kvinnen sa til ham: «Hvordan kan du som er jøde, be meg, en samaritansk kvinne, om noe å drikke?» For jøder har ikke omgang med samaritanere.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Da sa» tar med det svake οὖν, men «har ikke omgang med» og «omgås ikke» er likeverdige, så forskjellen er for liten til å avgjøre.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -81,11 +97,18 @@
     "bookId": 43,
     "chapterId": 4,
     "verseId": 11,
-    "text": "Kvinnen sa til ham: «Herre, du har ikke noe å dra opp vann med, og brønnen er dyp. Hvor får du da det levende vannet fra?",
+    "text": "Kvinnen sa til ham: «Herre, du har ikke noe å dra opp vann med, og brønnen er dyp. Hvor har du da det levende vannet fra?",
     "versions": [
       {
         "text": "Kvinnen sa til ham: «Herre, du har ikke noe å dra opp vann med, og brønnen er dyp. Hvor får du da det levende vannet fra?",
         "explanation": "Det mangler avsluttende anførselstegn på slutten av verset."
+      },
+      {
+        "text": "Kvinnen sa til ham: «Herre, du har ikke noe å dra opp vann med, og brønnen er dyp. Hvor får du da det levende vannet fra?",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Hvor har du … fra» gjengir ἔχεις direkte og idiomatisk, mens «Hvor får du … fra» forskyver verbet litt.",
+        "alternative": true
       }
     ]
   },
@@ -117,13 +140,31 @@
     "bookId": 43,
     "chapterId": 4,
     "verseId": 15,
-    "text": "Kvinnen sa til ham: «Herre, gi meg dette vannet, så jeg ikke blir tørst og slipper å komme hit for å hente vann.»"
+    "text": "Kvinnen sa til ham: «Herre, gi meg dette vannet, så jeg ikke tørster og ikke trenger å komme hit for å hente vann.»",
+    "versions": [
+      {
+        "text": "Kvinnen sa til ham: «Herre, gi meg dette vannet, så jeg ikke blir tørst og slipper å komme hit for å hente vann.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«ikke tørster og ikke trenger å komme» og «ikke blir tørst og slipper å komme» gir samme mening i like god norsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
     "chapterId": 4,
     "verseId": 16,
-    "text": "Han sa til henne: «Gå og hent mannen din og kom tilbake hit.»"
+    "text": "Han sa til henne: «Gå og kall på mannen din, og kom hit.»",
+    "versions": [
+      {
+        "text": "Han sa til henne: «Gå og hent mannen din og kom tilbake hit.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«kall på» gjengir φώνησον presist, mens «hent» er friere og «tilbake» er lagt til.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -177,7 +218,16 @@
     "bookId": 43,
     "chapterId": 4,
     "verseId": 25,
-    "text": "Kvinnen sa til ham: «Jeg vet at Messias kommer» – det betyr Kristus – «og når han kommer, skal han forkynne oss alt.»"
+    "text": "Kvinnen sa til ham: «Jeg vet at Messias kommer» – han som kalles Kristus. «Når han kommer, skal han fortelle oss alt.»",
+    "versions": [
+      {
+        "text": "Kvinnen sa til ham: «Jeg vet at Messias kommer» – det betyr Kristus – «og når han kommer, skal han forkynne oss alt.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«han som kalles Kristus» gjengir ὁ λεγόμενος, mens «det betyr Kristus» gjør det til en oversettelsesnote, og «forkynne oss alt» er stivt.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -213,7 +263,16 @@
     "bookId": 43,
     "chapterId": 4,
     "verseId": 30,
-    "text": "Da gikk de ut av byen og kom til ham."
+    "text": "De gikk ut av byen og var på vei til ham.",
+    "versions": [
+      {
+        "text": "Da gikk de ut av byen og kom til ham.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«var på vei til ham» får fram det pågående i imperfektum ἤρχοντο, mens «kom til ham» lar dem være framme allerede.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -237,17 +296,33 @@
     "bookId": 43,
     "chapterId": 4,
     "verseId": 34,
-    "text": "Jesus sa til dem: «Min mat er å gjøre hans vilje som har sendt meg, og fullføre hans verk."
+    "text": "Jesus sa til dem: «Min mat er å gjøre viljen til ham som har sendt meg, og fullføre hans verk.",
+    "versions": [
+      {
+        "text": "Jesus sa til dem: «Min mat er å gjøre hans vilje som har sendt meg, og fullføre hans verk.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«viljen til ham som har sendt meg» er klar norsk, mens «hans vilje som har sendt meg» skiller relativsetningen fra ordet den hører til.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
     "chapterId": 4,
     "verseId": 35,
-    "text": "Sier ikke dere: Ennå er det fire måneder til høsten? Men jeg sier dere: Løft blikket og se markene – de står alt hvite til innhøsting!",
+    "text": "Sier ikke dere: Ennå er det fire måneder, så kommer innhøstingen? Se, jeg sier dere: Løft blikket og se markene – de står hvite til innhøsting!",
     "versions": [
       {
         "text": "Sier ikke dere: Ennå er det fire måneder til innhøstingen? Men jeg sier dere: Løft blikket og se markene – de står alt hvite mot høst.",
         "explanation": "Ordet 'θερισμός' (innhøsting) brukes to ganger i verset. For variasjon og naturlig norsk kan første forekomst oversettes 'høsten' og andre 'innhøsting'. Utropstegn passer bedre med den oppfordrende tonen (ἰδοὺ λέγω ὑμῖν)."
+      },
+      {
+        "text": "Sier ikke dere: Ennå er det fire måneder til høsten? Men jeg sier dere: Løft blikket og se markene – de står alt hvite til innhøsting!",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«så kommer innhøstingen» og «Se» følger teksten, mens «til høsten» kan leses som årstiden og «Men» erstatter ἰδού.",
+        "alternative": false
       }
     ]
   },
@@ -345,7 +420,16 @@
     "bookId": 43,
     "chapterId": 4,
     "verseId": 48,
-    "text": "Jesus sa til ham: «Uten at dere ser tegn og under, vil dere ikke tro.»"
+    "text": "Jesus sa til ham: «Hvis dere ikke ser tegn og under, vil dere aldri tro.»",
+    "versions": [
+      {
+        "text": "Jesus sa til ham: «Uten at dere ser tegn og under, vil dere ikke tro.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«aldri» bærer kraften i οὐ μή på naturlig norsk, mens et enkelt «ikke» svekker nektelsen.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,

@@ -3,7 +3,7 @@
     "bookId": 60,
     "chapterId": 4,
     "verseId": 1,
-    "text": "Siden Kristus har lidd i kjødet, skal også dere væpne dere med den samme tanken: at den som har lidd i kjødet, er ferdig med synden.",
+    "text": "Siden Kristus altså har lidd i kjødet, skal også dere væpne dere med den samme tanken, for den som har lidd i kjødet, er ferdig med synden.",
     "versions": [
       {
         "text": "Siden Kristus har lidd i kjødet, må også dere væpne dere med den samme holdningen. For den som har lidd i kjødet, er ferdig med synden,",
@@ -20,6 +20,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "Etter kolon i «tanken: At den» følger en leddsetning, ikke en helsetning eller et sitat. Da skal «at» ha liten forbokstav.",
+        "alternative": false
+      },
+      {
+        "text": "Siden Kristus har lidd i kjødet, skal også dere væpne dere med den samme tanken: at den som har lidd i kjødet, er ferdig med synden.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«altså» gjengir οὖν og knytter verset til det foregående, mens «Siden Kristus har lidd» mangler dette; både «at» og «for» er mulige for ὅτι.",
         "alternative": false
       }
     ]
@@ -54,11 +61,18 @@
     "bookId": 60,
     "chapterId": 4,
     "verseId": 4,
-    "text": "Nå undrer de seg over at dere ikke lenger løper med dem ut i den samme strømmen av utskeielser, og de håner dere.",
+    "text": "Nå undrer de seg over at dere ikke løper med dem ut i den samme flommen av utskeielser, og de spotter dere.",
     "versions": [
       {
         "text": "Nå undrer de seg over at dere ikke lenger løper med dem ut i den samme strømmen av utskeielser, og de spotter dere.",
         "explanation": "βλασφημοῦντες kan bety 'spotte' eller 'håne', men 'håne' er sterkere og mer konsistent med vers 14 der samme konsept brukes (ὀνειδίζεσθε oversatt som 'hånet')."
+      },
+      {
+        "text": "Nå undrer de seg over at dere ikke lenger løper med dem ut i den samme strømmen av utskeielser, og de håner dere.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«ikke lenger» legger til et «lenger» som ikke står i grunnteksten, mens «ikke løper med» er dekkende og «flommen» treffer ἀνάχυσιν godt.",
+        "alternative": false
       }
     ]
   },
@@ -88,13 +102,20 @@
     "bookId": 60,
     "chapterId": 4,
     "verseId": 7,
-    "text": "Men enden på alle ting er nær. Vær derfor sindige og nøkterne, så dere kan be.",
+    "text": "Men enden på alt er nær. Vær derfor sindige og nøkterne, så dere kan be.",
     "versions": [
       {
         "text": "Men enden på alle ting er nær. Vær derfor sindige og edru, så dere kan be.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "νήψατε betyr å være åndelig nøktern/våken, ikke bare 'edru' i snever alkoholrelatert forstand. 'Nøkterne' fanger bredere betydning (klartenkt, årvåken) og er mer moderne norsk. 'Edru' kan gi inntrykk av kun å handle om alkohol."
+      },
+      {
+        "text": "Men enden på alle ting er nær. Vær derfor sindige og nøkterne, så dere kan be.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«enden på alt» og «enden på alle ting» gjengir πάντων like dekkende, og begge er god norsk.",
+        "alternative": true
       }
     ]
   },
@@ -158,7 +179,16 @@
     "bookId": 60,
     "chapterId": 4,
     "verseId": 14,
-    "text": "Om dere blir hånet for Kristi navns skyld, er dere salige, for herlighetens og Guds Ånd hviler over dere."
+    "text": "Hvis dere blir hånet for Kristi navns skyld, er dere salige, for herlighetens og Guds Ånd hviler over dere.",
+    "versions": [
+      {
+        "text": "Om dere blir hånet for Kristi navns skyld, er dere salige, for herlighetens og Guds Ånd hviler over dere.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Eneste forskjell er «Om» og «Hvis», som begge gjengir εἰ riktig og naturlig.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 60,

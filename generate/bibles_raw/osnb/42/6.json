@@ -17,17 +17,33 @@
     "bookId": 42,
     "chapterId": 6,
     "verseId": 2,
-    "text": "Da sa noen av fariseerne: «Hvorfor gjør dere det som ikke er tillatt på sabbaten?»"
+    "text": "Men noen av fariseerne sa: «Hvorfor gjør dere det som ikke er tillatt på sabbaten?»",
+    "versions": [
+      {
+        "text": "Da sa noen av fariseerne: «Hvorfor gjør dere det som ikke er tillatt på sabbaten?»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «Da sa noen» og «Men noen … sa» er dekkende gjengivelser av den svake partikkelen δέ.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
     "chapterId": 6,
     "verseId": 3,
-    "text": "Jesus svarte dem: «Har dere ikke lest hva David gjorde da han og de som var med ham, sultet?",
+    "text": "Jesus svarte dem: «Har dere ikke engang lest hva David gjorde da han og de som var med ham, ble sultne?",
     "versions": [
       {
         "text": "Jesus svarte dem: «Har dere ikke lest hva David gjorde da han og følget hans sultet?",
         "explanation": "«følget hans» er en noe fri oversettelse av «οἱ μετʼ αὐτοῦ ὄντες» (de som var med ham). «de som var med ham» er mer nøyaktig og like naturlig på norsk."
+      },
+      {
+        "text": "Jesus svarte dem: «Har dere ikke lest hva David gjorde da han og de som var med ham, sultet?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«ikke engang lest» gjengir Οὐδέ, og «ble sultne» treffer aoristen bedre enn «sultet».",
+        "alternative": false
       }
     ]
   },
@@ -79,7 +95,16 @@
     "bookId": 42,
     "chapterId": 6,
     "verseId": 10,
-    "text": "Han så seg omkring på dem alle og sa til mannen: «Rekk ut hånden din.» Han gjorde det, og hånden hans ble frisk igjen."
+    "text": "Han så rundt på dem alle og sa til mannen: «Rekk ut hånden din.» Han gjorde det, og hånden hans ble frisk igjen.",
+    "versions": [
+      {
+        "text": "Han så seg omkring på dem alle og sa til mannen: «Rekk ut hånden din.» Han gjorde det, og hånden hans ble frisk igjen.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«så rundt på dem alle» er naturlig norsk, mens «så seg omkring på dem alle» er en klønete sammenblanding av to uttrykk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -127,7 +152,7 @@
     "bookId": 42,
     "chapterId": 6,
     "verseId": 17,
-    "text": "Han gikk ned sammen med dem og ble stående på en slette. Der var en stor flokk av disiplene hans og en stor mengde mennesker fra hele Judea og Jerusalem og fra kystbyene Tyros og Sidon.",
+    "text": "Han gikk ned sammen med dem og stanset på en slette. Der var en stor flokk av disiplene hans og en stor mengde folk fra hele Judea og Jerusalem og fra kysten ved Tyros og Sidon.",
     "versions": [
       {
         "text": "Han gikk ned sammen med dem og stanset på en slette. Der var en stor skare av disiplene hans, og en mengde mennesker fra hele Judea og Jerusalem og kysten ved Tyros og Sidon.",
@@ -139,6 +164,13 @@
         "severity": "major",
         "explanation": "«en mengde mennesker» utelater at mengden var stor (πλῆθος πολύ).",
         "alternative": true
+      },
+      {
+        "text": "Han gikk ned sammen med dem og ble stående på en slette. Der var en stor flokk av disiplene hans og en stor mengde mennesker fra hele Judea og Jerusalem og fra kystbyene Tyros og Sidon.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«kysten ved Tyros og Sidon» gjengir παραλίου riktig, mens «kystbyene» gjør kystområdet til byer.",
+        "alternative": false
       }
     ]
   },
@@ -188,7 +220,16 @@
     "bookId": 42,
     "chapterId": 6,
     "verseId": 23,
-    "text": "Gled dere på den dagen og hopp av fryd! For stor er lønnen deres i himmelen. Slik gjorde også fedrene deres mot profetene."
+    "text": "Gled dere på den dagen og hopp av fryd, for se, lønnen deres er stor i himmelen! For slik gjorde også fedrene deres mot profetene.",
+    "versions": [
+      {
+        "text": "Gled dere på den dagen og hopp av fryd! For stor er lønnen deres i himmelen. Slik gjorde også fedrene deres mot profetene.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«for se» og «For slik gjorde» får med både ἰδού og det andre γάρ, som mangler i «Slik gjorde også fedrene».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -242,7 +283,7 @@
     "bookId": 42,
     "chapterId": 6,
     "verseId": 30,
-    "text": "Gi til hver den som ber deg, og krev ikke tilbake av den som tar det som er ditt.",
+    "text": "Gi til enhver som ber deg, og tar noen det som er ditt, så krev det ikke tilbake.",
     "versions": [
       {
         "text": "Gi til hver den som ber deg, og krever noen tilbake det som er ditt, så krev det ikke igjen.",
@@ -254,6 +295,13 @@
         "severity": "major",
         "explanation": "«krever noen tilbake det som er ditt, så krev det ikke igjen» snur meningen: grunnteksten sier at en ikke skal kreve tilbake fra den som tar det som er ditt.",
         "alternative": false
+      },
+      {
+        "text": "Gi til hver den som ber deg, og krev ikke tilbake av den som tar det som er ditt.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«tar noen det som er ditt, så krev det ikke tilbake» flyter godt, mens «krev ikke tilbake av den som» mangler objekt.",
+        "alternative": true
       }
     ]
   },
@@ -363,7 +411,16 @@
     "bookId": 42,
     "chapterId": 6,
     "verseId": 42,
-    "text": "Hvordan kan du si til din bror: 'Bror, la meg ta flisen ut av øyet ditt', når du ikke ser bjelken i ditt eget øye? Din hykler! Ta først bjelken ut av ditt eget øye! Da kan du se klart og ta flisen ut av din brors øye."
+    "text": "Hvordan kan du si til din bror: 'Bror, la meg ta flisen ut av øyet ditt', når du selv ikke ser bjelken i ditt eget øye? Din hykler! Ta først bjelken ut av ditt eget øye! Da vil du se klart nok til å ta flisen ut av din brors øye.",
+    "versions": [
+      {
+        "text": "Hvordan kan du si til din bror: 'Bror, la meg ta flisen ut av øyet ditt', når du ikke ser bjelken i ditt eget øye? Din hykler! Ta først bjelken ut av ditt eget øye! Da kan du se klart og ta flisen ut av din brors øye.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«du selv ikke ser» får med αὐτός, og «se klart nok til å ta» bevarer sammenhengen med infinitiven, som løses opp i «se klart og ta».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -419,7 +476,7 @@
     "bookId": 42,
     "chapterId": 6,
     "verseId": 48,
-    "text": "Han ligner en mann som bygde et hus. Han gravde dypt og la grunnmuren på fjell. Da flommen kom, brøt elven mot huset, men kunne ikke rokke det, for det var godt bygd.",
+    "text": "Han ligner en mann som bygde et hus. Han gravde dypt og la grunnmuren på fjell. Da flommen kom, brøt elven mot huset, men klarte ikke å rokke det, for det var godt bygd.",
     "versions": [
       {
         "text": "Han ligner en mann som bygde et hus. Han gravde dypt og la grunnmuren på fjell. Da flommen kom, brøt elven mot huset, men kunne ikke rokke det, for det var godt bygd.",
@@ -433,6 +490,13 @@
         "severity": "minor",
         "explanation": "«Gravde og grov dypt» brukte to fortidsformer av samme verb, «grave», som om de var to ulike handlinger. «Gravde dypt» sier det samme uten dobbeltføringen.",
         "alternative": false
+      },
+      {
+        "text": "Han ligner en mann som bygde et hus. Han gravde dypt og la grunnmuren på fjell. Da flommen kom, brøt elven mot huset, men kunne ikke rokke det, for det var godt bygd.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«kunne ikke rokke det» og «klarte ikke å rokke det» gjengir begge οὐκ ἴσχυσεν godt.",
+        "alternative": true
       }
     ]
   },

@@ -97,11 +97,18 @@
     "bookId": 40,
     "chapterId": 22,
     "verseId": 4,
-    "text": "Så sendte han ut andre tjenere og sa: «Si til de innbudte: Se, jeg har gjort i stand festmåltidet mitt, oksene og gjøkalvene er slaktet, og alt er ferdig. Kom til bryllupet!»",
+    "text": "Igjen sendte han ut andre tjenere og sa: «Si til de innbudte: Se, jeg har gjort i stand festmåltidet mitt, oksene og gjøfeet mitt er slaktet, og alt er ferdig. Kom til bryllupet!»",
     "versions": [
       {
         "text": "Så sendte han ut andre tjenere og sa: Si til de innbudte: Se, jeg har gjort i stand festmåltidet mitt, oksene og gjøkalvene er slaktet, og alt er ferdig. Kom til bryllupet!",
         "explanation": "Direkte tale bør markeres med anførselstegn for konsistens med resten av oversettelsen. Kongens beskjed til tjenerne er direkte tale."
+      },
+      {
+        "text": "Så sendte han ut andre tjenere og sa: «Si til de innbudte: Se, jeg har gjort i stand festmåltidet mitt, oksene og gjøkalvene er slaktet, og alt er ferdig. Kom til bryllupet!»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Igjen» og «gjøfeet mitt» gjengir πάλιν, τὰ σιτιστά og μου, mens «Så» mister gjentakelsen og «gjøkalvene» snevrer inn.",
+        "alternative": false
       }
     ],
     "footnotes": [
@@ -110,7 +117,7 @@
         "source": "oversettelse"
       },
       {
-        "text": "«Gjøkalvene» oversetter «τὰ σιτιστά», som betyr fôrede/oppfetede dyr – dyr som er spesielt fôret for slakting til festlige anledninger. Ordet kommer fra «σιτίζω» (å fôre med korn). Sammen med «οἱ ταῦροί» (okser/stuter) viser dette at kongen har spart ingen utgifter. Andre oversettelser bruker «gjøkalver» eller «gjøfe».",
+        "text": "«Gjøfeet» oversetter «τὰ σιτιστά», som betyr fôrede/oppfetede dyr – dyr som er spesielt fôret for slakting til festlige anledninger. Ordet kommer fra «σιτίζω» (å fôre med korn). Sammen med «οἱ ταῦροί» (okser/stuter) viser dette at kongen har spart ingen utgifter. Et alternativ er «gjøkalvene», men det greske ordet sier ikke hva slags dyr det er.",
         "source": "lingvistisk"
       },
       {
@@ -122,7 +129,7 @@
         "source": "teologisk"
       },
       {
-        "text": "Det kongelige bryllupsmåltidet med slaktede okser og gjøkalver gjenspeiler praksis i den antikke Midtøsten, der viktige begivenheter ble feiret med storslåtte festmåltider. At dyrene allerede er slaktet innebærer at gjestene måtte komme umiddelbart – kjøttet kunne ikke oppbevares lenge i det varme klimaet.",
+        "text": "Det kongelige bryllupsmåltidet med slaktede okser og gjøfe gjenspeiler praksis i den antikke Midtøsten, der viktige begivenheter ble feiret med storslåtte festmåltider. At dyrene allerede er slaktet innebærer at gjestene måtte komme umiddelbart – kjøttet kunne ikke oppbevares lenge i det varme klimaet.",
         "source": "historisk"
       },
       {
@@ -251,7 +258,7 @@
     "bookId": 40,
     "chapterId": 22,
     "verseId": 9,
-    "text": "Gå derfor ut til veikryssene, og innby til bryllupet alle dere finner.»",
+    "text": "Gå derfor ut til veikryssene, og kall til bryllupet alle dere finner.»",
     "versions": [
       {
         "text": "Gå derfor ut der veiene krysser hverandre, og innby til bryllupet alle dere finner.",
@@ -260,6 +267,13 @@
       {
         "text": "Gå derfor ut til veikryssene, og innby til bryllupet alle dere finner.",
         "explanation": "Avsluttende anførselstegn mangler for kongens direkte tale som startet i vers 8."
+      },
+      {
+        "text": "Gå derfor ut til veikryssene, og innby til bryllupet alle dere finner.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "καλέσατε kan gjengis både med «innby» og «kall», og resten er likt.",
+        "alternative": true
       }
     ],
     "footnotes": [
@@ -321,11 +335,18 @@
     "bookId": 40,
     "chapterId": 22,
     "verseId": 11,
-    "text": "Men da kongen kom inn for å se på gjestene, fikk han øye på en mann som ikke hadde på seg bryllupsklær.",
+    "text": "Men da kongen kom inn for å se på gjestene, så han der en mann som ikke hadde på seg bryllupsklær.",
     "versions": [
       {
         "text": "Men da kongen kom inn for å se gjestene, fikk han øye på en mann som ikke var kledd i bryllupsklær.",
         "explanation": "θεάσασθαι (å se på/betrakte) gjengis bedre med 'se på'. οὐκ ἐνδεδυμένον (ikke iført) kan gjengis mer presist med 'ikke hadde på seg'."
+      },
+      {
+        "text": "Men da kongen kom inn for å se på gjestene, fikk han øye på en mann som ikke hadde på seg bryllupsklær.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«så han der» får med ἐκεῖ, som faller bort i «fikk han øye på».",
+        "alternative": false
       }
     ],
     "footnotes": [
@@ -470,18 +491,25 @@
     "bookId": 40,
     "chapterId": 22,
     "verseId": 15,
-    "text": "Da gikk fariseerne bort og la planer om hvordan de kunne fange ham i hans egne ord.",
+    "text": "Da gikk fariseerne bort og la planer om å fange ham i noe han sa.",
     "versions": [
       {
         "text": "Da gikk fariseerne bort og la planer om å fange ham i ord.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "The phrase 'fange ham i ord' is slightly ambiguous in Norwegian. Adding 'hans egne' makes it clearer that the trap is about getting Jesus to say something incriminating. Also, 'ἐν λόγῳ' means 'in speech/by means of a word', referring to catching him through something he himself says. The addition of 'hvordan de kunne' better reflects the purpose clause (ὅπως + subjunctive)."
+      },
+      {
+        "text": "Da gikk fariseerne bort og la planer om hvordan de kunne fange ham i hans egne ord.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Fange ham i noe han sa» er godt, men det bør hete «la planer om å» som i 26:4.",
+        "alternative": true
       }
     ],
     "footnotes": [
       {
-        "text": "Uttrykket «la planer» gjengir det greske «συμβούλιον ἔλαβον» (bokstavelig: «tok råd/rådslaging»). Noen oversettelser bruker «holdt råd» eller «rådførte seg». «La planer» er en moderne og idiomatisk gjengivelse. Alternativt kunne man skrive «holdt råd om» eller «rådla seg imellom». Formuleringen «fange ham i ord» gjengir «παγιδεύσωσιν ἐν λόγῳ», som bokstavelig betyr «snare/felle ham ved et ord/utsagn».",
+        "text": "Uttrykket «la planer» gjengir det greske «συμβούλιον ἔλαβον» (bokstavelig: «tok råd/rådslaging»). «La planer» er en moderne og idiomatisk gjengivelse. Alternativt kunne man skrive «holdt råd om» eller «rådla seg imellom». Formuleringen «fange ham i noe han sa» gjengir «παγιδεύσωσιν ἐν λόγῳ», som bokstavelig betyr «snare/felle ham ved et ord/utsagn».",
         "source": "oversettelse"
       },
       {
@@ -573,10 +601,10 @@
     "bookId": 40,
     "chapterId": 22,
     "verseId": 18,
-    "text": "Men Jesus kjente deres ondskap og sa: «Hvorfor setter dere meg på prøve, dere hyklere?",
+    "text": "Men Jesus gjennomskuet deres ondskap og sa: «Hvorfor setter dere meg på prøve, hyklere?",
     "footnotes": [
       {
-        "text": "Oversettelsen gjengir γνοὺς med «kjente», som er en naturlig norsk gjengivelse av det greske aorist partisippet som betyr «da han kjente/erkjente». Alternativt kunne man oversatt «Men Jesus gjennomskuet deres ondskap» for å tydeliggjøre at han avslørte deres skjulte motiver. πονηρίαν er oversatt med «ondskap», som er korrekt; alternativet «listige hensikt» ville vektlagt det taktiske aspektet mer. ὑποκριταί gjengis med «hyklere», som er den etablerte norske oversettelsen.",
+        "text": "Oversettelsen gjengir γνοὺς med «gjennomskuet», som er en naturlig norsk gjengivelse av det greske aorist partisippet som betyr «da han kjente/erkjente», og som tydeliggjør at han avslørte deres skjulte motiver. Alternativt kunne man oversatt mer ordrett «Men Jesus kjente deres ondskap». πονηρίαν er oversatt med «ondskap», som er korrekt; alternativet «listige hensikt» ville vektlagt det taktiske aspektet mer. ὑποκριταί gjengis med «hyklere», som er den etablerte norske oversettelsen.",
         "source": "oversettelse"
       },
       {
@@ -590,6 +618,15 @@
       {
         "text": "Fariseerne og herodianerne la en politisk felle: Hvis Jesus sa ja til skatt, ville han miste folkelig støtte blant jøder som foraktet den romerske beskatningen. Sa han nei, kunne han anklages for opprør mot Roma. Jesu svar avslører at han gjennomskuet dette dilemmaet.",
         "source": "historisk"
+      }
+    ],
+    "versions": [
+      {
+        "text": "Men Jesus kjente deres ondskap og sa: «Hvorfor setter dere meg på prøve, dere hyklere?",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«gjennomskuet» får fram innsikten i γνούς overfor en skjult hensikt, mens «kjente deres ondskap» er uklart.",
+        "alternative": true
       }
     ]
   },
@@ -645,10 +682,10 @@
     "bookId": 40,
     "chapterId": 22,
     "verseId": 21,
-    "text": "«Keiserens», svarte de. Da sa han til dem: «Så gi keiseren det som tilhører keiseren, og Gud det som tilhører Gud.»",
+    "text": "De svarte ham: «Keiserens.» Da sa han til dem: «Så gi keiseren det som er keiserens, og Gud det som er Guds.»",
     "footnotes": [
       {
-        "text": "Den norske oversettelsen gjengir det greske «Ἀπόδοτε» med «Gi», som er en god idiomatisk forenkling. Verbet betyr egentlig «gi tilbake», noe som impliserer at man returnerer noe som allerede tilhører mottakeren. Et alternativ ville vært «Gi tilbake», men «Gi da» fungerer godt i moderne norsk og bevarer meningen gjennom konteksten. Partikkelen «οὖν» gjengis med «da», som gir en naturlig konklusjon basert på at de selv har identifisert bildet som keiserens.",
+        "text": "Den norske oversettelsen gjengir det greske «Ἀπόδοτε» med «gi», som er en god idiomatisk forenkling. Verbet betyr egentlig «gi tilbake», noe som impliserer at man returnerer noe som allerede tilhører mottakeren. Et alternativ ville vært «gi tilbake», men «Så gi» fungerer godt i moderne norsk og bevarer meningen gjennom konteksten. Partikkelen «οὖν» gjengis med «så», som gir en naturlig konklusjon basert på at de selv har identifisert bildet som keiserens. «τὰ Καίσαρος» og «τὰ τοῦ θεοῦ» er gjengitt med «det som er keiserens» og «det som er Guds», tett på den greske genitiven.",
         "source": "oversettelse"
       },
       {
@@ -679,6 +716,13 @@
         "severity": "major",
         "explanation": "Svaret «Keiseren» gjengir ikke genitiven Καίσαρος; det skal være «Keiserens», altså at bildet og innskriften tilhører keiseren.",
         "alternative": false
+      },
+      {
+        "text": "«Keiserens», svarte de. Da sa han til dem: «Så gi keiseren det som tilhører keiseren, og Gud det som tilhører Gud.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«De svarte ham» får med αὐτῷ, og «det som er keiserens» ligger tettere på den knappe formen τὰ Καίσαρος.",
+        "alternative": true
       }
     ]
   },
@@ -686,10 +730,10 @@
     "bookId": 40,
     "chapterId": 22,
     "verseId": 22,
-    "text": "Da de hørte dette, undret de seg, og de forlot ham og gikk bort.",
+    "text": "Da de hørte det, ble de forundret, og de forlot ham og gikk sin vei.",
     "footnotes": [
       {
-        "text": "Den norske oversettelsen følger den greske teksten tett. «ἀκούσαντες» (etter å ha hørt) er gjengitt med «da de hørte dette», som gir en naturlig temporal kobling. «ἐθαύμασαν» (de undret seg/ble forundret) er oversatt med «undret de seg», som er idiomatisk norsk. «ἀφέντες αὐτὸν ἀπῆλθαν» (de forlot ham og gikk bort) er gjengitt med to ledd: «de forlot ham og gikk bort». Alternativt kunne man skrevet «de lot ham være og gikk sin vei» for en friere gjengivelse, men den valgte oversettelsen er presis og lettlest.",
+        "text": "Den norske oversettelsen følger den greske teksten tett. «ἀκούσαντες» (etter å ha hørt) er gjengitt med «da de hørte det», som gir en naturlig temporal kobling. «ἐθαύμασαν» (de undret seg/ble forundret) er oversatt med «ble de forundret», som er idiomatisk norsk. «ἀφέντες αὐτὸν ἀπῆλθαν» (de forlot ham og gikk bort) er gjengitt med to ledd: «de forlot ham og gikk sin vei». Alternativt kunne man skrevet «de lot ham være og gikk sin vei» for en friere gjengivelse, men den valgte oversettelsen er presis og lettlest.",
         "source": "oversettelse"
       },
       {
@@ -703,6 +747,15 @@
       {
         "text": "Fariseerne og herodianerne, som normalt var politiske motstandere, hadde alliert seg i forsøket på å sette Jesus i en umulig situasjon. At de gikk bort uten å ha oppnådd noe, understreker hvor effektivt Jesus avverget deres felle.",
         "source": "historisk"
+      }
+    ],
+    "versions": [
+      {
+        "text": "Da de hørte dette, undret de seg, og de forlot ham og gikk bort.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«ble de forundret» og «undret de seg» dekker begge ἐθαύμασαν, og «gikk sin vei» og «gikk bort» er likeverdige.",
+        "alternative": true
       }
     ]
   },
@@ -928,18 +981,25 @@
     "bookId": 40,
     "chapterId": 22,
     "verseId": 30,
-    "text": "For i oppstandelsen gifter de seg verken eller blir giftet bort, men de er som Guds engler i himmelen.",
+    "text": "For i oppstandelsen gifter de seg ikke og blir heller ikke giftet bort, men de er som Guds engler i himmelen.",
     "versions": [
       {
         "text": "For i oppstandelsen verken gifter de seg eller blir giftet bort, men de er som Guds engler i himmelen.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "På norsk bokmål er 'verken...eller' korrekt, men plasseringen 'verken gifter de seg' er litt uvanlig. Imidlertid er begge plasseringer akseptable, og den nåværende versjonen er forståelig. Dette er en svært liten stilistisk observasjon."
+      },
+      {
+        "text": "For i oppstandelsen gifter de seg verken eller blir giftet bort, men de er som Guds engler i himmelen.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«gifter de seg ikke og blir heller ikke giftet bort» flyter godt, mens «gifter de seg verken eller blir» har klossete plassert «verken».",
+        "alternative": true
       }
     ],
     "footnotes": [
       {
-        "text": "Oversettelsen gjengir «οὔτε γαμοῦσιν οὔτε γαμίζονται» med «gifter de seg verken eller blir giftet bort». Det greske bruker to forskjellige verbformer: aktiv (γαμοῦσιν, å gifte seg) og passiv (γαμίζονται, å bli giftet bort). Dette gjenspeiler den kulturelle praksisen der menn giftet seg aktivt, mens kvinner ble giftet bort av sine fedre. Norsk «gifter seg... blir giftet bort» fanger opp denne distinksjonen godt. Plasseringen av «verken...eller» etter subjektet er naturlig norsk.",
+        "text": "Oversettelsen gjengir «οὔτε γαμοῦσιν οὔτε γαμίζονται» med «gifter de seg ikke og blir heller ikke giftet bort». Det greske bruker to forskjellige verbformer: aktiv (γαμοῦσιν, å gifte seg) og passiv (γαμίζονται, å bli giftet bort). Dette gjenspeiler den kulturelle praksisen der menn giftet seg aktivt, mens kvinner ble giftet bort av sine fedre. Norsk «gifter seg ... blir giftet bort» fanger opp denne distinksjonen godt. Den doble nektelsen «οὔτε ... οὔτε» (verken ... eller) er gjengitt med «ikke ... heller ikke», som er naturlig norsk og nekter begge leddene tydelig.",
         "source": "oversettelse"
       },
       {
@@ -1428,10 +1488,10 @@
     "bookId": 40,
     "chapterId": 22,
     "verseId": 45,
-    "text": "Når David altså kaller ham Herre, hvordan kan han da være hans sønn?»",
+    "text": "Hvis David altså kaller ham Herre, hvordan kan han da være hans sønn?»",
     "footnotes": [
       {
-        "text": "Det greske «εἰ οὖν» (bokstavelig «hvis altså/dermed») er oversatt med «Når … altså», som gjengir den logiske slutningen Jesus trekker: Siden David kaller ham Herre (som nettopp sitert fra Salme 110:1), hvordan kan Messias da bare være Davids sønn? Alternativt kunne man oversatt «Hvis David altså kaller ham Herre …», men «når» formidler bedre at premisset er etablert og ubestridelig.",
+        "text": "Det greske «εἰ οὖν» (bokstavelig «hvis altså/dermed») er oversatt med «Hvis … altså», som gjengir den logiske slutningen Jesus trekker: Siden David kaller ham Herre (som nettopp sitert fra Salme 110:1), hvordan kan Messias da bare være Davids sønn? Alternativt kunne man oversatt «Når David altså kaller ham Herre …», siden premisset er etablert og ubestridelig, men «hvis» følger det greske «εἰ» direkte og bevarer formen på Jesu argument.",
         "source": "oversettelse"
       },
       {
@@ -1445,6 +1505,15 @@
       {
         "text": "Salme 110 var allment anerkjent som en messiansk salme i tidlig jødedom, og Jesu argument forutsetter at tilhørerne delte denne forståelsen. Diskusjonen speiler en bredere debatt i det første århundrets jødedom om forholdet mellom Messias' davidiske herkomst og hans himmelsk-guddommelige rolle.",
         "source": "historisk"
+      }
+    ],
+    "versions": [
+      {
+        "text": "Når David altså kaller ham Herre, hvordan kan han da være hans sønn?»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "εἰ innleder her noe som forutsettes sant, så både «Når» og «Hvis» gir rett mening.",
+        "alternative": true
       }
     ]
   },

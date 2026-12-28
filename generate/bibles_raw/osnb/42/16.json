@@ -9,13 +9,31 @@
     "bookId": 42,
     "chapterId": 16,
     "verseId": 2,
-    "text": "Han kalte ham til seg og sa: Hva er dette jeg hører om deg? Legg fram regnskap for forvaltningen din, for du kan ikke lenger være forvalter."
+    "text": "Han kalte ham til seg og sa: Hva er dette jeg hører om deg? Legg fram regnskapet for forvaltningen din, for du kan ikke lenger være forvalter.",
+    "versions": [
+      {
+        "text": "Han kalte ham til seg og sa: Hva er dette jeg hører om deg? Legg fram regnskap for forvaltningen din, for du kan ikke lenger være forvalter.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Bestemt form er riktig, men «legge fram regnskapet» er det faste norske uttrykket.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
     "chapterId": 16,
     "verseId": 3,
-    "text": "Forvalteren sa til seg selv: Hva skal jeg gjøre, nå som herren min tar forvaltningen fra meg? Grave orker jeg ikke, og tigge skammer jeg meg for."
+    "text": "Forvalteren sa til seg selv: Hva skal jeg gjøre, nå som herren min tar forvaltningen fra meg? Grave klarer jeg ikke, tigge skammer jeg meg for.",
+    "versions": [
+      {
+        "text": "Forvalteren sa til seg selv: Hva skal jeg gjøre, nå som herren min tar forvaltningen fra meg? Grave orker jeg ikke, og tigge skammer jeg meg for.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "οὐκ ἰσχύω betyr å mangle krefter, som «klarer jeg ikke» treffer, mens «orker jeg ikke» lett høres ut som manglende lyst.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -45,11 +63,18 @@
     "bookId": 42,
     "chapterId": 16,
     "verseId": 7,
-    "text": "Deretter spurte han en annen: Og du, hvor mye skylder du? Han svarte: Hundre mål hvete. Han sa til ham: Ta gjeldsbrevet ditt og skriv åtti.",
+    "text": "Deretter spurte han en annen: Og du, hvor mye skylder du? Han svarte: Hundre tønner hvete. Han sa til ham: Ta gjeldsbrevet ditt og skriv åtti.",
     "versions": [
       {
         "text": "Deretter spurte han en annen: Og du, hvor mye skylder du? Han svarte: Hundre mål hvete. Han sa til ham: Her er gjeldsbrevet ditt. Skriv åtti.",
         "explanation": "Samme som vers 6: 'Δέξαι' betyr 'ta', ikke 'her er'. Konsistens med vers 6 anbefales."
+      },
+      {
+        "text": "Deretter spurte han en annen: Og du, hvor mye skylder du? Han svarte: Hundre mål hvete. Han sa til ham: Ta gjeldsbrevet ditt og skriv åtti.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Hundre tønner hvete» er et tydelig og stort kornmål, mens «hundre mål hvete» på norsk lett leses som et areal.",
+        "alternative": true
       }
     ]
   },
@@ -153,7 +178,16 @@
     "bookId": 42,
     "chapterId": 16,
     "verseId": 18,
-    "text": "Hver den som skiller seg fra sin kone og gifter seg med en annen, begår ekteskapsbrudd. Og den som gifter seg med en fraskilt kvinne, begår ekteskapsbrudd."
+    "text": "Hver den som skiller seg fra sin kone og gifter seg med en annen, begår ekteskapsbrudd. Og den som gifter seg med en kvinne som er skilt fra mannen sin, begår ekteskapsbrudd.",
+    "versions": [
+      {
+        "text": "Hver den som skiller seg fra sin kone og gifter seg med en annen, begår ekteskapsbrudd. Og den som gifter seg med en fraskilt kvinne, begår ekteskapsbrudd.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«skilt fra mannen sin» får med ἀπὸ ἀνδρός, som bare er underforstått i «en fraskilt kvinne».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -185,11 +219,18 @@
     "bookId": 42,
     "chapterId": 16,
     "verseId": 21,
-    "text": "Han lengtet etter å få mette seg med smulene som falt fra den rikes bord. Til og med hundene kom og slikket sårene hans.",
+    "text": "Han lengtet etter å få mette seg med det som falt fra den rikes bord. Til og med hundene kom og slikket sårene hans.",
     "versions": [
       {
         "text": "Han lengtet etter å få mette seg med det som falt fra den rikes bord. Til og med hundene kom og slikket sårene hans.",
         "explanation": "Selv om 'det som falt' er korrekt, er 'smulene' en mer konkret og idiomatisk oversettelse av 'τῶν πιπτόντων' (det som faller) i denne konteksten, og gjør bildet tydeligere for leseren."
+      },
+      {
+        "text": "Han lengtet etter å få mette seg med smulene som falt fra den rikes bord. Til og med hundene kom og slikket sårene hans.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har bare τῶν πιπτόντων, altså «det som falt», mens «smulene» er lagt til.",
+        "alternative": false
       }
     ]
   },
@@ -203,13 +244,20 @@
     "bookId": 42,
     "chapterId": 16,
     "verseId": 23,
-    "text": "Da han slo øynene opp i dødsriket, der han var i pine, så han Abraham langt borte og Lasarus ved hans fang.",
+    "text": "Da han slo øynene opp i dødsriket, der han var i pine, så han Abraham langt borte og Lasarus i fanget hans.",
     "versions": [
       {
         "text": "Da han slo øynene opp i dødsriket, der han var i pine, så han Abraham langt borte og Lasarus ved hans side.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'ἐν τοῖς κόλποις αὐτοῦ' betyr 'ved hans fang/bryst', som korresponderer med 'Abrahams fang' (κόλπον Ἀβραάμ) i vers 22. 'Ved hans side' mister denne forbindelsen og er en unøyaktig gjengivelse av 'κόλποις'."
+      },
+      {
+        "text": "Da han slo øynene opp i dødsriket, der han var i pine, så han Abraham langt borte og Lasarus ved hans fang.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«i fanget hans» gjengir ἐν τοῖς κόλποις direkte og naturlig, mens «ved hans fang» er uklart og stivt.",
+        "alternative": true
       }
     ]
   },
@@ -271,7 +319,16 @@
     "bookId": 42,
     "chapterId": 16,
     "verseId": 29,
-    "text": "Abraham sa: De har Moses og profetene. La dem høre på dem."
+    "text": "Abraham sa: De har Moses og profetene. Dem får de høre på.",
+    "versions": [
+      {
+        "text": "Abraham sa: De har Moses og profetene. La dem høre på dem.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Dem får de høre på» viser klart hvem som skal høre på hvem, mens «La dem høre på dem» er klossete og tvetydig.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,

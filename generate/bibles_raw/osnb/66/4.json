@@ -15,11 +15,18 @@
     "bookId": 66,
     "chapterId": 4,
     "verseId": 2,
-    "text": "Straks ble jeg grepet av Ånden. Og se, en trone sto i himmelen, og det satt en på tronen.",
+    "text": "Straks kom jeg i Ånden. Og se, en trone sto i himmelen, og det satt en på tronen.",
     "versions": [
       {
         "text": "Straks ble jeg rykket bort i Ånden. Og se, en trone sto i himmelen, og det satt en på tronen.",
         "explanation": "Det greske 'ἐγενόμην ἐν πνεύματι' betyr bokstavelig 'jeg ble i Ånden', ikke 'rykket bort'. 'Grepet av Ånden' gir en mer nøyaktig oversettelse som også er naturlig norsk."
+      },
+      {
+        "text": "Straks ble jeg grepet av Ånden. Og se, en trone sto i himmelen, og det satt en på tronen.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Samme greske uttrykk er gjengitt «Jeg kom i Ånden» i 1:10 og bør lyde likt her.",
+        "alternative": false
       }
     ]
   },
@@ -105,6 +112,15 @@
     "bookId": 66,
     "chapterId": 4,
     "verseId": 11,
-    "text": "«Verdig er du, vår Herre og Gud, til å motta æren og hederen og makten. For du har skapt alle ting, og ved din vilje ble de til og ble skapt.»"
+    "text": "«Verdig er du, vår Herre og Gud, til å motta æren og hederen og makten. For du har skapt alle ting, og fordi det var din vilje, var de til og ble skapt.»",
+    "versions": [
+      {
+        "text": "«Verdig er du, vår Herre og Gud, til å motta æren og hederen og makten. For du har skapt alle ting, og ved din vilje ble de til og ble skapt.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«var de til» gjengir imperfektum ἦσαν og «fordi det var din vilje» treffer διά med akkusativ, mens «ble de til og ble skapt» gjør væren til tilblivelse og sier nesten det samme to ganger.",
+        "alternative": false
+      }
+    ]
   }
 ]

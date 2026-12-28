@@ -9,11 +9,18 @@
     "bookId": 45,
     "chapterId": 5,
     "verseId": 2,
-    "text": "Gjennom ham har vi også ved troen fått adgang til denne nåden som vi nå står i, og vi roser oss av håpet om Guds herlighet.",
+    "text": "Gjennom ham har vi også ved troen fått adgang til denne nåden som vi står i, og vi roser oss av håpet om Guds herlighet.",
     "versions": [
       {
         "text": "Gjennom ham har vi også ved troen fått adgang til denne nåden som vi nå står i, og vi gleder oss i håpet om Guds herlighet.",
         "explanation": "For konsistens med vers 3 og 11 (der καυχώμεθα er oversatt 'roser oss'), bør samme verb oversettes likt. Versjonshistorikken for vers 3 og 11 viser at dette var en bevisst endring fra 'glede seg' til 'rose seg'."
+      },
+      {
+        "text": "Gjennom ham har vi også ved troen fått adgang til denne nåden som vi nå står i, og vi roser oss av håpet om Guds herlighet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«nå» i «som vi nå står i» har ikke noe motstykke i grunnteksten, mens «som vi står i» gjengir ἑστήκαμεν uten tillegg.",
+        "alternative": false
       }
     ]
   },
@@ -39,7 +46,7 @@
     "bookId": 45,
     "chapterId": 5,
     "verseId": 5,
-    "text": "Og håpet gjør ikke til skamme, for Guds kjærlighet er utøst i våre hjerter ved Den hellige ånd som er gitt oss.",
+    "text": "Og håpet gjør oss ikke til skamme, for Guds kjærlighet er utøst i våre hjerter ved Den hellige ånd som er gitt oss.",
     "versions": [
       {
         "text": "Og håpet gjør ikke til skamme, for Guds kjærlighet er utøst i våre hjerter ved Den hellige ånd som er gitt oss.",
@@ -50,6 +57,13 @@
         "type": "grammar",
         "severity": "critical",
         "explanation": "Det står 'Den hellige ånds' med en genitiv-s som er grammatisk feil her. Det skal være 'Den hellige ånd som er gitt oss'. Versjonshistorikken viser at den forrige versjonen faktisk var korrekt ('Den hellige ånd'), og den nåværende versjonen har introdusert en skrivefeil med den ekstra 's'-en. Endringsnotatet sier 'Ingen endring nødvendig', men en feil ble likevel introdusert."
+      },
+      {
+        "text": "Og håpet gjør ikke til skamme, for Guds kjærlighet er utøst i våre hjerter ved Den hellige ånd som er gitt oss.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«gjøre til skamme» krever et objekt på norsk, så «gjør oss ikke til skamme» er hel setning med et underforstått «oss», mens «gjør ikke til skamme» blir hengende.",
+        "alternative": true
       }
     ]
   },
@@ -204,6 +218,15 @@
     "bookId": 45,
     "chapterId": 5,
     "verseId": 21,
-    "text": "for at slik synden hersket ved døden, skal også nåden herske ved rettferdighet til evig liv ved Jesus Kristus, vår Herre."
+    "text": "for at slik synden hersket i døden, skal også nåden herske gjennom rettferdighet til evig liv ved Jesus Kristus, vår Herre.",
+    "versions": [
+      {
+        "text": "for at slik synden hersket ved døden, skal også nåden herske ved rettferdighet til evig liv ved Jesus Kristus, vår Herre.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«i døden» og «gjennom rettferdighet» bevarer skillet mellom ἐν og διά, mens «ved døden», «ved rettferdighet» og «ved Jesus Kristus» visker det ut og gjentar «ved» tungt.",
+        "alternative": true
+      }
+    ]
   }
 ]

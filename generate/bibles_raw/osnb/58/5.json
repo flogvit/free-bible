@@ -51,11 +51,18 @@
     "bookId": 58,
     "chapterId": 5,
     "verseId": 5,
-    "text": "Slik opphøyde heller ikke Kristus seg selv til å bli yppersteprest, men han som sa til ham: «Du er min Sønn, jeg har født deg i dag.»",
+    "text": "Slik opphøyde heller ikke Kristus seg selv til yppersteprest. Det gjorde han som sa til ham: «Du er min Sønn, jeg har født deg i dag.»",
     "versions": [
       {
         "text": "Slik opphøyde heller ikke Kristus seg selv til å bli yppersteprest, men det gjorde han som sa til ham: «Du er min Sønn, jeg har født deg i dag.»",
         "explanation": "Originalen har en ellipse - 'men han som sa til ham' (underforstått: 'opphøyde ham'). 'Det gjorde han som sa' er en fortolkende tilføyelse. Den kortere formen er mer tro mot originalen og flyter bedre muntlig."
+      },
+      {
+        "text": "Slik opphøyde heller ikke Kristus seg selv til å bli yppersteprest, men han som sa til ham: «Du er min Sønn, jeg har født deg i dag.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Det gjorde han som sa til ham» er en hel og klar setning der motsetningen fortsatt går fram, mens «men han som sa til ham» mangler verbal og blir uklar.",
+        "alternative": true
       }
     ]
   },
@@ -115,11 +122,18 @@
     "bookId": 58,
     "chapterId": 5,
     "verseId": 11,
-    "text": "Om dette har vi mye å si, men det er vanskelig å forklare, siden dere er blitt trege til å høre.",
+    "text": "Om dette har vi mye å si, og det er vanskelig å forklare, siden dere er blitt trege til å høre.",
     "versions": [
       {
         "text": "Om dette har vi mye å si, og det er vanskelig å forklare, siden dere er blitt trege til å høre.",
         "explanation": "Konteksten antyder en kontrast - vi har mye å si, MEN det er vanskelig. 'Men' gjenspeiler bedre den implisitte motsetningen i teksten enn 'og'."
+      },
+      {
+        "text": "Om dette har vi mye å si, men det er vanskelig å forklare, siden dere er blitt trege til å høre.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«og det er vanskelig å forklare» følger det sideordnende καί, mens «men» legger inn en motsetning som ikke står i grunnteksten.",
+        "alternative": false
       }
     ]
   },

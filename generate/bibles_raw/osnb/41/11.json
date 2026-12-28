@@ -9,11 +9,18 @@
     "bookId": 41,
     "chapterId": 11,
     "verseId": 2,
-    "text": "og sa til dem: «Gå inn i landsbyen rett foran dere. Straks dere kommer inn, vil dere finne en eselfole som står bundet, en som ingen mennesker ennå har sittet på. Løs den og før den hit.",
+    "text": "og sa til dem: «Gå til landsbyen rett foran dere. Straks dere kommer inn i den, vil dere finne en fole som står bundet, og som ingen mennesker ennå har sittet på. Løs den og før den hit.",
     "versions": [
       {
         "text": "og sa til dem: «Gå inn i landsbyen rett foran dere. Straks dere kommer inn, vil dere finne en eselfole som står bundet, en som ingen mennesker har sittet på. Løs den og før den hit.",
         "explanation": "Det greske οὔπω betyr 'ennå ikke' eller 'aldri før'. Å legge til 'ennå' gjenspeiler denne nyanseringen bedre og understreker at folen aldri har vært ridd tidligere."
+      },
+      {
+        "text": "og sa til dem: «Gå inn i landsbyen rett foran dere. Straks dere kommer inn, vil dere finne en eselfole som står bundet, en som ingen mennesker ennå har sittet på. Løs den og før den hit.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«fole» og «kommer inn i den» gjengir πῶλον og εἰς αὐτήν nøyaktig, mens «eselfole» legger til dyreslaget.",
+        "alternative": false
       }
     ]
   },
@@ -95,13 +102,20 @@
     "bookId": 41,
     "chapterId": 11,
     "verseId": 12,
-    "text": "Dagen etter, da de hadde dratt ut fra Betania, ble han sulten.",
+    "text": "Dagen etter, da de hadde dratt fra Betania, ble han sulten.",
     "versions": [
       {
         "text": "Dagen etter, da de var på vei fra Betania, ble han sulten.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske ἐξελθόντων αὐτῶν er en genitiv absolutt med aorist partisipp, som indikerer at de hadde gått ut/dratt ut fra Betania – ikke at de var 'på vei fra'. 'På vei fra' antyder en pågående reise, mens originalen peker på at de hadde forlatt Betania."
+      },
+      {
+        "text": "Dagen etter, da de hadde dratt ut fra Betania, ble han sulten.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«dratt ut fra» får med forstavelsen i ἐξελθόντων, men «dratt fra» sier det samme på like god norsk.",
+        "alternative": true
       }
     ]
   },
@@ -121,7 +135,16 @@
     "bookId": 41,
     "chapterId": 11,
     "verseId": 14,
-    "text": "Da sa han til treet: «Aldri i evighet skal noen spise frukt fra deg mer.» Og disiplene hørte det."
+    "text": "Da sa han til treet: «Aldri mer i evighet skal noen spise frukt fra deg!» Og disiplene hans hørte det.",
+    "versions": [
+      {
+        "text": "Da sa han til treet: «Aldri i evighet skal noen spise frukt fra deg mer.» Og disiplene hørte det.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«disiplene hans» får med αὐτοῦ, som mangler i «disiplene», og «Aldri mer i evighet» samler nektelsen bedre enn «fra deg mer».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 41,
@@ -187,7 +210,16 @@
     "bookId": 41,
     "chapterId": 11,
     "verseId": 21,
-    "text": "Peter husket det og sa til ham: «Rabbi, se! Fikentreet du forbannet, er visnet.»"
+    "text": "Da husket Peter det og sa til ham: «Rabbi, se! Fikentreet du forbannet, er visnet.»",
+    "versions": [
+      {
+        "text": "Peter husket det og sa til ham: «Rabbi, se! Fikentreet du forbannet, er visnet.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Peter husket det» og «Da husket Peter det» gjengir ἀναμνησθείς like godt, og resten er likt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 41,
@@ -205,13 +237,22 @@
     "bookId": 41,
     "chapterId": 11,
     "verseId": 24,
-    "text": "Derfor sier jeg dere: Alt dere ber om i bønn – tro at dere har fått det, og dere skal få det."
+    "text": "Derfor sier jeg dere: Alt dere ber om i bønn – tro at dere har fått det, så skal det bli deres.",
+    "versions": [
+      {
+        "text": "Derfor sier jeg dere: Alt dere ber om i bønn – tro at dere har fått det, og dere skal få det.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«så skal det bli deres» treffer ἔσται ὑμῖν presist, mens «dere skal få det» bytter subjekt og gjentar «få» fra «har fått».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 41,
     "chapterId": 11,
     "verseId": 25,
-    "text": "Og når dere står og ber, skal dere tilgi om dere har noe imot noen, for at også deres Far i himmelen skal tilgi dere deres overtredelser.",
+    "text": "Og når dere står og ber, så tilgi hvis dere har noe mot noen, for at også deres Far i himmelen kan tilgi dere deres overtredelser.",
     "versions": [
       {
         "text": "Og når dere står og ber, skal dere tilgi om dere har noe imot noen, for at også deres Far i himmelen skal tilgi dere deres synder.»",
@@ -225,6 +266,13 @@
         "severity": "minor",
         "explanation": "Anførselstegnet etter «deres overtredelser.» lukket talen for tidlig. Jesus taler videre i vers 26.",
         "alternative": false
+      },
+      {
+        "text": "Og når dere står og ber, skal dere tilgi om dere har noe imot noen, for at også deres Far i himmelen skal tilgi dere deres overtredelser.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«så tilgi hvis» beholder imperativen ἀφίετε og leses lettere enn «skal dere tilgi om», og «kan tilgi» dekker ἵνα med konjunktiv.",
+        "alternative": true
       }
     ]
   },

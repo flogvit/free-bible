@@ -9,13 +9,31 @@
     "bookId": 42,
     "chapterId": 10,
     "verseId": 2,
-    "text": "Han sa til dem: «Høsten er stor, men arbeiderne er få. Be derfor høstens herre om å sende arbeidere ut til sin høst."
+    "text": "Han sa til dem: «Høsten er stor, men arbeiderne er få. Be derfor høstens herre om å sende ut arbeidere til høsten sin.",
+    "versions": [
+      {
+        "text": "Han sa til dem: «Høsten er stor, men arbeiderne er få. Be derfor høstens herre om å sende arbeidere ut til sin høst.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«sende arbeidere ut til sin høst» og «sende ut arbeidere til høsten sin» sier det samme og er like godt norsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
     "chapterId": 10,
     "verseId": 3,
-    "text": "Gå av sted! Se, jeg sender dere ut som lam blant ulver."
+    "text": "Gå av sted! Se, jeg sender dere ut som lam midt blant ulver.",
+    "versions": [
+      {
+        "text": "Gå av sted! Se, jeg sender dere ut som lam blant ulver.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«midt blant ulver» får med hele ἐν μέσῳ, mens «blant ulver» svekker bildet av å være omringet.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -94,11 +112,18 @@
     "bookId": 42,
     "chapterId": 10,
     "verseId": 12,
-    "text": "Jeg sier dere at det skal gå Sodoma tåleligere på den dagen enn den byen.",
+    "text": "Jeg sier dere: På den dagen skal det gå Sodoma tåleligere enn den byen.",
     "versions": [
       {
         "text": "Jeg sier dere: Det skal gå Sodoma tåleligere på den dagen enn den byen.",
         "explanation": "Grunnteksten har 'ὅτι' som innleder en at-setning. For bedre flyt i muntlig lesning kan 'at' inkluderes, selv om utelatelsen ikke er feil."
+      },
+      {
+        "text": "Jeg sier dere at det skal gå Sodoma tåleligere på den dagen enn den byen.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«På den dagen skal det gå Sodoma tåleligere enn den byen» gir en klar sammenligning, mens «på den dagen enn den byen» snubler.",
+        "alternative": true
       }
     ]
   },
@@ -106,7 +131,16 @@
     "bookId": 42,
     "chapterId": 10,
     "verseId": 13,
-    "text": "Ve deg, Korasin! Ve deg, Betsaida! For hadde de mektige gjerningene som er gjort hos dere, skjedd i Tyros og Sidon, ville de for lenge siden ha vendt om, sittende i sekkestrie og aske."
+    "text": "Ve deg, Korasin! Ve deg, Betsaida! For hadde de mektige gjerningene som er gjort hos dere, skjedd i Tyros og Sidon, ville de for lenge siden ha sittet i sekkestrie og aske og vendt om.",
+    "versions": [
+      {
+        "text": "Ve deg, Korasin! Ve deg, Betsaida! For hadde de mektige gjerningene som er gjort hos dere, skjedd i Tyros og Sidon, ville de for lenge siden ha vendt om, sittende i sekkestrie og aske.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«vendt om, sittende i sekkestrie» følger partisippet, men er litt stivt, og «sittet i sekkestrie og aske og vendt om» er friere, men har tung og-rekke.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -118,13 +152,20 @@
     "bookId": 42,
     "chapterId": 10,
     "verseId": 15,
-    "text": "Og du, Kapernaum, skal du opphøyes til himmelen? Nei, ned til dødsriket skal du støtes.",
+    "text": "Og du, Kapernaum, skal du løftes helt opp til himmelen? Nei, helt ned til dødsriket skal du føres.",
     "versions": [
       {
         "text": "Og du, Kapernaum, skal du bli opphøyd til himmelen? Nei, til dødsriket skal du støtes ned.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Grunnteksten bruker μὴ som indikerer et retorisk spørsmål som forventer negativt svar. Oversettelsen fanger dette godt med 'Nei'. Verbet 'καταβιβασθήσῃ' er passiv futurum, og 'støtes ned' er god norsk. Imidlertid er 'bli opphøyd' litt tungt; 'opphøyes' er mer direkte passiv. Dette er en svært liten stilistisk forbedring."
+      },
+      {
+        "text": "Og du, Kapernaum, skal du opphøyes til himmelen? Nei, ned til dødsriket skal du støtes.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«helt opp» og «helt ned» gjengir den doble ἕως, og «føres» treffer καταβιβασθήσῃ, mens «støtes» legger til en voldsomhet.",
+        "alternative": false
       }
     ]
   },
@@ -165,11 +206,18 @@
     "bookId": 42,
     "chapterId": 10,
     "verseId": 19,
-    "text": "Se, jeg har gitt dere makt til å trå på slanger og skorpioner og over hele fiendens makt, og ingenting skal skade dere.",
+    "text": "Se, jeg har gitt dere makt til å trå på slanger og skorpioner og makt over all fiendens kraft, og ingenting skal skade dere.",
     "versions": [
       {
         "text": "Se, jeg har gitt dere makt til å trå på slanger og skorpioner og over fiendens hele makt, og ingenting skal skade dere.",
         "explanation": "Ordstillingen 'fiendens hele makt' er litt uvanlig på norsk. 'Hele fiendens makt' flyter bedre."
+      },
+      {
+        "text": "Se, jeg har gitt dere makt til å trå på slanger og skorpioner og over hele fiendens makt, og ingenting skal skade dere.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«og makt over all fiendens kraft» skiller ἐξουσία fra δύναμις og er klart, mens «trå på slanger og skorpioner og over hele fiendens makt» henger dårlig sammen.",
+        "alternative": true
       }
     ]
   },
@@ -183,11 +231,18 @@
     "bookId": 42,
     "chapterId": 10,
     "verseId": 21,
-    "text": "I samme stund jublet han i Den hellige ånd og sa: «Jeg priser deg, Far, himmelens og jordens Herre, fordi du har skjult dette for vise og forstandige og åpenbart det for de små. Ja, Far, for slik var din gode vilje.",
+    "text": "I samme stund jublet han i Den hellige ånd og sa: «Jeg priser deg, Far, himmelens og jordens Herre, fordi du har skjult dette for vise og forstandige og åpenbart det for små barn. Ja, Far, for slik var det godt i dine øyne.",
     "versions": [
       {
         "text": "I samme stund jublet han i Den hellige ånd og sa: «Jeg priser deg, Far, himmelens og jordens Herre, fordi du har skjult dette for vise og forstandige og åpenbart det for de små. Ja, Far, for slik var det din gode vilje.",
         "explanation": "Mangler avsluttende anførselstegn. I tillegg kan 'det din gode vilje' forenkles til 'din gode vilje' for bedre flyt. Grunnteksten 'εὐδοκία ἐγένετο' (det var velbehagelig/din vilje) trenger ikke 'det var'."
+      },
+      {
+        "text": "I samme stund jublet han i Den hellige ånd og sa: «Jeg priser deg, Far, himmelens og jordens Herre, fordi du har skjult dette for vise og forstandige og åpenbart det for de små. Ja, Far, for slik var din gode vilje.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«små barn» gjengir νηπίοις presist, og «godt i dine øyne» tar vare på ἔμπροσθέν σου, som forsvinner i «din gode vilje».",
+        "alternative": true
       }
     ]
   },
@@ -221,7 +276,16 @@
     "bookId": 42,
     "chapterId": 10,
     "verseId": 25,
-    "text": "Da sto en lovkyndig fram og ville sette ham på prøve. Han sa: «Mester, hva skal jeg gjøre for å arve evig liv?»"
+    "text": "Da reiste en lovkyndig seg og ville sette ham på prøve. Han sa: «Mester, hva skal jeg gjøre for å arve evig liv?»",
+    "versions": [
+      {
+        "text": "Da sto en lovkyndig fram og ville sette ham på prøve. Han sa: «Mester, hva skal jeg gjøre for å arve evig liv?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«reiste seg» er det ἀνέστη sier, mens «sto fram» forskyver det til å tre offentlig fram.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -263,13 +327,20 @@
     "bookId": 42,
     "chapterId": 10,
     "verseId": 31,
-    "text": "Nå traff det seg slik at en prest kom samme vei ned. Han så ham, men gikk forbi på den andre siden.",
+    "text": "Nå traff det seg slik at en prest kom ned den veien. Han så ham, men gikk forbi på den andre siden.",
     "versions": [
       {
         "text": "Nå traff det seg slik at en prest kom samme vei. Han så ham, men gikk forbi på den andre siden.",
         "type": "error",
         "severity": "major",
         "explanation": "«kom samme vei» utelater at presten var på vei «ned» (κατέβαινεν).",
+        "alternative": true
+      },
+      {
+        "text": "Nå traff det seg slik at en prest kom samme vei ned. Han så ham, men gikk forbi på den andre siden.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«kom samme vei ned» og «kom ned den veien» viser begge til veien mannen gikk, og begge er naturlig norsk.",
         "alternative": true
       }
     ]
@@ -298,13 +369,20 @@
     "bookId": 42,
     "chapterId": 10,
     "verseId": 34,
-    "text": "Han gikk bort til ham og forbandt sårene hans og helte olje og vin på dem. Så løftet han ham opp på sitt eget lastedyr, førte ham til et herberge og pleiet ham.",
+    "text": "Han gikk bort til ham, helte olje og vin på sårene hans og forbandt dem. Så løftet han ham opp på sitt eget lastedyr, førte ham til et herberge og pleiet ham.",
     "versions": [
       {
         "text": "Han gikk bort til ham, helte olje og vin på sårene hans og forbandt dem. Så løftet han ham opp på sitt eget lastedyr og førte ham til et herberge og pleiet ham.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "I grunnteksten er rekkefølgen: 'forbandt sårene hans mens han helte olje og vin på'. Forbindingen (κατέδησεν) kommer først, og oljehelling (ἐπιχέων) er et partisipp som beskriver en samtidig handling. Den nåværende oversettelsen reverserer rekkefølgen. I tillegg mangler det komma før 'førte ham' for bedre lesbarhet."
+      },
+      {
+        "text": "Han gikk bort til ham og forbandt sårene hans og helte olje og vin på dem. Så løftet han ham opp på sitt eget lastedyr, førte ham til et herberge og pleiet ham.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«helte olje og vin på sårene hans og forbandt dem» gir en naturlig handling, mens «forbandt sårene hans og helte olje og vin på dem» lyder som om det ble helt over bandasjen.",
+        "alternative": true
       }
     ]
   },
@@ -386,7 +464,7 @@
     "bookId": 42,
     "chapterId": 10,
     "verseId": 42,
-    "text": "Men lite er nødvendig, ja, bare én ting. Maria har valgt den gode del, og den skal ikke tas fra henne.»",
+    "text": "Men lite er nødvendig, ja, bare én ting. For Maria har valgt den gode del, og den skal ikke tas fra henne.»",
     "versions": [
       {
         "text": "Men ett er nødvendig. Maria har valgt den gode delen, og den skal ikke tas fra henne.»",
@@ -401,6 +479,13 @@
         "type": "error",
         "severity": "major",
         "explanation": "«bare én ting er nødvendig» utelater leddet om at «lite» (ὀλίγων) er nødvendig.",
+        "alternative": false
+      },
+      {
+        "text": "Men lite er nødvendig, ja, bare én ting. Maria har valgt den gode del, og den skal ikke tas fra henne.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For Maria har valgt» tar med begrunnelsen i γάρ, som mangler i «Maria har valgt».",
         "alternative": false
       }
     ]

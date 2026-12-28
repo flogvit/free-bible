@@ -67,11 +67,18 @@
     "bookId": 43,
     "chapterId": 1,
     "verseId": 9,
-    "text": "Det sanne lys, som lyser for hvert menneske, kom til verden.",
+    "text": "Det sanne lys, som gir lys til hvert menneske, var på vei til verden.",
     "versions": [
       {
         "text": "Det sanne lys som lyser for hvert menneske, kom nå til verden.",
         "explanation": "Ordet 'nå' er ikke i grunnteksten og legger til en tidsmessig presisering som ikke finnes i originalen. Det greske 'ἐρχόμενον' (kommende) beskriver simpelthen lysets ankomst til verden."
+      },
+      {
+        "text": "Det sanne lys, som lyser for hvert menneske, kom til verden.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«var på vei til verden» får fram det pågående i ἦν … ἐρχόμενον, og «gir lys til» treffer φωτίζει bedre enn «lyser for», mens «kom» gjør hendelsen avsluttet.",
+        "alternative": true
       }
     ]
   },
@@ -111,7 +118,7 @@
     "bookId": 43,
     "chapterId": 1,
     "verseId": 14,
-    "text": "Og Ordet ble kjød og tok bolig iblant oss, og vi så hans herlighet, den herlighet en enbåren Sønn har fra sin Far, fylt av nåde og sannhet.",
+    "text": "Og Ordet ble kjød og tok bolig iblant oss, og vi så hans herlighet, en herlighet slik en enbåren Sønn har fra sin Far, fylt av nåde og sannhet.",
     "versions": [
       {
         "text": "Og Ordet ble kjød og tok bolig iblant oss, og vi så hans herlighet, en herlighet som den enbårne Sønn har fra sin Far, full av nåde og sannhet.",
@@ -120,6 +127,13 @@
       {
         "text": "Og Ordet ble kjød og tok bolig iblant oss, og vi så hans herlighet, den herlighet som en enbåren Sønn har fra sin Far, full av nåde og sannhet.",
         "explanation": "Fjerner 'som' foran 'en enbåren' for bedre rytme. 'Fylt av' er mer dynamisk enn 'full av' for muntlig lesning og gjenspeiler bedre det greske 'πλήρης' som antyder en tilstand av å være fylt."
+      },
+      {
+        "text": "Og Ordet ble kjød og tok bolig iblant oss, og vi så hans herlighet, den herlighet en enbåren Sønn har fra sin Far, fylt av nåde og sannhet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«en herlighet slik en enbåren Sønn har» gjengir sammenligningen i ὡς, mens «den herlighet» utelater den.",
+        "alternative": false
       }
     ]
   },
@@ -157,7 +171,16 @@
     "bookId": 43,
     "chapterId": 1,
     "verseId": 19,
-    "text": "Dette er Johannes' vitnesbyrd da jødene sendte prester og levitter fra Jerusalem for å spørre ham: «Hvem er du?»"
+    "text": "Dette er vitnesbyrdet Johannes ga da jødene sendte prester og levitter fra Jerusalem for å spørre ham: «Hvem er du?»",
+    "versions": [
+      {
+        "text": "Dette er Johannes' vitnesbyrd da jødene sendte prester og levitter fra Jerusalem for å spørre ham: «Hvem er du?»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«vitnesbyrdet Johannes ga da» gir tidsleddet et verb å knytte seg til, mens «Johannes' vitnesbyrd da jødene sendte» henger dårlig sammen.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -257,7 +280,16 @@
     "bookId": 43,
     "chapterId": 1,
     "verseId": 32,
-    "text": "Og Johannes vitnet og sa: «Jeg så Ånden dale ned fra himmelen som en due, og den ble over ham."
+    "text": "Og Johannes vitnet og sa: «Jeg har sett Ånden dale ned fra himmelen som en due, og den ble over ham.",
+    "versions": [
+      {
+        "text": "Og Johannes vitnet og sa: «Jeg så Ånden dale ned fra himmelen som en due, og den ble over ham.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Jeg har sett» gjengir perfektum Τεθέαμαι som et varig vitnesbyrd, mens «Jeg så» bare forteller om hendelsen.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -323,7 +355,7 @@
     "bookId": 43,
     "chapterId": 1,
     "verseId": 39,
-    "text": "«Kom og se», sa han. De gikk da med ham og så hvor han bodde, og de ble hos ham den dagen. Det var omkring den tiende timen.",
+    "text": "«Kom, så får dere se», sa han til dem. Da gikk de med og så hvor han bodde, og de ble hos ham den dagen. Det var omkring den tiende timen.",
     "versions": [
       {
         "text": "«Kom og se,» sa han. De gikk da med ham og så hvor han bodde, og de ble hos ham den dagen. Det var omkring den tiende time.",
@@ -334,6 +366,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "I «Kom og se,» sto kommaet foran det avsluttende anførselstegnet. Etter norsk rettskriving skal det stå etter: «Kom og se», sa han.",
+        "alternative": false
+      },
+      {
+        "text": "«Kom og se», sa han. De gikk da med ham og så hvor han bodde, og de ble hos ham den dagen. Det var omkring den tiende timen.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Kom, så får dere se» bevarer løftet i futurum ὄψεσθε, mens «Kom og se» gjør det til en oppfordring.",
         "alternative": false
       }
     ]
@@ -378,7 +417,16 @@
     "bookId": 43,
     "chapterId": 1,
     "verseId": 46,
-    "text": "«Kan det komme noe godt fra Nasaret?» sa Natanael. Filip svarte: «Kom og se!»"
+    "text": "Natanael sa til ham: «Kan det komme noe godt fra Nasaret?» Filip svarte: «Kom og se!»",
+    "versions": [
+      {
+        "text": "«Kan det komme noe godt fra Nasaret?» sa Natanael. Filip svarte: «Kom og se!»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«sa til ham» tar med αὐτῷ, men i «sa Natanael» er det klart av samtalen hvem han taler til, så meningen er lik.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -396,7 +444,16 @@
     "bookId": 43,
     "chapterId": 1,
     "verseId": 49,
-    "text": "Da sa Natanael: «Rabbi, du er Guds Sønn, du er Israels konge!»"
+    "text": "Natanael svarte ham: «Rabbi, du er Guds Sønn, du er Israels konge!»",
+    "versions": [
+      {
+        "text": "Da sa Natanael: «Rabbi, du er Guds Sønn, du er Israels konge!»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«svarte ham» gjengir ἀπεκρίθη αὐτῷ, mens «Da sa» mister både svaret og hvem det er rettet til.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,

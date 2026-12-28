@@ -39,7 +39,16 @@
     "bookId": 42,
     "chapterId": 14,
     "verseId": 6,
-    "text": "Og de kunne ikke svare ham på dette."
+    "text": "Og de klarte ikke å svare på dette.",
+    "versions": [
+      {
+        "text": "Og de kunne ikke svare ham på dette.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«klarte ikke å svare» treffer ἴσχυσαν godt, mens «svare ham» legger til et «ham» som ikke står i teksten.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -140,11 +149,18 @@
     "bookId": 42,
     "chapterId": 14,
     "verseId": 16,
-    "text": "Da sa han til ham: «En mann holdt et stort gjestebud og innbød mange.",
+    "text": "Da sa han til ham: «En mann holdt et stort festmåltid og innbød mange.",
     "versions": [
       {
         "text": "Jesus sa til ham: «En mann holdt et stort gjestebud og innbød mange.",
         "explanation": "Subjektet 'Jesus' er ikke i grunnteksten her (bare ὁ δὲ - 'men han'). Det er unødvendig å legge til navnet når konteksten er klar. 'Da sa han' er mer trofast mot originalen."
+      },
+      {
+        "text": "Da sa han til ham: «En mann holdt et stort gjestebud og innbød mange.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «gjestebud» og «festmåltid» er dekkende og godt norsk for δεῖπνον μέγα.",
+        "alternative": true
       }
     ]
   },
@@ -152,13 +168,31 @@
     "bookId": 42,
     "chapterId": 14,
     "verseId": 17,
-    "text": "Da tiden for måltidet var inne, sendte han tjeneren sin for å si til de innbudte: 'Kom, for nå er alt ferdig.'"
+    "text": "Da tiden for festmåltidet var inne, sendte han tjeneren sin for å si til de innbudte: 'Kom, for nå er det klart.'",
+    "versions": [
+      {
+        "text": "Da tiden for måltidet var inne, sendte han tjeneren sin for å si til de innbudte: 'Kom, for nå er alt ferdig.'",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Samme ord som i vers 16 og 24 bør brukes, altså «festmåltidet» og ikke «gjestebudet».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
     "chapterId": 14,
     "verseId": 18,
-    "text": "Men alle som én begynte de å unnskylde seg. Den første sa til ham: 'Jeg har kjøpt en åker og må gå og se på den. Jeg ber deg, ha meg unnskyldt.'"
+    "text": "Men de begynte alle som én å unnskylde seg. Den første sa til ham: 'Jeg har kjøpt en åker og må gå ut og se på den. Jeg ber deg, ha meg unnskyldt.'",
+    "versions": [
+      {
+        "text": "Men alle som én begynte de å unnskylde seg. Den første sa til ham: 'Jeg har kjøpt en åker og må gå og se på den. Jeg ber deg, ha meg unnskyldt.'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«gå ut og se på den» får med ἐξελθών, mens «gå og se på den» mister «ut».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -170,17 +204,33 @@
     "bookId": 42,
     "chapterId": 14,
     "verseId": 20,
-    "text": "Og en annen sa: 'Jeg har nettopp giftet meg, og derfor kan jeg ikke komme.'"
+    "text": "Og en annen sa: 'Jeg har giftet meg, og derfor kan jeg ikke komme.'",
+    "versions": [
+      {
+        "text": "Og en annen sa: 'Jeg har nettopp giftet meg, og derfor kan jeg ikke komme.'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«nettopp» er lagt til, mens «Jeg har giftet meg» gjengir ἔγημα uten tillegg.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
     "chapterId": 14,
     "verseId": 21,
-    "text": "Tjeneren kom tilbake og fortalte dette til sin herre. Da ble husbonden vred og sa til tjeneren: 'Gå straks ut på byens gater og smug og hent inn de fattige og vanføre og blinde og lamme.'",
+    "text": "Tjeneren kom tilbake og fortalte dette til sin herre. Da ble husets herre sint og sa til tjeneren: 'Gå fort ut på byens gater og smug og hent inn de fattige og vanføre og blinde og lamme.'",
     "versions": [
       {
         "text": "Tjeneren kom tilbake og fortalte dette til sin herre. Da ble husbonden vred og sa til tjeneren: 'Gå straks ut på byens gater og steder og hent inn de fattige og vanføre og blinde og lamme.'",
         "explanation": "Det greske ῥύμας betyr 'smug' eller 'trange gater', ikke bare 'steder'. 'Smug' gir en mer presis gjengivelse og maler et tydeligere bilde av de fattige delene av byen."
+      },
+      {
+        "text": "Tjeneren kom tilbake og fortalte dette til sin herre. Da ble husbonden vred og sa til tjeneren: 'Gå straks ut på byens gater og smug og hent inn de fattige og vanføre og blinde og lamme.'",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Gå fort ut» treffer ταχέως mer direkte enn «straks», og «husets herre sint» er klarere norsk enn «husbonden vred».",
+        "alternative": true
       }
     ]
   },
@@ -188,7 +238,16 @@
     "bookId": 42,
     "chapterId": 14,
     "verseId": 22,
-    "text": "Tjeneren sa: 'Herre, det er gjort som du bød, og det er ennå plass.'"
+    "text": "Tjeneren sa: 'Herre, det er gjort som du befalte, og det er ennå plass.'",
+    "versions": [
+      {
+        "text": "Tjeneren sa: 'Herre, det er gjort som du bød, og det er ennå plass.'",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«befalte» gjengir ἐπέταξας entydig, mens «bød» er gammelmodig og også kan forstås som «tilbød».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -200,13 +259,20 @@
     "bookId": 42,
     "chapterId": 14,
     "verseId": 24,
-    "text": "For jeg sier dere: Ingen av de mennene som var innbudt, skal få smake mitt festmåltid.'»",
+    "text": "For jeg sier dere: Ingen av de mennene som var innbudt, skal få smake festmåltidet mitt.'»",
     "versions": [
       {
         "text": "For jeg sier dere: Ingen av de mennene som var innbudt, skal smake mitt måltid.'»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske δείπνου (festmåltid) er det samme ordet som i vers 16 (δεῖπνον μέγα = 'stort gjestebud'). For konsistens bør det oversettes med 'festmåltid' eller 'gjestebud'. Dessuten er 'få smake' mer naturlig norsk enn bare 'smake' i denne konteksten."
+      },
+      {
+        "text": "For jeg sier dere: Ingen av de mennene som var innbudt, skal få smake mitt festmåltid.'»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Bare ordstillingen skiller «festmåltidet mitt» fra «mitt festmåltid», og begge gjengir μου τοῦ δείπνου.",
+        "alternative": true
       }
     ]
   },
@@ -220,11 +286,18 @@
     "bookId": 42,
     "chapterId": 14,
     "verseId": 26,
-    "text": "«Den som kommer til meg og ikke hater sin far og mor, sin kone og sine barn, sine brødre og søstre, ja, også sitt eget liv, kan ikke være min disippel.",
+    "text": "«Den som kommer til meg og ikke hater sin far og mor, sin kone og sine barn, sine brødre og søstre, ja, til og med sitt eget liv, kan ikke være min disippel.",
     "versions": [
       {
         "text": "«Om noen kommer til meg og ikke hater sin far og mor, sin kone og sine barn, sine brødre og søstre, ja, også sitt eget liv, kan han ikke være min disippel.",
         "explanation": "Det greske Εἴ τις ἔρχεται er en betinget konstruksjon som bedre gjengis med 'Den som kommer' enn 'Om noen kommer'. Dette følger også den mer vanlige bibeloversetterstilen for slike utsagn."
+      },
+      {
+        "text": "«Den som kommer til meg og ikke hater sin far og mor, sin kone og sine barn, sine brødre og søstre, ja, også sitt eget liv, kan ikke være min disippel.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «ja, også» og «ja, til og med» er dekkende for ἔτι τε καί, med tillegg og stigning.",
+        "alternative": true
       }
     ]
   },
@@ -298,11 +371,18 @@
     "bookId": 42,
     "chapterId": 14,
     "verseId": 34,
-    "text": "Salt er en god ting. Men om saltet mister sin kraft, hvordan skal det da bli gjort salt igjen?",
+    "text": "Salt er en god ting. Men om selv saltet mister sin kraft, hva skal det da gjøres salt med?",
     "versions": [
       {
         "text": "Salt er en god ting. Men om saltet mister sin kraft, hvordan skal det da få sin styrke tilbake?",
         "explanation": "Det greske ἀρτυθήσεται betyr 'krydres' eller 'gjøres smakfullt igjen'. Spørsmålet handler om hva som kan gjøre saltet salt igjen, ikke om å få tilbake 'styrke'. Oversettelsen kan være mer presis."
+      },
+      {
+        "text": "Salt er en god ting. Men om saltet mister sin kraft, hvordan skal det da bli gjort salt igjen?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«selv saltet» får med καί og «hva ... med» gjengir ἐν τίνι, mens «hvordan» forskyver spørsmålet og «igjen» er lagt til.",
+        "alternative": false
       }
     ]
   },

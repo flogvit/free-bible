@@ -65,7 +65,16 @@
     "bookId": 50,
     "chapterId": 3,
     "verseId": 7,
-    "text": "Men det som var en vinning for meg, det regner jeg nå som tap på grunn av Kristus."
+    "text": "Men det som var en vinning for meg, det har jeg regnet som tap på grunn av Kristus.",
+    "versions": [
+      {
+        "text": "Men det som var en vinning for meg, det regner jeg nå som tap på grunn av Kristus.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«har jeg regnet» gjengir perfektum ἥγημαι og bevarer skiftet til presens i neste vers, mens «regner jeg nå» endrer tiden og legger til «nå».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 50,
@@ -83,13 +92,20 @@
     "bookId": 50,
     "chapterId": 3,
     "verseId": 9,
-    "text": "og bli funnet i ham, ikke med min egen rettferdighet, den som kommer av loven, men med den som kommer ved troen på Kristus, rettferdigheten fra Gud grunnet på tro.",
+    "text": "og bli funnet i ham, ikke med min egen rettferdighet, den som kommer fra loven, men med den som kommer ved troen på Kristus, rettferdigheten fra Gud, som bygger på troen.",
     "versions": [
       {
         "text": "og bli funnet i ham, ikke med min egen rettferdighet, den som kommer av loven, men med den som kommer ved troen på Kristus, rettferdigheten fra Gud som gis ved tro.",
         "type": "theological",
         "severity": "minor",
         "explanation": "ἐπὶ τῇ πίστει betyr 'på grunnlag av tro' eller 'grunnet på tro', ikke 'som gis ved tro'. Preposisjonen ἐπί med dativ uttrykker grunnlaget rettferdigheten hviler på. 'Som gis ved tro' legger til et element ('gis') som ikke er i teksten og svekker det grunnleggende aspektet."
+      },
+      {
+        "text": "og bli funnet i ham, ikke med min egen rettferdighet, den som kommer av loven, men med den som kommer ved troen på Kristus, rettferdigheten fra Gud grunnet på tro.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«som bygger på troen» gjengir ἐπὶ τῇ πίστει klart og med bestemt form, mens «grunnet på tro» er knapt og lett kan leses som «på grunn av tro».",
+        "alternative": true
       }
     ]
   },

@@ -28,13 +28,20 @@
     "bookId": 41,
     "chapterId": 6,
     "verseId": 3,
-    "text": "«Er ikke dette tømmermannen, Marias sønn og bror til Jakob, Joses, Judas og Simon? Og bor ikke søstrene hans her hos oss?» Og de tok anstøt av ham.",
+    "text": "«Er ikke dette tømmermannen, Marias sønn og bror til Jakob, Joses, Judas og Simon? Og er ikke søstrene hans her hos oss?» Og de tok anstøt av ham.",
     "versions": [
       {
         "text": "«Er ikke dette tømmermannen, sønn av Maria og bror til Jakob, Joses, Judas og Simon? Og bor ikke søstrene hans her hos oss?» Og de tok anstøt av ham.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske ὁ υἱὸς τῆς Μαρίας har bestemt artikkel og genitiv ('Marias sønn'), ikke 'sønn av Maria'. 'Marias sønn' er mer naturlig norsk og gjenspeiler den greske konstruksjonen bedre."
+      },
+      {
+        "text": "«Er ikke dette tømmermannen, Marias sønn og bror til Jakob, Joses, Judas og Simon? Og bor ikke søstrene hans her hos oss?» Og de tok anstøt av ham.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«er ikke søstrene hans her hos oss» gjengir εἰσὶν direkte, mens «bor» legger til en presisering som ikke står i teksten.",
+        "alternative": false
       }
     ]
   },
@@ -101,7 +108,16 @@
     "bookId": 41,
     "chapterId": 6,
     "verseId": 10,
-    "text": "Han sa til dem: «Når dere kommer inn i et hus, bli der til dere drar videre."
+    "text": "Han sa til dem: «Når dere kommer inn i et hus, så bli der til dere drar fra stedet.",
+    "versions": [
+      {
+        "text": "Han sa til dem: «Når dere kommer inn i et hus, bli der til dere drar videre.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«drar fra stedet» tar vare på ἐκεῖθεν og er klart, mens «drar videre» slipper stedet de drar fra.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 41,
@@ -285,7 +301,16 @@
     "bookId": 41,
     "chapterId": 6,
     "verseId": 29,
-    "text": "Da disiplene hans fikk høre det, kom de og hentet kroppen hans og la den i en grav."
+    "text": "Da disiplene hans fikk høre det, kom de og hentet liket hans og la det i en grav.",
+    "versions": [
+      {
+        "text": "Da disiplene hans fikk høre det, kom de og hentet kroppen hans og la den i en grav.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "πτῶμα betyr en død kropp, og «liket» sier dette presist, mens «kroppen» er svakere.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 41,
@@ -303,7 +328,16 @@
     "bookId": 41,
     "chapterId": 6,
     "verseId": 31,
-    "text": "Han sa til dem: «Kom med meg til et øde sted hvor vi kan være alene, og hvil dere litt.» For det var så mange som kom og gikk at de ikke fikk tid til å spise."
+    "text": "Han sa til dem: «Kom med til et øde sted hvor dere kan være alene, og hvil dere litt.» For det var så mange som kom og gikk at de ikke engang fikk tid til å spise.",
+    "versions": [
+      {
+        "text": "Han sa til dem: «Kom med meg til et øde sted hvor vi kan være alene, og hvil dere litt.» For det var så mange som kom og gikk at de ikke fikk tid til å spise.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«dere kan være alene» følger ὑμεῖς αὐτοὶ og «ikke engang» følger οὐδὲ, mens «vi» forskyver personen og «ikke» mister forsterkningen.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 41,
@@ -353,7 +387,16 @@
     "bookId": 41,
     "chapterId": 6,
     "verseId": 37,
-    "text": "Men han svarte: «Dere skal gi dem mat.» De sa til ham: «Skal vi gå og kjøpe brød for to hundre denarer og gi dem å spise?»"
+    "text": "Men han svarte: «Dere skal gi dem mat.» De sa til ham: «Skal vi gå og kjøpe brød for to hundre denarer og gi dem mat?»",
+    "versions": [
+      {
+        "text": "Men han svarte: «Dere skal gi dem mat.» De sa til ham: «Skal vi gå og kjøpe brød for to hundre denarer og gi dem å spise?»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«gi dem å spise» ligger nær φαγεῖν, mens «gi dem mat» bevarer gjentakelsen fra Jesu ord, og begge er god norsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 41,
@@ -421,7 +464,16 @@
     "bookId": 41,
     "chapterId": 6,
     "verseId": 45,
-    "text": "Straks etter fikk han disiplene til å gå i båten og dra i forveien til Betsaida på den andre siden, mens han selv sendte folkemengden av sted."
+    "text": "Straks tvang han disiplene til å gå i båten og dra i forveien til Betsaida på den andre siden, mens han selv sendte folkemengden av sted.",
+    "versions": [
+      {
+        "text": "Straks etter fikk han disiplene til å gå i båten og dra i forveien til Betsaida på den andre siden, mens han selv sendte folkemengden av sted.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "ἠνάγκασεν betyr å tvinge, og «tvang» bevarer kraften som «fikk» svekker.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 41,
@@ -541,11 +593,18 @@
     "bookId": 41,
     "chapterId": 6,
     "verseId": 56,
-    "text": "Hvor han enn kom – til landsbyer, byer eller gårder – la de de syke på torgene og ba ham om at de i det minste måtte få røre ved dusken på kappen hans. Og alle som rørte ved den, ble helbredet.",
+    "text": "Hvor han enn kom – til landsbyer, byer eller gårder – la folk de syke på torgene og ba ham om at de i det minste måtte få røre ved dusken på kappen hans. Og alle som rørte ved den, ble helbredet.",
     "versions": [
       {
         "text": "Hvor han enn kom – til landsbyer, byer eller gårder – la de de syke på torgene og ba ham om at de i det minste måtte få røre ved dusken på kappen hans. Og alle som rørte ved ham, ble helbredet.",
         "explanation": "I den greske teksten refererer «αὐτοῦ» til dusken (κρασπέδου) som nettopp er nevnt, ikke til Jesus direkte. Folk rørte ved dusken på kappen, så «den» er mer nøyaktig enn «ham»."
+      },
+      {
+        "text": "Hvor han enn kom – til landsbyer, byer eller gårder – la de de syke på torgene og ba ham om at de i det minste måtte få røre ved dusken på kappen hans. Og alle som rørte ved den, ble helbredet.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«la folk de syke» er klart og flyter godt, mens «la de de syke» er klossete med dobbelt «de».",
+        "alternative": true
       }
     ]
   }

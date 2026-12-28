@@ -15,13 +15,20 @@
     "bookId": 43,
     "chapterId": 8,
     "verseId": 3,
-    "text": "Da kom de skriftlærde og fariseerne med en kvinne som var grepet i ekteskapsbrudd. De stilte henne fram midt iblant dem",
+    "text": "De skriftlærde og fariseerne kom da til ham med en kvinne som var grepet i ekteskapsbrudd. De stilte henne fram i midten",
     "versions": [
       {
         "text": "Da kom de skriftlærde og fariseerne med en kvinne som var grepet i ekteskapsbrudd. De stilte henne fram foran ham",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Gresk 'ἐν μέσῳ' betyr 'i midten' (blant dem/forsamlingen), ikke 'foran ham'. Kvinnen ble stilt fram midt i forsamlingen, ikke spesifikt foran Jesus."
+      },
+      {
+        "text": "Da kom de skriftlærde og fariseerne med en kvinne som var grepet i ekteskapsbrudd. De stilte henne fram midt iblant dem",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«til ham» gjengir πρὸς αὐτόν, som er falt ut i «kom de skriftlærde og fariseerne med en kvinne».",
+        "alternative": false
       }
     ]
   },
@@ -35,7 +42,16 @@
     "bookId": 43,
     "chapterId": 8,
     "verseId": 5,
-    "text": "I loven har Moses påbudt oss å steine slike kvinner. Hva sier du?»"
+    "text": "I loven har Moses påbudt oss å steine slike kvinner. Hva sier så du?»",
+    "versions": [
+      {
+        "text": "I loven har Moses påbudt oss å steine slike kvinner. Hva sier du?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Hva sier så du?» får med både οὖν og det trykksterke σύ, mens «Hva sier du?» mister οὖν.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -60,7 +76,16 @@
     "bookId": 43,
     "chapterId": 8,
     "verseId": 7,
-    "text": "Da de fortsatte å spørre ham, rettet han seg opp og sa til dem: «Den av dere som er uten synd, kan kaste den første steinen på henne.»"
+    "text": "Da de fortsatte å spørre ham, rettet han seg opp og sa til dem: «La den av dere som er uten synd, kaste den første steinen på henne.»",
+    "versions": [
+      {
+        "text": "Da de fortsatte å spørre ham, rettet han seg opp og sa til dem: «Den av dere som er uten synd, kan kaste den første steinen på henne.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«La den … kaste» gjengir imperativen βαλέτω, mens «kan kaste» svekker den til en tillatelse.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -72,7 +97,7 @@
     "bookId": 43,
     "chapterId": 8,
     "verseId": 9,
-    "text": "Da de hørte dette, og samvittigheten anklaget dem, gikk de ut, den ene etter den andre, de eldste først. Til slutt var Jesus alene igjen med kvinnen, som stod der midt foran ham.",
+    "text": "Da de hørte dette, og samvittigheten anklaget dem, gikk de ut, én etter én, de eldste først. Jesus ble alene igjen med kvinnen, som stod der i midten.",
     "versions": [
       {
         "text": "Da de hørte dette og ble dømt av sin egen samvittighet, gikk de bort, én etter én, de eldste først. Jesus ble igjen alene med kvinnen som sto der.",
@@ -85,6 +110,13 @@
         "type": "error",
         "severity": "major",
         "explanation": "Oversettelsen utelater at samvittigheten anklaget dem («ὑπὸ τῆς συνειδήσεως ἐλεγχόμενοι») og at kvinnen sto midt i blant dem.",
+        "alternative": false
+      },
+      {
+        "text": "Da de hørte dette, og samvittigheten anklaget dem, gikk de ut, den ene etter den andre, de eldste først. Til slutt var Jesus alene igjen med kvinnen, som stod der midt foran ham.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«i midten» svarer til ἐν μέσῳ, mens «Til slutt» er lagt til og «midt foran ham» forskyver meningen.",
         "alternative": false
       }
     ]
@@ -108,7 +140,16 @@
     "bookId": 43,
     "chapterId": 8,
     "verseId": 11,
-    "text": "Hun svarte: «Ingen, Herre.» Da sa Jesus: «Heller ikke jeg fordømmer deg. Gå, og synd ikke mer.»"
+    "text": "«Ingen, Herre», sa hun. Da sa Jesus: «Heller ikke jeg fordømmer deg. Gå, og synd ikke mer.»",
+    "versions": [
+      {
+        "text": "Hun svarte: «Ingen, Herre.» Da sa Jesus: «Heller ikke jeg fordømmer deg. Gå, og synd ikke mer.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Ingen, Herre», sa hun» og «Hun svarte: «Ingen, Herre»» skiller seg bare i plasseringen av anførselen.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -132,7 +173,16 @@
     "bookId": 43,
     "chapterId": 8,
     "verseId": 14,
-    "text": "Jesus svarte dem: «Selv om jeg vitner om meg selv, er mitt vitnesbyrd sant, for jeg vet hvor jeg kommer fra og hvor jeg går. Men dere vet ikke hvor jeg kommer fra eller hvor jeg går."
+    "text": "Jesus svarte dem: «Selv om jeg vitner om meg selv, er mitt vitnesbyrd sant, for jeg vet hvor jeg kom fra og hvor jeg går. Men dere vet ikke hvor jeg kommer fra eller hvor jeg går.",
+    "versions": [
+      {
+        "text": "Jesus svarte dem: «Selv om jeg vitner om meg selv, er mitt vitnesbyrd sant, for jeg vet hvor jeg kommer fra og hvor jeg går. Men dere vet ikke hvor jeg kommer fra eller hvor jeg går.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«hvor jeg kom fra» gjengir aoristen ἦλθον og skillet til ἔρχομαι, som viskes ut med «kommer fra» begge steder.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -158,7 +208,16 @@
     "bookId": 43,
     "chapterId": 8,
     "verseId": 17,
-    "text": "I deres egen lov står det skrevet at to menneskers vitnesbyrd er gyldig."
+    "text": "Også i deres egen lov står det skrevet at to menneskers vitnesbyrd er sant.",
+    "versions": [
+      {
+        "text": "I deres egen lov står det skrevet at to menneskers vitnesbyrd er gyldig.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Også» gjengir καί og «sant» gjengir ἀληθής, mens «gyldig» forskyver ordet og «også» mangler.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -170,7 +229,16 @@
     "bookId": 43,
     "chapterId": 8,
     "verseId": 19,
-    "text": "Da spurte de ham: «Hvor er din far?» Jesus svarte: «Dere kjenner verken meg eller min Far. Hadde dere kjent meg, hadde dere også kjent min Far.»"
+    "text": "Da spurte de ham: «Hvor er din far?» Jesus svarte: «Dere kjenner verken meg eller min Far. Kjente dere meg, ville dere også kjenne min Far.»",
+    "versions": [
+      {
+        "text": "Da spurte de ham: «Hvor er din far?» Jesus svarte: «Dere kjenner verken meg eller min Far. Hadde dere kjent meg, hadde dere også kjent min Far.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "ᾔδειτε har presens betydning, og «Kjente dere meg, ville dere også kjenne» treffer nåtiden klarere enn «Hadde dere kjent meg».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -268,7 +336,16 @@
     "bookId": 43,
     "chapterId": 8,
     "verseId": 28,
-    "text": "Så sa Jesus til dem: «Når dere har løftet opp Menneskesønnen, da skal dere forstå at JEG ER, og at jeg ikke gjør noe av meg selv, men taler slik Faderen har lært meg."
+    "text": "Så sa Jesus: «Når dere har løftet opp Menneskesønnen, da skal dere forstå at JEG ER, og at jeg ikke gjør noe av meg selv, men sier dette slik Faderen har lært meg.",
+    "versions": [
+      {
+        "text": "Så sa Jesus til dem: «Når dere har løftet opp Menneskesønnen, da skal dere forstå at JEG ER, og at jeg ikke gjør noe av meg selv, men taler slik Faderen har lært meg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«sier dette» får med ταῦτα, mens «taler» utelater det og «til dem» ikke står i grunnteksten.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -292,7 +369,16 @@
     "bookId": 43,
     "chapterId": 8,
     "verseId": 32,
-    "text": "Da skal dere kjenne sannheten, og sannheten skal gjøre dere fri.»"
+    "text": "Og dere skal kjenne sannheten, og sannheten skal gjøre dere fri.»",
+    "versions": [
+      {
+        "text": "Da skal dere kjenne sannheten, og sannheten skal gjøre dere fri.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Og» gjengir καί direkte, mens «Da» gjør sideordningen til en uttrykt følge.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -304,17 +390,33 @@
     "bookId": 43,
     "chapterId": 8,
     "verseId": 34,
-    "text": "Jesus svarte dem: «Sannelig, sannelig, jeg sier dere: Hver den som gjør synd, er syndens slave."
+    "text": "Jesus svarte dem: «Sannelig, sannelig, jeg sier dere: Enhver som gjør synd, er syndens slave.",
+    "versions": [
+      {
+        "text": "Jesus svarte dem: «Sannelig, sannelig, jeg sier dere: Hver den som gjør synd, er syndens slave.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Enhver som» og «Hver den som» gjengir πᾶς ὁ ποιῶν like godt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
     "chapterId": 8,
     "verseId": 35,
-    "text": "En slave blir ikke i huset for alltid, men Sønnen blir der for alltid.",
+    "text": "Slaven blir ikke i huset for alltid, men Sønnen blir der for alltid.",
     "versions": [
       {
         "text": "En slave blir ikke i huset for alltid, men sønnen blir der for alltid.",
         "explanation": "I konteksten refererer 'υἱὸς' (Sønnen) til Jesus selv, ikke en generisk sønn. For teologisk klarhet og konsistens med vers 36 hvor 'Sønnen' brukes med stor S, bør det også her skrives med stor S."
+      },
+      {
+        "text": "En slave blir ikke i huset for alltid, men Sønnen blir der for alltid.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Slaven» knytter godt an til 8:34, men uten «men» blir motsetningen til Sønnen hakkete.",
+        "alternative": true
       }
     ]
   },
@@ -352,13 +454,31 @@
     "bookId": 43,
     "chapterId": 8,
     "verseId": 41,
-    "text": "Dere gjør deres fars gjerninger.» De sa til ham: «Vi er ikke født i hor. Vi har én far, Gud selv.»"
+    "text": "Dere gjør deres fars gjerninger.» De sa til ham: «Vi er ikke født i hor. Vi har én far: Gud.»",
+    "versions": [
+      {
+        "text": "Dere gjør deres fars gjerninger.» De sa til ham: «Vi er ikke født i hor. Vi har én far, Gud selv.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«én far: Gud» svarer til τὸν θεόν, mens «selv» i «Gud selv» er lagt til.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
     "chapterId": 8,
     "verseId": 42,
-    "text": "Jesus sa til dem: «Var Gud deres far, da ville dere elske meg, for jeg er utgått fra Gud og kommer fra ham. Jeg er ikke kommet av meg selv, men han har sendt meg."
+    "text": "Jesus sa til dem: «Var Gud deres far, da ville dere elske meg, for jeg er utgått fra Gud og er kommet hit. Jeg er ikke kommet av meg selv, men han har sendt meg.",
+    "versions": [
+      {
+        "text": "Jesus sa til dem: «Var Gud deres far, da ville dere elske meg, for jeg er utgått fra Gud og kommer fra ham. Jeg er ikke kommet av meg selv, men han har sendt meg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«er kommet hit» gjengir ἥκω, mens «kommer fra ham» bare gjentar «utgått fra Gud» og mister ankomsten.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -382,7 +502,16 @@
     "bookId": 43,
     "chapterId": 8,
     "verseId": 46,
-    "text": "Hvem av dere kan overbevise meg om synd? Taler jeg sannhet, hvorfor tror dere meg ikke?"
+    "text": "Hvem av dere kan påvise synd hos meg? Hvis jeg sier sannheten, hvorfor tror dere meg ikke?",
+    "versions": [
+      {
+        "text": "Hvem av dere kan overbevise meg om synd? Taler jeg sannhet, hvorfor tror dere meg ikke?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«påvise synd hos meg» treffer ἐλέγχει, mens «overbevise meg om synd» lett forstås som å få ham til å tro noe.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -424,7 +553,16 @@
     "bookId": 43,
     "chapterId": 8,
     "verseId": 53,
-    "text": "Er du større enn vår far Abraham, som døde? Profetene døde også. Hvem gjør du deg selv til?»"
+    "text": "Du er vel ikke større enn vår far Abraham, som døde? Profetene døde også. Hvem gjør du deg selv til?»",
+    "versions": [
+      {
+        "text": "Er du større enn vår far Abraham, som døde? Profetene døde også. Hvem gjør du deg selv til?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Åpningen stemmer med 4:12, men «deg selv» bør beholdes som i 10:33 og 19:7.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -458,13 +596,20 @@
     "bookId": 43,
     "chapterId": 8,
     "verseId": 56,
-    "text": "Abraham, deres far, frydet seg over å skulle få se min dag. Han så den og gledet seg.»",
+    "text": "Abraham, deres far, jublet over at han skulle få se min dag. Han så den og ble glad.»",
     "versions": [
       {
         "text": "Abraham, deres far, jublet over å få se min dag. Han så den og gledet seg.»",
         "type": "grammar",
         "severity": "minor",
         "explanation": "'ἠγαλλιάσατο ἵνα ἴδῃ' uttrykker en glede rettet mot fremtiden – Abraham gledet seg i forventning om å se Jesu dag. 'Jublet over å få se' kan tolkes som at han allerede så den. 'Frydet seg over å skulle få se' formidler bedre den fremtidsrettede forventningen."
+      },
+      {
+        "text": "Abraham, deres far, frydet seg over å skulle få se min dag. Han så den og gledet seg.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«jublet … ble glad» og «frydet seg … gledet seg» gjengir begge verbene godt.",
+        "alternative": true
       }
     ]
   },

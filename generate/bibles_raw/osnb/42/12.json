@@ -15,23 +15,48 @@
     "bookId": 42,
     "chapterId": 12,
     "verseId": 2,
-    "text": "For ingenting er tildekket som ikke skal bli avslørt, og ingenting er skjult som ikke skal bli kjent."
+    "text": "Men ingenting er tildekket som ikke skal bli avdekket, og ingenting skjult som ikke skal bli kjent.",
+    "versions": [
+      {
+        "text": "For ingenting er tildekket som ikke skal bli avslørt, og ingenting er skjult som ikke skal bli kjent.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Men» gjengir δὲ rettere enn «For», og «tildekket … avdekket» får fram ordparet i grunnteksten.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
     "chapterId": 12,
     "verseId": 3,
-    "text": "Derfor skal alt dere har sagt i mørket, bli hørt i lyset, og det dere har hvisket i det innerste rom, skal bli ropt ut fra hustakene."
+    "text": "Derfor skal alt dere har sagt i mørket, bli hørt i lyset, og det dere har hvisket noen i øret i de innerste rommene, skal bli ropt ut fra hustakene.",
+    "versions": [
+      {
+        "text": "Derfor skal alt dere har sagt i mørket, bli hørt i lyset, og det dere har hvisket i det innerste rom, skal bli ropt ut fra hustakene.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«hvisket noen i øret» gjengir πρὸς τὸ οὖς, mens «hvisket i det innerste rom» mister øret og flertallet.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
     "chapterId": 12,
     "verseId": 4,
-    "text": "Til dere, mine venner, sier jeg: Frykt ikke for dem som dreper kroppen, og som deretter ikke kan gjøre mer.",
+    "text": "Til dere, mine venner, sier jeg: Frykt ikke dem som dreper kroppen, og som etterpå ikke kan gjøre mer.",
     "versions": [
       {
         "text": "Til dere, mine venner, sier jeg: Frykt ikke dem som dreper kroppen, men som deretter ikke kan gjøre mer.",
         "explanation": "Греческий текст использует 'καὶ' (og), а не 'но' (ἀλλά). Oversettelsen bruker 'men' som antyder kontrast, mens originalen bruker 'og' (καὶ) som beskriver en tilleggskarakteristikk. Også 'Frykt ikke for' er mer idiomatisk norsk med preposisjonen 'for' etter 'frykte'."
+      },
+      {
+        "text": "Til dere, mine venner, sier jeg: Frykt ikke for dem som dreper kroppen, og som deretter ikke kan gjøre mer.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Frykt ikke dem» er rett, mens «Frykt ikke for dem» kan leses som å være redd på deres vegne.",
+        "alternative": false
       }
     ]
   },
@@ -123,7 +148,16 @@
     "bookId": 42,
     "chapterId": 12,
     "verseId": 17,
-    "text": "Han tenkte med seg selv: 'Hva skal jeg gjøre? Jeg har ikke plass til å lagre avlingen min.'"
+    "text": "Han tenkte med seg selv: 'Hva skal jeg gjøre? Jeg har ikke noe sted å samle avlingen min.'",
+    "versions": [
+      {
+        "text": "Han tenkte med seg selv: 'Hva skal jeg gjøre? Jeg har ikke plass til å lagre avlingen min.'",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«ikke noe sted å samle» følger ποῦ συνάξω tettere enn «ikke plass til å lagre».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -164,11 +198,18 @@
     "bookId": 42,
     "chapterId": 12,
     "verseId": 20,
-    "text": "Men Gud sa til ham: 'Du dåre! I denne natt kreves din sjel av deg. Hvem skal da ha det du har samlet?'",
+    "text": "Men Gud sa til ham: 'Din tåpe! I natt kreves din sjel tilbake fra deg. Og det du har gjort i stand, hvem skal ha det?'",
     "versions": [
       {
         "text": "Men Gud sa til ham: 'Din dåre! I denne natt kreves din sjel av deg. Hvem skal da ha det du har samlet?'",
         "explanation": "Det greske 'Ἄφρων' er vokativ og oversettes best med 'Du dåre!' som er et direkte tiltale. 'Din dåre' er mer uvanlig på norsk og kan misforstås."
+      },
+      {
+        "text": "Men Gud sa til ham: 'Du dåre! I denne natt kreves din sjel av deg. Hvem skal da ha det du har samlet?'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«gjort i stand» og «kreves tilbake» treffer ἡτοίμασας og ἀπαιτοῦσιν, mens «samlet» forskyver meningen.",
+        "alternative": false
       }
     ]
   },
@@ -262,7 +303,16 @@
     "bookId": 42,
     "chapterId": 12,
     "verseId": 32,
-    "text": "Frykt ikke, du lille flokk! For det har behaget deres Far å gi dere riket."
+    "text": "Frykt ikke, du lille flokk! For deres Far har funnet glede i å gi dere riket.",
+    "versions": [
+      {
+        "text": "Frykt ikke, du lille flokk! For det har behaget deres Far å gi dere riket.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «funnet glede i å gi» og «det har behaget deres Far å gi» dekker εὐδόκησεν.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -311,13 +361,20 @@
     "bookId": 42,
     "chapterId": 12,
     "verseId": 37,
-    "text": "Salige er de tjenerne som herren finner våkne når han kommer! Sannelig, jeg sier dere: Han skal binde opp om seg, la dem sette seg til bords og selv komme og tjene dem.",
+    "text": "Salige er de tjenerne som herren finner våkne når han kommer! Sannelig, jeg sier dere: Han skal spenne beltet om livet, la dem sette seg til bords og selv komme og tjene dem.",
     "versions": [
       {
         "text": "Salige er de tjenerne som herren finner våkne når han kommer. Sannelig, jeg sier dere: Han skal binde opp om seg, la dem sette seg til bords og selv komme og tjene dem.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Μακάριοι er en saligprisning som typisk har utropskraft. Et utropstegn etter 'kommer' vil understreke den høytidelige karakteren av utsagnet, men dette er en svært mindre justering."
+      },
+      {
+        "text": "Salige er de tjenerne som herren finner våkne når han kommer! Sannelig, jeg sier dere: Han skal binde opp om seg, la dem sette seg til bords og selv komme og tjene dem.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«spenne beltet om livet» gir et klart bilde av περιζώσεται, mens «binde opp om seg» er vanskelig å forstå.",
+        "alternative": true
       }
     ]
   },
@@ -343,7 +400,16 @@
     "bookId": 42,
     "chapterId": 12,
     "verseId": 40,
-    "text": "Vær også dere beredt! For Menneskesønnen kommer i en time dere ikke venter det.»"
+    "text": "Vær også dere forberedt! For Menneskesønnen kommer i en time dere ikke regner med.»",
+    "versions": [
+      {
+        "text": "Vær også dere beredt! For Menneskesønnen kommer i en time dere ikke venter det.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«forberedt» og «en time dere ikke regner med» er mer naturlig norsk enn «beredt» og «en time dere ikke venter det».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -367,7 +433,16 @@
     "bookId": 42,
     "chapterId": 12,
     "verseId": 43,
-    "text": "Salig er den tjeneren som herren finner i arbeid med dette når han kommer."
+    "text": "Salig er den tjeneren som herren hans finner i gang med dette når han kommer.",
+    "versions": [
+      {
+        "text": "Salig er den tjeneren som herren finner i arbeid med dette når han kommer.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«herren hans» får med αὐτοῦ, og «i gang med dette» er godt og naturlig norsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -401,7 +476,16 @@
     "bookId": 42,
     "chapterId": 12,
     "verseId": 47,
-    "text": "Den tjeneren som kjente sin herres vilje, men ikke gjorde i stand eller handlet etter hans vilje, skal få mange slag."
+    "text": "Den tjeneren som kjente sin herres vilje, men ikke gjorde seg klar eller handlet etter hans vilje, skal få mange slag.",
+    "versions": [
+      {
+        "text": "Den tjeneren som kjente sin herres vilje, men ikke gjorde i stand eller handlet etter hans vilje, skal få mange slag.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«gjorde seg klar» er en rimelig og flytende gjengivelse av ἑτοιμάσας, mens «gjorde i stand» uten objekt halter.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -440,11 +524,18 @@
     "bookId": 42,
     "chapterId": 12,
     "verseId": 50,
-    "text": "Men en dåp har jeg å døpes med, og hvor trengt jeg har det inntil den er fullført!",
+    "text": "Men jeg har en dåp å døpes med, og hvor det knuger meg inntil den er fullført!",
     "versions": [
       {
         "text": "Men en dåp har jeg å døpes med, og hvor jeg er i nød inntil den er fullført!",
         "explanation": "συνέχομαι betyr å være presset/trengt fra alle sider, en indre nød eller press. 'Hvor trengt jeg har det' er et mer idiomatisk norsk uttrykk som fanger denne betydningen bedre enn 'hvor jeg er i nød' som kan høres litt stivt ut muntlig."
+      },
+      {
+        "text": "Men en dåp har jeg å døpes med, og hvor trengt jeg har det inntil den er fullført!",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«hvor det knuger meg» er sterkt og naturlig for συνέχομαι, mens «hvor trengt jeg har det» er klossete.",
+        "alternative": true
       }
     ]
   },
@@ -470,7 +561,16 @@
     "bookId": 42,
     "chapterId": 12,
     "verseId": 54,
-    "text": "Han sa også til folkemengden: «Når dere ser en sky stige opp i vest, sier dere straks: 'Det kommer regn.' Og det skjer."
+    "text": "Han sa også til folkemengdene: «Når dere ser en sky stige opp i vest, sier dere straks: 'Det kommer regn.' Og slik blir det.",
+    "versions": [
+      {
+        "text": "Han sa også til folkemengden: «Når dere ser en sky stige opp i vest, sier dere straks: 'Det kommer regn.' Og det skjer.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«folkemengdene» og «slik blir det» bevarer flertallet og οὕτως, som går tapt i «folkemengden» og «det skjer».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -528,13 +628,20 @@
     "bookId": 42,
     "chapterId": 12,
     "verseId": 59,
-    "text": "Jeg sier deg: Du skal ikke komme ut derfra før du har betalt tilbake den aller siste øre.»",
+    "text": "Jeg sier deg: Du kommer ikke ut derfra før du har betalt til siste øre.»",
     "versions": [
       {
         "text": "Jeg sier deg: Du skal ikke komme ut derfra før du har betalt den siste øre.»",
         "type": "error",
         "severity": "minor",
         "explanation": "Det greske 'καὶ τὸ ἔσχατον' med καί som forsterkende partikel betyr 'selv den siste' eller 'den aller siste', noe som understreker fullstendigheten av betalingen. 'Den aller siste øre' fanger denne forsterkningen bedre. I tillegg er ἀποδῷς (betale tilbake) mer presist enn bare 'betalt'. Dessuten har originalen ikke avsluttende anførselstegn (»), og det er uklart hvor et sitat starter som ville kreve dette tegnet."
+      },
+      {
+        "text": "Jeg sier deg: Du skal ikke komme ut derfra før du har betalt tilbake den aller siste øre.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«betalt til siste øre» er idiomatisk og dekkende, mens «betalt tilbake den aller siste øre» er tungt.",
+        "alternative": true
       }
     ]
   }

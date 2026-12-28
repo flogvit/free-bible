@@ -53,17 +53,33 @@
     "bookId": 48,
     "chapterId": 4,
     "verseId": 7,
-    "text": "Derfor er du ikke lenger slave, men sønn. Og er du sønn, er du også arving ved Gud."
+    "text": "Så er du ikke lenger slave, men sønn. Og er du sønn, er du også arving ved Gud.",
+    "versions": [
+      {
+        "text": "Derfor er du ikke lenger slave, men sønn. Og er du sønn, er du også arving ved Gud.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «Så» og «Derfor» gjengir følgeordet ὥστε godt, og resten er likt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 48,
     "chapterId": 4,
     "verseId": 8,
-    "text": "Den gang, da dere ikke kjente Gud, var dere slaver under det som av natur ikke er guder.",
+    "text": "Men den gang, da dere ikke kjente Gud, var dere slaver under dem som av natur ikke er guder.",
     "versions": [
       {
         "text": "Før, da dere ikke kjente Gud, var dere slaver under guder som i virkeligheten ikke er guder.",
         "explanation": "Det greske 'φύσει' (av natur) er et viktig teologisk poeng - disse 'gudene' er ikke guder i sin essens/natur. 'I virkeligheten' er akseptabelt, men 'av natur' er mer presist. 'Τότε' oversettes bedre som 'den gang' enn 'før'."
+      },
+      {
+        "text": "Den gang, da dere ikke kjente Gud, var dere slaver under det som av natur ikke er guder.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Men den gang» gjengir kontrasten i Ἀλλὰ, som mangler når verset bare begynner med «Den gang».",
+        "alternative": false
       }
     ]
   },
@@ -89,7 +105,16 @@
     "bookId": 48,
     "chapterId": 4,
     "verseId": 12,
-    "text": "Søsken, jeg ber dere: Bli som meg, for jeg har blitt som dere. Dere har ikke gjort meg noen urett."
+    "text": "Søsken, jeg ber dere: Bli som meg, for også jeg har blitt som dere. Dere har ikke gjort meg noen urett.",
+    "versions": [
+      {
+        "text": "Søsken, jeg ber dere: Bli som meg, for jeg har blitt som dere. Dere har ikke gjort meg noen urett.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Også jeg» er riktig, men innskuddene hakker opp setningen, så den tidligere rekkefølgen er beholdt.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 48,
@@ -140,7 +165,16 @@
     "bookId": 48,
     "chapterId": 4,
     "verseId": 16,
-    "text": "Har jeg nå blitt deres fiende fordi jeg sier dere sannheten?"
+    "text": "Har jeg altså blitt fienden deres fordi jeg sier dere sannheten?",
+    "versions": [
+      {
+        "text": "Har jeg nå blitt deres fiende fordi jeg sier dere sannheten?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«altså» gjengir slutningen i ὥστε, mens «nå» gjør den om til et tidsord som ikke står i grunnteksten.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 48,
@@ -172,7 +206,16 @@
     "bookId": 48,
     "chapterId": 4,
     "verseId": 19,
-    "text": "Mine barn, som jeg igjen må føde med smerte helt til Kristus får skikkelse i dere!"
+    "text": "Mine barn, som jeg igjen føder med smerte helt til Kristus får skikkelse i dere!",
+    "versions": [
+      {
+        "text": "Mine barn, som jeg igjen må føde med smerte helt til Kristus får skikkelse i dere!",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«igjen føder» svarer til ὠδίνω, mens «igjen må føde» legger til en nødvendighet som ikke står der.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 48,
@@ -190,7 +233,16 @@
     "bookId": 48,
     "chapterId": 4,
     "verseId": 22,
-    "text": "Det står skrevet at Abraham hadde to sønner, én med slavekvinnen og én med den frie kvinnen."
+    "text": "For det står skrevet at Abraham hadde to sønner, én med slavekvinnen og én med den frie kvinnen.",
+    "versions": [
+      {
+        "text": "Det står skrevet at Abraham hadde to sønner, én med slavekvinnen og én med den frie kvinnen.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For det står skrevet» tar med γὰρ, som faller bort i «Det står skrevet».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 48,
@@ -214,7 +266,7 @@
     "bookId": 48,
     "chapterId": 4,
     "verseId": 25,
-    "text": "Hagar er Sinai-fjellet i Arabia, og det svarer til det nåværende Jerusalem, for det lever i slaveri sammen med sine barn.",
+    "text": "Hagar er Sinai-fjellet i Arabia og svarer til det nåværende Jerusalem, for byen lever i slaveri sammen med sine barn.",
     "versions": [
       {
         "text": "Hagar står for Sinai-fjellet i Arabia og svarer til det nåværende Jerusalem, for det lever i slaveri sammen med sine barn.",
@@ -226,6 +278,13 @@
         "severity": "major",
         "explanation": "«For hun lever i slaveri» viste tilbake til Hagar. Det er det nåværende Jerusalem som lever i slaveri, i motsetning til det frie Jerusalem i neste vers.",
         "alternative": false
+      },
+      {
+        "text": "Hagar er Sinai-fjellet i Arabia, og det svarer til det nåværende Jerusalem, for det lever i slaveri sammen med sine barn.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«for byen lever i slaveri» viser klart at det gjelder Jerusalem, mens «og det svarer til … for det lever» gjør referansen uklar.",
+        "alternative": true
       }
     ]
   },

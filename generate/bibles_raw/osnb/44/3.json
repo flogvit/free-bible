@@ -35,7 +35,16 @@
     "bookId": 44,
     "chapterId": 3,
     "verseId": 4,
-    "text": "Peter så fast på ham sammen med Johannes og sa: «Se på oss!»"
+    "text": "Peter og Johannes så fast på ham, og Peter sa: «Se på oss!»",
+    "versions": [
+      {
+        "text": "Peter så fast på ham sammen med Johannes og sa: «Se på oss!»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Innskuddet «sammen med Johannes» er stivt; slik blir det klart at begge ser og at Peter taler.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 44,
@@ -139,7 +148,7 @@
     "bookId": 44,
     "chapterId": 3,
     "verseId": 14,
-    "text": "Dere fornektet Den hellige og rettferdige og ba om å få en morder frigitt.",
+    "text": "Men dere fornektet Den hellige og rettferdige og ba om å få en morder frigitt.",
     "versions": [
       {
         "text": "Dere fornektet Den hellige og rettferdige og ba om å få en morder frigitt.",
@@ -153,6 +162,13 @@
         "severity": "major",
         "explanation": "Ordene «i hans sted» var lagt til og står ikke i grunnteksten. Den sier bare at de ba om å få en morder frigitt.",
         "alternative": false
+      },
+      {
+        "text": "Dere fornektet Den hellige og rettferdige og ba om å få en morder frigitt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Men dere fornektet» bevarer motsetningen i δέ til Pilatus' beslutning, mens «Dere fornektet» mister den.",
+        "alternative": false
       }
     ]
   },
@@ -160,7 +176,16 @@
     "bookId": 44,
     "chapterId": 3,
     "verseId": 15,
-    "text": "Livets opphavsmann drepte dere, men Gud reiste ham opp fra de døde. Det er vi vitner om."
+    "text": "Dere drepte livets opphavsmann, men Gud reiste ham opp fra de døde. Det er vi vitner om.",
+    "versions": [
+      {
+        "text": "Livets opphavsmann drepte dere, men Gud reiste ham opp fra de døde. Det er vi vitner om.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Livets opphavsmann drepte dere» kan leses som at opphavsmannen drepte dem, mens «Dere drepte livets opphavsmann» er entydig.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 44,
@@ -178,7 +203,16 @@
     "bookId": 44,
     "chapterId": 3,
     "verseId": 17,
-    "text": "Og nå, brødre, jeg vet at dere handlet i uvitenhet, slik også deres ledere gjorde."
+    "text": "Og nå, brødre: Jeg vet at dere handlet i uvitenhet, slik lederne deres også gjorde.",
+    "versions": [
+      {
+        "text": "Og nå, brødre, jeg vet at dere handlet i uvitenhet, slik også deres ledere gjorde.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«slik også deres ledere gjorde» og «slik lederne deres også gjorde» er like dekkende og like gode.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 44,
@@ -196,11 +230,18 @@
     "bookId": 44,
     "chapterId": 3,
     "verseId": 20,
-    "text": "Da skal det komme tider med forfriskning fra Herrens ansikt, og han skal sende den Messias som er bestemt for dere, Jesus.",
+    "text": "Da kan det komme tider med lindring fra Herrens ansikt, og han kan sende den Messias som er utpekt for dere, Jesus.",
     "versions": [
       {
         "text": "Da skal det komme tider med lindring fra Herrens ansikt, og han skal sende den Messias som er bestemt for dere, Jesus.",
         "explanation": "Gresk 'ἀναψύξεως' betyr mer 'forfriskelse/gjenopplivning' enn bare 'lindring'. Det har en sterkere betydning av åndelig fornyelse."
+      },
+      {
+        "text": "Da skal det komme tider med forfriskning fra Herrens ansikt, og han skal sende den Messias som er bestemt for dere, Jesus.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Da kan det komme» ligger nærmere hensikten i ὅπως ἄν enn løftet «Da skal det komme», og «lindring» er mer treffende enn «forfriskning».",
+        "alternative": false
       }
     ]
   },
@@ -239,13 +280,20 @@
     "bookId": 44,
     "chapterId": 3,
     "verseId": 23,
-    "text": "Hver sjel som ikke hører på denne profeten, skal utryddes fra folket.'",
+    "text": "Men enhver som ikke hører på den profeten, skal utryddes fra folket.'",
     "versions": [
       {
         "text": "Og det skal skje at hver sjel som ikke hører på denne profeten, skal utryddes fra folket.'",
         "type": "grammar",
         "severity": "minor",
         "explanation": "'Og det skal skje at' er en mulig gjengivelse av ἔσται δέ, men den greske konstruksjonen er mer direkte: 'Enhver sjel som ikke hører... skal utryddes.' Formulering med 'Det skal skje at' er litt tungt. Alternativt kan det beholdes, men det er en stilistisk vurdering."
+      },
+      {
+        "text": "Hver sjel som ikke hører på denne profeten, skal utryddes fra folket.'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Men enhver» og «den profeten» gjengir δέ og ἐκείνου, mens «denne profeten» forskyver pekeordet og «men» mangler.",
+        "alternative": false
       }
     ]
   },
