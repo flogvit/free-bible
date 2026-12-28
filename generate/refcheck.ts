@@ -53,14 +53,14 @@ export function romanToArabic(s: string): string {
 // Ordered: each pattern removes what it matched, so a page number is not counted again
 // as a plain number.
 const PATTERNS: [RefKind, RegExp][] = [
-    ['section', /(?:§|\$\.)\s*(\d+[a-z]?)(?![a-z])/g],   // «$.277» is how the K&D OCR reads §
+    ['section', /(?:§|\$\.|\bsect\.)\s*(\d+[a-z]?)(?![a-z])/g],   // «$.277» is how the K&D OCR reads §
     // A cue word starts a word: JavaScript's \b sees æ, ø, å and the apostrophe as word ends, so «løs. 2» and
     // «God's. 2» would read as page 2 (#163: 8 of 16 stuck units).
     // «s.» after a number is shillings («353 l. 11 s. 10 1/2 d.»), not a page (#173: 1 Kings 16).
     ['page', /(?<![\p{L}\p{N}'’])(?:pp?\.|pag\.|page\.?|(?<!\d\s*)s\.|(?<!(?:left|right|venstre|høyre)\s)side|sidene)\s*(\d+)/giu],
     // A Roman numeral only after a cue word that takes one: after «kapittel» an «i» is the preposition («et kapittel i
     // Kongebøkene»), and a rendering writes its chapter numbers in Arabic (#173: Ruth 2 and 2 Chronicles 9).
-    ['chapter', /(?<![\p{L}\p{N}'’])(?:(?:ch\.|chap\.|c\.|cap\.|kap\.)\s*([ivxlc]+(?![\p{L}\p{N}])|\d+)|kapittel\s*(\d+))/giu],
+    ['chapter', /(?<![\p{L}\p{N}'’])(?:(?:ch[.,]|chap[.,]|c\.|cap[.,]|kap\.)\s*([ivxlc]+(?![\p{L}\p{N}])|\d+)|kapittel\s*(\d+))/giu],
     ['pair', /(?<!\d)(\d{1,3})\s*[:,]\s*(\d{1,3})(?!\d)/g],
     ['number', /\d+/g],
 ];
@@ -107,7 +107,11 @@ export function referenceProblems(source: string, rendering: string): RefProblem
     const problems: RefProblem[] = [];
     for (const kind of KINDS) {
         const missing = diff(a.get(kind), b.get(kind));
-        const extra = diff(b.get(kind), a.get(kind)).filter(k => kind !== 'chapter' || !ordinals.has(k));
+        const extra = diff(b.get(kind), a.get(kind))
+            .filter(k => kind !== 'chapter' || !ordinals.has(k))
+            // Some verse numbers stand unmarked in the source («3 And God said») and are marked in the rendering
+            // (#163: ten units from Matthew to Acts, each reviewed four times and passed each time).
+            .filter(k => kind !== 'verse' || !a.get('number')?.has(k));
         if (missing.length || extra.length) problems.push({kind, blocking: BLOCKING.has(kind), missing, extra});
     }
     return problems;

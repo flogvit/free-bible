@@ -73,3 +73,11 @@ test('a chapter named by its ordinal, and a side that is not a page (#163: Ezeki
     expect(blocking('to lie on his left side 390 <i>days</i>', 'ligge på venstre side i 390 <i>dager</i>')).toEqual([]);
     expect(blocking('see p. 329', 'se s. 392')).toEqual(['page']);
 });
+
+test('a verse number that stands unmarked in the source may be marked in the rendering (#163: Matthew to Acts)', () => {
+    expect(blocking('<sup>22</sup> Jesus said, 23 And they shall kill him', '<sup>22</sup> sa Jesus, <sup>23</sup> og de skal drepe ham')).toEqual([]);
+    expect(blocking('<sup>22</sup> Jesus said, 23 And they shall kill him', '<sup>22</sup> sa Jesus, <sup>24</sup> og de skal drepe ham')).toEqual(['verse']);
+    expect(blocking('Tertullian, Apol. cap, 39', 'Tertullian, Apol. kap. 39')).toEqual([]);
+    expect(blocking('Hist. l. 1, sect. 3, 43', 'Hist. bok 1, § 3, 43')).toEqual([]);
+    expect(blocking('Hist. l. 1, sect. 3, 43', 'Hist. bok 1, § 4, 43')).toEqual(['section']);
+});
