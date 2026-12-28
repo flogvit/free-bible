@@ -57,6 +57,7 @@ const READ: Array<[id: string, book: number, own: string, osnb: string]> = [
   ['english_kj', 47, '13:12', '13:12'], ['english_kj', 47, '13:13', '13:12'], ['english_kj', 47, '13:14', '13:13'],
   ['nb88_nb', 44, '19:40', '19:40'], ['nb88_nb', 44, '19:41', '19:40'],
   ['english_kj', 19, '51:1', '51:3'], ['english_kj', 19, '20:1', '20:2'], ['english_kj', 39, '4:1', '3:19'],
+  ['hebrew', 16, '10:1', '10:1'], ['hebrew', 16, '10:2', '10:2'], ['hebrew', 16, '10:40', '10:40'],
   ['norwegian1921', 19, '3:2', '3:2'], ['norwegian1921', 18, '40:1', '40:6'],
 ];
 
@@ -70,4 +71,28 @@ describe('verses read against the text', () => {
       for (const ref of refs) expect(new CrossMapper(osnb, mapper).places(ref)).toContain(at(own));
     });
   }
+});
+
+describe('the text of a verse at every verse it stands in', () => {
+  const divide = (id: string, own: [number, number, number], text: string) =>
+    new CrossMapper(new UkvnMapper(loadUkvnMapping(id)), osnb).divide(ukvnEncode(...own), text).map((p) => [ukvnFormat(p.tkvn), p.text]);
+
+  it('is divided at its sentences', () => {
+    expect(divide('dnb30', [19, 4, 8], 'Du har gitt mig glede i mitt hjerte. I fred vil jeg både legge mig ned og sove inn.').map(([, text]) => text))
+      .toEqual(['Du har gitt mig glede i mitt hjerte.', 'I fred vil jeg både legge mig ned og sove inn.']);
+  });
+
+  it('one sentence stays in the verse with its own number', () => {
+    const beast = 'And I stood upon the sand of the sea, and saw a beast rise up out of the sea.';
+    const at = divide('kjv', [66, 13, 1], beast);
+    expect(at.map(([, text]) => text)).toEqual(['', beast]);
+    expect(at[1]![0]).toBe(ukvnFormat(ukvnEncode(66, 13, 1)));
+  });
+
+  it('several verses printed as one stay together unless there is one sentence for each', () => {
+    const micah = 'Mache dich auf! Denn ich werde dein Horn zu Eisen machen. Nun dränge dich zusammen.';
+    expect(divide('elberfelder_1871', [33, 4, 13], micah).map(([, t]) => t)).toEqual([micah, '']);
+    const text = 'Es ist ein Schuldopfer. Und Jehova redete zu Mose und sprach: Wenn jemand sündigt';
+    expect(divide('elberfelder_1871', [3, 5, 19], text).filter(([, t]) => t)).toEqual([[ukvnFormat(ukvnEncode(3, 5, 19)), text]]);
+  });
 });
