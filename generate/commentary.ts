@@ -341,7 +341,9 @@ Formatet:
 - <ref osisRef="…">…</ref>: osisRef står nøyaktig som i kilden. Teksten inni skrives som norsk henvisning (John iii. 21 → Joh 3,21; Eccles. 12. 13 → Fork 12,13; v. 14, 15 → v. 14–15).
 - Bibelteksten som innleder et avsnitt (King James-sitatet med <sup>versnumre</sup>) gjengis på norsk nær King James-ordlyden, fordi kommentaren drøfter nettopp de ordene.
 - Henvisninger til andre verk beholder alle tall og bokstaver (§ 3, p. 329 → s. 329, cap. 18 → kap. 18, l. 4 → bok 4). Ingen henvisning legges til.
-- Latinske, greske og hebraiske ord og sitater står som i kilden.`;
+- Latinske, greske og hebraiske ord og sitater står som i kilden.
+
+Ord som har gitt feil mening før: «undo» er å gjøre ugjort eller oppheve, aldri «gjøre om igjen» (det er å gjenta). «Bones» er knokler, ikke «bein» der det kan leses som legger og føtter. «His generation» er samtiden, ikke «hans slekt».`;
 
 const numbered = (ps: string[]) => ps.map((p, i) => `[${i + 1}] ${p}`).join('\n\n');
 
