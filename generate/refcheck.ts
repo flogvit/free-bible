@@ -57,7 +57,7 @@ const PATTERNS: [RefKind, RegExp][] = [
     // A cue word starts a word: JavaScript's \b sees æ, ø, å and the apostrophe as word ends, so «løs. 2» and
     // «God's. 2» would read as page 2 (#163: 8 of 16 stuck units).
     // «s.» after a number is shillings («353 l. 11 s. 10 1/2 d.»), not a page (#173: 1 Kings 16).
-    ['page', /(?<![\p{L}\p{N}'’])(?:pp?\.|pag\.|page\.?|(?<!\d\s*)s\.|side|sidene)\s*(\d+)/giu],
+    ['page', /(?<![\p{L}\p{N}'’])(?:pp?\.|pag\.|page\.?|(?<!\d\s*)s\.|(?<!(?:left|right|venstre|høyre)\s)side|sidene)\s*(\d+)/giu],
     // A Roman numeral only after a cue word that takes one: after «kapittel» an «i» is the preposition («et kapittel i
     // Kongebøkene»), and a rendering writes its chapter numbers in Arabic (#173: Ruth 2 and 2 Chronicles 9).
     ['chapter', /(?<![\p{L}\p{N}'’])(?:(?:ch\.|chap\.|c\.|cap\.|kap\.)\s*([ivxlc]+(?![\p{L}\p{N}])|\d+)|kapittel\s*(\d+))/giu],
@@ -102,10 +102,12 @@ function diff(a: Map<string, number> | undefined, b: Map<string, number> | undef
 /** Every kind where source and rendering disagree. Empty when the references match. */
 export function referenceProblems(source: string, rendering: string): RefProblem[] {
     const a = collect(source), b = collect(rendering);
+    // «that of the 17th» is «kapittel 17» in a rendering: the source names the chapter by its ordinal (#163: Ezekiel 8, 19).
+    const ordinals = new Set([...source.matchAll(/\b(\d+)(?:st|nd|rd|th)\b/g)].map(m => m[1]));
     const problems: RefProblem[] = [];
     for (const kind of KINDS) {
         const missing = diff(a.get(kind), b.get(kind));
-        const extra = diff(b.get(kind), a.get(kind));
+        const extra = diff(b.get(kind), a.get(kind)).filter(k => kind !== 'chapter' || !ordinals.has(k));
         if (missing.length || extra.length) problems.push({kind, blocking: BLOCKING.has(kind), missing, extra});
     }
     return problems;

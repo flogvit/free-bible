@@ -65,3 +65,11 @@ test('romanToArabic', () => {
     expect(['iii', 'iv', 'xxix', 'xl', 'cl', '12', 'word'].map(romanToArabic))
         .toEqual(['3', '4', '29', '40', '150', '12', 'word']);
 });
+
+test('a chapter named by its ordinal, and a side that is not a page (#163: Ezekiel 4, 8 and 19)', () => {
+    expect(blocking('continued to the close of the 11th chapter.', 'fortsetter til slutten av kapittel 11.')).toEqual([]);
+    expect(blocking('the same with that of the 17th, to foretel', 'samme sikte som kapittel 17: å forutsi')).toEqual([]);
+    expect(blocking('the same with that of the 17th, to foretel', 'samme sikte som kapittel 18: å forutsi')).toEqual(['chapter']);
+    expect(blocking('to lie on his left side 390 <i>days</i>', 'ligge på venstre side i 390 <i>dager</i>')).toEqual([]);
+    expect(blocking('see p. 329', 'se s. 392')).toEqual(['page']);
+});
