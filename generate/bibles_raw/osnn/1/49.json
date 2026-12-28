@@ -90,13 +90,31 @@
     "bookId": 1,
     "chapterId": 49,
     "verseId": 8,
-    "text": "Juda, deg skal brørne dine prisa! Handa di skal vera på nakken til fiendane dine, sønene til far din skal bøya seg for deg."
+    "text": "Juda, deg skal brørne dine prisa! Handa di skal liggja på nakken til fiendane dine, sønene til far din skal bøya seg for deg.",
+    "versions": [
+      {
+        "text": "Juda, deg skal brørne dine prisa! Handa di skal vera på nakken til fiendane dine, sønene til far din skal bøya seg for deg.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Hebraisken har ikkje noko verb her, så «skal vera på nakken» og «skal liggja på nakken» er like dekkjande.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 1,
     "chapterId": 49,
     "verseId": 9,
-    "text": "Juda er ei ung løve. Frå byttet har du stige opp, son min. Han legg seg ned og kviler som ei løve, som ei løvinne – kven vågar å vekkja han?"
+    "text": "Juda er ein løveunge. Frå byttet har du stige opp, son min. Han legg seg ned og kviler som ei løve, som ei løvinne – kven vil jaga han opp?",
+    "versions": [
+      {
+        "text": "Juda er ei ung løve. Frå byttet har du stige opp, son min. Han legg seg ned og kviler som ei løve, som ei løvinne – kven vågar å vekkja han?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Løveunge» svarar til גור אריה, medan «ung løve» gjer dyret eldre og «vågar» er lagt til.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -136,11 +154,18 @@
     "bookId": 1,
     "chapterId": 49,
     "verseId": 12,
-    "text": "Augene hans er mørkare enn vin, og tennene kvitare enn mjølk.",
+    "text": "Auga hans er mørke av vin, og tennene er kvite av mjølk.",
     "versions": [
       {
         "text": "Augene er mørkare enn vin, og tennene kvitare enn mjølk.",
         "explanation": "Det manglar eit pronomen «hans» for å knyta verset til Juda som blir omtala i konteksten."
+      },
+      {
+        "text": "Augene hans er mørkare enn vin, og tennene kvitare enn mjølk.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Endringa er rett i innhald, men «augene» er ikkje gyldig nynorsk; det heiter «auga».",
+        "alternative": true
       }
     ]
   },
@@ -166,7 +191,16 @@
     "bookId": 1,
     "chapterId": 49,
     "verseId": 15,
-    "text": "Han såg at kvila var god og at landet var fagert. Då bøygde han ryggen til å bera og vart ein træl under tvangsarbeid."
+    "text": "Han såg at kvilestaden var god, og at landet var fagert. Då bøygde han skuldra for å bera og vart ein træl under tvangsarbeid.",
+    "versions": [
+      {
+        "text": "Han såg at kvila var god og at landet var fagert. Då bøygde han ryggen til å bera og vart ein træl under tvangsarbeid.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Endringa er god, men det manglar komma mellom dei to at-setningane.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -214,7 +248,16 @@
     "bookId": 1,
     "chapterId": 49,
     "verseId": 21,
-    "text": "Naftali er ei hind som spring fritt, han talar vakre ord."
+    "text": "Naftali er ei hind som er sett fri, han kjem med vakre ord.",
+    "versions": [
+      {
+        "text": "Naftali er ei hind som spring fritt, han talar vakre ord.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Det passive שלוחה tyder sleppt laus, som «er sett fri» får fram, medan «spring fritt» gjer det om til ei rørsle.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -296,7 +339,16 @@
     "bookId": 1,
     "chapterId": 49,
     "verseId": 29,
-    "text": "Så gav han dei denne ordren: «Eg skal no samlast til folket mitt. Grav meg ned hos fedrane mine, i hòla på marka til hetitten Efron,"
+    "text": "Så gav han dei eit påbod og sa til dei: «Eg skal samlast til folket mitt. Gravlegg meg hos fedrane mine, i hòla på marka til hetitten Efron,",
+    "versions": [
+      {
+        "text": "Så gav han dei denne ordren: «Eg skal no samlast til folket mitt. Grav meg ned hos fedrane mine, i hòla på marka til hetitten Efron,",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Og sa til dei» gjev att ויאמר אלהם, medan «denne ordren» utelèt det og «no» er lagt til.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -314,7 +366,7 @@
     "bookId": 1,
     "chapterId": 49,
     "verseId": 32,
-    "text": "Marka og hòla der vart kjøpte frå hetittane.»",
+    "text": "Marka og hòla som ligg der, vart kjøpte frå hetittane.»",
     "versions": [
       {
         "text": "Marka og hòla der vart kjøpt frå hetittane.»",
@@ -322,6 +374,13 @@
         "severity": "minor",
         "explanation": "Det stod «vart kjøpt», men subjektet «Marka og hòla» er fleirtal. På nynorsk skal partisippet då bøyast: «vart kjøpte».",
         "alternative": false
+      },
+      {
+        "text": "Marka og hòla der vart kjøpte frå hetittane.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Hòla som ligg der» og «hòla der» gjev att אשר בו like godt, og resten er likt.",
+        "alternative": true
       }
     ]
   },

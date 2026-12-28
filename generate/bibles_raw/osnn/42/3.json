@@ -37,13 +37,31 @@
     "bookId": 42,
     "chapterId": 3,
     "verseId": 4,
-    "text": "slik det står skrive i boka med orda til profeten Jesaja: «Ei røyst ropar i øydemarka: Førebu vegen for Herren, gjer stigane hans rette!"
+    "text": "slik det står skrive i boka med orda til profeten Jesaja: «Røysta til ein som ropar i øydemarka: Førebu vegen for Herren, gjer stigane hans rette!",
+    "versions": [
+      {
+        "text": "slik det står skrive i boka med orda til profeten Jesaja: «Ei røyst ropar i øydemarka: Førebu vegen for Herren, gjer stigane hans rette!",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Røysta til ein som ropar» gjev att genitiven φωνὴ βοῶντος, medan «Ei røyst ropar» gjer røysta sjølv til den som ropar.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
     "chapterId": 3,
     "verseId": 5,
-    "text": "Kvar dal skal fyllast, kvart fjell og kvar haug skal jamnast ut. Det krokete skal bli rett, og dei ujamne vegane skal bli slette."
+    "text": "Kvar dal skal fyllast, kvart fjell og kvar haug skal senkast. Det krokete skal bli rett, og dei ujamne vegane skal bli slette.",
+    "versions": [
+      {
+        "text": "Kvar dal skal fyllast, kvart fjell og kvar haug skal jamnast ut. Det krokete skal bli rett, og dei ujamne vegane skal bli slette.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«senkast» svarar til ταπεινωθήσεται (gjerast låg), medan «jamnast ut» flyttar biletet frå å bli låg til å bli jamn.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -55,13 +73,20 @@
     "bookId": 42,
     "chapterId": 3,
     "verseId": 7,
-    "text": "Han sa til folkemengda som kom ut for å bli døypt av han: «De ormeyngel! Kven har lært dykk å flykte frå den komande vreiden?",
+    "text": "Han sa då til folkemengda som kom ut for å bli døypt av han: «De ormeyngel! Kven har vist dykk korleis de kan flykte frå den komande vreiden?",
     "versions": [
       {
         "text": "Han sa til folkemengda som kom ut for å bli døypte av han: «De ormeyngel! Kven har lært dykk å flykte frå den komande vreiden?",
         "type": "grammar",
         "severity": "minor",
         "explanation": "«Folkemengda» er eintal, men «døypte» i «bli døypte» er fleirtal. Partisippet skal stå i eintal: «døypt», slik som i vers 21.",
+        "alternative": false
+      },
+      {
+        "text": "Han sa til folkemengda som kom ut for å bli døypt av han: «De ormeyngel! Kven har lært dykk å flykte frå den komande vreiden?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«sa då» og «vist dykk» gjev att οὖν og ὑπέδειξεν, medan den andre manglar «då» og har det mindre presise «lært dykk».",
         "alternative": false
       }
     ]
@@ -145,13 +170,20 @@
     "bookId": 42,
     "chapterId": 3,
     "verseId": 16,
-    "text": "Johannes svara og sa til alle: «Eg døyper dykk med vatn. Men det kjem ein som er sterkare enn meg. Eg er ikkje eingong verdig til å løyse sandalreima hans. Han skal døype dykk med Den heilage ande og eld.",
+    "text": "Johannes svara og sa til alle: «Eg døyper dykk med vatn. Men det kjem ein som er sterkare enn meg. Eg er ikkje verdig til å løysa sandalreima hans. Han skal døype dykk med Den heilage ande og eld.",
     "versions": [
       {
         "text": "Johannes svara og sa til alle: «Eg døyper dykk med vatn. Men det kjem ein som er sterkare enn meg. Eg er ikkje eingong verdig til å løyse sandalreima hans. Han skal døype dykk med Den Heilage Ande og eld.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "«Den Heilage Ande» hadde stor forbokstav i alle orda. I norske namn med fleire ord skal berre det første ordet ha stor forbokstav: «Den heilage ande».",
+        "alternative": false
+      },
+      {
+        "text": "Johannes svara og sa til alle: «Eg døyper dykk med vatn. Men det kjem ein som er sterkare enn meg. Eg er ikkje eingong verdig til å løyse sandalreima hans. Han skal døype dykk med Den heilage ande og eld.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«ikkje eingong verdig» legg til ei forsterking som ikkje står i οὐκ εἰμὶ ἱκανός, medan «ikkje verdig» er nøyaktig.",
         "alternative": false
       }
     ]
@@ -178,7 +210,16 @@
     "bookId": 42,
     "chapterId": 3,
     "verseId": 20,
-    "text": "la dette til alt det andre: Han kasta Johannes i fengsel."
+    "text": "la også dette til alt det andre: Han kasta Johannes i fengsel.",
+    "versions": [
+      {
+        "text": "la dette til alt det andre: Han kasta Johannes i fengsel.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«også dette» gjev att καὶ τοῦτο, medan berre «dette» lèt καί falle bort.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,

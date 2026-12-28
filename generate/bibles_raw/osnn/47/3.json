@@ -52,13 +52,20 @@
     "bookId": 47,
     "chapterId": 3,
     "verseId": 5,
-    "text": "Ikkje at vi av oss sjølve er dugelege til å tenkja ut noko, som om det kom frå oss sjølve, men dugleiken vår er frå Gud.",
+    "text": "Ikkje at vi av oss sjølve er dugelege til å tenkja ut noko som om det kom frå oss sjølve. Nei, dugleiken vår kjem frå Gud.",
     "versions": [
       {
         "text": "Ikkje at vi av oss sjølve er dugelege til å tenkja ut noko som om det kom frå oss sjølve, men dugleiken vår er frå Gud.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Det manglar eit komma før 'som om det kom frå oss sjølve'. Leddet er ein samanlikningssetning som bør skiljast ut med komma for betre lesbarheit og grammatisk klarheit."
+      },
+      {
+        "text": "Ikkje at vi av oss sjølve er dugelege til å tenkja ut noko, som om det kom frå oss sjølve, men dugleiken vår er frå Gud.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «men dugleiken vår er frå Gud» og «Nei, dugleiken vår kjem frå Gud» gjev att motsetnaden i ἀλλʼ rett og på god nynorsk.",
+        "alternative": true
       }
     ]
   },
@@ -128,7 +135,16 @@
     "bookId": 47,
     "chapterId": 3,
     "verseId": 13,
-    "text": "Vi gjer ikkje som Moses, som la eit slør over andletet sitt, så Israels born ikkje skulle sjå enden på det som skulle bli borte."
+    "text": "Vi gjer ikkje som Moses, som la eit slør over andletet sitt, så Israels born ikkje skulle festa blikket på enden av det som var i ferd med å bli borte.",
+    "versions": [
+      {
+        "text": "Vi gjer ikkje som Moses, som la eit slør over andletet sitt, så Israels born ikkje skulle sjå enden på det som skulle bli borte.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«festa blikket på» gjev att ἀτενίσαι og «var i ferd med å bli borte» det pågåande i καταργουμένου, medan «sjå enden på» og «skulle bli borte» veiknar og forskyv dette.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 47,
@@ -164,13 +180,20 @@
     "bookId": 47,
     "chapterId": 3,
     "verseId": 18,
-    "text": "Men vi alle, som med avdekt andlet ser Herrens herlegdom som i ein spegel, blir omdanna til det same biletet, frå herlegdom til herlegdom, som av Herren, som er Anden.",
+    "text": "Men vi alle ser med avdekt andlet Herrens herlegdom som i ein spegel, og vi blir omdanna til det same biletet, frå herlegdom til herlegdom, slik det kjem frå Herren, som er Anden.",
     "versions": [
       {
         "text": "Men vi alle, som med utslørt andlet ser Herrens herlegdom som i ein spegel, blir omdanna til det same biletet, frå herlegdom til herlegdom, som frå Herren, som er Anden.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'Utslørt' er uvanleg og kan verka forvirrande. Det greske 'ἀνακεκαλυμμένῳ' tyder 'avdekt/utan slør', og 'avdekt' er meir naturleg og knytt til slørmotivet i kapitlet. I tillegg er 'ἀπὸ κυρίου' betre omsett med 'av Herren' (det er Herren som verkar omdanninga)."
+      },
+      {
+        "text": "Men vi alle, som med avdekt andlet ser Herrens herlegdom som i ein spegel, blir omdanna til det same biletet, frå herlegdom til herlegdom, som av Herren, som er Anden.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«slik det kjem frå Herren, som er Anden» gjev klår meining, medan «som av Herren, som er Anden» er knudrete og kan lesast som «liksom av Herren».",
+        "alternative": true
       }
     ]
   }

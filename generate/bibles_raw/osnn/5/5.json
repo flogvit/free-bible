@@ -3,13 +3,20 @@
     "bookId": 5,
     "chapterId": 5,
     "verseId": 1,
-    "text": "Moses kalla saman heile Israel og sa til dei: «Høyr, Israel! Dei forskriftene og lovane som eg legg fram for dykk i dag, skal de læra og vera nøye med å følgja.",
+    "text": "Moses kalla saman heile Israel og sa til dei: «Høyr, Israel, dei forskriftene og lovene som eg kunngjer for dykk i dag. Lær dei, og ver nøye med å følgja dei.",
     "versions": [
       {
         "text": "Moses kalla saman heile Israel og sa til dei: «Høyr, Israel! Dei forskriftene og lovane som eg talar til dykk i dag, skal de læra og vera nøye med å følgja.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Det hebraiske «דֹּבֵר בְּאָזְנֵיכֶם» tyder bokstaveleg «talar i øyra dykkar», dvs. legg fram for dykk/kunngjer for dykk. «Talar til dykk» er akseptabelt, men «legg fram for dykk» fangar betre nyansen av at det er tale direkte retta til øyra deira. Dette er eit mindre forslag."
+      },
+      {
+        "text": "Moses kalla saman heile Israel og sa til dei: «Høyr, Israel! Dei forskriftene og lovane som eg legg fram for dykk i dag, skal de læra og vera nøye med å følgja.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Setningsbygnaden er god, men rett bunden fleirtalsform er «lovene», ikkje «lovane».",
+        "alternative": false
       }
     ]
   },
@@ -23,7 +30,16 @@
     "bookId": 5,
     "chapterId": 5,
     "verseId": 3,
-    "text": "Det var ikkje med fedrane våre Herren gjorde denne pakta, men med oss, vi som er her i dag, alle som lever."
+    "text": "Det var ikkje med fedrane våre Herren gjorde denne pakta, men med oss, vi som er her i dag, alle vi som lever.",
+    "versions": [
+      {
+        "text": "Det var ikkje med fedrane våre Herren gjorde denne pakta, men med oss, vi som er her i dag, alle som lever.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«alle vi som lever» får med «vi» i כֻּלָּנוּ, medan «alle som lever» kan lesast som alle levande menneske.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 5,
@@ -65,13 +81,22 @@
     "bookId": 5,
     "chapterId": 5,
     "verseId": 8,
-    "text": "Du skal ikkje laga deg noko gudebilete, inga etterlikning av det som er oppe i himmelen, eller nede på jorda, eller i vatnet under jorda."
+    "text": "Du skal ikkje laga deg noko gudebilete eller noka avbilding av det som er oppe i himmelen eller nede på jorda eller i vatnet under jorda.",
+    "versions": [
+      {
+        "text": "Du skal ikkje laga deg noko gudebilete, inga etterlikning av det som er oppe i himmelen, eller nede på jorda, eller i vatnet under jorda.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«ikkje ... noko gudebilete eller noka avbilding» er ryddig nynorsk, medan «ikkje ... inga etterlikning» blandar nektingane og «etterlikning» høver dårlegare for תְּמוּנָה.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 5,
     "chapterId": 5,
     "verseId": 9,
-    "text": "Du skal ikkje bøya deg for dei og ikkje tena dei. For eg, Herren din Gud, er ein nidkjær Gud som let straffa for synda til fedrane koma over borna og over tredje og fjerde ledd, når dei hatar meg,",
+    "text": "Du skal ikkje bøya deg for dei og ikkje tena dei. For eg, Herren din Gud, er ein nidkjær Gud som lèt synda til fedrane ramma borna og tredje og fjerde ledd av dei som hatar meg,",
     "versions": [
       {
         "text": "Du skal ikkje bøya deg for dei og ikkje tena dei. For eg, Herren din Gud, er ein nidkjær Gud som straffar borna for synda til fedrane i tredje og fjerde ledd, når dei hatar meg,",
@@ -82,6 +107,13 @@
         "type": "error",
         "severity": "major",
         "explanation": "«over borna i tredje og fjerde ledd» avgrensa straffa til etterkomarane i tredje og fjerde ledd. Grunnteksten nemner borna sjølve og i tillegg tredje og fjerde ledd.",
+        "alternative": false
+      },
+      {
+        "text": "Du skal ikkje bøya deg for dei og ikkje tena dei. For eg, Herren din Gud, er ein nidkjær Gud som let straffa for synda til fedrane koma over borna og over tredje og fjerde ledd, når dei hatar meg,",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«av dei som hatar meg» gjev att לְשֹׂנְאָי beint fram, medan «når dei hatar meg» legg til eit vilkår som ikkje står der.",
         "alternative": false
       }
     ]
@@ -218,7 +250,16 @@
     "bookId": 5,
     "chapterId": 5,
     "verseId": 27,
-    "text": "Gå du fram og høyr alt det Herren vår Gud seier. Så kan du fortelja oss alt det Herren vår Gud seier til deg, og vi skal høyra og gjera etter det.'"
+    "text": "Gå du fram og høyr alt det Herren vår Gud seier. Så skal du fortelja oss alt det Herren vår Gud seier til deg, og vi skal høyra og gjera etter det.'",
+    "versions": [
+      {
+        "text": "Gå du fram og høyr alt det Herren vår Gud seier. Så kan du fortelja oss alt det Herren vår Gud seier til deg, og vi skal høyra og gjera etter det.'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Så skal du fortelja oss» gjev att oppmodinga i וְאַתְּ תְּדַבֵּר, medan «Så kan du» veikjer henne til ei moglegheit.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 5,
@@ -248,7 +289,16 @@
     "bookId": 5,
     "chapterId": 5,
     "verseId": 32,
-    "text": "Ver nøye med å gjera det Herren dykkar Gud har pålagt dykk. Vik ikkje av, korkje til høgre eller venstre."
+    "text": "Ver nøye med å gjera slik Herren dykkar Gud har pålagt dykk. Vik ikkje av til høgre eller til venstre.",
+    "versions": [
+      {
+        "text": "Ver nøye med å gjera det Herren dykkar Gud har pålagt dykk. Vik ikkje av, korkje til høgre eller venstre.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«slik Herren dykkar Gud har pålagt» svarar til כַּאֲשֶׁר, og «ikkje av til høgre eller til venstre» er enklare enn dobbeltnektinga «ikkje av, korkje».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 5,

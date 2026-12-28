@@ -18,19 +18,35 @@
     "bookId": 40,
     "chapterId": 25,
     "verseId": 2,
-    "text": "Fem av dei var uforstandige, og fem var kloke."
+    "text": "Fem av dei var uvituge, og fem var kloke.",
+    "versions": [
+      {
+        "text": "Fem av dei var uforstandige, og fem var kloke.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «uvituge» og «uforstandige» gjev att μωραὶ rett og er brukande nynorsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
     "chapterId": 25,
     "verseId": 3,
-    "text": "Dei uvituge tok lampene sine, men tok ikkje med seg olje.",
+    "text": "For dei uvituge tok lampene sine, men tok ikkje med seg olje.",
     "versions": [
       {
         "text": "Dei uforstandige tok lampane sine, men tok ikkje med seg olje.",
         "type": "grammar",
         "severity": "major",
         "explanation": "«lampane» er feil bøying; rett form er «lampene».",
+        "alternative": false
+      },
+      {
+        "text": "Dei uvituge tok lampene sine, men tok ikkje med seg olje.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For» gjev att γὰρ, som grunngjev det førre verset, medan «Dei uvituge tok» utelèt bindeordet.",
         "alternative": false
       }
     ]
@@ -39,7 +55,7 @@
     "bookId": 40,
     "chapterId": 25,
     "verseId": 4,
-    "text": "Men dei kloke tok med seg olje i kanner saman med lampene sine.",
+    "text": "Men dei kloke tok med seg olje i krukker saman med lampene sine.",
     "versions": [
       {
         "text": "Men dei kloke tok med seg olje i kanner saman med lampane sine.",
@@ -47,6 +63,13 @@
         "severity": "major",
         "explanation": "«lampane» er feil bøying; rett form er «lampene».",
         "alternative": false
+      },
+      {
+        "text": "Men dei kloke tok med seg olje i kanner saman med lampene sine.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "ἀγγείοις er eit allment ord for behaldarar, og både «krukker» og «kanner» dekkjer det.",
+        "alternative": true
       }
     ]
   },
@@ -103,7 +126,16 @@
     "bookId": 40,
     "chapterId": 25,
     "verseId": 9,
-    "text": "Men dei kloke svara: 'Nei, det vil ikkje rekkja til både oss og dykk. Gå heller til dei som sel, og kjøp til dykk sjølve.'"
+    "text": "Men dei kloke svara: 'Det rekk nok ikkje til både oss og dykk. Gå heller til dei som sel, og kjøp til dykk sjølve.'",
+    "versions": [
+      {
+        "text": "Men dei kloke svara: 'Nei, det vil ikkje rekkja til både oss og dykk. Gå heller til dei som sel, og kjøp til dykk sjølve.'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Det rekk nok ikkje» fangar det varsame i Μήποτε, medan «Nei, det vil ikkje rekkja» legg til eit nei og gjer utsegna bastant.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -153,7 +185,16 @@
     "bookId": 40,
     "chapterId": 25,
     "verseId": 16,
-    "text": "Han som hadde fått fem talentar, gjekk straks bort og dreiv handel med dei og tente fem talentar til."
+    "text": "Han som hadde fått fem talentar, gjekk straks av stad, dreiv handel med dei og tente fem til.",
+    "versions": [
+      {
+        "text": "Han som hadde fått fem talentar, gjekk straks bort og dreiv handel med dei og tente fem talentar til.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«gjekk straks av stad, dreiv handel med dei og tente fem til» følgjer ἄλλα πέντε og flyt betre enn «og … og tente fem talentar til».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -173,7 +214,16 @@
     "bookId": 40,
     "chapterId": 25,
     "verseId": 18,
-    "text": "Men han som hadde fått éin talent, gjekk bort og grov eit hol i jorda og gøymde pengane til herren sin."
+    "text": "Men han som hadde fått éin talent, gjekk bort, grov i jorda og gøymde pengane til herren sin.",
+    "versions": [
+      {
+        "text": "Men han som hadde fått éin talent, gjekk bort og grov eit hol i jorda og gøymde pengane til herren sin.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«grov i jorda» svarar til ὤρυξεν γῆν, medan «eit hol» er lagt til og gjev ei tung rekkje med «og».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -191,31 +241,76 @@
     "bookId": 40,
     "chapterId": 25,
     "verseId": 20,
-    "text": "Han som hadde fått fem talentar, kom fram og bar fram fem talentar til og sa: 'Herre, du gav meg fem talentar. Sjå, eg har tent fem talentar til.'"
+    "text": "Han som hadde fått fem talentar, kom fram med fem talentar til og sa: 'Herre, du overlét meg fem talentar. Sjå, eg har tent fem til.'",
+    "versions": [
+      {
+        "text": "Han som hadde fått fem talentar, kom fram og bar fram fem talentar til og sa: 'Herre, du gav meg fem talentar. Sjå, eg har tent fem talentar til.'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«overlét meg» treffer παρέδωκας presist, medan «gav meg» mistar at pengane var overlatne i forvaring.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
     "chapterId": 25,
     "verseId": 21,
-    "text": "Herren hans sa til han: 'Godt gjort, du gode og trufaste tenar! Du har vore tru i det små, eg vil setja deg over mykje. Kom inn til gleda hos herren din!'"
+    "text": "Herren hans sa til han: 'Godt gjort, du gode og trufaste tenar! Du har vore tru i det små, eg vil setja deg over mykje. Kom inn i gleda til herren din!'",
+    "versions": [
+      {
+        "text": "Herren hans sa til han: 'Godt gjort, du gode og trufaste tenar! Du har vore tru i det små, eg vil setja deg over mykje. Kom inn til gleda hos herren din!'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«inn i gleda til herren din» følgjer εἰς τὴν χαρὰν τοῦ κυρίου σου, medan «gleda hos herren din» gjer herren si glede til ei glede heime hos han.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
     "chapterId": 25,
     "verseId": 22,
-    "text": "Han som hadde fått to talentar, kom også fram og sa: 'Herre, du gav meg to talentar. Sjå, eg har tent to talentar til.'"
+    "text": "Han som hadde fått to talentar, kom også fram og sa: 'Herre, du overlét meg to talentar. Sjå, eg har tent to til.'",
+    "versions": [
+      {
+        "text": "Han som hadde fått to talentar, kom også fram og sa: 'Herre, du gav meg to talentar. Sjå, eg har tent to talentar til.'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«overlét meg» treffer παρέδωκας presist, medan «gav meg» mistar at pengane var overlatne i forvaring.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
     "chapterId": 25,
     "verseId": 23,
-    "text": "Herren hans sa til han: 'Godt gjort, du gode og trufaste tenar! Du har vore tru i det små, eg vil setja deg over mykje. Kom inn til gleda hos herren din!'"
+    "text": "Herren hans sa til han: 'Godt gjort, du gode og trufaste tenar! Du har vore tru i det små, eg vil setja deg over mykje. Kom inn i gleda til herren din!'",
+    "versions": [
+      {
+        "text": "Herren hans sa til han: 'Godt gjort, du gode og trufaste tenar! Du har vore tru i det små, eg vil setja deg over mykje. Kom inn til gleda hos herren din!'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«inn i gleda til herren din» følgjer genitiven i grunnteksten, medan «gleda hos herren din» forskyv meininga.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
     "chapterId": 25,
     "verseId": 24,
-    "text": "Så kom også han fram som hadde fått éin talent, og sa: 'Herre, eg visste at du er ein hard mann, som haustar der du ikkje har sådd, og samlar der du ikkje har strødd."
+    "text": "Også han som hadde fått éin talent, kom fram og sa: 'Herre, eg visste at du er ein hard mann, som haustar der du ikkje har sådd, og samlar inn der du ikkje har strødd ut.",
+    "versions": [
+      {
+        "text": "Så kom også han fram som hadde fått éin talent, og sa: 'Herre, eg visste at du er ein hard mann, som haustar der du ikkje har sådd, og samlar der du ikkje har strødd.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«samlar inn» og «strødd ut» gjev συνάγων og διεσκόρπισας tydelegare att enn «samlar» og «strødd», og setninga slepp den kløyvde «han fram som».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -248,13 +343,31 @@
     "bookId": 40,
     "chapterId": 25,
     "verseId": 28,
-    "text": "Ta difor talenten frå han og gjev han til den som har ti talentar."
+    "text": "Ta difor talenten frå han og gje han til den som har dei ti talentane.",
+    "versions": [
+      {
+        "text": "Ta difor talenten frå han og gjev han til den som har ti talentar.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«dei ti talentane» tek vare på den bundne forma τὰ δέκα τάλαντα, som «ti talentar» mistar.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
     "chapterId": 25,
     "verseId": 29,
-    "text": "For den som har, skal få, og det i overflod. Men den som ikkje har, skal mista sjølv det han har."
+    "text": "For kvar den som har, skal få, og det i overflod. Men frå den som ikkje har, skal jamvel det han har, takast bort.",
+    "versions": [
+      {
+        "text": "For den som har, skal få, og det i overflod. Men den som ikkje har, skal mista sjølv det han har.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«kvar den som har» gjev att παντὶ, og «takast bort» gjev att ἀρθήσεται, medan «den som har» og «mista» veiknar begge.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -292,13 +405,20 @@
     "bookId": 40,
     "chapterId": 25,
     "verseId": 33,
-    "text": "Han skal stilla sauene på si høgre side og geitene på si venstre.",
+    "text": "Han skal stilla sauene på høgre sida si og geitene på venstre sida.",
     "versions": [
       {
         "text": "Han skal setja sauene på si høgre side og geitene på si venstre.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske 'στήσει' (frå ἵστημι) tyder 'stilla/plassera', ikkje 'setja'. 'Stilla' er meir presist og unngår forveksling med å 'setja seg ned'."
+      },
+      {
+        "text": "Han skal stilla sauene på si høgre side og geitene på si venstre.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«høgre sida si … venstre sida» har eigedomsordet berre der αὐτοῦ står, og er meir naturleg nynorsk enn «si høgre side … si venstre».",
+        "alternative": true
       }
     ]
   },
@@ -363,7 +483,16 @@
     "bookId": 40,
     "chapterId": 25,
     "verseId": 41,
-    "text": "Så skal han seia til dei på venstre sida: 'Gå bort frå meg, de som er forbanna, til den evige elden som er gjord ferdig for djevelen og englane hans."
+    "text": "Så skal han også seia til dei på venstre sida: 'Gå bort frå meg, de som er under forbanning, til den evige elden som er gjord ferdig for djevelen og englane hans.",
+    "versions": [
+      {
+        "text": "Så skal han seia til dei på venstre sida: 'Gå bort frå meg, de som er forbanna, til den evige elden som er gjord ferdig for djevelen og englane hans.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«også» gjev att καὶ, og «under forbanning» er eintydig der «forbanna» lett kan lesast som «sinte».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,

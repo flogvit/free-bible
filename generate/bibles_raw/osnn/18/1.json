@@ -97,7 +97,16 @@
     "bookId": 18,
     "chapterId": 1,
     "verseId": 13,
-    "text": "Ein dag då sønene og døtrene hans sat og åt og drakk vin heime hos den eldste broren,"
+    "text": "Ein dag då sønene og døtrene hans sat og åt og drakk vin heime hos den eldste broren sin,",
+    "versions": [
+      {
+        "text": "Ein dag då sønene og døtrene hans sat og åt og drakk vin heime hos den eldste broren,",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Broren sin» er rett, men «heime hos» bør stå fordi same uttrykket kjem att i 1:18.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -182,11 +191,18 @@
     "bookId": 18,
     "chapterId": 1,
     "verseId": 21,
-    "text": "Han sa: «Naken kom eg frå mors liv, og naken skal eg vende attende. Herren gav, og Herren tok. Velsigna vere Herrens namn!»",
+    "text": "Han sa: «Naken kom eg frå mors liv, og naken skal eg vende attende dit. Herren gav, og Herren tok. Velsigna vere Herrens namn!»",
     "versions": [
       {
         "text": "Han sa: «Naken kom eg frå mors liv, og naken skal eg vende attende dit. Herren gav, og Herren tok. Velsigna vere Herrens namn!»",
         "explanation": "Det hebraiske שָׁמָה (dit) refererer poetisk til jorda/støvet, ikkje bokstaveleg til mors liv. Å seie 'vende attende dit' kan verke forvirrande på norsk. Alternativt kan ein behalde 'dit' men det er ein poetisk fridom som fungerer betre utan."
+      },
+      {
+        "text": "Han sa: «Naken kom eg frå mors liv, og naken skal eg vende attende. Herren gav, og Herren tok. Velsigna vere Herrens namn!»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«vende attende dit» har med stadordet «dit» (שָׁמָּה) frå grunnteksten, medan det manglar i «vende attende».",
+        "alternative": false
       }
     ]
   },

@@ -3,13 +3,20 @@
     "bookId": 46,
     "chapterId": 15,
     "verseId": 1,
-    "text": "Eg kunngjer for dykk, sysken, evangeliet som eg forkynte dykk, det som de tok imot og som de står faste i.",
+    "text": "Eg kunngjer for dykk, sysken, evangeliet som eg forkynte dykk, det som de òg tok imot, og som de står faste i.",
     "versions": [
       {
         "text": "No minner eg dykk, sysken, om evangeliet eg forkynte dykk, det som de tok imot og som de står faste i.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske Γνωρίζω betyr 'eg gjer kjent / kunngjer', ikkje 'eg minner'. Paulus gjer kjent/presiserer evangeliet for dei, ikkje berre minner dei om det. Verbet har her nyansar av å gjera kjent, klargjera."
+      },
+      {
+        "text": "Eg kunngjer for dykk, sysken, evangeliet som eg forkynte dykk, det som de tok imot og som de står faste i.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«det som de òg tok imot» får med καὶ, som fell bort i «det som de tok imot».",
+        "alternative": false
       }
     ]
   },
@@ -23,19 +30,46 @@
     "bookId": 46,
     "chapterId": 15,
     "verseId": 3,
-    "text": "For eg gav vidare til dykk som noko av det viktigaste det eg sjølv tok imot: at Kristus døydde for syndene våre etter Skriftene,"
+    "text": "For først og fremst gav eg vidare til dykk det eg sjølv òg tok imot: at Kristus døydde for syndene våre, etter Skriftene,",
+    "versions": [
+      {
+        "text": "For eg gav vidare til dykk som noko av det viktigaste det eg sjølv tok imot: at Kristus døydde for syndene våre etter Skriftene,",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Endringa er god, men det trengst komma før «etter Skriftene», slik det står i 15:4.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 46,
     "chapterId": 15,
     "verseId": 4,
-    "text": "at han vart gravlagd, at han stod opp att på den tredje dagen etter Skriftene,"
+    "text": "og at han vart gravlagd, og at han stod opp den tredje dagen, etter Skriftene,",
+    "versions": [
+      {
+        "text": "at han vart gravlagd, at han stod opp att på den tredje dagen etter Skriftene,",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«og at … og at» held på det gjentekne καὶ ὅτι, og «stod opp den tredje dagen» er reinare enn «stod opp att på den tredje dagen».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 46,
     "chapterId": 15,
     "verseId": 5,
-    "text": "og at han synte seg for Kefas og deretter for dei tolv."
+    "text": "og at han synte seg for Kefas, så for dei tolv.",
+    "versions": [
+      {
+        "text": "og at han synte seg for Kefas og deretter for dei tolv.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«deretter» og «så» gjev att εἶτα like godt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 46,
@@ -77,7 +111,16 @@
     "bookId": 46,
     "chapterId": 15,
     "verseId": 11,
-    "text": "Anten det no er eg eller dei andre, så forkynner vi dette, og slik kom de til tru."
+    "text": "Anten det no er eg eller dei andre, så er det slik vi forkynner, og slik de kom til tru.",
+    "versions": [
+      {
+        "text": "Anten det no er eg eller dei andre, så forkynner vi dette, og slik kom de til tru.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Slik» er rett for οὕτως, men kolonet etter leddsetninga er stivt og bryt flyten.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 46,
@@ -122,7 +165,16 @@
     "bookId": 46,
     "chapterId": 15,
     "verseId": 17,
-    "text": "Men har ikkje Kristus stått opp, då er trua dykkar nyttelaus, og de er enno i syndene dykkar."
+    "text": "Og har ikkje Kristus stått opp, då er trua dykkar nyttelaus, og de er enno i syndene dykkar.",
+    "versions": [
+      {
+        "text": "Men har ikkje Kristus stått opp, då er trua dykkar nyttelaus, og de er enno i syndene dykkar.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «Og» og «Men» er moglege attgjevingar av δὲ, og resten er likt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 46,
@@ -152,13 +204,20 @@
     "bookId": 46,
     "chapterId": 15,
     "verseId": 22,
-    "text": "For liksom alle døyr i Adam, så skal alle bli gjorde levande i Kristus.",
+    "text": "For slik som alle døyr i Adam, skal òg alle bli gjorde levande i Kristus.",
     "versions": [
       {
         "text": "For liksom alle døyr i Adam, så skal alle bli gjort levande i Kristus.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "«Bli gjort levande» hadde partisippet i eintal inkjekjønn. Etter «bli» skal det rette seg etter fleirtalsordet «alle»: «gjorde».",
+        "alternative": false
+      },
+      {
+        "text": "For liksom alle døyr i Adam, så skal alle bli gjorde levande i Kristus.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«skal òg alle bli gjorde levande» får med καὶ, som manglar i «så skal alle bli gjorde levande».",
         "alternative": false
       }
     ]
@@ -167,7 +226,16 @@
     "bookId": 46,
     "chapterId": 15,
     "verseId": 23,
-    "text": "Men kvar til si tid: Kristus er førstegrøda, deretter dei som høyrer Kristus til, når han kjem."
+    "text": "Men kvar i sin tur: Kristus er førstegrøda, deretter dei som høyrer Kristus til, når han kjem.",
+    "versions": [
+      {
+        "text": "Men kvar til si tid: Kristus er førstegrøda, deretter dei som høyrer Kristus til, når han kjem.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "τάγμα gjeld rekkjefølgje, som «kvar i sin tur» treffer, medan «kvar til si tid» flyttar tydinga til tidspunkt.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 46,
@@ -185,7 +253,16 @@
     "bookId": 46,
     "chapterId": 15,
     "verseId": 26,
-    "text": "Den siste fienden som blir gjort til inkjes, er døden."
+    "text": "Den siste fienden som det blir gjort ende på, er døden.",
+    "versions": [
+      {
+        "text": "Den siste fienden som blir gjort til inkjes, er døden.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«gjort til inkjes» og «gjort ende på» dekkjer καταργεῖται like godt, og begge er god nynorsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 46,
@@ -209,7 +286,16 @@
     "bookId": 46,
     "chapterId": 15,
     "verseId": 30,
-    "text": "Og kvifor set vi oss sjølve i fare kvar einaste time?"
+    "text": "Og vi, kvifor set vi oss i fare kvar time?",
+    "versions": [
+      {
+        "text": "Og kvifor set vi oss sjølve i fare kvar einaste time?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Og vi, kvifor» får fram det trykksterke καὶ ἡμεῖς, medan «oss sjølve» og «kvar einaste» forsterkar utan dekning i teksten.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 46,
@@ -367,7 +453,16 @@
     "bookId": 46,
     "chapterId": 15,
     "verseId": 48,
-    "text": "Som det jordiske mennesket var, slik er òg dei jordiske. Og som den himmelske er, slik er òg dei himmelske."
+    "text": "Som den jordiske var, slik er òg dei jordiske. Og som den himmelske er, slik er òg dei himmelske.",
+    "versions": [
+      {
+        "text": "Som det jordiske mennesket var, slik er òg dei jordiske. Og som den himmelske er, slik er òg dei himmelske.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Som den jordiske var» svarar til ὁ χοϊκός og står parallelt med «den himmelske», medan «det jordiske mennesket» legg inn eit ord og bryt parallellen.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 46,

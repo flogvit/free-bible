@@ -59,7 +59,16 @@
     "bookId": 45,
     "chapterId": 7,
     "verseId": 7,
-    "text": "Kva skal vi då seia? Er lova synd? På ingen måte! Men eg kjende ikkje synda utan gjennom lova. For eg hadde ikkje visst kva lyst var, om ikkje lova hadde sagt: «Du skal ikkje lysta.»"
+    "text": "Kva skal vi då seia? Er lova synd? På ingen måte! Men det var berre gjennom lova eg lærte synda å kjenna. For eg hadde ikkje visst kva lyst var, om ikkje lova hadde sagt: «Du skal ikkje lysta.»",
+    "versions": [
+      {
+        "text": "Kva skal vi då seia? Er lova synd? På ingen måte! Men eg kjende ikkje synda utan gjennom lova. For eg hadde ikkje visst kva lyst var, om ikkje lova hadde sagt: «Du skal ikkje lysta.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Det var berre gjennom lova eg lærte synda å kjenna» gjev same meining i klar og naturleg nynorsk, medan «utan gjennom lova» er tungt og forelda.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 45,
@@ -109,11 +118,18 @@
     "bookId": 45,
     "chapterId": 7,
     "verseId": 14,
-    "text": "Vi veit at lova er åndeleg, men eg er av kjøt, seld som slave under synda.",
+    "text": "For vi veit at lova er åndeleg, men eg er av kjøt, seld inn under synda.",
     "versions": [
       {
         "text": "For vi veit at lova er åndeleg, men eg er kjøtleg, seld som slave under synda.",
         "explanation": "Verset startar ein ny seksjon, og det greske γὰρ ('for') fungerer meir som ein overgang enn ein årsakskonjunksjon her. 'Kjøtleg' kan ha moralske konnotasjonar, medan σάρκινός primært betyr 'laga av kjøt' - det handlar om menneskeleg svakheit, ikkje nødvendigvis moralsk forderving."
+      },
+      {
+        "text": "Vi veit at lova er åndeleg, men eg er av kjøt, seld som slave under synda.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For vi veit» tek med grunngjevinga i γάρ, som fell bort i «Vi veit», og «seld inn under synda» ligg tett på πεπραμένος ὑπό utan å leggja til «som slave».",
+        "alternative": false
       }
     ]
   },
@@ -121,7 +137,16 @@
     "bookId": 45,
     "chapterId": 7,
     "verseId": 15,
-    "text": "For eg forstår ikkje det eg gjer. Det eg vil, det gjer eg ikkje. Men det eg hatar, det gjer eg."
+    "text": "For eg forstår ikkje det eg gjer: Det eg vil, det gjer eg ikkje, men det eg hatar, det gjer eg.",
+    "versions": [
+      {
+        "text": "For eg forstår ikkje det eg gjer. Det eg vil, det gjer eg ikkje. Men det eg hatar, det gjer eg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Kolonet i «det eg gjer: Det eg vil» ber den forklarande samanhengen i det andre γάρ, medan punktum gjer setningane lause og hakkete.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 45,
@@ -189,7 +214,16 @@
     "bookId": 45,
     "chapterId": 7,
     "verseId": 23,
-    "text": "Men eg ser ei anna lov i lemene mine som strider mot lova i sinnet mitt og held meg fanga under syndelova som er i lemene mine."
+    "text": "Men i lemene mine ser eg ei anna lov. Ho fører krig mot lova i sinnet mitt og tek meg til fange under syndelova som er i lemene mine.",
+    "versions": [
+      {
+        "text": "Men eg ser ei anna lov i lemene mine som strider mot lova i sinnet mitt og held meg fanga under syndelova som er i lemene mine.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "αἰχμαλωτίζοντα er å ta til fange, så «tek meg til fange» er rett, medan «held meg fanga» gjer handlinga til ein tilstand; «fører krig mot» held òg på krigsbiletet.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 45,

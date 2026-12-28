@@ -71,7 +71,16 @@
     "bookId": 42,
     "chapterId": 18,
     "verseId": 10,
-    "text": "«To menn gjekk opp til tempelet for å be. Den eine var ein farisear og den andre ein tollar."
+    "text": "«To menn gjekk opp til tempelet for å be. Den eine var farisear og den andre tollar.",
+    "versions": [
+      {
+        "text": "«To menn gjekk opp til tempelet for å be. Den eine var ein farisear og den andre ein tollar.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Begge er tru mot grunnteksten, men nynorsk har helst yrke og gruppetilhøyrsle utan artikkel, så «var farisear … tollar» er betre enn «ein farisear … ein tollar».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -300,13 +309,31 @@
     "bookId": 42,
     "chapterId": 18,
     "verseId": 39,
-    "text": "Dei som gjekk føre, tala strengt til han og bad han teia. Men han ropa endå høgare: «Davids son, miskunna deg over meg!»"
+    "text": "Dei som gjekk føre, tala strengt til han og bad han teia. Men han ropa endå meir: «Davids son, miskunna deg over meg!»",
+    "versions": [
+      {
+        "text": "Dei som gjekk føre, tala strengt til han og bad han teia. Men han ropa endå høgare: «Davids son, miskunna deg over meg!»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«endå meir» gjev att πολλῷ μᾶλλον beinveges, medan «endå høgare» flyttar tydinga til lydstyrke.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
     "chapterId": 18,
     "verseId": 40,
-    "text": "Jesus stansa og bad om at mannen skulle førast til han. Då han kom nær, spurde Jesus han:"
+    "text": "Jesus stansa og gav beskjed om at mannen skulle førast til han. Då han kom nær, spurde Jesus han:",
+    "versions": [
+      {
+        "text": "Jesus stansa og bad om at mannen skulle førast til han. Då han kom nær, spurde Jesus han:",
+        "type": "error",
+        "severity": "major",
+        "explanation": "ἐκέλευσεν er eit påbod, og det kjem fram i «gav beskjed om», medan «bad om» veiknar det til ei oppmoding.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,

@@ -141,11 +141,18 @@
     "bookId": 27,
     "chapterId": 3,
     "verseId": 17,
-    "text": "Om vår Gud, som vi tener, kan berga oss frå den brennande omnen og frå di hand, konge, så vil han berga oss.",
+    "text": "Om vår Gud, som vi dyrkar, kan berga oss, så vil han berga oss frå den brennande omnen og frå di hand, konge.",
     "versions": [
       {
         "text": "Om det er slik, kan vår Gud, som vi tener, berga oss frå den brennande omnen. Han vil fria oss frå di hand, konge.",
         "explanation": "Den noverande omsetjinga deler opp setninga på ein måte som gjer det til ei sikker utsegn ('Han vil fria oss'). Originalteksten er meir ei betinga utsegn som held fram i vers 18 ('og om ikkje...'). Strukturen bør visa at dette er ein del av eit 'om... om ikkje'-argument."
+      },
+      {
+        "text": "Om vår Gud, som vi tener, kan berga oss frå den brennande omnen og frå di hand, konge, så vil han berga oss.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har hovudskiljet etter «kan berga oss», så «frå den brennande omnen og frå di hand» høyrer til «vil han berga oss», ikkje til vilkårssetninga.",
+        "alternative": false
       }
     ]
   },
@@ -153,7 +160,16 @@
     "bookId": 27,
     "chapterId": 3,
     "verseId": 18,
-    "text": "Men om han ikkje gjer det, så skal du vita, konge, at vi likevel ikkje vil dyrka guden din eller tilbe gullbiletet du har reist.»"
+    "text": "Men om ikkje, skal du vita, konge, at vi ikkje vil dyrka guden din eller tilbe gullbiletet du har reist.»",
+    "versions": [
+      {
+        "text": "Men om han ikkje gjer det, så skal du vita, konge, at vi likevel ikkje vil dyrka guden din eller tilbe gullbiletet du har reist.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Men om ikkje» gjev att grunnteksten utan tillegg, medan «om han ikkje gjer det» tolkar og «likevel» ikkje har noko grunnlag i teksten.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 27,
@@ -207,7 +223,16 @@
     "bookId": 27,
     "chapterId": 3,
     "verseId": 26,
-    "text": "Nebukadnesar gjekk bort til opninga på den brennande omnen og ropa: «Sjadrak, Mesjak og Abed-Nego, de tenarar av Den Høgste Gud, kom ut!» Då gjekk Sjadrak, Mesjak og Abed-Nego ut av elden."
+    "text": "Då gjekk Nebukadnesar bort til opninga på den brennande omnen og ropa: «Sjadrak, Mesjak og Abed-Nego, de tenarar av Den Høgste Gud, kom ut og kom hit!» Då gjekk Sjadrak, Mesjak og Abed-Nego ut av elden.",
+    "versions": [
+      {
+        "text": "Nebukadnesar gjekk bort til opninga på den brennande omnen og ropa: «Sjadrak, Mesjak og Abed-Nego, de tenarar av Den Høgste Gud, kom ut!» Då gjekk Sjadrak, Mesjak og Abed-Nego ut av elden.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har to påbod, og «kom ut og kom hit» tek med begge, medan berre «kom ut» misser det andre, og innleiande «Då» manglar òg.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 27,
@@ -260,7 +285,7 @@
     "bookId": 27,
     "chapterId": 3,
     "verseId": 32,
-    "text": "Eg har funne det godt å kunngjera dei teikn og under som Den Høgste Gud har gjort mot meg.",
+    "text": "Eg har funne det godt å kunngjera dei teikna og undera som Den Høgste Gud har gjort mot meg.",
     "versions": [
       {
         "text": "Det har vore godt for meg å kunngjera dei teikn og under som Den Høgste Gud har gjort mot meg.",
@@ -268,6 +293,13 @@
         "severity": "major",
         "explanation": "«Det har vore godt for meg å kunngjera» seier at kunngjeringa har gjort kongen godt. Grunnteksten seier at kongen fann det godt, altså at han ønskte å kunngjera dette.",
         "alternative": false
+      },
+      {
+        "text": "Eg har funne det godt å kunngjera dei teikn og under som Den Høgste Gud har gjort mot meg.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Meininga er den same, men «dei teikna og undera» har den doble bestemminga som er vanleg i nynorsk i dag, medan «dei teikn og under» er stivt og gammalmodig.",
+        "alternative": true
       }
     ]
   },

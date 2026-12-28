@@ -17,13 +17,22 @@
     "bookId": 5,
     "chapterId": 31,
     "verseId": 2,
-    "text": "Han sa til dei: «Eg er no hundre og tjue år gamal. Eg kan ikkje lenger gå ut og inn, og Herren har sagt til meg: Du skal ikkje gå over denne Jordan.»"
+    "text": "Han sa til dei: «Eg er i dag hundre og tjue år gamal. Eg kan ikkje lenger gå ut og inn, og Herren har sagt til meg: Du skal ikkje gå over denne Jordan.»",
+    "versions": [
+      {
+        "text": "Han sa til dei: «Eg er no hundre og tjue år gamal. Eg kan ikkje lenger gå ut og inn, og Herren har sagt til meg: Du skal ikkje gå over denne Jordan.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«i dag» gjev att הַיּוֹם direkte og held på høgtida ved denne dagen, medan «no» er meir utvatna.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 5,
     "chapterId": 31,
     "verseId": 3,
-    "text": "Herren din Gud går sjølv føre deg. Han skal øydeleggja desse folkeslaga framfor deg, så du kan ta over etter dei. Josva skal gå føre deg, slik Herren har sagt.",
+    "text": "Herren din Gud går sjølv over føre deg. Han skal øydeleggja desse folkeslaga framfor deg, så du kan ta landet deira i eige. Josva går over føre deg, slik Herren har sagt.",
     "versions": [
       {
         "text": "Herren din Gud går sjølv føre deg. Han skal øydeleggja desse folkeslaga framfor deg, så du kan ta over landet deira. Josva skal gå føre deg, slik Herren har sagt.",
@@ -34,6 +43,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "וִֽירִשְׁתָּ֑ם tyder 'ta over etter dei / erva dei', ikkje 'driva dei ut'. Det å driva ut er allereie uttrykt gjennom øydelegginga. ירש handlar om å ta over posisjonen deira, ikkje om å fordriva dei."
+      },
+      {
+        "text": "Herren din Gud går sjølv føre deg. Han skal øydeleggja desse folkeslaga framfor deg, så du kan ta over etter dei. Josva skal gå føre deg, slik Herren har sagt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«går over føre deg» held på at עֹבֵר er å gå over Jordan, medan «går sjølv føre deg» mistar dette og «ta over etter dei» er vagt for וִירִשְׁתָּם.",
+        "alternative": false
       }
     ]
   },
@@ -166,7 +182,16 @@
     "bookId": 5,
     "chapterId": 31,
     "verseId": 16,
-    "text": "Herren sa til Moses: «Sjå, du skal snart kvila hos fedrane dine. Då skal dette folket reisa seg og driva hor med dei framande gudane i det landet dei kjem inn i. Dei skal forlata meg og bryta den pakta eg har gjort med dei."
+    "text": "Herren sa til Moses: «Sjå, snart legg du deg til kvile hos fedrane dine. Då skal dette folket reisa seg og driva hor med dei framande gudane i det landet dei kjem inn i. Dei skal forlata meg og bryta mi pakt, som eg har gjort med dei.",
+    "versions": [
+      {
+        "text": "Herren sa til Moses: «Sjå, du skal snart kvila hos fedrane dine. Då skal dette folket reisa seg og driva hor med dei framande gudane i det landet dei kjem inn i. Dei skal forlata meg og bryta den pakta eg har gjort med dei.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«mi pakt» gjev att בְּרִיתִי, som «den pakta» mistar, og «legg du deg til kvile» ligg nær שֹׁכֵב.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 5,
@@ -258,7 +283,16 @@
     "bookId": 5,
     "chapterId": 31,
     "verseId": 24,
-    "text": "Då Moses var ferdig med å skriva ned alle orda i denne lova i ei bok,"
+    "text": "Då Moses var ferdig med å skriva ned orda i denne lova i ei bok, frå byrjing til ende,",
+    "versions": [
+      {
+        "text": "Då Moses var ferdig med å skriva ned alle orda i denne lova i ei bok,",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«frå byrjing til ende» gjev att עַד תֻּמָּם, som berre er antyda med «alle orda».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 5,

@@ -75,13 +75,31 @@
     "bookId": 42,
     "chapterId": 13,
     "verseId": 7,
-    "text": "Då sa han til vingardsmannen: 'Sjå, i tre år har eg no kome og leita etter frukt på dette fikentreet utan å finna noko. Hogg det ned! Kvifor skal det ta opp plassen?'"
+    "text": "Då sa han til vingardsmannen: 'Sjå, i tre år har eg kome og leita etter frukt på dette fikentreet utan å finna noko. Hogg det ned! Kvifor skal det attpåtil få pina ut jorda?'",
+    "versions": [
+      {
+        "text": "Då sa han til vingardsmannen: 'Sjå, i tre år har eg no kome og leita etter frukt på dette fikentreet utan å finna noko. Hogg det ned! Kvifor skal det ta opp plassen?'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«attpåtil få pina ut jorda» tek med både καί og τὴν γῆν καταργεῖ, medan «ta opp plassen» mistar jorda som blir gjord ufruktbar.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
     "chapterId": 13,
     "verseId": 8,
-    "text": "Men han svara: 'Herre, lat det stå enno dette året, så skal eg grava rundt det og gjødsla det."
+    "text": "Men han svara: 'Herre, lat det stå dette året òg, til eg har grave rundt det og gjødsla det.",
+    "versions": [
+      {
+        "text": "Men han svara: 'Herre, lat det stå enno dette året, så skal eg grava rundt det og gjødsla det.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«dette året òg, til eg har grave» gjev att καί og ἕως ὅτου, medan «så skal eg grava» gjer tidsgrensa om til ein lovnad.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -99,13 +117,20 @@
     "bookId": 42,
     "chapterId": 13,
     "verseId": 11,
-    "text": "Der var det ei kvinne som hadde hatt ei sjukdomsånd i atten år. Ho gjekk krokbøygd og kunne slett ikkje retta seg opp.",
+    "text": "Og sjå, der var det ei kvinne som hadde hatt ei sjukdomsånd i atten år. Ho var krokbøygd og kunne slett ikkje retta seg opp.",
     "versions": [
       {
         "text": "Der var det ei kvinne som hadde hatt ei sjukdomsånd i atten år. Ho gjekk krokbøygd og kunne ikkje retta seg opp.",
         "type": "error",
         "severity": "major",
         "explanation": "«kunne ikkje retta seg opp» utelét forsterkinga i grunnteksten, som seier at ho ikkje kunne retta seg opp i det heile. No står det «slett ikkje».",
+        "alternative": false
+      },
+      {
+        "text": "Der var det ei kvinne som hadde hatt ei sjukdomsånd i atten år. Ho gjekk krokbøygd og kunne slett ikkje retta seg opp.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Og sjå» tek vare på καὶ ἰδού, og «var krokbøygd» ligg nærare ἦν συγκύπτουσα enn «gjekk krokbøygd».",
         "alternative": false
       }
     ]
@@ -132,11 +157,18 @@
     "bookId": 42,
     "chapterId": 13,
     "verseId": 15,
-    "text": "Men Herren svara han: «Hyklarar! Løyser ikkje kvar og ein av dykk oksen eller eselet sitt frå båsen på sabbaten og leier det ut så det får drikka?",
+    "text": "Men Herren svara han: «Hyklarar! Løyser ikkje kvar og ein av dykk oksen eller eselet sitt frå krubba på sabbaten og leier det ut så det får drikka?",
     "versions": [
       {
         "text": "Men Herren svara han: «Hyklarar! Løyser ikkje kvar og ein av dykk oksen eller eselet sitt frå båsen på sabbaten og leier dei ut så dei får drikka?",
         "explanation": "Sidan det er snakk om 'kvar og ein' som løyser anten oksen eller eselet (eitt dyr om gongen), bør pronomenet vera eintal ('det') i staden for fleirtal ('dei')."
+      },
+      {
+        "text": "Men Herren svara han: «Hyklarar! Løyser ikkje kvar og ein av dykk oksen eller eselet sitt frå båsen på sabbaten og leier det ut så det får drikka?",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«krubba» er den eigentlege tydinga av φάτνη, medan «båsen» er ei vidare og mindre presis attgjeving.",
+        "alternative": true
       }
     ]
   },
@@ -144,7 +176,16 @@
     "bookId": 42,
     "chapterId": 13,
     "verseId": 16,
-    "text": "Men denne kvinna, ei dotter av Abraham, som Satan har halde bunden i atten år – skulle ikkje ho løysast frå dette bandet på sabbatsdagen?»"
+    "text": "Men denne kvinna, ei dotter av Abraham, som Satan har halde bunden i heile atten år – skulle ikkje ho løysast frå dette bandet på sabbatsdagen?»",
+    "versions": [
+      {
+        "text": "Men denne kvinna, ei dotter av Abraham, som Satan har halde bunden i atten år – skulle ikkje ho løysast frå dette bandet på sabbatsdagen?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«i heile atten år» får fram trykket i ἰδού framfor talet, medan det fell bort i «i atten år».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -182,7 +223,16 @@
     "bookId": 42,
     "chapterId": 13,
     "verseId": 21,
-    "text": "Det er likt ein surdeig som ei kvinne tok og blanda inn i tre mål mjøl til alt var gjennomsyra.»"
+    "text": "Det er likt ein surdeig som ei kvinne tok og gøymde i tre mål mjøl til alt var gjennomsyra.»",
+    "versions": [
+      {
+        "text": "Det er likt ein surdeig som ei kvinne tok og blanda inn i tre mål mjøl til alt var gjennomsyra.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«gøymde» gjev att ἔκρυψεν og biletet av det skjulte, medan «blanda inn» glattar det ut.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -226,19 +276,46 @@
     "bookId": 42,
     "chapterId": 13,
     "verseId": 27,
-    "text": "Men han skal svara: 'Eg seier dykk: Eg veit ikkje kvar de er ifrå. Gå bort frå meg, alle de som gjer urett!'"
+    "text": "Men han skal svara dykk: 'Eg veit ikkje kvar de er ifrå. Gå bort frå meg, alle de som gjer urett!'",
+    "versions": [
+      {
+        "text": "Men han skal svara: 'Eg seier dykk: Eg veit ikkje kvar de er ifrå. Gå bort frå meg, alle de som gjer urett!'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har λέγων ὑμῖν, som «skal svara dykk» dekkjer, medan «Eg seier dykk» legg til ei eiga utsegn i talen.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
     "chapterId": 13,
     "verseId": 28,
-    "text": "Der skal det vera gråt og tenners gnissing, når de får sjå Abraham og Isak og Jakob og alle profetane i Guds rike, men sjølve blir kasta utanfor."
+    "text": "Der skal det vera gråt og tenners gnissing, når de får sjå Abraham og Isak og Jakob og alle profetane i Guds rike, men sjølve blir kasta ut.",
+    "versions": [
+      {
+        "text": "Der skal det vera gråt og tenners gnissing, når de får sjå Abraham og Isak og Jakob og alle profetane i Guds rike, men sjølve blir kasta utanfor.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«kasta ut» er den naturlege retningsforma for ἐκβαλλομένους ἔξω, medan «kasta utanfor» er noko stivt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
     "chapterId": 13,
     "verseId": 29,
-    "text": "Og dei skal koma frå aust og vest, frå nord og sør, og sitja til bords i Guds rike."
+    "text": "Og folk skal koma frå aust og vest, frå nord og sør, og sitja til bords i Guds rike.",
+    "versions": [
+      {
+        "text": "Og dei skal koma frå aust og vest, frå nord og sør, og sitja til bords i Guds rike.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«folk skal koma» gjev det ubestemte subjektet i ἥξουσιν klart, medan «dei» lett blir lese om profetane i verset før.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -262,31 +339,65 @@
     "bookId": 42,
     "chapterId": 13,
     "verseId": 32,
-    "text": "Han sa til dei: «Gå og sei til den reven: Sjå, eg driv ut vonde ånder og gjer folk friske i dag og i morgon, og på tredje dagen fullfører eg verket mitt."
+    "text": "Han sa til dei: «Gå og sei til den reven: Sjå, eg driv ut vonde ånder og gjer folk friske i dag og i morgon, og på tredje dagen er eg ved målet.",
+    "versions": [
+      {
+        "text": "Han sa til dei: «Gå og sei til den reven: Sjå, eg driv ut vonde ånder og gjer folk friske i dag og i morgon, og på tredje dagen fullfører eg verket mitt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«er eg ved målet» held på at τελειοῦμαι gjeld talaren sjølv, medan «fullfører eg verket mitt» legg til eit objekt.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
     "chapterId": 13,
     "verseId": 33,
-    "text": "Men i dag og i morgon og dagen etter må eg halda fram, for ein profet kan ikkje døy utanfor Jerusalem."
+    "text": "Men i dag og i morgon og dagen etter må eg dra vidare, for det kan ikkje skje at ein profet mistar livet utanfor Jerusalem.",
+    "versions": [
+      {
+        "text": "Men i dag og i morgon og dagen etter må eg halda fram, for ein profet kan ikkje døy utanfor Jerusalem.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«dra vidare» gjev att vandringa i πορεύεσθαι, og «det kan ikkje skje» treffer οὐκ ἐνδέχεται, medan «halda fram» mistar reisa.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
     "chapterId": 13,
     "verseId": 34,
-    "text": "Jerusalem, Jerusalem, du som drep profetane og steinar dei som er sende til deg! Kor ofte ville eg ikkje samla borna dine, som ei høne samlar kyllingane sine under vengene, men de ville ikkje."
+    "text": "Jerusalem, Jerusalem, du som drep profetane og steinar dei som er sende til deg! Kor ofte har eg villa samla borna dine, slik ei høne samlar kyllingane sine under vengene! Men de ville ikkje.",
+    "versions": [
+      {
+        "text": "Jerusalem, Jerusalem, du som drep profetane og steinar dei som er sende til deg! Kor ofte ville eg ikkje samla borna dine, som ei høne samlar kyllingane sine under vengene, men de ville ikkje.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Kor ofte har eg villa samla» er eintydig, medan «ville eg ikkje samla» har eit «ikkje» som kan lesast som ei nekting.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
     "chapterId": 13,
     "verseId": 35,
-    "text": "Sjå, huset dykkar er overlate til dykk. Eg seier dykk: De skal ikkje sjå meg før den dagen kjem då de seier: 'Velsigna er han som kjem i Herrens namn!'»",
+    "text": "Sjå, huset dykkar blir overlate til dykk sjølve. Og eg seier dykk: De skal ikkje sjå meg før den dagen kjem då de seier: 'Velsigna er han som kjem i Herrens namn!'»",
     "versions": [
       {
         "text": "Sjå, huset dykkar skal bli liggjande audt. Eg seier dykk: De skal ikkje sjå meg før den dagen kjem då de seier: 'Velsigna er han som kjem i Herrens namn!'»",
         "type": "error",
         "severity": "major",
         "explanation": "Det greske ἀφίεται ὑμῖν ὁ οἶκος ὑμῶν tyder 'huset dykkar er overlate/etterlate til dykk'. Mange manuskript i Lukas manglar tillegget ἔρημος ('audt/øyde') som finst i Matt 23:38. Å legge til 'audt' her er å harmonisera med Matteus. Den meir korrekte gjengivinga er 'huset dykkar er overlate til dykk'."
+      },
+      {
+        "text": "Sjå, huset dykkar er overlate til dykk. Eg seier dykk: De skal ikkje sjå meg før den dagen kjem då de seier: 'Velsigna er han som kjem i Herrens namn!'»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«blir overlate» gjev att presens i ἀφίεται og «Og eg seier» tek med δέ, medan «er overlate» gjer det til ein ferdig tilstand.",
+        "alternative": false
       }
     ]
   }

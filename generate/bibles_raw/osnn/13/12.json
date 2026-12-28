@@ -99,7 +99,16 @@
     "bookId": 13,
     "chapterId": 12,
     "verseId": 16,
-    "text": "Det var desse som gjekk over Jordan i den fyrste månaden, då elva fløymde over alle breidder, og dei dreiv bort alle som budde i dalane, både mot aust og mot vest."
+    "text": "Det var desse som gjekk over Jordan i den fyrste månaden, då elva fløymde over alle breiddene sine, og dei jaga på flukt alle som budde i dalane, både mot aust og mot vest.",
+    "versions": [
+      {
+        "text": "Det var desse som gjekk over Jordan i den fyrste månaden, då elva fløymde over alle breidder, og dei dreiv bort alle som budde i dalane, både mot aust og mot vest.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«alle breiddene sine» får med eigedomssuffikset i גְּדוֹתָיו, og «jaga på flukt» gjev att hifil av ברח meir presist enn «dreiv bort».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 13,
@@ -169,13 +178,20 @@
     "bookId": 13,
     "chapterId": 12,
     "verseId": 22,
-    "text": "Dei hjelpte David mot røvarflokkar, for dei var alle djerve krigarar og vart førarar i hæren.",
+    "text": "Dei hjelpte David mot røvarflokken, for dei var alle djerve krigarar, og dei vart førarar i hæren.",
     "versions": [
       {
         "text": "Dei hjelpte David mot røvarflokkane, for dei var alle djerve krigarar og vart førarar i hæren.",
         "type": "error",
         "severity": "minor",
         "explanation": "The Hebrew עַל־הַגְּדוּד refers to raiding bands/troops. The definite form 'røvarflokkane' (the raiding bands) is acceptable, but 'røvarflokkar' (raiding bands) without the definite article might be slightly more natural since no specific bands have been mentioned. This is a minor stylistic point."
+      },
+      {
+        "text": "Dei hjelpte David mot røvarflokkar, for dei var alle djerve krigarar og vart førarar i hæren.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "הַגְּדוּד er bunde eintal, altså «røvarflokken», medan «røvarflokkar» gjer det til ubunde fleirtal.",
+        "alternative": false
       }
     ]
   },
@@ -183,7 +199,16 @@
     "bookId": 13,
     "chapterId": 12,
     "verseId": 23,
-    "text": "For dag etter dag kom det folk til David for å hjelpa han, til det vart ein stor hær, som ein hær frå Gud."
+    "text": "For dag etter dag kom det folk til David for å hjelpa han, til det vart ein stor hær, som Guds hær.",
+    "versions": [
+      {
+        "text": "For dag etter dag kom det folk til David for å hjelpa han, til det vart ein stor hær, som ein hær frå Gud.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«som Guds hær» gjev att genitivssambandet כְּמַחֲנֵה אֱלֹהִים, medan «ein hær frå Gud» gjer det til eit opphav som ikkje står i teksten.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 13,
@@ -201,7 +226,16 @@
     "bookId": 13,
     "chapterId": 12,
     "verseId": 26,
-    "text": "Av Simeons søner, djerve krigarar: sju tusen eitt hundre."
+    "text": "Av Simeons søner, djerve krigarar i hæren: sju tusen eitt hundre.",
+    "versions": [
+      {
+        "text": "Av Simeons søner, djerve krigarar: sju tusen eitt hundre.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«i hæren» gjev att לַצָּבָא, som er utelate når det berre står «djerve krigarar».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 13,

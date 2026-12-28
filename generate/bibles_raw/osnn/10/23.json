@@ -182,11 +182,18 @@
     "bookId": 10,
     "chapterId": 23,
     "verseId": 21,
-    "text": "Han slo òg ned ein egyptar, ein storvegsmann. Egyptaren hadde eit spyd i handa, men Benaja gjekk ned til han med ein stav, reiv spydet ut or handa på egyptaren og drap han med hans eige spyd.",
+    "text": "Han slo òg ned ein egyptar, ein mann med imponerande utsjånad. Egyptaren hadde eit spyd i handa, men Benaja gjekk ned til han med ein stav, reiv spydet ut or handa på egyptaren og drap han med hans eige spyd.",
     "versions": [
       {
         "text": "Han slo òg ned ein egyptar, ein svær mann. Egyptaren hadde eit spyd i handa, men Benaja gjekk ned til han med ein stav, reiv spydet ut or handa på egyptaren og drap han med hans eige spyd.",
         "explanation": "Hebraisk אִישׁ מַרְאֶה tyder 'ein mann å sjå til' - altså ein imponerande eller storlagd mann. 'Storvegsmann' gjev betre meining enn 'svær' som kan misforståast som berre stor i storleik."
+      },
+      {
+        "text": "Han slo òg ned ein egyptar, ein storvegsmann. Egyptaren hadde eit spyd i handa, men Benaja gjekk ned til han med ein stav, reiv spydet ut or handa på egyptaren og drap han med hans eige spyd.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "אִישׁ מַרְאֶה handlar om korleis mannen såg ut, og det får «ein mann med imponerande utsjånad» fram, medan «storvegsmann» gjer det til rang og stand.",
+        "alternative": false
       }
     ]
   },
@@ -230,7 +237,16 @@
     "bookId": 10,
     "chapterId": 23,
     "verseId": 28,
-    "text": "Salmon frå Ahoah, Maharai frå Netofa,"
+    "text": "Salmon, ahohitten, Maharai frå Netofa,",
+    "versions": [
+      {
+        "text": "Salmon frå Ahoah, Maharai frå Netofa,",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Ahohitten» gjev att ættsnemninga הָאֲחֹחִי, sjølv om kommaa er litt uklåre i ei namneliste, medan «frå Ahoah» gjer ætta til ein stad.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 10,
@@ -254,7 +270,16 @@
     "bookId": 10,
     "chapterId": 23,
     "verseId": 32,
-    "text": "Eljahba frå Sjalbon, Jasjen-sønene, Jonatan,"
+    "text": "Eljahba frå Sjaalbon, Jasjen-sønene, Jonatan,",
+    "versions": [
+      {
+        "text": "Eljahba frå Sjalbon, Jasjen-sønene, Jonatan,",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Sjaalbon» tek vare på begge vokalane kring ajin i הַשַּׁעַלְבֹנִי, medan «Sjalbon» slepper den eine stavinga.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 10,
@@ -266,7 +291,16 @@
     "bookId": 10,
     "chapterId": 23,
     "verseId": 34,
-    "text": "Elifelet, son til Ahasbai frå Maaka, Eliam, son til Ahitofel frå Gilo,"
+    "text": "Elifelet, son til Ahasbai, son til ein maakatitt, Eliam, son til Ahitofel frå Gilo,",
+    "versions": [
+      {
+        "text": "Elifelet, son til Ahasbai frå Maaka, Eliam, son til Ahitofel frå Gilo,",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har eit ekstra בֶּן føre הַמַּעֲכָתִי, og «son til ein maakatitt» tek det med, medan «Ahasbai frå Maaka» utelèt leddet.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 10,

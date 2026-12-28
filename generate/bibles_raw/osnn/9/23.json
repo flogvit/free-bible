@@ -111,19 +111,35 @@
     "bookId": 9,
     "chapterId": 23,
     "verseId": 16,
-    "text": "Jonatan, son til Saul, drog av stad og kom til David i skogen. Han styrkte motet hans i Gud."
+    "text": "Jonatan, son til Saul, braut opp og gjekk til David i skogen og styrkte motet hans i Gud.",
+    "versions": [
+      {
+        "text": "Jonatan, son til Saul, drog av stad og kom til David i skogen. Han styrkte motet hans i Gud.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Braut opp og gjekk til David» følgjer וַיָּקָם וַיֵּלֶךְ tettare enn «drog av stad og kom til», som flyttar vekta frå gangen til framkomsten.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 9,
     "chapterId": 23,
     "verseId": 17,
-    "text": "Han sa til han: «Ver ikkje redd! Handa til Saul, far min, skal ikkje nå deg. Du skal verta konge over Israel, og eg skal vera den neste etter deg. Jamvel Saul, far min, veit at det er slik.»",
+    "text": "Han sa til David: «Ver ikkje redd, for handa til Saul, far min, skal ikkje nå deg. Du skal verta konge over Israel, og eg skal vera den neste etter deg. Jamvel Saul, far min, veit at det er slik.»",
     "versions": [
       {
         "text": "Han sa til han: «Ver ikkje redd! Handa til Saul, far min, skal ikkje nå deg. Du skal verta konge over Israel, og eg skal vera nummer to etter deg. Jamvel Saul, far min, veit at det er slik.»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'לְמִשְׁנֶה' tyder 'den neste/nestkommanderande'. 'Nummer to etter deg' er forståeleg, men 'den neste etter deg' er meir naturleg nynorsk og gjev att den hebraiske tydinga like godt."
+      },
+      {
+        "text": "Han sa til han: «Ver ikkje redd! Handa til Saul, far min, skal ikkje nå deg. Du skal verta konge over Israel, og eg skal vera den neste etter deg. Jamvel Saul, far min, veit at det er slik.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Ver ikkje redd, for handa til Saul» tek vare på כִּי, og «Han sa til David» er klarare enn «Han sa til han».",
+        "alternative": false
       }
     ]
   },

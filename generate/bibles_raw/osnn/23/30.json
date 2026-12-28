@@ -27,13 +27,22 @@
     "bookId": 23,
     "chapterId": 30,
     "verseId": 5,
-    "text": "Alle skal bli til skamme over eit folk som ikkje kan hjelpa dei, som ikkje er til hjelp eller nytte, men berre til skam og vanære."
+    "text": "Alle må skjemmast over eit folk som ikkje er til gagn for dei, korkje til hjelp eller nytte, men berre til skam og vanære.",
+    "versions": [
+      {
+        "text": "Alle skal bli til skamme over eit folk som ikkje kan hjelpa dei, som ikkje er til hjelp eller nytte, men berre til skam og vanære.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«ikkje er til gagn for dei» gjev att יוֹעִילוּ, medan «ikkje kan hjelpa dei» skiftar tydinga frå gagn til evne til å hjelpa.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 23,
     "chapterId": 30,
     "verseId": 6,
-    "text": "Bodskap om dyra i Negev: Gjennom eit land med naud og trengsle, med løve og løvinne, med giftslange og flygande eldslange, fraktar dei rikdomen sin på ryggen til esel og skattane sine på pukkelen til kamelar, til eit folk som ikkje kan hjelpa.",
+    "text": "Bodskap om dyra i Negev: Gjennom eit land med naud og trengsle, med løvinne og løve, med giftslange og flygande eldslange, fører dei rikdomen sin på eselrygg og skattane sine på kamelpuklar, til eit folk som ikkje er til gagn.",
     "versions": [
       {
         "text": "Bodskap om dyra i Negev: Gjennom eit land med naud og trengsle, med løve og løvinne, hoggorm og flygande slangar, fraktar dei rikdomen sin på ryggen til esel og skattane sine på pukkel til kamelar, til eit folk som ikkje kan hjelpa.",
@@ -46,6 +55,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "I «på pukkel til kamelar» mangla substantivet bunden form framfor eigeuttrykket med «til». Det skal vera «på pukkelen til kamelar», slik som «på ryggen til esel».",
+        "alternative": false
+      },
+      {
+        "text": "Bodskap om dyra i Negev: Gjennom eit land med naud og trengsle, med løve og løvinne, med giftslange og flygande eldslange, fraktar dei rikdomen sin på ryggen til esel og skattane sine på pukkelen til kamelar, til eit folk som ikkje kan hjelpa.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Med «der … held til» kan «dei» lesast som dyra, så oppramsinga med «med» er tryggare.",
         "alternative": false
       }
     ]
@@ -171,11 +187,18 @@
     "bookId": 23,
     "chapterId": 30,
     "verseId": 20,
-    "text": "Herren skal gje dykk trengsles brød og nauds vatn. Men læraren din skal ikkje lenger gøyma seg; du skal få sjå læraren din med eigne augo.",
+    "text": "Herren skal gje dykk brød i naud og vatn i trengsle. Men læraren din skal ikkje lenger gøyma seg; augo dine skal sjå læraren din.",
     "versions": [
       {
         "text": "Herren skal gje dykk trengsles brød og naud-vatn. Men læraren din skal ikkje lenger gøyma seg; du skal få sjå læraren din med eigne augo.",
         "explanation": "For betre nynorsk ortografi bør 'naud-vatn' skrivast som 'nauds vatn' (genitiv) på same måte som 'trengsles brød', som gjev meir parallell struktur i setninga."
+      },
+      {
+        "text": "Herren skal gje dykk trengsles brød og nauds vatn. Men læraren din skal ikkje lenger gøyma seg; du skal få sjå læraren din med eigne augo.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«brød i naud og vatn i trengsle» er naturleg nynorsk og «augo dine skal sjå» følgjer grunnteksten, medan genitivane «trengsles brød og nauds vatn» er stive.",
+        "alternative": true
       }
     ]
   },
@@ -183,7 +206,16 @@
     "bookId": 23,
     "chapterId": 30,
     "verseId": 21,
-    "text": "Og øyro dine skal høyra eit ord bak deg som seier: «Dette er vegen, gå på han!» anten de vil til høgre eller venstre."
+    "text": "Og øyro dine skal høyra eit ord bak deg som seier: «Dette er vegen, gå på han!» når du tek av til høgre eller venstre.",
+    "versions": [
+      {
+        "text": "Og øyro dine skal høyra eit ord bak deg som seier: «Dette er vegen, gå på han!» anten de vil til høgre eller venstre.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«når du tek av» gjev att sjølve det å svinga av, medan «anten de vil» legg til ein vilje som ikkje står i teksten.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 23,
@@ -210,13 +242,31 @@
     "bookId": 23,
     "chapterId": 30,
     "verseId": 24,
-    "text": "Oksane og esla som arbeider jorda, skal eta krydra fôr som er kasta med skuffel og gaffel."
+    "text": "Oksane og esla som arbeider på åkeren, skal eta krydra blandingsfôr som er reinsa med skuffe og greip.",
+    "versions": [
+      {
+        "text": "Oksane og esla som arbeider jorda, skal eta krydra fôr som er kasta med skuffel og gaffel.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«blandingsfôr som er reinsa» viser at fôret er blanda og drøfta, medan «kasta med skuffel og gaffel» gjer meininga uklar.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 23,
     "chapterId": 30,
     "verseId": 25,
-    "text": "Og på kvart høgt fjell og kvar lyfta haug skal det vera bekker og rennande vatn, på den store slaktingsdagen, når tårna fell."
+    "text": "Og på kvart høgt fjell og kvar ruvande haug skal det vera bekker med rennande vatn, på den store slaktingsdagen, når tårna fell.",
+    "versions": [
+      {
+        "text": "Og på kvart høgt fjell og kvar lyfta haug skal det vera bekker og rennande vatn, på den store slaktingsdagen, når tårna fell.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«ruvande haug» er naturleg nynorsk for ein høg haug, medan «lyfta haug» er ei klossete ordrett omsetjing.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 23,
@@ -279,7 +329,16 @@
     "bookId": 23,
     "chapterId": 30,
     "verseId": 31,
-    "text": "For ved Herrens røyst skal Assur skjelva, når han slår med staven."
+    "text": "For ved Herrens røyst skal Assur gripast av redsle, når han slår med staven.",
+    "versions": [
+      {
+        "text": "For ved Herrens røyst skal Assur skjelva, når han slår med staven.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«gripast av redsle» seier redsla meir direkte og «skjelva» er meir konkret, men begge er dekkjande for יֵחַת.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 23,

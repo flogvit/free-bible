@@ -3,7 +3,16 @@
     "bookId": 19,
     "chapterId": 23,
     "verseId": 1,
-    "text": "Ein salme av David. Herren er min hyrding, eg manglar ikkje noko."
+    "text": "Ein salme av David. Herren er min hyrding, eg manglar ingenting.",
+    "versions": [
+      {
+        "text": "Ein salme av David. Herren er min hyrding, eg manglar ikkje noko.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«manglar ikkje noko» og «manglar ingenting» gjev same meining av לא אחסר, og begge er god nynorsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -15,7 +24,7 @@
     "bookId": 19,
     "chapterId": 23,
     "verseId": 3,
-    "text": "Han kveikjer mi sjel. Han leier meg på rettferds stigar for sitt namn skuld.",
+    "text": "Han kveikjer sjela mi. Han leier meg på rettferds stigar for sitt namn skuld.",
     "versions": [
       {
         "text": "Han gjev meg ny kraft. Han leier meg på rettferds stigar for sitt namn skuld.",
@@ -27,6 +36,13 @@
         "severity": "minor",
         "explanation": "«Kveikar» er ikkje ei presensform av verbet «kveikja», men fleirtal av substantivet «kveik». Rett presens er «kveikjer».",
         "alternative": false
+      },
+      {
+        "text": "Han kveikjer mi sjel. Han leier meg på rettferds stigar for sitt namn skuld.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Meininga er lik, men «sjela mi» med etterstilt eigedomsord er meir naturleg nynorsk enn «mi sjel», som gjev eit trykk grunnteksten ikkje krev.",
+        "alternative": true
       }
     ]
   },
@@ -58,11 +74,18 @@
     "bookId": 19,
     "chapterId": 23,
     "verseId": 6,
-    "text": "Berre godleik og miskunn skal følgja meg alle mine levedagar, og eg skal bu i Herrens hus i all framtid.",
+    "text": "Berre godleik og miskunn skal følgja meg alle mine levedagar, og eg skal bu i Herrens hus i lange tider.",
     "versions": [
       {
         "text": "Berre godleik og miskunn skal følgja meg alle mine levedagar, og eg skal bu i Herrens hus i lange tider.",
         "explanation": "Det hebraiske 'לְאֹרֶךְ יָמִים' (le'orekh yamim) tyder 'i lengd av dagar' og uttrykkjer varigheit inn i framtida. 'I lange tider' kan verka avgrensa. 'I all framtid' eller 'gjennom alle dagar' gjev betre uttrykk for den evige dimensjonen i teksten."
+      },
+      {
+        "text": "Berre godleik og miskunn skal følgja meg alle mine levedagar, og eg skal bu i Herrens hus i all framtid.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "לארך ימים tyder «så lenge dagane varer», og «i lange tider» held på dette, medan «i all framtid» skjerpar det til noko endelaust.",
+        "alternative": false
       }
     ]
   }

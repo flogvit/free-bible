@@ -60,11 +60,18 @@
     "bookId": 66,
     "chapterId": 18,
     "verseId": 8,
-    "text": "Difor skal plagene hennar koma på éin dag: død og sorg og hungersnaud. Ho skal brennast opp med eld, for mektig er Herren Gud som har dømt henne.»",
+    "text": "Difor skal plagene hennar koma på éin dag: død og sorg og hungersnaud, og ho skal brennast opp med eld. For mektig er Herren Gud, som har dømt henne.»",
     "versions": [
       {
         "text": "Difor skal plagene hennar koma på éin dag: død og sorg og hungersnaud. Ho skal brennast opp med eld, for mektig er Herren Gud som dømmer henne.",
         "explanation": "Det greske 'ὁ κρίνας' er aorist partisipp, som indikerer ei fullført handling - 'som har dømt' heller enn presens 'som dømmer'. Domen er allereie fastsett."
+      },
+      {
+        "text": "Difor skal plagene hennar koma på éin dag: død og sorg og hungersnaud. Ho skal brennast opp med eld, for mektig er Herren Gud som har dømt henne.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«og ho skal brennast opp» tek vare på καί og held elden saman med dei andre plagene, og «Herren Gud, som har dømt henne» har rett komma føre ei unødvendig relativsetning.",
+        "alternative": true
       }
     ]
   },
@@ -172,13 +179,20 @@
     "bookId": 66,
     "chapterId": 18,
     "verseId": 20,
-    "text": "Gled deg over henne, du himmel, og de heilage, apostlar og profetar! For Gud har dømt henne for det ho gjorde mot dykk.",
+    "text": "Gled deg over henne, du himmel, og de heilage og apostlar og profetar! For Gud har felt dom over henne i dykkar sak.",
     "versions": [
       {
         "text": "Gled deg over henne, du himmel, og de heilage, apostlar og profetar! For Gud har halde dom over henne og gjeve dykk rett.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske 'ἔκρινεν ὁ θεὸς τὸ κρίμα ὑμῶν ἐξ αὐτῆς' tyder bokstavleg 'Gud har dømt dykkar dom ut av henne' – altså at Gud har dømt henne for den uretten ho gjorde mot dei. 'Gjeve dykk rett' er litt for fritt og kan tolkast for breitt. 'Dømt henne for det ho gjorde mot dykk' fangar betre den juridiske hemntanken i originalen."
+      },
+      {
+        "text": "Gled deg over henne, du himmel, og de heilage, apostlar og profetar! For Gud har dømt henne for det ho gjorde mot dykk.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«felt dom over henne i dykkar sak» gjev att τὸ κρίμα ὑμῶν, medan «for det ho gjorde mot dykk» legg til ei forklaring som ikkje står i grunnteksten.",
+        "alternative": false
       }
     ]
   },
@@ -186,7 +200,16 @@
     "bookId": 66,
     "chapterId": 18,
     "verseId": 21,
-    "text": "Då lyfte ein mektig engel opp ein stein, stor som ein kvernstein, og kasta han i havet og sa: «Slik skal Babylon, den store byen, styrtast ned med vald og aldri meir finnast."
+    "text": "Då lyfte ein mektig engel opp ein stein, stor som ein kvernstein, og kasta han i havet og sa: «Slik skal Babylon, den store byen, kastast ned med vald og aldri meir finnast.",
+    "versions": [
+      {
+        "text": "Då lyfte ein mektig engel opp ein stein, stor som ein kvernstein, og kasta han i havet og sa: «Slik skal Babylon, den store byen, styrtast ned med vald og aldri meir finnast.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«kasta han i havet … kastast ned» held på det same verbet i ἔβαλεν og βληθήσεται, medan «styrtast ned» bryt samanlikninga mellom steinen og byen.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 66,
@@ -204,6 +227,15 @@
     "bookId": 66,
     "chapterId": 18,
     "verseId": 24,
-    "text": "I henne vart det funne blod av profetar og heilage og av alle dei som er slakta på jorda.»"
+    "text": "Og i henne vart det funne blod av profetar og heilage og av alle dei som er slakta på jorda.»",
+    "versions": [
+      {
+        "text": "I henne vart det funne blod av profetar og heilage og av alle dei som er slakta på jorda.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Og i henne» tek med καί, som knyter blodskulda til dei føregåande grunnane for domen, medan «I henne» utelèt bindeordet.",
+        "alternative": true
+      }
+    ]
   }
 ]

@@ -43,7 +43,16 @@
     "bookId": 38,
     "chapterId": 1,
     "verseId": 5,
-    "text": "Fedrane dykkar, kvar er dei no? Og profetane, lever dei til evig tid?"
+    "text": "Fedrane dykkar, kvar er dei? Og profetane, lever dei evig?",
+    "versions": [
+      {
+        "text": "Fedrane dykkar, kvar er dei no? Og profetane, lever dei til evig tid?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«kvar er dei no?» legg til eit «no» som ikkje står i grunnteksten, medan «kvar er dei?» er nøyaktig.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 38,
@@ -103,13 +112,20 @@
     "bookId": 38,
     "chapterId": 1,
     "verseId": 11,
-    "text": "Og dei svara Herrens engel som stod mellom myrtetrea, og sa: Vi har fare omkring på jorda, og sjå, heile jorda sit i ro og kvile.",
+    "text": "Og dei svara Herrens engel, som stod mellom myrtetrea, og sa: Vi har fare omkring på jorda, og sjå, heile jorda ligg roleg og still.",
     "versions": [
       {
         "text": "Og dei svara Herrens engel som stod mellom myrtetrea, og sa: Vi har fare omkring på jorda, og sjå, heile jorda ligg i ro og fred.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Det hebraiske יֹשֶׁבֶת וְשֹׁקָטֶת tyder bokstavleg 'sit og er stille/roleg'. 'Sit i ro og kvile' er meir presist enn 'ligg i ro og fred'. שֹׁקֶטֶת tyder 'stille, roleg' snarare enn 'fred' (som ville vore שָׁלוֹם)."
+      },
+      {
+        "text": "Og dei svara Herrens engel som stod mellom myrtetrea, og sa: Vi har fare omkring på jorda, og sjå, heile jorda sit i ro og kvile.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«ligg roleg og still» gjev att både tilstanden og stilla på naturleg nynorsk, medan «jorda sit i ro og kvile» er klumsete.",
+        "alternative": true
       }
     ]
   },
@@ -149,13 +165,31 @@
     "bookId": 38,
     "chapterId": 1,
     "verseId": 15,
-    "text": "Og eg er svært harm på dei trygge folkeslaga, for eg var berre litt harm, men dei hjelpte til med ulukka."
+    "text": "Og eg er svært harm på dei sjølvtrygge folkeslaga, for eg var berre litt harm, men dei hjelpte til med ulukka.",
+    "versions": [
+      {
+        "text": "Og eg er svært harm på dei trygge folkeslaga, for eg var berre litt harm, men dei hjelpte til med ulukka.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«sjølvtrygge» får fram den sorglause sjølvtryggleiken i הַשַּׁאֲנַנִּים som vreiden rettar seg mot, medan «trygge» er for nøytralt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 38,
     "chapterId": 1,
     "verseId": 16,
-    "text": "Difor, så seier Herren: Eg har vendt meg til Jerusalem med miskunn. Huset mitt skal byggjast der, seier Herren over hærskarane, og målesnora skal strekkjast ut over Jerusalem."
+    "text": "Difor seier Herren så: Eg har vendt tilbake til Jerusalem med miskunn. Huset mitt skal byggjast der, seier Herren over hærskarane, og ei målesnor skal strekkjast ut over Jerusalem.",
+    "versions": [
+      {
+        "text": "Difor, så seier Herren: Eg har vendt meg til Jerusalem med miskunn. Huset mitt skal byggjast der, seier Herren over hærskarane, og målesnora skal strekkjast ut over Jerusalem.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«vendt tilbake til Jerusalem» gjev att שַׁבְתִּי som å koma attende, medan «vendt meg til» misser dette.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 38,

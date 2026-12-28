@@ -47,7 +47,7 @@
     "bookId": 24,
     "chapterId": 3,
     "verseId": 4,
-    "text": "Har du ikkje nettopp no ropa til meg: 'Far min! Du er min ungdoms ven'?",
+    "text": "Har du ikkje nettopp no ropa til meg: 'Far min! Du er venen min frå ungdomen av'?",
     "versions": [
       {
         "text": "Har du ikkje nettopp no ropa til meg: 'Far min! Du er min ungdoms ven!'",
@@ -55,6 +55,13 @@
         "severity": "minor",
         "explanation": "Heile setninga «Har du ikkje nettopp no ropa til meg» er eit spørsmål, men ho slutta med «ven!'» utan spørjeteikn.",
         "alternative": false
+      },
+      {
+        "text": "Har du ikkje nettopp no ropa til meg: 'Far min! Du er min ungdoms ven'?",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«venen min frå ungdomen av» er naturleg nynorsk, medan genitiven «min ungdoms ven» er stiv og bokmålsprega.",
+        "alternative": true
       }
     ]
   },
@@ -68,7 +75,16 @@
     "bookId": 24,
     "chapterId": 3,
     "verseId": 6,
-    "text": "Herren sa til meg i kong Josjia sine dagar: Har du sett kva den fråfalne Israel har gjort? Ho gjekk opp på kvart høgt fjell og under kvart grønt tre og dreiv hor der."
+    "text": "Herren sa til meg i kong Josjia sine dagar: Har du sett kva den fråfalne Israel har gjort? Ho gjekk opp på kvart høgt fjell og inn under kvart grønt tre og dreiv hor der.",
+    "versions": [
+      {
+        "text": "Herren sa til meg i kong Josjia sine dagar: Har du sett kva den fråfalne Israel har gjort? Ho gjekk opp på kvart høgt fjell og under kvart grønt tre og dreiv hor der.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«inn under kvart grønt tre» får fram rørsla i אֶל־תַּחַת, medan «gjekk opp på … og under» heng dårleg saman.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 24,
@@ -112,7 +128,16 @@
     "bookId": 24,
     "chapterId": 3,
     "verseId": 12,
-    "text": "Gå og rop ut desse orda mot nord og sei: Vend om, du fråfalne Israel, seier Herren. Eg vil ikkje sjå på dykk med vreide, for eg er nådig, seier Herren. Eg vil ikkje vera vrei for alltid."
+    "text": "Gå og rop ut desse orda mot nord og sei: Vend om, du fråfalne Israel, seier Herren. Eg vil ikkje sjå på dykk med mørkt blikk, for eg er nådig, seier Herren. Eg vil ikkje vera vrei for alltid.",
+    "versions": [
+      {
+        "text": "Gå og rop ut desse orda mot nord og sei: Vend om, du fråfalne Israel, seier Herren. Eg vil ikkje sjå på dykk med vreide, for eg er nådig, seier Herren. Eg vil ikkje vera vrei for alltid.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«med mørkt blikk» tek vare på biletet av andletet som fell, medan «med vreide» berre forklarer det og tek «vrei» på forskot.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 24,
@@ -189,11 +214,18 @@
     "bookId": 24,
     "chapterId": 3,
     "verseId": 21,
-    "text": "Ei røyst høyrest på dei nakne haugane, gråt og bøn frå Israels born, fordi dei har forvrengt vegane sine og gløymt Herren sin Gud.",
+    "text": "Ei røyst høyrest på dei nakne haugane: gråt og bøner frå Israels born. For dei har gjort vegen sin krokete, dei har gløymt Herren sin Gud.",
     "versions": [
       {
         "text": "Ei røyst høyrest på dei nakne haugane, gråt og bøn frå Israels born, fordi dei har gjort vegane sine krokete og gløymt Herren sin Gud.",
         "explanation": "Det hebraiske הֶעֱוּוּ (he'ewu) frå rota עוה tyder 'forvrengt' eller 'gjort rang'. 'Forvrengt vegane sine' er meir presist og har betre rytme for munnleg lesing enn 'gjort vegane sine krokete'."
+      },
+      {
+        "text": "Ei røyst høyrest på dei nakne haugane, gråt og bøn frå Israels born, fordi dei har forvrengt vegane sine og gløymt Herren sin Gud.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«gjort vegen sin krokete» gjev att eintalet og biletet i grunnteksten, medan «forvrengt vegane sine» er fleirtal og eit klumsete bilete.",
+        "alternative": true
       }
     ]
   },
@@ -225,6 +257,15 @@
     "bookId": 24,
     "chapterId": 3,
     "verseId": 25,
-    "text": "Lat oss liggja i skamma vår, og lat vanæra dekkja oss. For vi har synda mot Herren vår Gud, vi og fedrane våre, frå ungdomen av og til denne dag. Vi har ikkje lydt røysta til Herren vår Gud."
+    "text": "Lat oss liggja i skamma vår, og lat vanæra vår dekkja oss. For vi har synda mot Herren vår Gud, vi og fedrane våre, frå ungdomen av og til denne dag. Vi har ikkje lydt røysta til Herren vår Gud.",
+    "versions": [
+      {
+        "text": "Lat oss liggja i skamma vår, og lat vanæra dekkja oss. For vi har synda mot Herren vår Gud, vi og fedrane våre, frå ungdomen av og til denne dag. Vi har ikkje lydt røysta til Herren vår Gud.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«vanæra vår» har med eigedomsendinga i כְּלִמָּתֵנוּ og parallellen til «skamma vår», medan «vanæra» åleine misser henne.",
+        "alternative": false
+      }
+    ]
   }
 ]

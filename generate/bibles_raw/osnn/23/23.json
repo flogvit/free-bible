@@ -53,7 +53,16 @@
     "bookId": 23,
     "chapterId": 23,
     "verseId": 6,
-    "text": "Far over til Tarsis! Jamra dykk, de som bur på kysten!"
+    "text": "Dra over til Tarsis! Jamra dykk, de som bur på kysten!",
+    "versions": [
+      {
+        "text": "Far over til Tarsis! Jamra dykk, de som bur på kysten!",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «Far over» og «Dra over» gjev att עִבְרוּ rett og er god nynorsk, og resten er likt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 23,
@@ -128,13 +137,20 @@
     "bookId": 23,
     "chapterId": 23,
     "verseId": 12,
-    "text": "Han sa: Du skal ikkje lenger jubla, du krenkte jomfru, Sidons dotter! Stå opp, far over til Kittim! Men heller ikkje der skal du finna ro.",
+    "text": "Han sa: Du skal ikkje jubla lenger, du krenkte jomfru, dotter av Sidon! Stå opp, reis over til Kittim! Heller ikkje der skal du finna ro.",
     "versions": [
       {
         "text": "Han sa: Du skal ikkje meir gleda deg, du krenkte jomfru, Sidons dotter! Stå opp, far over til Kittim! Men heller ikkje der skal du finna ro.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'לַעְלוֹז' betyr 'jubla/fryda seg' og er eit sterkare uttrykk enn 'gleda seg'. 'Ikkje lenger' er meir idiomatisk nynorsk enn 'ikkje meir' i denne samanhengen."
+      },
+      {
+        "text": "Han sa: Du skal ikkje lenger jubla, du krenkte jomfru, Sidons dotter! Stå opp, far over til Kittim! Men heller ikkje der skal du finna ro.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Heller ikkje der» svarar til גַּם־שָׁם utan tillegg, medan «Men heller ikkje der» legg til eit «men», og «dotter av Sidon» er meir naturleg nynorsk enn «Sidons dotter».",
+        "alternative": false
       }
     ]
   },

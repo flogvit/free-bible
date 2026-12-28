@@ -3,11 +3,18 @@
     "bookId": 10,
     "chapterId": 19,
     "verseId": 1,
-    "text": "Kongen skalv av sorg og gjekk opp i rommet over porten og gret. Medan han gjekk, sa han: «Son min, Absalom! Son min, son min, Absalom! Å, om eg hadde fått døy i staden for deg, Absalom, son min, son min!»",
+    "text": "Kongen vart rysta. Han gjekk opp i rommet over porten og gret. Medan han gjekk, sa han: «Son min, Absalom! Son min, son min, Absalom! Å, om eg hadde fått døy i staden for deg, Absalom, son min, son min!»",
     "versions": [
       {
         "text": "Kongen var djupt rørta og gjekk opp i rommet over porten og gret. Medan han gjekk, sa han: «Son min, Absalom! Son min, son min, Absalom! Å, om eg hadde fått døy i staden for deg, Absalom, son min, son min!»",
         "explanation": "Det hebraiske ordet 'ragaz' betyr meir 'skjelva, rista' enn 'vera rørta'. Det skildrar ei sterk fysisk reaksjon på sorg, ikkje berre ei emosjonell rørsle."
+      },
+      {
+        "text": "Kongen skalv av sorg og gjekk opp i rommet over porten og gret. Medan han gjekk, sa han: «Son min, Absalom! Son min, son min, Absalom! Å, om eg hadde fått døy i staden for deg, Absalom, son min, son min!»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«av sorg» er lagt til og står ikkje i grunnteksten, medan «vart rysta» dekkjer verbet åleine.",
+        "alternative": false
       }
     ]
   },
@@ -21,7 +28,16 @@
     "bookId": 10,
     "chapterId": 19,
     "verseId": 3,
-    "text": "Sigeren den dagen vart til sorg for heile folket, for dei høyrde at kongen sørgde over sonen sin."
+    "text": "Sigeren den dagen vart til sorg for heile folket, for den dagen fekk folket høyra at kongen sørgde over sonen sin.",
+    "versions": [
+      {
+        "text": "Sigeren den dagen vart til sorg for heile folket, for dei høyrde at kongen sørgde over sonen sin.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«for den dagen fekk folket høyra» tek med den andre tidsfestinga i verset, som fell bort i «for dei høyrde».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 10,
@@ -92,7 +108,16 @@
     "bookId": 10,
     "chapterId": 19,
     "verseId": 11,
-    "text": "Og Absalom, som vi salva til konge over oss, er fallen i krigen. Kvifor gjer de ikkje noko for å henta kongen tilbake?»"
+    "text": "Og Absalom, som vi salva til konge over oss, er fallen i krigen. Kvifor teier de no om å henta kongen tilbake?»",
+    "versions": [
+      {
+        "text": "Og Absalom, som vi salva til konge over oss, er fallen i krigen. Kvifor gjer de ikkje noko for å henta kongen tilbake?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Kvifor teier de no» har med både tidsordet «no» og verbet for å teia, medan «gjer de ikkje noko» mistar «no».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 10,
@@ -160,19 +185,35 @@
     "bookId": 10,
     "chapterId": 19,
     "verseId": 21,
-    "text": "For tenaren din veit at eg har synda. Men sjå, i dag er eg den første av heile Josefs hus som har kome ned for å møta herren min kongen.»"
+    "text": "For tenaren din veit at eg har synda. Og sjå, i dag er eg komen ned som den første av heile Josefs hus for å møta herren min kongen.»",
+    "versions": [
+      {
+        "text": "For tenaren din veit at eg har synda. Men sjå, i dag er eg den første av heile Josefs hus som har kome ned for å møta herren min kongen.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«er eg komen ned som den første» og «er eg den første … som har kome ned» seier det same og er like god nynorsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 10,
     "chapterId": 19,
     "verseId": 22,
-    "text": "Då tok Abisjai, son til Seruja, til orde og sa: «Skal ikkje Sjimi døy for dette, sidan han forbanna Herrens salva?»",
+    "text": "Då tok Abisjai, son til Seruja, til orde og sa: «Skal ikkje Sjimi drepast for dette, sidan han forbanna Herrens salva?»",
     "versions": [
       {
         "text": "Då tok Abisjai, son til Seruja, til orde og sa: «Skal ikkje Sjimi døy for dette, han som forbanna Herrens salva?»",
         "type": "error",
         "severity": "minor",
         "explanation": "'Sidan' gjev ein betre attgjeving av den kausale koplinga i det hebraiske 'ki' enn 'han som', som vert meir relativt. Det hebraiske uttrykket grunngjev kvifor Sjimi bør døy."
+      },
+      {
+        "text": "Då tok Abisjai, son til Seruja, til orde og sa: «Skal ikkje Sjimi døy for dette, sidan han forbanna Herrens salva?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Verbet tyder å bli avretta, og det kjem fram i «drepast», medan «døy» er for veikt.",
+        "alternative": false
       }
     ]
   },
@@ -278,13 +319,31 @@
     "bookId": 10,
     "chapterId": 19,
     "verseId": 37,
-    "text": "Tenaren din vil berre gå eit lite stykke over Jordan med kongen. Kvifor skulle kongen løna meg med ei slik gåve?"
+    "text": "Tenaren din vil berre gå eit lite stykke over Jordan med kongen. Kvifor skulle kongen gje meg ei slik løn?",
+    "versions": [
+      {
+        "text": "Tenaren din vil berre gå eit lite stykke over Jordan med kongen. Kvifor skulle kongen løna meg med ei slik gåve?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Løn» er rett, men resten av boka brukar «gje», ikkje «gi».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 10,
     "chapterId": 19,
     "verseId": 38,
-    "text": "Lat tenaren din få venda tilbake, så eg kan døy i min eigen by, nær grava til far og mor mi. Men sjå, her er tenaren din Kimham. Lat han dra over med herren min kongen, og gjer mot han det som er godt i dine auge.»"
+    "text": "Lat tenaren din få venda tilbake, så eg kan døy i min eigen by, ved grava til far min og mor mi. Men sjå, her er tenaren din Kimham. Lat han dra over med herren min kongen, og gjer mot han det som er godt i dine auge.»",
+    "versions": [
+      {
+        "text": "Lat tenaren din få venda tilbake, så eg kan døy i min eigen by, nær grava til far og mor mi. Men sjå, her er tenaren din Kimham. Lat han dra over med herren min kongen, og gjer mot han det som er godt i dine auge.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«ved grava til far min og mor mi» har rett eigedomsord til begge ledda, medan «far og mor mi» samsvarar berre med «mor».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 10,
@@ -296,7 +355,16 @@
     "bookId": 10,
     "chapterId": 19,
     "verseId": 40,
-    "text": "Så gjekk heile folket over Jordan, og kongen gjekk over. Kongen kyste Barsillai og velsigna han, og han vende heim att."
+    "text": "Så gjekk heile folket over Jordan, og kongen gjekk også over. Kongen kyste Barsillai og velsigna han, og Barsillai vende heim att.",
+    "versions": [
+      {
+        "text": "Så gjekk heile folket over Jordan, og kongen gjekk over. Kongen kyste Barsillai og velsigna han, og han vende heim att.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«og Barsillai vende heim att» gjer det klart kven som drog heim, medan «velsigna han, og han vende heim att» er tvitydig.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 10,

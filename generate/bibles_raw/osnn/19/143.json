@@ -3,13 +3,20 @@
     "bookId": 19,
     "chapterId": 143,
     "verseId": 1,
-    "text": "Ein salme av David. Herre, høyr bøna mi! Lyd til mine audmjuke rop! Svar meg i din truskap, i di rettferd!",
+    "text": "Ein salme av David. Herre, høyr bøna mi, lytt når eg bed om nåde! Svar meg i din truskap, i di rettferd!",
     "versions": [
       {
         "text": "Ein salme av David. Herre, høyr bøna mi! Lyd til mine audmjuke rop! Svar meg i di truskap, i di rettferd!",
         "type": "grammar",
         "severity": "minor",
         "explanation": "«Truskap» er hankjønn på nynorsk, så «di truskap» hadde feil kjønn på eigedomsordet. Det skal vera «din truskap».",
+        "alternative": false
+      },
+      {
+        "text": "Ein salme av David. Herre, høyr bøna mi! Lyd til mine audmjuke rop! Svar meg i din truskap, i di rettferd!",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«når eg bed om nåde» gjev att תַּחֲנוּנַי (bøner om nåde), medan «audmjuke rop» legg til audmjukskap og roping og mistar tanken om nåde.",
         "alternative": false
       }
     ]

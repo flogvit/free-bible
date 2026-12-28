@@ -27,7 +27,16 @@
     "bookId": 40,
     "chapterId": 5,
     "verseId": 5,
-    "text": "Sæle er dei audmjuke, for dei skal arva jorda."
+    "text": "Sæle er dei milde, for dei skal arva jorda.",
+    "versions": [
+      {
+        "text": "Sæle er dei audmjuke, for dei skal arva jorda.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «audmjuke» og «milde» ligg innanfor tydinga av πραεῖς, og resten er likt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -91,7 +100,7 @@
     "bookId": 40,
     "chapterId": 5,
     "verseId": 13,
-    "text": "De er salt for jorda. Men om saltet mistar smaken, kva skal det då saltast med? Det duger ikkje til anna enn å kastast ut og trakkast ned av folk.",
+    "text": "De er saltet på jorda. Men om saltet mistar smaken, kva skal det då saltast med? Det duger ikkje lenger til anna enn å kastast ut og trakkast ned av folk.",
     "versions": [
       {
         "text": "De er saltet på jorda. Men om saltet mistar krafta si, korleis kan det då bli salt att? Det duger ikkje lenger til noko anna enn å kastast ut og trakkast ned av folk.",
@@ -104,6 +113,13 @@
         "type": "error",
         "severity": "major",
         "explanation": "Omsetjinga manglar heile første delen av verset, «De er salt for jorda … kva skal det då saltast med?», og byrjar først med «Det duger ikkje lenger til noko».",
+        "alternative": false
+      },
+      {
+        "text": "De er salt for jorda. Men om saltet mistar smaken, kva skal det då saltast med? Det duger ikkje til anna enn å kastast ut og trakkast ned av folk.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Duger ikkje lenger» får med ἔτι, som manglar i «duger ikkje til anna», og «saltet» held på den bundne forma τὸ ἅλας.",
         "alternative": false
       }
     ]
@@ -136,13 +152,31 @@
     "bookId": 40,
     "chapterId": 5,
     "verseId": 18,
-    "text": "Sanneleg seier eg dykk: Før himmel og jord forgår, skal ikkje den minste bokstav eller ein einaste prikk i lova forgå – før alt har hendt."
+    "text": "For sanneleg seier eg dykk: Før himmel og jord forgår, skal ikkje den minste bokstav eller ein einaste prikk i lova forgå – før alt har hendt.",
+    "versions": [
+      {
+        "text": "Sanneleg seier eg dykk: Før himmel og jord forgår, skal ikkje den minste bokstav eller ein einaste prikk i lova forgå – før alt har hendt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For sanneleg» gjev att γάρ og bind verset til det førre, medan berre «Sanneleg» mistar grunngjevinga.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
     "chapterId": 5,
     "verseId": 19,
-    "text": "Den som opphevar eit av dei minste av desse boda og lærer menneska å gjera det same, skal reknast som den minste i himmelriket. Men den som held dei og lærer andre det, skal reknast som stor i himmelriket."
+    "text": "Den som då opphevar eitt av dei minste av desse boda og lærer menneska å gjera det same, skal kallast den minste i himmelriket. Men den som held dei og lærer andre det, skal kallast stor i himmelriket.",
+    "versions": [
+      {
+        "text": "Den som opphevar eit av dei minste av desse boda og lærer menneska å gjera det same, skal reknast som den minste i himmelriket. Men den som held dei og lærer andre det, skal reknast som stor i himmelriket.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Då» gjev att οὖν og «kallast» gjev att κληθήσεται, medan «reknast som» forskyv tydinga og følgjeordet manglar.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -160,11 +194,18 @@
     "bookId": 40,
     "chapterId": 5,
     "verseId": 22,
-    "text": "Men eg seier dykk: Kvar den som er sint på bror sin, skal vera skuldig for domstolen. Den som seier til bror sin: 'Raka!' skal vera skuldig for Rådet. Og den som seier: 'Din gudlause narr!' skal vera skuldig til helvetes eld.",
+    "text": "Men eg seier dykk: Kvar den som er sint på bror sin, skal vera skuldig for domstolen. Den som seier til bror sin: 'Raka!', skal vera skuldig for Rådet. Og den som seier: 'Din narr!', skal vera skuldig til elden i helvete.",
     "versions": [
       {
         "text": "Men eg seier dykk: Kvar den som er sint på bror sin, skal vera skuldig for domstolen. Den som seier til bror sin: 'Ditt tosk!' skal vera skuldig for Rådet. Og den som seier: 'Din gudlause narr!' skal vera skuldig til helvetes eld.",
         "explanation": "Ῥακά er eit arameisk uttrykk som ofte blir behalde i omsetjingar (som 'Raka') for å markera at det er eit framandt skjellsord. 'Ditt tosk' er ei tolking, men mistar noko av den kulturelle tyngda. Alternativt kan ein setja 'Raka' med fotnote. Dette er ei mindre sak sidan 'tosk' formidlar meininga."
+      },
+      {
+        "text": "Men eg seier dykk: Kvar den som er sint på bror sin, skal vera skuldig for domstolen. Den som seier til bror sin: 'Raka!' skal vera skuldig for Rådet. Og den som seier: 'Din gudlause narr!' skal vera skuldig til helvetes eld.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Din narr» svarar til Μωρέ, medan «gudlause» i «Din gudlause narr» er lagt til.",
+        "alternative": false
       }
     ]
   },
@@ -202,13 +243,31 @@
     "bookId": 40,
     "chapterId": 5,
     "verseId": 28,
-    "text": "Men eg seier dykk: Kvar den som ser på ei kvinne med lyst etter henne, har alt brote ekteskapet med henne i hjartet sitt."
+    "text": "Men eg seier dykk: Kvar den som ser på ei kvinne for å trå etter henne, har alt brote ekteskapet med henne i hjartet sitt.",
+    "versions": [
+      {
+        "text": "Men eg seier dykk: Kvar den som ser på ei kvinne med lyst etter henne, har alt brote ekteskapet med henne i hjartet sitt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For å trå etter henne» gjev att føremålet i πρὸς τὸ ἐπιθυμῆσαι, medan «med lyst etter henne» berre skildrar måten.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
     "chapterId": 5,
     "verseId": 29,
-    "text": "Om det høgre auga ditt lokkar deg til fall, riv det ut og kast det frå deg! For det er betre for deg at ein av lemene dine går til grunne enn at heile kroppen din blir kasta i helvete."
+    "text": "Om det høgre auget ditt lokkar deg til fall, riv det ut og kast det frå deg! For det er betre for deg at ein av lemene dine går til grunne enn at heile kroppen din blir kasta i helvete.",
+    "versions": [
+      {
+        "text": "Om det høgre auga ditt lokkar deg til fall, riv det ut og kast det frå deg! For det er betre for deg at ein av lemene dine går til grunne enn at heile kroppen din blir kasta i helvete.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Auget» er rett form, men «går til grunne enn» må stå likt med parallellen i 5:30.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -238,7 +297,16 @@
     "bookId": 40,
     "chapterId": 5,
     "verseId": 34,
-    "text": "Men eg seier dykk: Du skal ikkje sverja i det heile, ikkje ved himmelen, for han er Guds trone,"
+    "text": "Men eg seier dykk: De skal ikkje sverja i det heile, ikkje ved himmelen, for han er Guds trone,",
+    "versions": [
+      {
+        "text": "Men eg seier dykk: Du skal ikkje sverja i det heile, ikkje ved himmelen, for han er Guds trone,",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Forbodet er retta til ὑμῖν i fleirtal, så «De skal ikkje sverja» er rett, medan «Du skal» skiftar til eintal.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -324,13 +392,31 @@
     "bookId": 40,
     "chapterId": 5,
     "verseId": 46,
-    "text": "Om de elskar dei som elskar dykk, kva løn har de då? Gjer ikkje tollarane det same?"
+    "text": "For om de elskar dei som elskar dykk, kva løn har de då? Gjer ikkje tollarane òg det same?",
+    "versions": [
+      {
+        "text": "Om de elskar dei som elskar dykk, kva løn har de då? Gjer ikkje tollarane det same?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For om» gjev att γάρ og «tollarane òg» gjev att καί, og begge orda manglar i den andre versjonen.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
     "chapterId": 5,
     "verseId": 47,
-    "text": "Og om de berre helsar venleg på syskena dykkar, kva stort gjer de då? Gjer ikkje heidningane det same?"
+    "text": "Og om de berre helsar på syskena dykkar, kva gjer de då utover det vanlege? Gjer ikkje heidningane òg det same?",
+    "versions": [
+      {
+        "text": "Og om de berre helsar venleg på syskena dykkar, kva stort gjer de då? Gjer ikkje heidningane det same?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Utover det vanlege» treffer περισσόν og «òg» gjev att καί, medan «venleg» er lagt til og καί er borte i den andre versjonen.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,

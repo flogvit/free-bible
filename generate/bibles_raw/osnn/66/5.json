@@ -90,7 +90,7 @@
     "bookId": 66,
     "chapterId": 5,
     "verseId": 7,
-    "text": "Og det kom og tok bokrullen frå høgre handa til han som sat på trona.",
+    "text": "Og det kom og tok bokrullen ut av høgre handa til han som sat på trona.",
     "versions": [
       {
         "text": "Og det kom og tok bokrulla frå høgre handa til han som sat på trona.",
@@ -98,6 +98,13 @@
         "severity": "minor",
         "explanation": "«Bokrull» er hankjønn på nynorsk, så den bundne forma «bokrulla» var feil og er retta til «bokrullen».",
         "alternative": false
+      },
+      {
+        "text": "Og det kom og tok bokrullen frå høgre handa til han som sat på trona.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «frå høgre handa» og «ut av høgre handa» gjev att ἐκ τῆς δεξιᾶς rett og på god nynorsk, og resten er likt.",
+        "alternative": true
       }
     ]
   },
@@ -135,7 +142,16 @@
     "bookId": 66,
     "chapterId": 5,
     "verseId": 10,
-    "text": "Du har gjort dei til eit kongerike og prestar for vår Gud, og dei skal herska på jorda.»"
+    "text": "Og du gjorde dei til eit kongerike og til prestar for vår Gud, og dei herskar på jorda.»",
+    "versions": [
+      {
+        "text": "Du har gjort dei til eit kongerike og prestar for vår Gud, og dei skal herska på jorda.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har presens βασιλεύουσιν, som «dei herskar» gjev att, medan «dei skal herska» flyttar det til framtida.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 66,

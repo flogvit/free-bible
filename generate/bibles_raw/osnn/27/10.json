@@ -21,13 +21,20 @@
     "bookId": 27,
     "chapterId": 10,
     "verseId": 4,
-    "text": "På den tjuefjerde dagen i den første månaden var eg ved breidda av den store elva, det er Tigris.",
+    "text": "Den tjuefjerde dagen i den første månaden var eg ved breidda av den store elva, Tigris.",
     "versions": [
       {
         "text": "På den tjuefjerde dagen i den første månaden stod eg ved den store elva, det er Tigris.",
         "type": "error",
         "severity": "minor",
         "explanation": "Det hebraiske 'עַל יַד' tyder 'ved sida av / ved breidda av', ikkje berre 'ved'. Dessutan seier teksten 'הָיִיתִי' (eg var), ikkje 'eg stod'. 'Var eg ved breidda av' er meir nøyaktig."
+      },
+      {
+        "text": "På den tjuefjerde dagen i den første månaden var eg ved breidda av den store elva, det er Tigris.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«det er Tigris» følgjer הוא חדקל ordrett, medan apposisjonen «Tigris» seier det same, og begge er god nynorsk.",
+        "alternative": true
       }
     ]
   },
@@ -123,11 +130,18 @@
     "bookId": 27,
     "chapterId": 10,
     "verseId": 16,
-    "text": "Og sjå, ein som likna eit menneske, rørte ved leppene mine. Då opna eg munnen og tala og sa til han som stod framfor meg: «Herre, på grunn av synet har smerter velta over meg, og eg har inga kraft att.",
+    "text": "Og sjå, ein som likna eit menneske, rørte ved leppene mine. Då opna eg munnen og tala og sa til han som stod framfor meg: «Min herre, synet har ført smerter over meg, og eg har inga kraft att.",
     "versions": [
       {
         "text": "Og sjå, ein som likna eit menneske, rørte ved leppene mine. Då opna eg munnen og tala og sa til han som stod framfor meg: «Herre, på grunn av synet har veane kome over meg, og eg har inga kraft att.",
         "explanation": "Det hebraiske 'צִירַי' (tsiray) tyder 'smerter' eller 'veer' (som fødselsveer), og 'נֶהֶפְכוּ' (nehepku) tyder 'vart snudde/velta'. 'Veane kome over meg' er akseptabelt, men 'smerter velta over meg' gjev betre att den intense, overveldande naturen av smerta."
+      },
+      {
+        "text": "Og sjå, ein som likna eit menneske, rørte ved leppene mine. Då opna eg munnen og tala og sa til han som stod framfor meg: «Herre, på grunn av synet har smerter velta over meg, og eg har inga kraft att.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Min herre» gjev att אדני rett medan «Herre» mistar «min» og kan lesast som Gud, og «synet har ført smerter over meg» flyt betre enn «har smerter velta over meg», sjølv om biletet i verbet vert svakare.",
+        "alternative": false
       }
     ]
   },

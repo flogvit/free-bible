@@ -51,7 +51,16 @@
     "bookId": 43,
     "chapterId": 4,
     "verseId": 9,
-    "text": "Den samaritanske kvinna sa til han: «Korleis kan du som er jøde, be meg, ei samaritansk kvinne, om drikke?» For jødar har ikkje omgang med samaritanar."
+    "text": "Då sa den samaritanske kvinna til han: «Korleis kan du som er jøde, be meg, ei samaritansk kvinne, om noko å drikka?» For jødar har ikkje omgang med samaritanar.",
+    "versions": [
+      {
+        "text": "Den samaritanske kvinna sa til han: «Korleis kan du som er jøde, be meg, ei samaritansk kvinne, om drikke?» For jødar har ikkje omgang med samaritanar.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Då sa» får med οὖν, og «noko å drikka» ligg nærare infinitiven πεῖν og er meir naturleg enn «be meg om drikke».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -75,11 +84,18 @@
     "bookId": 43,
     "chapterId": 4,
     "verseId": 11,
-    "text": "Kvinna sa til han: «Herre, du har ikkje noko å ausa med, og brunnen er djup. Kvar får du så det levande vatnet frå?",
+    "text": "Kvinna sa til han: «Herre, du har ikkje noko å ausa med, og brunnen er djup. Kvar har du så det levande vatnet frå?",
     "versions": [
       {
         "text": "Kvinna sa til han: «Herre, du har ikkje noko å ausa med, og brunnen er djup. Kvar får du så det levande vatnet frå?",
         "explanation": "Verset manglar avsluttande hermeteikn (»). Dette er ein typografisk feil som må rettast."
+      },
+      {
+        "text": "Kvinna sa til han: «Herre, du har ikkje noko å ausa med, og brunnen er djup. Kvar får du så det levande vatnet frå?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "ἔχεις tyder «har», så «Kvar har du» er rett, medan «Kvar får du» forskyv meininga.",
+        "alternative": false
       }
     ]
   },
@@ -111,7 +127,16 @@
     "bookId": 43,
     "chapterId": 4,
     "verseId": 16,
-    "text": "Han sa til henne: «Gå og hent mannen din og kom hit att.»"
+    "text": "Han sa til henne: «Gå og kall på mannen din, og kom hit.»",
+    "versions": [
+      {
+        "text": "Han sa til henne: «Gå og hent mannen din og kom hit att.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "φώνησον tyder «kall på», medan «hent» er ei anna handling og «att» i «kom hit att» er lagt til.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -153,7 +178,16 @@
     "bookId": 43,
     "chapterId": 4,
     "verseId": 23,
-    "text": "Men den timen kjem, ja, han er alt komen, då dei sanne tilbedarane skal tilbe Far i ånd og sanning. For slike tilbedarar vil Far ha."
+    "text": "Men den timen kjem, ja, han er alt komen, då dei sanne tilbedarane skal tilbe Far i ånd og sanning. For slike tilbedarar er det Far søkjer.",
+    "versions": [
+      {
+        "text": "Men den timen kjem, ja, han er alt komen, då dei sanne tilbedarane skal tilbe Far i ånd og sanning. For slike tilbedarar vil Far ha.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "ζητεῖ tyder «søkjer», medan «vil Far ha» gjer den aktive leitinga om til eit ønske.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -201,7 +235,16 @@
     "bookId": 43,
     "chapterId": 4,
     "verseId": 30,
-    "text": "Då gjekk dei ut av byen og kom til han."
+    "text": "Dei gjekk ut av byen og var på veg til han.",
+    "versions": [
+      {
+        "text": "Då gjekk dei ut av byen og kom til han.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Imperfektum ἤρχοντο skildrar ei pågåande rørsle, som «var på veg til han» får fram, medan «kom til han» lèt dei vera framme og «Då» er lagt til.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -219,7 +262,16 @@
     "bookId": 43,
     "chapterId": 4,
     "verseId": 33,
-    "text": "Då sa læresveinane seg imellom: «Kan nokon ha bore mat til han?»"
+    "text": "Då sa læresveinane seg imellom: «Kan nokon ha kome med mat til han?»",
+    "versions": [
+      {
+        "text": "Då sa læresveinane seg imellom: «Kan nokon ha bore mat til han?»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«ha kome med mat til han» er naturleg nynorsk for ἤνεγκεν, medan «ha bore mat til han» er stivt og leier tanken til sjølve beringa.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -231,7 +283,7 @@
     "bookId": 43,
     "chapterId": 4,
     "verseId": 35,
-    "text": "Seier de ikkje: Enno er det fire månader til hausten kjem? Men eg seier dykk: Lyft auga og sjå på markene – dei står alt kvite til innhausting!",
+    "text": "Seier de ikkje: Enno er det fire månader, så kjem innhaustinga? Sjå, eg seier dykk: Lyft auga og sjå på markene – dei står kvite til innhausting!",
     "versions": [
       {
         "text": "Seier de ikkje: Enno er det fire månader til hausten kjem? Men eg seier dykk: Lyft auga og sjå på markene – dei står alt kvite til hausting.",
@@ -242,6 +294,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske ἤδη ('allereie') høyrer syntaktisk saman med vers 36 (ἤδη ὁ θερίζων...), ikkje med vers 35. Verset sluttar med πρὸς θερισμόν. 'Alt' (=allereie) bør difor ikkje vera med i vers 35. I tillegg bør 'haust' endrast til 'innhausting' for å gjengje θερισμός meir presist (det er ikkje årstida 'haust', men sjølve haustinga/innhaustinga)."
+      },
+      {
+        "text": "Seier de ikkje: Enno er det fire månader til hausten kjem? Men eg seier dykk: Lyft auga og sjå på markene – dei står alt kvite til innhausting!",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Sjå, eg seier dykk» og «innhaustinga» følgjer ἰδού og θερισμός, medan «Men» byter ut ἰδού og «hausten» gjer innhaustinga til ei årstid.",
+        "alternative": false
       }
     ]
   },
@@ -299,7 +358,7 @@
     "bookId": 43,
     "chapterId": 4,
     "verseId": 42,
-    "text": "Og dei sa til kvinna: «No trur vi ikkje lenger på grunn av det du sa. Vi har sjølve høyrt han, og vi veit at han verkeleg er verdas frelsar.»",
+    "text": "Og dei sa til kvinna: «Det er ikkje lenger på grunn av det du sa, at vi trur. For vi har sjølve høyrt han, og vi veit at han verkeleg er verdas frelsar.»",
     "versions": [
       {
         "text": "Og dei sa til kvinna: «No trur vi ikkje lenger berre på grunn av det du sa. Vi har sjølve høyrt han, og vi veit at han verkeleg er verdas frelsar.»",
@@ -307,6 +366,13 @@
         "severity": "major",
         "explanation": "I «ikkje lenger berre på grunn av det du sa» var «berre» lagt til. Grunnteksten seier at dei ikkje lenger trur på grunn av det kvinna sa, men fordi dei sjølve har høyrt han.",
         "alternative": true
+      },
+      {
+        "text": "Og dei sa til kvinna: «No trur vi ikkje lenger på grunn av det du sa. Vi har sjølve høyrt han, og vi veit at han verkeleg er verdas frelsar.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Det er ikkje lenger på grunn av det du sa, at vi trur. For» er eintydig og har med γάρ, medan «No trur vi ikkje lenger» kan lesast som at dei har slutta å tru, og manglar «for».",
+        "alternative": false
       }
     ]
   },
@@ -352,7 +418,16 @@
     "bookId": 43,
     "chapterId": 4,
     "verseId": 48,
-    "text": "Jesus sa til han: «Om de ikkje får sjå teikn og under, trur de ikkje.»"
+    "text": "Jesus sa til han: «Om de ikkje får sjå teikn og under, kjem de aldri til å tru.»",
+    "versions": [
+      {
+        "text": "Jesus sa til han: «Om de ikkje får sjå teikn og under, trur de ikkje.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«kjem de aldri til å tru» får fram den sterke framtidsnektinga οὐ μή, medan «trur de ikkje» er for veikt.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,

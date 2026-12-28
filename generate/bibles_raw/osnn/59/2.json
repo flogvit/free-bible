@@ -99,19 +99,46 @@
     "bookId": 59,
     "chapterId": 2,
     "verseId": 11,
-    "text": "For han som sa: «Du skal ikkje driva hor», sa også: «Du skal ikkje slå i hel.» Om du ikkje driv hor, men slår i hel, har du vorte ein lovbrytar."
+    "text": "For han som sa: «Du skal ikkje bryta ekteskapet», sa også: «Du skal ikkje slå i hel.» Om du ikkje bryt ekteskapet, men slår i hel, har du vorte ein lovbrytar.",
+    "versions": [
+      {
+        "text": "For han som sa: «Du skal ikkje driva hor», sa også: «Du skal ikkje slå i hel.» Om du ikkje driv hor, men slår i hel, har du vorte ein lovbrytar.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Bryta ekteskapet» gjev μοιχεύω presist og i dagens språk, medan «driva hor» er forelda og lett kan forståast vidare enn ekteskapsbrot.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 59,
     "chapterId": 2,
     "verseId": 12,
-    "text": "Tal og handle slik som dei som skal dømast etter fridomens lov."
+    "text": "Slik skal de tala, og slik skal de handla: som menneske som skal dømast etter fridomens lov.",
+    "versions": [
+      {
+        "text": "Tal og handle slik som dei som skal dømast etter fridomens lov.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Slik skal de tala, og slik skal de handla» tek vare på det doble οὕτως, medan «Tal og handle slik som dei som» er strammare, og meininga er den same.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 59,
     "chapterId": 2,
     "verseId": 13,
-    "text": "For domen er utan miskunn mot den som ikkje har vist miskunn. Men miskunn sigrar over domen."
+    "text": "For domen er utan miskunn mot den som ikkje har vist miskunn. Miskunn sigrar over dom.",
+    "versions": [
+      {
+        "text": "For domen er utan miskunn mot den som ikkje har vist miskunn. Men miskunn sigrar over domen.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Men miskunn» legg til eit bindeord som ikkje står i grunnteksten, medan «Miskunn sigrar over dom» held på den korte, ubundne setninga.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 59,
@@ -192,7 +219,7 @@
     "bookId": 59,
     "chapterId": 2,
     "verseId": 21,
-    "text": "Vart ikkje Abraham, far vår, rettferdiggjord av gjerningar då han ofra Isak, son sin, på altaret?",
+    "text": "Vart ikkje Abraham, far vår, rettferdiggjord av gjerningar då han bar fram Isak, son sin, på altaret?",
     "versions": [
       {
         "text": "Vart ikkje Abraham, far vår, rettferdiggjort av gjerningar då han ofra Isak, son sin, på altaret?",
@@ -200,6 +227,13 @@
         "severity": "minor",
         "explanation": "«rettferdiggjort» er inkjekjønnsforma, men partisippet etter «vart» skal samsvarsbøyast med hankjønnssubjektet Abraham: «rettferdiggjord».",
         "alternative": false
+      },
+      {
+        "text": "Vart ikkje Abraham, far vår, rettferdiggjord av gjerningar då han ofra Isak, son sin, på altaret?",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «bar fram» og «ofra» dekkjer offerordet ἀνενέγκας, det første meir ordrett og det andre meir beinveges.",
+        "alternative": true
       }
     ]
   },
@@ -213,7 +247,16 @@
     "bookId": 59,
     "chapterId": 2,
     "verseId": 23,
-    "text": "Slik vart Skrifta oppfylt som seier: «Abraham trudde Gud, og det vart rekna han til rettferd», og han vart kalla Guds ven."
+    "text": "Og det skriftordet vart oppfylt som seier: «Abraham trudde Gud, og det vart rekna han til rettferd», og han vart kalla Guds ven.",
+    "versions": [
+      {
+        "text": "Slik vart Skrifta oppfylt som seier: «Abraham trudde Gud, og det vart rekna han til rettferd», og han vart kalla Guds ven.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Innskotet «det som seier» er stivt, og ei vanleg relativsetning flyt betre.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 59,
@@ -225,13 +268,20 @@
     "bookId": 59,
     "chapterId": 2,
     "verseId": 25,
-    "text": "Vart ikkje også Rahab, skjøkja, rettferdiggjord av gjerningar då ho tok imot sendeboda og sende dei ut ein annan veg?",
+    "text": "Vart ikkje også skjøkja Rahab på same måten rettferdiggjord av gjerningar då ho tok imot sendeboda og sende dei ut ein annan veg?",
     "versions": [
       {
         "text": "Vart ikkje også Rahab, skjøkja, rettferdiggjort av gjerningar då ho tok imot sendeboda og sende dei ut ein annan veg?",
         "type": "grammar",
         "severity": "minor",
         "explanation": "«rettferdiggjort» er inkjekjønnsforma, men partisippet etter «vart» skal samsvarsbøyast med hokjønnssubjektet Rahab: «rettferdiggjord».",
+        "alternative": false
+      },
+      {
+        "text": "Vart ikkje også Rahab, skjøkja, rettferdiggjord av gjerningar då ho tok imot sendeboda og sende dei ut ein annan veg?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«På same måten» gjev att ὁμοίως, som fell bort når det berre står «ikkje også Rahab, skjøkja».",
         "alternative": false
       }
     ]

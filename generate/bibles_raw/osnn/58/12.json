@@ -3,7 +3,7 @@
     "bookId": 58,
     "chapterId": 12,
     "verseId": 1,
-    "text": "Sidan vi då har ei så stor sky av vitne rundt oss, lat oss leggja av alt som tyngjer og synda som så lett fangar oss, og med uthald springa det løpet som ligg framfor oss.",
+    "text": "Difor, sidan vi har ei så stor sky av vitne rundt oss, lat også oss leggja av alt som tyngjer og synda som så lett fangar oss, og med uthald springa det løpet som ligg framfor oss.",
     "versions": [
       {
         "text": "Sidan vi då har ei så stor sky av vitne rundt oss, så lat oss leggja av alt som tyngjer og synda som så lett fangar oss, og med uthaldenheit springa det løpet som ligg framfor oss.",
@@ -16,6 +16,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "«Uthaldenheit» er laga etter bokmål «utholdenhet» og er ikkje eit nynorsk ord. Det heiter «uthald».",
+        "alternative": false
+      },
+      {
+        "text": "Sidan vi då har ei så stor sky av vitne rundt oss, lat oss leggja av alt som tyngjer og synda som så lett fangar oss, og med uthald springa det løpet som ligg framfor oss.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«lat også oss» får med καὶ ἡμεῖς og «Difor» gjev att Τοιγαροῦν, medan «lat oss» mistar «også».",
         "alternative": false
       }
     ]
@@ -78,13 +85,20 @@
     "bookId": 58,
     "chapterId": 12,
     "verseId": 8,
-    "text": "Men om de er utan tukt, som alle har fått del i, då er de uekte born og ikkje søner.",
+    "text": "Men er de utan den tukta som alle har fått del i, då er de uekte born og ikkje søner.",
     "versions": [
       {
         "text": "Men om de er utan tukt, som alle har fått del i, då er de uekte born og ikkje verkelege born.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske «νόθοι καὶ οὐχ υἱοί» set «νόθοι» (uekte born) opp mot «υἱοί» (søner). Kontrasten i originalen er mellom uekte born og søner, ikkje mellom uekte born og verkelege born. «Ikkje søner» er meir presist og formidlar den retoriske kontrasten betre."
+      },
+      {
+        "text": "Men om de er utan tukt, som alle har fått del i, då er de uekte born og ikkje søner.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«den tukta som alle har fått del i» gjev klar tilvising for ἧς, medan «utan tukt, som alle har fått del i» er tvitydig og klumsete.",
+        "alternative": true
       }
     ]
   },
@@ -185,7 +199,16 @@
     "bookId": 58,
     "chapterId": 12,
     "verseId": 19,
-    "text": "til trompetlyd og ei røyst som tala ord. Dei som høyrde, bad om at det ikkje måtte talast meir til dei."
+    "text": "til trompetlyd og ei røyst som tala ord. Dei som høyrde røysta, bad om at det ikkje måtte talast fleire ord til dei.",
+    "versions": [
+      {
+        "text": "til trompetlyd og ei røyst som tala ord. Dei som høyrde, bad om at det ikkje måtte talast meir til dei.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«høyrde røysta» og «fleire ord» gjev att både ἧς og λόγον, medan «Dei som høyrde» og «meir» slepp begge.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 58,
@@ -254,7 +277,16 @@
     "bookId": 58,
     "chapterId": 12,
     "verseId": 25,
-    "text": "Sjå til at de ikkje avviser han som talar! For om ikkje dei slapp unna som avviste han som tala på jorda, kor mykje mindre skal vi sleppa unna om vi vender oss bort frå han som talar frå himmelen."
+    "text": "Sjå til at de ikkje avviser han som talar! For om dei som avviste han som åtvara dei på jorda, ikkje slapp unna, kor mykje mindre skal vi sleppa unna om vi vender oss bort frå han som talar frå himmelen?",
+    "versions": [
+      {
+        "text": "Sjå til at de ikkje avviser han som talar! For om ikkje dei slapp unna som avviste han som tala på jorda, kor mykje mindre skal vi sleppa unna om vi vender oss bort frå han som talar frå himmelen.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«åtvara» får fram tydinga i χρηματίζοντα, medan «tala» flatar ut ordet og viskar ut skilnaden frå λαλοῦντα.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 58,

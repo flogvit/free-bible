@@ -50,7 +50,16 @@
     "bookId": 23,
     "chapterId": 32,
     "verseId": 5,
-    "text": "Dåren skal ikkje lenger kallast edel, og gjerrigknarken skal ikkje seiast å vera storsinna."
+    "text": "Dåren skal ikkje lenger kallast edel, og gjerrigknarken skal ikkje kallast storsinna.",
+    "versions": [
+      {
+        "text": "Dåren skal ikkje lenger kallast edel, og gjerrigknarken skal ikkje seiast å vera storsinna.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Gjerrigknarken» må stå fordi vers 7 tek opp att same ordet, men «kallast» er betre enn «seiast å vera».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 23,
@@ -130,7 +139,7 @@
     "bookId": 23,
     "chapterId": 32,
     "verseId": 13,
-    "text": "Over jorda til folket mitt skal det veksa torn og tistel, ja, over alle dei glade husa i den jublande byen.",
+    "text": "På jorda til folket mitt skal det veksa opp torn og tistel, ja, over alle dei glade husa i den jublande byen.",
     "versions": [
       {
         "text": "Over jorda til folket mitt skal det veksa torn og tistel, ja, over alle gledeshusa i den jublande byen.",
@@ -138,6 +147,13 @@
         "severity": "major",
         "explanation": "«gledeshusa» tyder bordell på norsk, men grunnteksten talar om hus fulle av glede.",
         "alternative": false
+      },
+      {
+        "text": "Over jorda til folket mitt skal det veksa torn og tistel, ja, over alle dei glade husa i den jublande byen.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«På jorda … veksa opp» får fram תעלה litt tydelegare, medan «Over jorda … ja, over» held på gjentakinga av עַל, så skilnaden er liten.",
+        "alternative": true
       }
     ]
   },
@@ -213,11 +229,18 @@
     "bookId": 23,
     "chapterId": 32,
     "verseId": 20,
-    "text": "Sæle er de som sår ved alle vatn og sender ut oksen og eselet til beite.",
+    "text": "Sæle er de som sår ved alle vatn og lèt oksen og eselet gå fritt.",
     "versions": [
       {
         "text": "Sæle er de som sår ved alle vatn og lèt oksen og eselet gå fritt.",
         "explanation": "מְשַׁלְּחֵי רֶגֶל tyder 'sender foten' – altså sender dyra ut (til beite på dei vassrike markene). 'Gå fritt' er litt upresist; poenget er at dyra kan beita fritt på dei fruktbare, vatna markene."
+      },
+      {
+        "text": "Sæle er de som sår ved alle vatn og sender ut oksen og eselet til beite.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Til beite» er lagt til og står ikkje i grunnteksten, medan «lèt … gå fritt» gjev att biletet av å sleppa foten til dyra laus.",
+        "alternative": false
       }
     ]
   }

@@ -45,11 +45,18 @@
     "bookId": 2,
     "chapterId": 12,
     "verseId": 6,
-    "text": "De skal ta vare på det til den fjortande dagen i denne månaden. Då skal heile Israels forsamling slakta lamma i skumringa.",
+    "text": "De skal ta vare på det til den fjortande dagen i denne månaden. Då skal heile Israels forsamling slakta det i skumringa.",
     "versions": [
       {
         "text": "De skal ta vare på det til den fjortande dagen i denne månaden. Då skal heile Israels forsamling slakta det i skumringa.",
         "explanation": "Sidan kvar husstand har sitt lam (vers 3-4), er det meir presist å seia 'lamma' enn 'det' når heile forsamlinga slaktar samstundes."
+      },
+      {
+        "text": "De skal ta vare på det til den fjortande dagen i denne månaden. Då skal heile Israels forsamling slakta lamma i skumringa.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har eintal (אֹתוֹ), så «slakta det» er rett og heng saman med «ta vare på det», medan «lamma» skiftar til fleirtal.",
+        "alternative": false
       }
     ]
   },
@@ -69,11 +76,18 @@
     "bookId": 2,
     "chapterId": 12,
     "verseId": 9,
-    "text": "De må ikkje eta det rått eller kokt i vatn, men steikt over eld – med hovud, føter og innvolar.",
+    "text": "De må ikkje eta det rått eller kokt i vatn, berre steikt over eld – med hovud, føter og innvolar.",
     "versions": [
       {
         "text": "De må ikkje eta det rått eller kokt i vatn, men steikt over eld, med hovud, føter og innvolar.",
         "explanation": "Ein tankestrek før 'med hovud, føter og innvolar' gjer det tydelegare at dette skildrar korleis lammet skal steikast (heilt), ikkje berre ei liste."
+      },
+      {
+        "text": "De må ikkje eta det rått eller kokt i vatn, men steikt over eld – med hovud, føter og innvolar.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «berre steikt» og «men steikt» gjev att motsetnada i כִּי אִם, og begge er god nynorsk.",
+        "alternative": true
       }
     ]
   },
@@ -203,7 +217,16 @@
     "bookId": 2,
     "chapterId": 12,
     "verseId": 27,
-    "text": "då skal de svara: 'Det er eit påskeoffer for Herren, som gjekk forbi husa til israelittane i Egypt då han slo egyptarane, men sparte husa våre.'» Då bøygde folket seg ned og tilbad."
+    "text": "då skal de svara: 'Det er eit påskeoffer for Herren, som gjekk forbi husa til israelittane i Egypt då han slo egyptarane, men berga husa våre.'» Då bøygde folket seg ned og tilbad.",
+    "versions": [
+      {
+        "text": "då skal de svara: 'Det er eit påskeoffer for Herren, som gjekk forbi husa til israelittane i Egypt då han slo egyptarane, men sparte husa våre.'» Då bøygde folket seg ned og tilbad.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "הִצִּיל tyder å redda eller fria ut, og det seier «berga», medan «sparte» berre seier at husa ikkje vart råka.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 2,
@@ -227,13 +250,20 @@
     "bookId": 2,
     "chapterId": 12,
     "verseId": 30,
-    "text": "Den natta stod farao opp, han og alle tenarane hans og alle egyptarane, og det lyfte seg eit stort klagerop i Egypt, for det fanst ikkje eit hus der det ikkje var ein som var død.",
+    "text": "Den natta stod farao opp, han og alle tenarane hans og alle egyptarane, og det lyfte seg eit stort klagerop i Egypt, for det fanst ikkje eit hus der ingen var død.",
     "versions": [
       {
         "text": "Den natta stod farao opp, han og alle tenarane hans og alle egyptarane, og det lyfte seg eit stort klagerop i Egypt, for det fanst ikkje eit hus utan ein som var død.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "'Ikkje eit hus utan ein som var død' er litt knapt formulert og kan verka uklart. 'Ikkje eit hus der det ikkje var ein som var død' er tydelegare og meir naturleg nynorsk, sjølv om det har dobbel nekting som i originalen (אֵין בַּיִת אֲשֶׁר אֵין־שָׁם מֵת)."
+      },
+      {
+        "text": "Den natta stod farao opp, han og alle tenarane hans og alle egyptarane, og det lyfte seg eit stort klagerop i Egypt, for det fanst ikkje eit hus der det ikkje var ein som var død.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«der ingen var død» seier det same klart og enkelt, medan «der det ikkje var ein som var død» er tungt med dobbelt «var».",
+        "alternative": true
       }
     ]
   },
@@ -306,13 +336,20 @@
     "bookId": 2,
     "chapterId": 12,
     "verseId": 37,
-    "text": "Israelittane braut opp frå Ramses og drog til Sukkot, om lag seks hundre tusen mann til fots, forutan kvinner og born.",
+    "text": "Israelittane braut opp frå Ramses og drog til Sukkot, om lag seks hundre tusen mann til fots, forutan borna.",
     "versions": [
       {
         "text": "Israelittane braut opp frå Ramses og drog til Sukkot, om lag seks hundre tusen mann til fots, forutan borna.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Hebraisk 'הַגְּבָרִים' tyder 'mennene/dei vaksne mennene' og 'מִטָּף' tyder 'born/familiar'. Sidan teksten spesifiserer menn (הַגְּבָרִים), er det underforstått at kvinner òg er utelatne frå teljinga. Likevel er 'forutan borna' ei akseptabel forenkling, sidan טַף primært refererer til born."
+      },
+      {
+        "text": "Israelittane braut opp frå Ramses og drog til Sukkot, om lag seks hundre tusen mann til fots, forutan kvinner og born.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "טַף tyder småborn, så «forutan borna» er dekkjande, medan «kvinner og born» legg til kvinnene.",
+        "alternative": false
       }
     ]
   },

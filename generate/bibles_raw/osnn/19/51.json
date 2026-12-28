@@ -17,7 +17,16 @@
     "bookId": 19,
     "chapterId": 51,
     "verseId": 2,
-    "text": "Då profeten Natan kom til han etter at han hadde vore hos Batseba."
+    "text": "Då profeten Natan kom til han etter at han hadde gått inn til Batseba.",
+    "versions": [
+      {
+        "text": "Då profeten Natan kom til han etter at han hadde vore hos Batseba.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«hadde gått inn til» gjev att בָּא אֶל som rørsle og seksuell omskriving, medan «hadde vore hos» kan lesast som ei rein vitjing.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -199,11 +208,18 @@
     "bookId": 19,
     "chapterId": 51,
     "verseId": 19,
-    "text": "Offer for Gud er ein sundbroten ande, eit sundbrote og knust hjarte. Det foraktar du ikkje, Gud.",
+    "text": "Offer for Gud er ein sundbroten ande. Eit sundbrote og knust hjarte foraktar du ikkje, Gud.",
     "versions": [
       {
         "text": "Offer for Gud er ein sundbroten ande. Eit sundbrote og knust hjarte, Gud, det foraktar du ikkje.",
         "explanation": "Strukturen i originalen knyter 'sundbroten ande' og 'sundbrote og knust hjarte' saman som éi eining som er offeret. Å flytta 'Gud' til slutten samsvarar betre med den hebraiske ordstillinga."
+      },
+      {
+        "text": "Offer for Gud er ein sundbroten ande, eit sundbrote og knust hjarte. Det foraktar du ikkje, Gud.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Eit sundbrote og knust hjarte foraktar du ikkje» følgjer den hebraiske versdelinga med hjartet som objekt, medan «Det foraktar du ikkje» flyttar hjartet til offerleddet og legg til eit «Det».",
+        "alternative": false
       }
     ]
   },

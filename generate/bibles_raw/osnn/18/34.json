@@ -126,7 +126,16 @@
     "bookId": 18,
     "chapterId": 34,
     "verseId": 16,
-    "text": "Om du har vit, så høyr dette, lyd på det eg seier!"
+    "text": "Om du har vit, så høyr dette, lyd på orda mine!",
+    "versions": [
+      {
+        "text": "Om du har vit, så høyr dette, lyd på det eg seier!",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«orda mine» ligg litt nærare substantivet i grunnteksten, men «det eg seier» gjev same meining og er like god nynorsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -231,13 +240,20 @@
     "bookId": 18,
     "chapterId": 34,
     "verseId": 26,
-    "text": "Han slår dei ned for deira ugudelegskap, på ein stad der alle ser det,",
+    "text": "Han slår dei slik ein slår ugudlege, på ein stad der alle ser det,",
     "versions": [
       {
         "text": "Han slår dei ned som ugudlege, på ein stad der alle ser det,",
         "type": "error",
         "severity": "major",
         "explanation": "'תַּחַת־רְשָׁעִים' betyr 'på grunn av (deira) ugudelegskap' eller 'i staden for ugudlege', ikkje 'som ugudlege'. Preposisjonen 'תַּחַת' har her kausal tyding: han straffar dei for deira vondskap."
+      },
+      {
+        "text": "Han slår dei ned for deira ugudelegskap, på ein stad der alle ser det,",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«slik ein slår ugudlege» gjev att at dei vert slegne som ugudlege, medan «for deira ugudelegskap» gjer personane i grunnteksten om til ei årsak.",
+        "alternative": false
       }
     ]
   },
@@ -327,6 +343,15 @@
     "bookId": 18,
     "chapterId": 34,
     "verseId": 37,
-    "text": "For han legg opprør til si synd, han klappar i hendene mellom oss og aukar sine ord mot Gud."
+    "text": "For han legg opprør til si synd, han slår hendene saman midt iblant oss og kjem med stadig fleire ord mot Gud.",
+    "versions": [
+      {
+        "text": "For han legg opprør til si synd, han klappar i hendene mellom oss og aukar sine ord mot Gud.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«kjem med stadig fleire ord mot Gud» er naturleg nynorsk, medan «aukar sine ord» er stivt, og «slår hendene saman» gjev mindre inntrykk av bifall enn «klappar».",
+        "alternative": true
+      }
+    ]
   }
 ]

@@ -69,7 +69,7 @@
     "bookId": 1,
     "chapterId": 42,
     "verseId": 11,
-    "text": "Dei sa: «Vi er alle søner av éin mann. Vi er ærlege folk. Tenarane dine er ikkje spionar.»",
+    "text": "«Vi er alle søner av éin mann. Vi er ærlege folk. Tenarane dine er ikkje spionar.»",
     "versions": [
       {
         "text": "«Vi er alle søner av same mannen. Vi er ærlege folk. Tenarane dine er ikkje spionar.»",
@@ -78,6 +78,13 @@
       {
         "text": "Dei sa: «Vi er alle søner av same mannen. Vi er ærlege folk. Tenarane dine er ikkje spionar.»",
         "explanation": "Det hebraiske אִישׁ־אֶחָד tyder bokstaveleg 'éin mann', ikkje 'same mannen'. Poenget er at dei alle er søner av éin og same far, og 'éin mann' er meir presist og naturleg nynorsk."
+      },
+      {
+        "text": "Dei sa: «Vi er alle søner av éin mann. Vi er ærlege folk. Tenarane dine er ikkje spionar.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Dei sa:» står ikkje i grunnteksten og bryt opp ein tale som alt er innleidd i verset før.",
+        "alternative": false
       }
     ]
   },
@@ -214,7 +221,16 @@
     "bookId": 1,
     "chapterId": 42,
     "verseId": 28,
-    "text": "Han sa til brørne sine: «Pengane mine er lagde tilbake! Sjå, dei ligg i sekken min!» Då svikta motet deira, og dei såg forfærde på kvarandre og sa: «Kva er det Gud har gjort mot oss?»"
+    "text": "Han sa til brørne sine: «Pengane mine er lagde tilbake! Sjå, dei ligg i sekken min!» Då svikta motet dei, og dei vende seg skjelvande mot kvarandre og sa: «Kva er dette Gud har gjort mot oss?»",
+    "versions": [
+      {
+        "text": "Han sa til brørne sine: «Pengane mine er lagde tilbake! Sjå, dei ligg i sekken min!» Då svikta motet deira, og dei såg forfærde på kvarandre og sa: «Kva er det Gud har gjort mot oss?»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«vende seg skjelvande mot kvarandre» og «Kva er dette» ligg nærare וַיֶּחֶרְדוּ אִישׁ אֶל־אָחִיו og מַה־זֹּאת enn «såg forfærde på kvarandre» og «Kva er det».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -297,13 +313,20 @@
     "bookId": 1,
     "chapterId": 42,
     "verseId": 34,
-    "text": "«'Og før den yngste bror dykkar til meg. Då skal eg vita at de ikkje er spionar, men ærlege folk. Så skal eg gje bror dykkar tilbake til dykk, og de kan ferdast fritt i landet.'»",
+    "text": "«'Og den yngste bror dykkar må de føra til meg. Då veit eg at de ikkje er spionar, men ærlege folk. Eg skal gje dykk bror dykkar tilbake, og de kan driva handel i landet.'»",
     "versions": [
       {
         "text": "«Og før den yngste bror dykkar til meg. Då skal eg vita at de ikkje er spionar, men ærlege folk. Så skal eg gje bror dykkar tilbake til dykk, og de kan ferdast fritt i landet.»",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Vers 34 er ei fortsetjing av Josefs siterte ord innanfor brørne si tale til Jakob. For konsistens med rettinga i vers 33 bør enkle hermeteikn markerast rundt den indre talen."
+      },
+      {
+        "text": "«'Og før den yngste bror dykkar til meg. Då skal eg vita at de ikkje er spionar, men ærlege folk. Så skal eg gje bror dykkar tilbake til dykk, og de kan ferdast fritt i landet.'»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "תִּסְחָרוּ kan tyda både «driva handel» og «ferdast fritt», og resten skil seg berre i stil.",
+        "alternative": true
       }
     ]
   },

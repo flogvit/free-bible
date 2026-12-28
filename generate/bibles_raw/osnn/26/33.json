@@ -33,13 +33,20 @@
     "bookId": 26,
     "chapterId": 33,
     "verseId": 6,
-    "text": "Men om vaktaren ser sverdet koma og ikkje blæs i hornet, så folket ikkje blir åtvara, og sverdet kjem og tek livet av nokon av dei – den det gjeld, blir teken bort i si eiga synd, men blodet hans vil eg krevja frå vaktaren.",
+    "text": "Men om vaktaren ser sverdet koma og ikkje blæs i hornet, så folket ikkje blir åtvara, og sverdet kjem og tek bort ein av dei – då blir han teken bort i si synd, men blodet hans vil eg krevja frå handa til vaktaren.",
     "versions": [
       {
         "text": "Men om vaktaren ser sverdet koma og ikkje blæs i hornet, så folket ikkje blir åtvara, og sverdet kjem og tek livet av nokon av dei – då blir den personen teken bort i si eiga synd, men blodet hans vil eg krevja frå vaktaren.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'den personen' is a bit vague for הוּא. 'Den det gjeld' is slightly more natural in nynorsk context and avoids the slightly formal/bokmål-tinged 'den personen'."
+      },
+      {
+        "text": "Men om vaktaren ser sverdet koma og ikkje blæs i hornet, så folket ikkje blir åtvara, og sverdet kjem og tek livet av nokon av dei – den det gjeld, blir teken bort i si eiga synd, men blodet hans vil eg krevja frå vaktaren.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«tek bort ein av dei – då blir han teken bort» og «frå handa til vaktaren» held på gjentakinga av לקח og på יד, medan «tek livet av nokon» og «krevja frå vaktaren» mistar dette, og «den det gjeld» er eit forklarande tillegg.",
+        "alternative": false
       }
     ]
   },
@@ -65,7 +72,16 @@
     "bookId": 26,
     "chapterId": 33,
     "verseId": 9,
-    "text": "Men om du åtvarar den ugudelege mot vegen hans, at han skal venda om frå han, og han ikkje vender om frå vegen sin, då skal han døy i si synd, men du har berga livet ditt."
+    "text": "Men om du åtvarar den ugudelege mot vegen hans, for at han skal venda om frå den vegen, og han ikkje vender om frå vegen sin, då skal han døy i si synd, men du har berga livet ditt.",
+    "versions": [
+      {
+        "text": "Men om du åtvarar den ugudelege mot vegen hans, at han skal venda om frå han, og han ikkje vender om frå vegen sin, då skal han døy i si synd, men du har berga livet ditt.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«for at han skal venda om frå den vegen» er klårt og gjev att føremålet i לשוב ממנה, medan «at han skal venda om frå han» er tungt og uklårt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 26,
@@ -77,7 +93,16 @@
     "bookId": 26,
     "chapterId": 33,
     "verseId": 11,
-    "text": "Sei til dei: Så sant eg lever, seier Herren Gud, eg har ikkje glede av at den ugudelege døyr, men at den ugudelege vender om frå vegen sin og lever. Vend om, vend om frå dei vonde vegane dykkar! Kvifor vil de døy, Israels hus?"
+    "text": "Sei til dei: Så sant eg lever, seier Herren Gud: Eg har ikkje glede av at den ugudelege døyr, men av at den ugudelege vender om frå vegen sin og lever. Vend om, vend om frå dei vonde vegane dykkar! Kvifor vil de døy, Israels hus?",
+    "versions": [
+      {
+        "text": "Sei til dei: Så sant eg lever, seier Herren Gud, eg har ikkje glede av at den ugudelege døyr, men at den ugudelege vender om frå vegen sin og lever. Vend om, vend om frå dei vonde vegane dykkar! Kvifor vil de døy, Israels hus?",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«men av at den ugudelege vender om» knyter leddet rett til «glede av», slik ב står i begge ledda på hebraisk, medan «men at» heng laust.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 26,

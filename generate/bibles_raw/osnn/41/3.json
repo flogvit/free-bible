@@ -3,7 +3,7 @@
     "bookId": 41,
     "chapterId": 3,
     "verseId": 1,
-    "text": "Ein annan gong gjekk Jesus inn i synagogen. Der var det ein mann som hadde ei visna hand.",
+    "text": "Jesus gjekk igjen inn i synagogen. Der var det ein mann som hadde ei visna hand.",
     "versions": [
       {
         "text": "Han gjekk inn i synagogen igjen, og der var det ein mann som hadde ei visna hand.",
@@ -16,6 +16,13 @@
         "type": "grammar",
         "severity": "major",
         "explanation": "«vissen» er bokmålsform; på nynorsk heiter det «visen» eller «visna».",
+        "alternative": false
+      },
+      {
+        "text": "Ein annan gong gjekk Jesus inn i synagogen. Der var det ein mann som hadde ei visna hand.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«gjekk igjen inn» gjev att πάλιν, medan «Ein annan gong» berre seier at det hende ved eit anna høve.",
         "alternative": false
       }
     ]
@@ -30,7 +37,16 @@
     "bookId": 41,
     "chapterId": 3,
     "verseId": 3,
-    "text": "Han sa til mannen med den visna handa: «Reis deg og kom fram!»"
+    "text": "Han sa til mannen med den visna handa: «Reis deg og kom fram i midten!»",
+    "versions": [
+      {
+        "text": "Han sa til mannen med den visna handa: «Reis deg og kom fram!»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«fram i midten» får med εἰς τὸ μέσον, medan berre «kom fram» mistar at mannen skal stå midt iblant dei.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 41,
@@ -269,7 +285,16 @@
     "bookId": 41,
     "chapterId": 3,
     "verseId": 33,
-    "text": "Han svara dei: «Kven er mor mi og brørne mine?»"
+    "text": "Han svara dei: «Kven er mor mi eller brørne mine?»",
+    "versions": [
+      {
+        "text": "Han svara dei: «Kven er mor mi og brørne mine?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har ἢ, som «eller brørne mine» gjev att, medan «og brørne mine» endrar bindeordet.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 41,

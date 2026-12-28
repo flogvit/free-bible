@@ -35,29 +35,63 @@
     "bookId": 42,
     "chapterId": 7,
     "verseId": 4,
-    "text": "Då dei kom til Jesus, bad dei han inderleg og sa: «Han er verdig til at du gjer dette for han,"
+    "text": "Dei kom til Jesus, bad han inderleg og sa: «Han fortener at du gjer dette for han,",
+    "versions": [
+      {
+        "text": "Då dei kom til Jesus, bad dei han inderleg og sa: «Han er verdig til at du gjer dette for han,",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Han fortener at du gjer dette» er like dekkjande og meir idiomatisk enn det tunge «verdig til at du gjer dette».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,
     "chapterId": 7,
     "verseId": 5,
-    "text": "for han elskar folket vårt, og han har bygd synagogen vår.»"
+    "text": "for han elskar folket vårt, og han har sjølv bygd synagogen for oss.»",
+    "versions": [
+      {
+        "text": "for han elskar folket vårt, og han har bygd synagogen vår.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«har sjølv bygd synagogen for oss» får med både αὐτὸς og ἡμῖν, medan «har bygd synagogen vår» mistar «sjølv».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
     "chapterId": 7,
     "verseId": 6,
-    "text": "Jesus gjekk med dei. Men då han ikkje var langt frå huset, sende offiseren nokre vener og sa til han: «Herre, gjer deg ikkje umak, for eg er ikkje verdig til at du kjem inn under taket mitt."
+    "text": "Jesus gjekk med dei. Men då han ikkje lenger var langt frå huset, sende offiseren nokre vener og lét dei seia til han: «Herre, gjer deg ikkje umak, for eg er ikkje verdig til at du kjem inn under taket mitt.",
+    "versions": [
+      {
+        "text": "Jesus gjekk med dei. Men då han ikkje var langt frå huset, sende offiseren nokre vener og sa til han: «Herre, gjer deg ikkje umak, for eg er ikkje verdig til at du kjem inn under taket mitt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«ikkje lenger var langt frå» får med ἤδη, og «lét dei seia» gjer klart at venene ber fram orda, medan «ikkje var langt frå» mistar ἤδη.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
     "chapterId": 7,
     "verseId": 7,
-    "text": "Difor rekna eg meg heller ikkje verdig til å koma til deg sjølv. Men sei berre eit ord, så vert tenaren min lækt.",
+    "text": "Difor rekna eg meg heller ikkje verdig til å koma til deg. Men sei eit ord, så vert tenaren min lækt.",
     "versions": [
       {
         "text": "Difor rekna eg meg heller ikkje verdig til å koma til deg sjølv. Men sei berre eit ord, så vil tenaren min verta lækt.",
         "explanation": "Gresk bruker imperativ passiv (ἰαθήτω) som uttrykker ein direkte konsekvens, ikkje ein framtidig moglegheit. 'så vert' er meir direkte og naturleg for munnleg lesing enn 'så vil verta'."
+      },
+      {
+        "text": "Difor rekna eg meg heller ikkje verdig til å koma til deg sjølv. Men sei berre eit ord, så vert tenaren min lækt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«sei eit ord» følgjer εἰπὲ λόγῳ, medan «berre» er lagt til og «koma til deg sjølv» er tvitydig.",
+        "alternative": false
       }
     ]
   },
@@ -269,13 +303,20 @@
     "bookId": 42,
     "chapterId": 7,
     "verseId": 34,
-    "text": "Menneskesonen har kome og et og drikk, og de seier: 'Sjå, ein fråtsar og vindrikkar, ein ven av tollarar og syndarar!'",
+    "text": "Menneskesonen har kome, og han et og drikk, og de seier: 'Sjå, ein fråtsar og vindrikkar, ein ven av tollarar og syndarar!'",
     "versions": [
       {
         "text": "Menneskesonen kom og et og drikk, og de seier: 'Sjå, ein fråtsar og vindrikkar, ein ven av tollarar og syndarar!'",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Det greske 'ἐλήλυθεν' er perfektum og skildrar ei handling med vedvarande verknad. Parallellen med v.33 ('kom') bør vera konsekvent, men sidan v.33 brukar same greske form, bør begge helst vera 'har kome' for å spegla perfektum. Alternativt kan begge ha 'kom', men det noverande skiftet mellom 'kom' (v.33) og 'kom' (v.34) er i det minste konsekvent. Likevel gjev 'har kome' betre meining teologisk."
+      },
+      {
+        "text": "Menneskesonen har kome og et og drikk, og de seier: 'Sjå, ein fråtsar og vindrikkar, ein ven av tollarar og syndarar!'",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«har kome, og han et og drikk» er klart og lettlese, medan «har kome og et og drikk» snublar i opphopinga av «og».",
+        "alternative": true
       }
     ]
   },
@@ -295,7 +336,7 @@
     "bookId": 42,
     "chapterId": 7,
     "verseId": 37,
-    "text": "Og sjå, det var ei kvinne i byen som var ei syndarinne. Då ho fekk vita at han låg til bords i huset til farisearen, kom ho med ei alabastkrukke med salve.",
+    "text": "Og sjå, det var ei kvinne i byen som var ei syndarinne. Då ho fekk vita at han låg til bords i huset til farisearen, kom ho med ei alabastkrukke med velluktande salve.",
     "versions": [
       {
         "text": "Då kom ei kvinne som var kjend som ei synderinne i byen. Då ho fekk vita at han låg til bords i huset til farisearen, kom ho med ei alabastkrukke med salve.",
@@ -306,6 +347,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "«Synderinne» er ei bokmålsform. På nynorsk er ordet laga av «syndar» og heiter «syndarinne».",
+        "alternative": false
+      },
+      {
+        "text": "Og sjå, det var ei kvinne i byen som var ei syndarinne. Då ho fekk vita at han låg til bords i huset til farisearen, kom ho med ei alabastkrukke med salve.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "μύρον er ein parfymert salve, og det kjem fram i «velluktande salve», medan «salve» åleine lett vert forstått som lækjemiddel.",
         "alternative": false
       }
     ]
@@ -391,11 +439,18 @@
     "bookId": 42,
     "chapterId": 7,
     "verseId": 47,
-    "text": "Difor seier eg deg: Dei mange syndene hennar er tilgjevne, for ho har vist stor kjærleik. Men den som får lite tilgjeve, elskar lite.»",
+    "text": "Difor seier eg deg: Dei mange syndene hennar er tilgjevne, for ho har elska mykje. Men den som får lite tilgjeve, elskar lite.»",
     "versions": [
       {
         "text": "Difor seier eg deg: Syndene hennar er tilgjevne, dei mange, for ho har elska mykje. Men den som får lite tilgjeve, elskar lite.»",
         "explanation": "'Dei mange syndene hennar er tilgjevne' er meir naturleg norsk ordstilling. 'Vist stor kjærleik' er meir idiomatisk enn 'elska mykje' i denne konteksten og unngår mogleg mistyding om at kjærleiken er årsaka til tilgjevinga (den teologiske poenget er at kjærleiken er beviset på at tilgjeving har skjedd)."
+      },
+      {
+        "text": "Difor seier eg deg: Dei mange syndene hennar er tilgjevne, for ho har vist stor kjærleik. Men den som får lite tilgjeve, elskar lite.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«har elska mykje» følgjer ἠγάπησεν πολύ og held på motsetnaden til «elskar lite», som «har vist stor kjærleik» bryt.",
+        "alternative": true
       }
     ]
   },
@@ -409,7 +464,16 @@
     "bookId": 42,
     "chapterId": 7,
     "verseId": 49,
-    "text": "Då byrja dei som sat til bords med han, å seia med seg sjølve: «Kven er denne som til og med tilgjev synder?»"
+    "text": "Då byrja dei som låg til bords saman med han, å seia til kvarandre: «Kven er denne mannen, som til og med tilgjev synder?»",
+    "versions": [
+      {
+        "text": "Då byrja dei som sat til bords med han, å seia med seg sjølve: «Kven er denne som til og med tilgjev synder?»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "ἐν ἑαυτοῖς kan vera både «til kvarandre» og «med seg sjølve», og skilnaden mellom «låg» og «sat» til bords er liten.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 42,

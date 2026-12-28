@@ -86,13 +86,20 @@
     "bookId": 52,
     "chapterId": 1,
     "verseId": 5,
-    "text": "For evangeliet vårt kom ikkje til dykk berre med ord, men òg med kraft, med Den Heilage Ande og med full overtyding. De veit sjølve korleis vi var hos dykk for dykkar skuld.",
+    "text": "For evangeliet vårt kom ikkje til dykk berre med ord, men òg med kraft, med Den Heilage Ande og med full overtyding. De veit korleis vi var hos dykk for dykkar skuld.",
     "versions": [
       {
         "text": "For evangeliet vårt kom ikkje til dykk berre med ord, men òg med kraft og med Den Heilage Ande og med full vissa. De veit sjølve korleis vi var hos dykk for dykkar skuld.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Grunnteksten har 'καὶ ἐν πνεύματι ἁγίῳ καὶ πληροφορίᾳ πολλῇ' - den siste 'καὶ' koplar 'Den Heilage Ande' og 'full vissa/overtyding' saman, ikkje som tre separate ledd med 'med'. Dessutan er πληροφορίᾳ πολλῇ meir 'full overtyding' enn 'full vissa'. Ei lita justering av strukturen gjev betre samsvar med originalen."
+      },
+      {
+        "text": "For evangeliet vårt kom ikkje til dykk berre med ord, men òg med kraft, med Den Heilage Ande og med full overtyding. De veit sjølve korleis vi var hos dykk for dykkar skuld.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«sjølve» i «De veit sjølve» er lagt til, for grunnteksten har berre οἴδατε utan trykktungt pronomen, medan «De veit» svarar til det som står.",
+        "alternative": false
       }
     ]
   },
@@ -106,7 +113,16 @@
     "bookId": 52,
     "chapterId": 1,
     "verseId": 7,
-    "text": "Slik vart de eit førebilete for alle dei truande i Makedonia og Akaia."
+    "text": "Dermed vart de eit førebilete for alle dei truande i Makedonia og Akaia.",
+    "versions": [
+      {
+        "text": "Slik vart de eit førebilete for alle dei truande i Makedonia og Akaia.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «Dermed» og «Slik» gjev att følgja i ὥστε godt nok, og resten er likt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 52,
@@ -124,11 +140,18 @@
     "bookId": 52,
     "chapterId": 1,
     "verseId": 9,
-    "text": "For dei fortel sjølve om kva for ein inngang vi hadde hos dykk, og korleis de vende om til Gud frå avgudane for å tena den levande og sanne Gud,",
+    "text": "For dei fortel sjølve om oss, kva for ein inngang vi fekk hos dykk, og korleis de vende om til Gud frå avgudane for å tena den levande og sanne Gud,",
     "versions": [
       {
         "text": "For dei fortel sjølve om kva inngang vi hadde hos dykk, og korleis de vende om til Gud frå avgudane for å tena den levande og sanne Gud,",
         "explanation": "Det greske 'ὁποίαν' (kva slags/kva for ein) er meir spesifikt enn berre 'kva'. 'Kva for ein inngang' gjev betre nynorsk og fangar den kvalitative tydinga i originalen."
+      },
+      {
+        "text": "For dei fortel sjølve om kva for ein inngang vi hadde hos dykk, og korleis de vende om til Gud frå avgudane for å tena den levande og sanne Gud,",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«om oss» gjev att περὶ ἡμῶν, som manglar i «fortel sjølve om kva for ein inngang», medan «tena» og «tene» er jamgode.",
+        "alternative": false
       }
     ]
   },

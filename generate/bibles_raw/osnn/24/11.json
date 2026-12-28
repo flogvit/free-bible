@@ -21,7 +21,7 @@
     "bookId": 24,
     "chapterId": 11,
     "verseId": 4,
-    "text": "som eg gav fedrane dykkar bod om den dagen eg førte dei ut frå Egypt, ut frå jernsmelteomnen, då eg sa: Høyr på mi røyst og gjer alt det eg byd dykk. Då skal de vera mitt folk, og eg skal vera dykkar Gud.",
+    "text": "som eg gav fedrane dykkar bod om den dagen eg førte dei ut av Egypt, ut av jernsmelteomnen, då eg sa: Høyr på mi røyst og gjer alt det eg byd dykk. Då skal de vera mitt folk, og eg skal vera dykkar Gud.",
     "versions": [
       {
         "text": "som eg gav fedrene dykkar bod om den dagen eg førte dei ut frå Egypt, ut frå jernsmelteomnen, då eg sa: Høyr på mi røyst og gjer alt det eg byd dykk. Då skal de vera mitt folk, og eg skal vera dykkar Gud.",
@@ -29,6 +29,13 @@
         "severity": "minor",
         "explanation": "«Fedrene» er bokmål. På nynorsk heiter bunden form fleirtal av «far» «fedrane».",
         "alternative": false
+      },
+      {
+        "text": "som eg gav fedrane dykkar bod om den dagen eg førte dei ut frå Egypt, ut frå jernsmelteomnen, då eg sa: Høyr på mi røyst og gjer alt det eg byd dykk. Då skal de vera mitt folk, og eg skal vera dykkar Gud.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«ut av jernsmelteomnen» seier naturleg at dei kom ut or omnen, medan «ut frå» er stivare og mindre presist.",
+        "alternative": true
       }
     ]
   },
@@ -84,19 +91,35 @@
     "bookId": 24,
     "chapterId": 11,
     "verseId": 9,
-    "text": "Herren sa til meg: Det er funne ei samansverjing mellom Juda-mennene og dei som bur i Jerusalem."
+    "text": "Herren sa til meg: Det er avdekt ei samansverjing mellom Juda-mennene og dei som bur i Jerusalem.",
+    "versions": [
+      {
+        "text": "Herren sa til meg: Det er funne ei samansverjing mellom Juda-mennene og dei som bur i Jerusalem.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«avdekt» gjev att at samansverjinga er oppdaga på naturleg nynorsk, medan «funne ei samansverjing» er ei klossete ord-for-ord-omsetjing.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 24,
     "chapterId": 11,
     "verseId": 10,
-    "text": "Dei har vendt attende til syndene åt forfedrane sine, dei som nekta å høyra orda mine. Dei har følgt andre gudar og dyrka dei. Israels hus og Judas hus har brote pakta mi, den eg gjorde med fedrane deira.",
+    "text": "Dei har vendt attende til syndene åt forfedrane sine, dei som nekta å høyra orda mine. Sjølve har dei følgt andre gudar og dyrka dei. Israels hus og Judas hus har brote pakta mi, den eg gjorde med fedrane deira.",
     "versions": [
       {
         "text": "Dei har vendt attende til syndene åt forfedrane sine, dei som nekta å høyra orda mine. Dei har følgt andre gudar og dyrka dei. Israels hus og Judas hus har brote pakta mi, den eg gjorde med fedrene deira.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "«Fedrene» er bokmål. På nynorsk heiter bunden form fleirtal av «far» «fedrane».",
+        "alternative": false
+      },
+      {
+        "text": "Dei har vendt attende til syndene åt forfedrane sine, dei som nekta å høyra orda mine. Dei har følgt andre gudar og dyrka dei. Israels hus og Judas hus har brote pakta mi, den eg gjorde med fedrane deira.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Sjølve har dei følgt» får fram det trykktunge «wehemma» og skiftet frå fedrane til folket no, medan «Dei har følgt» mistar trykket og kan visa til fedrane.",
         "alternative": false
       }
     ]
@@ -111,13 +134,20 @@
     "bookId": 24,
     "chapterId": 11,
     "verseId": 12,
-    "text": "Då skal byane i Juda og dei som bur i Jerusalem, gå og ropa til dei gudane dei har brent røykjelse for. Men dei kan ikkje frelsa dei i ulukketida.",
+    "text": "Då skal byane i Juda og dei som bur i Jerusalem, gå og ropa til dei gudane dei brenner røykjelse for. Men dei kan slett ikkje frelsa dei i ulukketida.",
     "versions": [
       {
         "text": "Då skal byane i Juda og dei som bur i Jerusalem, gå og ropa til dei gudane dei har brunne røykjelse for. Men dei kan ikkje frelsa dei i ulukketida.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "I «har brunne røykjelse» var verbet bøygd som når noko brenn av seg sjølv. Når nokon brenner noko, heiter det «har brent».",
+        "alternative": false
+      },
+      {
+        "text": "Då skal byane i Juda og dei som bur i Jerusalem, gå og ropa til dei gudane dei har brent røykjelse for. Men dei kan ikkje frelsa dei i ulukketida.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«brenner» gjev att det pågåande partisippet og «slett ikkje» den forsterka nektinga, medan «har brent» flyttar tida og eit bart «ikkje» mistar trykket.",
         "alternative": false
       }
     ]

@@ -3,7 +3,16 @@
     "bookId": 43,
     "chapterId": 11,
     "verseId": 1,
-    "text": "Det var ein mann som var sjuk, Lasarus frå Betania, landsbyen der Maria og syster hennar Marta budde."
+    "text": "Ein mann som heitte Lasarus, var sjuk. Han var frå Betania, landsbyen til Maria og syster hennar, Marta.",
+    "versions": [
+      {
+        "text": "Det var ein mann som var sjuk, Lasarus frå Betania, landsbyen der Maria og syster hennar Marta budde.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«landsbyen der Maria … budde» og «landsbyen til Maria» gjev same meining, og begge er god nynorsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -51,13 +60,20 @@
     "bookId": 43,
     "chapterId": 11,
     "verseId": 9,
-    "text": "Jesus svara: «Er det ikkje tolv timar i dagen? Den som går om dagen, snublar ikkje, for han ser lyset frå denne verda.",
+    "text": "Jesus svara: «Har ikkje dagen tolv timar? Den som går om dagen, snublar ikkje, for han ser lyset i denne verda.",
     "versions": [
       {
         "text": "Jesus svara: «Er det ikkje tolv timar i dagen? Den som går om dagen, snublar ikkje, for han ser lyset i denne verda.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Det greske 'τὸ φῶς τοῦ κόσμου τούτου' tyder 'lyset frå/til denne verda' – det handlar om verda sitt lys, ikkje lys som er 'i' verda. 'Lyset frå denne verda' er meir presist."
+      },
+      {
+        "text": "Jesus svara: «Er det ikkje tolv timar i dagen? Den som går om dagen, snublar ikkje, for han ser lyset frå denne verda.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«lyset frå denne verda» gjer verda til kjelda for lyset, medan «lyset i denne verda» høver betre, og «Har ikkje dagen tolv timar?» er meir naturleg.",
+        "alternative": false
       }
     ]
   },
@@ -107,13 +123,20 @@
     "bookId": 43,
     "chapterId": 11,
     "verseId": 17,
-    "text": "Då Jesus kom, fann han at Lasarus alt hadde lege fire dagar i grava.",
+    "text": "Då Jesus kom fram, viste det seg at Lasarus alt hadde lege fire dagar i grava.",
     "versions": [
       {
         "text": "Då Jesus kom, fekk han vita at Lasarus alt hadde lege fire dagar i grava.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske 'εὗρεν' tyder 'fann', ikkje 'fekk vita'. 'Fann' er meir presist og held seg nærare originalteksten."
+      },
+      {
+        "text": "Då Jesus kom, fann han at Lasarus alt hadde lege fire dagar i grava.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«fann han at» ligg nærare ordlyden, men «viste det seg at» er meir idiomatisk og gjev same meining.",
+        "alternative": true
       }
     ]
   },
@@ -133,7 +156,16 @@
     "bookId": 43,
     "chapterId": 11,
     "verseId": 20,
-    "text": "Då Marta fekk høyra at Jesus kom, gjekk ho og møtte han. Men Maria vart sitjande heime."
+    "text": "Då Marta fekk høyra at Jesus kom, gjekk ho han i møte. Men Maria vart sitjande heime.",
+    "versions": [
+      {
+        "text": "Då Marta fekk høyra at Jesus kom, gjekk ho og møtte han. Men Maria vart sitjande heime.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«gjekk ho han i møte» er idiomatisk og treffer verbet, medan «gjekk ho og møtte han» er klossete.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -289,7 +321,16 @@
     "bookId": 43,
     "chapterId": 11,
     "verseId": 41,
-    "text": "Så tok dei bort steinen. Jesus lyfte blikket mot himmelen og sa: «Far, eg takkar deg fordi du har høyrt meg."
+    "text": "Så tok dei bort steinen. Jesus lyfte blikket og sa: «Far, eg takkar deg fordi du har høyrt meg.",
+    "versions": [
+      {
+        "text": "Så tok dei bort steinen. Jesus lyfte blikket mot himmelen og sa: «Far, eg takkar deg fordi du har høyrt meg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«mot himmelen» er lagt til, for grunnteksten seier berre «opp», og det ligg i «lyfte blikket».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -307,13 +348,20 @@
     "bookId": 43,
     "chapterId": 11,
     "verseId": 44,
-    "text": "Då kom den døde ut, med føter og hender bundne med gravbind og med eit tørkle over andletet. Jesus sa til dei: «Løys han og lat han gå!»",
+    "text": "Då kom den døde ut. Føtene og hendene var bundne med strimlar av ty, og eit tørkle var bunde rundt andletet. Jesus sa til dei: «Løys han og lat han gå!»",
     "versions": [
       {
         "text": "Då kom den døde ut, med føter og hender bundne med linklede og med eit tørkle over andletet. Jesus sa til dei: «Løys han og lat han gå!»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske 'κειρίαις' refererer spesifikt til gravbind/liksvøp, ikkje generelt linklede. 'Gravbind' er meir presist og gjev betre assosiasjonar til gravleggingspraksis."
+      },
+      {
+        "text": "Då kom den døde ut, med føter og hender bundne med gravbind og med eit tørkle over andletet. Jesus sa til dei: «Løys han og lat han gå!»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«bunde rundt andletet» gjev att περιεδέδετο, medan «eit tørkle over andletet» mistar at det var bunde rundt.",
+        "alternative": false
       }
     ]
   },
@@ -333,7 +381,16 @@
     "bookId": 43,
     "chapterId": 11,
     "verseId": 47,
-    "text": "Overprestane og farisearane kalla saman Rådet og sa: «Kva skal vi gjera? Denne mannen gjer mange teikn."
+    "text": "Då kalla overprestane og farisearane Rådet saman og sa: «Kva skal vi gjera? Denne mannen gjer mange teikn.",
+    "versions": [
+      {
+        "text": "Overprestane og farisearane kalla saman Rådet og sa: «Kva skal vi gjera? Denne mannen gjer mange teikn.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Då kalla» gjev att οὖν og viser at møtet er ei følgje av det som vart fortalt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -363,13 +420,31 @@
     "bookId": 43,
     "chapterId": 11,
     "verseId": 50,
-    "text": "De tenkjer ikkje på at det er betre for dykk at eitt menneske døyr for folket, enn at heile folket går til grunne.»"
+    "text": "De tenkjer heller ikkje på at det er betre for dykk at eitt menneske døyr for folket, enn at heile folket går til grunne.»",
+    "versions": [
+      {
+        "text": "De tenkjer ikkje på at det er betre for dykk at eitt menneske døyr for folket, enn at heile folket går til grunne.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«heller ikkje» gjev att οὐδέ, medan berre «ikkje» mistar tilknytinga til setninga før.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
     "chapterId": 11,
     "verseId": 51,
-    "text": "Dette sa han ikkje av seg sjølv, men fordi han var øvsteprest det året, profeterte han at Jesus skulle døy for folket."
+    "text": "Dette sa han ikkje av seg sjølv, men som øvsteprest det året profeterte han at Jesus skulle døy for folket.",
+    "versions": [
+      {
+        "text": "Dette sa han ikkje av seg sjølv, men fordi han var øvsteprest det året, profeterte han at Jesus skulle døy for folket.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Partisippet ὤν kan gjevast att både med «fordi han var øvsteprest» og «som øvsteprest».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -387,7 +462,16 @@
     "bookId": 43,
     "chapterId": 11,
     "verseId": 54,
-    "text": "Difor gjekk ikkje Jesus lenger ope omkring mellom jødane, men drog bort derifrå til ein by som heitte Efraim, i nærleiken av øydemarka. Der vart han verande saman med læresveinane."
+    "text": "Difor gjekk Jesus ikkje lenger ope omkring mellom jødane, men drog derifrå til området nær øydemarka, til ein by som heitte Efraim. Der vart han verande saman med læresveinane.",
+    "versions": [
+      {
+        "text": "Difor gjekk ikkje Jesus lenger ope omkring mellom jødane, men drog bort derifrå til ein by som heitte Efraim, i nærleiken av øydemarka. Der vart han verande saman med læresveinane.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«til området nær øydemarka, til ein by» følgjer grunnteksten, medan «området» fell bort når berre byen ligg «i nærleiken av øydemarka».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -399,12 +483,30 @@
     "bookId": 43,
     "chapterId": 11,
     "verseId": 56,
-    "text": "Dei leita etter Jesus, og medan dei stod i tempelet, sa dei til kvarandre: «Kva trur de? Kjem han til høgtida eller ikkje?»"
+    "text": "Dei leita etter Jesus, og medan dei stod i tempelet, sa dei til kvarandre: «Kva trur de? Han kjem vel ikkje til høgtida?»",
+    "versions": [
+      {
+        "text": "Dei leita etter Jesus, og medan dei stod i tempelet, sa dei til kvarandre: «Kva trur de? Kjem han til høgtida eller ikkje?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Han kjem vel ikkje til høgtida?» får fram den sterke nektinga οὐ μή, medan «Kjem han … eller ikkje?» gjer spørsmålet nøytralt.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
     "chapterId": 11,
     "verseId": 57,
-    "text": "Overprestane og farisearane hadde gjeve ordre om at dersom nokon fekk vita kvar han var, skulle dei melda frå, så dei kunne gripa han."
+    "text": "Overprestane og farisearane hadde gjeve ordre om at den som fekk vita kvar han var, skulle melda frå, så dei kunne gripa han.",
+    "versions": [
+      {
+        "text": "Overprestane og farisearane hadde gjeve ordre om at dersom nokon fekk vita kvar han var, skulle dei melda frå, så dei kunne gripa han.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«den som fekk vita» er klart, medan «dersom nokon … skulle dei melda frå, så dei kunne» lèt «dei» vise til to ulike grupper.",
+        "alternative": true
+      }
+    ]
   }
 ]

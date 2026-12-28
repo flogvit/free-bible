@@ -43,7 +43,7 @@
     "bookId": 66,
     "chapterId": 4,
     "verseId": 4,
-    "text": "Rundt trona var det tjuefire troner, og på tronene sat tjuefire eldste, kledde i kvite klede, og med gullkroner på hovuda sine.",
+    "text": "Rundt trona var det tjuefire troner, og på tronene sat tjuefire eldste, kledde i kvite klede og med gullkroner på hovudet.",
     "versions": [
       {
         "text": "Rundt trona var det tjuefire tronar, og på tronane sat tjuefire eldste, kledde i kvite klede, og med gullkroner på hovuda sine.",
@@ -51,6 +51,13 @@
         "severity": "minor",
         "explanation": "Det stod «tronar» og «tronane», som er hankjønnsbøying. «Trone» er hokjønn og heiter «troner» og «tronene» i fleirtal.",
         "alternative": false
+      },
+      {
+        "text": "Rundt trona var det tjuefire troner, og på tronene sat tjuefire eldste, kledde i kvite klede, og med gullkroner på hovuda sine.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«på hovudet» og «på hovuda sine» seier det same, og begge er god nynorsk for ἐπὶ τὰς κεφαλὰς αὐτῶν.",
+        "alternative": true
       }
     ]
   },
@@ -58,13 +65,20 @@
     "bookId": 66,
     "chapterId": 4,
     "verseId": 5,
-    "text": "Frå trona gjekk det ut lyn og røyster og torebrak. Framfor trona brann sju eldsfaklar, som er dei sju Guds ånder.",
+    "text": "Frå trona går det ut lyn og røyster og torebrak. Framfor trona brenn sju eldsfaklar, som er dei sju Guds ånder.",
     "versions": [
       {
         "text": "Frå trona gjekk det ut lyn og drønn og torebrak. Framfor trona brann sju eldsfaklar, som er dei sju Guds ånder.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "The Greek 'φωναὶ' means 'voices' or 'sounds/røyster', not 'drønn' (rumbling). 'Drønn' is more of an interpretation. 'Røyster' or 'lydar' would be more accurate. Also, 'βρονταί' means 'thunders/torebrak', so having both 'drønn' and 'torebrak' creates redundancy."
+      },
+      {
+        "text": "Frå trona gjekk det ut lyn og røyster og torebrak. Framfor trona brann sju eldsfaklar, som er dei sju Guds ånder.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Grunnteksten har presens i ἐκπορεύονται, som «går det ut» held på, medan «gjekk det ut» flyttar det varige synet til fortid.",
+        "alternative": true
       }
     ]
   },
@@ -149,6 +163,15 @@
     "bookId": 66,
     "chapterId": 4,
     "verseId": 11,
-    "text": "«Verdig er du, vår Herre og Gud, til å ta imot æra og prisen og makta. For du har skapt alle ting, og ved din vilje vart dei til og vart skapte.»"
+    "text": "«Verdig er du, vår Herre og Gud, til å ta imot æra og prisen og makta. For du har skapt alle ting, og fordi det var din vilje, var dei til og vart skapte.»",
+    "versions": [
+      {
+        "text": "«Verdig er du, vår Herre og Gud, til å ta imot æra og prisen og makta. For du har skapt alle ting, og ved din vilje vart dei til og vart skapte.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«var dei til» gjev att ἦσαν og «fordi det var din vilje» gjev att διά med akkusativ, medan «ved din vilje vart dei til og vart skapte» gjer det å vera til om til ei tilbliving og seier nesten det same to gonger.",
+        "alternative": false
+      }
+    ]
   }
 ]

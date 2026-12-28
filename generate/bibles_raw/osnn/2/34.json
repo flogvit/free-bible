@@ -37,7 +37,7 @@
     "bookId": 2,
     "chapterId": 34,
     "verseId": 3,
-    "text": "Ingen må gå opp saman med deg, og ingen må visa seg nokon stad på fjellet. Heller ikkje småfe eller storfe må beita mot dette fjellet.»",
+    "text": "Ingen må gå opp saman med deg, og ingen må visa seg nokon stad på fjellet. Heller ikkje småfe eller storfe må beita framfor dette fjellet.»",
     "versions": [
       {
         "text": "«Ingen må gå opp saman med deg, og ingen må visa seg nokon stad på fjellet. Heller ikkje småfe eller storfe må beita mot dette fjellet.»",
@@ -45,6 +45,13 @@
         "severity": "minor",
         "explanation": "Hermeteiknet framfor «Ingen må gå» opna talen på nytt, endå han tok til i vers 1 og først sluttar her.",
         "alternative": false
+      },
+      {
+        "text": "Ingen må gå opp saman med deg, og ingen må visa seg nokon stad på fjellet. Heller ikkje småfe eller storfe må beita mot dette fjellet.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«framfor dette fjellet» gjev att «el-mul» (framfor, rett imot), medan «beita mot dette fjellet» lett blir lese som rørsle i retning fjellet.",
+        "alternative": true
       }
     ]
   },
@@ -134,13 +141,31 @@
     "bookId": 2,
     "chapterId": 34,
     "verseId": 12,
-    "text": "Ta deg i vare så du ikkje gjer pakt med dei som bur i det landet du kjem til, så dei ikkje blir ei felle for deg midt iblant dykk."
+    "text": "Ta deg i vare så du ikkje gjer pakt med dei som bur i det landet du kjem til, så dei ikkje blir ei felle midt iblant dykk.",
+    "versions": [
+      {
+        "text": "Ta deg i vare så du ikkje gjer pakt med dei som bur i det landet du kjem til, så dei ikkje blir ei felle for deg midt iblant dykk.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«for deg» står ikkje i grunnteksten, og «for deg midt iblant dykk» blandar dessutan eintal og fleirtal, medan «ei felle midt iblant dykk» svarar til hebraisken.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 2,
     "chapterId": 34,
     "verseId": 13,
-    "text": "De skal riva ned altara deira, knusa steinstøttene deira og hogga ned Asjera-pålane deira."
+    "text": "Nei, de skal riva ned altara deira, knusa steinstøttene deira og hogga ned Asjera-pålane deira.",
+    "versions": [
+      {
+        "text": "De skal riva ned altara deira, knusa steinstøttene deira og hogga ned Asjera-pålane deira.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Nei, de skal riva ned» får fram det innleiande «ki», som set påbodet opp mot pakta, medan «De skal riva ned» misser denne koplinga.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 2,

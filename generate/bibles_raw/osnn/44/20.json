@@ -33,13 +33,20 @@
     "bookId": 44,
     "chapterId": 20,
     "verseId": 6,
-    "text": "Vi segla ut frå Filippi etter dei usyra brøds dagar, og kom til dei i Troas etter fem dagar. Der vart vi verande i sju dagar.",
+    "text": "Sjølve segla vi ut frå Filippi etter dei usyra brøds dagar, og kom til dei i Troas etter fem dagar. Der vart vi verande i sju dagar.",
     "versions": [
       {
         "text": "Vi segla ut frå Filippi etter dei usyra brøds dagar, og etter fem dagar kom vi til dei i Troas, der vi vart verande i sju dagar.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Setninga er litt tung. Ei lita omstrukturering gjer henne lettare å lesa utan å endra meining."
+      },
+      {
+        "text": "Vi segla ut frå Filippi etter dei usyra brøds dagar, og kom til dei i Troas etter fem dagar. Der vart vi verande i sju dagar.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Sjølve segla vi» får fram det trykktunge ἡμεῖς δέ i kontrast til dei som reiste i førevegen, medan «Vi segla ut» lèt motsetnaden bli borte i flyten.",
+        "alternative": true
       }
     ]
   },
@@ -145,7 +152,16 @@
     "bookId": 44,
     "chapterId": 20,
     "verseId": 20,
-    "text": "Eg heldt ikkje tilbake noko av det som kunne vera til gagn for dykk, men forkynte og lærte dykk offentleg og i heimane."
+    "text": "Eg heldt ikkje tilbake noko av det som kunne vera til gagn for dykk, men forkynte det for dykk og lærte dykk, offentleg og i heimane.",
+    "versions": [
+      {
+        "text": "Eg heldt ikkje tilbake noko av det som kunne vera til gagn for dykk, men forkynte og lærte dykk offentleg og i heimane.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«forkynte det for dykk og lærte dykk» gjev begge verba rett utfylling slik ἀναγγεῖλαι ὑμῖν krev, medan «forkynte og lærte dykk» heng grammatisk dårleg saman.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 44,
@@ -163,7 +179,16 @@
     "bookId": 44,
     "chapterId": 20,
     "verseId": 23,
-    "text": "Eg veit berre at Den Heilage Ande vitnar for meg i by etter by at lenkjer og trengsler ventar meg."
+    "text": "Eg veit berre at Den Heilage Ande vitnar for meg i by etter by og seier at lenkjer og trengsler ventar på meg.",
+    "versions": [
+      {
+        "text": "Eg veit berre at Den Heilage Ande vitnar for meg i by etter by at lenkjer og trengsler ventar meg.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«og seier at» gjev att λέγον ὅτι, som i den andre versjonen berre ligg implisitt i «vitnar … at».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 44,
@@ -175,7 +200,16 @@
     "bookId": 44,
     "chapterId": 20,
     "verseId": 25,
-    "text": "Og no veit eg at de ikkje meir skal sjå andletet mitt, alle de som eg har gått omkring blant og forkynt riket for."
+    "text": "Og no, sjå, eg veit at de ikkje meir skal sjå andletet mitt, alle de som eg har gått omkring blant og forkynt riket for.",
+    "versions": [
+      {
+        "text": "Og no veit eg at de ikkje meir skal sjå andletet mitt, alle de som eg har gått omkring blant og forkynt riket for.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Og no, sjå, eg veit» tek med ἰδού, som fell bort i «Og no veit eg».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 44,
@@ -273,6 +307,15 @@
     "bookId": 44,
     "chapterId": 20,
     "verseId": 38,
-    "text": "Mest av alt sørgde dei over det ordet han hadde sagt, at dei ikkje meir skulle sjå andletet hans. Så følgde dei han til skipet."
+    "text": "Det som smerta dei mest, var ordet han hadde sagt, at dei ikkje meir skulle sjå andletet hans. Så følgde dei han til skipet.",
+    "versions": [
+      {
+        "text": "Mest av alt sørgde dei over det ordet han hadde sagt, at dei ikkje meir skulle sjå andletet hans. Så følgde dei han til skipet.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Det som smerta dei mest» treffer smerta i ὀδυνώμενοι betre enn «sørgde», og «ordet han hadde sagt» flyt lettare enn «over det ordet».",
+        "alternative": true
+      }
+    ]
   }
 ]

@@ -51,11 +51,18 @@
     "bookId": 1,
     "chapterId": 30,
     "verseId": 8,
-    "text": "Då sa Rakel: «Guddommelege kampar har eg kjempa med syster mi, og eg har vunne.» Så kalla ho han Naftali.",
+    "text": "Då sa Rakel: «Guds kampar har eg kjempa mot syster mi, og eg har vunne.» Så kalla ho han Naftali.",
     "versions": [
       {
         "text": "Då sa Rakel: «Ein hard kamp har eg kjempa med syster mi hos Gud, og eg har vunne.» Så kalla ho han Naftali.",
         "explanation": "Det hebraiske uttrykket 'נַפְתּוּלֵי אֱלֹהִים' tyder bokstavleg 'Guds kampar/vridingar' og viser til ein intens kamp. Frasen 'hos Gud' er ikkje i originalteksten - preposisjonen 'עִם' (med) gjeld syster hennar, ikkje Gud. 'Elohim' her fungerer som eit superlativ (guddommelege/mektige kampar)."
+      },
+      {
+        "text": "Då sa Rakel: «Guddommelege kampar har eg kjempa med syster mi, og eg har vunne.» Så kalla ho han Naftali.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Guds kampar» ligg tett på grunnteksten og «mot syster mi» er eintydig, medan «Guddommelege kampar» kan lesast som «herlege» og «med syster mi» som «saman med».",
+        "alternative": true
       }
     ]
   },
@@ -186,7 +193,16 @@
     "bookId": 1,
     "chapterId": 30,
     "verseId": 26,
-    "text": "Gjev meg konene mine og borna mine, som eg har tent deg for, så eg kan dra. Du veit godt korleis eg har arbeidd for deg.»"
+    "text": "Gjev meg konene mine og borna mine, som eg har tent deg for, så eg kan dra. Du veit sjølv korleis eg har arbeidd for deg.»",
+    "versions": [
+      {
+        "text": "Gjev meg konene mine og borna mine, som eg har tent deg for, så eg kan dra. Du veit godt korleis eg har arbeidd for deg.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Du veit sjølv» gjev att det trykktunge hebraiske pronomenet «du», medan «godt» i «Du veit godt» ikkje har noko direkte motstykke i grunnteksten.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -277,13 +293,20 @@
     "bookId": 1,
     "chapterId": 30,
     "verseId": 36,
-    "text": "Han la tre dagsreiser mellom seg og Jakob. Og Jakob gjette resten av flokken til Laban.",
+    "text": "Han la tre dagsreiser mellom seg og Jakob, medan Jakob gjette resten av flokken til Laban.",
     "versions": [
       {
         "text": "Han la tre dagsreiser mellom seg og Jakob. Jakob gjette resten av sauene til Laban.",
         "type": "error",
         "severity": "minor",
         "explanation": "Det hebraiske 'צֹאן' (tso'n) tyder 'småfe/flokk' og inkluderer både sauer og geiter. Sidan konteksten handlar om både sauer og geiter, er 'flokken' meir presist enn 'sauene'."
+      },
+      {
+        "text": "Han la tre dagsreiser mellom seg og Jakob. Og Jakob gjette resten av flokken til Laban.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«medan Jakob gjette» gjev att den hebraiske partisippsetninga som noko som går føre seg samstundes, medan «Og Jakob gjette» berre legg til ei ny hending.",
+        "alternative": true
       }
     ]
   },

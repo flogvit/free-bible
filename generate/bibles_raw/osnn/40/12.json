@@ -21,7 +21,16 @@
     "bookId": 40,
     "chapterId": 12,
     "verseId": 4,
-    "text": "Han gjekk inn i Guds hus og åt skodebrøda, som verken han eller dei som var med han hadde lov til å eta, men berre prestane."
+    "text": "Han gjekk inn i Guds hus, og dei åt skodebrøda, som verken han eller følgjet hans hadde lov til å eta, men berre prestane.",
+    "versions": [
+      {
+        "text": "Han gjekk inn i Guds hus og åt skodebrøda, som verken han eller dei som var med han hadde lov til å eta, men berre prestane.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Verbet ἔφαγον er fleirtal, og det kjem berre fram i «dei åt skodebrøda».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -41,7 +50,7 @@
     "bookId": 40,
     "chapterId": 12,
     "verseId": 6,
-    "text": "Eg seier dykk: Her er det noko som er større enn templet.",
+    "text": "Men eg seier dykk: Her er det noko som er større enn tempelet.",
     "versions": [
       {
         "text": "Men eg seier dykk: Her er det som er større enn tempelet.",
@@ -52,6 +61,13 @@
         "type": "error",
         "severity": "major",
         "explanation": "Grunnteksten har inkjekjønn («noko som er større»), men «ein som er større» gjer det om til ein person.",
+        "alternative": false
+      },
+      {
+        "text": "Eg seier dykk: Her er det noko som er større enn templet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Men eg seier dykk» tek vare på δέ, som fell bort i «Eg seier dykk».",
         "alternative": false
       }
     ]
@@ -78,13 +94,31 @@
     "bookId": 40,
     "chapterId": 12,
     "verseId": 10,
-    "text": "Der var det ein mann med ei visna hand. Dei spurde Jesus: «Er det tillate å lækja på sabbaten?» Dette gjorde dei for å kunna klaga han."
+    "text": "Og sjå, der var det ein mann med ei visna hand. Dei spurde Jesus: «Er det tillate å lækja på sabbaten?» Dei ville ha noko å klaga han for.",
+    "versions": [
+      {
+        "text": "Der var det ein mann med ei visna hand. Dei spurde Jesus: «Er det tillate å lækja på sabbaten?» Dette gjorde dei for å kunna klaga han.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Og sjå» gjev att καὶ ἰδού, som manglar i «Der var det ein mann».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
     "chapterId": 12,
     "verseId": 11,
-    "text": "Han sa til dei: «Om nokon av dykk har ein sau som fell ned i ei grop på sabbaten, vil han ikkje då gripa tak i han og dra han opp?"
+    "text": "Han sa til dei: «Om nokon av dykk har ein sau som fell ned i ei grop på sabbaten, vil han ikkje då gripa tak i sauen og dra han opp?",
+    "versions": [
+      {
+        "text": "Han sa til dei: «Om nokon av dykk har ein sau som fell ned i ei grop på sabbaten, vil han ikkje då gripa tak i han og dra han opp?",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«gripa tak i sauen» er eintydig, medan «vil han ikkje då gripa tak i han» blandar mannen og sauen.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -120,17 +154,33 @@
     "bookId": 40,
     "chapterId": 12,
     "verseId": 17,
-    "text": "så det skulle oppfyllast, det som er tala gjennom profeten Jesaja:"
+    "text": "for at det skulle oppfyllast som er tala gjennom profeten Jesaja:",
+    "versions": [
+      {
+        "text": "så det skulle oppfyllast, det som er tala gjennom profeten Jesaja:",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«For at» bind godt til vers 16, men oppfyllingsformelen bør lyda som i 1:22.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
     "chapterId": 12,
     "verseId": 18,
-    "text": "«Sjå, tenaren min som eg har utvalt, han som eg elskar og har mi glede i. Eg vil leggja min Ande på han, og han skal forkynna rett for folkeslaga.",
+    "text": "«Sjå, tenaren min som eg har utvalt, han som eg elskar, og som sjela mi har glede i. Eg vil leggja min Ande på han, og han skal forkynna retten for folkeslaga.",
     "versions": [
       {
         "text": "«Sjå, tenaren min som eg har utvalt, min elska, som mi sjel har si glede i. Eg vil leggja min Ande på han, og han skal forkynna rett for folkeslaga.",
         "explanation": "Frasen 'min elska, som mi sjel har si glede i' er noko tung for munnleg framføring. 'Han som eg elskar og har mi glede i' flyt betre og gjev same meining."
+      },
+      {
+        "text": "«Sjå, tenaren min som eg har utvalt, han som eg elskar og har mi glede i. Eg vil leggja min Ande på han, og han skal forkynna rett for folkeslaga.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«som sjela mi har glede i» tek vare på ἡ ψυχή μου, som er borte i «har mi glede i».",
+        "alternative": false
       }
     ]
   },
@@ -232,7 +282,16 @@
     "bookId": 40,
     "chapterId": 12,
     "verseId": 32,
-    "text": "Den som talar eit ord mot Menneskesonen, skal få tilgjeving. Men den som talar mot Den Heilage Ande, skal ikkje få tilgjeving, verken i denne verda eller i den komande."
+    "text": "Den som seier eit ord mot Menneskesonen, skal få tilgjeving. Men den som talar mot Den heilage Ande, skal ikkje få tilgjeving, verken i denne tidsalderen eller i den komande.",
+    "versions": [
+      {
+        "text": "Den som talar eit ord mot Menneskesonen, skal få tilgjeving. Men den som talar mot Den Heilage Ande, skal ikkje få tilgjeving, verken i denne verda eller i den komande.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Endringa er rett, men namnet skal skrivast «Den heilage Ande» som i 1:18 og 1:20.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -280,13 +339,20 @@
     "bookId": 40,
     "chapterId": 12,
     "verseId": 40,
-    "text": "For liksom Jona var tre dagar og tre netter i buken på den store havfisken, slik skal Menneskesonen vera tre dagar og tre netter i hjarta av jorda.",
+    "text": "For slik Jona var tre dagar og tre netter i magen på den store fisken, slik skal Menneskesonen vera tre dagar og tre netter i hjartet av jorda.",
     "versions": [
       {
         "text": "For liksom Jona var tre dagar og tre netter i buken på den store fisken, slik skal Menneskesonen vera tre dagar og tre netter i hjarta av jorda.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske 'κῆτος' refererer til eit stort havdyr/sjøuhyre, ikkje berre ein vanleg fisk. 'Havfisken' eller 'sjøuhyret' ville vore meir presist, men 'den store fisken' er ei vanleg og akseptabel omsetjing. Dette er berre eit mindre forslag."
+      },
+      {
+        "text": "For liksom Jona var tre dagar og tre netter i buken på den store havfisken, slik skal Menneskesonen vera tre dagar og tre netter i hjarta av jorda.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«buken på den store havfisken» og «magen på den store fisken» gjev begge att κῆτος og κοιλία dekkjande.",
+        "alternative": true
       }
     ]
   },
@@ -312,7 +378,16 @@
     "bookId": 40,
     "chapterId": 12,
     "verseId": 43,
-    "text": "Når ei urein ånd fer ut av eit menneske, flakkar ho over tørre stader og leitar etter kvile, men finn ikkje."
+    "text": "Når ei urein ånd fer ut av eit menneske, flakkar ho gjennom vasslause stader og leitar etter kvile, men finn inga.",
+    "versions": [
+      {
+        "text": "Når ei urein ånd fer ut av eit menneske, flakkar ho over tørre stader og leitar etter kvile, men finn ikkje.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«gjennom vasslause stader» svarar nøye til διʼ ἀνύδρων τόπων, og «finn inga» er heilt, medan «finn ikkje» manglar objekt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
@@ -324,13 +399,31 @@
     "bookId": 40,
     "chapterId": 12,
     "verseId": 45,
-    "text": "Då går ho av stad og tek med seg sju andre ånder som er verre enn ho sjølv, og dei flytter inn og bur der. Og det siste blir verre for det mennesket enn det første. Slik skal det òg gå med denne vonde slekta.»"
+    "text": "Då går ho av stad og tek med seg sju andre ånder som er verre enn ho sjølv, og dei flytter inn og bur der. Og for det mennesket blir det siste verre enn det første. Slik skal det òg gå med denne vonde slekta.»",
+    "versions": [
+      {
+        "text": "Då går ho av stad og tek med seg sju andre ånder som er verre enn ho sjølv, og dei flytter inn og bur der. Og det siste blir verre for det mennesket enn det første. Slik skal det òg gå med denne vonde slekta.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«blir det siste verre enn det første» er klart, medan «verre for det mennesket enn det første» kan lesast som om det galdt eit anna menneske.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 40,
     "chapterId": 12,
     "verseId": 46,
-    "text": "Medan han enno tala til folket, kom mor hans og brørne hans. Dei stod utanfor og ville snakka med han."
+    "text": "Medan han enno tala til folket, sjå, då stod mor hans og brørne hans utanfor og ville snakka med han.",
+    "versions": [
+      {
+        "text": "Medan han enno tala til folket, kom mor hans og brørne hans. Dei stod utanfor og ville snakka med han.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«sjå, då stod» følgjer ἰδοὺ … εἱστήκεισαν, medan «kom mor hans» legg til ei handling som ikkje står i gresken.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 40,

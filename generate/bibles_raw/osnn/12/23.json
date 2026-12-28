@@ -162,13 +162,20 @@
     "bookId": 12,
     "chapterId": 23,
     "verseId": 22,
-    "text": "For ei slik påske hadde ikkje vore halden sidan den tida då domarane dømde i Israel, og ikkje i heile den tida det var kongar i Israel og Juda.",
+    "text": "For ei slik påske hadde ikkje vore halden sidan den tida då domarane dømde Israel, og heller ikkje i all den tida det var kongar i Israel og Juda.",
     "versions": [
       {
         "text": "For ei slik påske hadde ikkje vore halden sidan den tida då domarane dømde i Israel, ikkje i heile den tida det var kongar i Israel og Juda.",
         "type": "error",
         "severity": "major",
         "explanation": "Hebraisk 'וְכֹל' (og alle) inneheld konjunksjonen 'og', som koplar saman dei to tidsperiodane. 'Og ikkje' gjev ei meir presis attgjeving av at teksten nemner to separate periodar som begge mangla ei slik påske."
+      },
+      {
+        "text": "For ei slik påske hadde ikkje vore halden sidan den tida då domarane dømde i Israel, og ikkje i heile den tida det var kongar i Israel og Juda.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«dømde Israel» følgjer det direkte objektet i grunnteksten, og «og heller ikkje» bind nektinga betre saman enn «og ikkje».",
+        "alternative": true
       }
     ]
   },
@@ -209,7 +216,16 @@
     "bookId": 12,
     "chapterId": 23,
     "verseId": 27,
-    "text": "Herren sa: «Også Juda vil eg støyta bort frå mitt andlet, liksom eg støytte bort Israel. Eg vil forkasta denne byen som eg valde ut, Jerusalem, og det huset som eg sa: Der skal namnet mitt bu.»"
+    "text": "Herren sa: «Også Juda vil eg støyta bort frå andletet mitt, slik eg støytte bort Israel. Eg vil forkasta denne byen som eg valde ut, Jerusalem, og huset der eg sa at namnet mitt skulle vera.»",
+    "versions": [
+      {
+        "text": "Herren sa: «Også Juda vil eg støyta bort frå mitt andlet, liksom eg støytte bort Israel. Eg vil forkasta denne byen som eg valde ut, Jerusalem, og det huset som eg sa: Der skal namnet mitt bu.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har «vera» (יהיה), så «skulle vera» er rett, medan «bu» forskyv meininga og «det huset som eg sa: Der skal» er klossete.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 12,

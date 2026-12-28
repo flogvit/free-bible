@@ -42,13 +42,20 @@
     "bookId": 27,
     "chapterId": 2,
     "verseId": 4,
-    "text": "Kaldearane svara kongen på arameisk: «Lenge leve kongen! Fortel tenarane dine draumen, så skal vi gje tyding.»",
+    "text": "Kaldearane tala til kongen på arameisk: «Måtte kongen leva evig! Fortel tenarane dine draumen, så skal vi gje tydinga.»",
     "versions": [
       {
         "text": "Kaldeararane svara kongen på arameisk: «Lenge leve kongen! Fortel tenarane dine draumen, så skal vi gje tyding.»",
         "type": "grammar",
         "severity": "minor",
         "explanation": "«Kaldeararane» var feil bøygd. Ordet «kaldear» heiter «kaldearane» i bunden form fleirtal.",
+        "alternative": false
+      },
+      {
+        "text": "Kaldearane svara kongen på arameisk: «Lenge leve kongen! Fortel tenarane dine draumen, så skal vi gje tyding.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«leva evig» og «tala til» svarar til grunnteksten, medan «Lenge leve kongen» mistar tanken om evig liv.",
         "alternative": false
       }
     ]
@@ -171,7 +178,16 @@
     "bookId": 27,
     "chapterId": 2,
     "verseId": 14,
-    "text": "Då vende Daniel seg med klokskap og forstand til Arjok, høvdingen over livvakta til kongen, som hadde drege ut for å drepa dei vise i Babel."
+    "text": "Då tala Daniel med klokskap og skjøn til Arjok, høvdingen over livvakta til kongen, som hadde gått ut for å drepa dei vise i Babel.",
+    "versions": [
+      {
+        "text": "Då vende Daniel seg med klokskap og forstand til Arjok, høvdingen over livvakta til kongen, som hadde drege ut for å drepa dei vise i Babel.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «vende seg med klokskap og forstand til» og «tala med klokskap og skjøn til» gjev att meininga i הֲתִיב עֵטָא וּטְעֵם på god nynorsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 27,
@@ -423,17 +439,33 @@
     "bookId": 27,
     "chapterId": 2,
     "verseId": 44,
-    "text": "I desse kongane si tid skal Gud i himmelen oppreisa eit rike som aldri i æve skal gå til grunne. Dette riket skal ikkje overlatast til eit anna folk. Det skal knusa og gjera ende på alle desse rika, men sjølv skal det stå til evig tid."
+    "text": "I desse kongane si tid skal Gud i himmelen oppretta eit rike som aldri skal gå til grunne, og riket skal ikkje overlatast til eit anna folk. Det skal knusa og gjera ende på alle desse rika, men sjølv skal det stå til evig tid.",
+    "versions": [
+      {
+        "text": "I desse kongane si tid skal Gud i himmelen oppreisa eit rike som aldri i æve skal gå til grunne. Dette riket skal ikkje overlatast til eit anna folk. Det skal knusa og gjera ende på alle desse rika, men sjølv skal det stå til evig tid.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«oppretta eit rike som aldri skal gå til grunne» er klar nynorsk i dag, medan «oppreisa» og «aldri i æve» verkar stivt og gammaldags.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 27,
     "chapterId": 2,
     "verseId": 45,
-    "text": "Du såg at ein stein vart hoggen ut frå fjellet, ikkje av menneskehand, og han knuste jarnet, bronsen, leira, sølvet og gullet. Den store Gud har kunngjort for kongen kva som skal henda i framtida. Draumen er sann, og tydinga er påliteleg.»",
+    "text": "For du såg at ein stein vart hoggen ut frå fjellet, men ikkje av menneskehand, og han knuste jarnet, bronsen, leira, sølvet og gullet. Den store Gud har kunngjort for kongen kva som skal henda etter dette. Draumen er sann, og tydinga er påliteleg.»",
     "versions": [
       {
         "text": "Du såg at ein stein vart riven laus frå fjellet, ikkje av menneskehand, og han knuste jarnet, bronsen, leira, sølvet og gullet. Den store Gud har kunngjort for kongen kva som skal henda i framtida. Draumen er sann, og tydinga er påliteleg.»",
         "explanation": "Same som vers 34 – 'אִתְגְּזֶרֶת' tyder 'vart hoggen ut', ikkje 'riven laus'. Konsistens med vers 34 er viktig."
+      },
+      {
+        "text": "Du såg at ein stein vart hoggen ut frå fjellet, ikkje av menneskehand, og han knuste jarnet, bronsen, leira, sølvet og gullet. Den store Gud har kunngjort for kongen kva som skal henda i framtida. Draumen er sann, og tydinga er påliteleg.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For du såg» tek vare på bindeleddet כָּל־קֳבֵל דִּי og «etter dette» svarar til אַחֲרֵי דְנָה, medan «i framtida» er friare og bindeleddet fell bort i «Du såg».",
+        "alternative": false
       }
     ]
   },

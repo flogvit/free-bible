@@ -75,13 +75,20 @@
     "bookId": 2,
     "chapterId": 2,
     "verseId": 7,
-    "text": "Då sa syster hans til dotter til farao: «Skal eg gå og finna ei hebrearkvinne som kan amma barnet for deg?»",
+    "text": "Då sa syster hans til dotter til farao: «Skal eg gå og henta ei amme til deg blant hebrearkvinnene, så ho kan amma barnet for deg?»",
     "versions": [
       {
         "text": "Då sa syster hans til dotter til farao: «Skal eg gå og finna ei hebrearkvinna som kan amma barnet for deg?»",
         "type": "grammar",
         "severity": "minor",
         "explanation": "«ei hebrearkvinna» blanda ubunden artikkel med bunden form. Ubunden form eintal er «ei hebrearkvinne», slik som «ei kvinne» i vers 1.",
+        "alternative": false
+      },
+      {
+        "text": "Då sa syster hans til dotter til farao: «Skal eg gå og finna ei hebrearkvinne som kan amma barnet for deg?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«henta ei amme til deg blant hebrearkvinnene, så ho kan amma» får med både ammekvinna, det første «til deg» og føremålsleddet, medan «finna ei hebrearkvinne som kan amma» slår dette saman og svekkjer «kalla/henta».",
         "alternative": false
       }
     ]

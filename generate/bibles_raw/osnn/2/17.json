@@ -75,11 +75,18 @@
     "bookId": 2,
     "chapterId": 17,
     "verseId": 10,
-    "text": "Josva gjorde som Moses hadde sagt, og stridde mot Amalek. Moses, Aron og Hur gjekk opp på toppen av haugen.",
+    "text": "Josva gjorde som Moses hadde sagt til han, og stridde mot Amalek. Moses, Aron og Hur gjekk opp på toppen av haugen.",
     "versions": [
       {
         "text": "Josva gjorde som Moses hadde sagt og stridde mot amalekittane. Moses, Aron og Hur gjekk opp på toppen av haugen.",
         "explanation": "Komma før 'og' ved sideordna heilsetningar betrar flyten. 'Amalek' for konsistens."
+      },
+      {
+        "text": "Josva gjorde som Moses hadde sagt, og stridde mot Amalek. Moses, Aron og Hur gjekk opp på toppen av haugen.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«hadde sagt til han» tek med לוֹ i grunnteksten, medan «hadde sagt» utelet kven Moses tala til.",
+        "alternative": false
       }
     ]
   },
@@ -103,7 +110,16 @@
     "bookId": 2,
     "chapterId": 17,
     "verseId": 12,
-    "text": "Då hendene til Moses vart tunge, tok dei ein stein og la under han, og han sette seg på den. Aron og Hur støtta hendene hans, ein på kvar side. Slik heldt hendene hans seg støe til sola gjekk ned."
+    "text": "Då hendene til Moses vart tunge, tok dei ein stein og la under han, og han sette seg på steinen. Aron og Hur støtta hendene hans, ein på kvar side. Slik heldt hendene hans seg støe til sola gjekk ned.",
+    "versions": [
+      {
+        "text": "Då hendene til Moses vart tunge, tok dei ein stein og la under han, og han sette seg på den. Aron og Hur støtta hendene hans, ein på kvar side. Slik heldt hendene hans seg støe til sola gjekk ned.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«på steinen» er klårt og rett, medan «på den» bryt med nynorsk norm, der eit hankjønnsord som «stein» får pronomenet «han».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 2,

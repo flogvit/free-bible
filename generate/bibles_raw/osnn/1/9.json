@@ -30,7 +30,16 @@
     "bookId": 1,
     "chapterId": 9,
     "verseId": 3,
-    "text": "Alt som lever og rører seg, skal vera mat for dykk. Slik eg gav dykk dei grøne plantane, gjev eg dykk no alt saman."
+    "text": "Alt som rører seg og lever, skal vera mat for dykk. Slik eg gav dykk dei grøne plantane, gjev eg dykk alt saman.",
+    "versions": [
+      {
+        "text": "Alt som lever og rører seg, skal vera mat for dykk. Slik eg gav dykk dei grøne plantane, gjev eg dykk no alt saman.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«rører seg og lever» følgjer rekkjefølgja i grunnteksten, medan «no» i «gjev eg dykk no» er lagt til.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -48,13 +57,20 @@
     "bookId": 1,
     "chapterId": 9,
     "verseId": 6,
-    "text": "Den som auser ut menneskeblod, ved menneske skal blodet hans bli aust ut, for i Guds bilete skapte han mennesket.",
+    "text": "Den som auser ut menneskeblod, av menneske skal blodet hans bli aust ut, for i Guds bilete laga han mennesket.",
     "versions": [
       {
         "text": "Den som utøyser menneskeblod, ved menneske skal hans blod bli utøyst, for Gud skapte mennesket i sitt bilete.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske 'בְּצֶלֶם אֱלֹהִים עָשָׂה אֶת־הָאָדָם' har ordstillinga 'i Guds bilete skapte han mennesket', som legg vekta på bilete-aspektet. 'Sitt bilete' er teologisk tvetydig (kven sitt?), medan 'Guds bilete' er klårare. I tillegg er 'blodet hans' meir naturleg nynorsk enn 'hans blod'."
+      },
+      {
+        "text": "Den som auser ut menneskeblod, ved menneske skal blodet hans bli aust ut, for i Guds bilete skapte han mennesket.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«laga» svarar til עשה, medan «skapte» gjev att eit anna verb (ברא).",
+        "alternative": true
       }
     ]
   },
@@ -143,7 +159,16 @@
     "bookId": 1,
     "chapterId": 9,
     "verseId": 14,
-    "text": "Når eg samlar skyer over jorda og regnbogen syner seg i skya,"
+    "text": "Når eg samlar skyer over jorda og bogen syner seg i skya,",
+    "versions": [
+      {
+        "text": "Når eg samlar skyer over jorda og regnbogen syner seg i skya,",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har berre «bogen» (קשת), same ord som i «Bogen min» i verset før, og «regnbogen» er ei tolkande utviding.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -188,13 +213,20 @@
     "bookId": 1,
     "chapterId": 9,
     "verseId": 20,
-    "text": "Noah, ein mann av jorda, tok til å dyrka. Han planta ein vingard.",
+    "text": "Noah var jordbrukar, og han gjekk i gang og planta ein vingard.",
     "versions": [
       {
         "text": "Noah var den fyrste jordbrukaren. Han planta ein vingard.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske 'וַיָּחֶל' (vayyahel) tyder 'tok til/byrja', ikkje 'var den fyrste'. Og 'אִישׁ הָאֲדָמָה' tyder 'ein mann av jorda/ein jordbrukar', ikkje 'den fyrste jordbrukaren'. Noverande omsetting legg til ein superlativ ('den fyrste') som ikkje finst i originalteksten."
+      },
+      {
+        "text": "Noah, ein mann av jorda, tok til å dyrka. Han planta ein vingard.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«gjekk i gang og planta» held saman dei to verba i grunnteksten, medan «tok til å dyrka» legg til ei eiga handling.",
+        "alternative": false
       }
     ]
   },
@@ -202,7 +234,16 @@
     "bookId": 1,
     "chapterId": 9,
     "verseId": 21,
-    "text": "Han drakk av vinen og vart drukken, og han låg avkledd inne i teltet sitt."
+    "text": "Han drakk av vinen, vart full og kledde seg naken inne i teltet sitt.",
+    "versions": [
+      {
+        "text": "Han drakk av vinen og vart drukken, og han låg avkledd inne i teltet sitt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«kledde seg naken» gjev att den refleksive handlinga i ויתגל, medan «låg avkledd» legg til at han låg og gjer handlinga til ein tilstand.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -262,7 +303,16 @@
     "bookId": 1,
     "chapterId": 9,
     "verseId": 28,
-    "text": "Noah levde tre hundre og femti år etter storfloda."
+    "text": "Noah levde tre hundre og femti år etter storflaumen.",
+    "versions": [
+      {
+        "text": "Noah levde tre hundre og femti år etter storfloda.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«storflaumen» er det rette nynorske ordet for ei oversvømming og går att i kapittelet, medan «storfloda» lett vert lese som høgt tidvatn.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 1,

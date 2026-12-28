@@ -21,13 +21,20 @@
     "bookId": 1,
     "chapterId": 15,
     "verseId": 3,
-    "text": "Og Abram sa: «Sjå, du har ikkje gjeve meg etterkomarar, og ein som er fødd i huset mitt, skal arva meg.»",
+    "text": "Og Abram sa: «Sjå, du har ikkje gjeve meg nokon etterkomar, og ein som høyrer til i huset mitt, skal arva meg.»",
     "versions": [
       {
         "text": "Og Abram sa: «Du har ikkje gjeve meg etterkomarar, og sjå, ein tenar fødd i huset mitt skal arva meg.»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske 'הֵן לִי' betyr 'sjå, til meg' og bør gjengjevast med 'sjå' for å markera den emfatiske innleiinga. Vidare er 'בֶן־בֵּיתִי' (son av huset mitt) ikkje nødvendigvis ein tenar, men ein som er fødd i hushaldet. 'Ein tenar fødd i huset mitt' legg til tolkinga 'tenar' som ikkje finst i originalteksten."
+      },
+      {
+        "text": "Og Abram sa: «Sjå, du har ikkje gjeve meg etterkomarar, og ein som er fødd i huset mitt, skal arva meg.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Innhaldet er rett, men to gonger «sjå» i same setninga vert stivt.",
+        "alternative": false
       }
     ]
   },
@@ -81,17 +88,33 @@
     "bookId": 1,
     "chapterId": 15,
     "verseId": 8,
-    "text": "Då sa han: «Herre Gud, korleis kan eg vita at eg skal eiga det?»"
+    "text": "Då sa han: «Herre Gud, korleis kan eg vita at eg skal få det til eige?»",
+    "versions": [
+      {
+        "text": "Då sa han: «Herre Gud, korleis kan eg vita at eg skal eiga det?»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«få det til eige» får fram at ירש er å ta over landet og knyter att til «til eige» i verset før, medan «eiga det» berre nemner tilstanden.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 1,
     "chapterId": 15,
     "verseId": 9,
-    "text": "Han sa til han: «Hent meg ei treårs kvige, ei treårs geit, ein treårs ver, ei turteldue og ein dueunge.»",
+    "text": "Han sa til han: «Hent meg ei treårs kvige, ei treårs geit, ein treårs vêr, ei turteldue og ein dueunge.»",
     "versions": [
       {
         "text": "Han sa til han: «Hent meg ei treårig kvige, ei treårig geit, ein treårig ver, ei turteldue og ein dueunge.»",
         "explanation": "På nynorsk er 'treårs' meir naturleg i samansetning enn 'treårig' når det gjeld dyr. Dette gjev betre flyt ved munnleg framføring."
+      },
+      {
+        "text": "Han sa til han: «Hent meg ei treårs kvige, ei treårs geit, ein treårs ver, ei turteldue og ein dueunge.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Orda er elles like, men «vêr» er den rette nynorske skrivemåten for hannsau, medan «ver» lett blir lese som eit anna ord.",
+        "alternative": true
       }
     ]
   },

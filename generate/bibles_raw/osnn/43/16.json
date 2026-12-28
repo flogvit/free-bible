@@ -30,7 +30,16 @@
     "bookId": 43,
     "chapterId": 16,
     "verseId": 3,
-    "text": "Og dette skal dei gjera fordi dei ikkje kjenner Faderen og heller ikkje meg."
+    "text": "Og dette skal dei gjera fordi dei ikkje har kjent Faderen og heller ikkje meg.",
+    "versions": [
+      {
+        "text": "Og dette skal dei gjera fordi dei ikkje kjenner Faderen og heller ikkje meg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Aoristen ἔγνωσαν ser attende og er teken vare på i «har kjent», medan «kjenner» flyttar utsegna til notid.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -64,13 +73,31 @@
     "bookId": 43,
     "chapterId": 16,
     "verseId": 6,
-    "text": "Men fordi eg har sagt dykk dette, har sorg fylt hjarta dykkar."
+    "text": "Men fordi eg har sagt dykk dette, har sorga fylt hjarta dykkar.",
+    "versions": [
+      {
+        "text": "Men fordi eg har sagt dykk dette, har sorg fylt hjarta dykkar.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Artikkelen i ἡ λύπη står ved eit abstrakt ord, så både «sorga» og «sorg» er dekkjande og god nynorsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
     "chapterId": 16,
     "verseId": 7,
-    "text": "Men eg seier dykk sanninga: Det er til gagn for dykk at eg går bort. For går eg ikkje bort, kjem ikkje Talsmannen til dykk. Men når eg går bort, skal eg senda han til dykk."
+    "text": "Men eg seier dykk sanninga: Det er til gagn for dykk at eg går bort. For går eg ikkje bort, kjem ikkje Talsmannen til dykk. Men om eg går, skal eg senda han til dykk.",
+    "versions": [
+      {
+        "text": "Men eg seier dykk sanninga: Det er til gagn for dykk at eg går bort. For går eg ikkje bort, kjem ikkje Talsmannen til dykk. Men når eg går bort, skal eg senda han til dykk.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "ἐὰν δὲ πορευθῶ er eit vilkår med eit anna verb enn ἀπέλθω, og det får «om eg går» fram, medan «når eg går bort» gjer det til ei tidfesting og viskar ut verbskiftet.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -163,7 +190,16 @@
     "bookId": 43,
     "chapterId": 16,
     "verseId": 18,
-    "text": "Dei sa: «Kva er dette han seier: 'Ei lita stund'? Vi skjønar ikkje kva han talar om.»"
+    "text": "Dei sa då: «Kva er dette han seier: 'Ei lita stund'? Vi skjønar ikkje kva han talar om.»",
+    "versions": [
+      {
+        "text": "Dei sa: «Kva er dette han seier: 'Ei lita stund'? Vi skjønar ikkje kva han talar om.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Dei sa då» tek med οὖν, som fell bort i «Dei sa».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -207,7 +243,16 @@
     "bookId": 43,
     "chapterId": 16,
     "verseId": 23,
-    "text": "Den dagen skal de ikkje spørja meg om noko. Sanneleg, sanneleg, eg seier dykk: Alt de bed Faderen om i mitt namn, skal han gje dykk."
+    "text": "Den dagen skal de ikkje spørja meg om noko. Sanneleg, sanneleg, eg seier dykk: Alt de bed Faderen om, skal han gje dykk i mitt namn.",
+    "versions": [
+      {
+        "text": "Den dagen skal de ikkje spørja meg om noko. Sanneleg, sanneleg, eg seier dykk: Alt de bed Faderen om i mitt namn, skal han gje dykk.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "I grunnteksten her høyrer ἐν τῷ ὀνόματί μου til δώσει, slik «gje dykk i mitt namn» har det, medan «bed Faderen om i mitt namn» flyttar leddet til bøna.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -225,11 +270,18 @@
     "bookId": 43,
     "chapterId": 16,
     "verseId": 26,
-    "text": "Den dagen skal de be i mitt namn, og eg seier ikkje at eg skal be Faderen for dykk.",
+    "text": "Den dagen skal de be i mitt namn, og eg seier ikkje til dykk at eg skal be Faderen for dykk.",
     "versions": [
       {
         "text": "Den dagen skal de be i mitt namn. Og eg seier ikkje at eg skal be Faderen for dykk.",
         "explanation": "Å byta ut punktum med komma gjer overgangen mellom dei to setningane meir naturleg for munnleg lesing og fangar betre den greske setninsstrukturen der καί knyter saman utsegnene."
+      },
+      {
+        "text": "Den dagen skal de be i mitt namn, og eg seier ikkje at eg skal be Faderen for dykk.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«eg seier ikkje til dykk» tek med ὑμῖν, som manglar i «eg seier ikkje at».",
+        "alternative": false
       }
     ]
   },

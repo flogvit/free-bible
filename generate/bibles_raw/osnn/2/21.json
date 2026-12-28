@@ -29,13 +29,20 @@
     "bookId": 2,
     "chapterId": 21,
     "verseId": 4,
-    "text": "Om herren hans gjev han ei kone, og ho føder han søner eller døtrer, då skal kona og borna høyra til herren hans, og han skal gå åleine.",
+    "text": "Om herren hans gjev han ei kone, og ho føder han søner eller døtrer, skal kona og borna hennar høyra til herren, og han skal gå åleine.",
     "versions": [
       {
         "text": "Om herren hans gjev han ei kone, og ho føder han søner eller døtrer, då skal kona og borna hennar høyra til herren hennar, og han skal gå åleine.",
         "type": "error",
         "severity": "major",
         "explanation": "'Herren hennar' er tvetydig, men i konteksten refererer 'לַאדֹנֶיהָ' til herren åt kvinna, altså same person som herren åt trælen. Hovudproblemet er likevel 'borna hennar' – det hebraiske 'וִילָדֶיהָ' tyder 'borna hennar', men sidan det er sjølvsagt at borna er hennar, bør ein for klarleik seie 'borna' utan 'hennar' sidan det kan skapa forvirring om kven 'hennar' viser til."
+      },
+      {
+        "text": "Om herren hans gjev han ei kone, og ho føder han søner eller døtrer, då skal kona og borna høyra til herren hans, og han skal gå åleine.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har «borna hennar» og «herren hennar», så «borna … herren hans» mistar det eine og forskyv det andre, medan «borna hennar … herren» held på meininga.",
+        "alternative": false
       }
     ]
   },
@@ -55,7 +62,16 @@
     "bookId": 2,
     "chapterId": 21,
     "verseId": 7,
-    "text": "Når ein mann sel dotter si som trælkvinne, skal ho ikkje gå fri slik som trælane."
+    "text": "Når ein mann sel dotter si som trælkvinne, skal ho ikkje gå fri slik trælane gjer.",
+    "versions": [
+      {
+        "text": "Når ein mann sel dotter si som trælkvinne, skal ho ikkje gå fri slik som trælane.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«slik trælane gjer» og «slik som trælane» gjev att same samanlikning, og båe er god nynorsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 2,
@@ -276,7 +292,16 @@
     "bookId": 2,
     "chapterId": 21,
     "verseId": 32,
-    "text": "Om oksen stangar ein træl eller ei trælkvinne, skal eigaren betala tretti sølvstykke til herren deira, og oksen skal steinast."
+    "text": "Om oksen stangar ein træl eller ei trælkvinne, skal eigaren betala tretti sjekel sølv til herren deira, og oksen skal steinast.",
+    "versions": [
+      {
+        "text": "Om oksen stangar ein træl eller ei trælkvinne, skal eigaren betala tretti sølvstykke til herren deira, og oksen skal steinast.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«tretti sjekel sølv» gjev att vekteininga i grunnteksten, medan «tretti sølvstykke» mistar henne.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 2,

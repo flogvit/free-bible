@@ -35,13 +35,20 @@
     "bookId": 19,
     "chapterId": 9,
     "verseId": 5,
-    "text": "For du har ført mi sak og min rett, du har sett deg på trona som ein rettferdig domar.",
+    "text": "For du har hevda min rett og mi sak, du har sett deg på trona som rettferdig domar.",
     "versions": [
       {
         "text": "For du har ført mi sak og min rett, du sit på trona som ein rettferdig domar.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske יָשַׁבְתָּ er ein perfektum-form ('du har sett deg / du sette deg'), ikkje presens ('du sit'). I konteksten av at Gud har handla til fordel for salmisten (parallelt med עָשִׂיתָ, 'du har gjort'), bør begge verba stå i same tid."
+      },
+      {
+        "text": "For du har ført mi sak og min rett, du har sett deg på trona som ein rettferdig domar.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Hevda min rett og mi sak» følgjer rekkjefølgja i grunnteksten og er godt språk, medan «ført mi sak og min rett» skurrar fordi ein ikkje «fører» ein rett.",
+        "alternative": true
       }
     ]
   },
@@ -88,7 +95,7 @@
     "bookId": 19,
     "chapterId": 9,
     "verseId": 9,
-    "text": "Han dømer verda med rettferd, han skipar rett for folka med rettvis dom.",
+    "text": "Han dømer verda med rettferd, han feller rettvis dom over folka.",
     "versions": [
       {
         "text": "Han dømer verda med rettferd, han skipar rett for folka med det som er rett.",
@@ -100,6 +107,13 @@
         "severity": "minor",
         "explanation": "«Rettvist dom» hadde inkjekjønnsform av adjektivet, men «dom» er hankjønn. Det skal heita «rettvis dom».",
         "alternative": false
+      },
+      {
+        "text": "Han dømer verda med rettferd, han skipar rett for folka med rettvis dom.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Feller rettvis dom over folka» gjev verbet og «med rettvise» att enkelt og klart, medan «skipar rett for folka med rettvis dom» er tungt og seier det same to gonger.",
+        "alternative": true
       }
     ]
   },
@@ -113,7 +127,16 @@
     "bookId": 19,
     "chapterId": 9,
     "verseId": 11,
-    "text": "Dei som kjenner ditt namn, set si lit til deg, for du, HERRE, sviktar ikkje dei som søkjer deg."
+    "text": "Dei som kjenner ditt namn, set si lit til deg, for du, HERRE, har ikkje forlate dei som søkjer deg.",
+    "versions": [
+      {
+        "text": "Dei som kjenner ditt namn, set si lit til deg, for du, HERRE, sviktar ikkje dei som søkjer deg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Har ikkje forlate» gjev att både tydinga og perfektumsforma i עָזַבְתָּ, medan «sviktar ikkje» flyttar både tid og tyding.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 19,

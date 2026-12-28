@@ -3,11 +3,18 @@
     "bookId": 7,
     "chapterId": 2,
     "verseId": 1,
-    "text": "Herrens engel drog opp frå Gilgal til Bokim og sa: «Eg førte dykk opp frå Egypt og leidde dykk til det landet eg lova fedrane dykkar med eid. Eg sa: Eg skal aldri bryta mi pakt med dykk.",
+    "text": "Herrens engel drog opp frå Gilgal til Bokim og sa: «Eg førte dykk opp frå Egypt og inn i det landet eg hadde lova fedrane dykkar med eid. Eg sa: Eg skal aldri bryta pakta mi med dykk.",
     "versions": [
       {
         "text": "Herrens engel drog opp frå Gilgal til Bokim og sa: «Eg førte dykk opp frå Egypt og leidde dykk til det landet eg lova fedrane dykkar med eid. Eg sa: Eg skal aldri bryta mi pakt med dykk.",
         "explanation": "Verset manglar avsluttande hermeteikn. Sjølv om talen held fram i neste vers, bør det vera konsistent med korleis vers 3 avsluttar talen med hermeteikn."
+      },
+      {
+        "text": "Herrens engel drog opp frå Gilgal til Bokim og sa: «Eg førte dykk opp frå Egypt og leidde dykk til det landet eg lova fedrane dykkar med eid. Eg sa: Eg skal aldri bryta mi pakt med dykk.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Innhaldet er det same, men «pakta mi» er den nøytrale nynorske ordstillinga, medan «mi pakt» gjev eit trykk på eigaren som grunnteksten ikkje har.",
+        "alternative": true
       }
     ]
   },
@@ -21,7 +28,7 @@
     "bookId": 7,
     "chapterId": 2,
     "verseId": 3,
-    "text": "Difor seier eg no: Eg vil ikkje driva dei bort framfor dykk. Dei skal vera som tornar i sidene dykkar, og gudane deira skal vera ei snare for dykk.»",
+    "text": "Eg har òg sagt: Eg vil ikkje driva dei bort framfor dykk. Dei skal vera ein torn i sida på dykk, og gudane deira skal vera ei snare for dykk.»",
     "versions": [
       {
         "text": "Difor seier eg òg: Eg vil ikkje driva dei bort framfor dykk. Dei skal verta til motstandarar for dykk, og gudane deira skal verta ei snare for dykk.»",
@@ -32,6 +39,13 @@
         "type": "theological",
         "severity": "major",
         "explanation": "Det hebraiske וְגַם אָמַרְתִּי brukar qatal-form (perfektum), 'og eg har òg sagt'. 'Difor seier eg òg' med 'difor' er problematisk fordi det hebraiske har ikkje eit kausalord her – det er וְגַם ('og òg/dessutan'). Meininga er ei konstatering/erklæring som følgje av det dei har gjort, men 'difor' legg til noko som ikkje står i teksten. 'Difor seier eg no' er eit kompromiss, men dette er eit grensetilfelle."
+      },
+      {
+        "text": "Difor seier eg no: Eg vil ikkje driva dei bort framfor dykk. Dei skal vera som tornar i sidene dykkar, og gudane deira skal vera ei snare for dykk.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Eg har òg sagt» følgjer וְגַם אָמַרְתִּי, medan «Difor seier eg no» legg inn ei følgje og eit «no» som manglar i grunnteksten.",
+        "alternative": false
       }
     ]
   },
@@ -69,7 +83,16 @@
     "bookId": 7,
     "chapterId": 2,
     "verseId": 9,
-    "text": "Dei gravla han på hans eigen arvedel i Timnat-Heres i Efraim-fjella, nord for Gaasj-fjellet."
+    "text": "Dei gravla han innanfor grensene til arvedelen hans, i Timnat-Heres i Efraim-fjella, nord for Gaasj-fjellet.",
+    "versions": [
+      {
+        "text": "Dei gravla han på hans eigen arvedel i Timnat-Heres i Efraim-fjella, nord for Gaasj-fjellet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«innanfor grensene til arvedelen hans» får med בִּגְבוּל, medan «hans eigen arvedel» utelèt det og legg til «eigen».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 7,
@@ -81,11 +104,18 @@
     "bookId": 7,
     "chapterId": 2,
     "verseId": 11,
-    "text": "Israels born gjorde det som var vondt i Herrens augo, og dei tente Ba'alane.",
+    "text": "Israels born gjorde det som var vondt i Herrens augo, og dei tente Baalane.",
     "versions": [
       {
         "text": "Israels born gjorde det som var vondt i Herrens augo, og dei tente Ba'al-gudane.",
         "explanation": "הַבְּעָלִים (habba'alim) er fleirtal av Ba'al og refererer til dei ulike lokale Ba'al-guddomane. 'Ba'alane' er meir presist og i samsvar med vanleg norsk bibelspråk."
+      },
+      {
+        "text": "Israels born gjorde det som var vondt i Herrens augo, og dei tente Ba'alane.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Baalane» følgjer vanleg norsk skrivemåte, medan apostrofen i «Ba'alane» er eit framandt translitterasjonsteikn.",
+        "alternative": true
       }
     ]
   },
@@ -170,7 +200,16 @@
     "bookId": 7,
     "chapterId": 2,
     "verseId": 20,
-    "text": "Då loga Herrens vreide mot Israel, og han sa: «Fordi dette folket har brote mi pakt, som eg påla fedrane deira, og ikkje har høyrt på røysta mi,"
+    "text": "Då loga Herrens vreide mot Israel, og han sa: «Fordi dette folket har brote pakta mi, som eg påla fedrane deira, og ikkje har høyrt på røysta mi,",
+    "versions": [
+      {
+        "text": "Då loga Herrens vreide mot Israel, og han sa: «Fordi dette folket har brote mi pakt, som eg påla fedrane deira, og ikkje har høyrt på røysta mi,",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«pakta mi» er nøytral nynorsk ordstilling og samsvarar med «røysta mi» i same setning, medan «mi pakt» er meir oppstylta.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 7,

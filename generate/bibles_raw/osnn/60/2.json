@@ -3,11 +3,18 @@
     "bookId": 60,
     "chapterId": 2,
     "verseId": 1,
-    "text": "Legg difor av all vondskap, alt svik, hykleri, misunning og all baktale.",
+    "text": "Legg difor av all vondskap, alt svik, hykleri, misunning og all baktaling.",
     "versions": [
       {
         "text": "Legg difor av all vondskap, alt svik, hykleri, misunning og all baktaleri.",
         "explanation": "Det greske 'καταλαλιάς' er fleirtal. 'Baktale' (utan -ri ending) er meir korrekt nynorsk og passar betre rytmisk. Alternativt kunne ein brukt 'all sladder'."
+      },
+      {
+        "text": "Legg difor av all vondskap, alt svik, hykleri, misunning og all baktale.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«baktaling» og «baktale» gjev att καταλαλιάς like godt, og resten er likt.",
+        "alternative": true
       }
     ]
   },
@@ -88,13 +95,20 @@
     "bookId": 60,
     "chapterId": 2,
     "verseId": 9,
-    "text": "Men de er ei utvald ætt, eit kongeleg presteskap, eit heilagt folk, eit folk som høyrer Gud til, så de skal forkynna hans storverk, han som kalla dykk ut frå mørkret og inn i sitt underfulle lys.",
+    "text": "Men de er ei utvald ætt, eit kongeleg presteskap, eit heilagt folk, eit folk som høyrer Gud til, så de skal forkynna storverka til han som kalla dykk ut frå mørkret og inn i sitt underfulle lys.",
     "versions": [
       {
         "text": "Men de er ei utvald ætt, eit kongeleg presteskap, eit heilagt folk, eit folk som høyrer Gud til, så de skal forkynna hans storverk, han som kalla dykk frå mørker til sitt underfulle lys.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske 'ἐκ σκότους ... εἰς τὸ θαυμαστὸν αὐτοῦ φῶς' har ein tydeleg ἐκ...εἰς-struktur ('ut frå ... inn i'). Den noverande omsetjinga 'frå mørker til' er akseptabel men mister noko av den dynamiske rørsla. 'Mørkret' med bestemt form er òg betre sidan det er tale om ei bestemt tilstand."
+      },
+      {
+        "text": "Men de er ei utvald ætt, eit kongeleg presteskap, eit heilagt folk, eit folk som høyrer Gud til, så de skal forkynna hans storverk, han som kalla dykk ut frå mørkret og inn i sitt underfulle lys.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«storverka til han som kalla dykk» er beinveges og god nynorsk, medan «hans storverk, han som kalla dykk» er ei tung oppattaking.",
+        "alternative": true
       }
     ]
   },
@@ -108,7 +122,16 @@
     "bookId": 60,
     "chapterId": 2,
     "verseId": 11,
-    "text": "Mine kjære, eg formanar dykk som framande og utlendingar: Hald dykk borte frå dei kjøtlege lystene som fører krig mot sjela."
+    "text": "Mine kjære, eg formanar dykk som framande og utlendingar: Hald dykk borte frå kjøtlege lyster, som fører krig mot sjela.",
+    "versions": [
+      {
+        "text": "Mine kjære, eg formanar dykk som framande og utlendingar: Hald dykk borte frå dei kjøtlege lystene som fører krig mot sjela.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«kjøtlege lyster, som fører krig» seier noko om alle slike lyster, slik αἵτινες gjer, medan «dei kjøtlege lystene som fører krig» kan lesast som ei avgrensing.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 60,
@@ -134,7 +157,16 @@
     "bookId": 60,
     "chapterId": 2,
     "verseId": 14,
-    "text": "eller landshøvdingane som er utsende av han for å straffa dei som gjer vondt og rosa dei som gjer godt."
+    "text": "eller landshøvdingane, som han sender ut for å straffa dei som gjer vondt og rosa dei som gjer godt.",
+    "versions": [
+      {
+        "text": "eller landshøvdingane som er utsende av han for å straffa dei som gjer vondt og rosa dei som gjer godt.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«landshøvdingane, som han sender ut» forklarer kvifor dei skal lydast og er aktivt og naturleg, medan «landshøvdingane som er utsende av han» er tungt og avgrensar til nokre av dei.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 60,
@@ -238,12 +270,30 @@
     "bookId": 60,
     "chapterId": 2,
     "verseId": 24,
-    "text": "Han bar syndene våre på sin eigen kropp opp på treet, så vi skulle døy bort frå syndene og leva for rettferda. Ved hans sår har de fått lækjedom."
+    "text": "Han bar sjølv syndene våre i kroppen sin opp på treet, så vi skulle døy bort frå syndene og leva for rettferda. Ved hans sår har de fått lækjedom.",
+    "versions": [
+      {
+        "text": "Han bar syndene våre på sin eigen kropp opp på treet, så vi skulle døy bort frå syndene og leva for rettferda. Ved hans sår har de fått lækjedom.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Han bar sjølv syndene våre i kroppen sin» gjev att både αὐτὸς og ἐν τῷ σώματι, medan «på sin eigen kropp» flyttar trykket frå personen til kroppen.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 60,
     "chapterId": 2,
     "verseId": 25,
-    "text": "For de var som sauer som hadde gått seg vill, men no har de vendt om til hyrdingen og tilsynsmannen for sjelene dykkar."
+    "text": "For de fór vill som sauer, men no har de vendt om til hyrdingen og tilsynsmannen for sjelene dykkar.",
+    "versions": [
+      {
+        "text": "For de var som sauer som hadde gått seg vill, men no har de vendt om til hyrdingen og tilsynsmannen for sjelene dykkar.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "πλανώμενοι høyrer til «de», slik «de fór vill som sauer» seier, medan «sauer som hadde gått seg vill» knyter villfaringa til sauene.",
+        "alternative": false
+      }
+    ]
   }
 ]

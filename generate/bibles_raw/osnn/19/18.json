@@ -63,7 +63,16 @@
     "bookId": 19,
     "chapterId": 18,
     "verseId": 7,
-    "text": "I mi naud ropa eg til Herren, eg ropa om hjelp til min Gud. Han høyrde mi røyst frå sitt tempel, mitt rop nådde hans øyre."
+    "text": "I mi naud ropa eg til Herren, eg ropa om hjelp til min Gud. Frå sitt tempel høyrde han røysta mi, ropet mitt kom fram for han og nådde øyra hans.",
+    "versions": [
+      {
+        "text": "I mi naud ropa eg til Herren, eg ropa om hjelp til min Gud. Han høyrde mi røyst frå sitt tempel, mitt rop nådde hans øyre.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«kom fram for han» tek med לפניו, som fell bort i «mitt rop nådde hans øyre».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -139,7 +148,7 @@
     "bookId": 19,
     "chapterId": 18,
     "verseId": 14,
-    "text": "Herren tora i himmelen, Den Høgste lét si røyst høyra med hagl og eldglør.",
+    "text": "Herren tora i himmelen, Den Høgste lét røysta si lyda – hagl og eldglør.",
     "versions": [
       {
         "text": "Herren torna i himmelen, Den Høgste lét si røyst høyra med hagl og eldgloar.",
@@ -147,6 +156,13 @@
         "severity": "minor",
         "explanation": "Verbet for torevêr er «tora» på nynorsk, så «torna» var feil ord. «Glo» heiter «glør» i fleirtal, ikkje «gloar» som i «eldgloar».",
         "alternative": false
+      },
+      {
+        "text": "Herren tora i himmelen, Den Høgste lét si røyst høyra med hagl og eldglør.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«lét røysta si lyda» er meir naturleg nynorsk enn «lét si røyst høyra», og tankestreken held på det lause tillegget utan å leggje til «med».",
+        "alternative": true
       }
     ]
   },
@@ -178,13 +194,31 @@
     "bookId": 19,
     "chapterId": 18,
     "verseId": 18,
-    "text": "Han fria meg frå min mektige fiende, frå dei som hata meg, for dei var for sterke for meg."
+    "text": "Han berga meg frå min mektige fiende og frå dei som hata meg, for dei var for sterke for meg.",
+    "versions": [
+      {
+        "text": "Han fria meg frå min mektige fiende, frå dei som hata meg, for dei var for sterke for meg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«og frå dei som hata meg» tek vare på bindeordet i ומשנאי, som manglar i «fiende, frå dei».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 19,
     "chapterId": 18,
     "verseId": 19,
-    "text": "Dei kom over meg på ulukkedagen min, men Herren var mi støtte."
+    "text": "Dei kom imot meg på ulukkedagen min, men Herren vart mi støtte.",
+    "versions": [
+      {
+        "text": "Dei kom over meg på ulukkedagen min, men Herren var mi støtte.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«vart mi støtte» gjev att ויהי ל־ meir presist enn «var», og «kom imot meg» ligg nær קדם.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -253,7 +287,16 @@
     "bookId": 19,
     "chapterId": 18,
     "verseId": 27,
-    "text": "Mot den reine viser du deg rein, men mot den falske er du utspekulert."
+    "text": "Mot den reine viser du deg rein, men mot den falske viser du deg slu.",
+    "versions": [
+      {
+        "text": "Mot den reine viser du deg rein, men mot den falske er du utspekulert.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«viser du deg slu» held på parallellen mellom dei to verbformene, medan «er du utspekulert» bryt han og er meir nedsetjande.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -291,7 +334,16 @@
     "bookId": 19,
     "chapterId": 18,
     "verseId": 32,
-    "text": "For kven er Gud utan Herren? Og kven er eit berg utan vår Gud?"
+    "text": "For kven er Gud utanom Herren? Og kven er eit berg, om ikkje vår Gud?",
+    "versions": [
+      {
+        "text": "For kven er Gud utan Herren? Og kven er eit berg utan vår Gud?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«utanom Herren» treffer מבלעדי, medan «utan Herren» lett blir lese som «i fråvær av Herren».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -398,7 +450,7 @@
     "bookId": 19,
     "chapterId": 18,
     "verseId": 43,
-    "text": "Eg mel dei til støv for vinden, eg tømer dei ut som søle på gatene.",
+    "text": "Eg mel dei til støv for vinden, eg tømer dei ut som søle i gatene.",
     "versions": [
       {
         "text": "Eg knuser dei til støv for vinden, eg tømer dei ut som søle på gata.",
@@ -412,6 +464,13 @@
         "severity": "minor",
         "explanation": "«Mol» er fortid av «mala», men resten av verset står i notid («tømer»). Notidsforma er «mel».",
         "alternative": false
+      },
+      {
+        "text": "Eg mel dei til støv for vinden, eg tømer dei ut som søle på gatene.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Berre preposisjonen skil «på gatene» frå «i gatene», og begge er korrekte og dekkjande.",
+        "alternative": true
       }
     ]
   },

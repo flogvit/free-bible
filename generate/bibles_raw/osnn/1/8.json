@@ -3,11 +3,18 @@
     "bookId": 1,
     "chapterId": 8,
     "verseId": 1,
-    "text": "Då kom Gud i hug Noah og alle dei ville dyra og husdyra som var med han i arka. Gud lét ein vind blåsa over jorda, og vatnet byrja å søkka.",
+    "text": "Då kom Gud i hug Noah og alle dei ville dyra og alle husdyra som var med han i arka. Gud lét ein vind blåsa over jorda, og vatnet sokk.",
     "versions": [
       {
         "text": "Då hugsa Gud på Noah og alle dei ville dyra og husdyra som var med han i arka. Gud lét ein vind blåsa over jorda, og vatnet byrja å søkka.",
         "explanation": "Det hebraiske וַיִּזְכֹּר (vayyizkor) har ei djupare tyding enn berre å 'hugsa' - det inneber å handla på grunnlag av minnet. 'Kom i hug' er meir idiomatisk nynorsk og formidlar betre at Gud no vender merksemda si mot Noah for å handla."
+      },
+      {
+        "text": "Då kom Gud i hug Noah og alle dei ville dyra og husdyra som var med han i arka. Gud lét ein vind blåsa over jorda, og vatnet byrja å søkka.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«vatnet sokk» og «alle husdyra» følgjer grunnteksten, medan «byrja å søkka» legg til ei byrjing og «husdyra» manglar det andre «alle».",
+        "alternative": false
       }
     ]
   },
@@ -57,13 +64,20 @@
     "bookId": 1,
     "chapterId": 8,
     "verseId": 8,
-    "text": "Så sende han ut dua for å sjå om vatnet hadde sokke på jordoverflata.",
+    "text": "Så sende han dua ut frå seg for å sjå om vatnet hadde sokke på jordoverflata.",
     "versions": [
       {
         "text": "Så sende han ut ei due for å sjå om vatnet hadde sokke på jordoverflata.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske הַיּוֹנָה har bestemt artikkel ('dua'), noko som tyder på at dua allereie er kjend. 'Ei due' (ubestemt) er upresis. Sidan dette er første gong dua vert nemnd, kan ubestemt form forsvarast, men den hebraiske teksten brukar bestemt form, kanskje for å kontrastera med ramnen."
+      },
+      {
+        "text": "Så sende han ut dua for å sjå om vatnet hadde sokke på jordoverflata.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«ut frå seg» gjev att מֵאִתּוֹ, som fell bort i «sende han ut dua».",
+        "alternative": false
       }
     ]
   },
@@ -127,7 +141,16 @@
     "bookId": 1,
     "chapterId": 8,
     "verseId": 15,
-    "text": "Då tala Gud til Noah og sa:"
+    "text": "Då sa Gud til Noah:",
+    "versions": [
+      {
+        "text": "Då tala Gud til Noah og sa:",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«tala … og sa» gjev att begge verba, men «sa» med kolon dekkjer same meininga, sidan לֵאמֹר berre innleier sitatet.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -166,7 +189,16 @@
     "bookId": 1,
     "chapterId": 8,
     "verseId": 18,
-    "text": "Så gjekk Noah ut, og sønene hans og kona hans og svigerdøtrene hans med han."
+    "text": "Så gjekk Noah ut, og med han gjekk sønene hans, kona hans og konene til sønene.",
+    "versions": [
+      {
+        "text": "Så gjekk Noah ut, og sønene hans og kona hans og svigerdøtrene hans med han.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«konene til sønene» ligg tettare på grunnteksten enn «svigerdøtrene», og setninga flyt betre enn det tunge «hans … hans … hans med han».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -198,7 +230,7 @@
     "bookId": 1,
     "chapterId": 8,
     "verseId": 21,
-    "text": "Herren kjende den søte dufta, og Herren sa i sitt hjarte: «Eg vil aldri meir forbanna jorda på grunn av mennesket, for tankane i menneskehjarta er vonde frå ungdomen av. Eg vil aldri meir slå i hel alt som lever, slik eg har gjort.",
+    "text": "Herren kjende den gode dufta, og Herren sa i hjartet sitt: «Eg vil aldri meir forbanna jorda på grunn av mennesket, for tankane i menneskehjartet er vonde frå ungdomen av. Og eg vil aldri meir slå i hel alt som lever, slik eg har gjort.",
     "versions": [
       {
         "text": "Herren kjende den søte dufta, og Herren sa i sitt hjarte: «Eg vil aldri meir forbanna jorda på grunn av mennesket, for menneskehjartets tankar er vonde frå ungdomen av. Eg vil aldri meir slå i hel alt som lever, slik eg no har gjort.",
@@ -215,6 +247,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "Herrens tale held fram og sluttar først i vers 22. Hermeteiknet etter «slik eg har gjort.» avslutta talen for tidleg og er teke bort.",
+        "alternative": false
+      },
+      {
+        "text": "Herren kjende den søte dufta, og Herren sa i sitt hjarte: «Eg vil aldri meir forbanna jorda på grunn av mennesket, for tankane i menneskehjarta er vonde frå ungdomen av. Eg vil aldri meir slå i hel alt som lever, slik eg har gjort.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«den gode dufta» høver betre til נִיחֹחַ enn «den søte dufta», og «menneskehjartet» held på eintalet som «menneskehjarta» gjer til fleirtal.",
         "alternative": false
       }
     ]

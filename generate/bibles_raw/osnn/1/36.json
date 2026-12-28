@@ -9,7 +9,16 @@
     "bookId": 1,
     "chapterId": 36,
     "verseId": 2,
-    "text": "Esau tok seg koner mellom døtrene i Kanaan: Ada, dotter til hetitten Elon, og Oholibama, dotter til Ana, som var dotter til hevitten Sibon."
+    "text": "Esau tok seg koner mellom døtrene i Kanaan: Ada, dotter til hetitten Elon, og Oholibama, dotter til Ana og barnebarn til hevitten Sibon.",
+    "versions": [
+      {
+        "text": "Esau tok seg koner mellom døtrene i Kanaan: Ada, dotter til hetitten Elon, og Oholibama, dotter til Ana, som var dotter til hevitten Sibon.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«barnebarn til hevitten Sibon» høver med at Ana er son til Sibon i vers 24, medan «som var dotter» låser Ana som kvinne.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -147,7 +156,16 @@
     "bookId": 1,
     "chapterId": 36,
     "verseId": 20,
-    "text": "Dette var sønene til horitten Seir, som budde i landet: Lotan, Sjobal, Sibon, Ana,"
+    "text": "Dette var sønene til horitten Seir, dei som budde i landet: Lotan, Sjobal, Sibon, Ana,",
+    "versions": [
+      {
+        "text": "Dette var sønene til horitten Seir, som budde i landet: Lotan, Sjobal, Sibon, Ana,",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«dei som budde i landet» viser tydeleg at fleirtalsforma יֹשְׁבֵי gjeld sønene, medan «som budde i landet» lett blir lese om Seir åleine.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -159,7 +177,16 @@
     "bookId": 1,
     "chapterId": 36,
     "verseId": 22,
-    "text": "Sønene til Lotan var Hori og Hemam. Syster til Lotan var Timna."
+    "text": "Sønene til Lotan var Hori og Hemam. Timna var syster til Lotan.",
+    "versions": [
+      {
+        "text": "Sønene til Lotan var Hori og Hemam. Syster til Lotan var Timna.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Timna var syster til Lotan» og «Syster til Lotan var Timna» seier det same, og skilnaden er berre ordstillinga.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -258,13 +285,20 @@
     "bookId": 1,
     "chapterId": 36,
     "verseId": 35,
-    "text": "Då Husjam døydde, vart Hadad, son til Bedad, konge etter han. Det var han som slo midjanittane på Moab-sletta. Byen hans heitte Avit.",
+    "text": "Då Husjam døydde, vart Hadad, son til Bedad, konge etter han. Det var han som slo midjanittane på markene i Moab. Byen hans heitte Avit.",
     "versions": [
       {
         "text": "Då Husjam døydde, vart Hadad, son til Bedad, konge etter han. Det var han som slo midjanitane på Moab-sletta. Byen hans heitte Avit.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "«midjanitane» var feilstava. Folkenamn på -itt skal ha dobbel t framfor endinga, slik som «horittane» og «israelittane» i same kapittelet.",
+        "alternative": false
+      },
+      {
+        "text": "Då Husjam døydde, vart Hadad, son til Bedad, konge etter han. Det var han som slo midjanittane på Moab-sletta. Byen hans heitte Avit.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "שָׂדֶה tyder mark eller landområde, så «markene i Moab» treffer, medan «Moab-sletta» gjer det til ei slette og kan blandast med עַרְבֹת מוֹאָב.",
         "alternative": false
       }
     ]

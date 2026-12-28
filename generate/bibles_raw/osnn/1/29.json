@@ -89,13 +89,20 @@
     "bookId": 1,
     "chapterId": 29,
     "verseId": 12,
-    "text": "Jakob fortalde Rakel at han var bror til far hennar, og at han var son til Rebekka. Ho sprang av stad og fortalde det til far sin.",
+    "text": "Jakob fortalde Rakel at han var ein slektning av far hennar, og at han var son til Rebekka. Ho sprang av stad og fortalde det til far sin.",
     "versions": [
       {
         "text": "Jakob fortalde Rakel at han var slektning av far hennar, son til Rebekka. Ho sprang av stad og fortalde det til far sin.",
         "type": "error",
         "severity": "major",
         "explanation": "Det hebraiske 'אֲחִי אָבִיהָ' tyder 'bror til far hennar' (dvs. farbror), ikkje berre 'slektning av far hennar'. Jakob kalla seg bror (אָח) til Laban, som var eit nært slektsord. Omsetjinga bør reflektera dette meir presist."
+      },
+      {
+        "text": "Jakob fortalde Rakel at han var bror til far hennar, og at han var son til Rebekka. Ho sprang av stad og fortalde det til far sin.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«ein slektning av far hennar» gjev att den vide tydinga av «אח», medan «bror til far hennar» gjer Jakob til noko han ikkje er.",
+        "alternative": false
       }
     ]
   },
@@ -127,7 +134,7 @@
     "bookId": 1,
     "chapterId": 29,
     "verseId": 17,
-    "text": "Lea hadde veike augo, men Rakel var vakker både i kropp og andlet.",
+    "text": "Lea hadde milde augo, men Rakel var vakker av skapnad og utsjånad.",
     "versions": [
       {
         "text": "Lea hadde milde augo, men Rakel var vakker både i skapnad og andlet.",
@@ -138,6 +145,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'יְפַת־תֹּאַר' tyder vakker i figur/kropp, og 'יְפַת מַרְאֶה' tyder vakker å sjå på/i ansikt. 'Skapnad' kan fungera, men 'kropp' er meir direkte og lettare å forstå for moderne lesarar. 'Andlet' er korrekt nynorsk, men 'ansikt' er meir daglegdags og lettlese."
+      },
+      {
+        "text": "Lea hadde veike augo, men Rakel var vakker både i kropp og andlet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«vakker av skapnad og utsjånad» gjev att begge ledda nøyaktig, medan «andlet» snevrar inn «מראה», som gjeld heile utsjånaden.",
+        "alternative": false
       }
     ]
   },
@@ -160,7 +174,16 @@
     "bookId": 1,
     "chapterId": 29,
     "verseId": 19,
-    "text": "Laban svara: «Det er betre at eg gjev henne til deg enn til ein framand mann. Bli verande hos meg!»"
+    "text": "Laban svara: «Det er betre at eg gjev henne til deg enn til ein annan mann. Bli hos meg!»",
+    "versions": [
+      {
+        "text": "Laban svara: «Det er betre at eg gjev henne til deg enn til ein framand mann. Bli verande hos meg!»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«אחר» tyder «annan», så «ein annan mann» er rett, medan «ein framand mann» legg til ein tanke om framand som ikkje står der.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,

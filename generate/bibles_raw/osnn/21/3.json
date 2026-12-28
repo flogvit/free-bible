@@ -9,7 +9,16 @@
     "bookId": 21,
     "chapterId": 3,
     "verseId": 2,
-    "text": "Det er ei tid for å fødast og ei tid for å døy, ei tid for å planta og ei tid for å rykkja opp det som er planta."
+    "text": "Det er ei tid for å føda og ei tid for å døy, ei tid for å planta og ei tid for å rykkja opp det som er planta.",
+    "versions": [
+      {
+        "text": "Det er ei tid for å fødast og ei tid for å døy, ei tid for å planta og ei tid for å rykkja opp det som er planta.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Hebraisk «lāledet» er aktiv og tyder «å føda», medan «fødast» gjer verbet passivt og flyttar meininga frå mora til barnet.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 21,
@@ -51,11 +60,18 @@
     "bookId": 21,
     "chapterId": 3,
     "verseId": 9,
-    "text": "Kva vinning har den som arbeider, av alt sitt strev?",
+    "text": "Kva vinning har den som arbeider, av det han strevar med?",
     "versions": [
       {
         "text": "Kva vinning har den som arbeider av alt sitt strev?",
         "explanation": "Det manglar eit komma for å gjera setninga meir lesbar og grammatisk korrekt. Preposisjonsfrasen 'av alt sitt strev' bør skiljast ut."
+      },
+      {
+        "text": "Kva vinning har den som arbeider, av alt sitt strev?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«av det han strevar med» følgjer den hebraiske relativsetninga, medan «alt» i «av alt sitt strev» ikkje står i grunnteksten.",
+        "alternative": false
       }
     ]
   },
@@ -163,11 +179,18 @@
     "bookId": 21,
     "chapterId": 3,
     "verseId": 21,
-    "text": "Kven veit om anden til mennesket stig opp, og om anden til dyret fer ned til jorda?",
+    "text": "Kven veit om anden til menneska stig opp, og om anden til dyra fer ned til jorda?",
     "versions": [
       {
         "text": "Kven veit om menneskeanden stig opp og dyreanden fer ned til jorda?",
         "explanation": "Den hebraiske teksten har ein parallell struktur med 'רוּחַ בְּנֵי הָאָדָם' og 'רוּחַ הַבְּהֵמָה'. Ei meir eksplisitt parallell formulering med 'anden til' gjev betre rytme for munnleg lesing og framhevar den retoriske strukturen i verset."
+      },
+      {
+        "text": "Kven veit om anden til mennesket stig opp, og om anden til dyret fer ned til jorda?",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«mennesket»/«dyret» og «menneska»/«dyra» er begge generiske og gjev same meining, for grunnteksten har fleirtal i «benê hā'ādām» og kollektivt eintal i «habbehēmâ».",
+        "alternative": true
       }
     ]
   },

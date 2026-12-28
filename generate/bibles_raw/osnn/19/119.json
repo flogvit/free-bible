@@ -3,7 +3,16 @@
     "bookId": 19,
     "chapterId": 119,
     "verseId": 1,
-    "text": "Sæle er dei som er ulastelege i si ferd, dei som vandrar i Herrens lov."
+    "text": "Sæle er dei som er ulastelege på sin veg, dei som vandrar i Herrens lov.",
+    "versions": [
+      {
+        "text": "Sæle er dei som er ulastelege i si ferd, dei som vandrar i Herrens lov.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«i si ferd» og «på sin veg» gjev begge att דרך som livsferd, og begge er god nynorsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -21,13 +30,20 @@
     "bookId": 19,
     "chapterId": 119,
     "verseId": 4,
-    "text": "Du har gjeve dine påbod, at vi skal halda dei nøye.",
+    "text": "Du har sjølv gjeve påboda dine for at dei skal haldast nøye.",
     "versions": [
       {
         "text": "Du har gjeve oss dine bod, så vi skal halda dei nøye.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske פִקֻּדֶיךָ (piqqudekha) betyr 'dine påbod/forskrifter' – eit spesifikt omgrep i Salme 119, ulikt det meir generelle mitsvot (bod). Dessutan er 'oss' ikkje i originalteksten, som berre seier 'du har bode dine påbod å haldast nøye'."
+      },
+      {
+        "text": "Du har gjeve dine påbod, at vi skal halda dei nøye.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Endringa er god, men kommaet før «for at» skal bort.",
+        "alternative": false
       }
     ]
   },
@@ -79,13 +95,31 @@
     "bookId": 19,
     "chapterId": 119,
     "verseId": 10,
-    "text": "Av heile mitt hjarte søkjer eg deg, lat meg ikkje villast bort frå dine bod."
+    "text": "Av heile mitt hjarte søkjer eg deg, lat meg ikkje villa meg bort frå dine bod.",
+    "versions": [
+      {
+        "text": "Av heile mitt hjarte søkjer eg deg, lat meg ikkje villast bort frå dine bod.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«villast bort» og «villa meg bort» gjev same meininga av תשגני, og skilnaden er berre stilistisk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
     "chapterId": 119,
     "verseId": 11,
-    "text": "Eg gøymer ditt ord i hjartet mitt, så eg ikkje skal synda mot deg."
+    "text": "I hjartet mitt har eg gøymt ditt ord, så eg ikkje skal synda mot deg.",
+    "versions": [
+      {
+        "text": "Eg gøymer ditt ord i hjartet mitt, så eg ikkje skal synda mot deg.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«har eg gøymt» svarar til perfektum צפנתי, medan «gøymer» flyttar handlinga til notid.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -127,7 +161,16 @@
     "bookId": 19,
     "chapterId": 119,
     "verseId": 18,
-    "text": "Opna auga mine, så eg kan sjå dei underfulle ting i di lov."
+    "text": "Opna auga mine, så eg kan sjå underfulle ting i di lov.",
+    "versions": [
+      {
+        "text": "Opna auga mine, så eg kan sjå dei underfulle ting i di lov.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "נפלאות er ubestemt som «underfulle ting», medan «dei underfulle ting» manglar den vanlege dobbelte bestemminga.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -207,13 +250,20 @@
     "bookId": 19,
     "chapterId": 119,
     "verseId": 29,
-    "text": "Hald løgnvegen borte frå meg, og gjev meg nåde gjennom di lov.",
+    "text": "Ta løgnvegen bort frå meg, og gjev meg di lov i nåde.",
     "versions": [
       {
         "text": "Hald løgnens veg borte frå meg, og gjev meg nåde gjennom di lov.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "«Løgn» er hokjønn på nynorsk, så hankjønnsforma «løgnens» i «løgnens veg» er feil. «Løgnvegen» svarar til «løgnveg» elles i salmen.",
+        "alternative": false
+      },
+      {
+        "text": "Hald løgnvegen borte frå meg, og gjev meg nåde gjennom di lov.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Ta bort» svarar til הסר, og «gjev meg di lov i nåde» har lova som gåva, medan «gjennom di lov» gjer henne til middel.",
         "alternative": false
       }
     ]
@@ -290,7 +340,16 @@
     "bookId": 19,
     "chapterId": 119,
     "verseId": 40,
-    "text": "Sjå, eg lengtar etter dine bod, gjev meg liv i di rettferd."
+    "text": "Sjå, eg lengtar etter dine påbod, gjev meg liv i di rettferd.",
+    "versions": [
+      {
+        "text": "Sjå, eg lengtar etter dine bod, gjev meg liv i di rettferd.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«påbod» er meir presist for פקודים, medan «bod» fell saman med ordet for מצוות.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -308,11 +367,18 @@
     "bookId": 19,
     "chapterId": 119,
     "verseId": 43,
-    "text": "Ta ikkje sanningsordet heilt frå min munn, for eg ventar på dine domar.",
+    "text": "Riv ikkje sanningsordet heilt bort frå munnen min, for eg set mi von til dine domar.",
     "versions": [
       {
         "text": "Ta ikkje sanningsordet heilt frå min munn, for eg ventar på dine lover.",
         "explanation": "Det hebraiske מִשְׁפָּטֶךָ betyr 'dine domar/rettsavgjerder', ikkje 'lover'. Dette er ein viktig nyanse i Salme 119 der ulike hebraiske ord skil mellom lover, forskrifter, domar osv."
+      },
+      {
+        "text": "Ta ikkje sanningsordet heilt frå min munn, for eg ventar på dine domar.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Riv» og «set mi von til» gjev att תצל og יחלתי meir presist enn «Ta» og «ventar på».",
+        "alternative": true
       }
     ]
   },
@@ -350,7 +416,16 @@
     "bookId": 19,
     "chapterId": 119,
     "verseId": 49,
-    "text": "Kom i hug ordet til din tenar, det du har gjeve meg å vona på."
+    "text": "Kom i hug ditt ord til din tenar, det du har gjeve meg å vona på.",
+    "versions": [
+      {
+        "text": "Kom i hug ordet til din tenar, det du har gjeve meg å vona på.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«ditt ord til din tenar» gjer det klart kven som talar, medan «ordet til din tenar» kan lesast som tenaren sitt ord.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -450,7 +525,16 @@
     "bookId": 19,
     "chapterId": 119,
     "verseId": 63,
-    "text": "Eg er ein ven med alle som fryktar deg, med dei som held forskriftene dine."
+    "text": "Eg er ven med alle som fryktar deg, og med dei som held påboda dine.",
+    "versions": [
+      {
+        "text": "Eg er ein ven med alle som fryktar deg, med dei som held forskriftene dine.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«og med dei som held påboda» tek med ו og treffer פקודים, medan «og» fell bort i «med dei som held forskriftene».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -550,7 +634,16 @@
     "bookId": 19,
     "chapterId": 119,
     "verseId": 76,
-    "text": "Lat di miskunn vera mi trøyst, slik du har lova tenaren din."
+    "text": "Lat di miskunn vera mi trøyst, etter ordet du gav tenaren din.",
+    "versions": [
+      {
+        "text": "Lat di miskunn vera mi trøyst, slik du har lova tenaren din.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "אמרה kan vera både ord og lovnad, så «slik du har lova» og «etter ordet du gav» held begge.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -695,7 +788,16 @@
     "bookId": 19,
     "chapterId": 119,
     "verseId": 95,
-    "text": "Dei ugudelege ventar på å øydeleggja meg, men eg gjev akt på vitnemåla dine."
+    "text": "Dei ugudelege ventar på meg for å øydeleggja meg, men eg gjev akt på vitnemåla dine.",
+    "versions": [
+      {
+        "text": "Dei ugudelege ventar på å øydeleggja meg, men eg gjev akt på vitnemåla dine.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«ventar på meg for å øydeleggja meg» tek med לי og biletet av å liggja på lur, som «ventar på å øydeleggja meg» mister.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -840,7 +942,16 @@
     "bookId": 19,
     "chapterId": 119,
     "verseId": 112,
-    "text": "Eg bøyer hjartet mitt til å følgja forskriftene dine, for alltid, til enden."
+    "text": "Eg har bøygt hjartet mitt til å følgja forskriftene dine for alltid, heilt til enden.",
+    "versions": [
+      {
+        "text": "Eg bøyer hjartet mitt til å følgja forskriftene dine, for alltid, til enden.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«har bøygt» svarar til perfektum נטיתי, medan «bøyer» flyttar handlinga til notid.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -973,7 +1084,16 @@
     "bookId": 19,
     "chapterId": 119,
     "verseId": 130,
-    "text": "Når orda dine opnar seg, gjev dei lys og forstand til dei uvitande."
+    "text": "Når orda dine opnar seg, lyser dei og gjev uerfarne forstand.",
+    "versions": [
+      {
+        "text": "Når orda dine opnar seg, gjev dei lys og forstand til dei uvitande.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«lyser dei og gjev uerfarne forstand» held dei to verba frå kvarandre, medan «gjev dei lys og forstand» slår dei saman og er tvitydig.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -1061,7 +1181,16 @@
     "bookId": 19,
     "chapterId": 119,
     "verseId": 141,
-    "text": "Eg er liten og forakta, men eg gløymer ikkje påboda dine."
+    "text": "Eg er liten og forakta, men eg har ikkje gløymt påboda dine.",
+    "versions": [
+      {
+        "text": "Eg er liten og forakta, men eg gløymer ikkje påboda dine.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«har ikkje gløymt» svarar til perfektum שכחתי, medan «gløymer ikkje» skiftar tid.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -1211,7 +1340,16 @@
     "bookId": 19,
     "chapterId": 119,
     "verseId": 160,
-    "text": "Summen av ditt ord er sanning, og alle dine rettferdige lover varer til evig tid."
+    "text": "Summen av ditt ord er sanning, og alle dine rettferdige domar varer til evig tid.",
+    "versions": [
+      {
+        "text": "Summen av ditt ord er sanning, og alle dine rettferdige lover varer til evig tid.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«domar» treffer משפט meir presist enn «lover», som fell saman med ordet for תורה.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -1338,6 +1476,15 @@
     "bookId": 19,
     "chapterId": 119,
     "verseId": 176,
-    "text": "Eg har villa meg bort som ein bortkomen sau, leit etter tenaren din, for eg har ikkje gløymt boda dine."
+    "text": "Eg har fare vill som ein bortkomen sau. Leit etter tenaren din, for eg har ikkje gløymt boda dine.",
+    "versions": [
+      {
+        "text": "Eg har villa meg bort som ein bortkomen sau, leit etter tenaren din, for eg har ikkje gløymt boda dine.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«fare vill som ein bortkomen sau. Leit» er klart og ryddig, medan «villa meg bort som ein bortkomen sau, leit» tek opp att «bort» og heng setningane saman med komma.",
+        "alternative": true
+      }
+    ]
   }
 ]

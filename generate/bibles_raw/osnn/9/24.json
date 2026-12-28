@@ -9,7 +9,16 @@
     "bookId": 9,
     "chapterId": 24,
     "verseId": 2,
-    "text": "Då Saul kom tilbake etter å ha forfølgt filistrane, fekk han bod om at David var i En-Gedi-øydemarka."
+    "text": "Då Saul kom tilbake frå jakta på filistrane, fekk han bod om at David var i øydemarka ved En-Gedi.",
+    "versions": [
+      {
+        "text": "Då Saul kom tilbake etter å ha forfølgt filistrane, fekk han bod om at David var i En-Gedi-øydemarka.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«øydemarka ved En-Gedi» er naturleg nynorsk, medan samansetjinga «En-Gedi-øydemarka» er tung, og meininga er den same.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 9,
@@ -115,7 +124,7 @@
     "bookId": 9,
     "chapterId": 24,
     "verseId": 15,
-    "text": "Kven er det Israels konge har drege ut imot? Kven er det du forfølgjer? Ein daud hund! Ei einaste loppe!",
+    "text": "Kven er det Israels konge har drege ut etter? Kven er det du forfølgjer? Ein daud hund! Ei einaste loppe!",
     "versions": [
       {
         "text": "Kven er det Israels konge har drege ut imot? Kven er det du jagar? Ein daud hund! Ei einaste loppa!",
@@ -128,6 +137,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "«Ei einaste loppa» hadde substantivet i bunden form. Etter «ei einaste» skal det stå ubunden form, «loppe».",
+        "alternative": false
+      },
+      {
+        "text": "Kven er det Israels konge har drege ut imot? Kven er det du forfølgjer? Ein daud hund! Ei einaste loppe!",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«drege ut etter» svarar til אַחֲרֵי, som går att gjennom heile verset, medan «drege ut imot» endrar biletet frå forfølging til møte.",
         "alternative": false
       }
     ]

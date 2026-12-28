@@ -27,11 +27,18 @@
     "bookId": 19,
     "chapterId": 29,
     "verseId": 3,
-    "text": "Herrens røyst lyder over vatna. Herlegdomens Gud torar. Herren tonar over dei veldige vatna.",
+    "text": "Herrens røyst lyder over vatnet. Herlegdomens Gud torar. Herren er over dei veldige vassmassane.",
     "versions": [
       {
         "text": "HERRENS røyst lyder over vatna. Herlegdomens Gud torar. HERREN er over dei veldige vatna.",
         "explanation": "Den siste setninga manglar eit verb som formidlar lyden/tordenen. Hebraisk impliserer at HERREN tonar/drønnar over vatna, ikkje berre 'er' der."
+      },
+      {
+        "text": "Herrens røyst lyder over vatna. Herlegdomens Gud torar. Herren tonar over dei veldige vatna.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Siste lina har ikkje noko verb på hebraisk, så «tonar» legg til ein lyd som ikkje står der, medan «er over dei veldige vassmassane» berre seier kvar Herren er.",
+        "alternative": false
       }
     ]
   },
@@ -97,11 +104,18 @@
     "bookId": 19,
     "chapterId": 29,
     "verseId": 9,
-    "text": "Herrens røyst får hindene til å kalva og riv lauvet av skogane. Og i tempelet hans seier alt: «Ære!»",
+    "text": "Herrens røyst får hindene til å kalva og ribbar skogane. Og i tempelet hans seier alt: «Ære!»",
     "versions": [
       {
         "text": "HERRENS røyst får hindene til å kalva og riv lauvet av skogane. I hans tempel ropar alle: «Ære!»",
         "explanation": "Hebraisk כֻּלּוֹ ('alt') refererer til alt i tempelet, ikkje berre personar. 'Seier' er nærmare אֹמֵר enn 'ropar'. Biletet er at heile skaparverket i tempelet forkynner Guds ære."
+      },
+      {
+        "text": "Herrens røyst får hindene til å kalva og riv lauvet av skogane. Og i tempelet hans seier alt: «Ære!»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Verbet tyder å gjera berr, og «ribbar skogane» seier nett det, medan «riv lauvet av» legg til eit lauv som ikkje er nemnt.",
+        "alternative": false
       }
     ]
   },

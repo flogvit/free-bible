@@ -15,11 +15,18 @@
     "bookId": 66,
     "chapterId": 16,
     "verseId": 3,
-    "text": "Den andre engelen tømde skåla si ut i havet. Då vart det til blod, som blodet av ein daud, og alt liv i havet døydde.",
+    "text": "Den andre engelen tømde skåla si ut i havet. Då vart det til blod, som blodet av ein daud, og alt levande i havet døydde.",
     "versions": [
       {
         "text": "Den andre engelen tømde skåla si ut i havet. Då vart det til blod, som av ein daud, og alt liv i havet døydde.",
         "explanation": "Uttrykket 'αἷμα ὡς νεκροῦ' (blod som av ein død) refererer til det koagulerte, mørke blodet frå eit lik. For klarheit og betre forståing kan 'blodet' leggast til eksplisitt."
+      },
+      {
+        "text": "Den andre engelen tømde skåla si ut i havet. Då vart det til blod, som blodet av ein daud, og alt liv i havet døydde.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«alt levande» gjev att ψυχὴ ζωῆς som levande skapningar som døyr, medan «alt liv» er meir abstrakt.",
+        "alternative": true
       }
     ]
   },
@@ -27,7 +34,16 @@
     "bookId": 66,
     "chapterId": 16,
     "verseId": 4,
-    "text": "Den tredje engelen tømde skåla si ut i elvane og kjeldene. Då vart dei til blod."
+    "text": "Den tredje engelen tømde skåla si ut i elvane og vasskjeldene. Då vart dei til blod.",
+    "versions": [
+      {
+        "text": "Den tredje engelen tømde skåla si ut i elvane og kjeldene. Då vart dei til blod.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«vasskjeldene» får med τῶν ὑδάτων, som fell bort i «kjeldene».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 66,
@@ -118,11 +134,18 @@
     "bookId": 66,
     "chapterId": 16,
     "verseId": 14,
-    "text": "Dette er demoniske ånder som gjer teikn. Dei går ut til kongane over heile verda for å samla dei til krigen på den store dagen åt Gud, Den allmektige.",
+    "text": "For dei er demoniske ånder som gjer teikn, og dei går ut til kongane over heile verda for å samla dei til krigen på den store dagen åt Gud, Den allmektige.",
     "versions": [
       {
         "text": "Dette er demoniske ånder som gjer teikn. Dei går ut til kongane over heile verda for å samla dei til krigen på den store dagen til Gud, Den allmektige.",
         "explanation": "For meir naturleg nynorsk rytme i munnleg lesing kan 'til Gud' endrast til 'åt Gud', som er meir idiomatisk nynorsk."
+      },
+      {
+        "text": "Dette er demoniske ånder som gjer teikn. Dei går ut til kongane over heile verda for å samla dei til krigen på den store dagen åt Gud, Den allmektige.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For dei er» tek vare på grunngjevinga i γάρ, som er borte i «Dette er».",
+        "alternative": false
       }
     ]
   },
@@ -136,13 +159,20 @@
     "bookId": 66,
     "chapterId": 16,
     "verseId": 16,
-    "text": "Og han samla dei på den staden som på hebraisk heiter Harmageddon.",
+    "text": "Og åndene samla dei på den staden som på hebraisk heiter Harmageddon.",
     "versions": [
       {
         "text": "Og dei samla dei på den staden som på hebraisk heiter Harmageddon.",
         "type": "error",
         "severity": "major",
         "explanation": "Verbet 'συνήγαγεν' er 3. person eintal (han samla), ikkje fleirtal. Subjektet er implisitt, men det refererer truleg til Gud eller dei demoniske åndene si verksemd under Guds styring. 'Dei samla dei' er uklart og grammatisk forvirrande. 'Han samla dei' er meir korrekt."
+      },
+      {
+        "text": "Og han samla dei på den staden som på hebraisk heiter Harmageddon.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Eintalsverbet kan ha inkjekjønnsordet πνεύματα frå vers 14 som subjekt, og «åndene» gjer dette klart, medan «han» lett blir lesen som han som talar i vers 15.",
+        "alternative": true
       }
     ]
   },

@@ -54,7 +54,16 @@
     "bookId": 18,
     "chapterId": 19,
     "verseId": 7,
-    "text": "Sjå, eg ropar om vald, men får ikkje svar; eg ropar om hjelp, men det finst ingen rettferd."
+    "text": "Sjå, eg ropar 'Vald!', men får ikkje svar; eg ropar om hjelp, men det finst ingen rettferd.",
+    "versions": [
+      {
+        "text": "Sjå, eg ropar om vald, men får ikkje svar; eg ropar om hjelp, men det finst ingen rettferd.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«ropar 'Vald!'» gjev att sjølve naudropet, medan «ropar om vald» ved sida av «ropar om hjelp» kan lesast som at han bed om vald.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -90,7 +99,16 @@
     "bookId": 18,
     "chapterId": 19,
     "verseId": 13,
-    "text": "Brørne mine har han drive langt bort frå meg, og dei som kjende meg, har vorte framande for meg."
+    "text": "Brørne mine har han ført langt bort frå meg, og dei som kjende meg, har vorte heilt framande for meg.",
+    "versions": [
+      {
+        "text": "Brørne mine har han drive langt bort frå meg, og dei som kjende meg, har vorte framande for meg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«heilt framande» får med den forsterkande אַךְ, som fell bort i berre «framande».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -128,7 +146,16 @@
     "bookId": 18,
     "chapterId": 19,
     "verseId": 18,
-    "text": "Sjølv småborn foraktar meg; når eg reiser meg, talar dei imot meg."
+    "text": "Sjølv smågutar foraktar meg; reiser eg meg, snakkar dei imot meg.",
+    "versions": [
+      {
+        "text": "Sjølv småborn foraktar meg; når eg reiser meg, talar dei imot meg.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «småborn» og «smågutar» dekkjer עֲוִילִים, og «talar dei imot meg» og «snakkar dei imot meg» seier det same.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -170,7 +197,16 @@
     "bookId": 18,
     "chapterId": 19,
     "verseId": 23,
-    "text": "Å, om berre orda mine vart skrivne ned! Om dei berre vart skrivne i ei bok!"
+    "text": "Å, om berre orda mine vart skrivne ned! Om dei berre vart rissa inn i ei bok!",
+    "versions": [
+      {
+        "text": "Å, om berre orda mine vart skrivne ned! Om dei berre vart skrivne i ei bok!",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«rissa inn» gjev att וְיֻחָקוּ, medan «skrivne» to gonger viskar ut skilnaden mellom dei to verba.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -203,11 +239,18 @@
     "bookId": 18,
     "chapterId": 19,
     "verseId": 26,
-    "text": "Og etter at huda mi er øydelagd, skal eg utan kjøt skoda Gud.",
+    "text": "Og etter at huda mi slik er slegen sund, skal eg ut frå kjøtet mitt skoda Gud.",
     "versions": [
       {
         "text": "Og etter at huda mi er øydelagd, skal eg i mitt kjøt skoda Gud.",
         "explanation": "Det hebraiske 'מִבְּשָׂרִי' kan tolkast anten som 'frå kjøtet mitt' (i kroppsleg form) eller 'utan kjøt' (etter døden). Dette er ein omdiskutert tekst, men preposisjonen 'מִן' kan tyda 'frå/ut av' i tydinga 'skild frå'. Mange meiner dette peikar mot ei von om å sjå Gud etter døden, utan kropp. Ei fotnote kunne vera nyttig her."
+      },
+      {
+        "text": "Og etter at huda mi er øydelagd, skal eg utan kjøt skoda Gud.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Innhaldet er rett, men «slegen» høver med boka elles, og «ut frå» er klårare enn berre «frå».",
+        "alternative": false
       }
     ]
   },

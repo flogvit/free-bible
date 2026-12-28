@@ -9,7 +9,16 @@
     "bookId": 66,
     "chapterId": 21,
     "verseId": 2,
-    "text": "Og eg såg den heilage byen, det nye Jerusalem, koma ned frå himmelen, frå Gud, gjord i stand som ei brur som er pynta for sin brudgom."
+    "text": "Og eg såg den heilage byen, det nye Jerusalem, koma ned frå himmelen, frå Gud, gjord i stand som ei brur som er pynta for mannen sin.",
+    "versions": [
+      {
+        "text": "Og eg såg den heilage byen, det nye Jerusalem, koma ned frå himmelen, frå Gud, gjord i stand som ei brur som er pynta for sin brudgom.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«mannen sin» gjev att ἀνδρὶ αὐτῆς direkte og har naturleg etterstilt eigedomsord, medan «sin brudgom» tolkar ordet og har tyngre ordstilling.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 66,
@@ -29,13 +38,20 @@
     "bookId": 66,
     "chapterId": 21,
     "verseId": 4,
-    "text": "Han skal tørka kvar tåre frå auga deira, og døden skal ikkje vera meir. Heller ikkje sorg eller skrik eller pine skal vera meir. For det som ein gong var, er borte.»",
+    "text": "Han skal tørka kvar tåre frå auga deira, og døden skal ikkje vera meir. Korkje sorg eller skrik eller pine skal vera meir. Det som var før, er borte.»",
     "versions": [
       {
         "text": "Han skal tørka kvar tåre frå auga deira, og døden skal ikkje vera meir, og ikkje sorg eller skrik eller pine skal vera meir. For det som ein gong var, er borte.»",
         "type": "grammar",
         "severity": "minor",
         "explanation": "'og ikkje sorg eller skrik eller pine' er litt klønete. 'Heller ikkje sorg eller skrik eller pine' gjev betre flyt og svarar betre til den greske konstruksjonen med οὔτε...οὔτε...οὔτε."
+      },
+      {
+        "text": "Han skal tørka kvar tåre frå auga deira, og døden skal ikkje vera meir. Heller ikkje sorg eller skrik eller pine skal vera meir. For det som ein gong var, er borte.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For» i «For det som ein gong var» står ikkje i grunnteksten, medan «Det som var før, er borte» følgjer han, og «Korkje … eller» er god nynorsk for οὔτε.",
+        "alternative": false
       }
     ]
   },
@@ -120,7 +136,16 @@
     "bookId": 66,
     "chapterId": 21,
     "verseId": 14,
-    "text": "Bymuren hadde tolv grunnsteinar, og på dei stod namna på dei tolv apostlane til Lammet."
+    "text": "Bymuren hadde tolv grunnsteinar, og på dei stod dei tolv namna på Lammets tolv apostlar.",
+    "versions": [
+      {
+        "text": "Bymuren hadde tolv grunnsteinar, og på dei stod namna på dei tolv apostlane til Lammet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«dei tolv namna» tek vare på δώδεκα ὀνόματα, medan berre «namna» mistar talet.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 66,
@@ -157,7 +182,16 @@
     "bookId": 66,
     "chapterId": 21,
     "verseId": 18,
-    "text": "Muren var bygd av jaspis, og byen var av reint gull, lik klårt glas."
+    "text": "Muren var bygd av jaspis, og byen var av reint gull, likt reint glas.",
+    "versions": [
+      {
+        "text": "Muren var bygd av jaspis, og byen var av reint gull, lik klårt glas.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«likt reint glas» knyter ὅμοιον til gullet og held oppe gjentakinga av καθαρός, medan «lik» flyttar samanlikninga til byen.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 66,

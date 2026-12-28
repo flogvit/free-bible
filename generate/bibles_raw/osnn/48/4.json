@@ -3,7 +3,16 @@
     "bookId": 48,
     "chapterId": 4,
     "verseId": 1,
-    "text": "Det eg meiner er dette: Så lenge arvingen er eit barn, er det ingen skilnad mellom han og ein slave, endå han er herre over alt."
+    "text": "Eg meiner dette: Så lenge arvingen er umyndig, er det ingen skilnad på han og ein slave, endå han er herre over alt.",
+    "versions": [
+      {
+        "text": "Det eg meiner er dette: Så lenge arvingen er eit barn, er det ingen skilnad mellom han og ein slave, endå han er herre over alt.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Eg meiner dette» er beint og rett, og «umyndig» høver betre om arvingen enn «eit barn», medan «Det eg meiner er dette» manglar komma.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 48,
@@ -55,17 +64,33 @@
     "bookId": 48,
     "chapterId": 4,
     "verseId": 7,
-    "text": "Difor er du ikkje lenger slave, men son. Og er du son, då er du òg arving gjennom Gud."
+    "text": "Så er du ikkje lenger slave, men son. Og er du son, då er du òg arving gjennom Gud.",
+    "versions": [
+      {
+        "text": "Difor er du ikkje lenger slave, men son. Og er du son, då er du òg arving gjennom Gud.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «Difor» og «Så» gjev att følgja i ὥστε, og resten er likt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 48,
     "chapterId": 4,
     "verseId": 8,
-    "text": "Den gongen, då de ikkje kjende Gud, var de slavar under det som av naturen ikkje er gudar.",
+    "text": "Men den gongen, då de ikkje kjende Gud, var de slavar under dei som av natur ikkje er gudar.",
     "versions": [
       {
         "text": "Den gongen, då de ikkje kjende Gud, var de slavar under gudar som ikkje verkeleg er gudar.",
         "explanation": "Gresk 'φύσει' (av naturen) er ein viktig teologisk presisering som viser at desse gudane manglar guddomeleg natur. Omsetjinga 'ikkje verkeleg er gudar' er akseptabel, men 'av naturen' er meir presis."
+      },
+      {
+        "text": "Den gongen, då de ikkje kjende Gud, var de slavar under det som av naturen ikkje er gudar.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Men den gongen» tek vare på motsetnaden i Ἀλλά, som fell bort i «Den gongen».",
+        "alternative": false
       }
     ]
   },
@@ -91,7 +116,16 @@
     "bookId": 48,
     "chapterId": 4,
     "verseId": 12,
-    "text": "Eg bed dykk, sysken: Ver som eg, for eg har vorte som dykk. De har ikkje gjort meg nokon urett."
+    "text": "Eg bed dykk, sysken: Vert som eg, for eg har òg vorte som de. De har ikkje gjort meg nokon urett.",
+    "versions": [
+      {
+        "text": "Eg bed dykk, sysken: Ver som eg, for eg har vorte som dykk. De har ikkje gjort meg nokon urett.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«for eg har òg vorte som de» får med «òg» i κἀγώ, som manglar i «for eg har vorte som dykk».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 48,
@@ -121,7 +155,16 @@
     "bookId": 48,
     "chapterId": 4,
     "verseId": 16,
-    "text": "Har eg no vorte fienden dykkar fordi eg seier dykk sanninga?"
+    "text": "Har eg altså vorte fienden dykkar fordi eg seier dykk sanninga?",
+    "versions": [
+      {
+        "text": "Har eg no vorte fienden dykkar fordi eg seier dykk sanninga?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«altså» gjev att slutninga i ὥστε, medan «no» legg til eit tidsord og mistar følgja.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 48,
@@ -153,11 +196,18 @@
     "bookId": 48,
     "chapterId": 4,
     "verseId": 19,
-    "text": "Mine born, som eg på nytt har fødselsrier med til Kristus har fått skapnad i dykk!",
+    "text": "Mine born, som eg på nytt har fødselsrier for, heilt til Kristus har fått skapnad i dykk!",
     "versions": [
       {
         "text": "Mine born, som eg på nytt må føda med smerte til Kristus har fått skapnad i dykk!",
         "explanation": "Gresk 'ὠδίνω' tyder spesifikt 'ha fødselsrier/rivetak', ikkje berre 'føda med smerte'. Biletet er at Paulus gjennomgår fødselsrier på nytt - ikkje at han føder dei, men at han har rier for dei."
+      },
+      {
+        "text": "Mine born, som eg på nytt har fødselsrier med til Kristus har fått skapnad i dykk!",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«fødselsrier for, heilt til Kristus» er klårt og lettlese, medan «fødselsrier med til Kristus» er klossete og lett å lesa feil.",
+        "alternative": true
       }
     ]
   },
@@ -177,13 +227,31 @@
     "bookId": 48,
     "chapterId": 4,
     "verseId": 22,
-    "text": "Det står skrive at Abraham hadde to søner, éin med slavekvinna og éin med den frie kvinna."
+    "text": "For det står skrive at Abraham hadde to søner, éin med slavekvinna og éin med den frie kvinna.",
+    "versions": [
+      {
+        "text": "Det står skrive at Abraham hadde to søner, éin med slavekvinna og éin med den frie kvinna.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For det står skrive» tek med grunngjevinga i γάρ, som manglar i «Det står skrive».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 48,
     "chapterId": 4,
     "verseId": 23,
-    "text": "Sonen med slavekvinna vart fødd etter kjøtet, men sonen med den frie kvinna vart fødd på grunn av lovnaden."
+    "text": "Men sonen med slavekvinna vart fødd etter kjøtet, medan sonen med den frie kvinna vart fødd i kraft av lovnaden.",
+    "versions": [
+      {
+        "text": "Sonen med slavekvinna vart fødd etter kjøtet, men sonen med den frie kvinna vart fødd på grunn av lovnaden.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Men» gjev att ἀλλά, og «i kraft av lovnaden» treffer διά betre enn «på grunn av lovnaden».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 48,
@@ -195,7 +263,7 @@
     "bookId": 48,
     "chapterId": 4,
     "verseId": 25,
-    "text": "For Hagar er eit namn for Sinai-fjellet i Arabia, og det svarar til det noverande Jerusalem, for det lever i slaveri saman med borna sine.",
+    "text": "Hagar er Sinai-fjellet i Arabia og svarar til det noverande Jerusalem, for byen lever i slaveri saman med borna sine.",
     "versions": [
       {
         "text": "Hagar står for Sinai-fjellet i Arabia og svarar til det noverande Jerusalem, for det lever i slaveri saman med borna sine.",
@@ -206,6 +274,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "Gresk 'δέ' er her ein konnektiv som knyter saman argumentet, ikkje ein tidsmarkør. 'No' (noverande tid) kan skapa forvirring med 'det noverande Jerusalem' seinare i same verset. 'For' gjev betre logisk samanheng med førre vers."
+      },
+      {
+        "text": "For Hagar er eit namn for Sinai-fjellet i Arabia, og det svarar til det noverande Jerusalem, for det lever i slaveri saman med borna sine.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Hagar er Sinai-fjellet» følgjer grunnteksten, medan «eit namn for» er lagt til og «For» ikkje svarar til δέ.",
+        "alternative": false
       }
     ]
   },
@@ -219,7 +294,7 @@
     "bookId": 48,
     "chapterId": 4,
     "verseId": 27,
-    "text": "For det står skrive: «Gled deg, du barnlause som ikkje føder! Bryt ut i jubelrop, du som ikkje har fødselsrier! For ho som var forlaten, har fleire born enn ho som har mannen.»",
+    "text": "For det står skrive: «Gled deg, du barnlause som ikkje føder! Bryt ut i jubelrop, du som ikkje har fødselsrier! For ho som er forlaten, har fleire born enn ho som har mann.»",
     "versions": [
       {
         "text": "For det står skrive: Gled deg, du barnlause som ikkje føder! Bryt ut i jubelrop, du som ikkje har fødselsrier! For den einsame kvinna har fleire born enn ho som har mannen.",
@@ -232,6 +307,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "Skriftsitatet frå «Gled deg» til «som har mannen» mangla hermeteikn både framfor og etter.",
+        "alternative": false
+      },
+      {
+        "text": "For det står skrive: «Gled deg, du barnlause som ikkje føder! Bryt ut i jubelrop, du som ikkje har fødselsrier! For ho som var forlaten, har fleire born enn ho som har mannen.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«ho som er forlaten» står i same tid som «har», medan «var forlaten» legg inn ei fortid som grunnteksten ikkje har.",
         "alternative": false
       }
     ]

@@ -33,13 +33,20 @@
     "bookId": 46,
     "chapterId": 14,
     "verseId": 5,
-    "text": "Eg ville gjerne at de alle tala i tunger, men heller at de tala profetisk. Den som talar profetisk, er større enn den som talar i tunger – om han ikkje òg tyder det, så forsamlinga kan bli oppbygd.",
+    "text": "Eg ville gjerne at de alle tala i tunger, men endå heller at de tala profetisk. Den som talar profetisk, er større enn den som talar i tunger – om han ikkje òg tyder det, så forsamlinga kan bli oppbygd.",
     "versions": [
       {
         "text": "Eg ville gjerne at de alle tala i tunger, men heller at de tala profetisk. Den som talar profetisk, er større enn den som talar i tunger, om ikkje den som talar i tunger òg tyder det, så forsamlinga kan bli oppbygd.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Den greske teksten har ikkje 'den som talar i tunger' gjenteke i unntakssetjinga. Det er underforstått. Den noverande versjonen er litt tung med gjentakinga. 'om han ikkje òg tyder det' er enklare og meir naturleg."
+      },
+      {
+        "text": "Eg ville gjerne at de alle tala i tunger, men heller at de tala profetisk. Den som talar profetisk, er større enn den som talar i tunger – om han ikkje òg tyder det, så forsamlinga kan bli oppbygd.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«endå heller» får fram at μᾶλλον δέ er ei stiging der begge ønska står ved lag, medan «men heller» lett kan lesast som at det første blir trekt tilbake.",
+        "alternative": true
       }
     ]
   },
@@ -67,11 +74,18 @@
     "bookId": 46,
     "chapterId": 14,
     "verseId": 8,
-    "text": "Og om ein trompet gjev ein utydleg lyd, kven vil då gjera seg klar til strid?",
+    "text": "For om ein trompet gjev ein utydeleg lyd, kven gjer seg då klar til strid?",
     "versions": [
       {
         "text": "Og om ein trompet gjev ein utydelig lyd, kven vil då gjera seg klar til strid?",
         "explanation": "Stavefeil: 'utydelig' skal vera 'utydleg' på nynorsk."
+      },
+      {
+        "text": "Og om ein trompet gjev ein utydleg lyd, kven vil då gjera seg klar til strid?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For om» tek vare på grunngjevinga i καὶ γάρ, medan «Og om» mistar ho, og «utydleg» er dessutan feil skrivemåte for «utydeleg».",
+        "alternative": false
       }
     ]
   },
@@ -100,7 +114,16 @@
     "bookId": 46,
     "chapterId": 14,
     "verseId": 11,
-    "text": "Men om eg ikkje forstår meininga med språket, blir eg ein framand for den som talar, og den som talar, blir ein framand for meg."
+    "text": "Om eg då ikkje forstår meininga med språket, blir eg ein framand for den som talar, og den som talar, blir ein framand for meg.",
+    "versions": [
+      {
+        "text": "Men om eg ikkje forstår meininga med språket, blir eg ein framand for den som talar, og den som talar, blir ein framand for meg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Om eg då ikkje» gjev att slutninga i οὖν, medan «Men om» gjer ho om til ei motsetning.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 46,
@@ -160,7 +183,16 @@
     "bookId": 46,
     "chapterId": 14,
     "verseId": 18,
-    "text": "Eg takkar Gud for at eg talar meir i tunger enn alle dykk."
+    "text": "Eg takkar Gud for at eg talar meir i tunger enn de alle.",
+    "versions": [
+      {
+        "text": "Eg takkar Gud for at eg talar meir i tunger enn alle dykk.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«enn alle dykk» og «enn de alle» seier det same, og begge pronomenformene er brukande etter «enn».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 46,
@@ -178,7 +210,16 @@
     "bookId": 46,
     "chapterId": 14,
     "verseId": 21,
-    "text": "I lova står det skrive: «Med framande tungemål og med framande lepper vil eg tala til dette folket, men ikkje eingong då vil dei høyra på meg, seier Herren.»"
+    "text": "I lova står det skrive: «Gjennom folk med framande tungemål og gjennom leppene til framande vil eg tala til dette folket, og ikkje eingong slik vil dei høyra på meg, seier Herren.»",
+    "versions": [
+      {
+        "text": "I lova står det skrive: «Med framande tungemål og med framande lepper vil eg tala til dette folket, men ikkje eingong då vil dei høyra på meg, seier Herren.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«leppene til framande» gjev att genitiven ἑτέρων, medan «framande lepper» gjer han til eit adjektiv og «men ... då» forskyv καὶ οὐδʼ οὕτως.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 46,
@@ -270,7 +311,16 @@
     "bookId": 46,
     "chapterId": 14,
     "verseId": 34,
-    "text": "Kvinnene skal teia i forsamlingane. Det er ikkje tillate for dei å tala, men dei skal underordna seg, slik lova òg seier."
+    "text": "Kvinnene skal teia i forsamlingane, for dei har ikkje lov til å tala, men skal underordna seg, slik lova òg seier.",
+    "versions": [
+      {
+        "text": "Kvinnene skal teia i forsamlingane. Det er ikkje tillate for dei å tala, men dei skal underordna seg, slik lova òg seier.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«for dei har ikkje lov til å tala» gjev att γάρ, medan den lause setninga «Det er ikkje tillate» mistar årsakssambandet.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 46,
@@ -288,13 +338,20 @@
     "bookId": 46,
     "chapterId": 14,
     "verseId": 37,
-    "text": "Om nokon meiner at han er ein profet eller åndeleg, skal han erkjenna at det eg skriv til dykk, er Herrens bod.",
+    "text": "Om nokon meiner at han er profet eller åndeleg, skal han erkjenna at det eg skriv til dykk, kjem frå Herren.",
     "versions": [
       {
         "text": "Om nokon meiner at han er ein profet eller åndeleg, skal han erkjenna at det eg skriv til dykk, er eit bod frå Herren.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'Herrens bod' er meir konsist og følgjer den greske genitivkonstruksjonen (κυρίου ἐστίν) betre enn 'eit bod frå Herren'. Det er også meir idiomatisk nynorsk."
+      },
+      {
+        "text": "Om nokon meiner at han er ein profet eller åndeleg, skal han erkjenna at det eg skriv til dykk, er Herrens bod.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«kjem frå Herren» dekkjer κυρίου ἐστίν, medan «Herrens bod» legg til eit ord som ikkje står i grunnteksten.",
+        "alternative": false
       }
     ]
   },
@@ -320,6 +377,15 @@
     "bookId": 46,
     "chapterId": 14,
     "verseId": 40,
-    "text": "Men lat alt gå sømeleg og ordentleg føre seg."
+    "text": "Men lat alt skje sømeleg og i god orden.",
+    "versions": [
+      {
+        "text": "Men lat alt gå sømeleg og ordentleg føre seg.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«i god orden» gjev att κατὰ τάξιν meir presist enn det vage «ordentleg», og «skje» er enklare enn det oppdelte «gå ... føre seg».",
+        "alternative": true
+      }
+    ]
   }
 ]

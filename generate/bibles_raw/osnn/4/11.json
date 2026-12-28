@@ -81,13 +81,20 @@
     "bookId": 4,
     "chapterId": 11,
     "verseId": 9,
-    "text": "Når dogga fall over leiren om natta, fall mannaen ned saman med henne.",
+    "text": "Når dogga kom ned over leiren om natta, kom mannaen ned saman med henne.",
     "versions": [
       {
         "text": "Når dogga fall over leiren om natta, fall mannaen saman med henne.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Det hebraiske יֵרֵד ('kom ned') indikerer ei nedoverrørsle. Å leggja til 'ned' gjer omsettinga meir presis og naturleg."
+      },
+      {
+        "text": "Når dogga fall over leiren om natta, fall mannaen ned saman med henne.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «fall … fall ned» og «kom ned … kom ned» tek vare på det gjentekne verbet i grunnteksten, og båe er god nynorsk.",
+        "alternative": true
       }
     ]
   },
@@ -101,13 +108,20 @@
     "bookId": 4,
     "chapterId": 11,
     "verseId": 11,
-    "text": "Moses sa til Herren: «Kvifor har du handla så vondt mot tenaren din? Kvifor har eg ikkje funne nåde for augo dine, sidan du legg børa med heile dette folket på meg?",
+    "text": "Moses sa til Herren: «Kvifor har du handla vondt mot tenaren din? Kvifor har eg ikkje funne nåde for augo dine, sidan du legg børa med heile dette folket på meg?",
     "versions": [
       {
         "text": "Moses sa til Herren: «Kvifor har du handla så vondt mot tenaren din? Kvifor har eg ikkje funne nåde for augo dine, sidan du legg børa med heile dette folket på meg?»",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Hermeteiknet etter «på meg?» stod for tidleg, for Moses talar vidare til og med vers 15.",
+        "alternative": false
+      },
+      {
+        "text": "Moses sa til Herren: «Kvifor har du handla så vondt mot tenaren din? Kvifor har eg ikkje funne nåde for augo dine, sidan du legg børa med heile dette folket på meg?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«handla så vondt» legg til ei forsterking som ikkje står i hebraisk, medan «handla vondt» gjev att verbet slik det står.",
         "alternative": false
       }
     ]
@@ -168,19 +182,35 @@
     "bookId": 4,
     "chapterId": 11,
     "verseId": 17,
-    "text": "Så vil eg koma ned og tala med deg der. Eg vil ta av Anden som er over deg, og leggja på dei, så dei kan bera børa med folket saman med deg, og du slepp å bera henne åleine."
+    "text": "Så vil eg koma ned og tala med deg der. Eg vil ta av Anden som er over deg, og leggja på dei. Då skal dei bera børa med folket saman med deg, så du ikkje ber henne åleine.",
+    "versions": [
+      {
+        "text": "Så vil eg koma ned og tala med deg der. Eg vil ta av Anden som er over deg, og leggja på dei, så dei kan bera børa med folket saman med deg, og du slepp å bera henne åleine.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Då skal dei bera» og «så du ikkje ber henne åleine» følgjer dei hebraiske utsegnene, medan «kan bera» og «slepp å bera» gjer dei om til høve og lette.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 4,
     "chapterId": 11,
     "verseId": 18,
-    "text": "Til folket skal du seia: Helga dykk til i morgon, så skal de få kjøt å eta. For de har gråte for øyro til Herren og sagt: Kven kan gje oss kjøt? Vi hadde det betre i Egypt! Herren skal gje dykk kjøt, og de skal eta.",
+    "text": "Til folket skal du seia: Helga dykk til i morgon, så skal de få kjøt å eta. For de har gråte for øyro til Herren og sagt: Kven kan gje oss kjøt å eta? Vi hadde det godt i Egypt! Herren skal gje dykk kjøt, og de skal eta.",
     "versions": [
       {
         "text": "Til folket skal du seia: Helga dykk til i morgon, så skal de få kjøt å eta. For de har gråte for øyro til Herren og sagt: Kven kan gje oss kjøt? Vi hadde det betre i Egypt. Herren skal gje dykk kjøt, og de skal eta.",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Mindre stilistisk forbetring: Utsegna 'Vi hadde det betre i Egypt' er eit utrop og passar betre med utropsteikn. Men det hebraiske כִּי־טוֹב לָנוּ בְּמִצְרָיִם er ein påstand, så dette er berre eit forslag."
+      },
+      {
+        "text": "Til folket skal du seia: Helga dykk til i morgon, så skal de få kjøt å eta. For de har gråte for øyro til Herren og sagt: Kven kan gje oss kjøt? Vi hadde det betre i Egypt! Herren skal gje dykk kjøt, og de skal eta.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Hebraisk seier «godt», ikkje «betre», og «kjøt å eta» tek vare på verbet for å gje mat, som fell bort i berre «kjøt».",
+        "alternative": false
       }
     ]
   },
@@ -315,6 +345,15 @@
     "bookId": 4,
     "chapterId": 11,
     "verseId": 35,
-    "text": "Frå Kibrot-Hattaava braut folket opp til Haserot, og dei vart verande i Haserot."
+    "text": "Frå Kibrot-Hattaava drog folket vidare til Haserot, og dei vart verande i Haserot.",
+    "versions": [
+      {
+        "text": "Frå Kibrot-Hattaava braut folket opp til Haserot, og dei vart verande i Haserot.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«braut folket opp til» ligg nær grunntydinga av verbet, medan «drog folket vidare til» flyt lettare, og meininga er den same.",
+        "alternative": true
+      }
+    ]
   }
 ]

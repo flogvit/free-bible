@@ -50,11 +50,18 @@
     "bookId": 9,
     "chapterId": 31,
     "verseId": 6,
-    "text": "Slik døydde Saul og dei tre sønene hans og våpensveinen hans, ja, alle mennene hans, samstundes den dagen.",
+    "text": "Slik døydde Saul og dei tre sønene hans, våpensveinen hans og alle mennene hans saman den dagen.",
     "versions": [
       {
         "text": "Slik døydde Saul og dei tre sønene hans og våpensveinen hans, ja, alle mennene hans, saman den dagen.",
         "explanation": "Ordet 'saman' bør vere 'samen' i nynorsk når det står som adverb i denne konteksten, men dette kan variere etter dialekt. Alternativt kan 'saman' behaldast om det følgjer ein bestemt nynorsknormal. Vurder konsistens i teksten."
+      },
+      {
+        "text": "Slik døydde Saul og dei tre sønene hans og våpensveinen hans, ja, alle mennene hans, samstundes den dagen.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«saman» gjev att יַחְדָּו (i lag), medan «samstundes» forskyv meininga til at dei døydde på same tid.",
+        "alternative": false
       }
     ]
   },
@@ -68,7 +75,16 @@
     "bookId": 9,
     "chapterId": 31,
     "verseId": 8,
-    "text": "Dagen etter kom filistrane for å plyndra dei falne. Då fann dei Saul og dei tre sønene hans liggjande på Gilboa-fjellet."
+    "text": "Dagen etter kom filistrane for å plyndra dei drepne. Då fann dei Saul og dei tre sønene hans, som låg falne på Gilboa-fjellet.",
+    "versions": [
+      {
+        "text": "Dagen etter kom filistrane for å plyndra dei falne. Då fann dei Saul og dei tre sønene hans liggjande på Gilboa-fjellet.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«drepne» og «som låg falne» skil חֲלָלִים frå נֹפְלִים og får med både fallet og at dei låg der, medan «liggjande» åleine mistar noko av fallet.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 9,
@@ -126,6 +142,15 @@
     "bookId": 9,
     "chapterId": 31,
     "verseId": 13,
-    "text": "Dei tok beina deira og gravla dei under tamarisktreet i Jabesj. Så fasta dei i sju dagar."
+    "text": "Dei tok knoklane deira og gravla dei under tamarisktreet i Jabesj. Så fasta dei i sju dagar.",
+    "versions": [
+      {
+        "text": "Dei tok beina deira og gravla dei under tamarisktreet i Jabesj. Så fasta dei i sju dagar.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«knoklane» gjev eintydig att עַצְמֹתֵיהֶם, medan «beina deira» lett kan lesast som føtene deira.",
+        "alternative": true
+      }
+    ]
   }
 ]

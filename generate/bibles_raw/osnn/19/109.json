@@ -23,7 +23,7 @@
     "bookId": 19,
     "chapterId": 109,
     "verseId": 3,
-    "text": "Hatefulle ord omgjev meg, og dei går til åtak på meg utan grunn.",
+    "text": "Med hatefulle ord har dei omringa meg og gått til åtak på meg utan grunn.",
     "versions": [
       {
         "text": "Hatefulle ord omgjev meg, og dei åtakar meg utan grunn.",
@@ -31,6 +31,13 @@
         "severity": "minor",
         "explanation": "Det stod «dei åtakar meg», men «åtakar» er eit substantiv (ein som går til åtak) og ikkje ei verbform. På nynorsk heiter det «går til åtak på».",
         "alternative": false
+      },
+      {
+        "text": "Hatefulle ord omgjev meg, og dei går til åtak på meg utan grunn.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Med hatefulle ord har dei omringa meg» gjer fiendane til dei som handlar, medan «Hatefulle ord omgjev meg, og dei går til åtak» lèt «dei» vise til orda og flyttar hendinga til notid.",
+        "alternative": true
       }
     ]
   },
@@ -159,7 +166,16 @@
     "bookId": 19,
     "chapterId": 109,
     "verseId": 18,
-    "text": "Han kledde seg i forbanning som ei kappe, ho trengde inn i kroppen hans som vatn, og som olje inn i beina hans."
+    "text": "Han kledde seg i forbanning som i drakta si, og ho trengde inn i kroppen hans som vatn og inn i knoklane hans som olje.",
+    "versions": [
+      {
+        "text": "Han kledde seg i forbanning som ei kappe, ho trengde inn i kroppen hans som vatn, og som olje inn i beina hans.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«som i drakta si» held på eigedomsforma i grunnteksten og «knoklane» er eintydig, medan «ei kappe» mistar «hans» og «beina» kan lesast som føtene.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -171,7 +187,16 @@
     "bookId": 19,
     "chapterId": 109,
     "verseId": 20,
-    "text": "Dette er løna frå Herren til motstandarane mine, til dei som talar vondt mot sjela mi."
+    "text": "Dette er løna frå Herren til motstandarane mine og til dei som talar vondt mot meg.",
+    "versions": [
+      {
+        "text": "Dette er løna frå Herren til motstandarane mine, til dei som talar vondt mot sjela mi.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«og til dei som talar vondt mot meg» tek med bindeordet i grunnteksten og gjev att det hebraiske ordet som person, medan «mot sjela mi» er ei klumsete ordrett omsetjing.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -249,6 +274,15 @@
     "bookId": 19,
     "chapterId": 109,
     "verseId": 31,
-    "text": "For han står ved høgre sida til den hjelpelause, for å frelsa han frå dei som dømer sjela hans."
+    "text": "For han står ved høgre sida til den hjelpelause for å frelsa han frå dei som dømer han.",
+    "versions": [
+      {
+        "text": "For han står ved høgre sida til den hjelpelause, for å frelsa han frå dei som dømer sjela hans.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«dømer han» seier naturleg at det er mennesket og livet hans som blir dømt, medan «dømer sjela hans» høyrest ut som ein dom over sjela åleine.",
+        "alternative": true
+      }
+    ]
   }
 ]

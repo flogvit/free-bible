@@ -21,19 +21,35 @@
     "bookId": 58,
     "chapterId": 5,
     "verseId": 4,
-    "text": "Ingen tek seg sjølv denne æra, men han blir kalla av Gud, slik som Aron."
+    "text": "Og ingen tek seg sjølv denne æra, men han blir kalla av Gud, slik Aron òg vart.",
+    "versions": [
+      {
+        "text": "Ingen tek seg sjølv denne æra, men han blir kalla av Gud, slik som Aron.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Og ingen» og «slik Aron òg vart» gjev att begge førekomstane av καί, medan «Ingen» og «slik som Aron» utelèt dei.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 58,
     "chapterId": 5,
     "verseId": 5,
-    "text": "Slik gav heller ikkje Kristus seg sjølv den æra å bli øvsteprest, men det var han som sa til han: «Du er Son min, eg har fødd deg i dag.»",
+    "text": "Slik gav heller ikkje Kristus seg sjølv den æra å bli øvsteprest. Det gjorde han som sa til han: «Du er Son min, eg har fødd deg i dag.»",
     "versions": [
       {
         "text": "Slik opphøgde heller ikkje Kristus seg sjølv til å bli øvsteprest, men han som sa til han: «Du er Son min, eg har fødd deg i dag.»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Gresk 'ἐδόξασεν' betyr meir presist 'herleggjorde' eller 'gav ære', ikkje 'opphøgde'. Omsetjinga 'gav seg sjølv den æra' knyter seg også betre til vers 4 som brukar 'æra' (τιμήν). I tillegg er setninga klarare med 'det var han som sa' for å markera subjektskifte."
+      },
+      {
+        "text": "Slik gav heller ikkje Kristus seg sjølv den æra å bli øvsteprest, men det var han som sa til han: «Du er Son min, eg har fødd deg i dag.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Det gjorde han som sa til han» viser klart at Gud gav æra, medan «men det var han som sa til han» lett blir lese som ei opplysning om kven som tala.",
+        "alternative": false
       }
     ]
   },

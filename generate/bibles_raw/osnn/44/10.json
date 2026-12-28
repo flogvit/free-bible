@@ -137,13 +137,31 @@
     "bookId": 44,
     "chapterId": 10,
     "verseId": 20,
-    "text": "«Stå opp, gå ned og følg med dei utan å nøla, for det er eg som har sendt dei.»"
+    "text": "«Så stå opp, gå ned og dra med dei utan å nøla, for det er eg som har sendt dei.»",
+    "versions": [
+      {
+        "text": "«Stå opp, gå ned og følg med dei utan å nøla, for det er eg som har sendt dei.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Så stå opp» tek vare på det oppmodande ἀλλά, som fell bort når setninga berre opnar med «Stå opp».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 44,
     "chapterId": 10,
     "verseId": 21,
-    "text": "Peter gjekk ned til mennene og sa: «Eg er den de leitar etter. Kva er grunnen til at de er her?»"
+    "text": "Peter gjekk ned til mennene og sa: «Sjå, det er meg de leitar etter. Kva er grunnen til at de er her?»",
+    "versions": [
+      {
+        "text": "Peter gjekk ned til mennene og sa: «Eg er den de leitar etter. Kva er grunnen til at de er her?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Sjå, det er meg» gjev att Ἰδού, medan «Eg er den» utelèt det.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 44,
@@ -161,7 +179,16 @@
     "bookId": 44,
     "chapterId": 10,
     "verseId": 24,
-    "text": "Dagen etter kom dei til Cæsarea. Kornelius venta på dei og hadde kalla saman slektningane og dei næraste venene sine."
+    "text": "Dagen etter kom han til Cæsarea. Kornelius venta på dei og hadde kalla saman slektningane og dei næraste venene sine.",
+    "versions": [
+      {
+        "text": "Dagen etter kom dei til Cæsarea. Kornelius venta på dei og hadde kalla saman slektningane og dei næraste venene sine.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Verbet εἰσῆλθεν står i eintal i denne teksten, så «kom han» er rett og «kom dei» er ei endring.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 44,
@@ -181,7 +208,16 @@
     "bookId": 44,
     "chapterId": 10,
     "verseId": 26,
-    "text": "Men Peter reiste han opp og sa: «Stå opp! Eg er òg berre eit menneske.»"
+    "text": "Men Peter reiste han opp og sa: «Stå opp! Også eg er eit menneske.»",
+    "versions": [
+      {
+        "text": "Men Peter reiste han opp og sa: «Stå opp! Eg er òg berre eit menneske.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Også eg er eit menneske» svarar til καὶ ἐγὼ αὐτός, medan «berre» er lagt til utan grunnlag i grunnteksten.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 44,
@@ -265,11 +301,18 @@
     "bookId": 44,
     "chapterId": 10,
     "verseId": 36,
-    "text": "«Dette er ordet han sende til Israels born, der han forkynte fred gjennom Jesus Kristus – han er Herre over alle.»",
+    "text": "«Dette er ordet han sende til Israels born, då han forkynte den gode bodskapen om fred gjennom Jesus Kristus – han er Herre over alle.»",
     "versions": [
       {
         "text": "«Dette er ordet han sende til Israels born då han forkynte evangeliet om fred ved Jesus Kristus – han er Herre over alle.»",
         "explanation": "Grunnteksten seier 'εὐαγγελιζόμενος εἰρήνην' (forkynte fred), ikkje 'evangeliet om fred'. Ordet 'εὐαγγελιζόμενος' er verbet 'å forkynna godt bodskap', og objektet er 'εἰρήνην' (fred). Ei meir presis omsetjing er 'forkynte fred'."
+      },
+      {
+        "text": "«Dette er ordet han sende til Israels born, der han forkynte fred gjennom Jesus Kristus – han er Herre over alle.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«forkynte den gode bodskapen om fred» får med heile εὐαγγελιζόμενος, medan «forkynte fred» mistar den gode bodskapen.",
+        "alternative": false
       }
     ]
   },
@@ -289,11 +332,18 @@
     "bookId": 44,
     "chapterId": 10,
     "verseId": 39,
-    "text": "«Vi er vitne til alt han gjorde både i jødane sitt land og i Jerusalem. Dei drap han ved å hengja han på eit tre.»",
+    "text": "«Og vi er vitne til alt han gjorde, både i jødelandet og i Jerusalem. Dei drap han ved å hengja han på eit tre.»",
     "versions": [
       {
         "text": "«Vi er vitne til alt han gjorde i jødane sitt land og i Jerusalem. Dei drap han ved å hengja han på eit tre.»",
         "explanation": "Grunnteksten har 'τε...καὶ' som tyder 'både...og'. Å leggja til 'både' gjev ein meir presis og naturleg norsk rytme."
+      },
+      {
+        "text": "«Vi er vitne til alt han gjorde både i jødane sitt land og i Jerusalem. Dei drap han ved å hengja han på eit tre.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Og vi er vitne» tek med καί, som manglar i «Vi er vitne», og «jødelandet» og «jødane sitt land» er elles jamgode.",
+        "alternative": true
       }
     ]
   },

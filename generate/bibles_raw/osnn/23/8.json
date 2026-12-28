@@ -9,13 +9,20 @@
     "bookId": 23,
     "chapterId": 8,
     "verseId": 2,
-    "text": "Og eg tok meg pålitelege vitne: presten Uria og Sakarja, son til Jeberekja.",
+    "text": "Eg kalla til meg pålitelege vitne: presten Uria og Sakarja, son til Jeberekja.",
     "versions": [
       {
         "text": "Og eg kalla pålitelege vitne: presten Uria og Sakarja, son til Jeberekja.",
         "type": "error",
         "severity": "major",
         "explanation": "Det hebraiske וְאָעִידָה לִּי betyr 'eg tok meg som vitne' eller 'eg skaffa meg vitne' (hifil av עוד). Det handlar ikkje om å 'kalla' dei, men om å ta dei til vitne. 'Tok meg' er meir presist."
+      },
+      {
+        "text": "Og eg tok meg pålitelege vitne: presten Uria og Sakarja, son til Jeberekja.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Verbet tyder å kalla nokon til vitne, og «kalla til meg» får det fram klarare og meir naturleg enn «tok meg pålitelege vitne».",
+        "alternative": true
       }
     ]
   },
@@ -125,7 +132,16 @@
     "bookId": 23,
     "chapterId": 8,
     "verseId": 13,
-    "text": "Herren over hærskarane, han skal de halda heilag. Han skal de frykta, og for han skal de skjelva."
+    "text": "Herren over hærskarane, han skal de halda heilag. Det er han de skal frykta, og det er han de skal skjelva for.",
+    "versions": [
+      {
+        "text": "Herren over hærskarane, han skal de halda heilag. Han skal de frykta, og for han skal de skjelva.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Det er han de skal frykta» gjev att det trykksterke «han» klart, medan «for han skal de skjelva» er tungt og lett å lesa feil.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 23,
@@ -161,7 +177,16 @@
     "bookId": 23,
     "chapterId": 8,
     "verseId": 18,
-    "text": "Sjå, her er eg og borna som Herren har gjeve meg. Vi er teikn og under i Israel frå Herren over hærskarane, han som bur på Sion-fjellet."
+    "text": "Sjå, her er eg og borna Herren har gjeve meg. Vi er teikn og varsel i Israel frå Herren over hærskarane, som bur på Sion-fjellet.",
+    "versions": [
+      {
+        "text": "Sjå, her er eg og borna som Herren har gjeve meg. Vi er teikn og under i Israel frå Herren over hærskarane, han som bur på Sion-fjellet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Profeten og borna er førebod om det som skal koma, så «teikn og varsel» er rett, medan «under» dreg meininga mot mirakel.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 23,

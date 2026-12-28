@@ -27,13 +27,20 @@
     "bookId": 42,
     "chapterId": 15,
     "verseId": 4,
-    "text": "«Kven av dykk som har hundre sauer og mistar éin av dei, lèt ikkje dei nittini vera att i øydemarka og går av stad og leitar etter den som er bortkomen, til han finn han?",
+    "text": "«Kven av dykk som har hundre sauer og mistar éin av dei, lèt ikkje dei nittini vera att i øydemarka og går etter den som er bortkomen, til han finn han?",
     "versions": [
       {
         "text": "«Kven av dykk som har hundre sauer og mistar éin av dei, lèt ikkje dei nittini att i øydemarka og går av stad for å leita etter den som er bortkomen, til han finn han?",
         "type": "grammar",
         "severity": "minor",
         "explanation": "'Lèt ikkje dei nittini att' er litt uvanleg; 'lèt dei nittini vera att' er meir idiomatisk nynorsk. Dessutan er 'går av stad for å leita etter' litt tungt – 'går av stad og leitar etter' er meir naturleg."
+      },
+      {
+        "text": "«Kven av dykk som har hundre sauer og mistar éin av dei, lèt ikkje dei nittini vera att i øydemarka og går av stad og leitar etter den som er bortkomen, til han finn han?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "πορεύεται ἐπί tyder «går etter», medan «går av stad og leitar etter» legg til eit leiteverb som ikkje står i grunnteksten.",
+        "alternative": false
       }
     ]
   },
@@ -47,13 +54,20 @@
     "bookId": 42,
     "chapterId": 15,
     "verseId": 6,
-    "text": "Og når han kjem heim, kallar han saman vener og grannar og seier til dei: 'Gled dykk med meg, for eg har funne sauen min som var bortkomen!'",
+    "text": "Og når han kjem heim, kallar han saman venene og grannane og seier til dei: 'Gled dykk med meg, for eg har funne sauen min som var bortkomen!'",
     "versions": [
       {
         "text": "Og når han kjem heim, kallar han saman vener og grannar og seier til dei: 'Gled dykk med meg, for eg har funne sauen min som var bortkomen!'»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Avsluttande hermeteikn (») bør ikkje stå her, sidan likninga held fram med vers 7 som er Jesus sitt ord. Hermeteikna for den ytre talen bør ikkje lukkast før likninga er ferdig."
+      },
+      {
+        "text": "Og når han kjem heim, kallar han saman vener og grannar og seier til dei: 'Gled dykk med meg, for eg har funne sauen min som var bortkomen!'",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "τοὺς φίλους καὶ τοὺς γείτονας er bunde, så «venene og grannane» er rett, medan «vener og grannar» gjer dei til ubestemte personar.",
+        "alternative": true
       }
     ]
   },
@@ -100,7 +114,7 @@
     "bookId": 42,
     "chapterId": 15,
     "verseId": 9,
-    "text": "Og når ho har funne han, kallar ho saman venninner og grannekvinner og seier: 'Gled dykk med meg, for eg har funne sølvpengen eg hadde mista!'",
+    "text": "Og når ho har funne han, kallar ho saman venninnene og grannekvinnene og seier: 'Gled dykk med meg, for eg har funne sølvpengen eg hadde mista!'",
     "versions": [
       {
         "text": "Og når ho har funne han, kallar ho saman venninner og grannekvinner og seier: 'Gled dykk med meg, for eg har funne sølvpengen eg hadde mista!'»",
@@ -112,6 +126,13 @@
         "severity": "minor",
         "explanation": "«Funne henne» hadde feil kjønn. Pronomenet viser til «sølvpengen», som er hankjønn, og skal vera «han».",
         "alternative": false
+      },
+      {
+        "text": "Og når ho har funne han, kallar ho saman venninner og grannekvinner og seier: 'Gled dykk med meg, for eg har funne sølvpengen eg hadde mista!'",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "τὰς φίλας καὶ γείτονας har bunden artikkel, og det kjem fram i «venninnene og grannekvinnene», men ikkje i «venninner og grannekvinner».",
+        "alternative": true
       }
     ]
   },
@@ -233,7 +254,16 @@
     "bookId": 42,
     "chapterId": 15,
     "verseId": 23,
-    "text": "Og hent gjøkalven og slakt han, så vi kan eta og vera glade."
+    "text": "Og hent gjøkalven, slakt han, og lat oss eta og festa.",
+    "versions": [
+      {
+        "text": "Og hent gjøkalven og slakt han, så vi kan eta og vera glade.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«lat oss eta og festa» held på oppmodinga i εὐφρανθῶμεν, medan «så vi kan eta og vera glade» gjer henne om til ei føremålssetning.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -283,13 +313,20 @@
     "bookId": 42,
     "chapterId": 15,
     "verseId": 30,
-    "text": "Men då denne sonen din kom, han som har sløst bort formuen din med horer, då slakta du gjøkalven for han!'",
+    "text": "Men då denne sonen din kom, han som har ete opp formuen din saman med horer, då slakta du gjøkalven for han!'",
     "versions": [
       {
         "text": "Men når denne sonen din kjem, han som har sløst bort formuen din med horer, då slaktar du gjøkalven for han!'",
         "type": "error",
         "severity": "major",
         "explanation": "«Når denne sonen din kjem» og «slaktar du» stod i notid, som om det galdt noko som plar henda eller skal henda. Grunnteksten har fortid og fortel om noko som alt har hendt: sonen kom, og faren slakta kalven.",
+        "alternative": false
+      },
+      {
+        "text": "Men då denne sonen din kom, han som har sløst bort formuen din med horer, då slakta du gjøkalven for han!'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«har ete opp formuen din» gjev att biletet i καταφαγών, medan «har sløst bort» byter det ut med eit blassare verb.",
         "alternative": false
       }
     ]

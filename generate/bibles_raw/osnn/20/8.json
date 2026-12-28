@@ -21,7 +21,16 @@
     "bookId": 20,
     "chapterId": 8,
     "verseId": 4,
-    "text": "Til dykk, de menn, ropar eg, mi røyst går til menneskeborn."
+    "text": "Til dykk, menneske, ropar eg, og røysta mi går ut til menneskeborn.",
+    "versions": [
+      {
+        "text": "Til dykk, de menn, ropar eg, mi røyst går til menneskeborn.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Til dykk, menneske» og «røysta mi» er naturleg nynorsk i dag, medan «de menn» og «mi røyst» er stivt og gammalmodig.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 20,
@@ -82,7 +91,16 @@
     "bookId": 20,
     "chapterId": 8,
     "verseId": 10,
-    "text": "Ta imot rettleiinga mi heller enn sølv, og kunnskap framfor det finaste gull."
+    "text": "Ta imot rettleiinga mi heller enn sølv, og kunnskap framfor utvalt gull.",
+    "versions": [
+      {
+        "text": "Ta imot rettleiinga mi heller enn sølv, og kunnskap framfor det finaste gull.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Utvalt gull» er rett, men «og ikkje sølv, og kunnskap» vert stivt og lett å lesa feil.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 20,
@@ -232,13 +250,31 @@
     "bookId": 20,
     "chapterId": 8,
     "verseId": 27,
-    "text": "Då han grunnfesta himmelen, var eg der, då han teikna ein sirkel over djupet."
+    "text": "Då han sette himmelen på plass, var eg der, då han rissa ein sirkel over djupet.",
+    "versions": [
+      {
+        "text": "Då han grunnfesta himmelen, var eg der, då han teikna ein sirkel over djupet.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«grunnfesta» og «sette på plass» dekkjer begge verbet, og både «teikna» og «rissa ein sirkel» er dekkjande.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 20,
     "chapterId": 8,
     "verseId": 28,
-    "text": "Då han feste skyene der oppe, då han gav kjeldene i djupet styrke."
+    "text": "Då han feste skyene der oppe, då kjeldene i djupet fekk styrke.",
+    "versions": [
+      {
+        "text": "Då han feste skyene der oppe, då han gav kjeldene i djupet styrke.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Siste leddet er betre, men preteritum bør vera «feste» som i 3:19.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 20,
@@ -258,11 +294,18 @@
     "bookId": 20,
     "chapterId": 8,
     "verseId": 30,
-    "text": "Då var eg hjå han som meisterbyggjar, og eg var hans glede dag etter dag, medan eg leika for hans åsyn til alle tider.",
+    "text": "Då var eg hjå han som meisterbyggjar, og eg var til glede dag etter dag og leika framfor han heile tida.",
     "versions": [
       {
         "text": "Då var eg hjå han som handverksmeister, og eg var hans glede dag etter dag, medan eg leika for hans åsyn til alle tider.",
         "explanation": "'אָמוֹן' (amon) er eit omdiskutert ord som kan tyda 'handverkar', 'arkitekt' eller 'meister'. 'Meisterbyggjar' formidlar betre den skapande rolla visdomen har i samanhengen."
+      },
+      {
+        "text": "Då var eg hjå han som meisterbyggjar, og eg var hans glede dag etter dag, medan eg leika for hans åsyn til alle tider.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har ikkje noko «hans» ved gleda, så «eg var til glede» er rettare enn «hans glede», og «framfor han» er meir naturleg enn «for hans åsyn».",
+        "alternative": false
       }
     ]
   },

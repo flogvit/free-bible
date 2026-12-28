@@ -15,7 +15,16 @@
     "bookId": 18,
     "chapterId": 21,
     "verseId": 3,
-    "text": "Ha tolmod med meg så eg får tala, og når eg har tala, kan de spotta."
+    "text": "Ha tolmod med meg, så skal eg tala, og når eg har tala, kan de spotta.",
+    "versions": [
+      {
+        "text": "Ha tolmod med meg så eg får tala, og når eg har tala, kan de spotta.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «så eg får tala» og «så skal eg tala» gjev att grunnteksten godt, og resten av verset er likt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -33,13 +42,20 @@
     "bookId": 18,
     "chapterId": 21,
     "verseId": 5,
-    "text": "Vend dykk mot meg og ver forundra, legg handa for munnen!",
+    "text": "Vend dykk mot meg, bli forferda og legg handa over munnen!",
     "versions": [
       {
         "text": "Vend dykk mot meg og bli forfærde, legg handa for munnen!",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske וְהָשַׁמּוּ (frå שׁמם) tyder 'ver forbløffa/forundra/lamslåtte', ikkje nødvendigvis 'forfærde' (som indikerer redsle). Job ber venene om å lytta og vera stille av forundring over det han seier, ikkje å bli redde."
+      },
+      {
+        "text": "Vend dykk mot meg og ver forundra, legg handa for munnen!",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«bli forferda» gjev att styrken i הָשַׁמּוּ, medan «ver forundra» er for veikt.",
+        "alternative": false
       }
     ]
   },
@@ -119,7 +135,16 @@
     "bookId": 18,
     "chapterId": 21,
     "verseId": 13,
-    "text": "Dei lever dagane sine i velstand og fer stilt ned til dødsriket."
+    "text": "Dei lever dagane sine til endes i lukke, og på ein augeblink fer dei ned til dødsriket.",
+    "versions": [
+      {
+        "text": "Dei lever dagane sine i velstand og fer stilt ned til dødsriket.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«lever dagane sine til endes» får med fullføringa i יְכַלּוּ, som manglar i «lever dagane sine i velstand», og «på ein augeblink» er nærare בְרֶגַע enn «stilt».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 18,

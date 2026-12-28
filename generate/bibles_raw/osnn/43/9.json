@@ -33,11 +33,18 @@
     "bookId": 43,
     "chapterId": 9,
     "verseId": 4,
-    "text": "Vi må gjera gjerningane til han som har sendt meg, så lenge det er dag. Natta kjem, då ingen kan arbeida.",
+    "text": "Vi må gjera gjerningane til han som har sendt meg, så lenge det er dag. Det kjem ei natt då ingen kan arbeida.",
     "versions": [
       {
         "text": "Vi må gjera gjerningane til han som har sendt meg, medan det enno er dag. Natta kjem då ingen kan arbeida.",
         "explanation": "«så lenge det er dag» er nærare det greske ἕως ἡμέρα ἐστίν enn «medan det enno er dag» (som legg til «enno» utan grunnlag i grunnteksten). I tillegg manglar det eit komma før «då ingen kan arbeida» for betre rytme ved munnleg lesing."
+      },
+      {
+        "text": "Vi må gjera gjerningane til han som har sendt meg, så lenge det er dag. Natta kjem, då ingen kan arbeida.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Det kjem ei natt då ingen kan arbeida» gjev att det ubundne νὺξ og flyt naturleg, medan «Natta kjem, då ingen» er stivt og bunde.",
+        "alternative": true
       }
     ]
   },
@@ -84,11 +91,18 @@
     "bookId": 43,
     "chapterId": 9,
     "verseId": 8,
-    "text": "Grannane og dei som før hadde sett at han var ein tiggar, sa: «Er ikkje dette han som sat og bad om pengar?»",
+    "text": "Grannane og dei som før hadde sett at han var ein tiggar, sa: «Er ikkje dette han som sat og tigga?»",
     "versions": [
       {
         "text": "Grannane og dei som før hadde sett han tigga, sa: «Er ikkje dette han som sat og bad om pengar?»",
         "explanation": "Det greske προσαίτης ἦν tyder «var ein tiggar» (substantiv), ikkje «tigga» (verb). Omsetjinga bør reflektera at teksten skildrar hans tilstand/identitet som tiggar."
+      },
+      {
+        "text": "Grannane og dei som før hadde sett at han var ein tiggar, sa: «Er ikkje dette han som sat og bad om pengar?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«sat og tigga» svarar presist til προσαιτῶν, medan «bad om pengar» legg til pengar og svekkjer tigginga.",
+        "alternative": false
       }
     ]
   },
@@ -126,13 +140,31 @@
     "bookId": 43,
     "chapterId": 9,
     "verseId": 14,
-    "text": "Det var sabbat den dagen Jesus laga leire og opna auga hans."
+    "text": "Det var sabbat den dagen Jesus laga leira og opna auga hans.",
+    "versions": [
+      {
+        "text": "Det var sabbat den dagen Jesus laga leire og opna auga hans.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«laga leira» tek vare på artikkelen i τὸν πηλὸν, medan «laga leire» er meir naturleg norsk, og meininga er den same.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
     "chapterId": 9,
     "verseId": 15,
-    "text": "Også farisearane spurde han korleis han hadde fått synet. Han sa til dei: «Han la leire på auga mine, eg vaska meg, og no ser eg.»"
+    "text": "Så spurde også farisearane han på nytt korleis han hadde fått synet. Han sa til dei: «Han la leire på auga mine, eg vaska meg, og no ser eg.»",
+    "versions": [
+      {
+        "text": "Også farisearane spurde han korleis han hadde fått synet. Han sa til dei: «Han la leire på auga mine, eg vaska meg, og no ser eg.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«på nytt» gjev att πάλιν, som manglar i «Også farisearane spurde han».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -204,7 +236,16 @@
     "bookId": 43,
     "chapterId": 9,
     "verseId": 25,
-    "text": "Han svara: «Om han er ein syndar, veit eg ikkje. Men éin ting veit eg: Eg var blind, men no ser eg.»"
+    "text": "Han svara: «Om han er ein syndar, veit eg ikkje. Éin ting veit eg: Eg var blind, men no ser eg.»",
+    "versions": [
+      {
+        "text": "Han svara: «Om han er ein syndar, veit eg ikkje. Men éin ting veit eg: Eg var blind, men no ser eg.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Éin ting veit eg» følgjer den knappe grunnteksten utan bindeord, medan «Men éin ting» gjev eit ekstra «men» rett før «men no ser eg».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -222,19 +263,35 @@
     "bookId": 43,
     "chapterId": 9,
     "verseId": 28,
-    "text": "Då skjelte dei han ut og sa: «Du er læresvein hans! Vi er læresveinar til Moses."
+    "text": "Då skjelte dei han ut og sa: «Du er læresvein hans, men vi er læresveinar til Moses.",
+    "versions": [
+      {
+        "text": "Då skjelte dei han ut og sa: «Du er læresvein hans! Vi er læresveinar til Moses.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«men vi er læresveinar til Moses» gjev att motsetnaden i ἡμεῖς δὲ, som fell bort i «Vi er læresveinar til Moses».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
     "chapterId": 9,
     "verseId": 29,
-    "text": "Vi veit at Gud har tala til Moses. Men denne mannen veit vi ikkje kvar kjem ifrå.»",
+    "text": "Vi veit at Gud har tala til Moses, men kvar denne mannen er ifrå, veit vi ikkje.»",
     "versions": [
       {
         "text": "Vi veit at Gud har tala til Moses. Men denne mannen veit vi ikkje kvar er ifrå.»",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Setninga «veit vi ikkje kvar er ifrå» manglar subjekt/verb og er grammatisk ufullstendig. Det bør vera «kvar han kjem ifrå» eller «kvar han er ifrå». Pronomenet «han» manglar."
+      },
+      {
+        "text": "Vi veit at Gud har tala til Moses. Men denne mannen veit vi ikkje kvar kjem ifrå.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«kvar denne mannen er ifrå, veit vi ikkje» er klar nynorsk, medan «denne mannen veit vi ikkje kvar kjem ifrå» har klossete setningsbygnad.",
+        "alternative": true
       }
     ]
   },
@@ -266,7 +323,16 @@
     "bookId": 43,
     "chapterId": 9,
     "verseId": 34,
-    "text": "Då sa dei til han: «Du er fødd i synd, heilt igjennom, og du vil læra oss?» Og dei kasta han ut."
+    "text": "Dei svara han: «Du er fødd i synd, heile du, og du vil læra oss?» Og dei kasta han ut.",
+    "versions": [
+      {
+        "text": "Då sa dei til han: «Du er fødd i synd, heilt igjennom, og du vil læra oss?» Og dei kasta han ut.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Dei svara han» gjev att ἀπεκρίθησαν og «heile du» svarar direkte til ὅλος, medan «Då sa dei» ikkje får fram at dei svarar.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -296,7 +362,16 @@
     "bookId": 43,
     "chapterId": 9,
     "verseId": 37,
-    "text": "Jesus sa til han: «Du har sett han. Det er han som talar med deg.»"
+    "text": "Jesus sa til han: «Du har sett han, og det er han som talar med deg.»",
+    "versions": [
+      {
+        "text": "Jesus sa til han: «Du har sett han. Det er han som talar med deg.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Du har sett han, og det er han» tek vare på samanbindinga καὶ … καὶ, som blir broten av punktumet i «Du har sett han. Det er han».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 43,
@@ -314,12 +389,30 @@
     "bookId": 43,
     "chapterId": 9,
     "verseId": 40,
-    "text": "Nokre av farisearane som var der, høyrde dette og sa til han: «Vi er vel ikkje blinde, vi òg?»"
+    "text": "Nokre av farisearane som var hos han, høyrde dette og sa til han: «Vi er vel ikkje blinde, vi òg?»",
+    "versions": [
+      {
+        "text": "Nokre av farisearane som var der, høyrde dette og sa til han: «Vi er vel ikkje blinde, vi òg?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«hos han» får med αὐτοῦ i μετʼ αὐτοῦ, medan «var der» berre seier at dei var på staden.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 43,
     "chapterId": 9,
     "verseId": 41,
-    "text": "Jesus svara dei: «Var de blinde, hadde de ikkje synd. Men no seier de: 'Vi ser.' Difor blir synda dykkar verande.»"
+    "text": "Jesus svara dei: «Var de blinde, hadde de ikkje synd. Men no seier de: 'Vi ser.' Synda dykkar blir verande.»",
+    "versions": [
+      {
+        "text": "Jesus svara dei: «Var de blinde, hadde de ikkje synd. Men no seier de: 'Vi ser.' Difor blir synda dykkar verande.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Synda dykkar blir verande» står utan bindeord som i grunnteksten, medan «Difor» legg til ei grunngjeving som ikkje står der.",
+        "alternative": false
+      }
+    ]
   }
 ]

@@ -9,11 +9,18 @@
     "bookId": 46,
     "chapterId": 1,
     "verseId": 2,
-    "text": "til Guds kyrkjelyd i Korint, dykk som er helga i Kristus Jesus og kalla til å vera heilage, saman med alle som på kvar stad påkallar namnet til vår Herre Jesus Kristus, deira og vår Herre:",
+    "text": "til Guds kyrkjelyd i Korint, dei som er helga i Kristus Jesus og kalla til å vera heilage, saman med alle som på kvar stad påkallar namnet til vår Herre Jesus Kristus, deira og vår Herre:",
     "versions": [
       {
         "text": "til Guds kyrkjelyd i Korint, de som er helga i Kristus Jesus og kalla til å vera heilage, saman med alle som på kvar stad påkallar namnet til vår Herre Jesus Kristus, deira og vår Herre:",
         "explanation": "I nynorsk bør ein bruka 'dykk' som objektsform når ein tiltalar mottakarane direkte i eit brev. 'De' er subjektsform og passar betre i setningar der dei handlar aktivt."
+      },
+      {
+        "text": "til Guds kyrkjelyd i Korint, dykk som er helga i Kristus Jesus og kalla til å vera heilage, saman med alle som på kvar stad påkallar namnet til vår Herre Jesus Kristus, deira og vår Herre:",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har ikkje andre person her, så «dykk som er helga» legg til ei tiltale, medan «dei som er helga» følgjer partisippet.",
+        "alternative": false
       }
     ]
   },
@@ -27,7 +34,16 @@
     "bookId": 46,
     "chapterId": 1,
     "verseId": 4,
-    "text": "Eg takkar alltid min Gud for dykk, for den nåden frå Gud som er gjeven dykk i Kristus Jesus."
+    "text": "Eg takkar alltid min Gud for dykk, for den nåden Gud har gjeve dykk i Kristus Jesus.",
+    "versions": [
+      {
+        "text": "Eg takkar alltid min Gud for dykk, for den nåden frå Gud som er gjeven dykk i Kristus Jesus.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«den nåden Gud har gjeve dykk» er meir flytande og «den nåden frå Gud som er gjeven dykk» ligg nærare passivforma, men meininga er den same.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 46,
@@ -69,7 +85,7 @@
     "bookId": 46,
     "chapterId": 1,
     "verseId": 11,
-    "text": "For eg har fått høyra om dykk, syskena mine, av Kloes folk, at det er strid mellom dykk.",
+    "text": "For Kloes folk har fortalt meg om dykk, syskena mine, at det er strid mellom dykk.",
     "versions": [
       {
         "text": "For eg har fått høyra om dykk, sysken, av Kloes folk, at det er strid mellom dykk.",
@@ -77,6 +93,13 @@
         "severity": "major",
         "explanation": "Den gamle teksten hadde berre «sysken», men grunnteksten har «syskena mine». Ordet «mine» var utelate.",
         "alternative": false
+      },
+      {
+        "text": "For eg har fått høyra om dykk, syskena mine, av Kloes folk, at det er strid mellom dykk.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Kloes folk har fortalt meg om dykk» er klårt og naturleg, medan «fått høyra om dykk, syskena mine, av Kloes folk, at» er oppstykka og tung.",
+        "alternative": true
       }
     ]
   },
@@ -104,13 +127,20 @@
     "bookId": 46,
     "chapterId": 1,
     "verseId": 14,
-    "text": "Eg takkar Gud for at eg ikkje døypte nokon av dykk, bortsett frå Krispus og Gaius,",
+    "text": "Eg er takksam for at eg ikkje døypte andre av dykk enn Krispus og Gaius,",
     "versions": [
       {
         "text": "Eg takkar for at eg ikkje døypte nokon av dykk, bortsett frå Krispus og Gaius,",
         "type": "error",
         "severity": "major",
         "explanation": "Tekstvarianten εὐχαριστῶ [τῷ θεῷ] indikerer at Paulus takkar Gud. Sjølv om nokre handskrifter ikkje har τῷ θεῷ, er det underforstått at takkebøna er retta mot Gud. Å leggja til 'Gud' gjev betre meining og samsvarar med dei fleste omsetjingar."
+      },
+      {
+        "text": "Eg takkar Gud for at eg ikkje døypte nokon av dykk, bortsett frå Krispus og Gaius,",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Den gjevne grunnteksten har berre εὐχαριστῶ, så «takkar Gud» legg til «Gud», medan «Eg er takksam» ikkje legg til noko.",
+        "alternative": false
       }
     ]
   },
@@ -253,13 +283,31 @@
     "bookId": 46,
     "chapterId": 1,
     "verseId": 28,
-    "text": "Det som er lågt i verda, og det som er forakta, valde Gud ut, det som ingenting er, for å gjera til inkjes det som er noko,"
+    "text": "Og det som er lågt i verda, og det som er forakta, valde Gud ut, det som ikkje er noko, for å gjera det som er noko, til inkjes,",
+    "versions": [
+      {
+        "text": "Det som er lågt i verda, og det som er forakta, valde Gud ut, det som ingenting er, for å gjera til inkjes det som er noko,",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Og det som er lågt» tek med καὶ, som elles fell bort, og «ikkje er noko» mot «er noko» speglar μὴ ὄντα mot ὄντα.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 46,
     "chapterId": 1,
     "verseId": 29,
-    "text": "så ikkje noko menneske skal rosa seg for Gud."
+    "text": "så ikkje noko menneske skal rosa seg framfor Gud.",
+    "versions": [
+      {
+        "text": "så ikkje noko menneske skal rosa seg for Gud.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«framfor Gud» gjev ἐνώπιον presist som «i Guds nærvær», medan «rosa seg for Gud» kan lesast som å skryta til Gud.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 46,

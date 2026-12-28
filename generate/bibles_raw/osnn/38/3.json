@@ -48,13 +48,20 @@
     "bookId": 38,
     "chapterId": 3,
     "verseId": 5,
-    "text": "Då sa eg: «Lat dei setja ein rein turban på hovudet hans!» Og dei sette den reine turbanen på hovudet hans og kledde han i klede, medan Herrens engel stod der.",
+    "text": "Då sa eg: «Lat dei setja ein rein turban på hovudet hans!» Og dei sette den reine turbanen på hovudet hans og kledde på han, medan Herrens engel stod der.",
     "versions": [
       {
         "text": "Då sa eg: «Lat dei setja ein rein turban på hovudet hans!» Og dei sette den reine turbanen på hovudet hans og kledde han i fine klede, medan Herrens engel stod der.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske בְּגָדִים tyder rett og slett 'klede', utan adjektiv. Ordet 'fine' er lagt til i omsetjinga utan grunnlag i originalteksten. Høgtidskleda (מַחֲלָצוֹת) er nemnde i vers 4, men her i vers 5 er det berre tale om 'klede'."
+      },
+      {
+        "text": "Då sa eg: «Lat dei setja ein rein turban på hovudet hans!» Og dei sette den reine turbanen på hovudet hans og kledde han i klede, medan Herrens engel stod der.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«kledde på han» seier det same som וַיַּלְבִּשֻׁהוּ בְּגָדִים på naturleg nynorsk, medan «kledde han i klede» er ei tung opptaking av same ordet.",
+        "alternative": true
       }
     ]
   },
@@ -98,13 +105,20 @@
     "bookId": 38,
     "chapterId": 3,
     "verseId": 10,
-    "text": "Den dagen, seier Herren over hærskarane, skal de be kvarandre koma og sitja under vinranke og fikentre.»",
+    "text": "Den dagen, seier Herren over hærskarane, skal de be kvarandre inn under vinranke og fikentre.»",
     "versions": [
       {
         "text": "Den dagen, seier Herren over hærskarane, skal de invitera kvarandre til å sitja under vintreet og fikentreet.»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske תִּקְרְאוּ אִישׁ לְרֵעֵהוּ tyder 'de skal kalla/invitera kvar sin granne'. Ordet 'invitera' fungerer, men 'be kvarandre koma' er meir naturleg nynorsk. Dessutan har hebraisk ubestemt form (גֶּפֶן / תְּאֵנָה), ikkje bestemt form. 'Vinranke og fikentre' (utan bestemt artikkel) er meir presist enn 'vintreet og fikentreet', og 'vinranke' er meir korrekt enn 'vintre' for גֶּפֶן."
+      },
+      {
+        "text": "Den dagen, seier Herren over hærskarane, skal de be kvarandre koma og sitja under vinranke og fikentre.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«be kvarandre inn under» gjev att תִּקְרְאוּ … אֶל־תַּחַת med rørsla i behald, medan «koma og sitja» legg til ei sitjing som ikkje står i grunnteksten.",
+        "alternative": false
       }
     ]
   }

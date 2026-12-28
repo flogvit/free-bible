@@ -21,13 +21,20 @@
     "bookId": 11,
     "chapterId": 9,
     "verseId": 4,
-    "text": "Og om du vandrar for mitt andlet slik David, far din, gjorde – heilhjarta og rettferdig – og gjer alt det eg har pålagt deg og held forskriftene og lovene mine,",
+    "text": "Og du, om du vandrar for mitt andlet slik David, far din, vandra, heilhjarta og oppriktig, og gjer alt det eg har pålagt deg og held forskriftene og lovene mine,",
     "versions": [
       {
         "text": "Og om du vandrar for mitt andlet slik David, far din, gjorde – med eit heilt hjarte og med rettferd – og gjer alt det eg har pålagt deg, og held forskriftene og lovene mine,",
         "type": "grammar",
         "severity": "minor",
         "explanation": "Små stilforbetringar: 'heilhjarta og rettferdig' er meir naturleg nynorsk enn 'med eit heilt hjarte og med rettferd'. Dessutan er kommaet før 'og held' unødvendig sidan det er ein del av same handlingsrekkja."
+      },
+      {
+        "text": "Og om du vandrar for mitt andlet slik David, far din, gjorde – heilhjarta og rettferdig – og gjer alt det eg har pålagt deg og held forskriftene og lovene mine,",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Og du, om du vandrar» tek vare på det framheva וְאַתָּה, og «rettskaffent» treffer יֹשֶׁר betre enn «rettferdig».",
+        "alternative": false
       }
     ]
   },
@@ -71,7 +78,16 @@
     "bookId": 11,
     "chapterId": 9,
     "verseId": 9,
-    "text": "Då skal dei svara: Fordi dei forlét Herren, sin Gud, som førte fedrane deira ut frå Egypt. Dei heldt seg til andre gudar, tilbad dei og tente dei. Difor har Herren late all denne ulukka koma over dei.»"
+    "text": "Då skal dei svara: «Fordi dei forlét Herren, sin Gud, som førte fedrane deira ut frå Egypt. Dei heldt seg til andre gudar, tilbad dei og tente dei. Difor har Herren ført all denne ulukka over dei.»»",
+    "versions": [
+      {
+        "text": "Då skal dei svara: Fordi dei forlét Herren, sin Gud, som førte fedrane deira ut frå Egypt. Dei heldt seg til andre gudar, tilbad dei og tente dei. Difor har Herren late all denne ulukka koma over dei.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Svaret treng hermeteikn som i 9:8, men Herrens tale frå 9:3 må òg lukkast, og boka skriv elles «ut frå Egypt».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 11,
