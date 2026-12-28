@@ -1,0 +1,162 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:03:29.855Z",
+ "signature": "6f3170838d48026f",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 13,
+    "quote": "bestemt dere",
+    "replacement": "bestem dere",
+    "type": "grammar",
+    "reason": "Feil verbform: Oppfordringen (gresk imperativ κρίνατε) krever imperativ «bestem», ikke partisippet «bestemt»."
+   },
+   {
+    "verseId": 12,
+    "quote": "for seg selv for Gud",
+    "replacement": "for seg selv",
+    "type": "error",
+    "reason": "«for Gud» er lagt til; den oppgitte grunnteksten har ikke τῷ θεῷ i dette verset (leddet finnes bare som tekstvariant i andre håndskrifter)."
+   },
+   {
+    "text": "nb",
+    "verseId": 13,
+    "quote": "bestemt dere",
+    "replacement": "bestem dere",
+    "type": "grammar",
+    "reason": "Feil verbform: her kreves imperativ «bestem», ikke partisippet «bestemt»."
+   },
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "det som bygger opp hverandre",
+    "replacement": "det som vi kan bygge hverandre opp med",
+    "type": "grammar",
+    "reason": "«Hverandre» må vise til et subjekt i flertall, men subjektet her er «det som»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "vedkjenna Gud",
+    "replacement": "vedkjenna seg Gud",
+    "type": "grammar",
+    "reason": "Verbet «vedkjenna» er refleksivt på nynorsk og må ha «seg»."
+   },
+   {
+    "verseId": 12,
+    "quote": "for seg sjølv framfor Gud",
+    "replacement": "for seg sjølv",
+    "type": "error",
+    "reason": "«framfor Gud» er eit tillegg som ikkje står i den oppgjevne grunnteksten (τῷ θεῷ finst berre i andre handskrifter)."
+   },
+   {
+    "verseId": 19,
+    "quote": "det som byggjer kvarandre opp",
+    "replacement": "det som vi kan byggja kvarandre opp med",
+    "type": "grammar",
+    "reason": "«Kvarandre» krev eit fleirtalssubjekt i same setning, men subjektet her er «det som»."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "held kvar dag for like",
+    "replacement": "held alle dagar for like",
+    "type": "grammar",
+    "reason": "«Kvar dag» er eintal og kan ikkje stå til fleirtalsforma «like»."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "legg stein eller snubleblokk",
+    "replacement": "legg snublestein eller støytestein",
+    "type": "grammar",
+    "reason": "«Snubleblokk» er ikkje eit norsk ord, men ei direkte omsetjing av engelsk «stumbling block»."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "det som byggjer kvarandre opp",
+    "replacement": "det som vi kan byggja kvarandre opp med",
+    "type": "grammar",
+    "reason": "«Kvarandre» må visa til eit subjekt i fleirtal, men subjektet her er «det som»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 13,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "La oss derfor ikke lenger dømme hverandre, men bestem dere heller for dette: ikke å legge noen snublestein eller anstøt i veien for deres bror.",
+   "type": "grammar",
+   "reason": "«bestemt dere» var feil verbform. Oppfordringen krever imperativ: «bestem dere».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    4
+   ],
+   "verse": "La oss altså strebe etter det som tjener freden, og det vi kan bygge hverandre opp med.",
+   "type": "grammar",
+   "reason": "I «det som bygger opp hverandre» manglet «hverandre» et subjekt i flertall å vise til. Nå er det «vi» som bygger hverandre opp.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    5
+   ],
+   "verse": "Somme held éin dag for viktigare enn ein annan, andre held alle dagar for like. Kvar og ein må vera fullt overtydd i sitt eige sinn.",
+   "type": "grammar",
+   "reason": "I «held kvar dag for like» stod eintalet «kvar dag» saman med fleirtalsforma «like». Det rette er «alle dagar for like».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    6
+   ],
+   "verse": "For det står skrive: Så sant eg lever, seier Herren, for meg skal kvart kne bøya seg, og kvar tunge skal vedkjenna seg Gud.",
+   "type": "grammar",
+   "reason": "I «vedkjenna Gud» mangla «seg». Verbet er refleksivt og heiter «vedkjenna seg».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    8
+   ],
+   "verse": "Lat oss difor ikkje lenger døma kvarandre. Avgjer heller dette: at de ikkje legg snublestein eller støytestein i vegen for bror dykkar.",
+   "type": "grammar",
+   "reason": "«snubleblokk» er ikkje eit norsk ord, men ei direkte omsetjing av engelsk «stumbling block». Dei norske orda er «snublestein» og «støytestein».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Lat oss difor jaga etter det som tener freden og det vi kan byggja kvarandre opp med.",
+   "type": "grammar",
+   "reason": "I «det som byggjer kvarandre opp» mangla «kvarandre» eit subjekt i fleirtal å visa til. No er det «vi» som byggjer kvarandre opp.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 12: «for seg selv for Gud» → «for seg selv»: «for Gud» er lagt til; den oppgitte grunnteksten har ikke τῷ θεῷ i dette verset (leddet finnes bare som tekstvariant i andre håndskrifter).",
+  "nn 12: «for seg sjølv framfor Gud» → «for seg sjølv»: «framfor Gud» er eit tillegg som ikkje står i den oppgjevne grunnteksten (τῷ θεῷ finst berre i andre handskrifter)."
+ ],
+ "appliedAt": "2026-12-28T16:03:29.865Z",
+ "appliedSignature": "2b7e28bec261f8e7"
+}

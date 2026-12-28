@@ -1,0 +1,34 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:56:47.963Z",
+ "signature": "a25a4d867318377b",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 42,
+    "quote": "ikkje lenger berre på grunn av",
+    "replacement": "ikkje lenger på grunn av",
+    "type": "error",
+    "reason": "«Berre» er lagt til og står ikke i grunnteksten (Οὐκέτι διὰ τὴν σὴν λαλιάν); det endrer meningen fra «ikke lenger» til «ikke lenger bare»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 42,
+   "confirmed": [
+    1
+   ],
+   "verse": "Og dei sa til kvinna: «No trur vi ikkje lenger på grunn av det du sa. Vi har sjølve høyrt han, og vi veit at han verkeleg er verdas frelsar.»",
+   "type": "error",
+   "reason": "I «ikkje lenger berre på grunn av det du sa» var «berre» lagt til. Grunnteksten seier at dei ikkje lenger trur på grunn av det kvinna sa, men fordi dei sjølve har høyrt han.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:56:47.965Z",
+ "appliedSignature": "c55602b16c22c631"
+}

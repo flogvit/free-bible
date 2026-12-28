@@ -1,0 +1,106 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:06:07.051Z",
+ "signature": "cfd8f0ce04b73947",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 13,
+    "quote": "hva er det dere har blitt stilt dårligere enn",
+    "replacement": "på hvilken måte har dere blitt stilt dårligere enn",
+    "type": "grammar",
+    "reason": "Setningen er ugrammatisk fordi «hva» mangler en preposisjon å knytte seg til («stilt dårligere i»)."
+   },
+   {
+    "verseId": 18,
+    "quote": "en bror",
+    "replacement": "broren",
+    "type": "error",
+    "reason": "Grunnteksten har bestemt form (τὸν ἀδελφόν), en bestemt bror som leserne kjenner, ikke en hvilken som helst bror."
+   },
+   {
+    "text": "nb",
+    "verseId": 13,
+    "quote": "stilt dårligere enn",
+    "replacement": "stilt dårligere i enn",
+    "type": "grammar",
+    "reason": "Preposisjonen «i» mangler, så «hva» ikke får noen funksjon i setningen."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 12,
+    "quote": "all tolmod",
+    "replacement": "alt tolmod",
+    "type": "grammar",
+    "reason": "«Tolmod» er inkjekjønn på nynorsk, så det må heita «alt tolmod»."
+   },
+   {
+    "verseId": 21,
+    "quote": "den ureinleiken, utukt og skamløyse dei",
+    "replacement": "den ureinleiken, utukta og skamløysa dei",
+    "type": "grammar",
+    "reason": "Etter «den ureinleiken» og føre relativsetninga må òg «utukt» og «skamløyse» stå i bunden form."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "for krafta mi vert fullenda",
+    "replacement": "for krafta vert fullenda",
+    "type": "error",
+    "reason": "«mi» er lagt til; grunnteksten har bare «kraften» (ἡ δύναμις) uten eiendomsord."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "ureinleiken, utukt og skamløyse",
+    "replacement": "ureinleiken, utukta og skamløysa",
+    "type": "grammar",
+    "reason": "Etter «den ureinleiken» må også de sideordnede substantivene stå i bestemt form."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 13,
+   "confirmed": [
+    1
+   ],
+   "verse": "For på hvilken måte har dere blitt stilt dårligere enn de andre menighetene, bortsett fra at jeg selv ikke lå dere til byrde? Tilgi meg denne uretten!",
+   "type": "grammar",
+   "reason": "I «hva er det dere har blitt stilt dårligere enn» manglet «hva» en preposisjon å knytte seg til, så setningen hang ikke sammen. «På hvilken måte» gir samme mening i en hel setning.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    5
+   ],
+   "verse": "Teikna på ein apostel vart utførte hos dykk med alt tolmod, med teikn og under og kraftige gjerningar.",
+   "type": "grammar",
+   "reason": "«Tolmod» er inkjekjønn på nynorsk, så «all tolmod» hadde feil kjønnsform. Det skal heita «alt tolmod».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Eg er redd for at når eg kjem att, skal Gud min audmjuka meg hos dykk, og eg må sørgja over mange av dei som har synda før og ikkje har omvendt seg frå den ureinleiken, utukta og skamløysa dei har drive med.",
+   "type": "grammar",
+   "reason": "I «den ureinleiken, utukt og skamløyse dei har drive med» stod det første ordet i bunden form og dei to andre i ubunden, endå alle tre høyrer til same relativsetning. No står alle i bunden form.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 13: «stilt dårligere enn» → «stilt dårligere i enn»: Preposisjonen «i» mangler, så «hva» ikke får noen funksjon i setningen.",
+  "nb 18: «en bror» → «broren»: Grunnteksten har bestemt form (τὸν ἀδελφόν), en bestemt bror som leserne kjenner, ikke en hvilken som helst bror.",
+  "nn 9: «for krafta mi vert fullenda» → «for krafta vert fullenda»: «mi» er lagt til; grunnteksten har bare «kraften» (ἡ δύναμις) uten eiendomsord."
+ ],
+ "appliedAt": "2026-12-28T16:06:07.064Z",
+ "appliedSignature": "fbbc94cfb6859c3e"
+}

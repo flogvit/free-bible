@@ -1,0 +1,61 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:57:52.144Z",
+ "signature": "f985c013f34bc0f0",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 16,
+    "quote": "minntest",
+    "replacement": "mintest",
+    "type": "grammar",
+    "reason": "Feilstaving: preteritum av «minnast» er «mintest», med éin n."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "minntest",
+    "replacement": "mintest",
+    "type": "grammar",
+    "reason": "Feilstaving: preteritum av «minnast» er «mintest», med enkel n foran t."
+   },
+   {
+    "text": "nn",
+    "verseId": 42,
+    "quote": "vedkjende dei seg ikkje til det",
+    "replacement": "vedkjende dei seg det ikkje",
+    "type": "grammar",
+    "reason": "«Vedkjenne seg» tar direkte objekt uten «til»; uttrykket er blandet sammen med «kjenne seg til»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Dette skjøna ikkje læresveinane hans først, men då Jesus var herleggjord, då mintest dei at dette var skrive om han, og at dei hadde gjort dette mot han.",
+   "type": "grammar",
+   "reason": "«minntest» var feil stava. Preteritum av «minnast» er «mintest», med éin n framfor t.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 42,
+   "confirmed": [
+    3
+   ],
+   "verse": "Likevel var det mange, jamvel av rådsherrane, som trudde på han. Men på grunn av farisearane vedkjende dei seg det ikkje, så dei ikkje skulle verta utstøytte frå synagogen.",
+   "type": "grammar",
+   "reason": "«vedkjende dei seg ikkje til det» blanda saman «vedkjenne seg noko» og «kjenne seg til noko». «Vedkjenne seg» skal ha objektet rett etter seg, utan «til».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:57:52.146Z",
+ "appliedSignature": "d0557aceef8945f1"
+}

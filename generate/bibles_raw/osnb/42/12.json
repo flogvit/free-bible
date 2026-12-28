@@ -141,7 +141,7 @@
     "bookId": 42,
     "chapterId": 12,
     "verseId": 19,
-    "text": "Og jeg vil si til min sjel: 'Sjel, du har mye godt liggende for mange år. Slå deg til ro, spis, drikk og vær glad!'",
+    "text": "Og jeg vil si til min sjel: Sjel, du har mye godt liggende for mange år. Slå deg til ro, spis, drikk og vær glad!'",
     "versions": [
       {
         "text": "Og jeg vil si til meg selv: Sjel, du har mye godt liggende for mange år. Slå deg til ro, spis, drikk og vær glad!'",
@@ -150,6 +150,13 @@
       {
         "text": "Og jeg vil si til min sjel: Sjel, du har mye godt liggende for mange år. Slå deg til ro, spis, drikk og vær glad!'",
         "explanation": "Manglende åpningsanførselstegn før 'Sjel'. Siden dette er direkte tale innenfor direkte tale, bør det ha enkelt anførselstegn ved starten også."
+      },
+      {
+        "text": "Og jeg vil si til min sjel: 'Sjel, du har mye godt liggende for mange år. Slå deg til ro, spis, drikk og vær glad!'",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Mannens tale åpner med anførselstegn i vers 18 og er fortsatt åpen her. Det nye tegnet foran «'Sjel, du har» åpnet et sitat til, men bare ett ble lukket etter «vær glad!'».",
+        "alternative": false
       }
     ]
   },
@@ -261,11 +268,18 @@
     "bookId": 42,
     "chapterId": 12,
     "verseId": 33,
-    "text": "Selg det dere eier og gi almisse. Skaff dere pengepunger som ikke slites ut, en uuttømmelig skatt i himmelen, der ingen tyv kommer nær og intet møll ødelegger.",
+    "text": "Selg det dere eier og gi almisse. Skaff dere pengepunger som ikke slites ut, en uuttømmelig skatt i himmelen, der ingen tyv kommer nær og ingen møll ødelegger.",
     "versions": [
       {
         "text": "Selg det dere eier og gi til de fattige. Skaff dere pengepunger som ikke slites ut, en uuttømmelig skatt i himmelen, der ingen tyv kommer nær og intet møll ødelegger.",
         "explanation": "Det greske 'ἐλεημοσύνην' betyr 'almisse' eller 'barmhjertighetsgave'. 'Gi til de fattige' er en tolkning, mens 'gi almisse' er mer presist og bevarer det teologiske begrepet."
+      },
+      {
+        "text": "Selg det dere eier og gi almisse. Skaff dere pengepunger som ikke slites ut, en uuttømmelig skatt i himmelen, der ingen tyv kommer nær og intet møll ødelegger.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Møll» er hankjønn, men «intet møll» brukte intetkjønnsformen. Det skal hete «ingen møll».",
+        "alternative": false
       }
     ]
   },

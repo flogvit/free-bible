@@ -1,0 +1,80 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:56:14.637Z",
+ "signature": "ae8c9df97bdf30fa",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 31,
+    "quote": "og den tredje tok henne.",
+    "replacement": "Og den tredje tok henne.",
+    "type": "grammar",
+    "reason": "Vers 30 slutter med punktum, så den nye setningen i vers 31 må begynne med stor forbokstav."
+   },
+   {
+    "text": "nb",
+    "verseId": 18,
+    "quote": "søndermalmet",
+    "replacement": "malt til støv",
+    "type": "grammar",
+    "reason": "«Søndermalmet» er ikke et ord i dagens bokmål; verbet er «male», med partisippet «malt»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 31,
+    "quote": "og den tredje,",
+    "replacement": "og den tredje tok henne til kone,",
+    "type": "error",
+    "reason": "Leddet «ἔλαβεν αὐτήν» (tok henne) manglar, slik at det ikkje kjem fram at brørne gifta seg med den same kvinna."
+   },
+   {
+    "text": "nn",
+    "verseId": 31,
+    "quote": "og den tredje, og slik alle sju",
+    "replacement": "og den tredje tok henne, og slik alle sju",
+    "type": "error",
+    "reason": "Leddet «ἔλαβεν αὐτήν» (tok henne) er utelatt, så det går ikke fram at brødrene giftet seg med den samme kvinnen."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 18,
+   "confirmed": [
+    1
+   ],
+   "verse": "Hver den som faller på denne steinen, skal bli knust. Men den som steinen faller på, skal bli malt til støv.»",
+   "type": "grammar",
+   "reason": "«Søndermalmet» er ikke en riktig form på norsk. Verbet er «male», og partisippet heter «malt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 31,
+   "confirmed": [
+    2
+   ],
+   "verse": "Og den tredje tok henne. På samme vis døde alle syv uten å etterlate seg barn.",
+   "type": "grammar",
+   "reason": "Vers 30 slutter med punktum, så «og den tredje tok henne» begynner en ny setning og skal ha stor forbokstav.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 31,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "og den tredje tok henne til kone, og slik alle sju. Dei døydde utan å etterlata seg born.",
+   "type": "error",
+   "reason": "I «og den tredje, og slik alle sju» mangla det grunnteksten seier, at den tredje «tok henne». Dermed kom det ikkje fram at brørne gifta seg med den same kvinna.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:56:14.639Z",
+ "appliedSignature": "5060b89eeb0d82c1"
+}

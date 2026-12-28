@@ -1,0 +1,107 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:57:32.981Z",
+ "signature": "1cad62cdc5aac3f5",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 5,
+    "quote": "de fremmedes røst.",
+    "replacement": "de fremmedes røst.»",
+    "type": "grammar",
+    "reason": "Jesu tale slutter her, før fortellerteksten i vers 6, men det avsluttende anførselstegnet mangler."
+   },
+   {
+    "verseId": 23,
+    "quote": "og Jesus gikk",
+    "replacement": "Og Jesus gikk",
+    "type": "grammar",
+    "reason": "Vers 22 slutter med punktum, så den nye setningen må begynne med stor bokstav."
+   },
+   {
+    "text": "nb",
+    "verseId": 1,
+    "quote": "Sannelig, sannelig, jeg sier dere:",
+    "replacement": "«Sannelig, sannelig, jeg sier dere:",
+    "type": "grammar",
+    "reason": "Jesu tale i vers 1–5 mangler anførselstegn, mens resten av kapitlet har det; åpningstegnet skal stå her dersom talen ikke alt er åpnet i slutten av kapittel 9."
+   },
+   {
+    "text": "nb",
+    "verseId": 5,
+    "quote": "de fremmedes røst.",
+    "replacement": "de fremmedes røst.»",
+    "type": "grammar",
+    "reason": "Avsluttende anførselstegn mangler; Jesu tale slutter her, og vers 6 er fortellerens ord."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 16,
+    "quote": "éi flokk",
+    "replacement": "éin flokk",
+    "type": "grammar",
+    "reason": "«Flokk» er hankjønn på nynorsk, så talordet må vera «éin», ikkje «éi»."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "éi flokk",
+    "replacement": "éin flokk",
+    "type": "grammar",
+    "reason": "«Flokk» er hankjønn på nynorsk, så talordet skal være «éin»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1
+   ],
+   "verse": "«Sannelig, sannelig, jeg sier dere: Den som ikke går inn til sauekveen gjennom døren, men klatrer over et annet sted, han er en tyv og en røver.",
+   "type": "grammar",
+   "reason": "Jesu tale i vers 1–5 manglet anførselstegn, mens talen ellers i kapitlet har det. Åpningstegnet er satt inn foran «Sannelig, sannelig».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 5,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Men en fremmed vil de aldri følge. De flykter fra ham, for de kjenner ikke de fremmedes røst.»",
+   "type": "grammar",
+   "reason": "Jesu tale slutter med «de fremmedes røst.», og vers 6 er fortellerens ord. Det avsluttende anførselstegnet manglet.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 23,
+   "confirmed": [
+    4
+   ],
+   "verse": "Og Jesus gikk omkring i tempelet, i Salomos søylegang.",
+   "type": "grammar",
+   "reason": "Vers 22 slutter med punktum, så «og Jesus gikk» innleder en ny setning og må ha stor forbokstav.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Eg har òg andre sauer som ikkje høyrer til denne kvea. Dei må eg òg leia, og dei skal høyra røysta mi. Og det skal bli éin flokk og éin gjetar.",
+   "type": "grammar",
+   "reason": "«Flokk» er hankjønn, så «éi flokk» var feil bøying. Det skal heita «éin flokk».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:57:33.116Z",
+ "appliedSignature": "749a766da5aa2f08"
+}

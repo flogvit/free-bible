@@ -1,0 +1,82 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:06:39.140Z",
+ "signature": "7afaa3b9efd2597d",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 21,
+    "quote": "skal ikke arve",
+    "replacement": "ikke skal arve",
+    "type": "grammar",
+    "reason": "Feil ordstilling: i en leddsetning innledet med «at» skal «ikke» stå foran det finitte verbet."
+   },
+   {
+    "text": "nb",
+    "verseId": 24,
+    "quote": "lidelser",
+    "replacement": "lidenskaper",
+    "type": "error",
+    "reason": "παθήμασιν betyr her lidenskaper (sammen med «begjær»), ikke lidelser."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "kalla",
+    "replacement": "kallar",
+    "type": "error",
+    "reason": "Grunnteksten har presens partisipp (τοῦ καλοῦντος, «han som kallar»), men omsetjinga har preteritum."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "vranglære",
+    "replacement": "partidanning",
+    "type": "error",
+    "reason": "αἱρέσεις tyder her parti eller fraksjonar i kyrkjelyden, ikkje vranglære."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 24,
+   "confirmed": [
+    2
+   ],
+   "verse": "De som tilhører Kristus, har korsfestet kjødet med dets lidenskaper og begjær.",
+   "type": "error",
+   "reason": "«Lidelser» ga feil mening. Det greske ordet står her sammen med «begjær» og betyr kjødets lidenskaper, ikke noe man lider under.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    3
+   ],
+   "verse": "Denne overtydinga kjem ikkje frå han som kallar dykk.",
+   "type": "error",
+   "reason": "«Kalla» sette kallet i fortid. Grunnteksten har notidsform her: «han som kallar dykk».",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    4
+   ],
+   "verse": "avgudsdyrking, trolldom, fiendskap, strid, sjalusi, sinne, sjølvhevding, splitting, partidanning,",
+   "type": "error",
+   "reason": "«Vranglære» gav feil meining. Det greske ordet står her saman med strid og splitting og tyder at folk deler seg i parti, ikkje at dei lærer noko falskt.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 21: «skal ikke arve» → «ikke skal arve»: Feil ordstilling: i en leddsetning innledet med «at» skal «ikke» stå foran det finitte verbet."
+ ],
+ "appliedAt": "2026-12-28T16:06:39.150Z",
+ "appliedSignature": "542f1778bd2aaa21"
+}

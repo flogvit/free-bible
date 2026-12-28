@@ -1,0 +1,97 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:06:04.819Z",
+ "signature": "07da634e6651c81c",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 13,
+    "quote": "forfølgte",
+    "replacement": "forfulgte",
+    "type": "grammar",
+    "reason": "Feil bøyning: preteritum av «forfølge» er «forfulgte», slik det også står i vers 23."
+   },
+   {
+    "text": "nb",
+    "verseId": 3,
+    "quote": "Gud vår Far og Herren Jesus Kristus",
+    "replacement": "Gud Fader og vår Herre Jesus Kristus",
+    "type": "error",
+    "reason": "I grunnteksten står «vår» (ἡμῶν) til «Herre», ikke til «Far»."
+   },
+   {
+    "text": "nb",
+    "verseId": 13,
+    "quote": "forfølgte",
+    "replacement": "forfulgte",
+    "type": "grammar",
+    "reason": "Preteritum av «forfølge» heter «forfulgte» på bokmål, slik det også står i vers 23."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 16,
+    "quote": "folkeslaga. Då gjekk",
+    "replacement": "folkeslaga, då gjekk",
+    "type": "grammar",
+    "reason": "Leddsetninga «Men då Gud … fann det for godt» frå vers 15 blir avslutta med punktum utan hovudsetning; hovudsetninga «då gjekk eg ikkje …» må knytast til med komma."
+   },
+   {
+    "verseId": 16,
+    "quote": "om råd,",
+    "replacement": "om råd.",
+    "type": "grammar",
+    "reason": "Vers 17 tek til med ny heilsetning og stor forbokstav («Eg drog»), så vers 16 må slutta med punktum, ikkje komma."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "folkeslaga. Då gjekk",
+    "replacement": "folkeslaga, då gjekk",
+    "type": "grammar",
+    "reason": "Punktumet kutter av leddsetningen «Men då Gud …» fra vers 15, så den blir stående uten hovedsetning."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "om råd,",
+    "replacement": "om råd.",
+    "type": "grammar",
+    "reason": "Verset slutter med komma, men vers 17 begynner en ny helsetning med stor forbokstav, så her skal det være punktum."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 13,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "For dere har hørt om hvordan jeg tidligere levde i jødedommen, at jeg forfulgte Guds menighet voldsomt og forsøkte å utrydde den.",
+   "type": "grammar",
+   "reason": "«forfølgte» er feil bøyning. Preteritum av «forfølge» heter «forfulgte» på bokmål, slik det også står i vers 23.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "verse": "å openberre Son sin i meg, så eg skulle forkynne evangeliet om han blant folkeslaga, då gjekk eg ikkje straks og spurde menneske om råd.",
+   "type": "grammar",
+   "reason": "Punktumet i «folkeslaga. Då gjekk» skilde leddsetninga «Men då Gud …» i vers 15 frå hovudsetninga si. Verset slutta dessutan med komma etter «om råd», endå vers 17 tek til med ei ny heilsetning.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 3: «Gud vår Far og Herren Jesus Kristus» → «Gud Fader og vår Herre Jesus Kristus»: I grunnteksten står «vår» (ἡμῶν) til «Herre», ikke til «Far»."
+ ],
+ "appliedAt": "2026-12-28T16:06:04.866Z",
+ "appliedSignature": "203c5b7f8c6c139b"
+}

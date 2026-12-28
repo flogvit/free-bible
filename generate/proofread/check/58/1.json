@@ -1,0 +1,91 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:10:12.861Z",
+ "signature": "b62fc68eb5f2c7da",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 4,
+    "quote": "har arvet er",
+    "replacement": "har arvet, er",
+    "type": "grammar",
+    "reason": "Det mangler komma etter den innskutte leddsetningen «han har arvet»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "gledens olje",
+    "replacement": "gledas olje",
+    "type": "grammar",
+    "reason": "«Glede» er hokjønn på nynorsk (gleda), så genitivsforma «gledens» er bokmål."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "Då han hadde fullført",
+    "replacement": "Då han ved seg sjølv hadde fullført",
+    "type": "error",
+    "reason": "«διʼ αὑτοῦ» (ved seg selv) i grunnteksten er utelatt."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "eldflammer",
+    "replacement": "eldflammar",
+    "type": "grammar",
+    "reason": "«Flamme» er hankjønn på nynorsk og heter «flammar» i flertall; «-er» er bokmålsform."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "gledens olje",
+    "replacement": "gledeolje",
+    "type": "grammar",
+    "reason": "«Gledens» er bokmålsform; «glede» er hunkjønn på nynorsk og heter «gleda» i bestemt form."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 4,
+   "confirmed": [
+    1
+   ],
+   "verse": "Han er blitt så mye høyere enn englene, som det navnet han har arvet, er mer fremragende enn deres.",
+   "type": "grammar",
+   "reason": "Det manglet komma etter den innskutte leddsetningen «han har arvet» i «det navnet han har arvet er mer fremragende».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    3
+   ],
+   "verse": "Om englane seier han: «Han gjer englane sine til vindar og tenarane sine til eldflammar.»",
+   "type": "grammar",
+   "reason": "«Flamme» er hankjønn på nynorsk og heiter «flammar» i fleirtal. Forma «eldflammer» var bokmål.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    5
+   ],
+   "verse": "Du har elska rettferd og hata lovløyse. Difor har Gud, din Gud, salva deg med gledeolje meir enn fylgjesveinane dine.»",
+   "type": "grammar",
+   "reason": "«Glede» er hokjønn på nynorsk og heiter «gleda» i bunden form, så «gledens» i «gledens olje» var ei bokmålsform.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 3: «Då han hadde fullført» → «Då han ved seg sjølv hadde fullført»: «διʼ αὑτοῦ» (ved seg selv) i grunnteksten er utelatt.",
+  "nn 9: «gledens olje» → «gledas olje»: «Glede» er hokjønn på nynorsk (gleda), så genitivsforma «gledens» er bokmål."
+ ],
+ "appliedAt": "2026-12-28T16:10:12.867Z",
+ "appliedSignature": "ca4ad76eae6719f6"
+}

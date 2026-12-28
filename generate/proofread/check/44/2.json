@@ -1,0 +1,80 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:59:12.307Z",
+ "signature": "9d73efd03ab56b6e",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 17,
+    "quote": "drøyma draumar.'",
+    "replacement": "drøyma draumar.",
+    "type": "grammar",
+    "reason": "Sitatet frå Joel held fram til vers 21, der det vert avslutta, så sluttteiknet her er feil."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "drøyma draumar.'",
+    "replacement": "drøyma draumar.",
+    "type": "grammar",
+    "reason": "Sitatet fra Joel fortsetter til vers 21, der det lukkes, så det skal ikke lukkes her."
+   },
+   {
+    "text": "nn",
+    "verseId": 30,
+    "quote": "hadde lova å setja",
+    "replacement": "hadde lova han å setja",
+    "type": "error",
+    "reason": "«αὐτῷ» (ham) er utelatt: Gud sverget eden til David."
+   },
+   {
+    "text": "nn",
+    "verseId": 33,
+    "quote": "de no ser",
+    "replacement": "de ser",
+    "type": "error",
+    "reason": "«no» er lagt til og står ikke i grunnteksten."
+   },
+   {
+    "text": "nn",
+    "verseId": 47,
+    "quote": "la dagleg til dei som",
+    "replacement": "la dagleg dei som",
+    "type": "grammar",
+    "reason": "Dobbelt «til» i «la til dei … til fellesskapet» gir feil setningsbygning."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "'I dei siste dagane, seier Gud, vil eg ausa ut av Anden min over alt kjøt. Sønene og døtrene dykkar skal profetera, dei unge mennene dykkar skal sjå syner, og dei eldste mellom dykk skal drøyma draumar.",
+   "type": "grammar",
+   "reason": "Sluttteiknet etter «drøyma draumar.'» stod feil. Sitatet frå Joel held fram og vert først avslutta i vers 21.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 30,
+   "confirmed": [
+    3
+   ],
+   "verse": "Men han var ein profet og visste at Gud med eid hadde lova han å setja ein av etterkomarane hans på trona hans.",
+   "type": "error",
+   "reason": "«hadde lova å setja» utelét kven lovnaden vart gjeven til. Grunnteksten seier at Gud svor eiden til David sjølv: «lova han».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 33: «de no ser» → «de ser»: «no» er lagt til og står ikke i grunnteksten.",
+  "nn 47: «la dagleg til dei som» → «la dagleg dei som»: Dobbelt «til» i «la til dei … til fellesskapet» gir feil setningsbygning."
+ ],
+ "appliedAt": "2026-12-28T15:59:12.311Z",
+ "appliedSignature": "51e4325c824833ec"
+}

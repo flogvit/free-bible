@@ -1,0 +1,108 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:55:13.861Z",
+ "signature": "8784e80f141872eb",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 19,
+    "quote": "vær glad!'",
+    "replacement": "vær glad!''",
+    "type": "grammar",
+    "reason": "Mannens tale som åpner med anførselstegn i vers 18, blir aldri lukket; her avsluttes både den indre og den ytre replikken."
+   },
+   {
+    "verseId": 33,
+    "quote": "intet møll",
+    "replacement": "ingen møll",
+    "type": "grammar",
+    "reason": "«Møll» er hankjønn i bokmål, så det skal hete «ingen møll»."
+   },
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "min sjel: 'Sjel, du",
+    "replacement": "min sjel: Sjel, du",
+    "type": "grammar",
+    "reason": "Sitatet fra vers 18 er fortsatt åpent, så det nye anførselstegnet åpner et sitat som aldri blir lukket."
+   },
+   {
+    "text": "nb",
+    "verseId": 33,
+    "quote": "intet møll",
+    "replacement": "ingen møll",
+    "type": "grammar",
+    "reason": "«Møll» er hankjønn i bokmål, så det skal hete «ingen møll»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "dei innerste roma",
+    "replacement": "dei innerste romma",
+    "type": "grammar",
+    "reason": "Bunden form fleirtal av «rom» skal skrivast med dobbel m: «romma»."
+   },
+   {
+    "text": "nn",
+    "verseId": 59,
+    "quote": "den siste øre",
+    "replacement": "den siste øren",
+    "type": "grammar",
+    "reason": "Etter «den siste» skal substantivet stå i bunden form på nynorsk."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    2
+   ],
+   "verse": "Og jeg vil si til min sjel: Sjel, du har mye godt liggende for mange år. Slå deg til ro, spis, drikk og vær glad!'",
+   "type": "grammar",
+   "reason": "Mannens tale åpner med anførselstegn i vers 18 og er fortsatt åpen her. Det nye tegnet foran «'Sjel, du har» åpnet et sitat til, men bare ett ble lukket etter «vær glad!'».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 33,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Selg det dere eier og gi almisse. Skaff dere pengepunger som ikke slites ut, en uuttømmelig skatt i himmelen, der ingen tyv kommer nær og ingen møll ødelegger.",
+   "type": "grammar",
+   "reason": "«Møll» er hankjønn, men «intet møll» brukte intetkjønnsformen. Det skal hete «ingen møll».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    5
+   ],
+   "verse": "Difor skal alt de har sagt i mørkret, verta høyrt i lyset, og det de har kviskra i øyra i dei innerste romma, skal verta ropa ut frå hustaka.",
+   "type": "grammar",
+   "reason": "Bunden form fleirtal av «rom» heiter «romma», med to m-ar. «Dei innerste roma» var feil skrive.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 59,
+   "confirmed": [
+    6
+   ],
+   "verse": "Eg seier deg: Du skal ikkje koma ut derifrå før du har betalt den siste øren.»",
+   "type": "grammar",
+   "reason": "Etter «den siste» skal substantivet stå i bunden form på nynorsk. «Den siste øre» hadde ubunden form.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 19: «vær glad!'» → «vær glad!''»: Mannens tale som åpner med anførselstegn i vers 18, blir aldri lukket; her avsluttes både den indre og den ytre replikken."
+ ],
+ "appliedAt": "2026-12-28T15:55:13.864Z",
+ "appliedSignature": "3c22f7647e917fe4"
+}

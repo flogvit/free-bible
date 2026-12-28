@@ -1,0 +1,87 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:08:58.627Z",
+ "signature": "9fe8f9e018ca11d3",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 4,
+    "quote": "er godt og velbehagelig",
+    "replacement": "er velbehagelig",
+    "type": "error",
+    "reason": "«godt og» er lagt til; grunnteksten har bare ἀπόδεκτον («velbehagelig»)."
+   },
+   {
+    "text": "nb",
+    "verseId": 4,
+    "quote": "godt og velbehagelig",
+    "replacement": "velbehagelig",
+    "type": "error",
+    "reason": "«Godt og» er lagt til; grunnteksten har bare ἀπόδεκτον (velbehagelig)."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "til dei eldre kvinnene",
+    "replacement": "dei eldre kvinnene",
+    "type": "grammar",
+    "reason": "Setninga held fram frå «Forman dei yngre mennene» i vers 1, og «forman» tek direkte objekt utan «til»."
+   },
+   {
+    "verseId": 2,
+    "quote": "og til dei yngre kvinnene",
+    "replacement": "og dei yngre kvinnene",
+    "type": "grammar",
+    "reason": "Preposisjonen «til» høver ikkje til verbet «forman», som tek direkte objekt."
+   },
+   {
+    "verseId": 4,
+    "quote": "velbehagelegt",
+    "replacement": "velbehageleg",
+    "type": "grammar",
+    "reason": "Adjektiv på -leg får ikkje -t i inkjekjønn på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "til dei eldre kvinnene som mødrer, og til dei yngre kvinnene",
+    "replacement": "dei eldre kvinnene som mødrer, og dei yngre kvinnene",
+    "type": "grammar",
+    "reason": "Leddene styres av «forman» i vers 1, som tar direkte objekt, så preposisjonen «til» gir brutt setningsbygning."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    3,
+    4,
+    5
+   ],
+   "verse": "dei eldre kvinnene som mødrer, og dei yngre kvinnene som systrer, i all reinleik.",
+   "type": "grammar",
+   "reason": "Setninga held fram frå «Forman dei yngre mennene» i vers 1, og «forman» tek direkte objekt. Difor var «til» feil i «til dei eldre kvinnene» og «til dei yngre kvinnene».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 4,
+   "confirmed": [
+    6
+   ],
+   "verse": "Men om ei enkje har born eller barneborn, så lat dei først læra å visa gudsfrykt mot sin eigen heim og gje attende til foreldra sine. For dette er velbehageleg for Gud.",
+   "type": "grammar",
+   "reason": "Adjektiv på «-leg» får ikkje «-t» i inkjekjønn på nynorsk. Difor var «velbehagelegt» feil bøygd.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 4: «er godt og velbehagelig» → «er velbehagelig»: «godt og» er lagt til; grunnteksten har bare ἀπόδεκτον («velbehagelig»).",
+  "nb 4: «godt og velbehagelig» → «velbehagelig»: «Godt og» er lagt til; grunnteksten har bare ἀπόδεκτον (velbehagelig)."
+ ],
+ "appliedAt": "2026-12-28T16:08:58.632Z",
+ "appliedSignature": "72e07f499666050a"
+}

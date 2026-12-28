@@ -1,0 +1,142 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:11:32.713Z",
+ "signature": "025c94ea84cce24f",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 22,
+    "quote": "Så la oss",
+    "replacement": "så la oss",
+    "type": "grammar",
+    "reason": "Setningen fortsetter etter komma fra vers 19–21, så «så» skal ha liten forbokstav."
+   },
+   {
+    "verseId": 37,
+    "quote": "For om en liten",
+    "replacement": "For «om en liten",
+    "type": "grammar",
+    "reason": "Sitatet fra Habakkuk begynner i dette verset, så anførselstegnet skal åpnes her og ikke først i vers 38."
+   },
+   {
+    "verseId": 38,
+    "quote": "«Men min rettferdige",
+    "replacement": "Men min rettferdige",
+    "type": "grammar",
+    "reason": "Sitatet er allerede i gang fra vers 37, så anførselstegnet åpnes i feil vers."
+   },
+   {
+    "text": "nb",
+    "verseId": 17,
+    "quote": "Og:",
+    "replacement": "legger han til:",
+    "type": "grammar",
+    "reason": "Setningen som begynner i vers 15 («For etter å ha sagt:»), mangler hovedsetning og blir aldri fullført."
+   },
+   {
+    "text": "nb",
+    "verseId": 22,
+    "quote": "Så la oss",
+    "replacement": "så la oss",
+    "type": "grammar",
+    "reason": "Setningen fortsetter fra vers 19–21 etter komma og skal ikke ha stor forbokstav."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 30,
+    "quote": "gjengjelde",
+    "replacement": "gjengjelda",
+    "type": "grammar",
+    "reason": "Infinitiven har e-ending, medan teksten elles har a-infinitiv (koma, gjera, døma); infinitivsforma må vera konsekvent."
+   },
+   {
+    "verseId": 33,
+    "quote": "vart de sjølve gjort til",
+    "replacement": "vart de sjølve gjorde til",
+    "type": "grammar",
+    "reason": "Partisippet av «gjera» skal samsvara med subjektet i fleirtal («de») etter «vart»: gjorde, ikkje gjort."
+   },
+   {
+    "text": "nn",
+    "verseId": 28,
+    "quote": "forkasta",
+    "replacement": "forkastar",
+    "type": "error",
+    "reason": "Preteritum «forkasta» passer ikke med presens «døyr» i en allmenn regel; det skal være presens."
+   },
+   {
+    "text": "nn",
+    "verseId": 30,
+    "quote": "gjengjelde",
+    "replacement": "gjengjelda",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv ellers («døma», «gjera»), og infinitivsendingen skal være konsekvent."
+   },
+   {
+    "text": "nn",
+    "verseId": 33,
+    "quote": "sjølve gjort til",
+    "replacement": "sjølve gjorde til",
+    "type": "grammar",
+    "reason": "Partisippet av «gjera» skal samsvare med flertallssubjektet «de» etter «vart»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 17,
+   "confirmed": [
+    1
+   ],
+   "verse": "legger han til: «Deres synder og deres lovbrudd vil jeg ikke lenger huske.»",
+   "type": "grammar",
+   "reason": "Setningen som begynner med «For etter å ha sagt:» i vers 15, ble aldri fullført, fordi vers 17 bare hadde «Og:». Nå får den sin hovedsetning.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 22,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "så la oss tre fram med oppriktig hjerte, i troens fulle visshet, med hjertet renset fra en ond samvittighet og med kroppen vasket i rent vann.",
+   "type": "grammar",
+   "reason": "«Så la oss» hadde stor forbokstav, enda setningen fortsetter etter komma fra vers 19–21.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 28,
+   "confirmed": [
+    6
+   ],
+   "verse": "Den som forkastar Moselova, døyr utan miskunn når to eller tre vitne står fram.",
+   "type": "error",
+   "reason": "Fortidsforma «forkasta» høvde ikkje saman med «døyr». Verset gjev ein allmenn regel, ikkje ei forteljing om noko som hende ein gong.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 33,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Dels vart de sjølve gjorde til eit skodespel gjennom hån og trengsler, dels delte de kår med dei som hadde det slik.",
+   "type": "grammar",
+   "reason": "«gjort» er eintal, men subjektet «de» er fleirtal. Etter «vart» skal partisippet samsvara med subjektet: «gjorde».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 37: «For om en liten» → «For «om en liten»: Sitatet fra Habakkuk begynner i dette verset, så anførselstegnet skal åpnes her og ikke først i vers 38.",
+  "nb 38: ««Men min rettferdige» → «Men min rettferdige»: Sitatet er allerede i gang fra vers 37, så anførselstegnet åpnes i feil vers.",
+  "nn 30: «gjengjelde» → «gjengjelda»: Infinitiven har e-ending, medan teksten elles har a-infinitiv (koma, gjera, døma); infinitivsforma må vera konsekvent.",
+  "nn 30: «gjengjelde» → «gjengjelda»: Teksten bruker a-infinitiv ellers («døma», «gjera»), og infinitivsendingen skal være konsekvent."
+ ],
+ "appliedAt": "2026-12-28T16:11:32.714Z",
+ "appliedSignature": "9e25b445424b979d"
+}

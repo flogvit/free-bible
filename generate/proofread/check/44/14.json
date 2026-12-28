@@ -1,0 +1,62 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:00:20.832Z",
+ "signature": "38cc2eb69700ef8c",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 10,
+    "quote": "sa han med høg røyst",
+    "replacement": "Han sa med høg røyst",
+    "type": "grammar",
+    "reason": "Vers 9 sluttar med punktum, så vers 10 byrjar som eit setningsbrot med liten forbokstav og verbet først; det må vera ei sjølvstendig setning."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "såg fast på han og såg at han hadde tru til å bli helbreda.",
+    "replacement": "såg fast på han, og då han såg at mannen hadde tru til å bli helbreda,",
+    "type": "grammar",
+    "reason": "Setninga er avslutta med punktum, men vers 10 held fram med «sa han», så ho må vera ei leddsetning som endar med komma."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "skal vende om",
+    "replacement": "skal venda om",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv elles (forkynna, halda, bruka), så e-infinitiven «vende» bryt med kravet om konsekvent infinitivsending."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    1
+   ],
+   "verse": "Han høyrde på når Paulus tala. Paulus såg fast på han, og då han såg at mannen hadde tru til å bli helbreda,",
+   "type": "grammar",
+   "reason": "Verset slutta med punktum etter «såg at han hadde tru til å bli helbreda.», men setninga held fram i vers 10 med «sa han». Difor må ho vera ei leddsetning som endar med komma.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    3
+   ],
+   "verse": "«Menn, kva er det de gjer? Vi er berre menneske, like svake som de. Vi forkynner evangeliet for dykk, at de skal venda om frå desse tomme gudane til den levande Gud, han som skapte himmelen og jorda og havet og alt som er i dei.",
+   "type": "grammar",
+   "reason": "I «skal vende om» stod infinitiven med e-ending, medan teksten elles bruker a-infinitiv, som «forkynna» og «halda». Rett form her er «venda».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 10: «sa han med høg røyst» → «Han sa med høg røyst»: Vers 9 sluttar med punktum, så vers 10 byrjar som eit setningsbrot med liten forbokstav og verbet først; det må vera ei sjølvstendig setning."
+ ],
+ "appliedAt": "2026-12-28T16:00:20.836Z",
+ "appliedSignature": "9e16ae03af8b24e9"
+}

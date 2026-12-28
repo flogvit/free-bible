@@ -106,13 +106,20 @@
     "bookId": 44,
     "chapterId": 3,
     "verseId": 12,
-    "text": "Da Peter så dette, tok han til orde og sa til folket: «Israelittiske menn, hvorfor undrer dere dere over dette? Hvorfor stirrer dere på oss som om vi ved egen kraft eller fromhet har fått ham til å gå?»",
+    "text": "Da Peter så dette, tok han til orde og sa til folket: «Israelittiske menn, hvorfor undrer dere dere over dette? Hvorfor stirrer dere på oss som om vi ved egen kraft eller fromhet har fått ham til å gå?",
     "versions": [
       {
         "text": "Da Peter så dette, tok han til orde og sa til folket: «Israelittiske menn, hvorfor undrer dere dere over dette? Hvorfor stirrer dere på oss som om vi ved egen kraft eller fromhet har fått ham til å gå?",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Manglende avsluttende anførselstegn (»). Peters tale fortsetter, men dette verset som setning trenger enten tydelig markering av at sitatet fortsetter, eller avsluttende anførselstegn. Standard praksis i bibeloversettelser er å avslutte med » når verset avsluttes midt i en tale, og begynne neste vers med ny «."
+      },
+      {
+        "text": "Da Peter så dette, tok han til orde og sa til folket: «Israelittiske menn, hvorfor undrer dere dere over dette? Hvorfor stirrer dere på oss som om vi ved egen kraft eller fromhet har fått ham til å gå?»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Anførselstegnet etter «til å gå?» lukket Peters tale for tidlig. Talen fortsetter til og med vers 26.",
+        "alternative": false
       }
     ]
   },
@@ -132,13 +139,20 @@
     "bookId": 44,
     "chapterId": 3,
     "verseId": 14,
-    "text": "Dere fornektet Den hellige og rettferdige og ba om å få en morder frigitt i hans sted.",
+    "text": "Dere fornektet Den hellige og rettferdige og ba om å få en morder frigitt.",
     "versions": [
       {
         "text": "Dere fornektet Den hellige og rettferdige og ba om å få en morder frigitt.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "χαρισθῆναι ὑμῖν innebærer at morderen ble gitt til dem som en gunst – altså i stedet for Jesus. 'I hans sted' tydeliggjør konteksten, selv om det er implisitt."
+      },
+      {
+        "text": "Dere fornektet Den hellige og rettferdige og ba om å få en morder frigitt i hans sted.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Ordene «i hans sted» var lagt til og står ikke i grunnteksten. Den sier bare at de ba om å få en morder frigitt.",
+        "alternative": false
       }
     ]
   },
@@ -206,11 +220,18 @@
     "bookId": 44,
     "chapterId": 3,
     "verseId": 22,
-    "text": "Moses sa: 'Herren deres Gud skal reise opp en profet for dere blant deres brødre, en som meg. Ham skal dere høre på i alt han sier til dere.'",
+    "text": "Moses sa: 'Herren deres Gud skal reise opp en profet for dere blant deres brødre, en som meg. Ham skal dere høre på i alt han sier til dere.",
     "versions": [
       {
         "text": "Moses sa: 'Herren deres Gud skal reise opp en profet for dere blant deres brødre, en som meg. Ham skal dere høre på i alt han sier til dere.",
         "explanation": "Manglende avsluttende anførselstegn etter sitatet fra Moses."
+      },
+      {
+        "text": "Moses sa: 'Herren deres Gud skal reise opp en profet for dere blant deres brødre, en som meg. Ham skal dere høre på i alt han sier til dere.'",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Sitattegnet etter «sier til dere.» lukket Moses-sitatet for tidlig. Sitatet fortsetter og avsluttes i vers 23.",
+        "alternative": false
       }
     ]
   },
@@ -244,6 +265,15 @@
     "bookId": 44,
     "chapterId": 3,
     "verseId": 26,
-    "text": "Det var for dere først Gud reiste opp sin tjener og sendte ham for å velsigne dere ved å vende hver og en av dere bort fra deres ondskap."
+    "text": "Det var for dere først Gud reiste opp sin tjener og sendte ham for å velsigne dere ved å vende hver og en av dere bort fra deres ondskap.»",
+    "versions": [
+      {
+        "text": "Det var for dere først Gud reiste opp sin tjener og sendte ham for å velsigne dere ved å vende hver og en av dere bort fra deres ondskap.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det manglet et avsluttende anførselstegn etter «deres ondskap.», der Peters tale fra vers 12 slutter.",
+        "alternative": false
+      }
+    ]
   }
 ]

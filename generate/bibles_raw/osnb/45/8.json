@@ -77,7 +77,7 @@
     "bookId": 45,
     "chapterId": 8,
     "verseId": 12,
-    "text": "Derfor, søsken, står vi i gjeld, men ikke til kjøttet, så vi skulle leve etter kjøttet.",
+    "text": "Derfor, søsken, står vi i gjeld, men ikke til kjødet, så vi skulle leve etter kjødet.",
     "versions": [
       {
         "text": "Derfor, søsken, skylder vi ikke kjødet å leve etter kjødet.",
@@ -88,6 +88,13 @@
         "type": "error",
         "severity": "major",
         "explanation": "«står vi ikke i gjeld til kjødet» benekter gjelden helt, mens grunnteksten sier at vi står i gjeld, men ikke til kjødet.",
+        "alternative": false
+      },
+      {
+        "text": "Derfor, søsken, står vi i gjeld, men ikke til kjøttet, så vi skulle leve etter kjøttet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Kjøttet» betyr kjøtt som mat og gir feil mening her. Det greske ordet er det samme som er gjengitt med «kjødet» i resten av kapitlet, også i vers 13, som fører tanken videre.",
         "alternative": false
       }
     ]
@@ -138,13 +145,20 @@
     "bookId": 45,
     "chapterId": 8,
     "verseId": 19,
-    "text": "For skapningens lengselfulle forventning venter på at Guds barn skal bli åpenbart.",
+    "text": "For skapningens lengselsfulle forventning venter på at Guds barn skal bli åpenbart.",
     "versions": [
       {
         "text": "For skapningen venter med lengsel på at Guds barn skal bli åpenbart.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske 'ἀποκαραδοκία' (lengselsfull forventning) er subjektet i setningen – det er selve forventningen som venter. Den nåværende oversettelsen er forståelig men mister noe av det retoriske uttrykket. Alternativt kan nåværende versjon beholdes da den kommuniserer meningen godt."
+      },
+      {
+        "text": "For skapningens lengselfulle forventning venter på at Guds barn skal bli åpenbart.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«lengselfulle» var feilstavet. Ordet skrives med binde-s: «lengselsfulle».",
+        "alternative": false
       }
     ]
   },
@@ -164,7 +178,16 @@
     "bookId": 45,
     "chapterId": 8,
     "verseId": 21,
-    "text": "For også skapningen selv skal bli frigjort fra forgjengelighetens trelldom til Guds barns herlige frihet."
+    "text": "om at også skapningen selv skal bli frigjort fra forgjengelighetens trelldom til Guds barns herlige frihet.",
+    "versions": [
+      {
+        "text": "For også skapningen selv skal bli frigjort fra forgjengelighetens trelldom til Guds barns herlige frihet.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Vers 20 slutter med «i håp» uten punktum, så «For også skapningen» brøt av setningen. Nå fortsetter den riktig: «i håp om at også skapningen …».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 45,

@@ -1,0 +1,117 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:54:49.302Z",
+ "signature": "b1dc419af6b37e39",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 11,
+    "quote": "Dagen etter dro han",
+    "replacement": "Kort tid etter dro han",
+    "type": "error",
+    "reason": "Grunnteksten har ἐν τῷ ἑξῆς («deretter, kort tid etter»), ikke τῇ ἑξῆς («dagen etter»)."
+   },
+   {
+    "text": "nb",
+    "verseId": 11,
+    "quote": "Dagen etter",
+    "replacement": "Kort tid etter",
+    "type": "error",
+    "reason": "Grunnteksten har ἐν τῷ ἑξῆς, «kort tid etter», ikke «dagen etter» (som ville vært ἐν τῇ ἑξῆς)."
+   },
+   {
+    "text": "nb",
+    "verseId": 34,
+    "quote": "Menneskesønnen kom og spiser",
+    "replacement": "Menneskesønnen har kommet og spiser",
+    "type": "grammar",
+    "reason": "Preteritum «kom» er sideordnet med presens «spiser og drikker»; perfektum ἐλήλυθεν krever «har kommet»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "ein stor folkemengde",
+    "replacement": "ei stor folkemengd",
+    "type": "grammar",
+    "reason": "«Folkemengd» er hokjønn på nynorsk; «ein folkemengde» er bokmålsform."
+   },
+   {
+    "verseId": 12,
+    "quote": "Ein stor folkemengde",
+    "replacement": "Ei stor folkemengd",
+    "type": "grammar",
+    "reason": "«Folkemengd» er hokjønn på nynorsk; «ein folkemengde» er bokmålsform."
+   },
+   {
+    "text": "nn",
+    "verseId": 37,
+    "quote": "synderinne",
+    "replacement": "syndarinne",
+    "type": "grammar",
+    "reason": "«Synderinne» er bokmålsform; på nynorsk heter det «syndarinne», avledet av «syndar»."
+   },
+   {
+    "text": "nn",
+    "verseId": 39,
+    "quote": "synderinne",
+    "replacement": "syndarinne",
+    "type": "grammar",
+    "reason": "«Synderinne» er bokmålsform; på nynorsk heter det «syndarinne», avledet av «syndar»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    4
+   ],
+   "verse": "Like etter drog han til ein by som heiter Nain, og læresveinane hans og ei stor folkemengde gjekk med han.",
+   "type": "grammar",
+   "reason": "«Folkemengde» er hokjønn på nynorsk. Difor var «ein stor folkemengde» feil og er retta til «ei stor folkemengde».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    5
+   ],
+   "verse": "Då han nærma seg byporten, sjå, då vart ein død boren ut. Han var einaste sonen til mor si, og ho var enkje. Ei stor folkemengde frå byen var med henne.",
+   "type": "grammar",
+   "reason": "«Folkemengde» er hokjønn på nynorsk. Difor var «Ein stor folkemengde» feil og er retta til «Ei stor folkemengde».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 37,
+   "confirmed": [
+    6
+   ],
+   "verse": "Og sjå, det var ei kvinne i byen som var ei syndarinne. Då ho fekk vita at han låg til bords i huset til farisearen, kom ho med ei alabastkrukke med salve.",
+   "type": "grammar",
+   "reason": "«Synderinne» er ei bokmålsform. På nynorsk er ordet laga av «syndar» og heiter «syndarinne».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 39,
+   "confirmed": [
+    7
+   ],
+   "verse": "Då farisearen som hadde bede han, såg dette, tenkte han med seg sjølv: «Var denne mannen ein profet, ville han vita kva for ei kvinne dette er som rører ved han, at ho er ei syndarinne.»",
+   "type": "grammar",
+   "reason": "«Synderinne» er ei bokmålsform. På nynorsk er ordet laga av «syndar» og heiter «syndarinne».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 11: «Dagen etter dro han» → «Kort tid etter dro han»: Grunnteksten har ἐν τῷ ἑξῆς («deretter, kort tid etter»), ikke τῇ ἑξῆς («dagen etter»).",
+  "nb 11: «Dagen etter» → «Kort tid etter»: Grunnteksten har ἐν τῷ ἑξῆς, «kort tid etter», ikke «dagen etter» (som ville vært ἐν τῇ ἑξῆς).",
+  "nb 34: «Menneskesønnen kom og spiser» → «Menneskesønnen har kommet og spiser»: Preteritum «kom» er sideordnet med presens «spiser og drikker»; perfektum ἐλήλυθεν krever «har kommet»."
+ ],
+ "appliedAt": "2026-12-28T15:54:49.303Z",
+ "appliedSignature": "cb34f151ecf760f5"
+}

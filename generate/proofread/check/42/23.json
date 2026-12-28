@@ -1,0 +1,98 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:56:26.768Z",
+ "signature": "85b3f5acf4295665",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 33,
+    "quote": "sammen med forbrytere",
+    "replacement": "sammen med forbryterne",
+    "type": "error",
+    "reason": "Grunnteksten har bestemt form (τοὺς κακούργους) og viser til de to forbryterne i vers 32, ikke til ubestemte forbrytere."
+   },
+   {
+    "text": "nb",
+    "verseId": 33,
+    "quote": "sammen med forbrytere,",
+    "replacement": "sammen med forbryterne,",
+    "type": "error",
+    "reason": "Grunnteksten har bestemt form (τοὺς κακούργους), de to som alt er nevnt i vers 32, ikke ubestemte forbrytere."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 27,
+    "quote": "Ein stor folkemengd",
+    "replacement": "Ei stor folkemengd",
+    "type": "grammar",
+    "reason": "«Folkemengd» er hokjønn på nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "verseId": 39,
+    "quote": "brotsmenenne",
+    "replacement": "brotsmennene",
+    "type": "grammar",
+    "reason": "Skrivefeil: bunden form fleirtal av «brotsmann» er «brotsmennene»."
+   },
+   {
+    "text": "nn",
+    "verseId": 26,
+    "quote": "bera den etter Jesus",
+    "replacement": "bera han etter Jesus",
+    "type": "grammar",
+    "reason": "«Krossen» er hankjønn og skal visast til med «han», ikkje «den», på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 39,
+    "quote": "brotsmenenne",
+    "replacement": "brotsmennene",
+    "type": "grammar",
+    "reason": "Skrivefeil: bunden form fleirtal av «brotsmann» er «brotsmennene»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 33,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Da de kom til stedet som kalles Hodeskallen, korsfestet de ham der, sammen med forbryterne, én på høyre side og én på venstre.",
+   "type": "error",
+   "reason": "Det sto «sammen med forbrytere», som om det gjaldt noen som ikke var nevnt før. Grunnteksten har bestemt form og viser til de to forbryterne i vers 32.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 27,
+   "confirmed": [
+    4
+   ],
+   "verse": "Ei stor folkemengd følgde etter han, også kvinner som sørgde og gret over han.",
+   "type": "grammar",
+   "reason": "Det stod «Ein stor folkemengd», men «folkemengd» er hokjønn og skal ha artikkelen «ei».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 39,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Ein av brotsmennene som hang der, spotta han og sa: «Er ikkje du Messias? Frels deg sjølv og oss!»",
+   "type": "grammar",
+   "reason": "«brotsmenenne» var ein skrivefeil. Bunden form fleirtal av «brotsmann» er «brotsmennene».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 26: «bera den etter Jesus» → «bera han etter Jesus»: «Krossen» er hankjønn og skal visast til med «han», ikkje «den», på nynorsk."
+ ],
+ "appliedAt": "2026-12-28T15:56:26.769Z",
+ "appliedSignature": "8f7f5de1422a5627"
+}

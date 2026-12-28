@@ -1,0 +1,62 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:02:52.940Z",
+ "signature": "5cf4e39736c168e2",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 17,
+    "quote": "Gjengjeld ikke ondt",
+    "replacement": "Gjengjeld ikke noen ondt",
+    "type": "error",
+    "reason": "Grunntekstens μηδενί («ikke noen», «ingen») er utelatt, så det mangler at forbudet gjelder overfor ethvert menneske."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "avgjerda",
+    "replacement": "avgjera",
+    "type": "grammar",
+    "reason": "Infinitiven av verbet heiter «avgjera»; «avgjerda» er bunden form av substantivet «avgjerd»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "hjartevarne",
+    "replacement": "hjartevarme",
+    "type": "grammar",
+    "reason": "Skrivefeil: fleirtal av adjektivet «hjartevarm» heiter «hjartevarme»; «hjartevarne» finst ikkje."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    2
+   ],
+   "verse": "Og innrett dykk ikkje etter denne verda, men lat dykk omforma ved at sinnet vert fornya, så de kan avgjera kva som er Guds vilje: det gode, det som er til hugnad for han, det fullkomne.",
+   "type": "grammar",
+   "reason": "«avgjerda» er bunden form av substantivet «avgjerd», men etter «kan» må det stå infinitiv av verbet: «avgjera».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    3
+   ],
+   "verse": "Ver hjartevarme mot kvarandre i syskenkjærleik. Kappast om å visa kvarandre ære.",
+   "type": "grammar",
+   "reason": "«hjartevarne» var ein skrivefeil. Fleirtal av adjektivet «hjartevarm» heiter «hjartevarme».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 17: «Gjengjeld ikke ondt» → «Gjengjeld ikke noen ondt»: Grunntekstens μηδενί («ikke noen», «ingen») er utelatt, så det mangler at forbudet gjelder overfor ethvert menneske."
+ ],
+ "appliedAt": "2026-12-28T16:02:52.954Z",
+ "appliedSignature": "0be49e0abb1720a0"
+}

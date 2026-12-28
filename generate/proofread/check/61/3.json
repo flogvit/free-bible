@@ -1,0 +1,133 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:13:23.351Z",
+ "signature": "0dcd0d0e6aa500d7",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 5,
+    "quote": "vite: At himlene",
+    "replacement": "vite: at himlene",
+    "type": "grammar",
+    "reason": "Etter kolon skal det være liten forbokstav når det følger en leddsetning og ikke en helsetning."
+   },
+   {
+    "verseId": 11,
+    "quote": "gudsfrykt!",
+    "replacement": "gudsfrykt,",
+    "type": "grammar",
+    "reason": "Setningen fortsetter med leddsetningen «mens dere venter» i vers 12, så den kan ikke avsluttes med utropstegn her."
+   },
+   {
+    "text": "nb",
+    "verseId": 11,
+    "quote": "gudsfrykt!",
+    "replacement": "gudsfrykt,",
+    "type": "grammar",
+    "reason": "Setningen fortsetter med liten forbokstav i vers 12 («mens dere venter»), så utropstegnet deler den feilaktig."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "då vere i",
+    "replacement": "då vera i",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv elles (vita, gløyma, koma, venta), og rettskrivinga krev at infinitivsendinga er gjennomført."
+   },
+   {
+    "verseId": 11,
+    "quote": "livet dykkar,",
+    "replacement": "livet dykkar!",
+    "type": "grammar",
+    "reason": "Setninga er ei avslutta utropssetning, og vers 12 byrjar ei ny setning med stor forbokstav, så komma er feil sluttteikn."
+   },
+   {
+    "verseId": 17,
+    "quote": "dykkar eige faste grunn",
+    "replacement": "dykkar eigen faste grunn",
+    "type": "grammar",
+    "reason": "«Grunn» er hankjønn, så det skal heita «eigen», ikkje inkjekjønnsforma «eige»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "då vere",
+    "replacement": "då vera",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv ellers (vita, koma, hugsa), og e-infinitiven «vere» bryt med kravet om eitt gjennomført infinitivsystem."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "livet dykkar,",
+    "replacement": "livet dykkar!",
+    "type": "grammar",
+    "reason": "Vers 12 opnar ei ny setning med stor forbokstav, så utropet må avsluttast med utropsteikn og ikkje komma."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "dykkar eige faste grunn",
+    "replacement": "dykkar eigen faste grunn",
+    "type": "grammar",
+    "reason": "«Grunn» er hankjønn, så det må heita «eigen», ikkje inkjekjønnsforma «eige»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 5,
+   "confirmed": [
+    1
+   ],
+   "verse": "Men dette vil de ikke vite: at himlene var til fra eldgamle tider, og at jorden ble dannet ut av vann og gjennom vann ved Guds ord.",
+   "type": "grammar",
+   "reason": "Det sto «vite: At himlene» med stor forbokstav. Etter kolon skal det være liten forbokstav når det som følger, er en leddsetning og ikke en helsetning.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 11,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Når nå alt dette skal oppløses, hva slags mennesker bør dere da ikke være, i hellig livsførsel og gudsfrykt,",
+   "type": "grammar",
+   "reason": "Det sto «gudsfrykt!» med utropstegn, men setningen fortsetter i vers 12 med «mens dere venter på». Derfor skal det være komma.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    5,
+    7
+   ],
+   "verse": "Når alt dette skal løysast opp på denne måten, kor heilage og gudfryktige må de ikkje då vere i heile livet dykkar!",
+   "type": "grammar",
+   "reason": "Det stod «livet dykkar,» med komma, men utropet sluttar her, og vers 12 tek til med ei ny setning: «De skal venta på». Difor skal det vera utropsteikn.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Men de, mine kjære, som no veit dette på førehand, ta dykk i vare så de ikkje blir rivne med av villfaringa til dei lovlause og fell frå dykkar eigen faste grunn.",
+   "type": "grammar",
+   "reason": "Det stod «dykkar eige faste grunn», men «eige» er inkjekjønnsform. «Grunn» er hankjønn, så det skal heita «eigen».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 11: «då vere i» → «då vera i»: Teksten bruker a-infinitiv elles (vita, gløyma, koma, venta), og rettskrivinga krev at infinitivsendinga er gjennomført.",
+  "nn 11: «då vere» → «då vera»: Teksten bruker a-infinitiv ellers (vita, koma, hugsa), og e-infinitiven «vere» bryt med kravet om eitt gjennomført infinitivsystem."
+ ],
+ "appliedAt": "2026-12-28T16:13:23.367Z",
+ "appliedSignature": "b5391f05829657c8"
+}

@@ -1,0 +1,89 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:58:40.320Z",
+ "signature": "f8bb1ef054061286",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 25,
+    "quote": "naglemerkja i hendene",
+    "replacement": "naglemerka i hendene",
+    "type": "grammar",
+    "reason": "Inkjekjønnsordet «merke» heiter «merka» i bunden form fleirtal; «merkja» er ikkje rett bøying av substantivet."
+   },
+   {
+    "verseId": 25,
+    "quote": "min i naglemerkja",
+    "replacement": "min i naglemerka",
+    "type": "grammar",
+    "reason": "Inkjekjønnsordet «merke» heiter «merka» i bunden form fleirtal; «merkja» er ikkje rett bøying av substantivet."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "Så anda han på dei",
+    "replacement": "Då han hadde sagt dette, anda han på dei",
+    "type": "error",
+    "reason": "Leddet «καὶ τοῦτο εἰπών» (då han hadde sagt dette) er utelate."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "Den heilage Ande",
+    "replacement": "Den heilage ande",
+    "type": "grammar",
+    "reason": "I fleirordsnamnet skal berre det fyrste ordet ha stor bokstav: «Den heilage ande»."
+   },
+   {
+    "text": "nn",
+    "verseId": 26,
+    "quote": "igjen samla",
+    "replacement": "igjen samla inne",
+    "type": "error",
+    "reason": "«ἔσω» (inne) er utelate."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    2
+   ],
+   "verse": "Så anda han på dei og sa: «Ta imot Den heilage ande!",
+   "type": "grammar",
+   "reason": "I «Den heilage Ande» var «Ande» skrive med stor bokstav. I namn på fleire ord skal her berre det fyrste ordet ha stor bokstav: «Den heilage ande».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Dei andre læresveinane sa til han: «Vi har sett Herren!» Men han sa til dei: «Om eg ikkje får sjå naglemerka i hendene hans og leggja fingeren min i naglemerka og leggja handa mi i sida hans, vil eg ikkje tru.»",
+   "type": "grammar",
+   "reason": "«Naglemerkja» var feil bøying. Inkjekjønnsordet «naglemerke» heiter «naglemerka» i bunden form fleirtal.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 26,
+   "confirmed": [
+    5
+   ],
+   "verse": "Åtte dagar seinare var læresveinane igjen samla inne, og Tomas var med dei. Då kom Jesus medan dørene var stengte. Han stod midt imellom dei og sa: «Fred vere med dykk!»",
+   "type": "error",
+   "reason": "«Igjen samla» sa ikkje at læresveinane var inne. Grunnteksten har ordet «inne» (ἔσω), og det var utelate.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 22: «Så anda han på dei» → «Då han hadde sagt dette, anda han på dei»: Leddet «καὶ τοῦτο εἰπών» (då han hadde sagt dette) er utelate."
+ ],
+ "appliedAt": "2026-12-28T15:58:40.323Z",
+ "appliedSignature": "663a8b29b2b1cf1b"
+}

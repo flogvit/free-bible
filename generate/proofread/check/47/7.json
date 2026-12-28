@@ -1,0 +1,43 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:05:24.067Z",
+ "signature": "5edb8dd9ab1879ad",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 14,
+    "quote": "å vere sant",
+    "replacement": "å vera sant",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv elles (reinsa, fullføra, lida, leva), og rettskrivinga krev at infinitivsendinga er gjennomført, så «vere» må vera «vera»."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "dei audmjuke",
+    "replacement": "dei nedbøygde",
+    "type": "error",
+    "reason": "«Audmjuke» nemner ei dygd, men ταπεινούς tyder her dei som er nedtrykte og treng trøyst, jf. trengsla i vers 5."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    1
+   ],
+   "verse": "Men Gud, som trøystar dei nedbøygde, trøysta oss ved at Titus kom.",
+   "type": "error",
+   "reason": "«Dei audmjuke» nemner ei dygd, men det greske ordet tyder her dei som er nedtrykte og treng trøyst, slik Paulus sjølv var i trengsla i vers 5.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 14: «å vere sant» → «å vera sant»: Teksten bruker a-infinitiv elles (reinsa, fullføra, lida, leva), og rettskrivinga krev at infinitivsendinga er gjennomført, så «vere» må vera «vera»."
+ ],
+ "appliedAt": "2026-12-28T16:05:24.070Z",
+ "appliedSignature": "df32ee74e40e7b03"
+}

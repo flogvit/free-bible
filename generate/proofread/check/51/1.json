@@ -1,0 +1,70 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:07:39.046Z",
+ "signature": "c0429a9aab2b4c01",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 12,
+    "quote": "Idet dere takker Far",
+    "replacement": "Dere takker Far",
+    "type": "grammar",
+    "reason": "Verset er bare en leddsetning med «idet» og mangler hovedsetning, siden både vers 11 og vers 12 avsluttes med punktum."
+   },
+   {
+    "text": "nb",
+    "verseId": 12,
+    "quote": "Idet dere takker Far",
+    "replacement": "Dere takker Far",
+    "type": "grammar",
+    "reason": "Vers 11 slutter med punktum, så «Idet …» blir en leddsetning uten hovedsetning."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "til all uthald",
+    "replacement": "til alt uthald",
+    "type": "grammar",
+    "reason": "«Uthald» er inkjekjønn på nynorsk, så det må heita «alt uthald», ikkje «all uthald»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "til all uthald",
+    "replacement": "til alt uthald",
+    "type": "grammar",
+    "reason": "«Uthald» er inkjekjønn i nynorsk, så det skal heite «alt uthald», ikke «all uthald»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Dere takker Far, som har gjort dere i stand til å få del i de helliges arv i lyset.",
+   "type": "grammar",
+   "reason": "«Idet dere takker Far» var en leddsetning uten hovedsetning, siden både vers 11 og vers 12 slutter med punktum. Nå er verset en fullstendig setning.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "De skal styrkast med all kraft etter hans herlegdoms makt, til alt uthald og tolmod, med glede,",
+   "type": "grammar",
+   "reason": "«Uthald» er inkjekjønn, så «til all uthald» hadde feil kjønnsform. Det skal heita «til alt uthald».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:07:39.050Z",
+ "appliedSignature": "d5e4c695487201c3"
+}

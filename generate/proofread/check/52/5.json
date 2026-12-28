@@ -1,0 +1,44 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:08:25.183Z",
+ "signature": "b2287ac7b6f618df",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 12,
+    "quote": "søsken, å verdsette",
+    "replacement": "søsken, om å verdsette",
+    "type": "grammar",
+    "reason": "Preposisjonen «om» mangler: det heter «be noen om å gjøre noe»."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "at eg skriv",
+    "replacement": "at nokon skriv",
+    "type": "error",
+    "reason": "Grunnteksten har passiv infinitiv (γράφεσθαι) uten noe «jeg», så «eg» er lagt til."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    1
+   ],
+   "verse": "Vi ber dere, søsken, om å verdsette dem som arbeider hardt blant dere, som leder dere i Herren og formaner dere.",
+   "type": "grammar",
+   "reason": "I «Vi ber dere, søsken, å verdsette» manglet preposisjonen «om». Det heter «be noen om å gjøre noe».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 1: «at eg skriv» → «at nokon skriv»: Grunnteksten har passiv infinitiv (γράφεσθαι) uten noe «jeg», så «eg» er lagt til."
+ ],
+ "appliedAt": "2026-12-28T16:08:25.184Z",
+ "appliedSignature": "d21c03a6b35ff6ff"
+}

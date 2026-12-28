@@ -79,7 +79,7 @@
     "bookId": 42,
     "chapterId": 13,
     "verseId": 11,
-    "text": "Der var det en kvinne som hadde en vanmaktsånd i atten år. Hun gikk krokbøyd og kunne på ingen måte rette seg opp.",
+    "text": "Der var det en kvinne som hadde hatt en vanmaktsånd i atten år. Hun gikk krokbøyd og kunne på ingen måte rette seg opp.",
     "versions": [
       {
         "text": "Der var det en kvinne som hadde vært plaget av en sykdomsånd i atten år. Hun gikk krokbøyd og kunne ikke rette seg opp.",
@@ -90,6 +90,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det greske πνεῦμα ἔχουσα ἀσθενείας er presens partisipp – 'som har en vanmaktsånd', ikke 'hadde hatt'. Hun har fortsatt ånden på dette tidspunktet i fortellingen. 'Hadde hatt' (pluskvamperfektum) antyder at hun allerede var fri fra den."
+      },
+      {
+        "text": "Der var det en kvinne som hadde en vanmaktsånd i atten år. Hun gikk krokbøyd og kunne på ingen måte rette seg opp.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«hadde en vanmaktsånd i atten år» lød som om plagen var over. Den hadde vart i atten år og varte fortsatt, og da må det hete «hadde hatt».",
+        "alternative": false
       }
     ]
   },
@@ -281,7 +288,7 @@
     "bookId": 42,
     "chapterId": 13,
     "verseId": 34,
-    "text": "Jerusalem, Jerusalem, du som dreper profetene og steiner dem som er sendt til deg! Hvor ofte har jeg ikke villet samle barna dine, slik en høne samler sitt kulle under vingene sine. Men dere ville ikke.",
+    "text": "Jerusalem, Jerusalem, du som dreper profetene og steiner dem som er sendt til deg! Hvor ofte har jeg ikke villet samle barna dine, slik en høne samler sitt kull under vingene sine. Men dere ville ikke.",
     "versions": [
       {
         "text": "Jerusalem, Jerusalem, du som dreper profetene og steiner dem som er sendt til deg! Hvor ofte ville jeg ikke samle barna dine, slik en høne samler kyllingene under vingene sine. Men dere ville ikke.",
@@ -292,6 +299,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "ἠθέλησα er aorist indikativ – 'har jeg villet' gir bedre gjengivelse av det gjentatte ønsket over tid enn 'ville jeg'. 'Hvor ofte ville jeg ikke' kan misforstås som at Jesus ikke ville samle dem, mens 'Hvor ofte har jeg ikke villet' tydeligere uttrykker det retoriske 'gang på gang har jeg ønsket å'."
+      },
+      {
+        "text": "Jerusalem, Jerusalem, du som dreper profetene og steiner dem som er sendt til deg! Hvor ofte har jeg ikke villet samle barna dine, slik en høne samler sitt kulle under vingene sine. Men dere ville ikke.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«sitt kulle» var feil form. En flokk med kyllinger heter «et kull», så det skal stå «sitt kull».",
+        "alternative": false
       }
     ]
   },

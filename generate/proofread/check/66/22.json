@@ -1,0 +1,99 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:16:21.069Z",
+ "signature": "3b0b81f05bc1933b",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 19,
+    "quote": "slik det er skrevet i denne boken",
+    "replacement": "som det er skrevet om i denne boken",
+    "type": "error",
+    "reason": "«τῶν γεγραμμένων» viser til livets tre og den hellige byen som er omtalt i boken, ikke til at selve straffen skjer slik det er skrevet."
+   },
+   {
+    "text": "nb",
+    "verseId": 11,
+    "quote": "La den som gjør urett",
+    "replacement": "«La den som gjør urett",
+    "type": "grammar",
+    "reason": "Engelens tale fra vers 10 fortsetter her, men anførselstegnet som åpner replikken, mangler."
+   },
+   {
+    "text": "nb",
+    "verseId": 11,
+    "quote": "fortsatt bli helliggjort.",
+    "replacement": "fortsatt bli helliggjort.»",
+    "type": "grammar",
+    "reason": "Anførselstegnet som avslutter talen i verset, mangler."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "nokon forbanning",
+    "replacement": "noka forbanning",
+    "type": "grammar",
+    "reason": "«Forbanning» er hokjønn, så determinativet skal vera «noka», ikkje hankjønnsforma «nokon»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "nokon forbanning",
+    "replacement": "noka forbanning",
+    "type": "grammar",
+    "reason": "«Forbanning» er hokjønn på nynorsk, så det skal heite «noka»."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "i all æve og æva",
+    "replacement": "i all æve",
+    "type": "grammar",
+    "reason": "«Æve og æva» blander ubestemt og bestemt form av samme ord; det faste uttrykket er «i all æve»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 11,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "«La den som gjør urett, fortsatt gjøre urett. La den som er uren, fortsatt være uren. La den som er rettferdig, fortsatt øve rettferdighet. Og la den som er hellig, fortsatt bli helliggjort.»",
+   "type": "grammar",
+   "reason": "Engelens tale fra vers 10 fortsetter i dette verset, men anførselstegnene manglet både foran «La den som gjør urett» og etter «fortsatt bli helliggjort».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    3
+   ],
+   "verse": "Og dersom noen tar bort noe fra ordene i denne profetiske boken, skal Gud ta bort hans del fra livets tre og fra den hellige byen, som det er skrevet om i denne boken.",
+   "type": "error",
+   "reason": "«slik det er skrevet i denne boken» kunne forstås som at selve straffen er forutsagt i boken. I grunnteksten er det livets tre og den hellige byen det er skrevet om.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Og det skal ikkje lenger vera noka forbanning. Trona til Gud og Lammet skal vera i byen, og tenarane hans skal tena han.",
+   "type": "grammar",
+   "reason": "«Forbanning» er hokjønn, men stod med hankjønnsforma «nokon» i «nokon forbanning». Rett form er «noka».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 5: «i all æve og æva» → «i all æve»: «Æve og æva» blander ubestemt og bestemt form av samme ord; det faste uttrykket er «i all æve»."
+ ],
+ "appliedAt": "2026-12-28T16:16:21.072Z",
+ "appliedSignature": "b4b4718ce12b6a61"
+}

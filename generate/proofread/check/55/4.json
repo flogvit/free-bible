@@ -1,0 +1,123 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:09:52.941Z",
+ "signature": "4ee342da387ffbce",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 15,
+    "quote": "Vokt deg også for ham",
+    "replacement": "Vokt også du deg for ham",
+    "type": "error",
+    "reason": "«Også» hører til «du» (καὶ σύ), men er her knyttet til «ham», slik at meningen blir at Timoteus skal vokte seg for enda en person."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 13,
+    "quote": "let att",
+    "replacement": "la att",
+    "type": "grammar",
+    "reason": "«Lata att» tyder å lukka, og preteritum skal dessutan skrivast «lét»; å etterlata ein ting heiter «leggja att», preteritum «la att»."
+   },
+   {
+    "verseId": 14,
+    "quote": "kopparsmeden",
+    "replacement": "koparsmeden",
+    "type": "grammar",
+    "reason": "Metallet heiter «kopar» på nynorsk, så «koppar-» er feil skrivemåte."
+   },
+   {
+    "verseId": 14,
+    "quote": "Måtte Herren gje han att etter gjerningane hans!",
+    "replacement": "Herren skal gje han att etter gjerningane hans.",
+    "type": "error",
+    "reason": "Grunnteksten har futurum (ἀποδώσει), ei utsegn om kva Herren skal gjera, ikkje eit ønske."
+   },
+   {
+    "verseId": 20,
+    "quote": "let eg att",
+    "replacement": "lét eg verta att",
+    "type": "grammar",
+    "reason": "«Lata att» tyder å lukka, og preteritum skal skrivast «lét»; om å etterlata ein person må det heita «lét verta att»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "i hopetal, dei som klør dei i øyra",
+    "replacement": "i hopetal, fordi det klør dei i øyra",
+    "type": "error",
+    "reason": "Partisippet κνηθόμενοι står til folket som har kløe i øyra, ikkje til lærarane."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "let att",
+    "replacement": "la att",
+    "type": "grammar",
+    "reason": "«Lata att» tyder å lukka; å etterlata ein ting heiter «leggja att», i fortid «la att»."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "Måtte Herren gje han att etter gjerningane hans!",
+    "replacement": "Herren skal gje han att etter gjerningane hans.",
+    "type": "error",
+    "reason": "Grunnteksten har futurum (ἀποδώσει), ei utsegn om det som skal skje, ikkje eit ønske."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "let eg att i Milet",
+    "replacement": "let eg vera att i Milet",
+    "type": "grammar",
+    "reason": "«Lata att» tyder å lukka; å etterlata nokon heiter «lata vera att»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    2
+   ],
+   "verse": "For det skal koma ei tid då dei ikkje vil tola den sunne læra, men etter sine eigne lyster skal dei samla seg lærarar i hopetal, fordi det klør dei i øyra.",
+   "type": "error",
+   "reason": "«dei som klør dei i øyra» viste til lærarane. I grunnteksten er det folket sjølv som har kløe i øyra, og difor samlar dei seg lærarar.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Når du kjem, ta med kappa som eg la att i Troas hos Karpos, og bøkene, særleg pergamenta.",
+   "type": "grammar",
+   "reason": "«let att» tyder «lukka». Å etterlata ein ting heiter «leggja att», i fortid «la att».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    9
+   ],
+   "verse": "Erastos vart att i Korint, og Trofimos let eg vera att i Milet, for han var sjuk.",
+   "type": "grammar",
+   "reason": "«let eg att» tyder «lukka eg». Når ein etterlèt nokon ein stad, heiter det «lata vera att».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 15: «Vokt deg også for ham» → «Vokt også du deg for ham»: «Også» hører til «du» (καὶ σύ), men er her knyttet til «ham», slik at meningen blir at Timoteus skal vokte seg for enda en person.",
+  "nn 14: «kopparsmeden» → «koparsmeden»: Metallet heiter «kopar» på nynorsk, så «koppar-» er feil skrivemåte.",
+  "nn 14: «Måtte Herren gje han att etter gjerningane hans!» → «Herren skal gje han att etter gjerningane hans.»: Grunnteksten har futurum (ἀποδώσει), ei utsegn om kva Herren skal gjera, ikkje eit ønske.",
+  "nn 14: «Måtte Herren gje han att etter gjerningane hans!» → «Herren skal gje han att etter gjerningane hans.»: Grunnteksten har futurum (ἀποδώσει), ei utsegn om det som skal skje, ikkje eit ønske.",
+  "nn 20: «let eg att» → «lét eg verta att»: «Lata att» tyder å lukka, og preteritum skal skrivast «lét»; om å etterlata ein person må det heita «lét verta att»."
+ ],
+ "appliedAt": "2026-12-28T16:09:52.950Z",
+ "appliedSignature": "95ff3a40bcc60c8f"
+}

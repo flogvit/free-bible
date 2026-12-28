@@ -1,0 +1,100 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:08:21.824Z",
+ "signature": "238194b651564866",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 10,
+    "quote": "uklanderlig vis vi levde",
+    "replacement": "uklanderlig vi levde",
+    "type": "grammar",
+    "reason": "«på hvor hellig, rettferdig og uklanderlig vis vi levde» er ugrammatisk; «hvor» + adverb skal stå uten «vis»."
+   },
+   {
+    "text": "nb",
+    "verseId": 10,
+    "quote": "uklanderlig vis vi levde",
+    "replacement": "uklanderlig vi levde",
+    "type": "grammar",
+    "reason": "«På hvor hellig … vis vi levde» er ugrammatisk; «vis» må ut etter «hvor» + adverb."
+   },
+   {
+    "text": "nb",
+    "verseId": 17,
+    "quote": "lengtet enda mer etter å se ansiktet deres igjen",
+    "replacement": "strevde enda mer for å få se ansiktet deres igjen, med stor lengsel",
+    "type": "error",
+    "reason": "Leddet ἐν πολλῇ ἐπιθυμίᾳ («med stor lengsel») er utelatt; verbet ἐσπουδάσαμεν («strevde») og lengselen er slått sammen til ett."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "borna sine,",
+    "replacement": "borna sine.",
+    "type": "grammar",
+    "reason": "Verset sluttar med komma, men vers 12 byrjar ei ny, sjølvstendig setning med stor bokstav («Vi oppmoda»)."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "lengta vi endå sterkare",
+    "replacement": "lengta endå sterkare",
+    "type": "grammar",
+    "reason": "Subjektet «vi» står dobbelt i heilsetninga («Men vi, sysken, … lengta vi»)."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 10,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Dere er vitner, og det er Gud, på hvor hellig, rettferdig og uklanderlig vi levde blant dere som tror.",
+   "type": "grammar",
+   "reason": "«på hvor hellig, rettferdig og uklanderlig vis vi levde» var ugrammatisk. Etter «hvor hellig, rettferdig og uklanderlig» skal ikke «vis» stå.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 17,
+   "confirmed": [
+    3
+   ],
+   "verse": "Men vi, søsken, som for en kort tid ble revet bort fra dere – av ansikt, ikke av hjerte – strevde enda mer, med stor lengsel, for å få se ansiktet deres igjen.",
+   "type": "error",
+   "reason": "Grunnteksten sier både at de strevde for å få se dem igjen, og at det skjedde «med stor lengsel». «lengtet enda mer etter å se» slo de to leddene sammen, så strevet falt ut.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    4
+   ],
+   "verse": "De veit korleis vi var mot kvar ein av dykk, som ein far mot borna sine.",
+   "type": "grammar",
+   "reason": "Verset slutta med komma etter «borna sine», men vers 12 byrjar ei ny, sjølvstendig setning med «Vi oppmoda». Difor skal det stå punktum.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    5
+   ],
+   "verse": "Men vi, sysken, då vi for ei kort stund vart rivne frå dykk – i kroppen, men ikkje i hjarta – lengta endå sterkare etter å sjå andletet dykkar, med stor saknad.",
+   "type": "grammar",
+   "reason": "Subjektet «vi» stod to gonger i heilsetninga: «Men vi, sysken, … lengta vi». Det siste «vi» er teke bort.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:08:21.825Z",
+ "appliedSignature": "2ba58e4ec8f3a952"
+}

@@ -1,0 +1,44 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:13:31.862Z",
+ "signature": "3317f1e5b51be0e1",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "dei som syndar ikkje til døden",
+    "replacement": "dei som syndar, men ikkje til døden",
+    "type": "grammar",
+    "reason": "Feil ordstilling: «ikkje» kan ikke stå rett etter verbet i en leddsetning på denne måten; nektelsen gjelder «til døden» og må skilles ut."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "i det vonde",
+    "replacement": "i makta åt den vonde",
+    "type": "error",
+    "reason": "«ὁ πονηρός» i vers 18 er en person («den vonde»), og «ἐν τῷ πονηρῷ» viser etter sammenhengen til den samme, ikke til det onde som abstrakt størrelse, selv om formen alene er tvetydig."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    1
+   ],
+   "verse": "Om nokon ser bror sin gjera ei synd som ikkje er til døden, skal han be, og han skal gje han liv – det gjeld dei som syndar, men ikkje til døden. Det finst synd som er til døden; det er ikkje om den eg seier at ein skal be.",
+   "type": "grammar",
+   "reason": "I «dei som syndar ikkje til døden» stod «ikkje» rett etter verbet i ei leddsetning, og det er feil ordstilling. Nektinga høyrer til «til døden» og er no skild ut med «men».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 19: «i det vonde» → «i makta åt den vonde»: «ὁ πονηρός» i vers 18 er en person («den vonde»), og «ἐν τῷ πονηρῷ» viser etter sammenhengen til den samme, ikke til det onde som abstrakt størrelse, selv om formen alene er tvetydig."
+ ],
+ "appliedAt": "2026-12-28T16:13:31.863Z",
+ "appliedSignature": "b528ae99e6d89dcf"
+}

@@ -1,0 +1,88 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:03:10.564Z",
+ "signature": "a11137b9f47bb1fd",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 31,
+    "quote": "de også selv skal få",
+    "replacement": "de også selv nå skal få",
+    "type": "error",
+    "reason": "Det andre «nå» (νῦν) i grunnteksten, «for at også de nå skal få barmhjertighet», er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 31,
+    "quote": "for at de også selv skal få",
+    "replacement": "for at de også selv nå skal få",
+    "type": "error",
+    "reason": "Det andre νῦν («nå») i grunnteksten er utelatt i hensiktsleddet."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 32,
+    "quote": "har innestengd alle",
+    "replacement": "har innestengt alle",
+    "type": "grammar",
+    "reason": "Etter «har» skal det stå supinum «innestengt», ikkje den bøygde partisippforma «innestengd»."
+   },
+   {
+    "verseId": 26,
+    "quote": "friaren",
+    "replacement": "frigjeraren",
+    "type": "error",
+    "reason": "«Friar» tyder ein som friar til nokon, medan ὁ ῥυόμενος er han som bergar og set fri."
+   },
+   {
+    "text": "nn",
+    "verseId": 26,
+    "quote": "friaren",
+    "replacement": "frigjeraren",
+    "type": "error",
+    "reason": "«Friar» tyder ein som frir til nokon, medan grunnteksten har ὁ ῥυόμενος, han som bergar og set fri."
+   },
+   {
+    "text": "nn",
+    "verseId": 32,
+    "quote": "innestengd",
+    "replacement": "innestengt",
+    "type": "grammar",
+    "reason": "Etter «har» skal verbet stå i supinum, «innestengt», ikkje i den bøygde partisippforma «innestengd»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 26,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Og slik skal heile Israel bli frelst, som det står skrive: «Frå Sion skal frigjeraren koma, han skal venda gudløysa bort frå Jakob.»",
+   "type": "error",
+   "reason": "«Friaren» blir forstått som ein som frir til nokon. Grunnteksten talar om han som bergar og set fri, altså «frigjeraren».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 32,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "For Gud har innestengt alle i ulydnad, så han kunne miskunna alle.",
+   "type": "grammar",
+   "reason": "Etter «har» skal verbet stå i supinum, «innestengt». «Innestengd» er forma for hankjønn og hokjønn av partisippet.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 31: «de også selv skal få» → «de også selv nå skal få»: Det andre «nå» (νῦν) i grunnteksten, «for at også de nå skal få barmhjertighet», er utelatt.",
+  "nb 31: «for at de også selv skal få» → «for at de også selv nå skal få»: Det andre νῦν («nå») i grunnteksten er utelatt i hensiktsleddet."
+ ],
+ "appliedAt": "2026-12-28T16:03:10.569Z",
+ "appliedSignature": "4b0cc028c343ecd2"
+}

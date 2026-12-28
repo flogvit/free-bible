@@ -1,0 +1,190 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:09:23.247Z",
+ "signature": "08279484d93d32b6",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 10,
+    "quote": "strever og kjemper",
+    "replacement": "strever og blir hånt",
+    "type": "error",
+    "reason": "Grunnteksten har ὀνειδιζόμεθα, «vi blir hånt», mens «kjemper» gjengir en annen lesemåte (ἀγωνιζόμεθα)."
+   },
+   {
+    "verseId": 4,
+    "quote": "har skapt er godt",
+    "replacement": "har skapt, er godt",
+    "type": "grammar",
+    "reason": "Det mangler obligatorisk komma etter den innskutte leddsetningen «Gud har skapt»."
+   },
+   {
+    "text": "nb",
+    "verseId": 4,
+    "quote": "skapt er godt",
+    "replacement": "skapt, er godt",
+    "type": "grammar",
+    "reason": "Det mangler komma etter leddsetningen «Gud har skapt»."
+   },
+   {
+    "text": "nb",
+    "verseId": 10,
+    "quote": "strever og kjemper",
+    "replacement": "strever og blir hånet",
+    "type": "error",
+    "reason": "Grunnteksten har «ὀνειδιζόμεθα», «vi blir hånet», ikke «vi kjemper»."
+   },
+   {
+    "text": "nb",
+    "verseId": 11,
+    "quote": "Pålegg og undervis om dette",
+    "replacement": "Pålegg dem dette og undervis om det",
+    "type": "grammar",
+    "reason": "«Pålegge» krever direkte objekt og kan ikke dele preposisjonsleddet «om dette» med «undervis»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 1,
+    "quote": "villfarne ånder",
+    "replacement": "villeiande ånder",
+    "type": "error",
+    "reason": "Gresk «πλάνοις» tyder ånder som fører andre vilt, ikkje ånder som sjølve har fare vilt."
+   },
+   {
+    "verseId": 7,
+    "quote": "verdslause",
+    "replacement": "verdslege",
+    "type": "error",
+    "reason": "«Verdslause» er ikkje rett ord her; gresk «βεβήλους» tyder verdslege eller vanheilage."
+   },
+   {
+    "verseId": 15,
+    "quote": "heil og fullt",
+    "replacement": "heilt og fullt",
+    "type": "grammar",
+    "reason": "Det faste adverbuttrykket heiter «heilt og fullt», med t i begge ledda."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "villfarne ånder",
+    "replacement": "forførande ånder",
+    "type": "error",
+    "reason": "«πλάνοις» tyder her at åndene fører andre vill, mens «villfarne» seier at dei sjølve har fare vill."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "verdslause",
+    "replacement": "verdslege",
+    "type": "error",
+    "reason": "«Verdslause» er ikkje eit rett skrive ord, og «βεβήλους» tyder verdslege eller vanheilage, ikkje verdlause."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "lær det",
+    "replacement": "undervis i det",
+    "type": "error",
+    "reason": "«Δίδασκε» tyder «undervis», men «lær det» blir forstått som at Timoteus sjølv skal læra det."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "handpålegging",
+    "replacement": "handspålegging",
+    "type": "grammar",
+    "reason": "Samansetjinga skal ha binde-s: «handspålegging»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 4,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "For alt det Gud har skapt, er godt, og ingenting skal forkastes når det mottas med takksigelse,",
+   "type": "grammar",
+   "reason": "I «alt det Gud har skapt er godt» manglet kommaet etter leddsetningen «Gud har skapt».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 11,
+   "confirmed": [
+    5
+   ],
+   "verse": "Pålegg dem dette og undervis om det.",
+   "type": "grammar",
+   "reason": "I «Pålegg og undervis om dette» manglet «pålegg» objekt, for det heter ikke å «pålegge om» noe. Nå har hvert verb sitt eget ledd.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Anden seier klårt at i dei siste tider skal somme falla frå trua og halda seg til forførande ånder og lærdomar frå demonar.",
+   "type": "error",
+   "reason": "«Villfarne ånder» tyder ånder som sjølve har fare vilt. Grunnteksten talar her om ånder som fører andre vilt.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    8,
+    9
+   ],
+   "verse": "Men vis frå deg verdslege og kjerringaktige mytar. Øv deg heller i gudsfrykt.",
+   "type": "error",
+   "reason": "«Verdslause» er ikkje eit rett norsk ord. Grunnteksten har eit ord som tyder verdsleg eller vanheilag.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    10
+   ],
+   "verse": "Pålegg dette og undervis i det.",
+   "type": "error",
+   "reason": "«Lær det» blir lett forstått som at Timoteus sjølv skal læra det. Grunnteksten seier at han skal undervisa andre.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    11
+   ],
+   "verse": "Forsøm ikkje nådegåva som er i deg, den som vart gjeven deg gjennom profetord med handspålegging frå eldsterådet.",
+   "type": "grammar",
+   "reason": "«Handpålegging» mangla binde-s. Den faste forma av ordet er «handspålegging».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    12
+   ],
+   "verse": "Legg vinn på dette, ver heilt og fullt i det, så framgangen din kan bli synleg for alle.",
+   "type": "grammar",
+   "reason": "I «heil og fullt» mangla det ein t. Det faste uttrykket er «heilt og fullt».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 10: «strever og kjemper» → «strever og blir hånt»: Grunnteksten har ὀνειδιζόμεθα, «vi blir hånt», mens «kjemper» gjengir en annen lesemåte (ἀγωνιζόμεθα).",
+  "nb 10: «strever og kjemper» → «strever og blir hånet»: Grunnteksten har «ὀνειδιζόμεθα», «vi blir hånet», ikke «vi kjemper»."
+ ],
+ "appliedAt": "2026-12-28T16:09:23.252Z",
+ "appliedSignature": "af457ed13e2b8a01"
+}

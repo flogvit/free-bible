@@ -1,0 +1,122 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:57:28.987Z",
+ "signature": "4f87ba0d63c17244",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 42,
+    "quote": "der David var fra",
+    "replacement": "der David var",
+    "type": "grammar",
+    "reason": "«Der ... fra» er en ugrammatisk sammenblanding av «der David var» og «som David var fra»; grunnteksten har «der David var»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 24,
+    "quote": "døm ein rettferdig dom!",
+    "replacement": "døm ein rettferdig dom!»",
+    "type": "grammar",
+    "reason": "Sluttteiknet for sitatet manglar; talen til Jesus frå vers 21 sluttar her."
+   },
+   {
+    "verseId": 27,
+    "quote": "kvar er ifrå",
+    "replacement": "kvar han er ifrå",
+    "type": "grammar",
+    "reason": "Subjektet «han» manglar i den underordna spørjesetninga."
+   },
+   {
+    "verseId": 32,
+    "quote": "tempeltenestfolk",
+    "replacement": "tempeltenestefolk",
+    "type": "grammar",
+    "reason": "Feil samansetjingsform: det heiter «tenestefolk» på nynorsk, med -e-."
+   },
+   {
+    "verseId": 35,
+    "quote": "undervisa grekarane?»",
+    "replacement": "undervisa grekarane?",
+    "type": "grammar",
+    "reason": "Sitatet er avslutta for tidleg; talen til jødane held fram til slutten av vers 36."
+   },
+   {
+    "verseId": 45,
+    "quote": "Tempeltenestfolka",
+    "replacement": "Tempeltenestefolka",
+    "type": "grammar",
+    "reason": "Feil samansetjingsform: det heiter «tenestefolk» på nynorsk, med -e-."
+   },
+   {
+    "text": "nn",
+    "verseId": 24,
+    "quote": "rettferdig dom!",
+    "replacement": "rettferdig dom!»",
+    "type": "grammar",
+    "reason": "Sluttteiknet for Jesu tale, som vart opna i vers 21, manglar."
+   },
+   {
+    "text": "nn",
+    "verseId": 35,
+    "quote": "undervisa grekarane?»",
+    "replacement": "undervisa grekarane?",
+    "type": "grammar",
+    "reason": "Sitatet held fram i vers 36 og blir avslutta der, så sluttteiknet står i feil vers."
+   },
+   {
+    "text": "nn",
+    "verseId": 51,
+    "quote": "kva han har gjort",
+    "replacement": "kva han gjer",
+    "type": "error",
+    "reason": "Grunnteksten har presens (ποιεῖ, «gjer»), ikkje perfektum."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 42,
+   "confirmed": [
+    1
+   ],
+   "verse": "Har ikke Skriften sagt at Messias kommer av Davids ætt og fra Betlehem, landsbyen der David var?»",
+   "type": "grammar",
+   "reason": "«landsbyen der David var fra» blandet sammen «der David var» og «som David var fra». Grunnteksten har «der David var».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 24,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Døm ikkje etter det de ser, men døm ein rettferdig dom!»",
+   "type": "grammar",
+   "reason": "Sluttteiknet mangla etter «døm ein rettferdig dom!». Talen til Jesus, som opnar i vers 21, sluttar her.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 35,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Då sa jødane seg imellom: «Kvar vil han gå, sidan vi ikkje skal finna han? Vil han kanskje gå til dei spreidde mellom grekarane, og undervisa grekarane?",
+   "type": "grammar",
+   "reason": "Sitatet vart avslutta for tidleg etter «undervisa grekarane?». Talen til jødane held fram og sluttar først i vers 36.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 27: «kvar er ifrå» → «kvar han er ifrå»: Subjektet «han» manglar i den underordna spørjesetninga.",
+  "nn 32: «tempeltenestfolk» → «tempeltenestefolk»: Feil samansetjingsform: det heiter «tenestefolk» på nynorsk, med -e-.",
+  "nn 45: «Tempeltenestfolka» → «Tempeltenestefolka»: Feil samansetjingsform: det heiter «tenestefolk» på nynorsk, med -e-.",
+  "nn 51: «kva han har gjort» → «kva han gjer»: Grunnteksten har presens (ποιεῖ, «gjer»), ikkje perfektum."
+ ],
+ "appliedAt": "2026-12-28T15:57:28.990Z",
+ "appliedSignature": "ec3a2f196c433ff9"
+}

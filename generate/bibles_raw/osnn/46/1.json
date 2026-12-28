@@ -69,7 +69,16 @@
     "bookId": 46,
     "chapterId": 1,
     "verseId": 11,
-    "text": "For eg har fått høyra om dykk, sysken, av Kloes folk, at det er strid mellom dykk."
+    "text": "For eg har fått høyra om dykk, syskena mine, av Kloes folk, at det er strid mellom dykk.",
+    "versions": [
+      {
+        "text": "For eg har fått høyra om dykk, sysken, av Kloes folk, at det er strid mellom dykk.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Den gamle teksten hadde berre «sysken», men grunnteksten har «syskena mine». Ordet «mine» var utelate.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 46,
@@ -195,11 +204,18 @@
     "bookId": 46,
     "chapterId": 1,
     "verseId": 23,
-    "text": "men vi forkynner Kristus krossfesta – for jødar ei snublestein og for heidningfolk ein dårskap.",
+    "text": "men vi forkynner Kristus krossfesta – for jødar ein snublestein og for heidningfolk ein dårskap,",
     "versions": [
       {
         "text": "men vi forkynner Kristus krossfesta – for jødar ei snublestein og for heidningfolk ein dårskap,",
         "explanation": "Verset bør avsluttast med punktum, ikkje komma, då vers 24 byrjar ein ny setning med 'men for dei som er kalla'. Kommaet skaper unødig oppheng i munnleg lesing."
+      },
+      {
+        "text": "men vi forkynner Kristus krossfesta – for jødar ei snublestein og for heidningfolk ein dårskap.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Snublestein» er hankjønn, så «ei snublestein» var feil. Punktumet etter «ein dårskap» var òg feil, for setninga held fram med «men» i vers 24.",
+        "alternative": false
       }
     ]
   },

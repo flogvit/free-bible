@@ -75,7 +75,7 @@
     "bookId": 42,
     "chapterId": 15,
     "verseId": 8,
-    "text": "«Eller kva kvinne som har ti sølvpengar og mistar éin av dei, tenner ikkje ei lampe og feiar huset og leitar nøye til ho finn henne?",
+    "text": "«Eller kva kvinne som har ti sølvpengar og mistar éin av dei, tenner ikkje ei lampe og feiar huset og leitar nøye til ho finn han?",
     "versions": [
       {
         "text": "«Eller kva kvinne som har ti sølvpengar og mistar éin av dei, tenner ikkje ei lampe og feigar huset og leitar nøye til ho finn han?",
@@ -86,6 +86,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "'Feigar' er ikkje eit korrekt nynorsk verb. Det rette ordet er 'feiar' (å feia). 'Feigar' betyr 'gjer feig', noko heilt anna."
+      },
+      {
+        "text": "«Eller kva kvinne som har ti sølvpengar og mistar éin av dei, tenner ikkje ei lampe og feiar huset og leitar nøye til ho finn henne?",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Finn henne» hadde feil kjønn. Pronomenet viser til sølvpengen, som er hankjønn («éin av dei»), og skal vera «han».",
+        "alternative": false
       }
     ]
   },
@@ -93,11 +100,18 @@
     "bookId": 42,
     "chapterId": 15,
     "verseId": 9,
-    "text": "Og når ho har funne henne, kallar ho saman venninner og grannekvinner og seier: 'Gled dykk med meg, for eg har funne sølvpengen eg hadde mista!'",
+    "text": "Og når ho har funne han, kallar ho saman venninner og grannekvinner og seier: 'Gled dykk med meg, for eg har funne sølvpengen eg hadde mista!'",
     "versions": [
       {
         "text": "Og når ho har funne han, kallar ho saman venninner og grannekvinner og seier: 'Gled dykk med meg, for eg har funne sølvpengen eg hadde mista!'»",
         "explanation": "Same som vers 8 - pronomenet bør samsvara med hokjønnssubstantivet 'sølvpeng/mynt'."
+      },
+      {
+        "text": "Og når ho har funne henne, kallar ho saman venninner og grannekvinner og seier: 'Gled dykk med meg, for eg har funne sølvpengen eg hadde mista!'",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Funne henne» hadde feil kjønn. Pronomenet viser til «sølvpengen», som er hankjønn, og skal vera «han».",
+        "alternative": false
       }
     ]
   },
@@ -135,7 +149,16 @@
     "bookId": 42,
     "chapterId": 15,
     "verseId": 14,
-    "text": "Då han hadde brukt opp alt, kom det ein svær hungersnaud over det landet, og han byrja å lida naud."
+    "text": "Då han hadde brukt opp alt, kom det ei svær hungersnaud over det landet, og han byrja å lida naud.",
+    "versions": [
+      {
+        "text": "Då han hadde brukt opp alt, kom det ein svær hungersnaud over det landet, og han byrja å lida naud.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Ein svær hungersnaud» hadde feil artikkel. «Hungersnaud» er hokjønn på nynorsk og skal ha «ei».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,
@@ -183,7 +206,7 @@
     "bookId": 42,
     "chapterId": 15,
     "verseId": 22,
-    "text": "Men faren sa til tenarane sine: 'Skund dykk! Hent den finaste kappa og kle han i den, og gjev han ein ring på handa og sko på føtene.'",
+    "text": "Men faren sa til tenarane sine: 'Skund dykk! Hent den finaste kappa og kle han i den, og gjev han ein ring på handa og sko på føtene.",
     "versions": [
       {
         "text": "Men faren sa til tenarane sine: 'Skund dykk! Hent den finaste kappa og kle han i den, og set ein ring på handa hans og sko på føtene.",
@@ -196,6 +219,13 @@
       {
         "text": "Men faren sa til tenarane sine: 'Skund dykk! Hent den finaste kappa og kle han i den, og set ein ring på handa hans og sko på føtene.'",
         "explanation": "Versjonshistorikken viser at 'gjev han' var valt som betre flyt enn 'set', men noverande versjon har gått tilbake til 'set'. 'Gjev han ein ring' er meir naturleg i munnleg tale."
+      },
+      {
+        "text": "Men faren sa til tenarane sine: 'Skund dykk! Hent den finaste kappa og kle han i den, og gjev han ein ring på handa og sko på føtene.'",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Hermeteiknet etter «sko på føtene.» avslutta talen til faren for tidleg. Han held fram med å tala i vers 23 og sluttar fyrst med «er funnen» i vers 24.",
+        "alternative": false
       }
     ]
   },
@@ -253,7 +283,16 @@
     "bookId": 42,
     "chapterId": 15,
     "verseId": 30,
-    "text": "Men når denne sonen din kjem, han som har sløst bort formuen din med horer, då slaktar du gjøkalven for han!'"
+    "text": "Men då denne sonen din kom, han som har sløst bort formuen din med horer, då slakta du gjøkalven for han!'",
+    "versions": [
+      {
+        "text": "Men når denne sonen din kjem, han som har sløst bort formuen din med horer, då slaktar du gjøkalven for han!'",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Når denne sonen din kjem» og «slaktar du» stod i notid, som om det galdt noko som plar henda eller skal henda. Grunnteksten har fortid og fortel om noko som alt har hendt: sonen kom, og faren slakta kalven.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 42,

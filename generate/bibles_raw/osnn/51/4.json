@@ -33,13 +33,20 @@
     "bookId": 51,
     "chapterId": 4,
     "verseId": 4,
-    "text": "Be om at eg kan gjera det kjend slik det er rett at eg talar.",
+    "text": "Be om at eg kan gjera han kjend slik det er rett at eg talar.",
     "versions": [
       {
         "text": "Be om at eg kan gjera det kjend slik eg bør tala.",
         "type": "error",
         "severity": "major",
         "explanation": "Verset startar med 'Be om at' som ser ut til å vera ei framhald av vers 3, men i gresk er det Paulus som ber om at han skal openberja/gjera kjend løyndomen. Det viktigaste problemet er at 'det' (αὐτὸ) refererer til 'Kristi løyndom' frå vers 3, og dette kjem ikkje tydeleg nok fram. Dessutan er 'slik eg bør tala' noko uklårt – det greske 'ὡς δεῖ με λαλῆσαι' betyr 'slik det er naudsynt/rett at eg talar'. Ei lita justering gjer dette klarare."
+      },
+      {
+        "text": "Be om at eg kan gjera det kjend slik det er rett at eg talar.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «gjera det kjend» samsvara ikkje inkjekjønnsordet «det» med «kjend». Pronomenet viser til «løyndom» i vers 3, som er hankjønn, og skal difor vera «han».",
+        "alternative": false
       }
     ]
   },

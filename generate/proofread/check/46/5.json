@@ -1,0 +1,137 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:04:08.677Z",
+ "signature": "80fd10879209fc7a",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 8,
+    "quote": "ondskaps og sletthetens surdeig",
+    "replacement": "ondskapens og sletthetens surdeig",
+    "type": "grammar",
+    "reason": "De to sideordnede genitivene må ha samme bestemthet; «ondskaps» står i ubestemt form ved siden av bestemt «sletthetens»."
+   },
+   {
+    "text": "nb",
+    "verseId": 7,
+    "quote": "usyret",
+    "replacement": "usyrede",
+    "type": "grammar",
+    "reason": "Adjektivet skal stå i flertall etter «dere er», slik «usyrede» også brukes i vers 8."
+   },
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "ondskaps og sletthetens surdeig",
+    "replacement": "ondskapens og sletthetens surdeig",
+    "type": "grammar",
+    "reason": "De to sideordnede genitivene må ha samme form, og «ondskaps» skal stå i bestemt form som «sletthetens»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 11,
+    "quote": "drukkenbolte",
+    "replacement": "drukkenbolt",
+    "type": "grammar",
+    "reason": "Feilstaving: ubunden form eintal av hankjønnsordet er «drukkenbolt», utan -e."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "ei slik umoral",
+    "replacement": "ein slik umoral",
+    "type": "grammar",
+    "reason": "«Umoral» er hankjønn på nynorsk, så artikkelen skal være «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "kroppen men",
+    "replacement": "kroppen, men",
+    "type": "grammar",
+    "reason": "Det mangler komma foran «men»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "alle dei umoralske",
+    "replacement": "alle dei seksuelt umoralske",
+    "type": "error",
+    "reason": "Grunnteksten har πόρνοις, som gjelder seksuell umoral, men «seksuelt» er falt ut slik at meningen blir for vid."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "drukkenbolte",
+    "replacement": "drukkenbolt",
+    "type": "grammar",
+    "reason": "Ordet er feilstavet; ubestemt form entall er «drukkenbolt»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 8,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "La oss derfor feire høytiden, ikke med gammel surdeig, ikke med ondskapens og sletthetens surdeig, men med renhets og sannhets usyrede brød.",
+   "type": "grammar",
+   "reason": "I «ondskaps og sletthetens surdeig» sto det første leddet i ubestemt form og det andre i bestemt form. De to sideordnede leddene skal ha samme form: «ondskapens og sletthetens».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    4
+   ],
+   "verse": "Det blir faktisk fortalt om seksuell umoral blant dykk, og det er ein slik umoral som ikkje eingong finst blant heidningane: Ein mann lever med kona til far sin.",
+   "type": "grammar",
+   "reason": "«Umoral» er hankjønn, så «ei slik umoral» hadde feil kjønn på artikkelen. Det skal heita «ein slik umoral».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    5
+   ],
+   "verse": "For eg, som er fråverande i kroppen, men til stades i ånda, har allereie dømt han som har gjort dette – som om eg var til stades –",
+   "type": "grammar",
+   "reason": "Det mangla komma framfor «men» i «fråverande i kroppen men til stades i ånda».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    6
+   ],
+   "verse": "Eg meinte ikkje alle dei seksuelt umoralske i denne verda, eller dei grådige og røvarane, eller avgudsdyrkarane, for då måtte de ha gått ut av verda.",
+   "type": "error",
+   "reason": "«Alle dei umoralske» var for vidt. Det greske ordet gjeld dei som lever i seksuell umoral, slik det òg er sagt i vers 9 og 11.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Men no skriv eg til dykk at de ikkje skal ha omgang med nokon som kallar seg bror, dersom han er seksuelt umoralsk, grådig, ein avgudsdyrkar, ein som skjeller ut andre, ein drukkenbolt eller ein røvar. Med ein slik skal de ikkje eingong eta saman.",
+   "type": "grammar",
+   "reason": "«Drukkenbolte» var ein skrivefeil. Ubunden form eintal er «drukkenbolt».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 7: «usyret» → «usyrede»: Adjektivet skal stå i flertall etter «dere er», slik «usyrede» også brukes i vers 8."
+ ],
+ "appliedAt": "2026-12-28T16:04:08.678Z",
+ "appliedSignature": "120bf696a475491a"
+}

@@ -1,0 +1,153 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:06:48.811Z",
+ "signature": "7282c5f59ef4718f",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 2,
+    "quote": "Dere levde i dem",
+    "replacement": "Dere levde en gang i dem",
+    "type": "error",
+    "reason": "Tidsordet ποτε («en gang») i grunnteksten er utelatt."
+   },
+   {
+    "verseId": 5,
+    "quote": "gjorde oss levende",
+    "replacement": "gjorde han oss levende",
+    "type": "grammar",
+    "reason": "Subjektet «han» mangler etter verbet når setningen innledes med «på grunn av sin store kjærlighet» i vers 4."
+   },
+   {
+    "text": "nb",
+    "verseId": 2,
+    "quote": "Dere levde i dem",
+    "replacement": "Dere levde en gang i dem",
+    "type": "error",
+    "reason": "«ποτε» (en gang) er utelatt, så det kommer ikke fram at dette er et tilbakelagt liv."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "vredens born",
+    "replacement": "vreidens born",
+    "type": "grammar",
+    "reason": "«Vrede» er bokmålsforma; på nynorsk heiter det «vreide»."
+   },
+   {
+    "verseId": 4,
+    "quote": "si store kjærleik",
+    "replacement": "sin store kjærleik",
+    "type": "grammar",
+    "reason": "«Kjærleik» er hankjønn, så eigedomsordet må vera «sin»."
+   },
+   {
+    "verseId": 13,
+    "quote": "komne nær",
+    "replacement": "kome nær",
+    "type": "grammar",
+    "reason": "Etter hjelpeverbet «har» skal supinum «kome» brukast, ikkje den bøygde partisippforma «komne»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "luftens maktområde",
+    "replacement": "maktområdet i lufta",
+    "type": "grammar",
+    "reason": "«luftens» er bokmålsform; «luft» er hokjønn i nynorsk og heter «lufta» i bestemt form."
+   },
+   {
+    "text": "nn",
+    "verseId": 4,
+    "quote": "si store kjærleik",
+    "replacement": "sin store kjærleik",
+    "type": "grammar",
+    "reason": "«kjærleik» er hankjønn og krever eiendomsordet «sin»."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "har de som ein gong",
+    "replacement": "er de som ein gong",
+    "type": "grammar",
+    "reason": "Det samsvarsbøyde partisippet «komne» krever hjelpeverbet «er», ikke «har»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 2,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Dere levde en gang i dem etter tidsånden i denne verden, og fulgte herskeren over luftens makter, den ånd som nå er virksom i ulydighetens barn.",
+   "type": "error",
+   "reason": "«Dere levde i dem» utelot tidsordet «en gang» (gresk ποτε), som viser at dette er et tilbakelagt liv.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 5,
+   "confirmed": [
+    3
+   ],
+   "verse": "gjorde han oss levende med Kristus, selv da vi var døde i våre overtredelser. Av nåde er dere frelst!",
+   "type": "grammar",
+   "reason": "«gjorde oss levende» manglet subjekt. Etter innledningen «på grunn av sin store kjærlighet» i vers 4 må det hete «gjorde han oss levende».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    4
+   ],
+   "verse": "I dei vandra de ein gong, etter denne verda sin vis, etter herskaren over maktområdet i lufta, den ånda som no verkar i dei ulydige.",
+   "type": "grammar",
+   "reason": "«luftens» i «luftens maktområde» er ei bokmålsform. På nynorsk er «luft» hokjønn og heiter «lufta» i bunden form.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    5
+   ],
+   "verse": "Blant dei levde òg vi alle ein gong, styrte av lystene i vårt eige kjøt, og vi gjorde det kjøtet og tankane våre ville. Av naturen var vi vreidens born, liksom dei andre.",
+   "type": "grammar",
+   "reason": "«vredens» i «vredens born» er ei bokmålsform. På nynorsk heiter ordet «vreide», og uttrykket blir «vreidens born».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 4,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Men Gud, som er rik på miskunn, og på grunn av sin store kjærleik som han elska oss med –",
+   "type": "grammar",
+   "reason": "«si store kjærleik» hadde feil kjønn på eigedomsordet. «Kjærleik» er hankjønn, så det må heita «sin».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    9
+   ],
+   "verse": "Men no, i Kristus Jesus, er de som ein gong var langt borte, komne nær ved Kristi blod.",
+   "type": "grammar",
+   "reason": "«har de … komne nær» blanda to bøyingsmønster. Den bøygde forma «komne» krev hjelpeverbet «er», ikkje «har».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 13: «komne nær» → «kome nær»: Etter hjelpeverbet «har» skal supinum «kome» brukast, ikkje den bøygde partisippforma «komne»."
+ ],
+ "appliedAt": "2026-12-28T16:06:48.817Z",
+ "appliedSignature": "895e3566fdf3967f"
+}

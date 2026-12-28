@@ -1,0 +1,80 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:15:09.973Z",
+ "signature": "7864aba3333173c0",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 16,
+    "quote": "tilba Gud.",
+    "replacement": "tilba Gud",
+    "type": "grammar",
+    "reason": "Punktumet deler setningen feil, siden den fortsetter med «og sa:» i vers 17."
+   },
+   {
+    "text": "nb",
+    "verseId": 16,
+    "quote": "tilba Gud.",
+    "replacement": "tilba Gud",
+    "type": "grammar",
+    "reason": "Setningen fortsetter i vers 17 med «og sa:» med liten forbokstav, så det skal ikke stå punktum her."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 15,
+    "quote": "hans Salvede",
+    "replacement": "hans Salva",
+    "type": "grammar",
+    "reason": "«Salvede» er bokmålsbøying; på nynorsk heiter partisippet av «salva» i bunden form «salva»."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "stor hagl",
+    "replacement": "stort hagl",
+    "type": "grammar",
+    "reason": "«Hagl» er inkjekjønn på nynorsk, så adjektivet må ha forma «stort»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 16,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Og de tjuefire eldste som sitter på sine troner foran Gud, falt ned på sine ansikter og tilba Gud",
+   "type": "grammar",
+   "reason": "Det sto punktum etter «tilba Gud.», men setningen fortsetter i vers 17 med «og sa:». Punktumet er derfor tatt bort.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    3
+   ],
+   "verse": "Den sjuande engelen bles i basunen. Då lydde det kraftige røyster i himmelen som sa: «Kongedømet over verda tilhøyrer no vår Herre og hans Salva, og han skal vera konge i all æve.»",
+   "type": "grammar",
+   "reason": "«Salvede» er ei bokmålsform. På nynorsk heiter det «hans Salva».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    4
+   ],
+   "verse": "Då vart Guds tempel i himmelen opna, og paktkista hans vart synleg i tempelet. Og det kom lyn og torebrak og drønn og jordskjelv og stort hagl.",
+   "type": "grammar",
+   "reason": "«Hagl» er inkjekjønn, så «stor hagl» hadde feil bøying av adjektivet. Det skal heita «stort hagl».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:15:09.984Z",
+ "appliedSignature": "73391561f37fd220"
+}

@@ -1,0 +1,53 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:10:42.584Z",
+ "signature": "d016b0120db328bd",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 1,
+    "quote": "i himmelen,",
+    "replacement": "i himmelen.",
+    "type": "grammar",
+    "reason": "Vers 2 begynner en ny helsetning med stor forbokstav («Han er tjener»), så vers 1 må slutte med punktum, ikke komma."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "Vi har ein øvsteprest",
+    "replacement": "Vi har ein slik øvsteprest",
+    "type": "error",
+    "reason": "«Slik» (τοιοῦτον) i grunnteksten er utelatt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1
+   ],
+   "verse": "Hovedsaken i det vi sier, er dette: Vi har en slik øversteprest, en som har satt seg ved høyre side av Majestetens trone i himmelen.",
+   "type": "grammar",
+   "reason": "Verset sluttet med komma etter «i himmelen,», men vers 2 begynner en ny helsetning med «Han er tjener». Derfor skal det stå punktum.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    2
+   ],
+   "verse": "Hovudpoenget i det vi talar om, er dette: Vi har ein slik øvsteprest, ein som har sett seg ved høgre sida av trona til Majesteten i himmelen.",
+   "type": "error",
+   "reason": "I «Vi har ein øvsteprest» mangla ordet «slik», som står i grunnteksten (toiouton) og knyter verset til skildringa av øvstepresten i kapittelet før.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:10:42.591Z",
+ "appliedSignature": "fb348777c2c3685d"
+}

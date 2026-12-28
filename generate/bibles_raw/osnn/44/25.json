@@ -15,11 +15,18 @@
     "bookId": 44,
     "chapterId": 25,
     "verseId": 3,
-    "text": "om den velviljen at han ville senda Paulus til Jerusalem. Dei planla nemleg å drepa han på vegen.",
+    "text": "om den velviljen at han ville senda Paulus til Jerusalem. Dei planla nemleg å drepa han i eit bakhald på vegen.",
     "versions": [
       {
         "text": "og ba om den velviljen at han ville senda Paulus til Jerusalem. Dei la planar om å drepa han på vegen.",
         "explanation": "Sidan vers 2 sluttar med 'Dei bad han', bør vers 3 starta utan 'og ba'. Alternativt kan 'Dei la planar' endrast til 'Dei planla nemleg' for betre flyt og for å markera at dette var deira løynde motiv (ἐνέδραν ποιοῦντες)."
+      },
+      {
+        "text": "om den velviljen at han ville senda Paulus til Jerusalem. Dei planla nemleg å drepa han på vegen.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten seier at dei ville leggja eit bakhald for Paulus. Det mangla i «å drepa han på vegen».",
+        "alternative": false
       }
     ]
   },
@@ -60,11 +67,18 @@
     "bookId": 44,
     "chapterId": 25,
     "verseId": 7,
-    "text": "Då han kom, stilte jødane som hadde kome ned frå Jerusalem seg rundt han og kom med mange alvorlege skuldingar som dei ikkje kunne bevisa.",
+    "text": "Då han kom, stilte jødane som hadde kome ned frå Jerusalem, seg rundt han og kom med mange alvorlege skuldingar som dei ikkje kunne bevisa.",
     "versions": [
       {
         "text": "Då han kom, stilte jødane som hadde kome ned frå Jerusalem seg rundt han og kom med mange og alvorlege skuldingar som dei ikkje kunne bevisa.",
         "explanation": "På nynorsk er det meir naturleg å sløyfa 'og' mellom 'mange' og 'alvorlege' når begge er adjektiv som beskriv same substantiv. Dette gjev betre flyt ved munnleg lesing."
+      },
+      {
+        "text": "Då han kom, stilte jødane som hadde kome ned frå Jerusalem seg rundt han og kom med mange alvorlege skuldingar som dei ikkje kunne bevisa.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "Det mangla komma etter leddsetninga «som hadde kome ned frå Jerusalem», før «seg rundt han».",
+        "alternative": false
       }
     ]
   },
@@ -154,11 +168,18 @@
     "bookId": 44,
     "chapterId": 25,
     "verseId": 19,
-    "text": "Dei hadde berre nokre stridsspørsmål med han om deira eiga gudstru og om ein Jesus som er død, men som Paulus påstod lever.",
+    "text": "Dei hadde berre nokre stridsspørsmål med han om si eiga gudstru og om ein Jesus som er død, men som Paulus påstod lever.",
     "versions": [
       {
         "text": "Dei hadde berre nokre stridsspørsmål med han om deira eigen religion og om ein Jesus som er død, men som Paulus påstod lever.",
         "explanation": "δεισιδαιμονία kan omsetjast 'religion' eller 'gudstru'. 'Gudstru' er meir nøytralt og passar betre i munnen på Festus som omtalar jødisk tru til ein jødisk konge. 'Religion' kan høyrast meir nedsetjande ut."
+      },
+      {
+        "text": "Dei hadde berre nokre stridsspørsmål med han om deira eiga gudstru og om ein Jesus som er død, men som Paulus påstod lever.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «Dei hadde berre nokre stridsspørsmål med han om deira eiga gudstru» er eigaren subjektet «dei» i same setning. Då skal det heita «si eiga», ikkje «deira eiga».",
+        "alternative": false
       }
     ]
   },
@@ -178,13 +199,20 @@
     "bookId": 44,
     "chapterId": 25,
     "verseId": 21,
-    "text": "Men Paulus anka og bad om å bli halde i varetekt til Hans Majestet kunne avgjera saka hans. Så gav eg ordre om at han skulle haldast i varetekt til eg kan senda han til keisaren.»",
+    "text": "Men Paulus anka og bad om å bli halden i varetekt til Hans Majestet kunne avgjera saka hans. Så gav eg ordre om at han skulle haldast i varetekt til eg kan senda han til keisaren.»",
     "versions": [
       {
         "text": "Men Paulus anka og bad om å bli halde i varetekt til keisaren kunne avgjera saka hans. Så gav eg ordre om at han skulle haldast i varetekt til eg kan senda han til keisaren.»",
         "type": "error",
         "severity": "minor",
         "explanation": "Det greske τοῦ Σεβαστοῦ (Sebastos = Augustus, dvs. den opphøgde/Hans Majestet) er ein keisartittel som skil seg frå det vanlege Καίσαρ (keisar) som kjem seinare i same vers. Paulus brukar den formelle tittelen 'Hans Majestet' først, medan Festus refererer til 'keisaren' etterpå. Det er verdt å skilja mellom dei to for nøyaktigheit."
+      },
+      {
+        "text": "Men Paulus anka og bad om å bli halde i varetekt til Hans Majestet kunne avgjera saka hans. Så gav eg ordre om at han skulle haldast i varetekt til eg kan senda han til keisaren.»",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "I «bli halde i varetekt» stod partisippet i inkjekjønn. Etter «bli» skal det samsvara med Paulus, altså «halden».",
+        "alternative": false
       }
     ]
   },

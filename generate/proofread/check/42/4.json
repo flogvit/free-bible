@@ -1,0 +1,149 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:54:12.198Z",
+ "signature": "78c075ab8dcf004a",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 5,
+    "quote": "eit augneblink",
+    "replacement": "ein augneblink",
+    "type": "grammar",
+    "reason": "«Augneblink» er hankjønn på nynorsk, så artikkelen skal vera «ein»."
+   },
+   {
+    "verseId": 17,
+    "quote": "opna henne",
+    "replacement": "opna han",
+    "type": "grammar",
+    "reason": "«Bokrull» er hankjønn og skal visast til med «han», ikkje «henne»."
+   },
+   {
+    "verseId": 18,
+    "quote": "godt bodskap",
+    "replacement": "god bodskap",
+    "type": "grammar",
+    "reason": "«Bodskap» er hankjønn på nynorsk, så adjektivet skal vera «god»."
+   },
+   {
+    "verseId": 20,
+    "quote": "gav henne",
+    "replacement": "gav han",
+    "type": "grammar",
+    "reason": "«Bokrullen» er hankjønn og skal visast til med «han», ikkje «henne»."
+   },
+   {
+    "verseId": 25,
+    "quote": "Elias si tid",
+    "replacement": "Elia si tid",
+    "type": "grammar",
+    "reason": "Namnet er «Elia» (som i vers 26), og genitivs-s kan ikkje stå saman med «si»."
+   },
+   {
+    "verseId": 25,
+    "quote": "ein stor hungersnaud",
+    "replacement": "ei stor hungersnaud",
+    "type": "grammar",
+    "reason": "«Hungersnaud» er hokjønn på nynorsk, så artikkelen skal vera «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "eit augneblink",
+    "replacement": "ein augneblink",
+    "type": "grammar",
+    "reason": "«Augneblink» er hankjønn på nynorsk, så artikkelen skal være «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "opna henne",
+    "replacement": "opna han",
+    "type": "grammar",
+    "reason": "«Bokrullen» er hankjønn og skal vises til med «han», ikke «henne»."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "gav henne til tenaren",
+    "replacement": "gav han til tenaren",
+    "type": "grammar",
+    "reason": "«Bokrullen» er hankjønn og skal vises til med «han», ikke «henne»."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "på Elias si tid",
+    "replacement": "på Elia si tid",
+    "type": "grammar",
+    "reason": "Dobbel genitiv: navnet er Elia, og foran «si» skal det ikke ha genitivs-s."
+   },
+   {
+    "text": "nn",
+    "verseId": 25,
+    "quote": "ein stor hungersnaud",
+    "replacement": "ei stor hungersnaud",
+    "type": "grammar",
+    "reason": "«Hungersnaud» er hunkjønn på nynorsk, så artikkelen skal være «ei»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 5,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Så førte djevelen han opp og synte han alle rika i verda på ein augneblink.",
+   "type": "grammar",
+   "reason": "«Augneblink» er hankjønn på nynorsk, så «eit augneblink» var feil bøying. Det skal heita «ein augneblink».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Dei gav han bokrullen til profeten Jesaja, og då han opna bokrullen, fann han staden der det stod skrive:",
+   "type": "grammar",
+   "reason": "«Bokrullen» er hankjønn, så «opna henne» viste til ordet med feil kjønn. Substantivet er teke opp att, slik grunnteksten òg gjer, fordi «han opna han» ville vorte uklart.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Så rulla han saman bokrullen, gav rullen til tenaren og sette seg. Alle i synagoga hadde auga festa på han.",
+   "type": "grammar",
+   "reason": "«Bokrullen» er hankjønn, så «gav henne» viste til ordet med feil kjønn. «Rullen» er brukt i staden for «han», så det er klart kva som vart gjeve til tenaren.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 25,
+   "confirmed": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "verse": "Eg seier dykk som sant er: Det var mange enkjer i Israel på Elia si tid, då himmelen var stengd i tre år og seks månader og det kom ei stor hungersnaud over heile landet.",
+   "type": "grammar",
+   "reason": "Profeten heiter «Elia», som i vers 26, så «Elias si tid» hadde ein genitivs-s for mykje framfor «si». «Hungersnaud» er hokjønn, så «ein stor hungersnaud» skal vera «ei stor hungersnaud».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 18: «godt bodskap» → «god bodskap»: «Bodskap» er hankjønn på nynorsk, så adjektivet skal vera «god»."
+ ],
+ "appliedAt": "2026-12-28T15:54:12.199Z",
+ "appliedSignature": "2fecd61bea7a9c5f"
+}

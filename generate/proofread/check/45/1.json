@@ -1,0 +1,63 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:02:01.380Z",
+ "signature": "f496a0a6f683d7cc",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 29,
+    "quote": "sladdrere",
+    "replacement": "sladrere",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet er avledet av verbet «sladre» og skrives med én d."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 27,
+    "quote": "fekk den straffa",
+    "replacement": "fekk på seg sjølve den straffa",
+    "type": "error",
+    "reason": "Leddet «ἐν ἑαυτοῖς» (på/i seg sjølve) er utelate i omsetjinga."
+   },
+   {
+    "text": "nn",
+    "verseId": 27,
+    "quote": "fekk den straffa",
+    "replacement": "fekk i seg sjølve den straffa",
+    "type": "error",
+    "reason": "Leddet «ἐν ἑαυτοῖς» (i/på seg sjølve) er utelate i omsetjinga."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 29,
+   "confirmed": [
+    1
+   ],
+   "verse": "De er fulle av all slags urettferdighet, ondskap, grådighet og sletthet. De er fulle av misunnelse, mord, strid, svik og falskhet. De er sladrere,",
+   "type": "grammar",
+   "reason": "«Sladdrere» var feilstavet. Ordet er dannet av verbet «sladre» og skrives med én d.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 27,
+   "confirmed": [
+    3
+   ],
+   "verse": "På same vis gjekk mennene bort frå det naturlege samlivet med kvinna og brann av lyst etter kvarandre. Menn dreiv skammelege ting med menn, og fekk i seg sjølve den straffa dei fortente for villfaringa si.",
+   "type": "error",
+   "reason": "«Fekk den straffa dei fortente» utelét eit ledd i grunnteksten. Der står det at dei fekk straffa «i seg sjølve» (ἐν ἑαυτοῖς).",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 27: «fekk den straffa» → «fekk på seg sjølve den straffa»: Leddet «ἐν ἑαυτοῖς» (på/i seg sjølve) er utelate i omsetjinga."
+ ],
+ "appliedAt": "2026-12-28T16:02:01.382Z",
+ "appliedSignature": "5fde74bf7d085f3f"
+}

@@ -1,0 +1,44 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:01:19.420Z",
+ "signature": "d9dcf15bafb58261",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "med godt samvit",
+    "replacement": "med fullt ut godt samvit",
+    "type": "error",
+    "reason": "«πάσῃ» (all, fullt ut) er utelatt; grunnteksten sier «med all god samvittighet»."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "nokre jødar",
+    "replacement": "jødane",
+    "type": "error",
+    "reason": "Grunnteksten har «οἱ Ἰουδαῖοι» (jødene); «nokre» er lagt til."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 1,
+   "confirmed": [
+    1
+   ],
+   "verse": "Paulus såg fast på Rådet og sa: «Brør, eg har levd for Gud med fullt ut godt samvit heilt til denne dagen.»",
+   "type": "error",
+   "reason": "«med godt samvit» utelét ordet «all» i grunnteksten (pásē), der Paulus seier at samvitet hans er godt fullt ut.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 12: «nokre jødar» → «jødane»: Grunnteksten har «οἱ Ἰουδαῖοι» (jødene); «nokre» er lagt til."
+ ],
+ "appliedAt": "2026-12-28T16:01:19.421Z",
+ "appliedSignature": "77c0e1d666bc0795"
+}

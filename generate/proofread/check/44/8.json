@@ -1,0 +1,117 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:59:35.736Z",
+ "signature": "d5d1ac662926efcb",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 5,
+    "quote": "en by i Samaria",
+    "replacement": "byen i Samaria",
+    "type": "error",
+    "reason": "Grunnteksten har bestemt artikkel (τὴν πόλιν), altså «byen», ikke «en by»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "sørgjefeiring",
+    "replacement": "dødsklage",
+    "type": "error",
+    "reason": "Gresk κοπετός tyder høglydt klage over ein død, ikkje ei feiring."
+   },
+   {
+    "verseId": 12,
+    "quote": "då dei kom til tru på Filip",
+    "replacement": "då dei trudde Filip",
+    "type": "error",
+    "reason": "Grunnteksten seier at dei trudde Filip og bodskapen hans, ikkje at dei fekk tru på Filip som trusobjekt."
+   },
+   {
+    "verseId": 26,
+    "quote": "ein øydemark",
+    "replacement": "ei øydemark",
+    "type": "grammar",
+    "reason": "«Øydemark» er hokjønn i nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "heldt ei stor sørgjefeiring over han",
+    "replacement": "heldt stor sørgjehøgtid over han",
+    "type": "error",
+    "reason": "«Sørgjefeiring» er eit laga ord, og «feiring» gjev feil meining; κοπετὸν μέγαν er ei stor dødsklage."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "frå mange med høg røyst",
+    "replacement": "frå mange som var besette av dei, medan dei ropte med høg røyst",
+    "type": "error",
+    "reason": "«Ropte» (βοῶντα) og «som hadde ureine ånder» (τῶν ἐχόντων) er utelatne, så «med høg røyst» heng i lufta."
+   },
+   {
+    "text": "nn",
+    "verseId": 26,
+    "quote": "ein øydemark",
+    "replacement": "ei øydemark",
+    "type": "grammar",
+    "reason": "«Øydemark» er hokjønn på nynorsk og skal ha artikkelen «ei»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    2
+   ],
+   "verse": "Nokre gudfryktige menn gravla Stefanus og heldt ei stor dødsklage over han.",
+   "type": "error",
+   "reason": "«Sørgjefeiring» gav inntrykk av ei feiring. Grunnteksten talar om høglydt klage og sorg over den døde.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    4
+   ],
+   "verse": "For ureine ånder fór ut frå mange som var besette av dei, medan dei ropte med høg røyst, og mange lamme og halte vart lækte.",
+   "type": "error",
+   "reason": "I «fór ut frå mange med høg røyst» mangla det at åndene ropte, og at dei mange var besette av dei. Begge delar står i grunnteksten.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    5
+   ],
+   "verse": "Men då dei trudde Filip, som forkynte evangeliet om Guds rike og Jesu Kristi namn, vart dei døypte, både menn og kvinner.",
+   "type": "error",
+   "reason": "«Kom til tru på Filip» gjorde Filip til den dei trudde på. Grunnteksten seier at dei trudde Filip, det vil seie bodskapen han forkynte.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 26,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Ein engel frå Herren tala til Filip og sa: «Stå opp og gå mot sør, til vegen som går ned frå Jerusalem til Gaza.» Dette er ei øydemark.",
+   "type": "grammar",
+   "reason": "«Ein øydemark» hadde feil kjønn. «Øydemark» er hokjønn og skal ha artikkelen «ei».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 5: «en by i Samaria» → «byen i Samaria»: Grunnteksten har bestemt artikkel (τὴν πόλιν), altså «byen», ikke «en by».",
+  "nn 2: «heldt ei stor sørgjefeiring over han» → «heldt stor sørgjehøgtid over han»: «Sørgjefeiring» er eit laga ord, og «feiring» gjev feil meining; κοπετὸν μέγαν er ei stor dødsklage."
+ ],
+ "appliedAt": "2026-12-28T15:59:35.737Z",
+ "appliedSignature": "0150379725f6d6e4"
+}

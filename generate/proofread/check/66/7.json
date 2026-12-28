@@ -1,0 +1,72 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:14:35.410Z",
+ "signature": "c50fe661c4248b96",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 11,
+    "quote": "de fire livsvesener",
+    "replacement": "de fire livsvesenene",
+    "type": "grammar",
+    "reason": "Etter den bestemte artikkelen «de» med tallord skal substantivet stå i bestemt form flertall: «livsvesenene»."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "«Herre, du veit det.»",
+    "replacement": "«Herren min, du veit det.»",
+    "type": "error",
+    "reason": "Eigedomsordet «min» (μου) i «Κύριέ μου» er utelate."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "blodet til Lammet.»",
+    "replacement": "blodet til Lammet.",
+    "type": "grammar",
+    "reason": "Sitatet blir avslutta for tidleg, for den eldste held fram med å tala til og med vers 17."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "auga deira.",
+    "replacement": "auga deira.»",
+    "type": "grammar",
+    "reason": "Sluttteiknet for talen til den eldste manglar her, der sitatet eigentleg sluttar."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    3
+   ],
+   "verse": "Eg svara han: «Herre, du veit det.» Og han sa til meg: «Dette er dei som kjem ut av den store trengsla. Dei har vaska kappene sine og gjort dei kvite i blodet til Lammet.",
+   "type": "grammar",
+   "reason": "Sluttteiknet etter «blodet til Lammet.» avslutta talen for tidleg. Den eldste held fram med å tala til og med vers 17.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    4
+   ],
+   "verse": "For Lammet midt framfor trona skal vera hyrding for dei og føra dei til kjelder med livsens vatn. Og Gud skal tørka bort kvar tåre frå auga deira.»",
+   "type": "grammar",
+   "reason": "Sluttteiknet mangla etter «auga deira.», der talen til den eldste frå vers 14 sluttar.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 11: «de fire livsvesener» → «de fire livsvesenene»: Etter den bestemte artikkelen «de» med tallord skal substantivet stå i bestemt form flertall: «livsvesenene».",
+  "nn 14: ««Herre, du veit det.»» → ««Herren min, du veit det.»»: Eigedomsordet «min» (μου) i «Κύριέ μου» er utelate."
+ ],
+ "appliedAt": "2026-12-28T16:14:35.413Z",
+ "appliedSignature": "730df981d69e1181"
+}

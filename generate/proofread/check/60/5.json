@@ -1,0 +1,88 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:12:56.090Z",
+ "signature": "9ab0aebfc653daa8",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 8,
+    "quote": "våke!",
+    "replacement": "våk!",
+    "type": "grammar",
+    "reason": "Imperativ av «våke» heter «våk»; «våke» er infinitiv og kan ikke sideordnes med imperativen «Vær»."
+   },
+   {
+    "text": "nb",
+    "verseId": 8,
+    "quote": "våke!",
+    "replacement": "våk!",
+    "type": "grammar",
+    "reason": "Imperativ av «å våke» er «våk»; «våke» er infinitiv."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 9,
+    "quote": "syskenbrorskapen",
+    "replacement": "syskenflokken",
+    "type": "error",
+    "reason": "«Syskenbrorskapen» er eit laga ord som peikar mot «syskenbror» (søskenbarn), medan ἀδελφότης tyder brorskapen eller syskenflokken av truande."
+   },
+   {
+    "verseId": 12,
+    "quote": "Stå fast i den!",
+    "replacement": "Stå fast i denne nåden!",
+    "type": "grammar",
+    "reason": "«Nåde» er hankjønn og kan ikkje visast til med pronomenet «den» på nynorsk; «han» ville vore rett form, men kunne mistydast som Gud, så substantivet er teke opp att."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "i syskenbrorskapen dykkar i verda",
+    "replacement": "hjå syskena dykkar rundt om i verda",
+    "type": "error",
+    "reason": "«Syskenbrorskap» er et oppdiktet ord som leder tanken til «syskenbror» (fetter), mens grunnteksten taler om trossøsknene."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "Stå fast i den!",
+    "replacement": "Stå fast i han!",
+    "type": "grammar",
+    "reason": "«Nåde» er hankjønn på nynorsk og skal vises til med «han», ikke «den»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 8,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Vær edru og våk! Deres motstander, djevelen, går omkring som en brølende løve og leter etter noen å sluke.",
+   "type": "grammar",
+   "reason": "«Våke» er infinitiv, men etter «Vær edru og» kreves imperativ. Imperativ av «våke» er «våk».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Stå han imot, faste i trua! De veit at dei same lidingane vert fullførte hjå syskena dykkar rundt om i verda.",
+   "type": "error",
+   "reason": "«Syskenbrorskapen» er eit laga ord som leier tanken til «syskenbror», altså søskenbarn. Grunnteksten talar om syskena i trua.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 12: «Stå fast i den!» → «Stå fast i denne nåden!»: «Nåde» er hankjønn og kan ikkje visast til med pronomenet «den» på nynorsk; «han» ville vore rett form, men kunne mistydast som Gud, så substantivet er teke opp att.",
+  "nn 12: «Stå fast i den!» → «Stå fast i han!»: «Nåde» er hankjønn på nynorsk og skal vises til med «han», ikke «den»."
+ ],
+ "appliedAt": "2026-12-28T16:12:56.097Z",
+ "appliedSignature": "d8408a1546569ff6"
+}

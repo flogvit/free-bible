@@ -1,0 +1,54 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:56:50.943Z",
+ "signature": "f62b0b76b30cca00",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 39,
+    "quote": "«Kom og se,» sa han.",
+    "replacement": "«Kom og se», sa han.",
+    "type": "grammar",
+    "reason": "Etter norsk rettskriving skal kommaet stå etter det avsluttende anførselstegnet, ikke foran."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "Han vedkjende og nekta ikkje; han vedkjende:",
+    "replacement": "Han sanna og nekta ikkje; han sanna:",
+    "type": "grammar",
+    "reason": "«Vedkjenna» er refleksivt på nynorsk (vedkjenna seg noko) og kan ikke stå alene uten «seg» og objekt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 39,
+   "confirmed": [
+    1
+   ],
+   "verse": "«Kom og se», sa han. De gikk da med ham og så hvor han bodde, og de ble hos ham den dagen. Det var omkring den tiende timen.",
+   "type": "grammar",
+   "reason": "I «Kom og se,» sto kommaet foran det avsluttende anførselstegnet. Etter norsk rettskriving skal det stå etter: «Kom og se», sa han.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 20,
+   "confirmed": [
+    2
+   ],
+   "verse": "Han vedgjekk det og nekta ikkje; han vedgjekk: «Eg er ikkje Messias.»",
+   "type": "grammar",
+   "reason": "«Han vedkjende» stod utan «seg» og utan objekt, men verbet heiter «vedkjenna seg noko» på nynorsk. «Vedgjekk» har den rette tydinga og kan stå slik i setninga.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T15:56:50.944Z",
+ "appliedSignature": "a1b093e3d0c9f207"
+}

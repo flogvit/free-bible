@@ -1,0 +1,44 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:13:23.572Z",
+ "signature": "4433c78a2df274a0",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 5,
+    "quote": "syndene våre",
+    "replacement": "syndene",
+    "type": "error",
+    "reason": "«våre» er lagt til; grunnteksten har berre τὰς ἁμαρτίας, utan ἡμῶν."
+   },
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "ser at bror sin lid naud",
+    "replacement": "ser bror sin lida naud",
+    "type": "grammar",
+    "reason": "Refleksivt «sin» kan ikke stå i subjektet i en at-setning; det må hete «ser bror sin lida» (eller «at bror hans lid»)."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    2
+   ],
+   "verse": "Men den som har jordisk gods og ser bror sin lida naud, og likevel lukkar hjartet sitt for han – korleis kan Guds kjærleik vera i han?",
+   "type": "grammar",
+   "reason": "I «ser at bror sin lid naud» stod «sin» i subjektet i at-setninga, og der kan det ikkje visa tilbake til «den som». Det rette er «ser bror sin lida naud».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 5: «syndene våre» → «syndene»: «våre» er lagt til; grunnteksten har berre τὰς ἁμαρτίας, utan ἡμῶν."
+ ],
+ "appliedAt": "2026-12-28T16:13:23.604Z",
+ "appliedSignature": "ea2389a2f675e9f3"
+}

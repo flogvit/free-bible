@@ -1,0 +1,90 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:55:29.587Z",
+ "signature": "aaba796c05c39e47",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 2,
+    "quote": "vatersott",
+    "replacement": "vattersott",
+    "type": "grammar",
+    "reason": "Feilstaving: ordet skrives «vattersott» med to t-er på bokmål."
+   },
+   {
+    "text": "nb",
+    "verseId": 10,
+    "quote": "som innbød deg kommer",
+    "replacement": "som innbød deg, kommer",
+    "type": "grammar",
+    "reason": "Det mangler komma etter den innskutte relativsetningen «som innbød deg» (jf. vers 9)."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 30,
+    "quote": "Og seia:",
+    "replacement": "Dei vil seia:",
+    "type": "grammar",
+    "reason": "Vers 29 sluttar med punktum, så «Og seia» vert ståande som ei ny setning med berre infinitiv, utan subjekt og finitt verb."
+   },
+   {
+    "text": "nn",
+    "verseId": 29,
+    "quote": "ta til å spotta han.",
+    "replacement": "ta til å spotta han",
+    "type": "grammar",
+    "reason": "Punktumet deler setningen feil, for «og seia» i vers 30 er styrt av «vil … ta til å» her."
+   },
+   {
+    "text": "nn",
+    "verseId": 30,
+    "quote": "Og seia:",
+    "replacement": "og seia:",
+    "type": "grammar",
+    "reason": "«Og seia» er en infinitiv som fortsetter setningen fra vers 29, og kan ikke stå som egen setning med stor forbokstav."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 10,
+   "confirmed": [
+    2
+   ],
+   "verse": "Nei, når du er innbudt, gå og sett deg nederst. Når så han som innbød deg, kommer, vil han si til deg: 'Venn, flytt deg høyere opp.' Da vil du få ære foran alle som sitter til bords med deg.",
+   "type": "grammar",
+   "reason": "Det manglet komma etter den innskutte leddsetningen i «han som innbød deg kommer».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 29,
+   "confirmed": [
+    3
+   ],
+   "verse": "Elles kan det henda at han legg grunnmuren, men ikkje er i stand til å gjera bygget ferdig. Då vil alle som ser det, ta til å spotta han",
+   "type": "grammar",
+   "reason": "Punktumet etter «ta til å spotta han.» braut av setninga, som held fram med «og seia» i vers 30.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 30,
+   "confirmed": [
+    5
+   ],
+   "verse": "og seia: 'Denne mannen tok til å byggja, men greidde ikkje å fullføra.'",
+   "type": "grammar",
+   "reason": "«Og seia» stod som ei eiga setning med stor forbokstav, utan subjekt og bøygt verb. Orda held fram setninga frå vers 29 og skal ha liten forbokstav.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 2: «vatersott» → «vattersott»: Feilstaving: ordet skrives «vattersott» med to t-er på bokmål.",
+  "nn 30: «Og seia:» → «Dei vil seia:»: Vers 29 sluttar med punktum, så «Og seia» vert ståande som ei ny setning med berre infinitiv, utan subjekt og finitt verb."
+ ],
+ "appliedAt": "2026-12-28T15:55:29.588Z",
+ "appliedSignature": "4daa408dd0dbad6b"
+}

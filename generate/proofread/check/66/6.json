@@ -1,0 +1,107 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:14:36.149Z",
+ "signature": "146b0102674b994d",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 12,
+    "quote": "en hårsekk",
+    "replacement": "sekkestrie av hår",
+    "type": "error",
+    "reason": "«Hårsekk» betyr på dagens bokmål hudlommen et hår vokser ut fra, mens σάκκος τρίχινος er grovt sekketøy vevd av hår."
+   },
+   {
+    "text": "nb",
+    "verseId": 12,
+    "quote": "en hårsekk",
+    "replacement": "en sekk av hår",
+    "type": "error",
+    "reason": "«Hårsekk» betyr i dag hårfollikkel i huden, mens grunnteksten taler om en sekk eller sekkestrie vevd av hår."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 6,
+    "quote": "Ein mål kveite",
+    "replacement": "Eit mål kveite",
+    "type": "grammar",
+    "reason": "«Mål» er inkjekjønn, så artikkelen skal vera «eit»."
+   },
+   {
+    "verseId": 11,
+    "quote": "ei kvit kjortel",
+    "replacement": "ein kvit kjortel",
+    "type": "grammar",
+    "reason": "«Kjortel» er hankjønn, så artikkelen skal vera «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 1,
+    "quote": "det første av dei sju segla",
+    "replacement": "eitt av dei sju segla",
+    "type": "error",
+    "reason": "Grunnteksten har «μίαν ἐκ τῶν ἑπτά», altså «eitt av dei sju», ikkje «det første»."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "Ein mål kveite",
+    "replacement": "Eit mål kveite",
+    "type": "grammar",
+    "reason": "«Mål» er inkjekjønn på nynorsk, så artikkelen skal vera «eit»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "ei kvit kjortel",
+    "replacement": "ein kvit kjortel",
+    "type": "grammar",
+    "reason": "«Kjortel» er hankjønn på nynorsk, så artikkelen skal vera «ein»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 12,
+   "confirmed": [
+    2
+   ],
+   "verse": "Og jeg så da Lammet åpnet det sjette seglet, og det ble et stort jordskjelv. Solen ble svart som en sekk av hår, og hele månen ble som blod.",
+   "type": "error",
+   "reason": "«En hårsekk» forstås i dag som den lille hudlommen et hår vokser ut fra. Grunnteksten taler om en sekk av grovt stoff vevd av hår.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 6,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Og eg høyrde liksom ei røyst midt imellom dei fire levande vesena som sa: «Eit mål kveite for ein denar, og tre mål bygg for ein denar. Men oljen og vinen skal du ikkje skada.»",
+   "type": "grammar",
+   "reason": "«Ein mål» var feil, for «mål» er inkjekjønn. Det skal heita «eit mål».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "Og det vart gjeve kvar av dei ein kvit kjortel, og det vart sagt til dei at dei skulle kvila endå ei lita stund, til talet var fullt på medtenarane deira og syskena deira som skulle bli drepne liksom dei.",
+   "type": "grammar",
+   "reason": "«Ei kvit kjortel» var feil, for «kjortel» er hankjønn. Det skal heita «ein kvit kjortel».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 12: «en hårsekk» → «sekkestrie av hår»: «Hårsekk» betyr på dagens bokmål hudlommen et hår vokser ut fra, mens σάκκος τρίχινος er grovt sekketøy vevd av hår.",
+  "nn 1: «det første av dei sju segla» → «eitt av dei sju segla»: Grunnteksten har «μίαν ἐκ τῶν ἑπτά», altså «eitt av dei sju», ikkje «det første»."
+ ],
+ "appliedAt": "2026-12-28T16:14:36.177Z",
+ "appliedSignature": "8ff551cfabc5b1b4"
+}

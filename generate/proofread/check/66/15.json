@@ -1,0 +1,78 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:15:19.042Z",
+ "signature": "ba9ec103d773047b",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 2,
+    "quote": "namnet hans",
+    "replacement": "namnet til dyret",
+    "type": "grammar",
+    "reason": "«Dyret» er inkjekjønn og er alt omtalt som «det» i same setning, så «hans» er feil pronomen."
+   },
+   {
+    "verseId": 3,
+    "quote": "du folkeslaga sin konge",
+    "replacement": "du konge over alle tider",
+    "type": "error",
+    "reason": "Grunnteksten her har «τῶν αἰώνων» (tidene, evigheitene), ikkje «folkeslaga», som følgjer ein annan lesemåte (ἐθνῶν)."
+   },
+   {
+    "verseId": 7,
+    "quote": "dei fire levande vesen gav",
+    "replacement": "dei fire levande vesena gav",
+    "type": "grammar",
+    "reason": "Etter «dei» + talord og adjektiv skal substantivet stå i bunden form fleirtal: «vesena»."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "namnet hans",
+    "replacement": "namnet til det",
+    "type": "grammar",
+    "reason": "«Dyret» er inkjekjønn og er nettopp omtalt som «det», så «hans» er feil pronomen."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "du folkeslaga sin konge",
+    "replacement": "du konge over alle æver",
+    "type": "error",
+    "reason": "Grunnteksten har τῶν αἰώνων («evighetenes»), ikke «folkeslagenes» (ἐθνῶν)."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    1
+   ],
+   "verse": "Og eg såg noko som likna eit hav av glas, blanda med eld. Og dei som hadde sigra over dyret og biletet av det og talet på namnet til dyret, stod ved glashavet og hadde Guds harper.",
+   "type": "grammar",
+   "reason": "«Dyret» er inkjekjønn og er omtalt som «det» i same setninga, så «hans» i «namnet hans» var feil pronomen.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    5
+   ],
+   "verse": "Og eitt av dei fire levande vesena gav dei sju englane sju gullskåler fylte med vreiden til Gud, han som lever i all æve.",
+   "type": "grammar",
+   "reason": "Etter «dei fire levande» skal substantivet stå i bunden form fleirtal, «vesena». Den gamle teksten hadde den ubundne forma «vesen».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 2: «namnet hans» → «namnet til det»: «Dyret» er inkjekjønn og er nettopp omtalt som «det», så «hans» er feil pronomen.",
+  "nn 3: «du folkeslaga sin konge» → «du konge over alle tider»: Grunnteksten her har «τῶν αἰώνων» (tidene, evigheitene), ikkje «folkeslaga», som følgjer ein annan lesemåte (ἐθνῶν).",
+  "nn 3: «du folkeslaga sin konge» → «du konge over alle æver»: Grunnteksten har τῶν αἰώνων («evighetenes»), ikke «folkeslagenes» (ἐθνῶν)."
+ ],
+ "appliedAt": "2026-12-28T16:15:19.055Z",
+ "appliedSignature": "aec2110895bb5d57"
+}

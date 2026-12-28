@@ -1,0 +1,132 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:10:47.520Z",
+ "signature": "7aac81148e12a590",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "inga ende",
+    "replacement": "ingen ende",
+    "type": "grammar",
+    "reason": "«Ende» er hankjønn på nynorsk, så det skal heite «ingen ende»."
+   },
+   {
+    "verseId": 16,
+    "quote": "uforgjengelig",
+    "replacement": "uforgjengeleg",
+    "type": "grammar",
+    "reason": "Endinga «-elig» er bokmål; på nynorsk heiter det «uforgjengeleg»."
+   },
+   {
+    "verseId": 28,
+    "quote": "Lova innsett",
+    "replacement": "Lova innset",
+    "type": "grammar",
+    "reason": "Presens av «innsetje» er «innset»; «innsett» er perfektum partisipp."
+   },
+   {
+    "verseId": 28,
+    "quote": "innsett Sonen",
+    "replacement": "innset Sonen",
+    "type": "grammar",
+    "reason": "Presens av «innsetje» er «innset»; «innsett» er perfektum partisipp."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "inga ende",
+    "replacement": "ingen ende",
+    "type": "grammar",
+    "reason": "«Ende» er hankjønn på nynorsk, så det skal hete «ingen ende»."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "ei anna stamme, ei stamme der",
+    "replacement": "ein annan stamme, ein stamme der",
+    "type": "grammar",
+    "reason": "«Stamme» er hankjønn på nynorsk, så artikkel og adjektiv må være «ein annan»."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "ei stamme",
+    "replacement": "ein stamme",
+    "type": "grammar",
+    "reason": "«Stamme» er hankjønn på nynorsk og skal ha artikkelen «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 16,
+    "quote": "uforgjengelig",
+    "replacement": "uforgjengeleg",
+    "type": "grammar",
+    "reason": "Endelsen «-lig» er bokmål; på nynorsk heter det «uforgjengeleg»."
+   },
+   {
+    "text": "nn",
+    "verseId": 28,
+    "quote": "Lova innsett menneske",
+    "replacement": "Lova innset menneske",
+    "type": "grammar",
+    "reason": "Presens av «innsetje» er «innset»; «innsett» er partisipp."
+   },
+   {
+    "text": "nn",
+    "verseId": 28,
+    "quote": "innsett Sonen",
+    "replacement": "innset Sonen",
+    "type": "grammar",
+    "reason": "Presens av «innsetje» er «innset»; «innsett» er partisipp."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Han er utan far, utan mor og utan ættetavle. Dagane hans har inga byrjing, og livet hans har ingen ende. Slik er han gjord lik Guds Son og blir verande prest for alltid.",
+   "type": "grammar",
+   "reason": "«Ende» er hankjønn, så «inga ende» var feil bøying. Det skal heite «ingen ende».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 16,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Han vart ikkje prest etter ei lov om kjøtelege krav, men i kraft av eit uforgjengeleg liv.",
+   "type": "grammar",
+   "reason": "«Uforgjengelig» er bokmålsforma. På nynorsk heiter det «uforgjengeleg».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 28,
+   "confirmed": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "verse": "Lova innset menneske med veikskap som øvsteprestar, men ordet som vart stadfesta med eid, og som kom etter lova, innset Sonen, han som er fullkomen til evig tid.",
+   "type": "grammar",
+   "reason": "«Innsett» er perfektum partisipp, men setninga krev presens begge stadene. Presens heiter «innset».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 13: «ei anna stamme, ei stamme der» → «ein annan stamme, ein stamme der»: «Stamme» er hankjønn på nynorsk, så artikkel og adjektiv må være «ein annan».",
+  "nn 14: «ei stamme» → «ein stamme»: «Stamme» er hankjønn på nynorsk og skal ha artikkelen «ein»."
+ ],
+ "appliedAt": "2026-12-28T16:10:47.524Z",
+ "appliedSignature": "79c1e27ca1d9592f"
+}

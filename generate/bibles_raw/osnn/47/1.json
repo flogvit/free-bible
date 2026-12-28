@@ -87,7 +87,7 @@
     "bookId": 47,
     "chapterId": 1,
     "verseId": 11,
-    "text": "når de òg hjelper oss med bøn, så det frå mange andlet kan stigast takk for oss for den nådegåva vi har fått gjennom mange.",
+    "text": "når de òg hjelper oss med bøn, så det frå mange andlet kan stiga takk for oss for den nådegåva vi har fått gjennom mange.",
     "versions": [
       {
         "text": "når de òg hjelper oss med bøn. Då kan mange takka for den nådegåva vi har fått gjennom mange sine bøner for oss.",
@@ -98,6 +98,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Verset har éin tidlegare revisjon, men den noverande oversetjinga mister noko av strukturen i grunnteksten: ἐκ πολλῶν προσώπων ('frå mange andlet/personar') og διὰ πολλῶν ('gjennom mange'). Noverande versjon blandar saman desse to uttrykka. Men sidan verset allereie er revidert éin gong, er dette berre eit mindre forslag."
+      },
+      {
+        "text": "når de òg hjelper oss med bøn, så det frå mange andlet kan stigast takk for oss for den nådegåva vi har fått gjennom mange.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Kan stigast takk» var feil, for «stiga» er eit intransitivt verb og kan ikkje stå i passiv her. Etter «kan» skal det stå «stiga».",
+        "alternative": false
       }
     ]
   },
@@ -139,7 +146,7 @@
     "bookId": 47,
     "chapterId": 1,
     "verseId": 15,
-    "text": "Med denne tillit ville eg først koma til dykk, så de kunne få ei glede til.",
+    "text": "Med denne tilliten ville eg først koma til dykk, så de kunne få ei glede til.",
     "versions": [
       {
         "text": "Med denne tillit ville eg først koma til dykk, så de kunne få ei dobbel velsigning.",
@@ -150,6 +157,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "δευτέραν tyder 'ein andre' eller 'ein til', ikkje 'dobbel' (som ville vore διπλῆν). Paulus planla to besøk og ville gje dei ei 'andre glede' eller 'glede ein gong til'. 'Dobbel glede' er ei litt unøyaktig attgjeving."
+      },
+      {
+        "text": "Med denne tillit ville eg først koma til dykk, så de kunne få ei glede til.",
+        "type": "grammar",
+        "severity": "minor",
+        "explanation": "«Denne tillit» hadde substantivet i ubunden form. Etter «denne» skal det på nynorsk stå bunden form: «denne tilliten».",
+        "alternative": false
       }
     ]
   },
@@ -211,7 +225,16 @@
     "bookId": 47,
     "chapterId": 1,
     "verseId": 23,
-    "text": "Men eg kallar Gud til vitne over mi sjel: Det var for å skåna dykk at eg ikkje kom til Korint."
+    "text": "Men eg kallar Gud til vitne over mi sjel: Det var for å skåna dykk at eg ikkje kom attende til Korint.",
+    "versions": [
+      {
+        "text": "Men eg kallar Gud til vitne over mi sjel: Det var for å skåna dykk at eg ikkje kom til Korint.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har «ikkje meir, ikkje igjen» (οὐκέτι), men «ikkje kom til Korint» gav berre att «ikkje». Då kunne det høyrast ut som om Paulus aldri hadde vore i Korint.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 47,

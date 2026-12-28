@@ -1,0 +1,79 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:00:50.558Z",
+ "signature": "852f07713206d1ae",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 22,
+    "quote": "lét kleda rive av dei",
+    "replacement": "lét riva kleda av dei",
+    "type": "grammar",
+    "reason": "«Rive» er feil form her: etter «lét» skal det stå infinitiv, som i denne teksten endar på -a («riva»)."
+   },
+   {
+    "verseId": 39,
+    "quote": "tala dei til rette",
+    "replacement": "tala vennleg til dei",
+    "type": "error",
+    "reason": "«Tala til rette» tyder å irettesetja, men παρεκάλεσαν seier her at dommarane bad for seg og tala godt med dei."
+   },
+   {
+    "text": "nn",
+    "verseId": 15,
+    "quote": "truande mot Herren",
+    "replacement": "truande på Herren",
+    "type": "grammar",
+    "reason": "Feil preposisjon: det heter «truande på», ikke «truande mot»."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "lét kleda rive av dei",
+    "replacement": "lét kleda riva av dei",
+    "type": "grammar",
+    "reason": "Infinitiven skal ha a-ending som ellers i teksten (forkynna, gjera, fara); e- og a-infinitiv kan ikke blandes."
+   },
+   {
+    "text": "nn",
+    "verseId": 39,
+    "quote": "tala dei til rette",
+    "replacement": "tala vennleg til dei",
+    "type": "error",
+    "reason": "«Tala til rette» betyr å irettesette eller få noen til fornuft, mens παρεκάλεσαν her betyr at dommerne ba for seg og talte vennlig til dem."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 15,
+   "confirmed": [
+    1
+   ],
+   "verse": "Då ho og hushaldet hennar var døypte, bad ho oss: «Om de held meg for å vera truande på Herren, så kom og bu i huset mitt.» Og ho overtala oss.",
+   "type": "grammar",
+   "reason": "«Truande mot Herren» hadde feil preposisjon. På norsk heiter det å tru «på» nokon, altså «truande på Herren».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 39,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Så kom dei og tala vennleg til dei, og etter at dei hadde ført dei ut, bad dei dei forlata byen.",
+   "type": "error",
+   "reason": "«Tala dei til rette» tyder å irettesetja eller få nokon til fornuft. Grunnteksten seier at dommarane kom og tala godt med Paulus og Silas for å blidgjera dei.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 22: «lét kleda rive av dei» → «lét riva kleda av dei»: «Rive» er feil form her: etter «lét» skal det stå infinitiv, som i denne teksten endar på -a («riva»).",
+  "nn 22: «lét kleda rive av dei» → «lét kleda riva av dei»: Infinitiven skal ha a-ending som ellers i teksten (forkynna, gjera, fara); e- og a-infinitiv kan ikke blandes."
+ ],
+ "appliedAt": "2026-12-28T16:00:50.563Z",
+ "appliedSignature": "b207b0114534e952"
+}

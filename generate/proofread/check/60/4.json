@@ -1,0 +1,71 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:12:49.300Z",
+ "signature": "6681e1663fa8c8aa",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 1,
+    "quote": "tanken: At den",
+    "replacement": "tanken: at den",
+    "type": "grammar",
+    "reason": "Etter kolon skal det være liten forbokstav når det som følger er en leddsetning og ikke en helsetning eller et sitat."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 8,
+    "quote": "ei inderleg kjærleik",
+    "replacement": "ein inderleg kjærleik",
+    "type": "grammar",
+    "reason": "«Kjærleik» er hankjønn på nynorsk, så artikkelen skal vera «ein», ikkje «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 6,
+    "quote": "leva for Gud i ånda",
+    "replacement": "leva på Guds vis i ånda",
+    "type": "error",
+    "reason": "«κατὰ θεόν» tyder «etter Guds vis», parallelt med «κατὰ ἀνθρώπους», ikkje «for Gud»."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "ei inderleg kjærleik",
+    "replacement": "ein inderleg kjærleik",
+    "type": "grammar",
+    "reason": "«Kjærleik» er hankjønn på nynorsk og skal ha artikkelen «ein»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 1,
+   "confirmed": [
+    1
+   ],
+   "verse": "Siden Kristus har lidd i kjødet, skal også dere væpne dere med den samme tanken: at den som har lidd i kjødet, er ferdig med synden.",
+   "type": "grammar",
+   "reason": "Etter kolon i «tanken: At den» følger en leddsetning, ikke en helsetning eller et sitat. Da skal «at» ha liten forbokstav.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Framfor alt skal de ha ein inderleg kjærleik til kvarandre, for kjærleiken dekkjer over ei mengd av synder.",
+   "type": "grammar",
+   "reason": "«Kjærleik» er hankjønn på nynorsk. Difor var artikkelen feil i «ei inderleg kjærleik»; det skal vera «ein».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 6: «leva for Gud i ånda» → «leva på Guds vis i ånda»: «κατὰ θεόν» tyder «etter Guds vis», parallelt med «κατὰ ἀνθρώπους», ikkje «for Gud»."
+ ],
+ "appliedAt": "2026-12-28T16:12:49.310Z",
+ "appliedSignature": "4d051f30c84fc324"
+}

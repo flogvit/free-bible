@@ -1,0 +1,169 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:55:33.055Z",
+ "signature": "d6c7d3b9c47a06a2",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 8,
+    "quote": "finn henne",
+    "replacement": "finn han",
+    "type": "grammar",
+    "reason": "«Sølvpeng» er hankjønn («éin av dei»), så pronomenet skal vera «han», ikkje «henne»."
+   },
+   {
+    "verseId": 9,
+    "quote": "funne henne",
+    "replacement": "funne han",
+    "type": "grammar",
+    "reason": "Pronomenet viser til «sølvpengen», som er hankjønn, og skal vera «han»."
+   },
+   {
+    "verseId": 14,
+    "quote": "ein svær hungersnaud",
+    "replacement": "ei svær hungersnaud",
+    "type": "grammar",
+    "reason": "«Hungersnaud» er hokjønn på nynorsk og skal ha artikkelen «ei»."
+   },
+   {
+    "verseId": 22,
+    "quote": "kle han i den",
+    "replacement": "kle han i henne",
+    "type": "grammar",
+    "reason": "«Kappa» er hokjønn, og på nynorsk viser ein til ho med «ho/henne», ikkje «den»."
+   },
+   {
+    "verseId": 22,
+    "quote": "sko på føtene.'",
+    "replacement": "sko på føtene.",
+    "type": "grammar",
+    "reason": "Sitatet blir avslutta for tidleg, for talen til faren held fram til «er funnen.'» i vers 24."
+   },
+   {
+    "text": "nn",
+    "verseId": 8,
+    "quote": "finn henne",
+    "replacement": "finn han",
+    "type": "grammar",
+    "reason": "«Sølvpenge» er hankjønn (éin av dei), så pronomenet skal være «han», ikke «henne»."
+   },
+   {
+    "text": "nn",
+    "verseId": 9,
+    "quote": "funne henne",
+    "replacement": "funne han",
+    "type": "grammar",
+    "reason": "«Sølvpengen» er hankjønn, så pronomenet skal være «han», ikke «henne»."
+   },
+   {
+    "text": "nn",
+    "verseId": 14,
+    "quote": "ein svær hungersnaud",
+    "replacement": "ei svær hungersnaud",
+    "type": "grammar",
+    "reason": "«Naud» og «hungersnaud» er hunkjønn i nynorsk, så artikkelen skal være «ei»."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "kle han i den",
+    "replacement": "kle han i henne",
+    "type": "grammar",
+    "reason": "«Kappa» er hunkjønn og skal i nynorsk vises til med «henne», ikke «den»."
+   },
+   {
+    "text": "nn",
+    "verseId": 22,
+    "quote": "føtene.'",
+    "replacement": "føtene.",
+    "type": "grammar",
+    "reason": "Sitattegnet lukkes for tidlig, for farens replikk fortsetter i vers 23 og slutter først i vers 24."
+   },
+   {
+    "text": "nn",
+    "verseId": 30,
+    "quote": "når denne sonen din kjem",
+    "replacement": "då denne sonen din kom",
+    "type": "error",
+    "reason": "Grunnteksten har fortid (ἦλθεν) om en enkelt hendelse, men oversettelsen har presens."
+   },
+   {
+    "text": "nn",
+    "verseId": 30,
+    "quote": "slaktar du",
+    "replacement": "slakta du",
+    "type": "error",
+    "reason": "Grunnteksten har fortid (ἔθυσας), men oversettelsen har presens."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 8,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "«Eller kva kvinne som har ti sølvpengar og mistar éin av dei, tenner ikkje ei lampe og feiar huset og leitar nøye til ho finn han?",
+   "type": "grammar",
+   "reason": "«Finn henne» hadde feil kjønn. Pronomenet viser til sølvpengen, som er hankjønn («éin av dei»), og skal vera «han».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 9,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Og når ho har funne han, kallar ho saman venninner og grannekvinner og seier: 'Gled dykk med meg, for eg har funne sølvpengen eg hadde mista!'",
+   "type": "grammar",
+   "reason": "«Funne henne» hadde feil kjønn. Pronomenet viser til «sølvpengen», som er hankjønn, og skal vera «han».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 14,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Då han hadde brukt opp alt, kom det ei svær hungersnaud over det landet, og han byrja å lida naud.",
+   "type": "grammar",
+   "reason": "«Ein svær hungersnaud» hadde feil artikkel. «Hungersnaud» er hokjønn på nynorsk og skal ha «ei».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 22,
+   "confirmed": [
+    8,
+    10
+   ],
+   "verse": "Men faren sa til tenarane sine: 'Skund dykk! Hent den finaste kappa og kle han i den, og gjev han ein ring på handa og sko på føtene.",
+   "type": "grammar",
+   "reason": "Hermeteiknet etter «sko på føtene.» avslutta talen til faren for tidleg. Han held fram med å tala i vers 23 og sluttar fyrst med «er funnen» i vers 24.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 30,
+   "confirmed": [
+    11,
+    12
+   ],
+   "verse": "Men då denne sonen din kom, han som har sløst bort formuen din med horer, då slakta du gjøkalven for han!'",
+   "type": "error",
+   "reason": "«Når denne sonen din kjem» og «slaktar du» stod i notid, som om det galdt noko som plar henda eller skal henda. Grunnteksten har fortid og fortel om noko som alt har hendt: sonen kom, og faren slakta kalven.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 22: «kle han i den» → «kle han i henne»: «Kappa» er hokjønn, og på nynorsk viser ein til ho med «ho/henne», ikkje «den».",
+  "nn 22: «kle han i den» → «kle han i henne»: «Kappa» er hunkjønn og skal i nynorsk vises til med «henne», ikke «den»."
+ ],
+ "appliedAt": "2026-12-28T15:55:33.056Z",
+ "appliedSignature": "d65e563eab5f1cda"
+}

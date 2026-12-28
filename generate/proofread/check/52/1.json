@@ -1,0 +1,71 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:07:58.595Z",
+ "signature": "2e191fff6aa14f5e",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 3,
+    "quote": "deres troens gjerning",
+    "replacement": "troens gjerning hos dere",
+    "type": "grammar",
+    "reason": "Eiendomsordet «deres» kan ikke stå foran en bestemt genitiv som «troens»; det gir dobbel bestemmelse av «gjerning»."
+   },
+   {
+    "text": "nb",
+    "verseId": 3,
+    "quote": "deres troens gjerning, kjærlighetens strev og håpets utholdenhet i vår Herre Jesus Kristus",
+    "replacement": "deres gjerning i troen, deres strev i kjærligheten og deres utholdenhet i håpet på vår Herre Jesus Kristus",
+    "type": "grammar",
+    "reason": "«deres troens gjerning» er ugrammatisk, fordi eiendomsordet «deres» ikke kan stå foran en bestemt genitiv."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "minnest vi for Gud",
+    "replacement": "og minnest for Gud",
+    "type": "grammar",
+    "reason": "Setninga held fram frå vers 2 etter komma, men manglar bindeord og har feil ordstilling («…utan opphald, minnest vi»)."
+   },
+   {
+    "text": "nn",
+    "verseId": 2,
+    "quote": "i bønene våre utan opphald,",
+    "replacement": "i bønene våre. Utan opphald",
+    "type": "grammar",
+    "reason": "Setningsdelinga er feil: «utan opphald» må innleie setninga som held fram med «minnest vi» i vers 3, elles manglar den setninga eit forfelt."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 3,
+   "confirmed": [
+    2
+   ],
+   "verse": "Vi husker stadig på deres gjerning i troen, deres strev i kjærligheten og deres utholdenhet i håpet på vår Herre Jesus Kristus, for vår Gud og Fars ansikt.",
+   "type": "grammar",
+   "reason": "«deres troens gjerning» var ugrammatisk, fordi «deres» ikke kan stå foran den bestemte genitiven «troens». Ordlyden er lagt om, så «deres» nå hører til gjerningen, strevet og utholdenheten.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 2,
+   "confirmed": [
+    3
+   ],
+   "verse": "Vi takkar alltid Gud for dykk alle og nemner dykk i bønene våre. Utan opphald",
+   "type": "grammar",
+   "reason": "Setningsdelinga var feil: med «utan opphald,» til slutt i verset hang ikkje framhaldet «minnest vi» i vers 3 saman med det som stod føre. «Utan opphald» innleier no setninga som held fram i vers 3.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 3: «deres troens gjerning» → «troens gjerning hos dere»: Eiendomsordet «deres» kan ikke stå foran en bestemt genitiv som «troens»; det gir dobbel bestemmelse av «gjerning».",
+  "nn 3: «minnest vi for Gud» → «og minnest for Gud»: Setninga held fram frå vers 2 etter komma, men manglar bindeord og har feil ordstilling («…utan opphald, minnest vi»)."
+ ],
+ "appliedAt": "2026-12-28T16:07:58.601Z",
+ "appliedSignature": "f7bb0012dd66f777"
+}

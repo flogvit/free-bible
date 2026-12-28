@@ -1,0 +1,173 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:01:59.427Z",
+ "signature": "bd4868551a7d3781",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 10,
+    "quote": "godt vet.»",
+    "replacement": "godt vet.",
+    "type": "grammar",
+    "reason": "Anførselstegnet lukkes for tidlig, for Paulus' tale fortsetter uten avbrudd i vers 11."
+   },
+   {
+    "verseId": 11,
+    "quote": "«Hvis jeg virkelig",
+    "replacement": "Hvis jeg virkelig",
+    "type": "grammar",
+    "reason": "Nytt åpnende anførselstegn er feil, for dette er samme replikk som begynte i vers 10."
+   },
+   {
+    "verseId": 18,
+    "quote": "av den art jeg hadde forventet",
+    "replacement": "for slike onde gjerninger som jeg hadde forventet",
+    "type": "error",
+    "reason": "Ordet πονηρῶν («onde gjerninger») i grunnteksten er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 18,
+    "quote": "anklage av den art",
+    "replacement": "anklage om onde gjerninger av den art",
+    "type": "error",
+    "reason": "Ordet πονηρῶν («onde gjerninger») i grunnteksten er utelatt."
+   },
+   {
+    "text": "nb",
+    "verseId": 19,
+    "quote": "om deres egen gudsdyrkelse",
+    "replacement": "om sin egen gudsdyrkelse",
+    "type": "grammar",
+    "reason": "Eieren er subjektet «de» i samme setning, så det skal være refleksivt eiendomsord."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 21,
+    "quote": "bli halde i varetekt",
+    "replacement": "bli halden i varetekt",
+    "type": "grammar",
+    "reason": "Partisippet av det sterke verbet «halda» skal samsvara med hankjønnssubjektet (Paulus) etter «bli»: «halden», ikkje «halde»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "å drepa han",
+    "replacement": "å drepa han i eit bakhald",
+    "type": "error",
+    "reason": "Bakhaldet (ἐνέδραν ποιοῦντες) er utelate i nynorskteksten."
+   },
+   {
+    "text": "nn",
+    "verseId": 7,
+    "quote": "frå Jerusalem seg rundt han",
+    "replacement": "frå Jerusalem, seg rundt han",
+    "type": "grammar",
+    "reason": "Det manglar komma etter den innskotne relativsetninga."
+   },
+   {
+    "text": "nn",
+    "verseId": 19,
+    "quote": "om deira eiga gudstru",
+    "replacement": "om si eiga gudstru",
+    "type": "grammar",
+    "reason": "Eigaren er subjektet «dei» i same setning, så det skal vera refleksivt eigedomsord."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "bli halde i varetekt",
+    "replacement": "bli halden i varetekt",
+    "type": "grammar",
+    "reason": "Partisippet av det sterke verbet «halda» skal samsvarsbøyast med Paulus (hankjønn eintal) etter «bli»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 10,
+   "confirmed": [
+    1
+   ],
+   "verse": "Paulus svarte: «Jeg står for keiserens domstol, der jeg bør bli dømt. Jødene har jeg ikke gjort noen urett, slik du også godt vet.",
+   "type": "grammar",
+   "reason": "Anførselstegnet etter «godt vet.» lukket talen for tidlig. Paulus' svar fortsetter uten avbrudd i vers 11.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 11,
+   "confirmed": [
+    2
+   ],
+   "verse": "Hvis jeg virkelig har gjort urett og har begått noe som fortjener døden, nekter jeg ikke å dø. Men hvis det ikke er noe i det disse anklager meg for, kan ingen utlevere meg til dem. Jeg anker til keiseren!»",
+   "type": "grammar",
+   "reason": "Verset åpnet med et nytt anførselstegn foran «Hvis jeg virkelig», men dette er samme tale som begynte i vers 10.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 19,
+   "confirmed": [
+    5
+   ],
+   "verse": "I stedet hadde de noen stridsspørsmål med ham om sin egen gudsdyrkelse og om en viss Jesus som er død, men som Paulus hevdet lever.",
+   "type": "grammar",
+   "reason": "I «hadde de noen stridsspørsmål med ham om deres egen gudsdyrkelse» er eieren subjektet «de» i samme setning. Da skal det hete «sin egen», ikke «deres egen».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    6
+   ],
+   "verse": "om den velviljen at han ville senda Paulus til Jerusalem. Dei planla nemleg å drepa han i eit bakhald på vegen.",
+   "type": "error",
+   "reason": "Grunnteksten seier at dei ville leggja eit bakhald for Paulus. Det mangla i «å drepa han på vegen».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 7,
+   "confirmed": [
+    7
+   ],
+   "verse": "Då han kom, stilte jødane som hadde kome ned frå Jerusalem, seg rundt han og kom med mange alvorlege skuldingar som dei ikkje kunne bevisa.",
+   "type": "grammar",
+   "reason": "Det mangla komma etter leddsetninga «som hadde kome ned frå Jerusalem», før «seg rundt han».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 19,
+   "confirmed": [
+    8
+   ],
+   "verse": "Dei hadde berre nokre stridsspørsmål med han om si eiga gudstru og om ein Jesus som er død, men som Paulus påstod lever.",
+   "type": "grammar",
+   "reason": "I «Dei hadde berre nokre stridsspørsmål med han om deira eiga gudstru» er eigaren subjektet «dei» i same setning. Då skal det heita «si eiga», ikkje «deira eiga».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    9,
+    10
+   ],
+   "verse": "Men Paulus anka og bad om å bli halden i varetekt til Hans Majestet kunne avgjera saka hans. Så gav eg ordre om at han skulle haldast i varetekt til eg kan senda han til keisaren.»",
+   "type": "grammar",
+   "reason": "I «bli halde i varetekt» stod partisippet i inkjekjønn. Etter «bli» skal det samsvara med Paulus, altså «halden».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nb 18: «av den art jeg hadde forventet» → «for slike onde gjerninger som jeg hadde forventet»: Ordet πονηρῶν («onde gjerninger») i grunnteksten er utelatt.",
+  "nb 18: «anklage av den art» → «anklage om onde gjerninger av den art»: Ordet πονηρῶν («onde gjerninger») i grunnteksten er utelatt."
+ ],
+ "appliedAt": "2026-12-28T16:01:59.433Z",
+ "appliedSignature": "d8c240e3298c8427"
+}

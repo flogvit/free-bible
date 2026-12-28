@@ -1,0 +1,123 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:56:23.930Z",
+ "signature": "044424c4686c91a3",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 61,
+    "quote": "da han hadde sagt til ham",
+    "replacement": "hvordan han hadde sagt til ham",
+    "type": "error",
+    "reason": "Gresk ὡς innleder her innholdet i det Peter husket («hvordan»), mens «da» gjør leddet til en tidsangivelse som ikke passer med «hadde sagt»."
+   },
+   {
+    "verseId": 71,
+    "quote": "flere vitner",
+    "replacement": "flere vitnesbyrd",
+    "type": "error",
+    "reason": "Grunnteksten har μαρτυρίας, som betyr vitnesbyrd, ikke vitner (personer)."
+   },
+   {
+    "text": "nb",
+    "verseId": 61,
+    "quote": "Herrens ord, da han hadde sagt til ham",
+    "replacement": "Herrens ord, hvordan han hadde sagt til ham",
+    "type": "grammar",
+    "reason": "«Da» gir feil setningskobling; leddsetningen gjengir innholdet i ordet Peter husket (ὡς), ikke et tidspunkt."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 41,
+    "quote": "omlag eit steinkast",
+    "replacement": "om lag eit steinkast",
+    "type": "grammar",
+    "reason": "«Om lag» skal skrivast i to ord på nynorsk."
+   },
+   {
+    "verseId": 44,
+    "quote": "I si angst",
+    "replacement": "I sin angst",
+    "type": "grammar",
+    "reason": "«Angst» er hankjønn, så eigedomsordet skal vera «sin»."
+   },
+   {
+    "verseId": 59,
+    "quote": "Omlag ein time",
+    "replacement": "Om lag ein time",
+    "type": "grammar",
+    "reason": "«Om lag» skal skrivast i to ord på nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 41,
+    "quote": "omlag",
+    "replacement": "om lag",
+    "type": "grammar",
+    "reason": "«Om lag» skal skrives i to ord i nynorsk."
+   },
+   {
+    "text": "nn",
+    "verseId": 44,
+    "quote": "I si angst",
+    "replacement": "I sin angst",
+    "type": "grammar",
+    "reason": "«Angst» er hankjønn i nynorsk, så eiendomsordet skal være «sin»."
+   },
+   {
+    "text": "nn",
+    "verseId": 59,
+    "quote": "Omlag",
+    "replacement": "Om lag",
+    "type": "grammar",
+    "reason": "«Om lag» skal skrives i to ord i nynorsk."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 61,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Da snudde Herren seg og så på Peter. Og Peter husket Herrens ord, hvordan han hadde sagt til ham: «Før hanen galer i dag, skal du fornekte meg tre ganger.»",
+   "type": "error",
+   "reason": "«da han hadde sagt til ham» gjorde leddet til en tidsangivelse. Grunnteksten sier hva Peter husket: hvordan Herren hadde sagt det til ham.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nb",
+   "verseId": 71,
+   "confirmed": [
+    3
+   ],
+   "verse": "Da sa de: «Hva skal vi med flere vitnesbyrd? Vi har selv hørt det fra hans egen munn.»",
+   "type": "error",
+   "reason": "«flere vitner» viser til personer, men det greske ordet hos Lukas betyr vitnesbyrd, altså det som blir sagt.",
+   "oldDefensible": true
+  },
+  {
+   "text": "nn",
+   "verseId": 44,
+   "confirmed": [
+    6,
+    7
+   ],
+   "verse": "I sin angst bad han endå meir inderleg, og sveiten hans vart som bloddropar som fall ned på jorda.",
+   "type": "grammar",
+   "reason": "«I si angst» hadde feil kjønn på eigedomsordet. «Angst» er hankjønn, så det skal heita «sin angst».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 41: «omlag eit steinkast» → «om lag eit steinkast»: «Om lag» skal skrivast i to ord på nynorsk.",
+  "nn 41: «omlag» → «om lag»: «Om lag» skal skrives i to ord i nynorsk.",
+  "nn 59: «Omlag ein time» → «Om lag ein time»: «Om lag» skal skrivast i to ord på nynorsk.",
+  "nn 59: «Omlag» → «Om lag»: «Om lag» skal skrives i to ord i nynorsk."
+ ],
+ "appliedAt": "2026-12-28T15:56:23.932Z",
+ "appliedSignature": "73de66a8e9d7bf64"
+}

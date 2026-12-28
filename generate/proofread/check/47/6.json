@@ -1,0 +1,73 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:05:27.876Z",
+ "signature": "d424803f28dc315a",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 14,
+    "quote": "i ulike åk med vantro",
+    "replacement": "i samme åk som vantro",
+    "type": "error",
+    "reason": "«I ulike åk» betyr i hvert sitt åk og snur meningen; grunnteksten advarer mot å være spent i åk sammen med vantro."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 17,
+    "quote": "ta imot dykk.»",
+    "replacement": "ta imot dykk,",
+    "type": "grammar",
+    "reason": "Sitatet og setningen held fram i vers 18, så punktum og sluttteikn kjem for tidleg."
+   },
+   {
+    "text": "nn",
+    "verseId": 18,
+    "quote": "«og eg skal",
+    "replacement": "og eg skal",
+    "type": "grammar",
+    "reason": "Sitatet er alt opna i vers 17 og held fram her, så det skal ikkje opnast på nytt med liten bokstav midt i setninga."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 14,
+   "confirmed": [
+    1
+   ],
+   "verse": "Dra ikke i samme åk som vantro! For hva har rettferdighet til felles med lovløshet? Eller hva har lyset for fellesskap med mørket?",
+   "type": "error",
+   "reason": "«I ulike åk» i flertall betyr i hvert sitt åk, og da blir meningen snudd. Grunnteksten advarer mot å være spent i åk sammen med vantro.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 17,
+   "confirmed": [
+    2
+   ],
+   "verse": "Difor: «Gå ut frå dei og skil dykk frå dei, seier Herren, og rør ikkje noko ureint! Så vil eg ta imot dykk,",
+   "type": "grammar",
+   "reason": "Sitatet vart avslutta med punktum og sluttteikn etter «ta imot dykk.», men både setninga og sitatet held fram i vers 18.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 18,
+   "confirmed": [
+    3
+   ],
+   "verse": "og eg skal vera ein far for dykk, og de skal vera mine søner og døtrer, seier Herren, Den allmektige.»",
+   "type": "grammar",
+   "reason": "Sitatet vart opna på nytt midt i setninga med «og eg skal», endå det alt er opna i vers 17 og held fram her.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-28T16:05:27.883Z",
+ "appliedSignature": "eda414d56f38e913"
+}

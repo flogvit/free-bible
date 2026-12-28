@@ -1,0 +1,134 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:01:56.263Z",
+ "signature": "9a001e8110ea0edc",
+ "findings": {
+  "nb": [
+   {
+    "verseId": 11,
+    "quote": "alexandrinsk",
+    "replacement": "aleksandrinsk",
+    "type": "grammar",
+    "reason": "Adjektivet skrives med «ks» på bokmål: «aleksandrinsk», ikke med «x»."
+   }
+  ],
+  "nn": [
+   {
+    "verseId": 3,
+    "quote": "ei giftig orm",
+    "replacement": "ein giftig orm",
+    "type": "grammar",
+    "reason": "«Orm» er hankjønn på nynorsk, så artikkelen skal vera «ein»."
+   },
+   {
+    "verseId": 11,
+    "quote": "galionsfigurar",
+    "replacement": "gallionsfigurar",
+    "type": "grammar",
+    "reason": "Skrivefeil: ordet skal ha dobbel l, «gallionsfigur»."
+   },
+   {
+    "verseId": 21,
+    "quote": "korkje fått brev",
+    "replacement": "ikkje fått brev",
+    "type": "grammar",
+    "reason": "«Korkje» krev eit «eller», men her held setninga fram med «og ingen», så det må stå «ikkje»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "ei giftig orm",
+    "replacement": "ein giftig orm",
+    "type": "grammar",
+    "reason": "«Orm» er hankjønn på nynorsk, så artikkelen skal være «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "overvinterert",
+    "replacement": "overvintra",
+    "type": "grammar",
+    "reason": "«Overvinterert» er ikke et nynorsk ord; perfektum partisipp av «overvintra» er «overvintra»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "galionsfigurar",
+    "replacement": "gallionsfigurar",
+    "type": "grammar",
+    "reason": "Skrivefeil: ordet skrives med dobbel l, «gallionsfigur»."
+   },
+   {
+    "text": "nn",
+    "verseId": 21,
+    "quote": "korkje",
+    "replacement": "ikkje",
+    "type": "grammar",
+    "reason": "«Korkje» krever «eller» som fortsettelse, men her følger «og ingen», så setningen blir ugrammatisk."
+   },
+   {
+    "text": "nn",
+    "verseId": 30,
+    "quote": "eit leigd husvære",
+    "replacement": "eit leigt husvære",
+    "type": "grammar",
+    "reason": "«Husvære» er intetkjønn, så partisippet skal ha formen «leigt»."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 11,
+   "confirmed": [
+    1
+   ],
+   "verse": "Etter tre måneder seilte vi ut med et aleksandrinsk skip som hadde overvintret på øya. Det hadde tvillinggudene som skipsmerke.",
+   "type": "grammar",
+   "reason": "«alexandrinsk» var feil skrivemåte. Adjektivet skrives med «ks» på bokmål: «aleksandrinsk».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 3,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Paulus sanka saman ein bunt med kvistar og la dei på elden. Då kom det ein giftig orm ut på grunn av varmen og beit seg fast i handa hans.",
+   "type": "grammar",
+   "reason": "«ei giftig orm» hadde feil kjønn. «Orm» er hankjønn, så det skal heita «ein giftig orm».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    4,
+    5,
+    6
+   ],
+   "verse": "Etter tre månader segla vi ut med eit skip frå Alexandria som hadde overvintra på øya. Det hadde Tvillingane som gallionsfigurar.",
+   "type": "grammar",
+   "reason": "«overvinterert» er ikkje ei nynorsk form; det heiter «overvintra». «galionsfigurar» var feilskrive og skal ha dobbel l: «gallionsfigurar».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 21,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Dei svara han: «Vi har ikkje fått brev frå Judea om deg, og ingen av syskena som har kome hit, har meldt eller sagt noko vondt om deg.",
+   "type": "grammar",
+   "reason": "«korkje» krev eit «eller» som held fram, men her følgjer «og ingen». Difor skal det stå «ikkje fått brev» i staden for «korkje fått brev».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 30: «eit leigd husvære» → «eit leigt husvære»: «Husvære» er intetkjønn, så partisippet skal ha formen «leigt»."
+ ],
+ "appliedAt": "2026-12-28T16:01:56.266Z",
+ "appliedSignature": "43813318ddc21f00"
+}

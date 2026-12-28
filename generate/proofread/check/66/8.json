@@ -1,0 +1,79 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:14:38.494Z",
+ "signature": "9bea39d571380bfb",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 10,
+    "quote": "ei fakkel",
+    "replacement": "ein fakkel",
+    "type": "grammar",
+    "reason": "«Fakkel» er hankjønn i nynorsk, så artikkelen skal vera «ein»."
+   },
+   {
+    "verseId": 12,
+    "quote": "like eins",
+    "replacement": "likeins",
+    "type": "grammar",
+    "reason": "Adverbet «likeins» (på same måten) skal skrivast i eitt ord."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "leggja det til",
+    "replacement": "leggja han til",
+    "type": "grammar",
+    "reason": "«Røykelse» er hankjønn på nynorsk, så pronomenet skal være «han», ikke «det»."
+   },
+   {
+    "text": "nn",
+    "verseId": 10,
+    "quote": "ei fakkel",
+    "replacement": "ein fakkel",
+    "type": "grammar",
+    "reason": "«Fakkel» er hankjønn på nynorsk og skal ha artikkelen «ein»."
+   },
+   {
+    "text": "nn",
+    "verseId": 12,
+    "quote": "like eins",
+    "replacement": "likeins",
+    "type": "grammar",
+    "reason": "Adverbet «likeins» skrives i ett ord."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 10,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Den tredje engelen bles i basunen. Då fall ei stor stjerne ned frå himmelen, brennande som ein fakkel. Ho fall på ein tredjedel av elvane og på kjeldene med vatn.",
+   "type": "grammar",
+   "reason": "«ei fakkel» hadde feil kjønn. «Fakkel» er hankjønn på nynorsk og skal ha artikkelen «ein».",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 12,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "Den fjerde engelen bles i basunen. Då vart ein tredjedel av sola råka, og ein tredjedel av månen og ein tredjedel av stjernene, så ein tredjedel av dei vart formørka. Dagen mista ein tredjedel av lyset sitt, og natta likeins.",
+   "type": "grammar",
+   "reason": "«like eins» var skrive i to ord. Når ordet tyder «på same måten», skal det skrivast i eitt: «likeins».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 3: «leggja det til» → «leggja han til»: «Røykelse» er hankjønn på nynorsk, så pronomenet skal være «han», ikke «det»."
+ ],
+ "appliedAt": "2026-12-28T16:14:38.495Z",
+ "appliedSignature": "bcba88265e24f746"
+}

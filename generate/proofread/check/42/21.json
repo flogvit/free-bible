@@ -1,0 +1,82 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T15:56:21.697Z",
+ "signature": "8d7b1e0e9bf8d096",
+ "findings": {
+  "nb": [
+   {
+    "text": "nb",
+    "verseId": 34,
+    "quote": "og den dagen plutselig kommer",
+    "replacement": "og den dagen ikke plutselig kommer",
+    "type": "error",
+    "reason": "Nektelsen i «μήποτε» gjelder også dette leddet, men setningen sier nå at dagen skal komme plutselig over dem."
+   }
+  ],
+  "nn": [
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "skal de vite",
+    "replacement": "skal de vita",
+    "type": "grammar",
+    "reason": "Teksten bruker a-infinitiv ellers (jf. «vita» i vers 31), og e-infinitiv kan ikke blandes inn i samme tekst."
+   },
+   {
+    "text": "nn",
+    "verseId": 20,
+    "quote": "øydelegginga hennar",
+    "replacement": "øydelegginga av byen",
+    "type": "grammar",
+    "reason": "Jerusalem er et stedsnavn og ikke hunkjønn på nynorsk, så «hennar» er overført fra gresk kjønn."
+   },
+   {
+    "text": "nn",
+    "verseId": 26,
+    "quote": "svima av redsle",
+    "replacement": "svima av av redsle",
+    "type": "grammar",
+    "reason": "Uttrykket for å besvime er «svima av», så partikkelen «av» mangler foran preposisjonen «av»."
+   },
+   {
+    "text": "nn",
+    "verseId": 34,
+    "quote": "og den dagen kjem brått",
+    "replacement": "og den dagen ikkje kjem brått",
+    "type": "error",
+    "reason": "Nektelsen i «μήποτε» gjelder også dette leddet, men setningen slår nå fast at dagen kommer brått over dem."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nb",
+   "verseId": 34,
+   "confirmed": [
+    1
+   ],
+   "verse": "Vokt dere, så hjertene deres ikke blir tynget av rus og drikk og livets bekymringer, og den dagen ikke plutselig kommer over dere",
+   "type": "error",
+   "reason": "«og den dagen plutselig kommer over dere» manglet nektelsen, slik at det lød som om dagen skal komme brått over dem. I grunnteksten gjelder advarselen begge deler: at hjertene ikke blir tynget, og at dagen ikke kommer plutselig.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 34,
+   "confirmed": [
+    5
+   ],
+   "verse": "Ta dykk i vare, så hjarta dykkar ikkje blir tyngde av rus og drikk og bekymringar for livet her, og den dagen ikkje kjem brått over dykk",
+   "type": "error",
+   "reason": "«og den dagen kjem brått over dykk» mangla nektinga og slo fast at dagen kjem brått over dei. I grunnteksten gjeld åtvaringa begge delar: at hjarta ikkje blir tyngde, og at dagen ikkje kjem brått.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 20: «skal de vite» → «skal de vita»: Teksten bruker a-infinitiv ellers (jf. «vita» i vers 31), og e-infinitiv kan ikke blandes inn i samme tekst.",
+  "nn 20: «øydelegginga hennar» → «øydelegginga av byen»: Jerusalem er et stedsnavn og ikke hunkjønn på nynorsk, så «hennar» er overført fra gresk kjønn.",
+  "nn 26: «svima av redsle» → «svima av av redsle»: Uttrykket for å besvime er «svima av», så partikkelen «av» mangler foran preposisjonen «av»."
+ ],
+ "appliedAt": "2026-12-28T15:56:21.701Z",
+ "appliedSignature": "31785b42146eeec1"
+}

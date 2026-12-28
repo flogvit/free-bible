@@ -1,0 +1,80 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-28T16:11:37.858Z",
+ "signature": "eeac64ee73457786",
+ "findings": {
+  "nb": [],
+  "nn": [
+   {
+    "verseId": 13,
+    "quote": "vedkjende at",
+    "replacement": "vedkjende seg at",
+    "type": "grammar",
+    "reason": "Verbet «vedkjenna» er refleksivt i nynorsk og må ha «seg»."
+   },
+   {
+    "text": "nn",
+    "verseId": 3,
+    "quote": "har vorte til av det usynlege",
+    "replacement": "ikkje har vorte til av noko synleg",
+    "type": "error",
+    "reason": "Grunnteksten nektar at det synlege vart til av noko synleg (μὴ ἐκ φαινομένων), men seier ikkje at det vart til av «det usynlege»."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "ta imot såkorn",
+    "replacement": "verta med barn",
+    "type": "error",
+    "reason": "«Såkorn» tyder korn til å så, medan grunnteksten her talar om å unnfanga."
+   },
+   {
+    "text": "nn",
+    "verseId": 11,
+    "quote": "heldt han trufast som hadde gjeve lovnaden",
+    "replacement": "heldt han som hadde gjeve lovnaden, for trufast",
+    "type": "grammar",
+    "reason": "Det heiter «å halda nokon for trufast»; preposisjonen «for» manglar."
+   },
+   {
+    "text": "nn",
+    "verseId": 13,
+    "quote": "vedkjende at",
+    "replacement": "vedkjende seg at",
+    "type": "grammar",
+    "reason": "Verbet «vedkjenna» er refleksivt på nynorsk, så «seg» manglar."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "nn",
+   "verseId": 11,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Ved tru fekk også Sara kraft til å verta med barn, endå ho var over den rette alderen, for ho heldt han som hadde gjeve lovnaden, for trufast.",
+   "type": "error",
+   "reason": "«Ta imot såkorn» tyder å få korn til å så, medan grunnteksten talar om at Sara vart med barn. I «heldt han trufast» mangla dessutan «for»; det heiter å halda nokon for trufast.",
+   "oldDefensible": false
+  },
+  {
+   "text": "nn",
+   "verseId": 13,
+   "confirmed": [
+    4,
+    5
+   ],
+   "verse": "I tru døydde alle desse utan å ha fått det som var lova. Men dei såg det langt borte og helsa det, og dei vedkjende seg at dei var framande og gjester på jorda.",
+   "type": "grammar",
+   "reason": "I «dei vedkjende at» mangla «seg»; det heiter å vedkjenna seg noko.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [
+  "nn 3: «har vorte til av det usynlege» → «ikkje har vorte til av noko synleg»: Grunnteksten nektar at det synlege vart til av noko synleg (μὴ ἐκ φαινομένων), men seier ikkje at det vart til av «det usynlege»."
+ ],
+ "appliedAt": "2026-12-28T16:11:37.859Z",
+ "appliedSignature": "dfdf0d2e960ccf70"
+}
