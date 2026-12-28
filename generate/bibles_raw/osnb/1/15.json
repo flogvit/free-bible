@@ -27,13 +27,20 @@
     "bookId": 1,
     "chapterId": 15,
     "verseId": 3,
-    "text": "Og Abram sa: «Du har ikke gitt meg noen etterkommer, og se, en som er født i mitt hus, skal arve meg.»",
+    "text": "Og Abram sa: «Se, du har ikke gitt meg noen etterkommer, og se, en som hører til i mitt hus, skal arve meg.»",
     "versions": [
       {
         "text": "Og Abram sa: «Du har ikke gitt meg noen etterkommer, og en tjener i mitt hus skal arve meg.»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske בֶן־בֵּיתִי (ben-beiti) betyr bokstavelig 'en sønn av mitt hus', som refererer til en tjener født i husstanden, ikke nødvendigvis bare 'en tjener'. Også וְהִנֵּה (vehinne) betyr 'og se', som gir emfase og bør inkluderes."
+      },
+      {
+        "text": "Og Abram sa: «Du har ikke gitt meg noen etterkommer, og se, en som er født i mitt hus, skal arve meg.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Hører til i mitt hus» er riktig, men «meg har du ikke gitt» er stivt og trenger vanlig ordstilling.",
+        "alternative": false
       }
     ]
   },
@@ -73,7 +80,16 @@
     "bookId": 1,
     "chapterId": 15,
     "verseId": 7,
-    "text": "Han sa til ham: «Jeg er Herren som førte deg ut fra Ur i Kaldea for å gi deg dette landet til eie.»"
+    "text": "Han sa til ham: «Jeg er Herren, som førte deg ut fra Ur i Kaldea for å gi deg dette landet til eie.»",
+    "versions": [
+      {
+        "text": "Han sa til ham: «Jeg er Herren som førte deg ut fra Ur i Kaldea for å gi deg dette landet til eie.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Ordlyden er lik, men «Herren, som førte deg ut» har riktig komma, siden leddsetningen er et tillegg til et egennavn.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -93,13 +109,20 @@
     "bookId": 1,
     "chapterId": 15,
     "verseId": 9,
-    "text": "Han sa til ham: «Hent meg en treårs kvige, en treårs geit, en treårs vær, en turteldue og en dueunge.»",
+    "text": "Han sa til ham: «Hent meg en treårig kvige, en treårig geit, en treårig vær, en turteldue og en dueunge.»",
     "versions": [
       {
         "text": "Han svarte ham: «Hent meg en treårs kvige, en treårs geit, en treårs vær, en turteldue og en dueunge.»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske וַיֹּאמֶר אֵלָיו betyr 'og han sa til ham', ikke 'han svarte'. For konsistens med resten av kapitlet (f.eks. vers 5, 7) bør 'sa til ham' brukes."
+      },
+      {
+        "text": "Han sa til ham: «Hent meg en treårs kvige, en treårs geit, en treårs vær, en turteldue og en dueunge.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«treårs» og «treårig» angir begge alderen riktig og er begge god norsk.",
+        "alternative": true
       }
     ]
   },

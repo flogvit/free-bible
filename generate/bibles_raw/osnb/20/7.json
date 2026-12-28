@@ -109,7 +109,16 @@
     "bookId": 20,
     "chapterId": 7,
     "verseId": 15,
-    "text": "Derfor gikk jeg ut for å møte deg, for å søke deg, og jeg fant deg."
+    "text": "Derfor gikk jeg ut for å møte deg, jeg lette ivrig etter deg og fant deg.",
+    "versions": [
+      {
+        "text": "Derfor gikk jeg ut for å møte deg, for å søke deg, og jeg fant deg.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Uten «jeg» henger «lette» uklart etter infinitiven «for å møte deg».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 20,
@@ -121,7 +130,7 @@
     "bookId": 20,
     "chapterId": 7,
     "verseId": 17,
-    "text": "Jeg har parfymert mitt leie med myrra, aloe og kanel.",
+    "text": "Jeg har stenket mitt leie med myrra, aloe og kanel.",
     "versions": [
       {
         "text": "Jeg har duftet mitt leie med myrra, aloe og kanel.",
@@ -129,6 +138,13 @@
         "severity": "minor",
         "explanation": "«Duftet mitt leie» var feil språkbruk: «dufte» betyr å gi fra seg duft og kan ikke ha «mitt leie» som objekt.",
         "alternative": false
+      },
+      {
+        "text": "Jeg har parfymert mitt leie med myrra, aloe og kanel.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«stenket» gjengir selve handlingen i נַפְתִּי, mens «parfymert» bare nevner virkningen.",
+        "alternative": true
       }
     ]
   },
@@ -202,7 +218,16 @@
     "bookId": 20,
     "chapterId": 7,
     "verseId": 24,
-    "text": "Så hør nå på meg, mine sønner, lytt til ordene fra min munn."
+    "text": "Så hør nå på meg, mine sønner, og gi akt på ordene fra min munn.",
+    "versions": [
+      {
+        "text": "Så hør nå på meg, mine sønner, lytt til ordene fra min munn.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Tiltalen er den samme formelen som i 5:7 og bør ha «mine sønner»; «gi akt på» er godt.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 20,

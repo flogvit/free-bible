@@ -9,11 +9,18 @@
     "bookId": 1,
     "chapterId": 21,
     "verseId": 2,
-    "text": "Sara ble med barn og fødte Abraham en sønn på hans gamle dager, til den tid Gud hadde forutsagt.",
+    "text": "Sara ble med barn og fødte Abraham en sønn på hans gamle dager, på den fastsatte tiden som Gud hadde talt til ham om.",
     "versions": [
       {
         "text": "Sara ble med barn og fødte Abraham en sønn på hans gamle dager, til den tid Gud hadde sagt ham.",
         "explanation": "Det hebraiske דִּבֶּר אֹתוֹ (dibber oto) betyr 'hadde talt/forutsagt til ham'. Formuleringen 'sagt ham' er litt ufullstendig på norsk - det mangler 'til'. 'Forutsagt' fanger bedre betydningen og flyter bedre muntlig."
+      },
+      {
+        "text": "Sara ble med barn og fødte Abraham en sønn på hans gamle dager, til den tid Gud hadde forutsagt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«på den fastsatte tiden som Gud hadde talt til ham om» gjengir både מוֹעֵד og אֹתוֹ, mens «til den tid Gud hadde forutsagt» mister «til ham» og gjør «talt» til «forutsagt».",
+        "alternative": false
       }
     ]
   },
@@ -134,7 +141,16 @@
     "bookId": 1,
     "chapterId": 21,
     "verseId": 13,
-    "text": "Men også slavekvinnens sønn vil jeg gjøre til et folk, for han er din ætt.»"
+    "text": "Også slavekvinnens sønn vil jeg gjøre til et folk, for han er din ætt.»",
+    "versions": [
+      {
+        "text": "Men også slavekvinnens sønn vil jeg gjøre til et folk, for han er din ætt.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «Men også» og «Også» dekker וְגַם, og «Men» gjør bare tydelig en kontrast som alt ligger i sammenhengen.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -245,7 +261,16 @@
     "bookId": 1,
     "chapterId": 21,
     "verseId": 26,
-    "text": "Abimelek sa: «Jeg vet ikke hvem som har gjort dette. Du har ikke fortalt meg det, og jeg har ikke hørt om det før i dag.»"
+    "text": "Abimelek sa: «Jeg vet ikke hvem som har gjort dette. Du har ikke fortalt meg det, og jeg har heller ikke hørt om det før i dag.»",
+    "versions": [
+      {
+        "text": "Abimelek sa: «Jeg vet ikke hvem som har gjort dette. Du har ikke fortalt meg det, og jeg har ikke hørt om det før i dag.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«jeg har heller ikke hørt om det» gjengir וְגַם אָנֹכִי, mens «jeg har ikke hørt om det» mister dette «heller».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,

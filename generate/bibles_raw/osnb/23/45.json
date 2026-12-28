@@ -75,13 +75,20 @@
     "bookId": 23,
     "chapterId": 45,
     "verseId": 9,
-    "text": "Ve den som tretter med sin skaper, et leirskår blant leirskår av jord! Kan leiren si til ham som former den: Hva lager du? Eller kan verket si: Han har ingen hender?",
+    "text": "Ve den som strides med sin skaper, et leirskår blant leirskår av jord! Kan leiren si til ham som former den: Hva lager du? Eller kan verket si: Han har ingen hender?",
     "versions": [
       {
         "text": "Ve den som tretter med sin skaper, et leirkar blant leirkar av jord! Kan leiren si til ham som former den: Hva lager du? Eller kan verket si: Han har ingen hender?",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske חֶרֶשׂ betyr 'potteskår' eller 'leirskår', ikke 'leirkar'. Poenget er at mennesket er et skjørt skår, ikke et helt kar. 'Leirskår' er den mer presise oversettelsen."
+      },
+      {
+        "text": "Ve den som tretter med sin skaper, et leirskår blant leirskår av jord! Kan leiren si til ham som former den: Hva lager du? Eller kan verket si: Han har ingen hender?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Strides» er godt, men «ditt» kommer brått og gjør det uklart hvem som tiltales.",
+        "alternative": false
       }
     ]
   },
@@ -89,7 +96,16 @@
     "bookId": 23,
     "chapterId": 45,
     "verseId": 10,
-    "text": "Ve den som sier til sin far: Hva er det du avler? Eller til kvinnen: Hva er det du føder?"
+    "text": "Ve den som sier til en far: Hva er det du avler? Og til en kvinne: Hva er det du føder?",
+    "versions": [
+      {
+        "text": "Ve den som sier til sin far: Hva er det du avler? Eller til kvinnen: Hva er det du føder?",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har ubestemt «en far» og «en kvinne», mens «sin far» legger til et eieforhold og «kvinnen» gjør henne bestemt.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 23,
@@ -166,7 +182,16 @@
     "bookId": 23,
     "chapterId": 45,
     "verseId": 18,
-    "text": "For så sier Herren, som skapte himmelen, han som er Gud, som formet jorden og laget den, han som grunnfestet den – han skapte den ikke til å være øde, men formet den til å bebos: Jeg er Herren, og det er ingen annen."
+    "text": "For så sier Herren, som skapte himmelen, han som er Gud, som formet jorden og laget den, han som grunnfestet den – han skapte den ikke til å ligge øde, han formet den til et sted å bo: Jeg er Herren, og det er ingen annen.",
+    "versions": [
+      {
+        "text": "For så sier Herren, som skapte himmelen, han som er Gud, som formet jorden og laget den, han som grunnfestet den – han skapte den ikke til å være øde, men formet den til å bebos: Jeg er Herren, og det er ingen annen.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«han formet den til et sted å bo» gir לָשֶׁבֶת klart og naturlig, mens «formet den til å bebos» er klossete.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 23,
@@ -184,7 +209,16 @@
     "bookId": 23,
     "chapterId": 45,
     "verseId": 20,
-    "text": "Samle dere og kom! Kom hit sammen, dere som har sluppet unna fra folkeslagene! De vet ingenting, de som bærer sine utskårne trebilder og ber til en gud som ikke kan frelse."
+    "text": "Samle dere og kom! Tre fram sammen, dere fra folkeslagene som har sluppet unna! De vet ingenting, de som bærer sine utskårne gudebilder av tre og ber til en gud som ikke kan frelse.",
+    "versions": [
+      {
+        "text": "Samle dere og kom! Kom hit sammen, dere som har sluppet unna fra folkeslagene! De vet ingenting, de som bærer sine utskårne trebilder og ber til en gud som ikke kan frelse.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«dere fra folkeslagene som har sluppet unna» er folkenes overlevende, mens «sluppet unna fra folkeslagene» sier at de har flyktet fra folkene.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 23,

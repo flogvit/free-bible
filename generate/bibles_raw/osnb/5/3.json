@@ -161,13 +161,20 @@
     "bookId": 5,
     "chapterId": 3,
     "verseId": 20,
-    "text": "Bli der til Herren gir deres brødre ro, likesom dere, og også de har tatt i eie det landet Herren deres Gud gir dem på den andre siden av Jordan. Da kan dere vende tilbake, hver til sin eiendom som jeg har gitt dere.»",
+    "text": "Der skal de bli til Herren gir deres brødre ro, likesom dere, og også de tar i eie det landet Herren deres Gud gir dem på den andre siden av Jordan. Da kan dere vende tilbake, hver til den eiendommen jeg har gitt dere.»",
     "versions": [
       {
         "text": "Bli der til Herren gir deres brødre ro, slik som dere, og de også har tatt i eie det landet Herren deres Gud gir dem på den andre siden av Jordan. Da kan dere vende tilbake, hver til sin eiendom som jeg har gitt dere.»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'Slik som dere' er litt uklart i konteksten – det kan misforstås. 'Likesom dere' er et mer presist uttrykk som tydeliggjør sammenligningen: 'gir ro likesom [han har gitt] dere [ro]'."
+      },
+      {
+        "text": "Bli der til Herren gir deres brødre ro, likesom dere, og også de har tatt i eie det landet Herren deres Gud gir dem på den andre siden av Jordan. Da kan dere vende tilbake, hver til sin eiendom som jeg har gitt dere.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Der skal de bli» gjelder rett nok kvinnene og barna, mens «Bli der» feilaktig ber mennene bli, enda de skal dra over Jordan.",
+        "alternative": false
       }
     ]
   },
@@ -229,6 +236,15 @@
     "bookId": 5,
     "chapterId": 3,
     "verseId": 29,
-    "text": "Så ble vi i dalen rett overfor Bet-Peor."
+    "text": "Vi ble værende i dalen rett overfor Bet-Peor.",
+    "versions": [
+      {
+        "text": "Så ble vi i dalen rett overfor Bet-Peor.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Vi ble værende» er litt tydeligere, men «Så ble vi» bevarer fortellerleddet, og begge gjengir at de holdt til i dalen.",
+        "alternative": true
+      }
+    ]
   }
 ]

@@ -41,7 +41,16 @@
     "bookId": 2,
     "chapterId": 6,
     "verseId": 6,
-    "text": "Si derfor til Israels barn: Jeg er Herren. Jeg skal føre dere ut fra byrdene i Egypt og fri dere fra slaveriet under dem. Jeg skal løse dere ut med utstrakt arm og med store straffedommer."
+    "text": "Si derfor til Israels barn: Jeg er Herren. Jeg skal føre dere ut fra byrdene egypterne legger på dere, og fri dere fra slaveriet under dem. Jeg skal løse dere ut med utstrakt arm og med store straffedommer.",
+    "versions": [
+      {
+        "text": "Si derfor til Israels barn: Jeg er Herren. Jeg skal føre dere ut fra byrdene i Egypt og fri dere fra slaveriet under dem. Jeg skal løse dere ut med utstrakt arm og med store straffedommer.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«byrdene egypterne legger på dere» gir «slaveriet under dem» en klar henvisning til egypterne, mens «dem» etter «byrdene i Egypt» henger i luften og kan leses som byrdene.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 2,
@@ -208,13 +217,20 @@
     "bookId": 2,
     "chapterId": 6,
     "verseId": 28,
-    "text": "På den dagen Herren talte til Moses i Egypt,",
+    "text": "Den dagen Herren talte til Moses i Egypt,",
     "versions": [
       {
         "text": "På den dagen Herren talte til Moses i Egypt, skjedde dette:",
         "type": "error",
         "severity": "critical",
         "explanation": "Verse 28 is the beginning of a sentence that continues into verse 29. The Hebrew וַיְהִי introduces a temporal clause ('And it was on the day...') that sets up what follows in verse 29. The addition of 'skjedde dette:' is not in the original and creates an awkward construction. Verses 28-29 form one continuous sentence in Hebrew."
+      },
+      {
+        "text": "På den dagen Herren talte til Moses i Egypt,",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Meningen er den samme, men «Den dagen Herren talte» er naturlig norsk tidsuttrykk, mens «På den dagen» er tyngre og følger hebraisk preposisjonsbruk.",
+        "alternative": true
       }
     ]
   },

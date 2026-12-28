@@ -33,13 +33,20 @@
     "bookId": 18,
     "chapterId": 16,
     "verseId": 4,
-    "text": "Også jeg kunne tale som dere, om dere var i mitt sted. Jeg kunne stable opp ord mot dere og riste på hodet over dere.",
+    "text": "Jeg kunne også tale som dere, hvis dere var i mitt sted. Jeg kunne føye sammen ord mot dere og riste på hodet av dere.",
     "versions": [
       {
         "text": "Også jeg kunne tale som dere, om dere var i mitt sted. Jeg kunne sette sammen ord mot dere og riste på hodet over dere.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske אַחְבִּירָה (fra חבר) betyr 'sette sammen/stable opp' i betydningen å lenke/kjede sammen ord. 'Stable opp ord' gir en litt mer levende og poetisk gjengivelse enn 'sette sammen ord', og ligger nærmere den hebraiske betydningen av å samle/henge sammen."
+      },
+      {
+        "text": "Også jeg kunne tale som dere, om dere var i mitt sted. Jeg kunne stable opp ord mot dere og riste på hodet over dere.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«føye sammen ord» treffer אַחְבִּירָה bedre enn «stable opp», og «riste på hodet av dere» er mer idiomatisk; det veier tyngre enn at «Også jeg» får fram trykket på «jeg» bedre enn «Jeg kunne også».",
+        "alternative": false
       }
     ]
   },

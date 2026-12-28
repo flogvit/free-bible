@@ -55,7 +55,16 @@
     "bookId": 18,
     "chapterId": 19,
     "verseId": 7,
-    "text": "Se, jeg roper om vold, men får ikke svar. Jeg skriker om hjelp, men det er ingen rettferdighet."
+    "text": "Se, jeg roper 'Vold!', men får ikke svar. Jeg skriker om hjelp, men det finnes ingen rettferdighet.",
+    "versions": [
+      {
+        "text": "Se, jeg roper om vold, men får ikke svar. Jeg skriker om hjelp, men det er ingen rettferdighet.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«roper 'Vold!'» gjengir nødropet klart, mens «roper om vold» ved siden av «skriker om hjelp» kan leses som at han ber om vold.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -129,13 +138,31 @@
     "bookId": 18,
     "chapterId": 19,
     "verseId": 18,
-    "text": "Selv små barn forakter meg. Når jeg reiser meg, snakker de mot meg."
+    "text": "Selv smågutter forakter meg. Reiser jeg meg, snakker de mot meg.",
+    "versions": [
+      {
+        "text": "Selv små barn forakter meg. Når jeg reiser meg, snakker de mot meg.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «små barn» og «smågutter» dekker עֲוִילִים, og «Når jeg reiser meg» og «Reiser jeg meg» gjengir אָקוּמָה like godt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 18,
     "chapterId": 19,
     "verseId": 19,
-    "text": "Alle mine fortrolige venner avskyr meg, og de jeg elsket har vendt seg mot meg."
+    "text": "Alle mine fortrolige avskyr meg, og de jeg elsket, har vendt seg mot meg.",
+    "versions": [
+      {
+        "text": "Alle mine fortrolige venner avskyr meg, og de jeg elsket har vendt seg mot meg.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Alle mine fortrolige» dekker מְתֵי סוֹדִי uten tillegget «venner», og «de jeg elsket, har» har det påkrevde kommaet etter leddsetningen.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -167,7 +194,16 @@
     "bookId": 18,
     "chapterId": 19,
     "verseId": 23,
-    "text": "Om bare mine ord ble skrevet ned! Om de bare ble skrevet i en bok!"
+    "text": "Om bare mine ord ble skrevet ned! Om de bare ble risset inn i en bok!",
+    "versions": [
+      {
+        "text": "Om bare mine ord ble skrevet ned! Om de bare ble skrevet i en bok!",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«risset inn» gjengir וְיֻחָקוּ, mens «skrevet i en bok» bare gjentar det første verbet og mister innrissingen.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -198,11 +234,18 @@
     "bookId": 18,
     "chapterId": 19,
     "verseId": 26,
-    "text": "Og etter at min hud er blitt ødelagt, skal jeg fra mitt kjøtt se Gud.",
+    "text": "Og når min hud slik er slått i stykker, skal jeg fra mitt kjøtt se Gud.",
     "versions": [
       {
         "text": "Og etter at min hud er blitt ødelagt, skal jeg i mitt kjøtt se Gud.",
         "explanation": "Preposisjonen 'מִן' (min) i 'מִבְּשָׂרִי' betyr 'fra' snarere enn 'i'. Dette er teologisk signifikant - det kan bety enten 'fra mitt kjøtt' (mens han lever) eller 'uten mitt kjøtt' (etter døden). 'Fra' bevarer denne tvetydigheten bedre."
+      },
+      {
+        "text": "Og etter at min hud er blitt ødelagt, skal jeg fra mitt kjøtt se Gud.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Innholdet er riktig, men «slått slik i stykker» har en klossete ordstilling.",
+        "alternative": false
       }
     ]
   },

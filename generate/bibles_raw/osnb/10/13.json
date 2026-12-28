@@ -23,13 +23,20 @@
     "bookId": 10,
     "chapterId": 13,
     "verseId": 3,
-    "text": "Amnon hadde en venn som het Jonadab, sønn av Sjimea, Davids bror. Jonadab var en svært listig mann.",
+    "text": "Amnon hadde en venn som het Jonadab, sønn av Sjimea, Davids bror. Jonadab var en svært klok mann.",
     "versions": [
       {
         "text": "Amnon hadde en venn som het Jonadab, sønn av Sjima, Davids bror. Jonadab var en svært listig mann.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "The Hebrew name שִׁמְעָה is typically rendered 'Sjimea' in Norwegian, not 'Sjima.' This name appears in multiple verses (also v.32) and should be consistent with standard Norwegian Bible name conventions."
+      },
+      {
+        "text": "Amnon hadde en venn som het Jonadab, sønn av Sjimea, Davids bror. Jonadab var en svært listig mann.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«klok» gjengir חָכָם og lar leseren dømme selv, mens «listig» legger inn en negativ vurdering som ikke står i ordet.",
+        "alternative": false
       }
     ]
   },
@@ -131,7 +138,16 @@
     "bookId": 10,
     "chapterId": 13,
     "verseId": 17,
-    "text": "Han ropte på tjenestegutten sin og sa: «Få denne kvinnen ut herfra, bort fra meg, og lås døren etter henne!»"
+    "text": "Han kalte på den unge tjeneren sin og sa: «Send denne kvinnen ut, bort fra meg, og lås døren etter henne!»",
+    "versions": [
+      {
+        "text": "Han ropte på tjenestegutten sin og sa: «Få denne kvinnen ut herfra, bort fra meg, og lås døren etter henne!»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Send denne kvinnen ut» gjengir שִׁלְחוּ og bevarer koblingen til «sende meg bort» i verset før, mens «Få … ut herfra, bort fra meg» er løsere og dobbelt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 10,
@@ -163,13 +179,31 @@
     "bookId": 10,
     "chapterId": 13,
     "verseId": 21,
-    "text": "Da kong David hørte om alt dette, ble han meget vred."
+    "text": "Da kong David fikk høre om alt dette, ble han svært sint.",
+    "versions": [
+      {
+        "text": "Da kong David hørte om alt dette, ble han meget vred.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«meget vred» og «svært sint» gjengir begge וַיִּחַר לוֹ מְאֹד fullt ut, og forskjellen er bare stilnivå.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 10,
     "chapterId": 13,
     "verseId": 22,
-    "text": "Absalom talte ikke til Amnon, verken ondt eller godt, for Absalom hatet Amnon fordi han hadde krenket hans søster Tamar."
+    "text": "Absalom sa ingenting til Amnon, verken vondt eller godt, for Absalom hatet Amnon fordi han hadde krenket hans søster Tamar.",
+    "versions": [
+      {
+        "text": "Absalom talte ikke til Amnon, verken ondt eller godt, for Absalom hatet Amnon fordi han hadde krenket hans søster Tamar.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«talte ikke til» ligger nærmest דִבֶּר עִם, mens «sa ingenting til» flyter litt lettere, og meningen er den samme.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 10,

@@ -87,7 +87,16 @@
     "bookId": 5,
     "chapterId": 23,
     "verseId": 12,
-    "text": "Mot kvelden skal han vaske seg i vann, og når solen går ned, kan han komme inn i leiren igjen."
+    "text": "Når det går mot kveld, skal han vaske seg med vann, og ved solnedgang kan han komme inn i leiren.",
+    "versions": [
+      {
+        "text": "Mot kvelden skal han vaske seg i vann, og når solen går ned, kan han komme inn i leiren igjen.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Når det går mot kveld» og «ved solnedgang» gjengir hebraisken like godt som «mot kvelden» og «når solen går ned», og både «med vann» og «i vann» dekker בַּמָּיִם.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 5,
@@ -181,13 +190,20 @@
     "bookId": 5,
     "chapterId": 23,
     "verseId": 25,
-    "text": "Når du kommer inn i din nestes vingård, kan du spise druer så mye du vil, til du er mett. Men du skal ikke legge noe i din kurv.",
+    "text": "Når du kommer inn i din nestes vingård, kan du spise druer så mye du vil, til du er mett. Men du skal ikke legge noe i kurven din.",
     "versions": [
       {
         "text": "Når du kommer inn i din nestes vingård, kan du spise druer så mye du vil, til du er mett. Men du skal ikke legge noen i din kurv.",
         "type": "error",
         "severity": "minor",
         "explanation": "'Noen' bør være 'noe' – det hebraiske refererer til ting (druer), ikke personer. 'Noe' er korrekt grammatisk her da det handler om å legge druene i kurven."
+      },
+      {
+        "text": "Når du kommer inn i din nestes vingård, kan du spise druer så mye du vil, til du er mett. Men du skal ikke legge noe i din kurv.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Meningen er den samme, men «i kurven din» er mer naturlig norsk enn det stive «i din kurv».",
+        "alternative": true
       }
     ]
   },

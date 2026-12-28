@@ -42,7 +42,7 @@
     "bookId": 38,
     "chapterId": 14,
     "verseId": 5,
-    "text": "Dere skal flykte gjennom min fjellkløft, for fjellkløften skal nå helt til Asal. Dere skal flykte slik dere flyktet fra jordskjelvet i de dagene da Ussia var konge i Juda. Da skal Herren min Gud komme, og alle de hellige med deg.",
+    "text": "Dere skal flykte gjennom dalen mellom mine fjell, for dalen mellom fjellene skal nå til Asal. Dere skal flykte slik dere flyktet fra jordskjelvet i de dagene da Ussia var konge i Juda. Da skal Herren min Gud komme, og alle de hellige med deg.",
     "versions": [
       {
         "text": "Dere skal flykte gjennom min fjellkløft, for fjellkløften skal nå helt til Asal. Dere skal flykte slik dere flyktet fra jordskjelvet i Judas kong Ussias dager. Da skal Herren min Gud komme, og alle de hellige med deg.",
@@ -59,6 +59,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "«I Judas kong Ussias dager» var ugrammatisk, for kortformen «kong» kan ikke stå etter genitiven «Judas».",
+        "alternative": false
+      },
+      {
+        "text": "Dere skal flykte gjennom min fjellkløft, for fjellkløften skal nå helt til Asal. Dere skal flykte slik dere flyktet fra jordskjelvet i de dagene da Ussia var konge i Juda. Da skal Herren min Gud komme, og alle de hellige med deg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Dalen» knytter godt til 14:4, men «i Juda-kongen Ussias dager» er stivt, og «alle de hellige» er mer naturlig.",
         "alternative": false
       }
     ]
@@ -150,11 +157,18 @@
     "bookId": 38,
     "chapterId": 14,
     "verseId": 14,
-    "text": "Også Juda skal kjempe ved Jerusalem. Rikdommen fra alle folkeslagene rundt omkring skal samles inn: gull, sølv og klær i store mengder.",
+    "text": "Også Juda skal kjempe i Jerusalem. Rikdommen fra alle folkeslagene omkring skal samles inn: gull, sølv og klær i svært store mengder.",
     "versions": [
       {
         "text": "Også Juda skal kjempe i Jerusalem. Rikdommen fra alle folkeslagene rundt omkring skal samles inn: gull, sølv og klær i store mengder.",
         "explanation": "Preposisjonen בְּ kan bety både 'i' og 'ved/mot'. Konteksten (Juda kjemper sammen med Jerusalem mot fiendene) tilsier at 'ved Jerusalem' er mer presist - de kjemper ved/for byen, ikke inne i den."
+      },
+      {
+        "text": "Også Juda skal kjempe ved Jerusalem. Rikdommen fra alle folkeslagene rundt omkring skal samles inn: gull, sølv og klær i store mengder.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«i svært store mengder» får med det forsterkende «meget» i grunnteksten, som går tapt i «i store mengder».",
+        "alternative": false
       }
     ]
   },

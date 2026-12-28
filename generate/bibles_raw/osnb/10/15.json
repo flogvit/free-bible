@@ -57,7 +57,7 @@
     "bookId": 10,
     "chapterId": 15,
     "verseId": 7,
-    "text": "Da det var gått førti år, sa Absalom til kongen: «La meg få dra til Hebron og innfri løftet jeg har gitt til Herren.",
+    "text": "Da det var gått førti år, sa Absalom til kongen: «La meg få dra til Hebron og innfri løftet jeg har avlagt for Herren.",
     "versions": [
       {
         "text": "Da det var gått fire år, sa Absalom til kongen: «La meg få dra til Hebron og innfri løftet jeg har gitt til Herren.",
@@ -70,6 +70,13 @@
         "type": "error",
         "severity": "major",
         "explanation": "The verse is missing the closing quotation mark. The sentence with the direct speech that begins here continues into verse 8, but the current verse 8 starts a new sentence with 'For din tjener avla et løfte...' which functions as a continuation. However, looking at verse 8, the closing » is there. So actually, this verse's opening « is closed in verse 8. This is acceptable as-is. Let me withdraw this issue."
+      },
+      {
+        "text": "Da det var gått førti år, sa Absalom til kongen: «La meg få dra til Hebron og innfri løftet jeg har gitt til Herren.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «gitt til Herren» og «avlagt for Herren» gjengir løftet til Herren dekkende og på god norsk.",
+        "alternative": true
       }
     ]
   },
@@ -180,7 +187,16 @@
     "bookId": 10,
     "chapterId": 15,
     "verseId": 21,
-    "text": "Men Ittai svarte kongen: «Så sant Herren lever, og så sant min herre kongen lever: Der min herre kongen er, enten det blir til død eller liv, der vil din tjener være.»"
+    "text": "Men Ittai svarte kongen: «Så sant Herren lever, og så sant min herre kongen lever: Der min herre kongen er, enten det blir død eller liv, der vil din tjener være.»",
+    "versions": [
+      {
+        "text": "Men Ittai svarte kongen: «Så sant Herren lever, og så sant min herre kongen lever: Der min herre kongen er, enten det blir til død eller liv, der vil din tjener være.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«enten det blir død eller liv» er klart og naturlig, mens «blir til død» er klossete og kan leses som at noe forvandles til død.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 10,
@@ -284,7 +300,16 @@
     "bookId": 10,
     "chapterId": 15,
     "verseId": 33,
-    "text": "David sa til ham: «Hvis du går med meg, blir du bare til byrde for meg."
+    "text": "David sa til ham: «Hvis du drar videre med meg, blir du en byrde for meg.",
+    "versions": [
+      {
+        "text": "David sa til ham: «Hvis du går med meg, blir du bare til byrde for meg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«drar videre» fanger עָבַר, mens «går» mister dette og «bare» er lagt til uten dekning i teksten.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 10,

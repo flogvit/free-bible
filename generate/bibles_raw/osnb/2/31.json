@@ -100,7 +100,7 @@
     "bookId": 2,
     "chapterId": 31,
     "verseId": 13,
-    "text": "Tal til Israels barn og si: Dere skal sannelig holde mine sabbater! For det er et tegn mellom meg og dere gjennom alle slekter, for at dere skal vite at jeg er Herren som helliger dere.",
+    "text": "Du skal tale til Israels barn og si: Dere skal sannelig holde mine sabbater! For det er et tegn mellom meg og dere gjennom alle slekter, for at dere skal vite at jeg er Herren som helliger dere.",
     "versions": [
       {
         "text": "Tal til Israels barn og si: Mine sabbater skal dere holde! For det er et tegn mellom meg og dere gjennom alle slekter, for at dere skal vite at jeg er Herren som helliger dere.",
@@ -111,6 +111,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Partikkelen 'אַךְ' er forsterkende, men 'fremfor alt' kan gi inntrykk av en prioritering over andre bud, noe som er sterkere enn originalteksten tilsier. 'Sannelig' er en mer presis gjengivelse av den forsterkende partikkelen uten å introdusere en rangering. Likevel er dette en mindre nyanse, og den nåværende versjonen er bevisst valgt for å forsterke budets vekt i konteksten."
+      },
+      {
+        "text": "Tal til Israels barn og si: Dere skal sannelig holde mine sabbater! For det er et tegn mellom meg og dere gjennom alle slekter, for at dere skal vite at jeg er Herren som helliger dere.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Du skal tale» får med det uttrykte og betonte וְאַתָּה, mens «Tal» lar det falle bort.",
+        "alternative": true
       }
     ]
   },
@@ -144,11 +151,18 @@
     "bookId": 2,
     "chapterId": 31,
     "verseId": 17,
-    "text": "Den er et tegn mellom meg og Israels barn til evig tid. For på seks dager skapte Herren himmelen og jorden, men på den sjuende dagen hvilte han og fant hvile.",
+    "text": "Den er et tegn mellom meg og Israels barn til evig tid. For på seks dager skapte Herren himmelen og jorden, men på den sjuende dagen hvilte han og pustet ut.",
     "versions": [
       {
         "text": "Den er et tegn mellom meg og Israels barn til evig tid. For på seks dager skapte Herren himmelen og jorden, men på den sjuende dagen hvilte han og hentet krefter.",
         "explanation": "Det hebraiske 'וַיִּנָּפַשׁ' kommer fra roten נפש (nefesh/sjel) og betyr å puste ut, finne hvile, forfriskes. 'Hentet krefter' antyder at Gud var utmattet og trengte å gjenvinne styrke, noe som er teologisk problematisk. 'Fant hvile' er mer nøytralt og poetisk passende."
+      },
+      {
+        "text": "Den er et tegn mellom meg og Israels barn til evig tid. For på seks dager skapte Herren himmelen og jorden, men på den sjuende dagen hvilte han og fant hvile.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«pustet ut» bevarer bildet av å trekke pusten i וַיִּנָּפַשׁ, mens «hvilte han og fant hvile» bare gjentar det første verbet.",
+        "alternative": false
       }
     ]
   },
@@ -156,13 +170,20 @@
     "bookId": 2,
     "chapterId": 31,
     "verseId": 18,
-    "text": "Da han var ferdig med å tale til Moses på Sinai-fjellet, ga han ham vitnesbyrdets to tavler, steintavler skrevet med Guds finger.",
+    "text": "Da han hadde talt ferdig med Moses på Sinai-fjellet, ga han ham vitnesbyrdets to tavler, steintavler skrevet med Guds finger.",
     "versions": [
       {
         "text": "Da Gud var ferdig med å tale til Moses på Sinai-fjellet, ga han ham vitnesbyrdets to tavler, steintavler skrevet med Guds finger.",
         "type": "error",
         "severity": "major",
         "explanation": "Originalteksten bruker ikke 'אֱלֹהִים' (Gud) som subjekt for handlingen å tale, men et pronominalt suffix 'כְּכַלֹּתוֹ' (da han var ferdig). Subjektet er underforstått Herren (YHWH) fra den foregående konteksten. Å oversette med 'Da Gud var ferdig' introduserer et subjekt som ikke er eksplisitt i teksten. 'Da han var ferdig' er mer tro mot originalen og konteksten (det er Herren/YHWH som har talt gjennom hele kapitlet)."
+      },
+      {
+        "text": "Da han var ferdig med å tale til Moses på Sinai-fjellet, ga han ham vitnesbyrdets to tavler, steintavler skrevet med Guds finger.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«talt ferdig med Moses» svarer til אִתּוֹ, «med ham», og er strammere enn «ferdig med å tale til Moses».",
+        "alternative": true
       }
     ]
   }

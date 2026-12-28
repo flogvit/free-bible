@@ -35,17 +35,33 @@
     "bookId": 5,
     "chapterId": 33,
     "verseId": 4,
-    "text": "En lov gav Moses oss, en arv for Jakobs menighet."
+    "text": "Moses påla oss en lov, en arv for Jakobs menighet.",
+    "versions": [
+      {
+        "text": "En lov gav Moses oss, en arv for Jakobs menighet.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«påla oss» gjengir befalingen i צִוָּה, mens «gav» svekker den til bare å gi.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 5,
     "chapterId": 33,
     "verseId": 5,
-    "text": "Og han ble konge i Jesjurun da folkets høvdinger samlet seg, alle Israels stammer sammen.",
+    "text": "Og han ble konge i Jesjurun da folkets høvdinger samlet seg, Israels stammer sammen.",
     "versions": [
       {
         "text": "Han ble konge i Jesjurun da folkets høvdinger samlet seg, alle Israels stammer sammen.",
         "explanation": "Det hebraiske 'וַיְהִי' begynner med konjunksjonen 'og' (vav), som skaper sammenheng med foregående vers. Dette er viktig for tekstens flyt i høytlesning."
+      },
+      {
+        "text": "Og han ble konge i Jesjurun da folkets høvdinger samlet seg, alle Israels stammer sammen.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Det er rett å stryke «alle», men uten «Og» leses «Han» lettere som Moses fra vers 4.",
+        "alternative": false
       }
     ]
   },

@@ -89,7 +89,16 @@
     "bookId": 19,
     "chapterId": 105,
     "verseId": 14,
-    "text": "Han lot ingen undertrykke dem, han refset konger for deres skyld:"
+    "text": "Han lot ingen undertrykke dem, han irettesatte konger for deres skyld:",
+    "versions": [
+      {
+        "text": "Han lot ingen undertrykke dem, han refset konger for deres skyld:",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«irettesatte» og «refset» er begge dekkende for verbet og fungerer like godt på norsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -172,7 +181,16 @@
     "bookId": 19,
     "chapterId": 105,
     "verseId": 25,
-    "text": "Han vendte deres hjerte til å hate hans folk, til å legge onde råd mot hans tjenere."
+    "text": "Han vendte deres hjerte, så de hatet hans folk og brukte list mot hans tjenere.",
+    "versions": [
+      {
+        "text": "Han vendte deres hjerte til å hate hans folk, til å legge onde råd mot hans tjenere.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«brukte list mot» får frem det svikefulle i verbet og flyter naturlig, mens «til å legge onde råd mot» er tungt og mindre presist.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -190,13 +208,20 @@
     "bookId": 19,
     "chapterId": 105,
     "verseId": 28,
-    "text": "Han sendte mørke, og det ble mørkt, for de trosset ikke hans ord.",
+    "text": "Han sendte mørke og gjorde det mørkt, og de trosset ikke hans ord.",
     "versions": [
       {
         "text": "Han sendte mørke, og det ble mørkt, og de trosset ikke hans ord.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Uttrykket וְלֹא־מָרוּ אֶת־דְּבָרוֹ er omdiskutert. Mange oversettere forstår det som 'de var ikke ulydige mot hans ord' (dvs. Moses og Aron adlød Guds befaling). Konjunksjonen 'og' fungerer greit, men 'for' kan bedre uttrykke sammenhengen. Den nåværende oversettelsen er akseptabel, men alternativet er verdt å vurdere."
+      },
+      {
+        "text": "Han sendte mørke, og det ble mørkt, for de trosset ikke hans ord.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«og de trosset ikke» følger grunntekstens enkle «og», mens «for de trosset ikke» legger til en årsakssammenheng som ikke står der.",
+        "alternative": false
       }
     ]
   },

@@ -103,19 +103,35 @@
     "bookId": 9,
     "chapterId": 4,
     "verseId": 14,
-    "text": "Eli hørte lyden av skriket og spurte: «Hva er dette oppstyret?» Mannen skyndte seg bort til Eli og fortalte ham alt."
+    "text": "Eli hørte lyden av skriket og spurte: «Hva er dette for et oppstyr?» Mannen skyndte seg fram og fortalte det til Eli.",
+    "versions": [
+      {
+        "text": "Eli hørte lyden av skriket og spurte: «Hva er dette oppstyret?» Mannen skyndte seg bort til Eli og fortalte ham alt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«fortalte ham alt» legger til et «alt» som ikke står i grunnteksten, mens «fortalte det til Eli» gjengir וַיַּגֵּד לְעֵלִי uten tillegg.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 9,
     "chapterId": 4,
     "verseId": 15,
-    "text": "Eli var nittiåtte år gammel. Øynene hans var svekket, og han kunne ikke se.",
+    "text": "Eli var nittiåtte år gammel. Øynene hans var stive, og han kunne ikke se.",
     "versions": [
       {
         "text": "Eli var nittiåtte år gammel. Øynene hans var stive, og han kunne ikke se.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "The Hebrew 'qamah' in relation to eyes means they were 'set' or 'dim/fixed' – indicating failing vision. 'Stive' (stiff) is an unusual choice in Norwegian that could confuse readers. 'Svekket' (weakened/dimmed) communicates the meaning more clearly and naturally in modern Norwegian."
+      },
+      {
+        "text": "Eli var nittiåtte år gammel. Øynene hans var svekket, og han kunne ikke se.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "קָמָה betyr at øynene sto stille, og det bevares i «stive», mens «svekket» gjør bildet om til gradvis synstap.",
+        "alternative": false
       }
     ]
   },

@@ -51,7 +51,7 @@
     "bookId": 23,
     "chapterId": 26,
     "verseId": 7,
-    "text": "Den rettferdiges sti er jevn. Du som er rettferdig, jevner den rettferdiges vei.",
+    "text": "Den rettferdiges sti er jevn. Du som er rettskaffen, jevner veien for den rettferdige.",
     "versions": [
       {
         "text": "Den rettferdiges sti er jevn. Du gjør den rettferdiges vei rett, du jevner den.",
@@ -62,6 +62,13 @@
         "type": "theological",
         "severity": "minor",
         "explanation": "Selv om vokativ-lesningen av יָשָׁר er mulig, mister den nåværende oversettelsen det andre forekomsten av צַדִּיק. Det hebraiske מַעְגַּל צַדִּיק bør gjenspeiles tydeligere. Dessuten ser 'Den Rettferdige' med store bokstaver ut som et egennavn, mens det hebraiske adjektivet er mer beskrivende."
+      },
+      {
+        "text": "Den rettferdiges sti er jevn. Du som er rettferdig, jevner den rettferdiges vei.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«rettskaffen» gjengir יָשָׁר som et eget ord, mens «rettferdig» visker ut skillet til צַדִּיק og gir en gjentakelse grunnteksten ikke har.",
+        "alternative": true
       }
     ]
   },
@@ -101,7 +108,16 @@
     "bookId": 23,
     "chapterId": 26,
     "verseId": 12,
-    "text": "Herre, du vil gi oss fred, for alt det vi har gjort, har du utført for oss."
+    "text": "Herre, du vil gi oss fred, for også alt det vi har gjort, har du utført for oss.",
+    "versions": [
+      {
+        "text": "Herre, du vil gi oss fred, for alt det vi har gjort, har du utført for oss.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«for også alt det vi har gjort» får med גַּם, som faller bort i «for alt det vi har gjort».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 23,

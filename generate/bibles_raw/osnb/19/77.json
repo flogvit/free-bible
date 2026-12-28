@@ -17,13 +17,20 @@
     "bookId": 19,
     "chapterId": 77,
     "verseId": 2,
-    "text": "Jeg roper høyt til Gud, jeg roper til Gud, og han lytter til meg.",
+    "text": "Jeg løfter stemmen til Gud og roper, jeg løfter stemmen til Gud, og han lytter til meg.",
     "versions": [
       {
         "text": "Min røst stiger til Gud, og jeg roper. Min røst stiger til Gud, og han lytter til meg.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske uttrykket 'qoli el-elohim ve'ets'aqah' betyr bokstavelig 'min røst til Gud, og jeg roper'. Formuleringen 'Min røst stiger til Gud' legger til verbet 'stiger' som ikke finnes i originalen. En mer direkte og naturlig oversettelse gjenspeiler den aktive ropingen bedre."
+      },
+      {
+        "text": "Jeg roper høyt til Gud, jeg roper til Gud, og han lytter til meg.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Jeg løfter stemmen til Gud og roper» bevarer både det gjentatte «min stemme» og ropet, mens «jeg roper høyt … jeg roper» visker ut skillet mellom dem.",
+        "alternative": true
       }
     ]
   },
@@ -37,7 +44,16 @@
     "bookId": 19,
     "chapterId": 77,
     "verseId": 4,
-    "text": "Jeg tenker på Gud og sukker. Jeg grubler, og min ånd blir motløs. Sela"
+    "text": "Jeg minnes Gud og sukker. Jeg grubler, og min ånd blir motløs. Sela",
+    "versions": [
+      {
+        "text": "Jeg tenker på Gud og sukker. Jeg grubler, og min ånd blir motløs. Sela",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «minnes» og «tenker på» dekker det hebraiske verbet for å minnes, og resten er likt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -55,7 +71,16 @@
     "bookId": 19,
     "chapterId": 77,
     "verseId": 7,
-    "text": "Jeg minnes min sang om natten. Jeg grunner i mitt hjerte, og min ånd ransaker."
+    "text": "Jeg minnes min sang om natten. Jeg grubler i hjertet, og min ånd leter.",
+    "versions": [
+      {
+        "text": "Jeg minnes min sang om natten. Jeg grunner i mitt hjerte, og min ånd ransaker.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Grunnteksten har samme verb som i vers 4, så «minnes» bør beholdes, mens resten av endringen er god.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 19,
@@ -169,6 +194,15 @@
     "bookId": 19,
     "chapterId": 77,
     "verseId": 21,
-    "text": "Du førte ditt folk som en flokk ved Moses og Arons hånd."
+    "text": "Du førte ditt folk som en saueflokk ved Moses og Arons hånd.",
+    "versions": [
+      {
+        "text": "Du førte ditt folk som en flokk ved Moses og Arons hånd.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Saueflokk» får fram at grunnordet gjelder småfe, mens «en flokk» mister dyrebildet og kan leses som en hvilken som helst gruppe.",
+        "alternative": false
+      }
+    ]
   }
 ]

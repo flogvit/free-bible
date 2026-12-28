@@ -21,7 +21,16 @@
     "bookId": 11,
     "chapterId": 19,
     "verseId": 4,
-    "text": "Selv gikk han en dagsreise ut i ørkenen. Der satte han seg under en gyvelbusk og ønsket seg døden. Han sa: «Det er nok nå, Herre. Ta mitt liv, for jeg er ikke bedre enn mine fedre.»"
+    "text": "Selv gikk han en dagsreise ut i ørkenen. Der satte han seg under en gyvelbusk og ønsket å få dø. Han sa: «Nå er det nok, Herre. Ta mitt liv, for jeg er ikke bedre enn mine fedre.»",
+    "versions": [
+      {
+        "text": "Selv gikk han en dagsreise ut i ørkenen. Der satte han seg under en gyvelbusk og ønsket seg døden. Han sa: «Det er nok nå, Herre. Ta mitt liv, for jeg er ikke bedre enn mine fedre.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«ønsket seg døden» og «ønsket å få dø» gjengir begge bønnen om å dø, og «Det er nok nå» og «Nå er det nok» dekker grunnteksten like godt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 11,
@@ -53,7 +62,16 @@
     "bookId": 11,
     "chapterId": 19,
     "verseId": 8,
-    "text": "Da sto han opp og spiste og drakk. Styrket av denne maten gikk han førti dager og førti netter til han kom til Guds fjell, Horeb."
+    "text": "Da sto han opp og spiste og drakk. Med kraften fra denne maten gikk han førti dager og førti netter til han kom til Guds fjell, Horeb.",
+    "versions": [
+      {
+        "text": "Da sto han opp og spiste og drakk. Styrket av denne maten gikk han førti dager og førti netter til han kom til Guds fjell, Horeb.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Med kraften fra denne maten» ligger tettest på ordlyden, mens «Styrket av denne maten» flyter bedre og sier det samme.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 11,
@@ -113,7 +131,16 @@
     "bookId": 11,
     "chapterId": 19,
     "verseId": 16,
-    "text": "Jehu, sønn av Nimsji, skal du salve til konge over Israel. Og Elisja, sønn av Sjafat fra Abel-Mehola, skal du salve til profet etter deg."
+    "text": "Jehu, sønn av Nimsji, skal du salve til konge over Israel. Og Elisja, sønn av Sjafat fra Abel-Mehola, skal du salve til profet i ditt sted.",
+    "versions": [
+      {
+        "text": "Jehu, sønn av Nimsji, skal du salve til konge over Israel. Og Elisja, sønn av Sjafat fra Abel-Mehola, skal du salve til profet etter deg.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten sier at Elisja skal tre inn i Elias plass, som «i ditt sted» gjengir, mens «etter deg» gjør det til en ren rekkefølge i tid.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 11,
@@ -137,13 +164,20 @@
     "bookId": 11,
     "chapterId": 19,
     "verseId": 20,
-    "text": "Da forlot han oksene og løp etter Elia og sa: «La meg få kysse min far og min mor farvel, så vil jeg følge deg.» Han svarte ham: «Gå, men kom tilbake, for hva har jeg gjort med deg?»",
+    "text": "Da forlot han oksene, løp etter Elia og sa: «La meg få kysse min far og min mor, så vil jeg følge deg.» Han svarte: «Gå tilbake, for hva har jeg gjort med deg?»",
     "versions": [
       {
         "text": "Da forlot han oksene og løp etter Elia og sa: «La meg få kysse min far og min mor farvel, så vil jeg følge deg.» Han svarte ham: «Gå tilbake, for hva har jeg gjort med deg?»",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske 'lekh shuv' (gå, vend tilbake) er Elias tillatelse til å gå hjem og ta farvel, med forventning om at han skal komme tilbake. 'Gå tilbake' alene kan tolkes som en avvisning, mens det egentlig er en tillatelse: 'Gå (hjem), men vend tilbake (til meg)'. Retorisk spørsmål 'hva har jeg gjort med deg' betyr: 'jeg tvinger deg ikke – dette er ditt eget valg'."
+      },
+      {
+        "text": "Da forlot han oksene og løp etter Elia og sa: «La meg få kysse min far og min mor farvel, så vil jeg følge deg.» Han svarte ham: «Gå, men kom tilbake, for hva har jeg gjort med deg?»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Gå tilbake» gjengir de to imperativene uten tillegg, mens «farvel» og «men kom tilbake» føyer til noe som ikke står i grunnteksten.",
+        "alternative": false
       }
     ]
   },

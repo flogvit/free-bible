@@ -68,7 +68,16 @@
     "bookId": 18,
     "chapterId": 32,
     "verseId": 8,
-    "text": "Men det er ånden i mennesket, Den Allmektiges pust, som gir forstand."
+    "text": "Men det er ånden i menneskene, Den Allmektiges pust, som lar dem forstå.",
+    "versions": [
+      {
+        "text": "Men det er ånden i mennesket, Den Allmektiges pust, som gir forstand.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«lar dem forstå» gjengir både kausativen og suffikset i תְּבִינֵם, mens «gir forstand» mister «dem».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -118,7 +127,16 @@
     "bookId": 18,
     "chapterId": 32,
     "verseId": 14,
-    "text": "Han har ikke rettet sine ord mot meg, og med deres ord vil jeg ikke svare ham."
+    "text": "Han har ikke rettet noen ord mot meg, og jeg vil ikke svare ham med deres ord.",
+    "versions": [
+      {
+        "text": "Han har ikke rettet sine ord mot meg, og med deres ord vil jeg ikke svare ham.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«noen ord» ligger nærmest det ubestemte מִלִּין, mens «med deres ord vil jeg ikke svare ham» bevarer den hebraiske framhevingen, så det jevner seg ut.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -138,11 +156,18 @@
     "bookId": 18,
     "chapterId": 32,
     "verseId": 16,
-    "text": "Skulle jeg vente fordi de ikke taler? De bare står der og svarer ikke mer.",
+    "text": "Skal jeg vente når de ikke taler, når de står der og ikke svarer mer?",
     "versions": [
       {
         "text": "Skal jeg vente fordi de ikke taler, fordi de står der og ikke svarer mer?",
         "explanation": "Den hebraiske teksten har en retorisk tone der Elihu rettferdiggjør at han nå tar ordet. 'Skulle jeg vente' gir bedre retorisk flyt enn 'Skal jeg vente'. Andre del er mer en konstatering enn et spørsmål."
+      },
+      {
+        "text": "Skulle jeg vente fordi de ikke taler? De bare står der og svarer ikke mer.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«når de står der og ikke svarer mer» beholder den gjentatte כִּי som en del av spørsmålet, mens «De bare står der» legger til «bare» og løsriver leddet.",
+        "alternative": false
       }
     ]
   },

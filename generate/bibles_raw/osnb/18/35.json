@@ -71,7 +71,7 @@
     "bookId": 18,
     "chapterId": 35,
     "verseId": 10,
-    "text": "Men ingen spør: «Hvor er Gud, min skaper, han som gir lovsanger om natten,",
+    "text": "Men ingen sier: «Hvor er Gud, min skaper, han som gir sanger om natten,",
     "versions": [
       {
         "text": "Men ingen spør: «Hvor er Gud, min skaper, han som gir lovsanger om natten,",
@@ -82,6 +82,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "Spørsmålstegnet i «om natten?» delte setningen for tidlig. Spørsmålet fortsetter i vers 11 med «han som lærer oss» og slutter først der, så her skal det stå komma.",
+        "alternative": false
+      },
+      {
+        "text": "Men ingen spør: «Hvor er Gud, min skaper, han som gir lovsanger om natten,",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«sanger» gjengir זְמִרוֹת nøytralt, mens «lovsanger» legger til et lovprisningsmoment som ikke er uttrykt; «sier» er dessuten ordrett for אָמַר.",
         "alternative": false
       }
     ]
@@ -108,13 +115,20 @@
     "bookId": 18,
     "chapterId": 35,
     "verseId": 13,
-    "text": "Sannelig, Gud hører ikke på tomme ord, den Allmektige akter ikke på det.",
+    "text": "Sannelig, Gud hører ikke på tomme ord, og Den Allmektige enser dem ikke.",
     "versions": [
       {
         "text": "Sannelig, Gud hører ikke på tomme ord, Den Allmektige akter ikke på det.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'Den Allmektige' midt i en setning bør skrives med liten 'd' i henhold til norsk rettskrivning, siden det ikke er begynnelsen av en ny setning. Stor D brukes bare i begynnelsen av setninger."
+      },
+      {
+        "text": "Sannelig, Gud hører ikke på tomme ord, den Allmektige akter ikke på det.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Det som er tomt» er uklart etter ropene i vers 12, og «Den Allmektige» skrives med stor D ellers i Elihus taler.",
+        "alternative": false
       }
     ]
   },

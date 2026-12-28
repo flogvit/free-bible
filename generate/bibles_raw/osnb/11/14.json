@@ -77,7 +77,16 @@
     "bookId": 11,
     "chapterId": 14,
     "verseId": 12,
-    "text": "Stå nå opp og gå hjem! Når føttene dine trer inn i byen, skal barnet dø."
+    "text": "Og du, stå opp og gå hjem! Når du setter foten i byen, skal barnet dø.",
+    "versions": [
+      {
+        "text": "Stå nå opp og gå hjem! Når føttene dine trer inn i byen, skal barnet dø.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Og du» gjengir det betonte וְאַתְּ, som faller bort i «Stå nå opp», og «setter foten i byen» er mer naturlig enn «føttene dine trer inn».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 11,
@@ -133,19 +142,35 @@
     "bookId": 11,
     "chapterId": 14,
     "verseId": 20,
-    "text": "Jeroboam regjerte i tjueto år. Så gikk han til sine fedre, og hans sønn Nadab ble konge etter ham."
+    "text": "Jeroboam regjerte i tjueto år. Så gikk han til hvile hos sine fedre, og hans sønn Nadab ble konge etter ham.",
+    "versions": [
+      {
+        "text": "Jeroboam regjerte i tjueto år. Så gikk han til sine fedre, og hans sønn Nadab ble konge etter ham.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«gikk han til hvile hos sine fedre» bevarer bildet i וַיִּשְׁכַּב (la seg), mens «gikk han til sine fedre» mister det.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 11,
     "chapterId": 14,
     "verseId": 21,
-    "text": "Rehabeam, sønn av Salomo, var konge i Juda. Rehabeam var førtien år gammel da han ble konge, og han regjerte sytten år i Jerusalem, byen som Herren hadde utvalgt blant alle Israels stammer for å la sitt navn bo der. Hans mor het Naama og var ammonitt.",
+    "text": "Rehabeam, sønn av Salomo, var konge i Juda. Rehabeam var førtien år gammel da han ble konge, og han regjerte sytten år i Jerusalem, byen som Herren hadde utvalgt blant alle Israels stammer for å sette sitt navn der. Hans mor het Naama og var ammonitt.",
     "versions": [
       {
         "text": "Rehabeam, sønn av Salomo, var konge i Juda. Rehabeam var førtien år gammel da han ble konge, og han regjerte sytten år i Jerusalem, byen som Herren hadde utvalgt blant alle Israels stammer for å la sitt navn bo der. Hans mor het Na'ama og var fra Ammon.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "The standard Norwegian rendering of the name נַעֲמָה is 'Naama' (without apostrophe). Also הָעַמֹּנִית means 'the Ammonitess' – i.e. she was an ammonitt (by ethnicity), not just 'from Ammon'. The same applies to verse 31."
+      },
+      {
+        "text": "Rehabeam, sønn av Salomo, var konge i Juda. Rehabeam var førtien år gammel da han ble konge, og han regjerte sytten år i Jerusalem, byen som Herren hadde utvalgt blant alle Israels stammer for å la sitt navn bo der. Hans mor het Naama og var ammonitt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "לָשׂוּם betyr å sette, så «sette sitt navn der» er presist, mens «la sitt navn bo der» bytter ut verbet.",
+        "alternative": false
       }
     ]
   },

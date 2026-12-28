@@ -30,13 +30,20 @@
     "bookId": 26,
     "chapterId": 42,
     "verseId": 4,
-    "text": "Foran kamrene var det en gang på ti alen i bredde mot det indre, en vei på én alen, og inngangene deres vendte mot nord.",
+    "text": "Foran kamrene var det en ti alen bred gang innover, en vei på én alen, og inngangene deres lå mot nord.",
     "versions": [
       {
         "text": "Foran kamrene var det en gang på ti alen i bredde, en vei mot det indre, og inngangene deres vendte mot nord.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Den hebraiske teksten beskriver en gang på ti alen bredde mot det indre, og deretter 'דֶּרֶךְ אַמָּה אֶחָת' (en vei/sti på én alen). Den nåværende oversettelsen utelater at veien var på én alen og gjør 'en vei mot det indre' til en feilaktig sammenslåing."
+      },
+      {
+        "text": "Foran kamrene var det en gang på ti alen i bredde mot det indre, en vei på én alen, og inngangene deres vendte mot nord.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«En ti alen bred gang innover» flyter bedre enn «en gang på ti alen i bredde mot det indre», og både «lå mot nord» og «vendte mot nord» dekker grunnteksten.",
+        "alternative": true
       }
     ]
   },
@@ -62,7 +69,16 @@
     "bookId": 26,
     "chapterId": 42,
     "verseId": 8,
-    "text": "For kamrene som vendte mot den ytre forgården, var femti alen lange, mens de som vendte mot tempelet, var hundre alen."
+    "text": "For kamrene mot den ytre forgården var femti alen lange, og se, foran tempelet var det hundre alen.",
+    "versions": [
+      {
+        "text": "For kamrene som vendte mot den ytre forgården, var femti alen lange, mens de som vendte mot tempelet, var hundre alen.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Og se, foran tempelet var det hundre alen» gjengir grunnteksten, mens «mens de som vendte mot tempelet» legger inn en motsetning og en gruppe kamre som ikke står der.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 26,
@@ -152,13 +168,20 @@
     "bookId": 26,
     "chapterId": 42,
     "verseId": 19,
-    "text": "Han snudde seg til vestsiden og målte: fem hundre stenger etter målestangen.",
+    "text": "Han gikk rundt til vestsiden og målte: fem hundre stenger etter målestangen.",
     "versions": [
       {
         "text": "Han snudde seg til vestsiden og målte: fem hundre alen etter målestangen.",
         "type": "error",
         "severity": "major",
         "explanation": "Samme som de foregående versene – det hebraiske ordet er 'קָנִים' (stenger), ikke 'alen'."
+      },
+      {
+        "text": "Han snudde seg til vestsiden og målte: fem hundre stenger etter målestangen.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Gikk rundt» er godt, men «etter målestangen» bør stå som i versene foran.",
+        "alternative": true
       }
     ]
   },

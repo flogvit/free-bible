@@ -156,7 +156,16 @@
     "bookId": 12,
     "chapterId": 4,
     "verseId": 20,
-    "text": "Han bar ham og brakte ham til moren. Gutten satt på fanget hennes til midt på dagen, da døde han."
+    "text": "Han tok ham og bar ham til moren. Gutten satt på fanget hennes til midt på dagen, da døde han.",
+    "versions": [
+      {
+        "text": "Han bar ham og brakte ham til moren. Gutten satt på fanget hennes til midt på dagen, da døde han.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Han tok ham og bar ham til moren» skiller de to verbene naturlig, mens «bar ham og brakte ham» er tungt og dobbelt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 12,
@@ -274,7 +283,16 @@
     "bookId": 12,
     "chapterId": 4,
     "verseId": 36,
-    "text": "Han kalte på Gehasi og sa: «Kall på sjunemittinnen.» Han kalte på henne, og hun kom til ham. Han sa: «Ta sønnen din.»"
+    "text": "Han kalte på Gehasi og sa: «Kall på denne sjunemittinnen.» Han kalte på henne, og hun kom til ham. Han sa: «Ta sønnen din.»",
+    "versions": [
+      {
+        "text": "Han kalte på Gehasi og sa: «Kall på sjunemittinnen.» Han kalte på henne, og hun kom til ham. Han sa: «Ta sønnen din.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«denne sjunemittinnen» gjengir הַזֹּאת, mens påpekingen er falt bort i «sjunemittinnen».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 12,

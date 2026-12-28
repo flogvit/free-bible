@@ -9,13 +9,20 @@
     "bookId": 18,
     "chapterId": 42,
     "verseId": 2,
-    "text": "Jeg vet at du kan alt, og at ingen plan er umulig for deg.",
+    "text": "Jeg vet at du makter alt, og at ingen plan er umulig for deg.",
     "versions": [
       {
         "text": "Jeg vet at du kan gjøre alle ting, og at ingen plan er umulig for deg.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske 'כֹּל תּוּכָל' betyr 'du kan alt' (du formår alt), ikke 'du kan gjøre alle ting'. 'Kan alt' er mer konsist og tettere på originalen."
+      },
+      {
+        "text": "Jeg vet at du kan alt, og at ingen plan er umulig for deg.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «kan alt» og «makter alt» gjengir תוּכָל riktig, og resten av verset er likt.",
+        "alternative": true
       }
     ]
   },
@@ -67,7 +74,7 @@
     "bookId": 18,
     "chapterId": 42,
     "verseId": 7,
-    "text": "Etter at Herren hadde talt disse ordene til Job, sa Herren til Elifas fra Teman: «Min vrede er opptent mot deg og dine to venner, for dere har ikke talt rett til meg, slik min tjener Job har gjort.",
+    "text": "Etter at Herren hadde talt disse ordene til Job, sa Herren til Elifas fra Teman: «Min vrede brenner mot deg og de to vennene dine, for dere har ikke talt rett til meg, slik min tjener Job har gjort.",
     "versions": [
       {
         "text": "Etter at Herren hadde talt disse ordene til Job, sa Herren til Elifas fra Teman: «Min vrede er opptent mot deg og dine to venner, for dere har ikke talt rett om meg, slik min tjener Job har gjort.",
@@ -78,6 +85,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "Verset mangler avsluttende anførselstegn (»). Sitatet som begynner med « må avsluttes med »."
+      },
+      {
+        "text": "Etter at Herren hadde talt disse ordene til Job, sa Herren til Elifas fra Teman: «Min vrede er opptent mot deg og dine to venner, for dere har ikke talt rett til meg, slik min tjener Job har gjort.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Min vrede brenner mot deg» gjengir חָרָה direkte og på levende norsk, mens «er opptent mot deg» er foreldet og stivt.",
+        "alternative": true
       }
     ]
   },
@@ -115,11 +129,18 @@
     "bookId": 18,
     "chapterId": 42,
     "verseId": 10,
-    "text": "Herren vendte Jobs skjebne da han ba for sine venner. Og Herren ga Job dobbelt så mye som han hadde hatt før.",
+    "text": "Herren vendte Jobs skjebne da han ba for vennene sine. Og Herren ga Job det dobbelte av alt han hadde hatt.",
     "versions": [
       {
         "text": "Herren gjenopprettet Jobs velstand da han ba for sine venner. Herren ga Job dobbelt så mye som han hadde hatt før.",
         "explanation": "Det hebraiske uttrykket 'שָׁב אֶת־שְׁבוּת' er et idiom som betyr 'vendte skjebnen' eller 'gjenopprettet lykken', ikke bare 'velstand'. 'Vendte skjebnen' er mer nøyaktig og omfattende."
+      },
+      {
+        "text": "Herren vendte Jobs skjebne da han ba for sine venner. Og Herren ga Job dobbelt så mye som han hadde hatt før.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«det dobbelte av alt han hadde hatt» får med כָּל, mens «dobbelt så mye som han hadde hatt før» utelater «alt».",
+        "alternative": false
       }
     ]
   },

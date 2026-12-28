@@ -73,13 +73,31 @@
     "bookId": 1,
     "chapterId": 32,
     "verseId": 10,
-    "text": "Så ba Jakob: «Min far Abrahams Gud og min far Isaks Gud, Herre, du som sa til meg: Vend tilbake til ditt land og din slekt, så vil jeg gjøre vel mot deg!"
+    "text": "Så sa Jakob: «Min far Abrahams Gud og min far Isaks Gud, Herre, du som sa til meg: Vend tilbake til ditt land og til din slekt, så vil jeg gjøre vel mot deg!",
+    "versions": [
+      {
+        "text": "Så ba Jakob: «Min far Abrahams Gud og min far Isaks Gud, Herre, du som sa til meg: Vend tilbake til ditt land og din slekt, så vil jeg gjøre vel mot deg!",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«sa» gjengir verbet rett og «til din slekt» beholder den gjentatte preposisjonen, mens «ba» er en tolkning.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 1,
     "chapterId": 32,
     "verseId": 11,
-    "text": "Jeg er for ringe til all den godhet og troskap du har vist din tjener. Med bare min stav gikk jeg over Jordan, og nå er jeg blitt til to leirer."
+    "text": "Jeg er for liten til all den godheten og all den troskapen du har vist din tjener. For med bare staven min gikk jeg over Jordan her, og nå har jeg blitt til to leirer.",
+    "versions": [
+      {
+        "text": "Jeg er for ringe til all den godhet og troskap du har vist din tjener. Med bare min stav gikk jeg over Jordan, og nå er jeg blitt til to leirer.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For» og «Jordan her» gjengir begrunnelsen og påpekingen i grunnteksten, som mangler i «Med bare min stav gikk jeg over Jordan».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -129,7 +147,16 @@
     "bookId": 1,
     "chapterId": 32,
     "verseId": 17,
-    "text": "Han overlot dem til sine tjenere, flokk for flokk, og sa til dem: «Gå foran meg og la det være avstand mellom hver flokk.»"
+    "text": "Han overlot dem til tjenerne sine, hver flokk for seg, og sa til tjenerne: «Gå foran meg og la det være avstand mellom hver flokk.»",
+    "versions": [
+      {
+        "text": "Han overlot dem til sine tjenere, flokk for flokk, og sa til dem: «Gå foran meg og la det være avstand mellom hver flokk.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«hver flokk for seg» får med at flokkene var atskilt, mens «flokk for flokk» bare uttrykker rekkefølgen.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -197,11 +224,18 @@
     "bookId": 1,
     "chapterId": 32,
     "verseId": 26,
-    "text": "Da mannen så at han ikke kunne overvinne ham, rørte han ved Jakobs hofteskål, og Jakobs hofte gikk av ledd mens de kjempet.",
+    "text": "Da mannen så at han ikke kunne vinne over ham, rørte han ved hofteskålen hans, og Jakobs hofte gikk av ledd mens de kjempet.",
     "versions": [
       {
         "text": "Da mannen så at han ikke kunne overvinne ham, slo han Jakob på hofteleddet, så hoften gikk av ledd mens de kjempet.",
         "explanation": "Hebraisk 'נָגַע' (naga) betyr 'rørte ved' eller 'berørte', ikke 'slo'. Dette er en viktig nyanse - det var en lett berøring med overnaturlig kraft, ikke et slag. 'כַּף־יְרֵכ֑וֹ' (kaf-yerekho) er mer presist 'hofteskål' enn 'hofteledd'."
+      },
+      {
+        "text": "Da mannen så at han ikke kunne overvinne ham, rørte han ved Jakobs hofteskål, og Jakobs hofte gikk av ledd mens de kjempet.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«hofteskålen hans, og Jakobs hofte» følger grunntekstens pronomen og unngår den tunge gjentakelsen «Jakobs hofteskål, og Jakobs hofte».",
+        "alternative": true
       }
     ]
   },
@@ -227,7 +261,16 @@
     "bookId": 1,
     "chapterId": 32,
     "verseId": 30,
-    "text": "Jakob spurte ham: «Si meg ditt navn!» Men han svarte: «Hvorfor spør du etter mitt navn?» Og han velsignet ham der."
+    "text": "Jakob spurte: «Vil du si meg navnet ditt?» Men han svarte: «Hvorfor spør du om navnet mitt?» Og han velsignet ham der.",
+    "versions": [
+      {
+        "text": "Jakob spurte ham: «Si meg ditt navn!» Men han svarte: «Hvorfor spør du etter mitt navn?» Og han velsignet ham der.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Vil du si meg navnet ditt?» får fram den høflige bønnen i grunnteksten, mens «Si meg ditt navn!» blir en brysk ordre som passer dårlig etter «spurte».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,

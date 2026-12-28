@@ -9,7 +9,16 @@
     "bookId": 23,
     "chapterId": 43,
     "verseId": 2,
-    "text": "Når du går gjennom vann, er jeg med deg, og gjennom elver, skal de ikke oversvømme deg. Når du går gjennom ild, skal du ikke bli svidd, og flammen skal ikke brenne deg."
+    "text": "Når du går gjennom vann, er jeg med deg, og går du gjennom elver, skal de ikke skylle deg bort. Når du går gjennom ild, skal du ikke bli svidd, og flammen skal ikke brenne deg.",
+    "versions": [
+      {
+        "text": "Når du går gjennom vann, er jeg med deg, og gjennom elver, skal de ikke oversvømme deg. Når du går gjennom ild, skal du ikke bli svidd, og flammen skal ikke brenne deg.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«og går du gjennom elver, skal de ikke skylle deg bort» er en hel setning, mens «og gjennom elver, skal de ikke oversvømme deg» halter grammatisk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 23,
@@ -135,7 +144,16 @@
     "bookId": 23,
     "chapterId": 43,
     "verseId": 19,
-    "text": "Se, jeg gjør noe nytt! Nå spirer det fram. Merker dere det ikke? Jeg legger en vei i ørkenen, elver i ødemarken."
+    "text": "Se, jeg gjør noe nytt! Nå spirer det fram. Merker dere det ikke? Ja, jeg lager en vei i ørkenen, elver i ødemarken.",
+    "versions": [
+      {
+        "text": "Se, jeg gjør noe nytt! Nå spirer det fram. Merker dere det ikke? Jeg legger en vei i ørkenen, elver i ødemarken.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Ja, jeg lager» tar med det forsterkende אַף, som mangler i «Jeg legger».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 23,
@@ -201,6 +219,15 @@
     "bookId": 23,
     "chapterId": 43,
     "verseId": 28,
-    "text": "Derfor vanhelliget jeg de hellige lederne, jeg overga Jakob til bann og Israel til spott."
+    "text": "Derfor vil jeg vanhellige de hellige lederne og overgi Jakob til bann og Israel til spott.",
+    "versions": [
+      {
+        "text": "Derfor vanhelliget jeg de hellige lederne, jeg overga Jakob til bann og Israel til spott.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Verbene er vokalisert med vanlig waw og peker framover, slik «vil jeg vanhellige … og overgi» gjør, mens «vanhelliget» og «overga» flytter handlingen til fortid.",
+        "alternative": false
+      }
+    ]
   }
 ]

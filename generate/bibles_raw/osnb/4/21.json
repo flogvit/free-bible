@@ -71,11 +71,18 @@
     "bookId": 4,
     "chapterId": 21,
     "verseId": 8,
-    "text": "Da sa Herren til Moses: «Lag deg en seraf og sett den på en stang. Alle som er bitt og ser på den, skal leve.»",
+    "text": "Da sa Herren til Moses: «Lag deg en brennende slange og sett den på en stang. Enhver som er bitt og ser på den, skal leve.»",
     "versions": [
       {
         "text": "Da sa Herren til Moses: «Lag deg en serafslange og sett den på en stang. Alle som er bitt og ser på den, skal leve.»",
         "explanation": "Grunnteksten sier bare 'שָׂרָף' (seraf), ikke 'serafslange'. Ordet 'slange' er lagt til. Alternativt kan 'brennende slange' brukes for å gjenspeile ordets betydning."
+      },
+      {
+        "text": "Da sa Herren til Moses: «Lag deg en seraf og sett den på en stang. Alle som er bitt og ser på den, skal leve.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«brennende slange» gir meningen av שָׂרָף i en fortelling om slanger, mens «seraf» på norsk leder tanken til et himmelvesen.",
+        "alternative": true
       }
     ]
   },
@@ -109,7 +116,16 @@
     "bookId": 4,
     "chapterId": 21,
     "verseId": 12,
-    "text": "Derfra brøt de opp og slo leir ved Sered-dalen."
+    "text": "Derfra brøt de opp og slo leir i Sered-dalen.",
+    "versions": [
+      {
+        "text": "Derfra brøt de opp og slo leir ved Sered-dalen.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "בְּנַחַל betyr «i Sered-dalen», mens «ved Sered-dalen» flytter leiren til utsiden av dalen.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 4,
@@ -207,13 +223,20 @@
     "bookId": 4,
     "chapterId": 21,
     "verseId": 24,
-    "text": "Israel slo ham med sverd og tok landet hans fra Arnon til Jabbok, helt til ammonittenes land, for ammonittenes grense var sterkt befestet.",
+    "text": "Israel slo ham med sverd og tok landet hans i eie, fra Arnon til Jabbok, helt til ammonittenes land, for ammonittenes grense var sterkt befestet.",
     "versions": [
       {
         "text": "Israel slo ham med sverd og tok landet hans fra Arnon til Jabbok, helt til ammonittene, for ammonittenes grense var befestet.",
         "type": "error",
         "severity": "minor",
         "explanation": "Det hebraiske 'עַז' (az) betyr 'sterk/mektig'. Grensen var ikke bare 'befestet' men 'sterkt befestet/sterk'. Dette forklarer hvorfor Israel ikke gikk videre inn i ammonittisk territorium."
+      },
+      {
+        "text": "Israel slo ham med sverd og tok landet hans fra Arnon til Jabbok, helt til ammonittenes land, for ammonittenes grense var sterkt befestet.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Tok i eie» er rett, men «grense var sterk» er uklart norsk, så «sterkt befestet» beholdes.",
+        "alternative": false
       }
     ]
   },

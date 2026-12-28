@@ -227,11 +227,18 @@
     "bookId": 2,
     "chapterId": 1,
     "verseId": 22,
-    "text": "Da befalte farao hele sitt folk: «Hver sønn som blir født, skal dere kaste i Nilen, men døtrene kan dere la leve.»",
+    "text": "Da ga farao hele sitt folk denne befalingen: «Hver sønn som blir født, skal dere kaste i Nilen, men hver datter skal dere la leve.»",
     "versions": [
       {
         "text": "Da befalte farao hele sitt folk: «Hver sønn som blir født blant hebreerne, skal dere kaste i Nilen, men døtrene kan dere la leve.»",
         "explanation": "Den hebraiske teksten sier bare כָּל־הַבֵּן הַיִּלּוֹד ('hver sønn som blir født') uten å spesifisere 'blant hebreerne'. Dette er en tilføyelse som ikke finnes i originalteksten. Konteksten handler om hebreerne, men den bokstavelige befalingen til 'hele sitt folk' er mer generell – noen tolker dette som at egypterne også skulle kaste hebreerbarn i Nilen, ikke at det gjaldt egyptiske barn."
+      },
+      {
+        "text": "Da befalte farao hele sitt folk: «Hver sønn som blir født, skal dere kaste i Nilen, men døtrene kan dere la leve.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«hver datter skal dere la leve» bevarer både det gjentatte «kol» og parallellen til «skal dere kaste», mens «døtrene kan dere la leve» mister «hver» og svekker befalingen til en tillatelse.",
+        "alternative": false
       }
     ]
   }

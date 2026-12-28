@@ -170,13 +170,20 @@
     "bookId": 6,
     "chapterId": 2,
     "verseId": 23,
-    "text": "Så vendte de to mennene tilbake. De gikk ned fra fjellet, krysset over elven og kom til Josva, Nuns sønn. De fortalte ham alt som hadde skjedd med dem.",
+    "text": "Så vendte de to mennene tilbake. De gikk ned fra fjellet, tok seg over elven og kom til Josva, Nuns sønn. De fortalte ham alt som hadde hendt dem.",
     "versions": [
       {
         "text": "Så vendte de to mennene tilbake. De gikk ned fra fjellet, krysset over elven og kom til Josva, Nuns sønn. De fortalte ham alt som hadde hendt dem.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'Hendt' er korrekt, men 'skjedd med dem' er en mer naturlig og vanlig formulering på moderne norsk bokmål. Begge fungerer, men 'hendt' kan virke litt stivt."
+      },
+      {
+        "text": "Så vendte de to mennene tilbake. De gikk ned fra fjellet, krysset over elven og kom til Josva, Nuns sønn. De fortalte ham alt som hadde skjedd med dem.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Tok seg over elven» og «hadde hendt dem» er god og naturlig norsk, mens «krysset over elven» er smør på flesk.",
+        "alternative": true
       }
     ]
   },
@@ -184,6 +191,15 @@
     "bookId": 6,
     "chapterId": 2,
     "verseId": 24,
-    "text": "De sa til Josva: «Herren har gitt hele landet i våre hender. Alle som bor i landet, mister motet for oss.»"
+    "text": "De sa til Josva: «Herren har gitt hele landet i våre hender, og alle som bor i landet, mister motet for oss.»",
+    "versions": [
+      {
+        "text": "De sa til Josva: «Herren har gitt hele landet i våre hender. Alle som bor i landet, mister motet for oss.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«og alle som bor i landet» bevarer koblingen i וְגַם, som faller bort når «Alle som bor i landet» står som en løsrevet setning.",
+        "alternative": false
+      }
+    ]
   }
 ]

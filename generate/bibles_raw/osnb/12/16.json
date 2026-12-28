@@ -96,7 +96,16 @@
     "bookId": 12,
     "chapterId": 16,
     "verseId": 11,
-    "text": "Presten Uria bygde alteret nøyaktig etter alt det kong Akas hadde sendt fra Damaskus. Slik gjorde presten Uria det før kong Akas kom tilbake fra Damaskus."
+    "text": "Presten Uria bygde alteret i samsvar med alt det kong Akas hadde sendt fra Damaskus. Slik gjorde presten Uria det før kong Akas kom tilbake fra Damaskus.",
+    "versions": [
+      {
+        "text": "Presten Uria bygde alteret nøyaktig etter alt det kong Akas hadde sendt fra Damaskus. Slik gjorde presten Uria det før kong Akas kom tilbake fra Damaskus.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«nøyaktig» er lagt til uten dekning i teksten, mens «i samsvar med alt det» gjengir כְּכֹל אֲשֶׁר presist.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 12,
@@ -108,13 +117,20 @@
     "bookId": 12,
     "chapterId": 16,
     "verseId": 13,
-    "text": "Han tente sitt brennoffer og sitt grødeoffer, helte ut sitt drikkoffer og stenket blodet av sine fredsoffer på alteret.",
+    "text": "Han brente sitt brennoffer og sitt grødeoffer, helte ut sitt drikkoffer og stenket blodet av sine fredsoffer på alteret.",
     "versions": [
       {
         "text": "Han brente sitt brennoffer og sitt grødeoffer, helte ut sitt drikkoffer og stenket blodet av sine fredsoffer på alteret.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "The verb 'וַיַּקְטֵר' means 'he burned (as incense)/made smoke offering'. While 'brente' is not wrong, 'tente' or 'ofret' could better distinguish the sacrificial burning (הקטיר) from ordinary burning. However, this is a minor stylistic point."
+      },
+      {
+        "text": "Han tente sitt brennoffer og sitt grødeoffer, helte ut sitt drikkoffer og stenket blodet av sine fredsoffer på alteret.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "וַיַּקְטֵר betyr å la offeret gå opp i røyk, noe «brente» dekker, mens «tente» bare sier at det ble antent.",
+        "alternative": false
       }
     ]
   },

@@ -114,7 +114,7 @@
     "bookId": 20,
     "chapterId": 31,
     "verseId": 12,
-    "text": "Hun gjør ham godt og ikke ondt alle sitt livs dager.",
+    "text": "Hun gjør godt mot ham, ikke ondt, alle sitt livs dager.",
     "versions": [
       {
         "text": "Hun gjør ham godt og ikke ondt alle sitt livs dager.",
@@ -126,6 +126,13 @@
         "severity": "minor",
         "explanation": "I «alle sine livs dager» hører eiendomsordet til «liv», som er intetkjønn entall. Da må det hete «sitt livs dager».",
         "alternative": false
+      },
+      {
+        "text": "Hun gjør ham godt og ikke ondt alle sitt livs dager.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Gjør godt mot ham» er bra, men «alle dager i sitt liv» er stivt.",
+        "alternative": true
       }
     ]
   },
@@ -199,7 +206,16 @@
     "bookId": 20,
     "chapterId": 31,
     "verseId": 21,
-    "text": "Hun frykter ikke snøen for sitt hus, for hele hennes hus er kledd i skarlagenrødt."
+    "text": "Hun er ikke redd for sitt hus når det snør, for hele hennes hus er kledd i skarlagenrødt.",
+    "versions": [
+      {
+        "text": "Hun frykter ikke snøen for sitt hus, for hele hennes hus er kledd i skarlagenrødt.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«frykter ikke snøen for sitt hus» er klosset og kan leses som snøen foran huset, mens «når det snør» gir samme mening på naturlig norsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 20,
@@ -223,13 +239,31 @@
     "bookId": 20,
     "chapterId": 31,
     "verseId": 25,
-    "text": "Styrke og verdighet er hennes kledning, og hun ler mot dagen som kommer."
+    "text": "Styrke og verdighet er hennes kledning, og hun ler av dagen som kommer.",
+    "versions": [
+      {
+        "text": "Styrke og verdighet er hennes kledning, og hun ler mot dagen som kommer.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Verbet med preposisjonen betyr å le av noe uten frykt, som «ler av» får fram, mens «ler mot» forskyver det til et vennlig smil.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 20,
     "chapterId": 31,
     "verseId": 26,
-    "text": "Hun åpner munnen med visdom, og kjærlig veiledning er på hennes tunge."
+    "text": "Hun åpner munnen med visdom, og på tungen har hun kjærlig veiledning.",
+    "versions": [
+      {
+        "text": "Hun åpner munnen med visdom, og kjærlig veiledning er på hennes tunge.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«på tungen har hun kjærlig veiledning» flyter naturlig på norsk, mens «er på hennes tunge» er stivt og ordrett, med samme mening.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 20,

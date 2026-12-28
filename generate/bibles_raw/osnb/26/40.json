@@ -3,13 +3,31 @@
     "bookId": 26,
     "chapterId": 40,
     "verseId": 1,
-    "text": "I det tjuefemte året etter vår bortføring, ved nyttår, på den tiende dagen i måneden – det var i det fjortende året etter at byen var inntatt – nettopp på denne dagen kom Herrens hånd over meg, og han førte meg dit."
+    "text": "I det tjuefemte året etter vår bortføring, ved årets begynnelse, på den tiende dagen i måneden – det var i det fjortende året etter at byen falt – nettopp denne dagen kom Herrens hånd over meg, og han førte meg dit.",
+    "versions": [
+      {
+        "text": "I det tjuefemte året etter vår bortføring, ved nyttår, på den tiende dagen i måneden – det var i det fjortende året etter at byen var inntatt – nettopp på denne dagen kom Herrens hånd over meg, og han førte meg dit.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Byen var slått» er uklart på norsk, og 33:21 bruker «falt» for det samme verbet.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 26,
     "chapterId": 40,
     "verseId": 2,
-    "text": "I syner fra Gud førte han meg til Israels land og satte meg ned på et meget høyt fjell. På det var det noe som lignet en by, mot sør."
+    "text": "I syner fra Gud førte han meg til Israels land og satte meg ned på et meget høyt fjell. På fjellet, mot sør, var det noe som var bygd som en by.",
+    "versions": [
+      {
+        "text": "I syner fra Gud førte han meg til Israels land og satte meg ned på et meget høyt fjell. På det var det noe som lignet en by, mot sør.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«bygd som en by» bevarer מִבְנֵה, og «På fjellet, mot sør» flyter bedre enn «På det var det noe som lignet en by, mot sør».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 26,
@@ -95,7 +113,16 @@
     "bookId": 26,
     "chapterId": 40,
     "verseId": 15,
-    "text": "Fra forsiden av inngangsporten til forsiden av den indre portens forhall var det femti alen."
+    "text": "Fra forsiden av inngangsporten til forsiden av portens indre forhall var det femti alen.",
+    "versions": [
+      {
+        "text": "Fra forsiden av inngangsporten til forsiden av den indre portens forhall var det femti alen.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Målet gjelder lengden på én og samme port, så «portens indre forhall» er rett, mens «den indre portens forhall» flytter målet til en annen port.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 26,
@@ -119,7 +146,16 @@
     "bookId": 26,
     "chapterId": 40,
     "verseId": 19,
-    "text": "Han målte bredden fra forsiden av den nedre porten til forsiden av den indre forgården på utsiden: hundre alen, både mot øst og mot nord."
+    "text": "Han målte bredden fra forsiden av den nedre porten til forsiden av den indre forgården, på utsiden: hundre alen, både i øst og i nord.",
+    "versions": [
+      {
+        "text": "Han målte bredden fra forsiden av den nedre porten til forsiden av den indre forgården på utsiden: hundre alen, både mot øst og mot nord.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«både i øst og i nord» viser klart at målet gjelder østsiden og nordsiden, mens «mot øst og mot nord» kan leses som måleretning.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 26,
@@ -227,13 +263,20 @@
     "bookId": 26,
     "chapterId": 40,
     "verseId": 37,
-    "text": "Dens forhall vendte mot den ytre forgården, og det var palmer på pilarene på begge sider. Oppgangen hadde åtte trinn.",
+    "text": "Dens pilarer vendte mot den ytre forgården, og det var palmer på pilarene på begge sider. Oppgangen hadde åtte trinn.",
     "versions": [
       {
         "text": "Dens pilarer vendte mot den ytre forgården, og det var palmer på pilarene på begge sider. Oppgangen hadde åtte trinn.",
         "type": "error",
         "severity": "minor",
         "explanation": "In verse 37, the Hebrew אֵילָיו refers to the pillars (אֵילִים), not the forhall. However, the parallel verses 31 and 34 use אֵלַמָּיו (forhall). Since this verse uses אֵילָיו (pillars), the translation should read 'Dens pilarer' which is actually correct. No change needed - withdrawing this issue."
+      },
+      {
+        "text": "Dens forhall vendte mot den ytre forgården, og det var palmer på pilarene på begge sider. Oppgangen hadde åtte trinn.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Teksten har וְאֵילָיו, «Dens pilarer», mens «Dens forhall» bytter ut ordet med et annet.",
+        "alternative": false
       }
     ]
   },

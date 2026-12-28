@@ -23,11 +23,18 @@
     "bookId": 9,
     "chapterId": 28,
     "verseId": 3,
-    "text": "Samuel var død, og hele Israel hadde holdt sørgehøytid over ham og gravlagt ham i Rama, i hans egen by. Saul hadde drevet åndemanerne og spåmennene ut av landet.",
+    "text": "Samuel var død, og hele Israel hadde sørget over ham og gravlagt ham i Rama, hjembyen hans. Saul hadde drevet åndemanerne og spåmennene ut av landet.",
     "versions": [
       {
         "text": "Samuel var død, og hele Israel hadde holdt sørgehøytid over ham og gravlagt ham i Rama, hans egen by. Saul hadde drevet ut av landet dem som manet fram døde og dem som drev med spådomskunst.",
         "explanation": "Bedre flyt ved å legge til 'i' før 'hans egen by' (בְעִירוֹ = 'i sin by'). Omformulering av siste setning gir bedre rytme for muntlig lesning og følger hebraisk ordstilling tettere."
+      },
+      {
+        "text": "Samuel var død, og hele Israel hadde holdt sørgehøytid over ham og gravlagt ham i Rama, i hans egen by. Saul hadde drevet åndemanerne og spåmennene ut av landet.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«sørget over ham» og «hjembyen hans» gir samme mening enklere og mer naturlig enn «holdt sørgehøytid over ham» og det tyngre «i Rama, i hans egen by».",
+        "alternative": true
       }
     ]
   },
@@ -41,13 +48,20 @@
     "bookId": 9,
     "chapterId": 28,
     "verseId": 5,
-    "text": "Da Saul så filistrenes leir, ble han redd, og hjertet hans skalv voldsomt.",
+    "text": "Da Saul så filisternes leir, ble han redd, og hjertet hans skalv voldsomt.",
     "versions": [
       {
         "text": "Da Saul så filistrenes leir, ble han redd, og hjertet skalv i ham.",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "מְאֹד ('svært/voldsomt') modifiserer וַיֶּחֱרַד לִבּוֹ – hjertet skalv 'i stor grad'. Uttrykket 'hjertet skalv i ham' gjengir ikke מְאֹד. 'Hjertet hans skalv voldsomt' er mer presist."
+      },
+      {
+        "text": "Da Saul så filistrenes leir, ble han redd, og hjertet hans skalv voldsomt.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Eneste forskjell er bøyningsformen, og «filisternes» stemmer med «Filisterne» i verset foran, mens «filistrenes» bryter med den.",
+        "alternative": true
       }
     ]
   },
@@ -85,13 +99,20 @@
     "bookId": 9,
     "chapterId": 28,
     "verseId": 11,
-    "text": "Kvinnen spurte: «Hvem skal jeg mane fram for deg?» Han svarte: «Man fram Samuel for meg.»",
+    "text": "Kvinnen sa: «Hvem skal jeg hente opp for deg?» Han svarte: «Hent opp Samuel for meg.»",
     "versions": [
       {
         "text": "Kvinnen spurte: «Hvem skal jeg mane fram for deg?» Han svarte: «Man Samuel fram for meg.»",
         "type": "grammar",
         "severity": "minor",
         "explanation": "'Man Samuel fram for meg' er litt klønete. 'Man fram Samuel for meg' gir bedre norsk ordflyt."
+      },
+      {
+        "text": "Kvinnen spurte: «Hvem skal jeg mane fram for deg?» Han svarte: «Man fram Samuel for meg.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Verbet betyr å føre opp, og «hente opp» bevarer retningen, mens «mane fram» mister «opp» og legger til besvergelsen.",
+        "alternative": false
       }
     ]
   },
@@ -143,13 +164,20 @@
     "bookId": 9,
     "chapterId": 28,
     "verseId": 17,
-    "text": "Herren har gjort med deg som han talte gjennom meg. Herren har revet kongedømmet ut av din hånd og gitt det til din neste, til David.",
+    "text": "Herren har gjort som han sa gjennom meg. Herren har revet kongedømmet ut av din hånd og gitt det til din neste, til David.",
     "versions": [
       {
         "text": "Herren har gjort som han talte gjennom meg. Herren har revet kongedømmet ut av din hånd og gitt det til din neste, til David.",
         "type": "error",
         "severity": "major",
         "explanation": "Det hebraiske וַיַּעַשׂ יְהוָה לוֹ betyr 'Herren har gjort med ham/deg' (לוֹ = 'med ham'). At Herren har gjort dette 'med deg/ham' er et viktig element som mangler i oversettelsen."
+      },
+      {
+        "text": "Herren har gjort med deg som han talte gjennom meg. Herren har revet kongedømmet ut av din hånd og gitt det til din neste, til David.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Grunnteksten har «lo» (for ham/for seg), ikke «deg», så «med deg» endrer hvem det gjelder, mens «gjort som han sa» holder seg til meningen.",
+        "alternative": false
       }
     ]
   },

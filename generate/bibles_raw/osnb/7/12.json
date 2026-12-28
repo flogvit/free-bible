@@ -64,7 +64,7 @@
     "bookId": 7,
     "chapterId": 12,
     "verseId": 7,
-    "text": "Jefta var dommer i Israel i seks år. Så døde gileaditten Jefta og ble gravlagt i sin by i Gilead.",
+    "text": "Jefta var dommer i Israel i seks år. Så døde gileaditten Jefta og ble gravlagt i en av byene i Gilead.",
     "versions": [
       {
         "text": "Jefta var dommer i Israel i seks år. Så døde Jefta fra Gilead og ble gravlagt i en av byene i Gilead.",
@@ -75,6 +75,13 @@
         "type": "suggestion",
         "severity": "minor",
         "explanation": "Det hebraiske הַגִּלְעָדִי er en tilnavnsbetegnelse ('gileaditten') snarere enn en stedlig preposisjon ('fra Gilead'). 'Gileaditten Jefta' gjengir originalen mer presist."
+      },
+      {
+        "text": "Jefta var dommer i Israel i seks år. Så døde gileaditten Jefta og ble gravlagt i sin by i Gilead.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«en av byene i Gilead» bevarer det hebraiske flertallet, mens «sin by i Gilead» legger til et eiendomsord som ikke står i grunnteksten.",
+        "alternative": false
       }
     ]
   },

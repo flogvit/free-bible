@@ -3,7 +3,7 @@
     "bookId": 1,
     "chapterId": 3,
     "verseId": 1,
-    "text": "Slangen var listigere enn alle markens dyr som Herren Gud hadde skapt. Den sa til kvinnen: «Har Gud virkelig sagt at dere ikke skal spise av noe tre i hagen?»",
+    "text": "Slangen var listigere enn alle markens dyr som Herren Gud hadde laget. Den sa til kvinnen: «Har Gud virkelig sagt at dere ikke skal spise av noe tre i hagen?»",
     "versions": [
       {
         "text": "Slangen var listigere enn alle markens dyr som Herren Gud hadde skapt. Den sa til kvinnen: «Har Gud virkelig sagt at dere ikke skal spise av noe tre i hagen?»",
@@ -17,6 +17,13 @@
         "severity": "major",
         "explanation": "«Ikke skal spise av alle trærne» kan forstås som at bare noen av trærne var forbudt. Den hebraiske nektingen betyr «ikke av noe tre», og det er denne overdrivelsen kvinnen retter på i svaret sitt.",
         "alternative": false
+      },
+      {
+        "text": "Slangen var listigere enn alle markens dyr som Herren Gud hadde skapt. Den sa til kvinnen: «Har Gud virkelig sagt at dere ikke skal spise av noe tre i hagen?»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«laget» gjengir עָשָׂה mer presist enn «skapt», som svarer til et annet hebraisk verb (ברא).",
+        "alternative": true
       }
     ]
   },
@@ -137,7 +144,16 @@
     "bookId": 1,
     "chapterId": 3,
     "verseId": 10,
-    "text": "Han svarte: «Jeg hørte deg i hagen og ble redd fordi jeg er naken, så jeg gjemte meg.»"
+    "text": "Han svarte: «Jeg hørte lyden av deg i hagen og ble redd fordi jeg er naken, så jeg gjemte meg.»",
+    "versions": [
+      {
+        "text": "Han svarte: «Jeg hørte deg i hagen og ble redd fordi jeg er naken, så jeg gjemte meg.»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«lyden av deg» tar med קֹלְךָ og knytter an til «lyden av Herren Gud» like før, mens «hørte deg» utelater ordet.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -181,11 +197,18 @@
     "bookId": 1,
     "chapterId": 3,
     "verseId": 15,
-    "text": "Jeg vil sette fiendskap mellom deg og kvinnen, mellom din ætt og hennes ætt. Han skal knuse ditt hode, og du skal ramme ham i hælen.»",
+    "text": "Jeg vil sette fiendskap mellom deg og kvinnen, mellom din ætt og hennes ætt. Han skal ramme deg i hodet, og du skal ramme ham i hælen.»",
     "versions": [
       {
         "text": "Jeg vil sette fiendskap mellom deg og kvinnen, mellom din ætt og hennes ætt. Han skal knuse ditt hode, og du skal hogge ham i hælen.»",
         "explanation": "Det hebraiske verbet שׁוּף brukes om begge handlinger (både mot hodet og hælen). 'Hogge' er kanskje for sterkt for en slange som biter; 'ramme' eller 'bite' ville være mer presist og passer bedre til slangens angrep mot hælen."
+      },
+      {
+        "text": "Jeg vil sette fiendskap mellom deg og kvinnen, mellom din ætt og hennes ætt. Han skal knuse ditt hode, og du skal ramme ham i hælen.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "Hebraisk bruker samme verb (שׁוף) to ganger, og det bevares med «ramme … ramme», mens «knuse … ramme» innfører en forskjell som ikke står der.",
+        "alternative": false
       }
     ]
   },
@@ -193,7 +216,7 @@
     "bookId": 1,
     "chapterId": 3,
     "verseId": 16,
-    "text": "Til kvinnen sa han: «Jeg vil gjøre din møye stor og ditt svangerskap tungt. Med smerte skal du føde dine barn. Din lengsel skal stå til din mann, og han skal herske over deg.»",
+    "text": "Til kvinnen sa han: «Jeg vil gjøre din møye i svangerskapet svært stor. Med smerte skal du føde barn. Din lengsel skal stå til din mann, og han skal herske over deg.»",
     "versions": [
       {
         "text": "Til kvinnen sa han: «Jeg vil gjøre din møye stor når du er med barn. Med smerte skal du føde dine barn. Din lengsel skal stå til din mann, og han skal herske over deg.»",
@@ -204,6 +227,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "I «din møye og ditt svangerskap stort» sto «stort» i intetkjønn entall og passet ikke til «din møye», som det også skulle gjelde for. Nå har hvert ledd sitt eget adjektiv i riktig form.",
+        "alternative": false
+      },
+      {
+        "text": "Til kvinnen sa han: «Jeg vil gjøre din møye stor og ditt svangerskap tungt. Med smerte skal du føde dine barn. Din lengsel skal stå til din mann, og han skal herske over deg.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«svært stor» får med forsterkningen i הַרְבָּה אַרְבֶּה, mens «ditt svangerskap tungt» legger til «tungt» og mister forsterkningen.",
         "alternative": false
       }
     ]
@@ -282,6 +312,15 @@
     "bookId": 1,
     "chapterId": 3,
     "verseId": 24,
-    "text": "Han drev mennesket ut, og øst for Edens hage satte han kjerubene og det flammende sverdet som svingte hit og dit, for å vokte veien til livets tre."
+    "text": "Han drev mennesket ut, og øst for Edens hage satte han kjerubene og det flammende, virvlende sverdet til å vokte veien til livets tre.",
+    "versions": [
+      {
+        "text": "Han drev mennesket ut, og øst for Edens hage satte han kjerubene og det flammende sverdet som svingte hit og dit, for å vokte veien til livets tre.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«virvlende» og «som svingte hit og dit» er begge dekkende for הַמִּתְהַפֶּכֶת, og begge er god norsk.",
+        "alternative": true
+      }
+    ]
   }
 ]

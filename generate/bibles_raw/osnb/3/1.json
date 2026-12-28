@@ -33,7 +33,16 @@
     "bookId": 3,
     "chapterId": 1,
     "verseId": 4,
-    "text": "Han skal legge hånden på brennofferets hode, og det skal bli tatt imot med velvilje og gjøre soning for ham."
+    "text": "Han skal legge hånden på brennofferets hode. Da blir det godtatt for ham og gjør soning for ham.",
+    "versions": [
+      {
+        "text": "Han skal legge hånden på brennofferets hode, og det skal bli tatt imot med velvilje og gjøre soning for ham.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«godtatt for ham» får med לוֹ, mens «tatt imot med velvilje og gjøre soning» mister hvem offeret godtas for.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 3,
@@ -131,13 +140,20 @@
     "bookId": 3,
     "chapterId": 1,
     "verseId": 15,
-    "text": "Presten skal bære den fram til alteret, knipe av hodet og brenne det på alteret. Blodet skal presses ut mot alterets vegg.",
+    "text": "Presten skal bære fuglen fram til alteret, knipe av hodet og brenne det på alteret. Blodet skal presses ut mot alterveggen.",
     "versions": [
       {
         "text": "Presten skal bære den fram til alteret, vri av hodet og brenne det på alteret. Blodet skal presses ut mot alterets vegg.",
         "type": "error",
         "severity": "major",
         "explanation": "The Hebrew 'מָלַק' refers to a specific action of pinching/nipping off the head (with the fingernail), not 'vri av' (twisting off). 'Knipe av' or 'knekke av' is more accurate for this technical sacrificial term."
+      },
+      {
+        "text": "Presten skal bære den fram til alteret, knipe av hodet og brenne det på alteret. Blodet skal presses ut mot alterets vegg.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«bære fuglen fram» er klart, mens «bære den fram» mangler et tydelig ord å vise til etter flertallsformene «turtelduer eller dueunger».",
+        "alternative": true
       }
     ]
   },

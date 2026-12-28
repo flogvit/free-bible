@@ -73,7 +73,16 @@
     "bookId": 1,
     "chapterId": 12,
     "verseId": 7,
-    "text": "Da viste Herren seg for Abram og sa: «Din ætt vil jeg gi dette landet.» Der bygde han et alter for Herren, som hadde vist seg for ham."
+    "text": "Herren viste seg for Abram og sa: «Din ætt vil jeg gi dette landet.» Der bygde han et alter for Herren, som hadde vist seg for ham.",
+    "versions": [
+      {
+        "text": "Da viste Herren seg for Abram og sa: «Din ætt vil jeg gi dette landet.» Der bygde han et alter for Herren, som hadde vist seg for ham.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Da viste Herren seg» og «Herren viste seg» gjengir begge den fortellende verbformen, og resten er likt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -109,7 +118,16 @@
     "bookId": 1,
     "chapterId": 12,
     "verseId": 13,
-    "text": "Si derfor at du er min søster, så det kan gå meg godt for din skyld, og jeg kan berge livet takket være deg.»"
+    "text": "Vær så snill å si at du er min søster, så det kan gå meg godt for din skyld, og jeg kan få leve takket være deg.»",
+    "versions": [
+      {
+        "text": "Si derfor at du er min søster, så det kan gå meg godt for din skyld, og jeg kan berge livet takket være deg.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Vær så snill å si» får fram bønnen i נָא, mens «Si derfor» mister den og legger til et «derfor» som ikke står i teksten.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -151,12 +169,30 @@
     "bookId": 1,
     "chapterId": 12,
     "verseId": 19,
-    "text": "Hvorfor sa du at hun er din søster, så jeg tok henne til kone? Her er nå din kone. Ta henne og gå!»"
+    "text": "Hvorfor sa du: 'Hun er min søster', så jeg tok henne til kone? Og nå: Her er din kone. Ta henne og gå!»",
+    "versions": [
+      {
+        "text": "Hvorfor sa du at hun er din søster, så jeg tok henne til kone? Her er nå din kone. Ta henne og gå!»",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Og nå: Her er din kone» bevarer vendepunktet i וְעַתָּה og sitatet beholder direkte tale, mens «Her er nå din kone» gjør «nå» uklart og svakt.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 1,
     "chapterId": 12,
     "verseId": 20,
-    "text": "Farao ga sine menn befaling om ham, og de sendte ham av sted med hans kone og alt han eide."
+    "text": "Farao ga noen menn befaling om ham, og de sendte ham av sted med hans kone og alt han eide.",
+    "versions": [
+      {
+        "text": "Farao ga sine menn befaling om ham, og de sendte ham av sted med hans kone og alt han eide.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«noen menn» gjengir det ubestemte אֲנָשִׁים, mens «sine menn» legger til et eiendomsforhold som ikke står i teksten.",
+        "alternative": false
+      }
+    ]
   }
 ]

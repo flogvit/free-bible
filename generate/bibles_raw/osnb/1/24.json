@@ -206,7 +206,16 @@
     "bookId": 1,
     "chapterId": 24,
     "verseId": 27,
-    "text": "Han sa: «Lovet være Herren, min herre Abrahams Gud, som ikke har tatt sin godhet og trofasthet fra min herre. Herren har ledet meg på veien til min herres slektninger.»"
+    "text": "Han sa: «Lovet være Herren, min herre Abrahams Gud, som ikke har tatt sin godhet og trofasthet fra min herre. Herren har ledet meg på veien, hjem til min herres slektninger.»",
+    "versions": [
+      {
+        "text": "Han sa: «Lovet være Herren, min herre Abrahams Gud, som ikke har tatt sin godhet og trofasthet fra min herre. Herren har ledet meg på veien til min herres slektninger.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«hjem til min herres slektninger» får med בֵּית (huset), som går tapt i bare «til min herres slektninger».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -385,7 +394,16 @@
     "bookId": 1,
     "chapterId": 24,
     "verseId": 47,
-    "text": "Jeg spurte henne: 'Hvem er du datter av?' Hun svarte: 'Jeg er datter av Betuel, Nakors sønn, som Milka fødte ham.' Da satte jeg ringen i nesen hennes og armringene på armene hennes."
+    "text": "Jeg spurte henne: 'Hvem er du datter av?' Hun svarte: 'Jeg er datter av Betuel, sønnen Milka fødte for Nakor.' Da satte jeg ringen i nesen hennes og armringene på armene hennes.",
+    "versions": [
+      {
+        "text": "Jeg spurte henne: 'Hvem er du datter av?' Hun svarte: 'Jeg er datter av Betuel, Nakors sønn, som Milka fødte ham.' Da satte jeg ringen i nesen hennes og armringene på armene hennes.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«sønnen Milka fødte for Nakor» sier klart hvem som fikk sønnen, mens «som Milka fødte ham» er uklart og klossete.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -403,11 +421,18 @@
     "bookId": 1,
     "chapterId": 24,
     "verseId": 50,
-    "text": "Da svarte Laban og Betuel: «Dette kommer fra Herren. Vi kan ikke si noe imot det, verken ondt eller godt.",
+    "text": "Da svarte Laban og Betuel: «Dette kommer fra Herren. Vi kan ikke si noe til deg, verken ondt eller godt.",
     "versions": [
       {
         "text": "Da svarte Laban og Betuel: «Dette kommer fra Herren. Vi kan ikke si deg verken nei eller ja.",
         "explanation": "Hebraisk רַע אוֹ־טוֹב betyr bokstavelig 'ondt eller godt', som er en idiomatisk måte å si at de ikke kan innvende noe. 'Verken nei eller ja' er en tolkning som mister noe av den hebraiske formuleringen."
+      },
+      {
+        "text": "Da svarte Laban og Betuel: «Dette kommer fra Herren. Vi kan ikke si noe imot det, verken ondt eller godt.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«si noe til deg» gjengir אֵלֶיךָ, mens «si noe imot det» mister tiltalen, legger til motstand og passer dårlig med «verken ondt eller godt».",
+        "alternative": false
       }
     ]
   },

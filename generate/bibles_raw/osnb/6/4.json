@@ -39,11 +39,18 @@
     "bookId": 6,
     "chapterId": 4,
     "verseId": 6,
-    "text": "Dette skal være et tegn blant dere. Når barna deres i fremtiden spør: 'Hva betyr disse steinene for dere?' –",
+    "text": "For dette skal være et tegn blant dere. Når barna deres en dag spør: 'Hva betyr disse steinene for dere?' –",
     "versions": [
       {
         "text": "Dette skal være et tegn blant dere. Når barna deres en gang spør: 'Hva betyr disse steinene for dere?' –",
         "explanation": "Det hebraiske 'מָחָר' betyr bokstavelig 'i morgen', men brukes her i overført betydning om fremtiden. 'I fremtiden' er mer presist enn 'en gang' og formidler den hebraiske idiomatiske bruken bedre."
+      },
+      {
+        "text": "Dette skal være et tegn blant dere. Når barna deres i fremtiden spør: 'Hva betyr disse steinene for dere?' –",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«For dette skal være et tegn» bevarer bindingen til befalingen i לְמַעַן, mens «Dette skal være et tegn» mister den; «en dag» og «i fremtiden» dekker begge מָחָר.",
+        "alternative": false
       }
     ]
   },
@@ -161,7 +168,16 @@
     "bookId": 6,
     "chapterId": 4,
     "verseId": 20,
-    "text": "De tolv steinene de hadde tatt opp fra Jordan, reiste Josva i Gilgal."
+    "text": "Disse tolv steinene, som de hadde tatt fra Jordan, reiste Josva i Gilgal.",
+    "versions": [
+      {
+        "text": "De tolv steinene de hadde tatt opp fra Jordan, reiste Josva i Gilgal.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Disse tolv steinene» gjengir הָאֵלֶּה, mens «De tolv steinene» mister det påpekende ordet.",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 6,

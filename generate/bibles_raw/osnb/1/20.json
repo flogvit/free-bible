@@ -15,7 +15,16 @@
     "bookId": 1,
     "chapterId": 20,
     "verseId": 2,
-    "text": "Abraham sa om Sara, sin kone: «Hun er min søster.» Da sendte Abimelek, kongen i Gerar, bud og hentet Sara."
+    "text": "Abraham sa om Sara, sin kone: «Hun er min søster.» Da sendte Abimelek, kongen i Gerar, bud og tok Sara til seg.",
+    "versions": [
+      {
+        "text": "Abraham sa om Sara, sin kone: «Hun er min søster.» Da sendte Abimelek, kongen i Gerar, bud og hentet Sara.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «hentet Sara» og «tok Sara til seg» dekker וַיִּקַּח etter «sendte bud», og begge er god norsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -176,11 +185,18 @@
     "bookId": 1,
     "chapterId": 20,
     "verseId": 17,
-    "text": "Abraham ba til Gud, og Gud helbredet Abimelek og hans kone og hans tjenestejenter, så de kunne føde barn.",
+    "text": "Abraham ba til Gud, og Gud helbredet Abimelek og hans kone og hans tjenestejenter, så de fikk barn.",
     "versions": [
       {
         "text": "Abraham ba til Gud, og Gud helbredet Abimelek og hans kone og hans slavinner, så de kunne føde barn.",
         "explanation": "Det hebraiske 'amahot' (אמהות) refererer til tjenestejenter/medhjelper i husholdningen, ofte med en mildere konnotasjon enn 'slavinner'. 'Tjenestejenter' er mer presist og passer bedre i norsk kirkelig språkbruk."
+      },
+      {
+        "text": "Abraham ba til Gud, og Gud helbredet Abimelek og hans kone og hans tjenestejenter, så de kunne føde barn.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«så de fikk barn» gjengir וַיֵּלֵדוּ som noe som faktisk skjedde, mens «kunne føde barn» gjør det til en mulighet og passer dårlig når «de» også omfatter Abimelek.",
+        "alternative": false
       }
     ]
   },

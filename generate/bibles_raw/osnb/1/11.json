@@ -9,7 +9,16 @@
     "bookId": 1,
     "chapterId": 11,
     "verseId": 2,
-    "text": "Da de dro fra øst, fant de en slette i landet Sinear og slo seg ned der."
+    "text": "Da de dro østfra, fant de en slette i landet Sinear og slo seg ned der.",
+    "versions": [
+      {
+        "text": "Da de dro fra øst, fant de en slette i landet Sinear og slo seg ned der.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«fra øst» og «østfra» betyr det samme og gjengir begge מִקֶּדֶם på godt norsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -21,7 +30,16 @@
     "bookId": 1,
     "chapterId": 11,
     "verseId": 4,
-    "text": "Så sa de: «Kom, la oss bygge en by med et tårn som når opp til himmelen! La oss gjøre oss et navn, så vi ikke blir spredt ut over hele jorden.»"
+    "text": "Så sa de: «Kom, la oss bygge en by og et tårn som når opp til himmelen, og skaffe oss et navn, så vi ikke blir spredt ut over hele jorden.»",
+    "versions": [
+      {
+        "text": "Så sa de: «Kom, la oss bygge en by med et tårn som når opp til himmelen! La oss gjøre oss et navn, så vi ikke blir spredt ut over hele jorden.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«en by og et tårn» følger sideordningen i grunnteksten, mens «en by med et tårn» gjør tårnet til en del av byen, og «skaffe oss et navn» er bedre norsk enn «gjøre oss et navn».",
+        "alternative": false
+      }
+    ]
   },
   {
     "bookId": 1,
@@ -60,7 +78,7 @@
     "bookId": 1,
     "chapterId": 11,
     "verseId": 7,
-    "text": "Kom, la oss stige ned og forvirre språket deres, så ingen forstår det den andre sier.»",
+    "text": "Kom, la oss stige ned og forvirre språket deres der, så de ikke forstår hverandres språk.»",
     "versions": [
       {
         "text": "Kom, la oss stige ned og forvirre språket deres, så ingen forstår det den andre sier.»",
@@ -73,6 +91,13 @@
         "type": "grammar",
         "severity": "minor",
         "explanation": "Det sto et nytt anførselstegn foran «Kom», enda verset fortsetter Herrens tale fra vers 6. Talen skal bare åpnes én gang.",
+        "alternative": false
+      },
+      {
+        "text": "Kom, la oss stige ned og forvirre språket deres, så ingen forstår det den andre sier.»",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«språket deres der» får med שָׁם, som mangler i «forvirre språket deres», og «hverandres språk» beholder ordet for språk.",
         "alternative": false
       }
     ]
@@ -87,7 +112,16 @@
     "bookId": 1,
     "chapterId": 11,
     "verseId": 9,
-    "text": "Derfor ble den kalt Babel, for der forvirret Herren hele jordens språk, og derfra spredte Herren dem ut over hele jorden."
+    "text": "Derfor fikk byen navnet Babel, for der forvirret Herren hele jordens språk, og derfra spredte Herren dem ut over hele jorden.",
+    "versions": [
+      {
+        "text": "Derfor ble den kalt Babel, for der forvirret Herren hele jordens språk, og derfra spredte Herren dem ut over hele jorden.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«ble den kalt» og «fikk byen navnet» gir samme mening, og «den» viser tydelig til byen i setningen før.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 1,

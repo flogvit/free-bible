@@ -51,11 +51,18 @@
     "bookId": 21,
     "chapterId": 1,
     "verseId": 8,
-    "text": "Alle ting er utmattende, mer enn noen kan utsi. Øyet blir ikke mett av å se, og øret blir ikke fylt av å høre.",
+    "text": "Alle ting er utmattende, ingen kan sette ord på det. Øyet blir ikke mett av å se, og øret blir ikke fylt av å høre.",
     "versions": [
       {
         "text": "Alle ting er utmattende, ingen kan utsi det. Øyet blir ikke mett av å se, og øret blir ikke fylt av å høre.",
         "explanation": "Oversettelsen 'ingen kan utsi det' er litt uklar. Det hebraiske uttrykket betyr at tingene er så utmattende/slitsomme at ingen kan fullt ut beskrive eller uttrykke det. 'Mer enn noen kan utsi' gir bedre flyt og klarhet."
+      },
+      {
+        "text": "Alle ting er utmattende, mer enn noen kan utsi. Øyet blir ikke mett av å se, og øret blir ikke fylt av å høre.",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Ingen kan sette ord på det» gjengir den selvstendige nektelsen i grunnteksten, mens «mer enn noen kan utsi» innfører en sammenligning som ikke står der.",
+        "alternative": false
       }
     ]
   },
@@ -114,7 +121,16 @@
     "bookId": 21,
     "chapterId": 1,
     "verseId": 15,
-    "text": "Det som er kroket, kan ikke rettes, og det som mangler, kan ikke telles."
+    "text": "Det som er kroket, kan ikke bli rett, og det som mangler, kan ikke telles.",
+    "versions": [
+      {
+        "text": "Det som er kroket, kan ikke rettes, og det som mangler, kan ikke telles.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«Kan ikke bli rett» ligger nærmest den intransitive verbformen, men «kan ikke rettes» gir samme mening og står fint parallelt med «kan ikke telles».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 21,

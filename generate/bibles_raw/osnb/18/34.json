@@ -117,7 +117,16 @@
     "bookId": 18,
     "chapterId": 34,
     "verseId": 16,
-    "text": "Hvis du har forstand, så hør dette! Lytt til det jeg sier!"
+    "text": "Hvis du har forstand, så hør dette, lytt til mine ord!",
+    "versions": [
+      {
+        "text": "Hvis du har forstand, så hør dette! Lytt til det jeg sier!",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "Både «mine ord» og «det jeg sier» gjengir uttrykket for talens lyd fritt, men dekkende, og begge er god norsk.",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -161,7 +170,16 @@
     "bookId": 18,
     "chapterId": 34,
     "verseId": 22,
-    "text": "Det finnes ikke mørke eller dødsskygge hvor de som gjør ondt, kan skjule seg."
+    "text": "Det finnes ikke noe mørke, ingen dødsskygge, der de som gjør ondt, kan gjemme seg.",
+    "versions": [
+      {
+        "text": "Det finnes ikke mørke eller dødsskygge hvor de som gjør ondt, kan skjule seg.",
+        "type": "suggestion",
+        "severity": "minor",
+        "explanation": "«ikke noe mørke, ingen dødsskygge» bevarer den gjentatte nektelsen i grunnteksten og er mer naturlig norsk enn «ikke mørke eller dødsskygge».",
+        "alternative": true
+      }
+    ]
   },
   {
     "bookId": 18,
@@ -191,13 +209,20 @@
     "bookId": 18,
     "chapterId": 34,
     "verseId": 26,
-    "text": "Han straffer dem som ugudelige på et sted der alle kan se det,",
+    "text": "Han slår dem som ugudelige, på et sted der alle kan se det,",
     "versions": [
       {
         "text": "Han slår dem for deres ugudelighet på et sted der alle kan se det,",
         "type": "suggestion",
         "severity": "minor",
         "explanation": "'תַּחַת רְשָׁעִים סְפָקָם' betyr bokstavelig 'i stedet for ugudelige slår han dem' eller 'som ugudelige slår/straffer han dem'. 'For deres ugudelighet' er en akseptabel tolkning, men 'som ugudelige' eller 'straffer dem som ugudelige' er nærmere grunnteksten."
+      },
+      {
+        "text": "Han straffer dem som ugudelige på et sted der alle kan se det,",
+        "type": "error",
+        "severity": "major",
+        "explanation": "«Slår» er riktig, men med «Som ugudelige» først kan det leses som om Gud er den ugudelige.",
+        "alternative": false
       }
     ]
   },
