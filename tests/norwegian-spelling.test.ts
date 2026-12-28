@@ -295,7 +295,7 @@ const OSNN_WORDS: Record<string, string> = {
     'judisk': 'jødisk',
     'kaldeane': 'kaldearane',
     'kalderane': 'kaldearane',
-    'kjøttavler': 'kjøtavler',
+    'kjøtavler': 'kjøttavler',
     'komme': 'kome',
     'koparslanken': 'koparslangen',
     'kreterane': 'kretarane',

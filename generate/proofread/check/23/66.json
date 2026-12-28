@@ -1,88 +1,88 @@
 {
- "model": "claude-opus-5-6",
- "at": "2026-12-28T15:27:37.607Z",
- "signature": "8a881b122dd7cd2b",
- "findings": {
-  "nb": [
-   {
-    "verseId": 15,
-    "quote": "gjengjelde i brennende vrede og sin trussel med flammende ild",
-    "replacement": "la sin vrede ramme i brennende harme og sin trussel med flammende ild",
-    "type": "error",
-    "reason": "Objektet «sin vrede» (אַפּוֹ) er falt ut, slik at «og sin trussel» står uten noe ledd å være sideordnet med og setningen ikke henger sammen."
-   },
-   {
-    "verseId": 19,
-    "quote": "Put",
-    "replacement": "Pul",
-    "type": "error",
-    "reason": "Grunnteksten har navnet Pul (פּוּל), ikke Put, som er en lesemåte som følger Septuaginta."
-   },
-   {
-    "text": "nb",
-    "verseId": 15,
-    "quote": "gjengjelde i brennende vrede og sin trussel med flammende ild",
-    "replacement": "gjengjelde i brennende vrede og true med flammende ild",
-    "type": "grammar",
-    "reason": "Setningen henger ikke sammen: «sin trussel» mangler et verb det kan være objekt for."
-   },
-   {
-    "text": "nb",
-    "verseId": 19,
-    "quote": "Put",
-    "replacement": "Pul",
-    "type": "error",
-    "reason": "Grunnteksten har navnet Pul (פּוּל), ikke Put."
-   }
-  ],
-  "nn": [
-   {
-    "verseId": 8,
-    "quote": "eitt augneblink",
-    "replacement": "éin augneblink",
-    "type": "grammar",
-    "reason": "«Augneblink» er hankjønn på nynorsk, så talordet må vera «éin», ikkje «eitt»."
-   },
-   {
-    "text": "nn",
-    "verseId": 8,
-    "quote": "eitt augneblink",
-    "replacement": "éin augneblink",
-    "type": "grammar",
-    "reason": "«Augneblink» er hankjønn i nynorsk, så talordet må vere «éin», ikkje «eitt»."
-   }
-  ]
- },
- "rulings": [
-  {
-   "text": "nb",
-   "verseId": 15,
-   "confirmed": [
-    1
-   ],
-   "verse": "For se, Herren kommer i ild, og hans vogner er som en stormvind. Han kommer for å la sin vrede ramme i brennende harme og sin trussel med flammende ild.",
-   "type": "error",
-   "reason": "I «gjengjelde i brennende vrede og sin trussel med flammende ild» manglet «sin vrede», som grunnteksten har som objekt ved siden av «sin trussel». Derfor hang setningen heller ikke sammen.",
-   "oldDefensible": false
+  "model": "claude-opus-5-6",
+  "at": "2026-12-28T15:27:37.607Z",
+  "signature": "8a881b122dd7cd2b",
+  "findings": {
+    "nb": [
+      {
+        "verseId": 15,
+        "quote": "gjengjelde i brennende vrede og sin trussel med flammende ild",
+        "replacement": "la sin vrede ramme i brennende harme og sin trussel med flammende ild",
+        "type": "error",
+        "reason": "Objektet «sin vrede» (אַפּוֹ) er falt ut, slik at «og sin trussel» står uten noe ledd å være sideordnet med og setningen ikke henger sammen."
+      },
+      {
+        "verseId": 19,
+        "quote": "Put",
+        "replacement": "Pul",
+        "type": "error",
+        "reason": "Grunnteksten har navnet Pul (פּוּל), ikke Put, som er en lesemåte som følger Septuaginta."
+      },
+      {
+        "text": "nb",
+        "verseId": 15,
+        "quote": "gjengjelde i brennende vrede og sin trussel med flammende ild",
+        "replacement": "gjengjelde i brennende vrede og true med flammende ild",
+        "type": "grammar",
+        "reason": "Setningen henger ikke sammen: «sin trussel» mangler et verb det kan være objekt for."
+      },
+      {
+        "text": "nb",
+        "verseId": 19,
+        "quote": "Put",
+        "replacement": "Pul",
+        "type": "error",
+        "reason": "Grunnteksten har navnet Pul (פּוּל), ikke Put."
+      }
+    ],
+    "nn": [
+      {
+        "verseId": 8,
+        "quote": "eitt augneblink",
+        "replacement": "éin augneblink",
+        "type": "grammar",
+        "reason": "«Augneblink» er hankjønn på nynorsk, så talordet må vera «éin», ikkje «eitt»."
+      },
+      {
+        "text": "nn",
+        "verseId": 8,
+        "quote": "eitt augneblink",
+        "replacement": "éin augneblink",
+        "type": "grammar",
+        "reason": "«Augneblink» er hankjønn i nynorsk, så talordet må vere «éin», ikkje «eitt»."
+      }
+    ]
   },
-  {
-   "text": "nn",
-   "verseId": 8,
-   "confirmed": [
-    5,
-    6
-   ],
-   "verse": "Kven har høyrt om slikt? Kven har sett noko liknande? Kan eit land bli fødd på éin dag? Kan eit folk bli fødd på éin augneblink? Men Sion fekk rier og fødde borna sine.",
-   "type": "grammar",
-   "reason": "«Augneblink» er hankjønn på nynorsk, så «eitt augneblink» hadde feil kjønn på talordet. Det skal vera «éin augneblink».",
-   "oldDefensible": false
-  }
- ],
- "refused": [
-  "nb 15: «gjengjelde i brennende vrede og sin trussel med flammende ild» → «gjengjelde i brennende vrede og true med flammende ild»: Setningen henger ikke sammen: «sin trussel» mangler et verb det kan være objekt for.",
-  "nb 19: «Put» → «Pul»: Grunnteksten har navnet Pul (פּוּל), ikke Put, som er en lesemåte som følger Septuaginta.",
-  "nb 19: «Put» → «Pul»: Grunnteksten har navnet Pul (פּוּל), ikke Put."
- ],
- "appliedAt": "2026-12-28T15:27:37.608Z",
- "appliedSignature": "8bcfb092606bf44a"
+  "rulings": [
+    {
+      "text": "nb",
+      "verseId": 15,
+      "confirmed": [
+        1
+      ],
+      "verse": "For se, Herren kommer i ild, og hans vogner er som en stormvind. Han kommer for å la sin vrede ramme i brennende harme og sin trussel med flammende ild.",
+      "type": "error",
+      "reason": "I «gjengjelde i brennende vrede og sin trussel med flammende ild» manglet «sin vrede», som grunnteksten har som objekt ved siden av «sin trussel». Derfor hang setningen heller ikke sammen.",
+      "oldDefensible": false
+    },
+    {
+      "text": "nn",
+      "verseId": 8,
+      "confirmed": [
+        5,
+        6
+      ],
+      "verse": "Kven har høyrt om slikt? Kven har sett noko liknande? Kan eit land bli fødd på éin dag? Kan eit folk bli fødd på éin augneblink? Men Sion fekk rier og fødde borna sine.",
+      "type": "grammar",
+      "reason": "«Augneblink» er hankjønn på nynorsk, så «eitt augneblink» hadde feil kjønn på talordet. Det skal vera «éin augneblink».",
+      "oldDefensible": false
+    }
+  ],
+  "refused": [
+    "nb 15: «gjengjelde i brennende vrede og sin trussel med flammende ild» → «gjengjelde i brennende vrede og true med flammende ild»: Setningen henger ikke sammen: «sin trussel» mangler et verb det kan være objekt for.",
+    "nb 19: «Put» → «Pul»: Grunnteksten har navnet Pul (פּוּל), ikke Put, som er en lesemåte som følger Septuaginta.",
+    "nb 19: «Put» → «Pul»: Grunnteksten har navnet Pul (פּוּל), ikke Put."
+  ],
+  "appliedAt": "2026-12-28T15:27:37.608Z",
+  "appliedSignature": "152581cb5c607f88"
 }

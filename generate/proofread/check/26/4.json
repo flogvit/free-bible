@@ -1,99 +1,99 @@
 {
- "model": "claude-opus-5-6",
- "at": "2026-12-28T15:35:30.831Z",
- "signature": "456f85c7daac7c36",
- "findings": {
-  "nb": [
-   {
-    "text": "nb",
-    "verseId": 2,
-    "quote": "still opp leire mot den",
-    "replacement": "still opp leirer mot den",
-    "type": "grammar",
-    "reason": "Ubestemt flertall av «leir» er «leirer»; «leire» er en jordart."
-   }
+  "model": "claude-opus-5-6",
+  "at": "2026-12-28T15:35:30.831Z",
+  "signature": "456f85c7daac7c36",
+  "findings": {
+    "nb": [
+      {
+        "text": "nb",
+        "verseId": 2,
+        "quote": "still opp leire mot den",
+        "replacement": "still opp leirer mot den",
+        "type": "grammar",
+        "reason": "Ubestemt flertall av «leir» er «leirer»; «leire» er en jordart."
+      }
+    ],
+    "nn": [
+      {
+        "verseId": 5,
+        "quote": "Eg har lagt skulda deira på deg i eit tal av dagar",
+        "replacement": "Eg har gjort skuldåra deira om til eit tal av dagar for deg",
+        "type": "error",
+        "reason": "Grunnteksten seier «åra med skulda deira»; ordet «år» er utelate, så omrekninga frå år til dagar fell bort."
+      },
+      {
+        "verseId": 7,
+        "quote": "profetere",
+        "replacement": "profetera",
+        "type": "grammar",
+        "reason": "Teksten bruker elles a-infinitiv (venda, bera, eta), og e-infinitiven her bryt med kravet om konsekvent infinitivsending."
+      },
+      {
+        "text": "nn",
+        "verseId": 5,
+        "quote": "Eg har lagt skulda deira på deg i eit tal av dagar",
+        "replacement": "Eg har fastsett skuldåra deira for deg til eit tal dagar",
+        "type": "error",
+        "reason": "Grunnteksten har «skuldåra deira» (שְׁנֵי עֲוֺנָם), men åra som blir rekna om til dagar, er utelatne."
+      },
+      {
+        "text": "nn",
+        "verseId": 7,
+        "quote": "profetere",
+        "replacement": "profetera",
+        "type": "grammar",
+        "reason": "Teksten bruker a-infinitiv (venda, bera, eta), så infinitiven må heita «profetera»."
+      },
+      {
+        "text": "nn",
+        "verseId": 15,
+        "quote": "over det",
+        "replacement": "over henne",
+        "type": "grammar",
+        "reason": "«Kumøkk» er hokjønn på nynorsk, så pronomenet må vera «henne» (eller «ho»), ikkje «det»."
+      }
+    ]
+  },
+  "rulings": [
+    {
+      "text": "nb",
+      "verseId": 2,
+      "confirmed": [
+        1
+      ],
+      "verse": "Legg beleiringsverk mot den, bygg et beleiringstårn mot den, kast opp en rampe mot den, still opp leirer mot den og sett stormbukker opp mot den rundt omkring.",
+      "type": "grammar",
+      "reason": "«Leire» er en jordart og ikke flertall av «leir». Flertallsformen er «leirer».",
+      "oldDefensible": false
+    },
+    {
+      "text": "nn",
+      "verseId": 5,
+      "confirmed": [
+        2,
+        3
+      ],
+      "verse": "Eg har fastsett skuldåra deira for deg til eit tal dagar: tre hundre og nitti dagar. Så lenge skal du bera skulda til Israels hus.",
+      "type": "error",
+      "reason": "Grunnteksten talar om åra med skuld, som blir rekna om til dagar. I «Eg har lagt skulda deira på deg i eit tal av dagar» var åra utelatne.",
+      "oldDefensible": false
+    },
+    {
+      "text": "nn",
+      "verseId": 15,
+      "confirmed": [
+        6
+      ],
+      "verse": "Då sa han til meg: «Sjå, eg lèt deg bruka kumøkk i staden for menneskeekskrement, og du kan baka brødet ditt over kumøkka.»",
+      "type": "grammar",
+      "reason": "«Kumøkk» er hokjønn, så «det» i «over det» samsvara ikkje og kunne lesast som om det viste til «menneskeekskrement». No står det tydeleg at brødet skal bakast over kumøkka.",
+      "oldDefensible": false
+    }
   ],
-  "nn": [
-   {
-    "verseId": 5,
-    "quote": "Eg har lagt skulda deira på deg i eit tal av dagar",
-    "replacement": "Eg har gjort skuldåra deira om til eit tal av dagar for deg",
-    "type": "error",
-    "reason": "Grunnteksten seier «åra med skulda deira»; ordet «år» er utelate, så omrekninga frå år til dagar fell bort."
-   },
-   {
-    "verseId": 7,
-    "quote": "profetere",
-    "replacement": "profetera",
-    "type": "grammar",
-    "reason": "Teksten bruker elles a-infinitiv (venda, bera, eta), og e-infinitiven her bryt med kravet om konsekvent infinitivsending."
-   },
-   {
-    "text": "nn",
-    "verseId": 5,
-    "quote": "Eg har lagt skulda deira på deg i eit tal av dagar",
-    "replacement": "Eg har fastsett skuldåra deira for deg til eit tal dagar",
-    "type": "error",
-    "reason": "Grunnteksten har «skuldåra deira» (שְׁנֵי עֲוֺנָם), men åra som blir rekna om til dagar, er utelatne."
-   },
-   {
-    "text": "nn",
-    "verseId": 7,
-    "quote": "profetere",
-    "replacement": "profetera",
-    "type": "grammar",
-    "reason": "Teksten bruker a-infinitiv (venda, bera, eta), så infinitiven må heita «profetera»."
-   },
-   {
-    "text": "nn",
-    "verseId": 15,
-    "quote": "over det",
-    "replacement": "over henne",
-    "type": "grammar",
-    "reason": "«Kumøkk» er hokjønn på nynorsk, så pronomenet må vera «henne» (eller «ho»), ikkje «det»."
-   }
-  ]
- },
- "rulings": [
-  {
-   "text": "nb",
-   "verseId": 2,
-   "confirmed": [
-    1
-   ],
-   "verse": "Legg beleiringsverk mot den, bygg et beleiringstårn mot den, kast opp en rampe mot den, still opp leirer mot den og sett stormbukker opp mot den rundt omkring.",
-   "type": "grammar",
-   "reason": "«Leire» er en jordart og ikke flertall av «leir». Flertallsformen er «leirer».",
-   "oldDefensible": false
-  },
-  {
-   "text": "nn",
-   "verseId": 5,
-   "confirmed": [
-    2,
-    3
-   ],
-   "verse": "Eg har fastsett skuldåra deira for deg til eit tal dagar: tre hundre og nitti dagar. Så lenge skal du bera skulda til Israels hus.",
-   "type": "error",
-   "reason": "Grunnteksten talar om åra med skuld, som blir rekna om til dagar. I «Eg har lagt skulda deira på deg i eit tal av dagar» var åra utelatne.",
-   "oldDefensible": false
-  },
-  {
-   "text": "nn",
-   "verseId": 15,
-   "confirmed": [
-    6
-   ],
-   "verse": "Då sa han til meg: «Sjå, eg lèt deg bruka kumøkk i staden for menneskeekskrement, og du kan baka brødet ditt over kumøkka.»",
-   "type": "grammar",
-   "reason": "«Kumøkk» er hokjønn, så «det» i «over det» samsvara ikkje og kunne lesast som om det viste til «menneskeekskrement». No står det tydeleg at brødet skal bakast over kumøkka.",
-   "oldDefensible": false
-  }
- ],
- "refused": [
-  "nn 7: «profetere» → «profetera»: Teksten bruker elles a-infinitiv (venda, bera, eta), og e-infinitiven her bryt med kravet om konsekvent infinitivsending.",
-  "nn 7: «profetere» → «profetera»: Teksten bruker a-infinitiv (venda, bera, eta), så infinitiven må heita «profetera»."
- ],
- "appliedAt": "2026-12-28T15:35:30.832Z",
- "appliedSignature": "ec73b6c625bcf637"
+  "refused": [
+    "nn 7: «profetere» → «profetera»: Teksten bruker elles a-infinitiv (venda, bera, eta), og e-infinitiven her bryt med kravet om konsekvent infinitivsending.",
+    "nn 7: «profetere» → «profetera»: Teksten bruker a-infinitiv (venda, bera, eta), så infinitiven må heita «profetera»."
+  ],
+  "appliedAt": "2026-12-28T15:35:30.832Z",
+  "appliedSignature": "9f635d4219f876bc"
 }

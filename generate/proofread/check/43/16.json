@@ -1,90 +1,90 @@
 {
- "model": "claude-opus-5-6",
- "at": "2026-12-28T15:58:07.537Z",
- "signature": "bb8f7340e5dfa885",
- "findings": {
-  "nb": [
-   {
-    "verseId": 8,
-    "quote": "om dom.",
-    "replacement": "om dom:",
-    "type": "grammar",
-    "reason": "Setningen fortsetter med liten forbokstav i vers 9–11, så det skal stå kolon og ikke punktum."
-   },
-   {
-    "verseId": 16,
-    "quote": "skal dere se meg.",
-    "replacement": "skal dere se meg.»",
-    "type": "grammar",
-    "reason": "Jesu tale slutter her før fortellerteksten i vers 17, men det avsluttende anførselstegnet mangler."
-   },
-   {
-    "text": "nb",
-    "verseId": 16,
-    "quote": "skal dere se meg.",
-    "replacement": "skal dere se meg.»",
-    "type": "grammar",
-    "reason": "Avsluttende anførselstegn mangler: Jesu tale slutter her, før fortelleren tar over i vers 17."
-   }
+  "model": "claude-opus-5-6",
+  "at": "2026-12-28T15:58:07.537Z",
+  "signature": "bb8f7340e5dfa885",
+  "findings": {
+    "nb": [
+      {
+        "verseId": 8,
+        "quote": "om dom.",
+        "replacement": "om dom:",
+        "type": "grammar",
+        "reason": "Setningen fortsetter med liten forbokstav i vers 9–11, så det skal stå kolon og ikke punktum."
+      },
+      {
+        "verseId": 16,
+        "quote": "skal dere se meg.",
+        "replacement": "skal dere se meg.»",
+        "type": "grammar",
+        "reason": "Jesu tale slutter her før fortellerteksten i vers 17, men det avsluttende anførselstegnet mangler."
+      },
+      {
+        "text": "nb",
+        "verseId": 16,
+        "quote": "skal dere se meg.",
+        "replacement": "skal dere se meg.»",
+        "type": "grammar",
+        "reason": "Avsluttende anførselstegn mangler: Jesu tale slutter her, før fortelleren tar over i vers 17."
+      }
+    ],
+    "nn": [
+      {
+        "text": "nn",
+        "verseId": 16,
+        "quote": "skal de sjå meg.",
+        "replacement": "skal de sjå meg.»",
+        "type": "grammar",
+        "reason": "Avsluttende anførselstegn mangler: Jesu tale slutter her, før fortelleren tar over i vers 17."
+      },
+      {
+        "text": "nn",
+        "verseId": 23,
+        "quote": "Alt de bed Faderen om i mitt namn, skal han gje dykk.",
+        "replacement": "Alt de bed Faderen om, skal han gje dykk i mitt namn.",
+        "type": "error",
+        "reason": "I grunnteksten som er oppgitt, hører «i mitt namn» til at Faderen gir (δώσει ὑμῖν ἐν τῷ ὀνόματί μου), ikke til at disiplene ber."
+      }
+    ]
+  },
+  "rulings": [
+    {
+      "text": "nb",
+      "verseId": 8,
+      "confirmed": [
+        1
+      ],
+      "verse": "Og når han kommer, skal han overbevise verden om synd, om rettferdighet og om dom:",
+      "type": "grammar",
+      "reason": "Det sto punktum etter «om dom.», enda setningen fortsetter med liten forbokstav i vers 9–11. Der blir de tre leddene forklart, og derfor skal det stå kolon.",
+      "oldDefensible": false
+    },
+    {
+      "text": "nb",
+      "verseId": 16,
+      "confirmed": [
+        2,
+        3
+      ],
+      "verse": "Om en liten stund ser dere meg ikke lenger, og igjen om en liten stund skal dere se meg.»",
+      "type": "grammar",
+      "reason": "Det manglet anførselstegn etter «skal dere se meg.». Jesu tale slutter her, før fortelleren tar over i vers 17.",
+      "oldDefensible": false
+    },
+    {
+      "text": "nn",
+      "verseId": 16,
+      "confirmed": [
+        4
+      ],
+      "verse": "Om ei lita stund ser de meg ikkje lenger, og om endå ei lita stund skal de sjå meg.»",
+      "type": "grammar",
+      "reason": "Det mangla hermeteikn etter «skal de sjå meg.». Talen til Jesus sluttar her, før forteljaren tek over i vers 17.",
+      "oldDefensible": false
+    }
   ],
-  "nn": [
-   {
-    "text": "nn",
-    "verseId": 16,
-    "quote": "skal de sjå meg.",
-    "replacement": "skal de sjå meg.»",
-    "type": "grammar",
-    "reason": "Avsluttende anførselstegn mangler: Jesu tale slutter her, før fortelleren tar over i vers 17."
-   },
-   {
-    "text": "nn",
-    "verseId": 23,
-    "quote": "Alt de bed Faderen om i mitt namn, skal han gje dykk.",
-    "replacement": "Alt de bed Faderen om, skal han gje dykk i mitt namn.",
-    "type": "error",
-    "reason": "I grunnteksten som er oppgitt, hører «i mitt namn» til at Faderen gir (δώσει ὑμῖν ἐν τῷ ὀνόματί μου), ikke til at disiplene ber."
-   }
-  ]
- },
- "rulings": [
-  {
-   "text": "nb",
-   "verseId": 8,
-   "confirmed": [
-    1
-   ],
-   "verse": "Og når han kommer, skal han overbevise verden om synd, om rettferdighet og om dom:",
-   "type": "grammar",
-   "reason": "Det sto punktum etter «om dom.», enda setningen fortsetter med liten forbokstav i vers 9–11. Der blir de tre leddene forklart, og derfor skal det stå kolon.",
-   "oldDefensible": false
-  },
-  {
-   "text": "nb",
-   "verseId": 16,
-   "confirmed": [
-    2,
-    3
-   ],
-   "verse": "Om en liten stund ser dere meg ikke lenger, og igjen om en liten stund skal dere se meg.»",
-   "type": "grammar",
-   "reason": "Det manglet anførselstegn etter «skal dere se meg.». Jesu tale slutter her, før fortelleren tar over i vers 17.",
-   "oldDefensible": false
-  },
-  {
-   "text": "nn",
-   "verseId": 16,
-   "confirmed": [
-    4
-   ],
-   "verse": "Om ei lita stund ser de meg ikkje lenger, og om endå ei lita stund skal de sjå meg.»",
-   "type": "grammar",
-   "reason": "Det mangla hermeteikn etter «skal de sjå meg.». Talen til Jesus sluttar her, før forteljaren tek over i vers 17.",
-   "oldDefensible": false
-  }
- ],
- "refused": [
-  "nn 23: «Alt de bed Faderen om i mitt namn, skal han gje dykk.» → «Alt de bed Faderen om, skal han gje dykk i mitt namn.»: I grunnteksten som er oppgitt, hører «i mitt namn» til at Faderen gir (δώσει ὑμῖν ἐν τῷ ὀνόματί μου), ikke til at disiplene ber."
- ],
- "appliedAt": "2026-12-28T15:58:07.571Z",
- "appliedSignature": "820bdac528c96a95"
+  "refused": [
+    "nn 23: «Alt de bed Faderen om i mitt namn, skal han gje dykk.» → «Alt de bed Faderen om, skal han gje dykk i mitt namn.»: I grunnteksten som er oppgitt, hører «i mitt namn» til at Faderen gir (δώσει ὑμῖν ἐν τῷ ὀνόματί μου), ikke til at disiplene ber."
+  ],
+  "appliedAt": "2026-12-28T15:58:07.571Z",
+  "appliedSignature": "9958cd56c6c4a28e"
 }

@@ -1,72 +1,72 @@
 {
- "model": "claude-opus-5-6",
- "at": "2026-12-28T14:46:30.773Z",
- "signature": "08e1b305184e9d76",
- "findings": {
-  "nb": [
-   {
-    "text": "nb",
-    "verseId": 2,
-    "quote": "i sin sal i Samaria",
-    "replacement": "i sitt takkammer i Samaria",
-    "type": "error",
-    "reason": "Grunnteksten har «alijja», rommet oppe under taket; «sal» utelater at han falt fra et øvre rom."
-   },
-   {
-    "text": "nb",
-    "verseId": 18,
-    "quote": "er skrevet i krønikeboken for Israels konger.",
-    "replacement": "er ikke det skrevet i krønikeboken for Israels konger?",
-    "type": "error",
-    "reason": "Grunnteksten har et retorisk spørsmål («er de ikke skrevet …?»), men det er gjort om til en påstand."
-   }
+  "model": "claude-opus-5-6",
+  "at": "2026-12-28T14:46:30.773Z",
+  "signature": "08e1b305184e9d76",
+  "findings": {
+    "nb": [
+      {
+        "text": "nb",
+        "verseId": 2,
+        "quote": "i sin sal i Samaria",
+        "replacement": "i sitt takkammer i Samaria",
+        "type": "error",
+        "reason": "Grunnteksten har «alijja», rommet oppe under taket; «sal» utelater at han falt fra et øvre rom."
+      },
+      {
+        "text": "nb",
+        "verseId": 18,
+        "quote": "er skrevet i krønikeboken for Israels konger.",
+        "replacement": "er ikke det skrevet i krønikeboken for Israels konger?",
+        "type": "error",
+        "reason": "Grunnteksten har et retorisk spørsmål («er de ikke skrevet …?»), men det er gjort om til en påstand."
+      }
+    ],
+    "nn": [
+      {
+        "text": "nn",
+        "verseId": 13,
+        "quote": "dyrebart i dine auge!»",
+        "replacement": "dyrebart i dine auge!",
+        "type": "grammar",
+        "reason": "Sitatet blir lukket for tidlig; talen fortsetter i vers 14, der sluttegnet står uten noe nytt åpningstegn."
+      },
+      {
+        "text": "nn",
+        "verseId": 14,
+        "quote": "og mennene deira",
+        "replacement": "og dei femti mennene deira",
+        "type": "error",
+        "reason": "Tallet femti om mennene er utelatt; grunnteksten har «og femtiflokkene deres»."
+      },
+      {
+        "text": "nn",
+        "verseId": 18,
+        "quote": "er skrive i krønikeboka til kongane i Israel.",
+        "replacement": "er ikkje det skrive i krønikeboka til kongane i Israel?",
+        "type": "error",
+        "reason": "Grunnteksten har et retorisk spørsmål («er de ikke skrevet …?»), men det er gjort om til en påstand."
+      }
+    ]
+  },
+  "rulings": [
+    {
+      "text": "nn",
+      "verseId": 13,
+      "confirmed": [
+        3
+      ],
+      "verse": "Kongen sende ein tredje høvedsmann over femti med dei femti mennene sine. Den tredje høvedsmannen gjekk opp, og då han kom fram, fall han på kne framfor Elia og bad han og sa: «Gudsmann, lat livet mitt og livet til desse femti tenarane dine vera dyrebart i dine auge!",
+      "type": "grammar",
+      "reason": "Sluttteiknet etter «dyrebart i dine auge!» lukka sitatet for tidleg. Høvedsmannen talar vidare i vers 14, og talen blir først avslutta der.",
+      "oldDefensible": false
+    }
   ],
-  "nn": [
-   {
-    "text": "nn",
-    "verseId": 13,
-    "quote": "dyrebart i dine auge!»",
-    "replacement": "dyrebart i dine auge!",
-    "type": "grammar",
-    "reason": "Sitatet blir lukket for tidlig; talen fortsetter i vers 14, der sluttegnet står uten noe nytt åpningstegn."
-   },
-   {
-    "text": "nn",
-    "verseId": 14,
-    "quote": "og mennene deira",
-    "replacement": "og dei femti mennene deira",
-    "type": "error",
-    "reason": "Tallet femti om mennene er utelatt; grunnteksten har «og femtiflokkene deres»."
-   },
-   {
-    "text": "nn",
-    "verseId": 18,
-    "quote": "er skrive i krønikeboka til kongane i Israel.",
-    "replacement": "er ikkje det skrive i krønikeboka til kongane i Israel?",
-    "type": "error",
-    "reason": "Grunnteksten har et retorisk spørsmål («er de ikke skrevet …?»), men det er gjort om til en påstand."
-   }
-  ]
- },
- "rulings": [
-  {
-   "text": "nn",
-   "verseId": 13,
-   "confirmed": [
-    3
-   ],
-   "verse": "Kongen sende ein tredje høvedsmann over femti med dei femti mennene sine. Den tredje høvedsmannen gjekk opp, og då han kom fram, fall han på kne framfor Elia og bad han og sa: «Gudsmann, lat livet mitt og livet til desse femti tenarane dine vera dyrebart i dine auge!",
-   "type": "grammar",
-   "reason": "Sluttteiknet etter «dyrebart i dine auge!» lukka sitatet for tidleg. Høvedsmannen talar vidare i vers 14, og talen blir først avslutta der.",
-   "oldDefensible": false
-  }
- ],
- "refused": [
-  "nb 2: «i sin sal i Samaria» → «i sitt takkammer i Samaria»: Grunnteksten har «alijja», rommet oppe under taket; «sal» utelater at han falt fra et øvre rom.",
-  "nb 18: «er skrevet i krønikeboken for Israels konger.» → «er ikke det skrevet i krønikeboken for Israels konger?»: Grunnteksten har et retorisk spørsmål («er de ikke skrevet …?»), men det er gjort om til en påstand.",
-  "nn 14: «og mennene deira» → «og dei femti mennene deira»: Tallet femti om mennene er utelatt; grunnteksten har «og femtiflokkene deres».",
-  "nn 18: «er skrive i krønikeboka til kongane i Israel.» → «er ikkje det skrive i krønikeboka til kongane i Israel?»: Grunnteksten har et retorisk spørsmål («er de ikke skrevet …?»), men det er gjort om til en påstand."
- ],
- "appliedAt": "2026-12-28T14:46:30.774Z",
- "appliedSignature": "08e1b305184e9d76"
+  "refused": [
+    "nb 2: «i sin sal i Samaria» → «i sitt takkammer i Samaria»: Grunnteksten har «alijja», rommet oppe under taket; «sal» utelater at han falt fra et øvre rom.",
+    "nb 18: «er skrevet i krønikeboken for Israels konger.» → «er ikke det skrevet i krønikeboken for Israels konger?»: Grunnteksten har et retorisk spørsmål («er de ikke skrevet …?»), men det er gjort om til en påstand.",
+    "nn 14: «og mennene deira» → «og dei femti mennene deira»: Tallet femti om mennene er utelatt; grunnteksten har «og femtiflokkene deres».",
+    "nn 18: «er skrive i krønikeboka til kongane i Israel.» → «er ikkje det skrive i krønikeboka til kongane i Israel?»: Grunnteksten har et retorisk spørsmål («er de ikke skrevet …?»), men det er gjort om til en påstand."
+  ],
+  "appliedAt": "2026-12-28T14:46:30.774Z",
+  "appliedSignature": "513e3b7264f52b14"
 }

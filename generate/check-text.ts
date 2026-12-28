@@ -43,7 +43,7 @@ const LANGUAGE: Record<Lang, string> = {nb: 'Norwegian bokmål', nn: 'Norwegian 
 interface Record_ {model: string; at: string; signature: string; findings: Partial<Record<Lang, Finding[]>>; rulings: Ruling[]; refused: string[]; appliedAt?: string; appliedSignature?: string}
 
 const read = (t: string, b: number, c: number): TextVerse[] => JSON.parse(fs.readFileSync(path.join(RAW, t, `${b}`, `${c}.json`), 'utf8'));
-const signature = (...texts: TextVerse[][]) => createHash('sha256').update(JSON.stringify(texts.map(vs => vs.map(v => [v.verseId, v.text])))).digest('hex').slice(0, 16);
+export const signature = (...texts: TextVerse[][]) => createHash('sha256').update(JSON.stringify(texts.map(vs => vs.map(v => [v.verseId, v.text])))).digest('hex').slice(0, 16);
 
 /** form → what Norsk Ordbank says of it: the valid entries only. */
 const bank: Record<'nb' | 'nn', Map<string, Set<string>>> = {nb: new Map(), nn: new Map()};
