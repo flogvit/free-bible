@@ -11,8 +11,8 @@ import path from 'path';
 const ROOT = path.join(import.meta.dir, '..', 'generate');
 const filesOf = (dir: string) => fs.existsSync(dir)
     ? (fs.readdirSync(dir, {recursive: true}) as string[]).filter((f) => /\.(json|md|txt)$/.test(f) && !path.basename(f).startsWith('.')).sort() : [];
-/** `references` and the texts nobody sees are not translated. */
-const KINDS = fs.readdirSync(ROOT).filter((k) => fs.existsSync(path.join(ROOT, k, 'nn')) && fs.existsSync(path.join(ROOT, k, 'nb')));
+/** What the site does not read is not translated. */
+const KINDS = [...fs.readdirSync(ROOT), 'word4word/sblgnt', 'word4word/tanach'].filter((k) => fs.existsSync(path.join(ROOT, k, 'nn')) && fs.existsSync(path.join(ROOT, k, 'nb')));
 
 /** The site reads these in one language at a time. */
 const WHOLE = ['timeline', 'daily_verse', 'reading_plans', 'gospel_parallels', 'prophecies'];

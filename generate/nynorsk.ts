@@ -140,6 +140,9 @@ const KINDS: Record<string, Kind> = {
     chapter_context: {what: 'bakgrunn til kapittel i Bibelen'},
     verse_prayer: {what: 'bøner til bibelvers'},
     verse_sermon: {what: 'korte preiker til bibelvers'},
+    references: {what: 'korte forklaringar på korleis eit bibelvers heng saman med eit anna', fields: /^references\.0\.text$/},
+    'word4word/sblgnt': {what: 'forklaringar av dei greske orda i eit bibelvers', fields: /^0\.words\.0\.explanation$/},
+    'word4word/tanach': {what: 'forklaringar av dei hebraiske orda i eit bibelvers', fields: /^0\.words\.0\.explanation$/},
 };
 
 /** A text can be a part of a file: `keys` are its texts, `near` the verses it is about. */
@@ -159,12 +162,13 @@ function withLeaves(o: unknown, t: Texts, at = ''): unknown {
 }
 /** The verses a file is about: those it points to, and the chapter in its name. */
 function versesOf(file: string, o: unknown): string[] {
-    const out = new Set<string>(), chapter = /(?:^|\/)(\d+)-(\d+)\.(md|json)$/.exec(file), verse = /^(\d+)-(\d+)-(\d+)\.txt$/.exec(file);
-    if (verse) out.add(verse.slice(1).join(':'));
+    const out = new Set<string>(), chapter = /(?:^|\/)(\d+)-(\d+)\.(md|json)$/.exec(file), verse = /^(\d+)[-/](\d+)[-/](\d+)\.(txt|json)$/.exec(file);
+    if (verse) out.add(verse.slice(1, 4).join(':'));
     if (chapter) for (const k of osnb.keys()) if (k.startsWith(`${chapter[1]}:${chapter[2]}:`)) out.add(k);
     (function walk(x: unknown): void {
         if (!x || typeof x !== 'object') return;
-        const v = x as {bookId?: number; chapter?: number; verses?: number[]};
+        const v = x as {bookId?: number; chapter?: number; verses?: number[]; chapterId?: number; fromVerseId?: number; toVerseId?: number};
+        if (v.bookId && v.chapterId && v.fromVerseId) for (let n = v.fromVerseId; n <= Math.min(v.toVerseId ?? n, v.fromVerseId + 5); n++) out.add(`${v.bookId}:${v.chapterId}:${n}`);
         if (v.bookId && v.chapter && Array.isArray(v.verses)) for (const n of v.verses) out.add(`${v.bookId}:${v.chapter}:${n}`);
         Object.values(x).forEach(walk);
     })(o);
@@ -355,9 +359,11 @@ async function main() {
     }));
     // Into generate/, and what is left for a person to look at.
     const todo: Record<string, unknown> = {};
+    const partsOf = new Map<string, Item[]>();
+    for (const p of all) partsOf.set(p.file, [...(partsOf.get(p.file) ?? []), p]);
     let written = 0;
     for (const file of files) {
-        const texts: Texts = {}, parts = all.filter((p) => p.file === file);
+        const texts: Texts = {}, parts = partsOf.get(file) ?? [];
         for (const p of parts) {
             if (!fs.existsSync(kept(p.id))) continue;
             const d = read(kept(p.id)), t = d.texts as Texts, wrong = stillWrong(p, d);
