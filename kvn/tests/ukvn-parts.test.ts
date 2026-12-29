@@ -75,6 +75,9 @@ const READ: Array<[id: string, book: number, own: string, osnb: string]> = [
   ['cadman', 19, '118:17', '118:18'], ['ta_irv', 19, '127:4', '127:3'], ['coverdale', 19, '31:15', '31:14'], ['coverdale', 19, '69:20', '69:20'],
   ['coverdale', 19, '71:12', '71:14'], ['coverdale', 19, '78:60', '78:59'], ['coverdale', 19, '89:20', '89:20'], ['coverdale', 19, '109:10', '109:11'],
   ['coverdale', 19, '139:8', '139:9'], ['coverdale', 19, '146:4', '146:5'], ['coverdale', 19, '72:18', '72:17'],
+  // Coverdale prints no titles: the title's verse in osnb stays empty.
+  ['coverdale', 19, '18:1', '18:2+18:3'], ['coverdale', 19, '31:1', '31:2'], ['coverdale', 19, '63:2', '63:2'],
+  ['coverdale', 19, '81:1', '81:2'], ['coverdale', 19, '142:1', '142:2+142:3'],
   ['norwegian1921', 19, '3:2', '3:2'], ['norwegian1921', 18, '40:1', '40:6'],
 ];
 
