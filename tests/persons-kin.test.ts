@@ -15,8 +15,6 @@ const TWO_READINGS = [
     'pedaja > serubabel', // 1 Chronicles 3:19, and Ezra 3:2
     'admin > amminadab', // Luke 3:33, and Ruth 4:19
     'ner-kisjs-far-farfar-til-kong-saul > kisj', // 1 Chronicles 8:33, and 1 Samuel 9:1
-    'mahol > etan', // 1 Kings 5:11, and 1 Chronicles 2:6
-    'mikaja-uriels-datter > abia', // 2 Chronicles 13:2, and 11:20
 ];
 
 for (const lang of ['nb', 'en']) {
