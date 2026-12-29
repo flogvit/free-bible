@@ -51,8 +51,3 @@ run the script again: it writes the files in `generate/` from there.
 ## When a text is changed in bokmål
 
 Delete `~/.cache/flogvit-nynorsk/<kind>/<id>.json` and run the script with the kind.
-
-## Not book_context and chapter_context yet
-The bokmål of these has source criticism in it («moderne forskning», the documentary
-hypothesis). That is not how we write about the Bible. The bokmål is written anew first;
-then they are translated like the others.
