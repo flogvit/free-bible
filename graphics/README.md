@@ -11,6 +11,7 @@ them, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit:
 | `covers/` | one for each of the 66 books | `01-genesis.svg` |
 | `chapters/` | one for each chapter that has its own | `01-genesis/002.svg` |
 | `people/` | the people of the Bible | the id in `generate/persons/` |
+| `themes/` | one for each theme | the id in `generate/themes/` |
 | `things/` | the single things the chapters are put together from | `anchor.svg` |
 | `figures/` | figures that explain a text, in eight languages | `camp/en.svg` |
 | `sky/` | the town under the sky, for each light and time of the church year | `sky-star-night.svg` |
