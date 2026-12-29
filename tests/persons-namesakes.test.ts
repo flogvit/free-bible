@@ -26,7 +26,6 @@ const MATT_1 = [
     'serubabel', 'abiud', 'eljakim-abiuds-sonn', 'asor-eljakims-sonn',
     'sadok-asors-sonn', 'akim', 'eliud', 'eleasar-jesu-forfader', 'matthan',
     'jakob-jesu-bestefar', 'josef-marias-mann', 'maria-jesu-mor', 'jesus',
-    'immanuel',
 ].sort();
 
 function personsIn(lang: string, bookId: number, chapterId: number): string[] {
