@@ -211,7 +211,7 @@ Known stale, do not trust without reading:
 - `generate/word4word/` is only correct for `tanach` and `sblgnt`. The `osnb1` directory
   was wrong and was deleted.
 
-`kvn/scripts/build-osnb-mapping.ts` was **deleted** 2026-07-31 (#58). The warning here
+`kvn/scripts/build-osnb-mapping.ts` was **deleted** 2026-07-31 (#58). The warning here <!-- dux-drift: ignore -->
 understated it: it did not produce an identity mapping, it wrote a different *schema*
 entirely — `books[book][chapter] = {max, missing}` instead of the `map: [...]` entry list
 `UkvnMapper` reads — so running it would have made every osnb lookup fail, not merely
@@ -263,7 +263,7 @@ the valuable class: Hebrew morphology, cross-verse term consistency. Determinist
   could tell a program from a measurement.
 
   **The scripts themselves stay at `generate/<name>.ts`** — not moved down into
-  `generate/scripts/`. That path is the interface: 274 `bun generate/…` command
+  `generate/scripts/`. That path is the interface: 274 `bun generate/…` command <!-- dux-drift: ignore -->
   lines — 39 in the docs, 235 in the scripts' own `--help` examples, which is
   what an operator actually pastes — and 149 `__dirname`-relative data paths
   across 39 scripts that would each need a `..` added. A missed one does

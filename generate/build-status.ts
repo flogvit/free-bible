@@ -222,7 +222,7 @@ function poster(): Post[] {
             mål: () => ({har: tellFiler('word4word/tanach') + tellFiler('word4word/sblgnt'), av: antallVers}),
             enhet: 'verses',
             motor: 'Claude (costs money)',
-            kommando: ['bun generate/word4word.ts tanach --ot', 'bun generate/word4word.ts sblgnt --nt'],
+            kommando: ['bun generate/word4word-fill.ts --list   # verses without all their words', 'bun generate/word4word-fill.ts          # explain them, on the Gemini subscription'],
             merk: 'Only `tanach` and `sblgnt` are correct sources here; older output from other '
                 + 'translations was wrong and was deleted.',
         },
@@ -234,6 +234,7 @@ function poster(): Post[] {
             enhet: 'chapters',
             motor: 'local model',
             kommando: [
+                'bun generate/important-words-chapter.ts --gemini   # the subscription, bokmål and English at once',
                 'bun generate/important-words-chapter.ts --local',
                 'bun generate/important-words-chapter.ts --local --book 40 --chapter 17   # one chapter',
             ],
@@ -329,19 +330,6 @@ function poster(): Post[] {
             motor: 'local model',
             kommando: ['bun generate/headings.ts'],
             issue: '#36',
-        },
-        {
-            tittel: 'Chapter insights, verse prayer, verse sermon',
-            hva: 'Files exist, but none of these has a generator script in the repository. They '
-                + 'cannot be filled in for a new chapter or a new language.',
-            mål: () => ({
-                har: tellFiler('chapter_insights/nb', '')
-                    + tellFiler('verse_prayer/nb', '')
-                    + tellFiler('verse_sermon/nb', ''),
-            }),
-            enhet: 'files',
-            motor: 'no script yet',
-            issue: '#39',
         },
     ];
 }
