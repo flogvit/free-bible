@@ -1,0 +1,42 @@
+/**
+ * bun test tests/nynorsk.test.ts
+ *
+ * The supporting material in nynorsk (#229). It comes step by step: the site has bokmål
+ * for what is not there (bible.flogvit.com#467). What is there has the same structure, passages, numbers and ids as in bokmål, and no bokmål left.
+ */
+import {test, expect, describe} from 'bun:test';
+import * as fs from 'fs';
+import path from 'path';
+
+const ROOT = path.join(import.meta.dir, '..', 'generate');
+const filesOf = (dir: string) => fs.existsSync(dir)
+    ? (fs.readdirSync(dir, {recursive: true}) as string[]).filter((f) => /\.(json|md|txt)$/.test(f) && !path.basename(f).startsWith('.')).sort() : [];
+/** `references` and the texts nobody sees are not translated. */
+const KINDS = fs.readdirSync(ROOT).filter((k) => fs.existsSync(path.join(ROOT, k, 'nn')) && fs.existsSync(path.join(ROOT, k, 'nb')));
+
+/** The site reads these in one language at a time. */
+const WHOLE = ['timeline', 'daily_verse', 'reading_plans', 'gospel_parallels', 'prophecies'];
+
+const BOKMAAL = /(?<![\p{L}-])(ikke|jeg|hun|hva|hvem|hvor|hvordan|noe|noen|fra|være|ble|deres|sønn|sønnen|sønner|datter|øverstepresten|disiplene|kjærlighet|menneskesønnen|kapitlet)(?![\p{L}-])/iu;
+/** Everything but the words: ids, passages, numbers, and which texts there are. */
+const shape = (o: unknown): unknown => typeof o === 'string' ? [(o.match(/\d+/g) ?? []).sort().join(' '), o.split('\n\n').length, o.trim() !== '']
+    : Array.isArray(o) ? o.map(shape)
+    : o && typeof o === 'object' ? Object.fromEntries(Object.entries(o).filter(([k]) => !/^_?versions$/.test(k)).map(([k, v]) => [k, /^(id|slug|category|group|section|personId|date|ref|source)$/.test(k) ? v : shape(v)])) : o;
+
+test('the people are there', () => expect(KINDS).toContain('persons'));
+describe.each(KINDS)('%s', (kind) => {
+    const [nb, nn] = ['nb', 'nn'].map((l) => path.join(ROOT, kind, l)) as [string, string];
+    const read = (dir: string, f: string) => fs.readFileSync(path.join(dir, f), 'utf-8').trim();
+    const open = (dir: string, f: string) => (f.endsWith('.json') ? JSON.parse(read(dir, f)) : read(dir, f));
+    test('no file that bokmål does not have', () => expect(filesOf(nn).filter((f) => !filesOf(nb).includes(f))).toEqual([]));
+    if (WHOLE.includes(kind)) test('all of it, or nothing', () => expect(filesOf(nn)).toEqual(filesOf(nb)));
+    test('what is not words is the same', () => {
+        expect(filesOf(nn).filter((f) => JSON.stringify(shape(open(nn, f))) !== JSON.stringify(shape(open(nb, f))))).toEqual([]);
+    });
+    test('no bokmål is left', () => {
+        // An id is not a text: «disiplene».
+        const textsIn = (o: unknown): string[] => typeof o === 'string' ? (/^[a-z0-9-]+$/.test(o) ? [] : [o]) : o && typeof o === 'object' ? Object.values(o).flatMap(textsIn) : [];
+        const found = filesOf(nn).flatMap((f) => textsIn(open(nn, f)).flatMap((t) => { const m = BOKMAAL.exec(t); return m ? [`${f}: ${t.slice(Math.max(0, m.index - 30), m.index + 30)}`] : []; }));
+        expect(found).toEqual([]);
+    });
+});
