@@ -58,6 +58,10 @@ const READ: Array<[id: string, book: number, own: string, osnb: string]> = [
   ['nb88_nb', 44, '19:40', '19:40'], ['nb88_nb', 44, '19:41', '19:40'],
   ['english_kj', 19, '51:1', '51:3'], ['english_kj', 19, '20:1', '20:2'], ['english_kj', 39, '4:1', '3:19'],
   ['hebrew', 16, '10:1', '10:1'], ['hebrew', 16, '10:2', '10:2'], ['hebrew', 16, '10:40', '10:40'],
+  // Read against elberfelder_1905, the same text with its own verse marks (free-bible#18).
+  ['elberfelder_1871', 18, '40:1', '40:6'], ['elberfelder_1871', 18, '40:20', '40:25'], ['elberfelder_1871', 18, '41:16', '41:17'],
+  ['elberfelder_1871', 18, '41:25', '41:26'], ['elberfelder_1871', 18, '41:1', '41:1+41:2'], ['elberfelder_1871', 21, '6:11', '6:11+6:12'],
+  ['elberfelder_1871', 5, '29:1', '29:1'], ['elberfelder_1871', 11, '22:45', '22:45'], ['dnb30', 11, '22:53', '22:53+22:54'],
   ['norwegian1921', 19, '3:2', '3:2'], ['norwegian1921', 18, '40:1', '40:6'],
 ];
 
