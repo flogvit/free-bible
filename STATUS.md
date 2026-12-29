@@ -13,7 +13,7 @@ as someone else — see [CONTRIBUTING.md](CONTRIBUTING.md).
 | what | coverage | missing | runs on |
 |---|---|---|---|
 | [The Bible texts](#the-bible-texts) | 4 / 4 complete translations | complete | Claude (costs money) |
-| [Cross references](#cross-references) | 14,040 / 31,167 verses | **17,127** verses | local model |
+| [Cross references](#cross-references) | 29,628 / 31,167 verses | **1,539** verses | local model |
 | [Word-for-word](#word-for-word) | 30,537 / 31,167 verses | **630** verses | Claude (costs money) |
 | [Key words per chapter](#key-words-per-chapter) | 1,178 / 1,189 chapters | **11** chapters | local model |
 | [Day mentions](#day-mentions) | 549 / 1,189 chapters | **640** chapters | local model |
@@ -21,11 +21,10 @@ as someone else — see [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Chapter context](#chapter-context) | 1,188 / 1,189 chapters | **1** chapters | local model |
 | [Book summaries and book context](#book-summaries-and-book-context) | 132 / 132 documents | complete | local model |
 | [Translation notes per verse](#translation-notes-per-verse) | 1 / 31,167 verses | **31,166** verses | Claude (costs money) |
-| [People](#people) | 2,029 people | — | Claude (costs money) |
+| [People](#people) | 1,897 people | — | Claude (costs money) |
 | [Song references](#song-references) | 456 / 6,076 songs | **5,620** songs | local model |
 | [Stories](#stories) | 1,358 stories | — | local model |
 | [Section headings](#section-headings) | 0 / 1,189 chapters | **1,189** chapters | local model |
-| [Chapter insights, verse prayer, verse sermon](#chapter-insights-verse-prayer-verse-sermon) | 105 files | — | no script yet |
 
 ## Supporting material in other languages
 
@@ -35,8 +34,9 @@ every language. Counted as files relative to Norwegian.
 
 | language | files | missing |
 |---|---|---|
-| English (`en`) | 18,548 / 22,323 | 3,775 |
-| Spanish (`es`) | 4 / 22,323 | 22,319 |
+| English (`en`) | 18,500 / 37,862 | 19,362 |
+| Spanish (`es`) | 4 / 37,862 | 37,858 |
+| Norwegian nynorsk (`nn`) | 4,680 / 37,862 | 33,182 |
 
 Runs on a local model, so it costs nothing but time:
 
@@ -57,7 +57,7 @@ Making a new one is a project of its own: see `docs/new-translation.md`. Around 
 
 Which other verses a verse connects to, and one sentence on why. This is the largest single job left in the repository.
 
-**14,040 of 31,167 verses.**
+**29,628 of 31,167 verses.**
 
 ```
 bun generate/references.ts --local --book 10-19
@@ -74,8 +74,8 @@ Every Hebrew and Greek word with transliteration, grammar and gloss — what let
 **30,537 of 31,167 verses.**
 
 ```
-bun generate/word4word.ts tanach --ot
-bun generate/word4word.ts sblgnt --nt
+bun generate/word4word-fill.ts --list   # verses without all their words
+bun generate/word4word-fill.ts          # explain them, on the Gemini subscription
 ```
 
 Only `tanach` and `sblgnt` are correct sources here; older output from other translations was wrong and was deleted.
@@ -89,6 +89,7 @@ The words a reader needs explained — «grace», «covenant», «Son of Man» �
 Missing: Matthew 17, Matthew 18, Matthew 21, Mark 9, Mark 16, Luke 1, Luke 10, Acts 14, 1 Peter 5, Revelation 2, Revelation 22
 
 ```
+bun generate/important-words-chapter.ts --gemini   # the subscription, bokmål and English at once
 bun generate/important-words-chapter.ts --local
 bun generate/important-words-chapter.ts --local --book 40 --chapter 17   # one chapter
 ```
@@ -157,7 +158,7 @@ bun generate/verse-translation.ts osnb --book 1
 
 An encyclopedia of the people in the Bible, with family links and the verses they appear in.
 
-**2,029 people.**
+**1,897 people.**
 
 The profiles are written by Claude — local models are not good enough for this kind of prose (#12).
 
@@ -197,14 +198,6 @@ bun generate/headings.ts
 ```
 
 Issue: #36
-
-## Chapter insights, verse prayer, verse sermon
-
-Files exist, but none of these has a generator script in the repository. They cannot be filled in for a new chapter or a new language.
-
-**105 files.**
-
-Issue: #39
 
 ---
 
