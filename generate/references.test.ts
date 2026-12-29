@@ -8,7 +8,7 @@
  */
 import { test, expect } from 'bun:test';
 
-import {checkTarget, applyCorrections, REFERENCE_PROOFREAD_SCHEMA} from './references.js';
+import {checkTarget, applyCorrections, toOwnNumbering, textToOwnNumbering, REFERENCE_PROOFREAD_SCHEMA} from './references.js';
 
 const ref = (bookId: number, chapterId: number, fromVerseId: number, toVerseId: number = fromVerseId) =>
     ({bookId, chapterId, fromVerseId, toVerseId});
@@ -25,6 +25,20 @@ test('renumber: europeisk nummerering — riktig referanse, feil adresse', () =>
     expect(checkTarget(ref(29, 3, 18)).verdict).toBe('renumber');
     // 4 Mos 16 slutter på v35 her; 16:36 er 17:1.
     expect(checkTarget(ref(4, 16, 36)).verdict).toBe('renumber');
+});
+
+test('toOwnNumbering: the same verses, numbered as here (#40)', () => {
+    expect(toOwnNumbering(ref(39, 4, 5))).toEqual([ref(39, 3, 23)]);
+    expect(toOwnNumbering(ref(29, 3, 18))).toEqual([ref(29, 4, 18)]);
+    expect(toOwnNumbering(ref(29, 2, 28, 29))).toEqual([ref(29, 3, 1, 2)]);
+    expect(toOwnNumbering(ref(4, 16, 41, 50))).toEqual([ref(4, 17, 6, 15)]);
+    // Over a chapter boundary: one reference has one chapter.
+    expect(toOwnNumbering(ref(4, 16, 35, 40))).toEqual([ref(4, 16, 35), ref(4, 17, 1, 5)]);
+});
+
+test('textToOwnNumbering: the link and what the reader sees', () => {
+    expect(textToOwnNumbering('Elia ([ref:Mal 4:5|Malaki 4:5]).')).toBe('Elia ([ref:Mal 3:23|Malaki 3:23]).');
+    expect(textToOwnNumbering('[ref:Joh 3:16|Johannes 3:16]')).toBe('[ref:Joh 3:16|Johannes 3:16]');
 });
 
 test('drop: bokforveksling — finnes i ingen nummerering', () => {
