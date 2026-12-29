@@ -47,6 +47,10 @@ test('drop: bokforveksling — finnes i ingen nummerering', () => {
     expect(checkTarget(ref(66, 46, 8)).verdict).toBe('drop');     // Åp har 22 kap (1 Kor 10:8)
 });
 
+test('drop: Daniel 13 and 14 are in osmain, but not here', () => {
+    expect(checkTarget(ref(27, 13, 7)).verdict).toBe('drop');     // Sak 13:7 under the wrong book
+});
+
 test('drop: ugyldige felter', () => {
     expect(checkTarget(ref(0, 1, 1)).verdict).toBe('drop');
     expect(checkTarget(ref(67, 1, 1)).verdict).toBe('drop');

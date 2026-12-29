@@ -485,7 +485,8 @@ export function checkTarget(ref: RawReference): TargetCheck {
 
     // Finnes adressen i osmain, er den riktig — bare skrevet i europeisk nummerering.
     const euro = versesIn(getOsmainChapter, bookId, chapterId);
-    if (euro && euro.has(fromVerseId) && euro.has(to)) {
+    // osmain also has Daniel 13 and 14, which we do not: no address here, so a dead one.
+    if (euro && euro.has(fromVerseId) && euro.has(to) && toOwnNumbering(ref).length) {
         return {
             verdict: 'renumber',
             reason: `${book.name} ${chapterId}:${fromVerseId} finnes bare i europeisk nummerering`
@@ -524,7 +525,7 @@ export function toOwnNumbering(ref: RawReference): RawReference[] {
             }
         }
     }
-    return out.length ? out : [ref];
+    return out;
 }
 
 /** The same for the [ref:Mal 4:5|Malaki 4:5] inside an explanation: both the link and what the reader sees. */
@@ -919,7 +920,9 @@ function validateExisting(options: Options): void {
                         renumber++;
                         const book = books.find(b => b.id === ref.bookId);
                         renumberBooks.set(book?.name ?? ref.bookId!, (renumberBooks.get(book?.name ?? ref.bookId!) || 0) + 1);
-                        kept.push(...toOwnNumbering(ref));
+                        // The passage may stand in the list already, in our numbering.
+                        const there = [...data.references, ...kept].map(targetKey);
+                        kept.push(...toOwnNumbering(ref).filter(own => !there.includes(targetKey(own))));
                         continue;
                     }
                     dropped++;
