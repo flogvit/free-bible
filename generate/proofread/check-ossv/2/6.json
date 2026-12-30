@@ -1,0 +1,50 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-30T15:34:56.287Z",
+ "signature": "537cdf8a91ef7832",
+ "findings": {
+  "sv": [
+   {
+    "verseId": 6,
+    "quote": "Israels barn: Jag är HERREN.",
+    "replacement": "Israels barn: ’Jag är HERREN.",
+    "type": "grammar",
+    "reason": "Talet som Mose ska framföra är ett citat inne i Guds tal och saknar inledande enkelt citattecken."
+   },
+   {
+    "verseId": 8,
+    "quote": "Jag är HERREN.”",
+    "replacement": "Jag är HERREN.’”",
+    "type": "grammar",
+    "reason": "Det inre citatet som börjar i vers 6 saknar avslutande enkelt citattecken."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "sv",
+   "verseId": 6,
+   "confirmed": [
+    1
+   ],
+   "verse": "Säg därför till Israels barn: ’Jag är HERREN. Jag ska föra er ut från egypternas bördor och rädda er från slaveriet under dem. Jag ska återlösa er med uträckt arm och med stora domar.",
+   "type": "grammar",
+   "reason": "Orden som Mose ska framföra är ett citat inne i Guds tal, men det inledande enkla citattecknet saknades före «Jag är HERREN».",
+   "oldDefensible": false
+  },
+  {
+   "text": "sv",
+   "verseId": 8,
+   "confirmed": [
+    2
+   ],
+   "verse": "Jag ska föra er in i det land som jag med lyft hand svor att ge åt Abraham, Isak och Jakob. Jag ska ge er det som egendom. Jag är HERREN.’”",
+   "type": "grammar",
+   "reason": "Det inre citatet som börjar i vers 6 slutar här, men det avslutande enkla citattecknet saknades efter «Jag är HERREN.»",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-30T15:34:56.292Z",
+ "appliedSignature": "937ddc95b4dcae8a"
+}

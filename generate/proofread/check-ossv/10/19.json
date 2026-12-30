@@ -1,0 +1,76 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-30T15:41:58.111Z",
+ "signature": "4a9d801ef1c7c9a5",
+ "findings": {
+  "sv": [
+   {
+    "verseId": 12,
+    "quote": "säg: Varför",
+    "replacement": "säg: ’Varför",
+    "type": "grammar",
+    "reason": "Det inre talet till de äldste i Juda saknar inledande enkelt citattecken."
+   },
+   {
+    "verseId": 13,
+    "quote": "hämta tillbaka kungen?",
+    "replacement": "hämta tillbaka kungen?’",
+    "type": "grammar",
+    "reason": "Det inre talet som börjar i vers 12 saknar avslutande enkelt citattecken."
+   },
+   {
+    "verseId": 14,
+    "quote": "säga: Är",
+    "replacement": "säga: ’Är",
+    "type": "grammar",
+    "reason": "Det inre talet till Amasa saknar inledande enkelt citattecken."
+   },
+   {
+    "verseId": 14,
+    "quote": "i Joabs ställe.”",
+    "replacement": "i Joabs ställe.’”",
+    "type": "grammar",
+    "reason": "Det inre talet till Amasa saknar avslutande enkelt citattecken före det yttre."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "sv",
+   "verseId": 12,
+   "confirmed": [
+    1
+   ],
+   "verse": "Kung David sände bud till prästerna Sadok och Ebjatar och lät säga: ”Tala med de äldste i Juda och säg: ’Varför ska ni vara de sista att hämta tillbaka kungen till hans hus? Det som hela Israel säger har ju nått kungen i hans hus.",
+   "type": "grammar",
+   "reason": "Det inre talet till de äldste i Juda saknade inledande citattecken i ”säg: Varför”.",
+   "oldDefensible": false
+  },
+  {
+   "text": "sv",
+   "verseId": 13,
+   "confirmed": [
+    2
+   ],
+   "verse": "Ni är mina bröder, ni är mitt ben och mitt kött. Varför ska ni då vara de sista att hämta tillbaka kungen?’",
+   "type": "grammar",
+   "reason": "Det inre talet till de äldste, som börjar i vers 12, saknade avslutande citattecken efter ”hämta tillbaka kungen?”.",
+   "oldDefensible": false
+  },
+  {
+   "text": "sv",
+   "verseId": 14,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Och till Amasa ska ni säga: ’Är du inte mitt ben och mitt kött? Må Gud göra så mot mig, och ännu mer, om du inte för all framtid blir befälhavare över hären hos mig i Joabs ställe.’”",
+   "type": "grammar",
+   "reason": "Det inre talet till Amasa saknade både inledande citattecken i ”säga: Är” och avslutande citattecken efter ”i Joabs ställe.”",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-30T15:41:58.111Z",
+ "appliedSignature": "634ad166fe779645"
+}

@@ -12,7 +12,7 @@ is actually finished, not where the instructions run out.
 
 ## I found an error in a verse
 
-Open an issue with the translation code (`osnb`, `osnn`, `osen`, `oses`), the
+Open an issue with the translation code (`osnb`, `osnn`, `osen`, `oses`, `ossv`), the
 reference, the current text and what you think it should say.
 
 **What happens next will probably surprise you: we usually do not replace the
