@@ -156,6 +156,11 @@ describe('prompt caching (#163: as cheap as it can be)', () => {
             expect(make(w, 'nb', file, a).fixed).toBe(make(w, 'nb', {...file, chapter: 9}, b).fixed);
             expect(make(w, 'nb', file, a).fixed).not.toContain('In the beginning');
             expect(make(w, 'nb', file, a).unit).toContain('In the beginning');
+            // Modern English (#281) is asked for in English, with nothing of the Norwegian brief in it.
+            const english = make(w, 'en-modern', file, a);
+            expect(english.fixed).toContain("today's English");
+            expect(english.fixed + english.unit).not.toMatch(/[æøå]|avsnitt|kilde/i);
+            expect(english.unit).toContain('In the beginning');
         }
     });
     test('cache writes and reads are counted in what was spent', () => {
