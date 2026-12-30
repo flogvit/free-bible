@@ -18,10 +18,10 @@ const KINDS = [...fs.readdirSync(ROOT), 'word4word/sblgnt', 'word4word/tanach'].
 const WHOLE = ['timeline', 'daily_verse', 'reading_plans', 'gospel_parallels', 'prophecies'];
 
 const BOKMAAL = /(?<![\p{L}-])(ikke|jeg|hun|hva|hvem|hvor|hvordan|noe|noen|fra|være|ble|deres|sønn|sønnen|sønner|datter|øverstepresten|disiplene|kjærlighet|menneskesønnen|kapitlet)(?![\p{L}-])/iu;
-/** Everything but the words: ids, passages, numbers, and which texts there are. */
+/** Everything but the words: ids, passages, numbers, and which texts there are. What people search for (`alsoCalled`) is its own list in each language. */
 const shape = (o: unknown): unknown => typeof o === 'string' ? [(o.match(/\d+/g) ?? []).sort().join(' '), o.split('\n\n').length, o.trim() !== '']
     : Array.isArray(o) ? o.map(shape)
-    : o && typeof o === 'object' ? Object.fromEntries(Object.entries(o).filter(([k]) => !/^_?versions$/.test(k)).map(([k, v]) => [k, /^(id|slug|category|group|section|personId|date|ref|source)$/.test(k) ? v : shape(v)])) : o;
+    : o && typeof o === 'object' ? Object.fromEntries(Object.entries(o).filter(([k]) => !/^(_?versions|alsoCalled)$/.test(k)).map(([k, v]) => [k, /^(id|slug|category|group|section|personId|date|ref|source)$/.test(k) ? v : shape(v)])) : o;
 
 test('the people are there', () => expect(KINDS).toContain('persons'));
 describe.each(KINDS)('%s', (kind) => {
