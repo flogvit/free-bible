@@ -1,10 +1,14 @@
 # The drawings
 
 Every drawing on [bible.flogvit.com](https://bible.flogvit.com), one SVG each.
-They are original work, made in this project with AI models as the tool, and not
-copied from anybody. You may use them, change them and sell what you make with
-them, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit:
-«free-bible, https://github.com/flogvit/free-bible».
+They are original work, drawn for this project with Claude Design, and not copied
+from anybody. You may use them, change them and sell what you make with them: they
+are [MIT](../LICENSE), except the two maps in `figures/journeys/` and `figures/city/`,
+which are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) because the places
+on them are. We ask for no credit where you show a drawing of ours; if you want to
+give it:
+«free-bible, https://github.com/flogvit/free-bible». The licence of each drawing is
+written in the file.
 
 | folder | what | name of the file |
 |---|---|---|

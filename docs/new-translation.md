@@ -148,8 +148,8 @@ consumers. The fields:
   "translation": "osen",
   "name": "Open Source English",
   "language": "English",
-  "license": "CC BY",
-  "spdx": "CC-BY-4.0",
+  "license": "MIT, CC BY",
+  "spdx": "MIT AND CC-BY-4.0",
   "attribution_required": true,
   "noncommercial": false,
   "kvn_renumber_ok": true,
@@ -158,9 +158,10 @@ consumers. The fields:
 }
 ```
 
-`statement` must carry forward the obligations of the source text. The SBLGNT is
-CC BY 4.0, and **that obligation is inherited by everything translated from it** —
-including this translation and anything derived from it in turn.
+Our own work is MIT, and a text made from something with a licence follows that
+licence. The Hebrew is free to use, so an Old Testament is MIT. The SBLGNT is CC BY
+4.0, and **that obligation is inherited by everything translated from it**, so a New
+Testament is CC BY 4.0. `statement` must say both.
 
 `meta.json` has the fields `translation`, `name`, `abbreviation`, `language`,
 `philosophy`, `tradition`, `textual_basis`, `body`, `work`, `links`, `legacy`,

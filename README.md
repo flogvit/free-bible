@@ -1,6 +1,6 @@
 # Free Bibles
 
-Bible translations made with large language models, released under CC BY, plus a
+Bible translations made with large language models, free to use, plus a
 canonical verse-numbering layer that lets any translation be cross-referenced
 against any other.
 
@@ -18,10 +18,10 @@ and the scripts that produce both.
 
 | translation | language | style | licence |
 |---|---|---|---|
-| `osnb` | Norwegian bokmål | spoken | CC BY 4.0 |
-| `osnn` | Norwegian nynorsk | spoken | CC BY 4.0 |
-| `osen` | English | spoken | CC BY 4.0 |
-| `oses` | Spanish | spoken | CC BY 4.0 |
+| `osnb` | Norwegian bokmål | spoken | [MIT, New Testament CC BY 4.0](#licence) |
+| `osnn` | Norwegian nynorsk | spoken | [MIT, New Testament CC BY 4.0](#licence) |
+| `osen` | English | spoken | [MIT, New Testament CC BY 4.0](#licence) |
+| `oses` | Spanish | spoken | [MIT, New Testament CC BY 4.0](#licence) |
 
 All four are complete: 66 books, 1,189 chapters, translated from the Hebrew
 (Leningrad Codex, [tanach.us](https://www.tanach.us)) and the Greek
@@ -44,9 +44,9 @@ generate/bibles_raw/osnb/1/1.json          # Genesis 1
 }
 ```
 
-**Attribution:** our own work needs no credit, but the source texts do — the
-SBLGNT is CC BY 4.0, which carries over to these translations and to anything
-derived from them. The exact wording is in each translation's `license.json`.
+**Attribution:** our own work needs no credit, but the Greek does. The SBLGNT is
+CC BY 4.0, so text from a New Testament here must credit it. The exact wording is
+in each translation's `license.json`.
 
 Around 80 further translations, harvested from open sources rather than made
 here, are also in `generate/bibles_raw/` with their own licences. Check the
@@ -63,7 +63,35 @@ weak, and how to check any single verse against the source yourself.
 
 [`graphics/`](graphics/README.md) has every drawing on bible.flogvit.com as an SVG of
 its own: a cover for each book, a picture for almost every chapter, and nearly two
-thousand people. Use them for whatever you like.
+thousand people. Use them for whatever you like. They are drawn with Claude Design, and so
+is the [walk through time](https://bible.flogvit.com/en/tidslinje/vandring) along the timeline.
+
+## Which models made what
+
+A language model wrote nearly all of this. Matthew Henry, the English texts, the
+songs and the proofreading of the Bibles carry the name of the model in the
+files (`models`, `model`, `generate/translate_state/`). For the rest, the table
+says what the scripts were set to when the files were made.
+
+| what | made by | checked and corrected by |
+|---|---|---|
+| `osnb`, `osnn` | Claude Opus 4.5 and 4.6 | Claude Opus 5.5 (New Testament), then Claude Opus 5.6 (every chapter) |
+| `osen`, `oses` | Claude Opus 5 | Claude Opus 5.6 (every chapter) |
+| Matthew Henry in bokmål | Claude Fable 5.2 (Genesis to Jeremiah 14), Claude Opus 5.6 (from there on) | the same model as the translator |
+| word for word, summaries, background, most of the timeline | Claude Opus 4.5 | |
+| people and themes | Claude Opus, several versions from 4.5 on | Claude Opus 5.6 (every article) |
+| stories, numbers, the days of the church year | Claude Opus 4.6 and 4.7 | |
+| key words of each chapter, tags | Qwen 3.5 122B, on our own machine | |
+| cross references | Claude Opus and Qwen 3.5 122B, and Qwen 3.6 35B as judge of what `bge-m3` found | |
+| songs and the verses they build on | Gemma 4 31B | |
+| the texts around the Bible in English | Qwen 3.5 122B | |
+| the texts around the Bible in nynorsk | Gemini Helium High, a few by Claude Opus 5.5 | Gemini Helium Low, then Gemini 4 Hydrogen High where the checks asked |
+| the verse numbering of other translations | Gemma 4 31B and Qwen 3.5 122B, checked by code | |
+| the drawings and the walk through time | Claude Design | |
+
+A few prayers and sermons from 2024 are by GPT-4. The scripts are written with
+Claude Code. No human has reviewed the Bible texts verse by verse, and
+[how the text is made](docs/how-the-text-is-made.md) says what that means.
 
 ## Want to help?
 
@@ -109,10 +137,10 @@ paragraph *n*, and each section names the `models` that wrote and checked it.
 Paragraphs use a small HTML subset: `<h>`, `<i>`, `<b>`, `<sup>` (verse number),
 `<br>`, `<note>`, and `<ref osisRef="John.3.21">Joh 3,21</ref>`.
 
-The model is Claude Fable 5.2 (`commentaryModel` in `generate/constants.ts`),
-through the Message Batches API at **effort `high`** (`EFFORT` in
-`generate/commentary.ts`) — the level the 2026-09 trial ran when Fable was
-chosen. A book is published only when every part of it has passed a proofread
+Two models have done it, each translating and proofreading its own books: Claude
+Fable 5.2 from Genesis to Jeremiah 14, and Claude Opus 5.6 from there on
+(`commentaryModel` in `generate/constants.ts`). Both run through the Message
+Batches API at effort `high` (`EFFORT` in `generate/commentary.ts`). A book is published only when every part of it has passed a proofread
 round with nothing critical or major, kept its argument structure (premises,
 conclusions, evidence), and has the same references, verse numbers, § and page
 numbers as the original (`generate/refcheck.ts`).
@@ -131,18 +159,30 @@ is listed in [docs/skript.md](docs/skript.md), generated from the source.
 
 ## Licence
 
-Code: MIT.
+**Everything made here is [MIT](LICENSE)**, unless it is made from something with a
+licence of its own. That goes for the texts, the verse numbering and the drawings as
+well as the code. You may use it, change it and sell it, for any purpose. Keep the
+licence text with a copy of the files; where you only show a text or a drawing, we
+ask for no credit.
 
-**Everything made here is CC BY 4.0**, and is original work of this project: the
-four Bible translations, Matthew Henry's commentary in bokmål, the texts around the
-Bible (summaries, context, words, cross references, people, stories, themes,
-prophecies, numbers, the timeline) and [the drawings](graphics/README.md).
+| part | licence |
+|---|---|
+| the scripts and the verse numbering (`kvn/`) | MIT |
+| the Old Testament in `osnb`, `osnn`, `osen`, `oses` and `osmain` | MIT. The Hebrew it is made from is free to use |
+| the New Testament in the same five | CC BY 4.0, because the Greek it is made from (SBLGNT) is. Credit [sblgnt.com](https://sblgnt.com) |
+| the Greek word for word (`generate/word4word/sblgnt/`) | CC BY 4.0, for the same reason |
+| Matthew Henry's commentary in bokmål | MIT. His own text is in the public domain |
+| the texts around the Bible: summaries, background, words, cross references, people, stories, themes, prophecies, numbers, the timeline | MIT |
+| the drawings (`graphics/`) | MIT, except the two maps in `figures/journeys/` and `figures/city/`: CC BY 4.0, because the places are from [OpenBible.info](https://www.openbible.info/geo/) |
 
-**Not made here:** the Hebrew and Greek texts, the harvested translations (see each
-`license.json`), Matthew Henry's own text (public domain), the places on the maps
-(OpenBible.info, CC BY 4.0), and the choice of readings for the church year.
+**Not made here, and under its own licence:** the Hebrew and Greek texts and the
+harvested translations (see each `license.json`), Matthew Henry's own text (public
+domain), and the choice of readings for the church year. A Bible verse quoted in one
+of our texts follows the translation it is from.
 
-Copyright (c) 2023-2026 Vegard Hanssen · Vegard.Hanssen@menneske.no
+What you fetched earlier under CC BY 4.0, you may still use under that licence.
+
+Questions: Vegard.Hanssen@menneske.no
 
 Donations welcome — a translation costs about $250 in API usage, and the
 encyclopedic material costs more.
