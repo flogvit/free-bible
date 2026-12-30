@@ -23,7 +23,7 @@ import {ask} from './agy.js';
 type Verses = {bookId: number; chapter: number; verses: number[]}[];
 type Person = {id: string; name: string; title: string; lifespan?: string; summary: string; roles: string[]; aliases?: string[]; versions?: unknown;
     keyEvents: {title: string; description: string; verses: Verses}[]; article?: {title: string; text: string; verses: Verses}[]};
-type Texts = Record<string, string>;
+export type Texts = Record<string, string>;
 
 const ROOT = path.join(import.meta.dir);
 const WORK = process.env.NYNORSK_WORK ?? path.join(os.homedir(), '.cache', 'flogvit-nynorsk');
@@ -37,14 +37,15 @@ const write = (f: string, d: unknown) => { fs.mkdirSync(path.dirname(f), {recurs
 
 // ---- the Bible texts and the words ----
 
-const bible = (name: string) => {
+export const bible = (name: string) => {
     const out = new Map<string, string>(), dir = path.join(ROOT, 'bibles_raw', name);
     for (const b of fs.readdirSync(dir)) if (/^\d+$/.test(b)) for (const c of fs.readdirSync(path.join(dir, b))) if (c.endsWith('.json'))
         for (const v of read(path.join(dir, b, c)) as {verseId: number; text: string}[]) out.set(`${b}:${c.slice(0, -5)}:${v.verseId}`, v.text);
     return out;
 };
-const [osnb, osnn] = [bible('osnb'), bible('osnn')];
-const wordsOf = (s: string) => s.match(/[\p{L}]+(?:-[\p{L}]+)*/gu) ?? [];
+export const osnb = bible('osnb');
+const osnn = bible('osnn');
+export const wordsOf = (s: string) => s.match(/[\p{L}]+(?:-[\p{L}]+)*/gu) ?? [];
 const wordList = (file: string) => {
     const out = new Set<string>();
     for (const line of new TextDecoder('latin1').decode(fs.readFileSync(path.join(WORK, file))).split('\n')) {
@@ -67,7 +68,7 @@ const small = new Set([...osnb.values()].flatMap(wordsOf).filter((w) => /^\p{Ll}
 /** Right nynorsk, but not the form our own text has. */
 const OURS: Record<string, string> = {gjeva: 'gje', hjå: 'hos', vert: 'blir', verta: 'bli', domen: 'dommen', domar: 'dommar', honom: 'han', disiplar: 'læresveinar', disiplane: 'læresveinane', kapitlet: 'kapittelet', me: 'vi', fyrste: 'første', rørde: 'rørte', arken: 'arka', trellkvinne: 'trælkvinne', trellkvinna: 'trælkvinna', trellkvinner: 'trælkvinner', trellkvinnene: 'trælkvinnene'};
 /** The names our two texts spell in different ways: Ahasverus is Ahasveros in osnn. Found verse by verse, the most alike in the same verse. */
-const far = (a: string, b: string) => {
+export const far = (a: string, b: string) => {
     let row = Array.from({length: b.length + 1}, (_, i) => i);
     for (let i = 1; i <= a.length; i++) row = row.reduce<number[]>((out, up, j) => [...out, j === 0 ? i : Math.min(up + 1, out[j - 1]! + 1, row[j - 1]! + (a[i - 1] === b[j - 1] ? 0 : 1))], []);
     return row[b.length]!;
@@ -88,12 +89,12 @@ const NAMES: Map<string, string> = (() => {
 for (const w of ['Tela', 'Anok', 'Magdala', 'Rafael']) NAMES.delete(w);
 const nameOf = (w: string) => NAMES.get(w) ?? (w.endsWith('s') && NAMES.has(w.slice(0, -1)) && NAMES.get(w.slice(0, -1)) !== w ? `${NAMES.get(w.slice(0, -1))}s` : undefined);
 /** What stands between « and », as the verses have it. */
-const quotes = (s: string) => [...s.matchAll(/«([^«»]+)»/g)].map((m) => m[1]!);
-const plain = (s: string) => wordsOf(s).join(' ').toLowerCase();
+export const quotes = (s: string) => [...s.matchAll(/«([^«»]+)»/g)].map((m) => m[1]!);
+export const plain = (s: string) => wordsOf(s).join(' ').toLowerCase();
 
 // ---- a person as texts, and back ----
 
-function textsOf(p: Person): Texts {
+export function textsOf(p: Person): Texts {
     const t: Texts = {name: p.name, title: p.title, summary: p.summary};
     if (p.lifespan) t.lifespan = p.lifespan;
     p.roles.forEach((r, i) => (t[`role.${i}`] = r));
@@ -102,7 +103,7 @@ function textsOf(p: Person): Texts {
     p.article?.forEach((a, i) => { t[`article.${i}.title`] = a.title; t[`article.${i}.text`] = a.text; });
     return t;
 }
-function withTexts(p: Person, t: Texts): Person {
+export function withTexts(p: Person, t: Texts): Person {
     const {versions: _, ...rest} = p;
     return {
         ...rest, name: t.name!, title: t.title!, summary: t.summary!, ...(p.lifespan ? {lifespan: t.lifespan!} : {}),
@@ -115,13 +116,13 @@ function withTexts(p: Person, t: Texts): Person {
 
 // ---- everything else as texts, and back ----
 
-interface Kind {
+export interface Kind {
     /** What the texts are, told to the translator. */
     what: string;
     /** The fields that are read by people: the path, with numbers as «0». The rest is left as it is. */
     fields?: RegExp;
 }
-const KINDS: Record<string, Kind> = {
+export const KINDS: Record<string, Kind> = {
     persons: {what: 'artiklar om personar i Bibelen'},
     themes: {what: 'temaartiklar til Bibelen', fields: /^(title|introduction|sections\.0\.(title|description))$/},
     stories: {what: 'titlar, stikkord og korte omtalar av forteljingar i Bibelen', fields: /^(title|description|keywords\.0)$/},
@@ -146,14 +147,14 @@ const KINDS: Record<string, Kind> = {
 };
 
 /** A text can be a part of a file: `keys` are its texts, `near` the verses it is about. */
-interface Item { id: string; file: string; nb: Texts; near: string[] }
+export interface Item { id: string; file: string; nb: Texts; near: string[] }
 
 function leaves(o: unknown, fields: RegExp, at = '', out: Texts = {}): Texts {
     if (typeof o === 'string') { if (o.trim() && fields.test(at.replace(/\d+/g, '0'))) out[at] = o; }
     else if (o && typeof o === 'object') for (const [k, v] of Object.entries(o)) if (!/^_?versions$/.test(k)) leaves(v, fields, at ? `${at}.${k}` : k, out);
     return out;
 }
-function withLeaves(o: unknown, t: Texts, at = ''): unknown {
+export function withLeaves(o: unknown, t: Texts, at = ''): unknown {
     if (typeof o === 'string') return t[at] ?? o;
     const to = (k: string) => (at ? `${at}.${k}` : k);
     if (Array.isArray(o)) return o.map((v, i) => withLeaves(v, t, to(String(i))));
@@ -176,7 +177,7 @@ function versesOf(file: string, o: unknown): string[] {
 }
 const source = (kind: string, file: string) => path.join(ROOT, kind, 'nb', file);
 const isJson = (file: string) => file.endsWith('.json');
-function itemsOf(kind: string, file: string): Item[] {
+export function itemsOf(kind: string, file: string): Item[] {
     const raw = fs.readFileSync(source(kind, file), 'utf-8'), doc = isJson(file) ? JSON.parse(raw) : null;
     const nb: Texts = kind === 'persons' ? textsOf(doc) : doc ? leaves(doc, KINDS[kind]!.fields!) : {text: raw.trim()};
     const near = versesOf(file, doc), id = file.replace(/\.\w+$/, '').replaceAll('/', '~');
@@ -210,9 +211,9 @@ function quoted(p: Item): {quote: string; nb: string; nn: string}[] {
 
 // ---- the checks ----
 
-const digits = (s: string) => (s.match(/\d+/g) ?? []).sort().join(' ');
+export const digits = (s: string) => (s.match(/\d+/g) ?? []).sort().join(' ');
 /** What is not words: headings, bold, lists, places to fill in, and Hebrew and Greek. */
-const marks = (s: string) => (s.match(/\{\{[^}]*\}\}|^#+ |^[-*] |\*\*|[\u0370-\u05ff\u1f00-\u1fff]+/gmu) ?? []).join(' ');
+export const marks = (s: string) => (s.match(/\{\{[^}]*\}\}|^#+ |^[-*] |\*\*|[\u0370-\u05ff\u1f00-\u1fff]+/gmu) ?? []).join(' ');
 /** How a Hebrew or Greek word is said: no nynorsk, and right. */
 const said = (s: string) => [...s.matchAll(/[\u0370-\u05ff\u1f00-\u1fff][^()\n]{0,4}\(([^)]*)\)|\*([^*\n]+)\*|«([^«»]+)» \([\u0370-\u05ff\u1f00-\u1fff]|(?:gresk|hebraisk|arameisk|latin)[^\s]*:? «?([\p{L}-]+)/giu)].flatMap((m) => wordsOf(m[1] ?? m[2] ?? m[3] ?? m[4]!)).map((w) => w.toLowerCase()).filter((w) => !small.has(w));
 const ABBREVIATIONS = new Set(['kap', 'ca', 'jf', 'osv', 'dvs', 'bl', 'pga', 'vv', 'ff', 'kr', 'fkr', 'ekr', 'mos', 'nr', 'st', 'bla', 'mm']);
