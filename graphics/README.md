@@ -18,6 +18,9 @@ written in the file.
 | `themes/` | one for each theme | the id in `generate/themes/` |
 | `stories/` | one for each story | the id in `generate/stories/` |
 | `things/` | the single things the chapters are put together from | `anchor.svg` |
+| `walk/` | the walk through time: a picture for each stop | the id in `generate/timeline/`, as `flood.svg` |
+| `walk/gates/` | the gate each period begins with | `exodus.svg` |
+| `walk/beside/`, `walk/far/` | what stands beside the road, and far off | `palm.svg`, `pyramids.svg` |
 | `figures/` | figures that explain a text, in eight languages | `camp/en.svg` |
 | `sky/` | the town under the sky, for each light and time of the church year | `sky-star-night.svg` |
 | `tribes/` | the signs of the twelve tribes | `asjer.svg` |
