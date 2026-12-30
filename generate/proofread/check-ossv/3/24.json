@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-30T15:36:41.749Z",
+ "signature": "bdafc8a9a549adee",
+ "findings": {
+  "sv": [
+   {
+    "verseId": 15,
+    "quote": "säga: Var och en",
+    "replacement": "säga: ’Var och en",
+    "type": "grammar",
+    "reason": "Talet till Israels barn är ett tal inne i HERRENS tal och saknar inledande enkelt citattecken (avslutas i vers 22).",
+    "text": "sv"
+   },
+   {
+    "verseId": 22,
+    "quote": "er Gud.”",
+    "replacement": "er Gud.’”",
+    "type": "grammar",
+    "reason": "Det inre talet som börjar i vers 15 saknar avslutande enkelt citattecken före det yttre.",
+    "text": "sv"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "sv",
+   "verseId": 15,
+   "confirmed": [
+    1
+   ],
+   "verse": "Och till Israels barn ska du säga: ’Var och en som förbannar sin Gud ska bära sin synd.",
+   "type": "grammar",
+   "reason": "Talet som Mose ska framföra till Israels barn är ett citat inne i HERRENS tal, men inledande enkelt citattecken saknades efter ”ska du säga:”.",
+   "oldDefensible": false
+  },
+  {
+   "text": "sv",
+   "verseId": 22,
+   "confirmed": [
+    2
+   ],
+   "verse": "En och samma lag ska gälla för er, för främlingen såväl som för den infödde, för jag är HERREN er Gud.’”",
+   "type": "grammar",
+   "reason": "Det inre talet som börjar i vers 15 slutar här, men efter ”er Gud.” fanns bara det yttre citattecknet. Det enkla avslutande citattecknet saknades.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-30T15:36:41.749Z",
+ "appliedSignature": "03d9a4898df0aa30"
+}

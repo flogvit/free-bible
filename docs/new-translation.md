@@ -49,7 +49,7 @@ Add the new translation to `bibleStyles` **before** running anything.
 
 ## Step 1 — Name it
 
-The base form is the language code: `osnb`, `osnn`, `osen`, `oses`. Variants take
+The base form is the language code: `osnb`, `osnn`, `osen`, `oses`, `ossv`. Variants take
 a suffix (`osnb-child`). **Never a running number** — `osnb2`, `osnn1` and
 `osnb1` were renamed away on 2026-07-26 because they say nothing about what
 distinguishes them.

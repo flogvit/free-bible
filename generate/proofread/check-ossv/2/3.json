@@ -1,0 +1,32 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-30T15:34:56.182Z",
+ "signature": "32725f63691a46f1",
+ "findings": {
+  "sv": [
+   {
+    "verseId": 14,
+    "quote": "’Jag är’ har sänt mig till er.”",
+    "replacement": "’Jag är har sänt mig till er.’”",
+    "type": "error",
+    "reason": "Det inre citatet stängs för tidigt, så att ”har sänt mig till er” hamnar utanför de ord som Mose ska säga till Israels barn."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "sv",
+   "verseId": 14,
+   "confirmed": [
+    1
+   ],
+   "verse": "Gud sade till Mose: ”Jag är den jag är.” Och han sade: ”Så ska du säga till Israels barn: ’Jag Är har sänt mig till er.’”",
+   "type": "grammar",
+   "reason": "Citattecknet i ”’Jag är’ har sänt mig till er” stängdes för tidigt, så att ”har sänt mig till er” hamnade utanför det som Mose ska säga till Israels barn. Nu omfattar citatet hela repliken, och namnet ”Jag Är” markeras med stor bokstav.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-30T15:34:56.183Z",
+ "appliedSignature": "f1be8b2b20615596"
+}

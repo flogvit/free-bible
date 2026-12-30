@@ -1,0 +1,31 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-30T15:54:02.863Z",
+ "signature": "ade4dceb5feb533d",
+ "findings": {
+  "sv": [
+   {
+    "verseId": 2,
+    "quote": "Ni ska tala till Juda män och till Jerusalems invånare.",
+    "replacement": "Du ska förkunna dem för Juda män och för Jerusalems invånare.",
+    "type": "error",
+    "reason": "Verbet וְדִבַּרְתָּם är andra person singular med objektssuffix (”du ska tala dem”), riktat till Jeremia som i vers 3, men översättningen har plural ”Ni” och utelämnar objektet ”dem”."
+   },
+   {
+    "verseId": 2,
+    "quote": "Ni ska tala till Juda män",
+    "replacement": "Du ska tala dem till Juda män",
+    "type": "error",
+    "reason": "Hebreiskans וְדִבַּרְתָּם är andra person singular med objektssuffix (”du ska tala dem”), så ”Ni” är fel person och objektet ”dem” (orden) har fallit bort.",
+    "text": "sv"
+   }
+  ]
+ },
+ "rulings": [],
+ "refused": [
+  "sv 2: «Ni ska tala till Juda män och till Jerusalems invånare.» → «Du ska förkunna dem för Juda män och för Jerusalems invånare.»: Verbet וְדִבַּרְתָּם är andra person singular med objektssuffix (”du ska tala dem”), riktat till Jeremia som i vers 3, men översättningen har plural ”Ni” och utelämnar objektet ”dem”.",
+  "sv 2: «Ni ska tala till Juda män» → «Du ska tala dem till Juda män»: Hebreiskans וְדִבַּרְתָּם är andra person singular med objektssuffix (”du ska tala dem”), så ”Ni” är fel person och objektet ”dem” (orden) har fallit bort."
+ ],
+ "appliedAt": "2026-12-30T15:54:02.863Z",
+ "appliedSignature": "ade4dceb5feb533d"
+}

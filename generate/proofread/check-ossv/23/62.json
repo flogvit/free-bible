@@ -1,0 +1,95 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-30T15:53:33.633Z",
+ "signature": "3d9c8c1b109f8803",
+ "findings": {
+  "sv": [
+   {
+    "verseId": 8,
+    "quote": "arm: Aldrig mer",
+    "replacement": "arm: ”Aldrig mer",
+    "type": "grammar",
+    "reason": "HERRENS ed är direkt tal men saknar inledande citattecken."
+   },
+   {
+    "verseId": 9,
+    "quote": "förgårdar.",
+    "replacement": "förgårdar.”",
+    "type": "grammar",
+    "reason": "HERRENS tal från vers 8 slutar här men saknar avslutande citattecken."
+   },
+   {
+    "verseId": 11,
+    "quote": "Säg till dottern Sion: ”Se, din frälsning kommer! Se, han har sin lön med sig, och hans gärning går framför honom.”",
+    "replacement": "”Säg till dottern Sion: ’Se, din frälsning kommer! Se, han har sin lön med sig, och hans gärning går framför honom.’”",
+    "type": "grammar",
+    "reason": "HERRENS budskap är direkt tal men saknar citattecken, och det inre talet ska då ha enkla citattecken."
+   },
+   {
+    "verseId": 8,
+    "quote": "Aldrig mer ska jag",
+    "replacement": "”Aldrig mer ska jag",
+    "type": "grammar",
+    "reason": "HERRENS ed är direkt tal i första person och saknar inledande citattecken; talet slutar i vers 9.",
+    "text": "sv"
+   },
+   {
+    "verseId": 9,
+    "quote": "i min helgedoms förgårdar.",
+    "replacement": "i min helgedoms förgårdar.”",
+    "type": "grammar",
+    "reason": "HERRENS tal som börjar i vers 8 saknar avslutande citattecken.",
+    "text": "sv"
+   },
+   {
+    "verseId": 11,
+    "quote": "Säg till dottern Sion: ”Se, din frälsning kommer! Se, han har sin lön med sig, och hans gärning går framför honom.”",
+    "replacement": "”Säg till dottern Sion: ’Se, din frälsning kommer! Se, han har sin lön med sig, och hans gärning går framför honom.’”",
+    "type": "grammar",
+    "reason": "HERRENS kungörelse är direkt tal och saknar citattecken, och det inre talet ska då ha enkla citattecken.",
+    "text": "sv"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "sv",
+   "verseId": 8,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "HERREN har svurit vid sin högra hand och vid sin starka arm: ”Aldrig mer ska jag ge din säd till mat åt dina fiender, och aldrig mer ska främlingar dricka ditt nya vin, som du har arbetat för.",
+   "type": "grammar",
+   "reason": "HERRENS ed är direkt tal, men det inledande citattecknet saknades före ”Aldrig mer ska jag”. Talet fortsätter till slutet av vers 9.",
+   "oldDefensible": false
+  },
+  {
+   "text": "sv",
+   "verseId": 9,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Nej, de som skördar säden ska äta den och prisa HERREN, och de som samlar in vinet ska dricka det i min helgedoms förgårdar.”",
+   "type": "grammar",
+   "reason": "HERRENS tal som börjar i vers 8 slutar här, men det avslutande citattecknet saknades efter ”i min helgedoms förgårdar.”",
+   "oldDefensible": false
+  },
+  {
+   "text": "sv",
+   "verseId": 11,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Se, HERREN har låtit det höras till jordens ände: ”Säg till dottern Sion: ’Se, din frälsning kommer! Se, han har sin lön med sig, och hans gärning går framför honom.’”",
+   "type": "grammar",
+   "reason": "HERRENS budskap från ”Säg till dottern Sion” är direkt tal men saknade citattecken. Det inre talet från ”Se, din frälsning kommer!” får därför enkla citattecken.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-30T15:53:33.635Z",
+ "appliedSignature": "66f129f574ee3893"
+}

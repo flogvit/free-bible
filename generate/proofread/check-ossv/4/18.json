@@ -1,0 +1,122 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-30T15:37:25.398Z",
+ "signature": "88d7040ee6479c2e",
+ "findings": {
+  "sv": [
+   {
+    "verseId": 26,
+    "quote": "säga: När",
+    "replacement": "säga: ’När",
+    "type": "grammar",
+    "reason": "Det inre citatet, talet till leviterna, saknar inledande citattecken (’)."
+   },
+   {
+    "verseId": 29,
+    "quote": "som är helig.",
+    "replacement": "som är helig.’",
+    "type": "grammar",
+    "reason": "Det inre citatet som börjar i vers 26 slutar här och saknar avslutande citattecken (’)."
+   },
+   {
+    "verseId": 30,
+    "quote": "dem: När",
+    "replacement": "dem: ’När",
+    "type": "grammar",
+    "reason": "Det nya inre citatet till leviterna saknar inledande citattecken (’)."
+   },
+   {
+    "verseId": 32,
+    "quote": "inte dör.”",
+    "replacement": "inte dör.’”",
+    "type": "grammar",
+    "reason": "Det inre citatet som börjar i vers 30 saknar avslutande citattecken (’) före det yttre."
+   },
+   {
+    "verseId": 26,
+    "quote": "säga: När ni",
+    "replacement": "säga: ’När ni",
+    "type": "grammar",
+    "reason": "Talet till leviterna är ett anförande inne i HERRENS tal och ska inledas med ’, men citattecknet saknas.",
+    "text": "sv"
+   },
+   {
+    "verseId": 29,
+    "quote": "den del som är helig.",
+    "replacement": "den del som är helig.’",
+    "type": "grammar",
+    "reason": "Det inre anförandet som börjar i vers 26 slutar här och ska avslutas med ’.",
+    "text": "sv"
+   },
+   {
+    "verseId": 30,
+    "quote": "till dem: När ni",
+    "replacement": "till dem: ’När ni",
+    "type": "grammar",
+    "reason": "Ett nytt inre anförande börjar här och ska inledas med ’, men citattecknet saknas.",
+    "text": "sv"
+   },
+   {
+    "verseId": 32,
+    "quote": "så att ni inte dör.”",
+    "replacement": "så att ni inte dör.’”",
+    "type": "grammar",
+    "reason": "Det inre anförandet från vers 30 slutar här och ska avslutas med ’ före det yttre citattecknet.",
+    "text": "sv"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "sv",
+   "verseId": 26,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "”Till leviterna ska du tala och säga: ’När ni från Israels barn tar emot det tionde som jag har gett er från dem som er arvedel, ska ni av det ge en offergåva åt HERREN, ett tionde av tiondet.",
+   "type": "grammar",
+   "reason": "Talet till leviterna är ett citat inne i HERRENS tal, men det inledande citattecknet saknades i ”säga: När ni”.",
+   "oldDefensible": false
+  },
+  {
+   "text": "sv",
+   "verseId": 29,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Av alla gåvor som ni får ska ni ge hela HERRENS offergåva. Av allt det bästa ska ni ge den del som är helig.’",
+   "type": "grammar",
+   "reason": "Talet till leviterna som börjar i vers 26 slutar här, men det avslutande citattecknet saknades efter ”den del som är helig.”",
+   "oldDefensible": false
+  },
+  {
+   "text": "sv",
+   "verseId": 30,
+   "confirmed": [
+    5,
+    6
+   ],
+   "verse": "Du ska säga till dem: ’När ni avskiljer det bästa av det, ska det räknas för leviterna som avkastning från tröskplatsen och som avkastning från vinpressen.",
+   "type": "grammar",
+   "reason": "Här börjar ett nytt tal till leviterna inne i HERRENS tal, men det inledande citattecknet saknades i ”till dem: När ni”.",
+   "oldDefensible": false
+  },
+  {
+   "text": "sv",
+   "verseId": 32,
+   "confirmed": [
+    7,
+    8
+   ],
+   "verse": "Ni drar ingen synd över er för dess skull, när ni avskiljer det bästa av det. Men Israels barns heliga gåvor får ni inte vanhelga, så att ni inte dör.’”",
+   "type": "grammar",
+   "reason": "Talet till leviterna som börjar i vers 30 slutar här, men dess avslutande citattecken saknades efter ”så att ni inte dör.”, där bara det yttre citatet avslutades.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-30T15:37:25.399Z",
+ "appliedSignature": "f8c3c78404ca0901"
+}
