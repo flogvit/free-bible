@@ -12,6 +12,8 @@ import {callWithRetry} from "./llm.js";
 import {parseArgs, formatHelp, COMMON_FLAGS} from './cli.js';
 import type {FlagSpec, Range} from './cli.js';
 import type {Chapter} from '../kvn/src/bible-types.js';
+import {loadUkvnMapping, UkvnMapper, ukvnEncode, ukvnDecode} from '../kvn/src/ukvn.js';
+import {BOOK_IDS} from '../kvn/src/types.js';
 
 /**
  * En kryssreferanse slik den kommer ut av modellen og slik den ligger på disk.
@@ -152,7 +154,7 @@ const SPEC: Record<string, FlagSpec> = {
     proofread: {kind: 'boolean', help: 'kjør korrektur etter genereringen'},
     apply: {kind: 'boolean', help: 'utfør korrekturens rettinger på referansefila'},
     validate: {kind: 'boolean', help: 'sveip referansene som alt ligger på disk, uten å generere'},
-    fix: {kind: 'boolean', help: 'fjern de døde adressene --validate finner'},
+    fix: {kind: 'boolean', help: 'med --validate: fjern døde adresser, og skriv europeisk nummerering om til vår'},
     help: COMMON_FLAGS.help,
 };
 
@@ -483,7 +485,8 @@ export function checkTarget(ref: RawReference): TargetCheck {
 
     // Finnes adressen i osmain, er den riktig — bare skrevet i europeisk nummerering.
     const euro = versesIn(getOsmainChapter, bookId, chapterId);
-    if (euro && euro.has(fromVerseId) && euro.has(to)) {
+    // osmain also has Daniel 13 and 14, which we do not: no address here, so a dead one.
+    if (euro && euro.has(fromVerseId) && euro.has(to) && toOwnNumbering(ref).length) {
         return {
             verdict: 'renumber',
             reason: `${book.name} ${chapterId}:${fromVerseId} finnes bare i europeisk nummerering`
@@ -493,6 +496,50 @@ export function checkTarget(ref: RawReference): TargetCheck {
     return drop(chapterId > book.chapters
         ? `${book.name} har ${book.chapters} kapitler, referansen peker på ${chapterId}`
         : `${book.name} ${chapterId} har ikke vers ${fromVerseId}${to !== fromVerseId ? `-${to}` : ''}`);
+}
+
+let ownMapper: UkvnMapper | undefined;
+
+/**
+ * A reference in European numbering, written in ours (#40): Mal 4:5 is Mal 3:23.
+ *
+ * One reference becomes two when the verses lie on both sides of a chapter
+ * boundary here (Num 16:35-40 is 16:35 and 17:1-5), since a reference has one chapter.
+ * Only for what `checkTarget` calls 'renumber': an address that exists in both
+ * numberings cannot be told apart, and is left alone.
+ */
+export function toOwnNumbering(ref: RawReference): RawReference[] {
+    ownMapper ??= new UkvnMapper(loadUkvnMapping('osnb'));
+    const {bookId, chapterId, fromVerseId, toVerseId} = ref as ReferenceTarget;
+    const out: RawReference[] = [];
+    for (let verse = fromVerseId; verse <= (toVerseId ?? fromVerseId); verse++) {
+        const kvn = ukvnEncode(bookId, chapterId, verse);
+        const parts = ownMapper.partsOf(kvn);
+        for (const tkvn of parts.length ? parts : [ownMapper.toTkvn(kvn)]) {
+            const at = ukvnDecode(tkvn);
+            const last = out.at(-1);
+            if (last && last.chapterId === at.chapter && at.verse >= last.fromVerseId! && at.verse <= last.toVerseId! + 1) {
+                last.toVerseId = Math.max(last.toVerseId!, at.verse);
+            } else if (versesIn(getOriginalChapter, bookId, at.chapter)?.has(at.verse)) {
+                out.push({...ref, chapterId: at.chapter, fromVerseId: at.verse, toVerseId: at.verse});
+            }
+        }
+    }
+    return out;
+}
+
+/** The same for the [ref:Mal 4:5|Malaki 4:5] inside an explanation: both the link and what the reader sees. */
+export function textToOwnNumbering(text: string): string {
+    return text.replace(/\[ref:([^|\]]+?) (\d+):(\d+)(?:-(\d+))?\|([^\]]+)\]/g, (all, book, chapter, from, to, shown) => {
+        const target = {bookId: BOOK_IDS[book], chapterId: +chapter, fromVerseId: +from, toVerseId: +(to ?? from)};
+        if (checkTarget(target).verdict !== 'renumber') return all;
+        const own = toOwnNumbering(target);
+        const written = `${chapter}:${from}${to ? `-${to}` : ''}`;
+        if (own.length !== 1 || !shown.includes(written)) return all;
+        const {chapterId, fromVerseId, toVerseId} = own[0];
+        const now = `${chapterId}:${fromVerseId}${toVerseId !== fromVerseId ? `-${toVerseId}` : ''}`;
+        return `[ref:${book} ${now}|${shown.replace(written, now)}]`;
+    });
 }
 
 /** Versnumrene i et kapittel, eller null om kapittelet ikke finnes. */
@@ -533,12 +580,8 @@ function normalizeReferences(refs: RawReference[], context = ''): RawReference[]
             console.log(`  forkastet referanse${where}: ${reason}`);
             continue;
         }
-        if (verdict === 'renumber') {
-            // Riktig referanse, feil nummerering. Den beholdes — å slette den er å
-            // miste en god kryssreferanse — men den skal gjennom KVN.
-            console.log(`  NB${where}: ${reason}`);
-        }
-        kept.push(ref);
+        if (ref.text) ref.text = textToOwnNumbering(ref.text);
+        kept.push(...(verdict === 'renumber' ? toOwnNumbering(ref) : [ref]));
     }
     return kept;
 }
@@ -626,7 +669,11 @@ export function applyCorrections(refs: RawReference[], corrections: Correction[]
                     skip(c, `ny adresse forkastet — ${reason}`);
                     continue;
                 }
-                if (verdict === 'renumber') console.log(`  NB${where}: ${reason}`);
+                if (verdict === 'renumber') {
+                    const [first, ...rest] = toOwnNumbering(candidate);
+                    Object.assign(candidate, first);
+                    added.push(...rest);
+                }
             }
 
             next[i] = candidate;
@@ -649,14 +696,14 @@ export function applyCorrections(refs: RawReference[], corrections: Correction[]
                 skip(c, `forkastet — ${reason}`);
                 continue;
             }
-            if (verdict === 'renumber') console.log(`  NB${where}: ${reason}`);
-
-            const key = targetKey(candidate);
-            if (next.some(r => targetKey(r) === key) || added.some(r => targetKey(r) === key)) {
-                skip(c, `${key} står allerede i lista`);
-                continue;
+            for (const own of verdict === 'renumber' ? toOwnNumbering(candidate) : [candidate]) {
+                const key = targetKey(own);
+                if (next.some(r => targetKey(r) === key) || added.some(r => targetKey(r) === key)) {
+                    skip(c, `${key} står allerede i lista`);
+                    continue;
+                }
+                added.push(own);
             }
-            added.push(candidate);
             continue;
         }
 
@@ -859,8 +906,10 @@ function validateExisting(options: Options): void {
                 files++;
                 total += data.references.length;
 
+                const before = JSON.stringify(data.references);
                 const kept: RawReference[] = [];
                 for (const ref of data.references) {
+                    if (ref.text) ref.text = textToOwnNumbering(ref.text);
                     const {verdict, reason} = checkTarget(ref);
                     const src = `${getBookName(data.bookId, options.language)} ${data.chapterId}:${data.verseId}`;
                     if (verdict === 'ok') {
@@ -871,7 +920,9 @@ function validateExisting(options: Options): void {
                         renumber++;
                         const book = books.find(b => b.id === ref.bookId);
                         renumberBooks.set(book?.name ?? ref.bookId!, (renumberBooks.get(book?.name ?? ref.bookId!) || 0) + 1);
-                        kept.push(ref);   // riktig referanse — skal rettes, ikke slettes
+                        // The passage may stand in the list already, in our numbering.
+                        const there = [...data.references, ...kept].map(targetKey);
+                        kept.push(...toOwnNumbering(ref).filter(own => !there.includes(targetKey(own))));
                         continue;
                     }
                     dropped++;
@@ -880,7 +931,7 @@ function validateExisting(options: Options): void {
                     console.log(`  ${src} → ${reason}`);
                 }
 
-                if (kept.length !== data.references.length) {
+                if (JSON.stringify(kept) !== before) {
                     filesTouched++;
                     if (options.fix) {
                         data.references = kept;
@@ -893,13 +944,13 @@ function validateExisting(options: Options): void {
 
     console.log('---');
     console.log(`${langCode}: ${total} referanser i ${files} filer`);
-    console.log(`${dropped} døde adresser i ${filesTouched} filer, ${deadTargets.size} unike døde mål`);
+    console.log(`${dropped} døde adresser, ${deadTargets.size} unike døde mål`);
     if (renumber) {
         const top = [...renumberBooks.entries()].sort((a, b) => b[1] - a[1]).slice(0, 6)
             .map(([name, n]) => `${name} ${n}`).join(', ');
-        console.log(`${renumber} i europeisk nummerering — BEHOLDT, skal rettes gjennom KVN (${top})`);
+        console.log(`${renumber} i europeisk nummerering (${top})`);
     }
-    if (dropped && !options.fix) console.log('Kjør med --fix for å fjerne de døde.');
+    console.log(options.fix ? `${filesTouched} filer skrevet` : `${filesTouched} filer rettes av --fix`);
 }
 
 async function main(): Promise<void> {

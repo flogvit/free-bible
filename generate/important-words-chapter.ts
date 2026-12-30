@@ -7,6 +7,7 @@
  *
  * Bruk:
  *   bun generate/important-words-chapter.ts --local
+ *   bun generate/important-words-chapter.ts --gemini     # the subscription, bokmål and English at once
  */
 
 import "./env.js";
@@ -19,6 +20,8 @@ const __dirname = path.dirname(__filename);
 
 import {books, getBookName, normalizeLanguage, getLanguageCode, anthropicModel, getTaskModel} from "./constants.js";
 import {callWithRetry} from "./llm.js";
+import {ask} from './agy.js';
+import {readChapterText} from './lib.js';
 import {parseArgs, formatHelp, COMMON_FLAGS} from './cli.js';
 import type {FlagSpec, Range} from './cli.js';
 
@@ -133,6 +136,25 @@ Skapte:Begrepet brukt til å beskrive Guds handling av å bringe universet og al
 }
 
 /**
+ * A missing chapter with Gemini, from the text of the chapter and not only its name.
+ * The English is written in the same answer, since the English pages show the same words.
+ */
+async function withGemini(bookId: number, chapter: number): Promise<boolean> {
+    const name = `${getBookName(bookId, 'Norwegian bokmål')} ${chapter}`;
+    const rules = 'Skriv fra kirkens tro, uten forbehold om det Bibelen forteller. Nevn aldri bibelutgaver eller forlag. Sitat med «».';
+    const question = `Her er ${name}:\n\n${readChapterText('osnb', bookId, chapter)}\n\n`;
+    const written = await ask('gemini-helium-high', `${question}Velg de 7-10 ordene eller uttrykkene i kapitlet en leser trenger forklart: begreper, navn, steder og skikker som bærer kapitlet. Ta dem i den rekkefølgen de står.\n- "word": ordet slik det står i kapitlet, i grunnform og med stor forbokstav.\n- "explanation": én setning på bokmål, 15-30 ord, om hva det betyr her.\n- "word_en" og "explanation_en": det samme på engelsk.\n${rules}`, ['word', 'explanation', 'word_en', 'explanation_en']);
+    const read = await ask('gemini-helium-low', `${question}Les forklaringene under mot kapitlet. Rett det som er galt i innhold eller språk, på bokmål og engelsk, og la resten stå ord for ord. Svar med hele lista.\n${rules}\n\n${JSON.stringify(written, null, 1)}`, ['word', 'explanation', 'word_en', 'explanation_en']);
+    if (read.length !== written.length) { console.log(`  SKIPPED ${name}: ${written.length} words became ${read.length}`); return false; }
+    const lists = {nb: read.map((w) => ({word: w.word!, explanation: w.explanation!})), en: read.map((w) => ({word: w.word_en!, explanation: w.explanation_en!}))};
+    const problem = rejectReason(lists.nb) ?? rejectReason(lists.en);
+    if (problem) { console.log(`  SKIPPED ${name}: ${problem}`); return false; }
+    for (const [language, entries] of Object.entries(lists)) fs.writeFileSync(path.join(__dirname, `important_words/${language}/${bookId}-${chapter}.json`), JSON.stringify(entries, null, 2) + '\n');
+    console.log(`Saved: ${name} (${read.length} words)`);
+    return true;
+}
+
+/**
  * Flaggkontrakten for dette skriptet (#51, #52, #53).
  *
  * Samme fem flagg som før. To ting er nye, og begge er kontraktens poeng:
@@ -154,6 +176,7 @@ const SPEC: Record<string, FlagSpec> = {
     book: COMMON_FLAGS.book,
     chapter: COMMON_FLAGS.chapter,
     local: COMMON_FLAGS.local,
+    gemini: {kind: 'boolean', help: 'Gemini through agy (the subscription): bokmål and English at once'},
     help: COMMON_FLAGS.help,
 };
 
@@ -210,13 +233,13 @@ async function main(): Promise<void> {
     useLocal = options.local;
     const {language, bookStart, bookEnd, chapterStart, chapterEnd} = options;
 
-    if (!useLocal && !process.env.ANTHROPIC_API_KEY) {
+    if (!useLocal && !flags.gemini && !process.env.ANTHROPIC_API_KEY) {
         console.error('ANTHROPIC_API_KEY mangler. Sett den, eller kjør med --local.');
         process.exit(1);
     }
 
     console.log(`Language: ${language}`);
-    console.log(`Model: ${useLocal ? `${getTaskModel(TASK)} (eller en større som alt ligger i minnet)` : anthropicModel}`);
+    console.log(`Model: ${flags.gemini ? 'gemini-helium-high (agy)' : useLocal ? `${getTaskModel(TASK)} (eller en større som alt ligger i minnet)` : anthropicModel}`);
     console.log(`Books: ${bookStart}-${bookEnd}${chapterStart ? `, chapter ${chapterStart}-${chapterEnd ?? chapterStart}` : ''}`);
 
     let written = 0;
@@ -238,7 +261,7 @@ async function main(): Promise<void> {
                 continue;
             }
 
-            if (await generateImportantWords(language, book.id, chapter)) written++;
+            if (await (flags.gemini ? withGemini(book.id, chapter) : generateImportantWords(language, book.id, chapter))) written++;
             else rejected++;
         }
     }

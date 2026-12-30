@@ -108,7 +108,7 @@ The order is not free. What has to come first:
 | `stories` | `scan-stories.ts`, `stories.ts` | systematic scan, then generation |
 | `number-symbolism` | `number-symbolism.ts` | number symbolism |
 | `important_words` | `important-words-chapter.ts` | key words (#34) |
-| `word4word` | `word4word.ts` | word-for-word. **Only correct for `tanach` and `sblgnt`** |
+| `word4word` | `word4word-fill.ts`, `word4word.ts` | word-for-word. **Only correct for `tanach` and `sblgnt`**. `word4word-fill.ts` finds the verses that do not have all their words, and explains them |
 | `verse-translation` | `verse-translation.ts` | notes per verse |
 | `chapter_summaries`, `book_summaries` | `chapter-summary.ts`, `book-summary.ts` | |
 | `chapter-context`, `book-context` | `chapter-context.ts`, `book-context.ts` | |
@@ -144,22 +144,20 @@ used. A word that also means something else fills the answer with verses about t
 `bun test tests/search-words.test.ts` checks that every place and story exists and that
 the languages have the same passages. The site gets it with the ordinary import.
 
-### Has content, but no generator
+### Chosen and written by hand
 
-Five directories have files on disk without any script that produces them:
+These have no script that makes them, and need none (#39). Each is a chosen set, and is whole as it
+stands: a chapter without a file is a chapter that has nothing of the kind, not a gap.
+They are translated like the rest.
 
-| directory | files | |
+| directory | what it is | to add one |
 |---|---|---|
-| `chapter_insights` | 193 | #39 |
-| `timeline` | 112 | not in #39 |
-| `verse_sermon` | 10 | #39 |
-| `verse_prayer` | 8 | #39 |
-| `daily_verse` | 4 | not in #39 |
+| `chapter_insights` | a panel for a chapter with a shape of its own: the days of creation, the table of nations, the parables of Matthew 13 | write `nb/<book>-<chapter>.json`, with the `type` of one that looks like it |
+| `timeline` | the events, the books and the world around them | add to the file in `nb/` it belongs to |
+| `daily_verse` | the verse of the day, one file for each year | a new file in `nb/` before the year begins |
+| `verse_prayer`, `verse_sermon` | four prayers and five short sermons, shown at their verses | write `nb/<book>-<chapter>-<verse>.txt` |
 
-**All five are in `CONTENT_DIRS`** and are therefore translated, but they cannot
-be filled in for a new language unless the Norwegian content exists first.
-`timeline` and `daily_verse` are not mentioned in #39 — they should be added
-there.
+Then `bun generate/translate.ts` and `bun generate/nynorsk.ts` with the directory.
 
 ### Deliberately not translated
 
