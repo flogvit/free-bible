@@ -15,4 +15,4 @@ test('in Hebrew the reading that is read, and a maqqef keeps two words together'
     expect(wordsOf('אֶל־הוֹשֵׁעַ ׀ *עליך **עָלָךְ׃ פ \u202c')).toEqual(['אֶל־הוֹשֵׁעַ', 'עָלָךְ']));
 
 test('every verse has the words of the verse', () =>
-    expect(incomplete().map((v) => `${v.bookId}:${v.chapterId}:${v.verseId}`)).toEqual([]));
+    expect(incomplete().map((v) => `${v.bookId}:${v.chapterId}:${v.verseId}`)).toEqual([]), 60_000); // Reads 31,000 files: 5 seconds are too few on a busy machine.
