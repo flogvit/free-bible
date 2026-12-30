@@ -6,7 +6,7 @@
  *   1. three readings: bokmål alone, nynorsk alone, and the two side by side
  *   2. one ruling on every finding, with the forms looked up in Norsk Ordbank, which also writes the
  *      corrected verse
- *   (osen and oses: alone, and beside the checked osnb; no word bank)
+ *   (osen, oses and ossv: alone, and beside the checked osnb; no word bank)
  *   3. the confirmed corrections go into the text; the old reading goes to `versions`
  * The findings, the rulings and the refused findings are kept in proofread/check/<book>/<chapter>.json (check-osen/, check-oses/), so
  * a chapter is never checked twice for the same text. Chosen from the trial in eval/proofread/trial.ts.
@@ -29,18 +29,19 @@ import {NOTES, compactPrompt, pairPrompt, witnessPrompt, finding, askClaude, usa
 const GEN = import.meta.dir;
 const RAW = path.join(GEN, 'bibles_raw');
 const ORDBANK = process.env.ORDBANK_DIR ?? path.join(os.homedir(), '.cache', 'flogvit-ordbank');
-export const TEXTS = {nb: 'osnb', nn: 'osnn', en: 'osen', es: 'oses'} as const;
+export const TEXTS = {nb: 'osnb', nn: 'osnn', en: 'osen', es: 'oses', sv: 'ossv'} as const;
 export type Lang = keyof typeof TEXTS;
 /** What --text checks: the two Norwegian texts against each other, or the English or Spanish beside the checked osnb. */
 const RUNS: Record<string, {langs: Lang[]; dir: string}> = {
     norwegian: {langs: ['nb', 'nn'], dir: 'check'},
     osen: {langs: ['en'], dir: 'check-osen'},
     oses: {langs: ['es'], dir: 'check-oses'},
+    ossv: {langs: ['sv'], dir: 'check-ossv'},
 };
 export interface TextVerse {verseId: number; text: string; versions?: any[]}
 export interface Finding {verseId: number; quote: string; replacement: string; type: 'error' | 'grammar'; reason: string}
 export interface Ruling {text: Lang; verseId: number; confirmed: number[]; verse: string; type: 'error' | 'grammar'; reason: string; oldDefensible: boolean}
-const LANGUAGE: Record<Lang, string> = {nb: 'Norwegian bokmål', nn: 'Norwegian nynorsk', en: 'American English', es: 'Spanish'};
+const LANGUAGE: Record<Lang, string> = {nb: 'Norwegian bokmål', nn: 'Norwegian nynorsk', en: 'American English', es: 'Spanish', sv: 'Swedish'};
 interface Record_ {model: string; at: string; signature: string; findings: Partial<Record<Lang, Finding[]>>; rulings: Ruling[]; refused: string[]; appliedAt?: string; appliedSignature?: string}
 
 const read = (t: string, b: number, c: number): TextVerse[] => JSON.parse(fs.readFileSync(path.join(RAW, t, `${b}`, `${c}.json`), 'utf8'));
@@ -66,7 +67,7 @@ export function wordFacts(lang: 'nb' | 'nn', before: string, after: string): str
 }
 
 const RULING_SCHEMA = {type: 'object', properties: {rulings: {type: 'array', items: {type: 'object', properties: {
-    text: {type: 'string', enum: ['nb', 'nn', 'en', 'es']}, verseId: {type: 'integer'}, confirmed: {type: 'array', items: {type: 'integer'}}, verse: {type: 'string'},
+    text: {type: 'string', enum: ['nb', 'nn', 'en', 'es', 'sv']}, verseId: {type: 'integer'}, confirmed: {type: 'array', items: {type: 'integer'}}, verse: {type: 'string'},
     type: {type: 'string', enum: ['error', 'grammar']}, reason: {type: 'string'}, oldDefensible: {type: 'boolean'},
 }, required: ['text', 'verseId', 'confirmed', 'verse', 'type', 'reason', 'oldDefensible'], additionalProperties: false}}}, required: ['rulings'], additionalProperties: false};
 
@@ -132,7 +133,7 @@ async function check(langs: Lang[], b: number, c: number, model: string, effort:
             const v = of(lang).find(x => +x.verseId === id); if (!v) return [];
             const reports = mine.filter(f => +f.verseId === id).map(f => {
                 numbered.set(++n, `${lang} ${id}: «${f.quote}» → «${f.replacement}»: ${f.reason}`);
-                return `  ${n}. [${f.type}] «${f.quote}» → «${f.replacement}». ${f.reason}${lang === 'en' || lang === 'es' ? '' : `\n     Word bank: ${wordFacts(lang, f.quote, f.replacement)}`}`;
+                return `  ${n}. [${f.type}] «${f.quote}» → «${f.replacement}». ${f.reason}${lang !== 'nb' && lang !== 'nn' ? '' : `\n     Word bank: ${wordFacts(lang, f.quote, f.replacement)}`}`;
             });
             return [`${lang} verse ${id}\n  ORIGINAL: ${src.find(x => +x.verseId === id)?.text ?? ''}\n  NOW: ${v.text}\n${reports.join('\n')}`];
         });
