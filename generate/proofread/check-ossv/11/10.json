@@ -1,0 +1,33 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-30T15:42:26.752Z",
+ "signature": "25b2618161ed7ea8",
+ "findings": {
+  "sv": [
+   {
+    "verseId": 2,
+    "quote": "guld i stor mängd",
+    "replacement": "guld i mycket stor mängd",
+    "type": "error",
+    "reason": "Grundtextens förstärkningsord מְאֹד (”mycket”) i רַב־מְאֹד har utelämnats om guldet.",
+    "text": "sv"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "sv",
+   "verseId": 2,
+   "confirmed": [
+    1
+   ],
+   "verse": "Hon kom till Jerusalem med ett mycket stort följe, med kameler som bar balsamkryddor, guld i mycket stor mängd och ädelstenar. När hon kom till Salomo talade hon med honom om allt som hon hade på hjärtat.",
+   "type": "error",
+   "reason": "I ”guld i stor mängd” saknades grundtextens förstärkande ord ”mycket” (hebreiska meod). Texten säger att guldet var mycket rikligt.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-30T15:42:26.752Z",
+ "appliedSignature": "9a5099d18ce8f99f"
+}

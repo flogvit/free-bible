@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-30T15:38:54.945Z",
+ "signature": "9f97c2d9bb2786f5",
+ "findings": {
+  "sv": [
+   {
+    "verseId": 40,
+    "quote": "säger: Så sant",
+    "replacement": "säger: ’Så sant",
+    "type": "grammar",
+    "reason": "Det inre talet efter ”säger:” saknar inledande enkelt citattecken, till skillnad från vers 26 och 27.",
+    "text": "sv"
+   },
+   {
+    "verseId": 42,
+    "quote": "huvuden.”",
+    "replacement": "huvuden.’”",
+    "type": "grammar",
+    "reason": "Det inre talet som börjar i vers 40 saknar avslutande enkelt citattecken.",
+    "text": "sv"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "sv",
+   "verseId": 40,
+   "confirmed": [
+    1
+   ],
+   "verse": "För jag lyfter min hand mot himlen och säger: ’Så sant jag lever för evigt,",
+   "type": "grammar",
+   "reason": "Det inre talet efter ”säger:” saknade inledande citattecken före ”Så sant jag lever”, till skillnad från det inre talet i vers 26 och 27.",
+   "oldDefensible": false
+  },
+  {
+   "text": "sv",
+   "verseId": 42,
+   "confirmed": [
+    2
+   ],
+   "verse": "Jag ska göra mina pilar druckna av blod, och mitt svärd ska äta kött – blod av slagna och fångar, från fiendens långhåriga huvuden.’”",
+   "type": "grammar",
+   "reason": "Eden som börjar i vers 40 med ”Så sant jag lever” slutar här, men efter ”långhåriga huvuden.” saknades det avslutande inre citattecknet.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-30T15:38:54.946Z",
+ "appliedSignature": "252a379c2ee5cdcb"
+}

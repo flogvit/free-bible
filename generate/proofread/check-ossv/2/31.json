@@ -1,0 +1,50 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-30T15:35:43.330Z",
+ "signature": "de6ec5fca43bf0ae",
+ "findings": {
+  "sv": [
+   {
+    "verseId": 13,
+    "quote": "säga: Mina",
+    "replacement": "säga: ’Mina",
+    "type": "grammar",
+    "reason": "Det inre talet till Israels barn saknar inledande enkelt citattecken (’) inne i HERRENS tal."
+   },
+   {
+    "verseId": 17,
+    "quote": "hämtade andan.”",
+    "replacement": "hämtade andan.’”",
+    "type": "grammar",
+    "reason": "Det inre talet som börjar i vers 13 saknar avslutande enkelt citattecken (’) före det yttre."
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "sv",
+   "verseId": 13,
+   "confirmed": [
+    1
+   ],
+   "verse": "”Du ska tala till Israels barn och säga: ’Mina sabbater ska ni verkligen hålla, för sabbaten är ett tecken mellan mig och er från släkte till släkte, för att ni ska veta att jag är HERREN, som helgar er.",
+   "type": "grammar",
+   "reason": "Budskapet som Mose ska framföra är ett citat inne i HERRENS tal, men det inledande enkla citattecknet saknades i ”säga: Mina sabbater”.",
+   "oldDefensible": false
+  },
+  {
+   "text": "sv",
+   "verseId": 17,
+   "confirmed": [
+    2
+   ],
+   "verse": "Den är ett tecken för evigt mellan mig och Israels barn, för på sex dagar gjorde HERREN himlen och jorden, men på den sjunde dagen vilade han och hämtade andan.’”",
+   "type": "grammar",
+   "reason": "Det inre citatet som börjar i vers 13 slutar här, men efter ”hämtade andan.” saknades det avslutande enkla citattecknet före det yttre.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-30T15:35:43.330Z",
+ "appliedSignature": "aa9cd884bed37127"
+}

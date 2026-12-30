@@ -1,0 +1,71 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-30T15:56:08.411Z",
+ "signature": "870fa7de7ca7d6c2",
+ "findings": {
+  "sv": [
+   {
+    "verseId": 6,
+    "quote": "blått purpur",
+    "replacement": "blå purpur",
+    "type": "grammar",
+    "reason": "Purpur är ett n-ord (purpurn), så adjektivet ska stå i utrum: blå.",
+    "text": "sv"
+   },
+   {
+    "verseId": 46,
+    "quote": "HERREN: Låt",
+    "replacement": "HERREN: ’Låt",
+    "type": "grammar",
+    "reason": "Det inre citatet efter ”så säger Herren HERREN” saknar inledande citattecken, till skillnad från vers 22, 28, 32 och 35.",
+    "text": "sv"
+   },
+   {
+    "verseId": 49,
+    "quote": "HERREN.”",
+    "replacement": "HERREN.’”",
+    "type": "grammar",
+    "reason": "Det inre citatet som börjar i vers 46 måste avslutas här före det yttre citattecknet.",
+    "text": "sv"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "sv",
+   "verseId": 6,
+   "confirmed": [
+    1
+   ],
+   "verse": "klädda i blå purpur, ståthållare och landshövdingar, ståtliga unga män allesammans, ryttare som red på hästar.",
+   "type": "grammar",
+   "reason": "”Purpur” är ett n-ord (purpurn), så adjektivet ska ha formen ”blå”, inte ”blått” som i ”blått purpur”.",
+   "oldDefensible": false
+  },
+  {
+   "text": "sv",
+   "verseId": 46,
+   "confirmed": [
+    2
+   ],
+   "verse": "För så säger Herren HERREN: ’Låt en folkskara dra upp mot dem, och gör dem till skräck och till byte.",
+   "type": "grammar",
+   "reason": "Herrens tal efter ”För så säger Herren HERREN:” saknade inledande citattecken, till skillnad från samma formel i vers 22, 28, 32 och 35.",
+   "oldDefensible": false
+  },
+  {
+   "text": "sv",
+   "verseId": 49,
+   "confirmed": [
+    3
+   ],
+   "verse": "Man ska låta er skändlighet komma över er, och ni ska få bära synderna med era avgudar. Och ni ska inse att jag är Herren HERREN.’”",
+   "type": "grammar",
+   "reason": "Det inre citatet som börjar i vers 46 slutar här, men efter ”jag är Herren HERREN.” stod bara det yttre citattecknet.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-30T15:56:08.415Z",
+ "appliedSignature": "182170f3506d743b"
+}

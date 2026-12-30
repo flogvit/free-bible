@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-30T15:36:11.907Z",
+ "signature": "93b4f7142e7e83fe",
+ "findings": {
+  "sv": [
+   {
+    "verseId": 47,
+    "quote": "inte får ätas.”",
+    "replacement": "inte får ätas.",
+    "type": "grammar",
+    "reason": "Citattecknet stänger ett tal som redan avslutades med ’” i vers 45, och inget nytt tal har öppnats i vers 46."
+   },
+   {
+    "verseId": 47,
+    "quote": "inte får ätas.”",
+    "replacement": "inte får ätas.",
+    "type": "grammar",
+    "reason": "Citattecknet avslutar ett tal som redan är avslutat med ’” i vers 45, så det saknar motsvarande inledande citattecken.",
+    "text": "sv"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "sv",
+   "verseId": 47,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "för att man ska skilja mellan det orena och det rena, mellan de djur som får ätas och de djur som inte får ätas.",
+   "type": "grammar",
+   "reason": "Citattecknet efter ”inte får ätas.” stängde ett tal som redan avslutas i vers 45. Inget nytt tal inleds i vers 46–47, så tecknet saknade motsvarighet.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-30T15:36:11.908Z",
+ "appliedSignature": "9681d7366cb8d9a4"
+}

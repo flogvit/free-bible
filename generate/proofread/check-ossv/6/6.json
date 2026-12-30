@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-30T15:39:09.542Z",
+ "signature": "6725583a5bc109fb",
+ "findings": {
+  "sv": [
+   {
+    "verseId": 10,
+    "quote": "säger till er: Ropa! Då",
+    "replacement": "säger till er: ’Ropa!’ Då",
+    "type": "grammar",
+    "reason": "Det citerade ropet inne i Josuas tal saknar de inre citattecknen ’…’."
+   },
+   {
+    "verseId": 19,
+    "quote": "är helgat åt HERREN. Det ska",
+    "replacement": "är helgade åt HERREN. De ska",
+    "type": "grammar",
+    "reason": "Kongruensfel: det samordnade subjektet med ”alla föremål” är plural och kräver ”helgade” och ”De”."
+   },
+   {
+    "verseId": 10,
+    "quote": "säger till er: Ropa! Då",
+    "replacement": "säger till er: ’Ropa!’ Då",
+    "type": "grammar",
+    "reason": "Det citerade ropet inne i Josuas tal saknar inre citattecken ’…’.",
+    "text": "sv"
+   },
+   {
+    "verseId": 19,
+    "quote": "är helgat åt HERREN. Det ska",
+    "replacement": "är helgade åt HERREN. De ska",
+    "type": "grammar",
+    "reason": "Det samordnade subjektet med ”alla föremål” är plural och kräver ”helgade” och ”de”.",
+    "text": "sv"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "sv",
+   "verseId": 10,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Men Josua hade befallt folket: ”Ni ska inte ropa och inte låta er röst höras, och inte ett ord ska komma ur er mun förrän den dag jag säger till er: ’Ropa!’ Då ska ni ropa.”",
+   "type": "grammar",
+   "reason": "Det citerade ropet ”Ropa!” inne i Josuas tal saknade inre citattecken, så att det inte syntes var det började och slutade.",
+   "oldDefensible": false
+  },
+  {
+   "text": "sv",
+   "verseId": 19,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Allt silver och guld och alla föremål av brons och järn är helgade åt HERREN. De ska komma till HERRENS skattkammare.”",
+   "type": "grammar",
+   "reason": "Subjektet ”Allt silver och guld och alla föremål” är plural, men ”är helgat” och ”Det” stod i singular. Det ska heta ”är helgade” och ”De”.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-30T15:39:09.543Z",
+ "appliedSignature": "2ce565b9b79a87e1"
+}
