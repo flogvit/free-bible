@@ -28,7 +28,7 @@ describe.each(KINDS)('%s', (kind) => {
     const [nb, nn] = ['nb', 'nn'].map((l) => path.join(ROOT, kind, l)) as [string, string];
     const read = (dir: string, f: string) => fs.readFileSync(path.join(dir, f), 'utf-8').trim();
     const open = (dir: string, f: string) => (f.endsWith('.json') ? JSON.parse(read(dir, f)) : read(dir, f));
-    test('no file that bokmål does not have', () => expect(filesOf(nn).filter((f) => !filesOf(nb).includes(f))).toEqual([]));
+    test('no file that bokmål does not have', () => { const bokmaal = new Set(filesOf(nb)); expect(filesOf(nn).filter((f) => !bokmaal.has(f))).toEqual([]); });
     if (WHOLE.includes(kind)) test('all of it, or nothing', () => expect(filesOf(nn)).toEqual(filesOf(nb)));
     test('what is not words is the same', () => {
         // An important word stands as in our Bible in the language: «666» in osnb is «seks hundre og sekstiseks» in osnn.
