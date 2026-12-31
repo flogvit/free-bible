@@ -1,6 +1,7 @@
 /**
  * The Kingdom Holding translation (bibelen.ai) from the publisher's own spreadsheet:
  * the sheet «Verses», one verse per row, written to `bibles_raw/bibel2026/` as it stands.
+ * The translator's comments are in English and become the footnotes of the verse.
  * The licence (CC BY-NC-ND 4.0) allows no changes, so nothing is corrected here: an error
  * in the text goes to the publisher, and the next spreadsheet is read the same way.
  *
@@ -38,7 +39,7 @@ async function main(): Promise<void> {
         const bookId = names.indexOf(A!) + 1, chapterId = Number(B), key = `${bookId}/${chapterId}`;
         if (!D?.trim()) throw new Error(`no text in ${A} ${B}:${C}`);
         if (!chapters.has(key)) chapters.set(key, []);
-        chapters.get(key)!.push({bookId, chapterId, verseId: Number(C), text: D, ...(E ? {footnotes: [{text: E, source: 'oversettelse'}]} : {})});
+        chapters.get(key)!.push({bookId, chapterId, verseId: Number(C), text: D, ...(E ? {footnotes: [{text: E, source: 'oversettelse', lang: 'en'}]} : {})});
     }
     for (const [key, chapter] of chapters) {
         fs.mkdirSync(path.join(OUT, path.dirname(key)), {recursive: true});

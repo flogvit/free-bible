@@ -19,6 +19,9 @@ describe('the Kingdom Holding translation (#309)', () => {
         expect(verses.length).toBe(31155);
         expect(verses.filter(v => !v.text.trim())).toEqual([]);
     });
+    test('has a link to the audiobook for every chapter', () => {
+        expect(Object.keys(read('bibel2026/audio.json').chapters)).toEqual(chapters.map(c => c.replace('/', '-')));
+    });
     test('has the verse numbers of osnb: an Old Testament with others would be shown beside the wrong verses', () => {
         const numbers = (id: string, c: string) => read(`${id}/${c}.json`).map((v: {verseId: number}) => v.verseId).join();
         expect(chapters.filter(c => Number(c.split('/')[0]) < 40 && numbers('bibel2026', c) !== numbers('osnb', c))).toEqual([]);
