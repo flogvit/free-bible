@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-31T02:30:40.668Z",
+ "signature": "88b92116a878eed6",
+ "findings": {
+  "fr": [
+   {
+    "verseId": 24,
+    "quote": "Asriel",
+    "replacement": "Azriel",
+    "type": "error",
+    "reason": "L’hébreu porte עַזְרִיאֵל (Azriel) ; « Asriel » (אַשְׂרִיאֵל) est un autre personnage, un descendant de Manassé cité en Nombres 26.31 et 1 Chroniques 7.14."
+   },
+   {
+    "verseId": 13,
+    "quote": "Séba",
+    "replacement": "Shéba",
+    "type": "error",
+    "reason": "L’hébreu שֶׁבַע commence par un shin, rendu partout ailleurs par « Sh » dans ce chapitre ; « Séba » est le nom d’un autre personnage et d’un pays.",
+    "text": "fr"
+   },
+   {
+    "verseId": 24,
+    "quote": "Asriel",
+    "replacement": "Azriel",
+    "type": "error",
+    "reason": "L’hébreu porte עַזְרִיאֵל (Azriel) ; « Asriel » (אַשְׂרִיאֵל) est un autre personnage de la tribu de Manassé.",
+    "text": "fr"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "fr",
+   "verseId": 13,
+   "confirmed": [
+    1
+   ],
+   "verse": "Leurs frères, selon leurs maisons paternelles : Micaël, Meshullam, Shéba, Joraï, Jaecan, Zia et Héber, sept en tout.",
+   "type": "error",
+   "reason": "« Séba » est la forme française d’un autre nom hébreu, celui d’un fils de Cush. Le nom de ce Gadite commence par un shin et se transcrit « Shéba ».",
+   "oldDefensible": false
+  },
+  {
+   "text": "fr",
+   "verseId": 24,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Voici les chefs de leurs maisons paternelles : Épher, Jisheï, Éliel, Azriel, Jérémie, Hodavia et Jachdiel, vaillants guerriers, hommes de renom, chefs de leurs maisons paternelles.",
+   "type": "error",
+   "reason": "« Asriel » est le nom d’un autre descendant de Manassé (Nombres 26.31). L’hébreu porte ici un nom différent, « Azriel ».",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-31T02:30:40.672Z",
+ "appliedSignature": "51c0587164611a87"
+}

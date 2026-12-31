@@ -1,0 +1,51 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-31T02:32:34.577Z",
+ "signature": "549e25d7c4f7f7ec",
+ "findings": {
+  "fr": [
+   {
+    "verseId": 23,
+    "quote": "Bésaï",
+    "replacement": "Betsaï",
+    "type": "error",
+    "reason": "L’hébreu porte בֵצָי (Betsaï), une autre famille que בֵסַי (Bésaï) du verset 52 : les deux noms sont confondus."
+   },
+   {
+    "verseId": 47,
+    "quote": "Zia",
+    "replacement": "Sia",
+    "type": "error",
+    "reason": "L’hébreu סִיעָא commence par un samekh, donc « Sia » ; « Zia » est le nom d’un autre personnage, le Gadite de 1 Chroniques 5.13.",
+    "text": "fr"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "fr",
+   "verseId": 23,
+   "confirmed": [
+    1
+   ],
+   "verse": "les fils de Betsaï : trois cent vingt-quatre ;",
+   "type": "error",
+   "reason": "« Bésaï » confondait cette famille avec celle du verset 52. L’hébreu distingue les deux noms et porte ici « Betsaï ».",
+   "oldDefensible": false
+  },
+  {
+   "text": "fr",
+   "verseId": 47,
+   "confirmed": [
+    2
+   ],
+   "verse": "les fils de Kéros, les fils de Sia, les fils de Padon,",
+   "type": "error",
+   "reason": "« Zia » ne correspond pas au nom hébreu, qui commence par un s : « Sia ». « Zia » est le nom d’un autre homme, en 1 Chroniques 5.13.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-31T02:32:34.579Z",
+ "appliedSignature": "027690984303e172"
+}
