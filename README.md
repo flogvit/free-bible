@@ -1,18 +1,45 @@
 # Free Bibles
 
-Bible translations made with large language models, free to use, plus a
-canonical verse-numbering layer that lets any translation be cross-referenced
-against any other.
+**The whole Bible in eight languages, translated from the Hebrew and the Greek, with
+everything a reader needs to understand it, and more than 7,000 drawings. It is free to
+read, and free to take and build on.**
 
-This is not an attempt to produce *the correct* translation. It is a
-transparency layer over the source text: the reader can bring up the Hebrew or
-Greek, see it explained, and judge the rendering for themselves. Any translation
-is only one of the versions you could produce, so where a verse was changed, the
-earlier reading and the reason are kept in the data rather than discarded.
+<p align="center">
+<img src="graphics/walk/day-1.svg" width="150" alt="The first day" title="The first day">
+<img src="graphics/stories/noahs-dager-og-arken.svg" width="150" alt="Noah and the ark" title="Noah and the ark">
+<img src="graphics/walk/david-goliath.svg" width="150" alt="David and Goliath" title="David and Goliath">
+<img src="graphics/stories/daniel-i-lovehulen.svg" width="150" alt="Daniel in the lions' den" title="Daniel in the lions' den">
+<img src="graphics/stories/jesus-stiller-stormen.svg" width="150" alt="Jesus stills the storm" title="Jesus stills the storm">
+</p>
 
-Read it at **[bible.flogvit.com](https://bible.flogvit.com)**. The web frontend
-is a separate repository; this one holds the texts, the material around them,
-and the scripts that produce both.
+Open a chapter and you find more than the text:
+
+- **What it is about:** a summary, the background, and the words a reader today needs explained.
+- **Who is in it:** 1,897 people, each with an article and a portrait of their own.
+- **What happens:** 1,355 stories, each with a drawing, and a timeline you can walk along.
+- **What it means:** 136 themes, the prophecies and where they are fulfilled, and Matthew
+  Henry's commentary on the whole Bible in today's language.
+- **What it says in the original:** every Hebrew and Greek word, explained one by one.
+
+**Read it at [bible.flogvit.com](https://bible.flogvit.com).** Not everything is in every
+language yet: [here is how far each one has come](#how-far-each-language-has-come).
+
+### More from the same Bible
+
+Three sister sites are being built on this, and open in time:
+
+- [music.flogvit.com](https://music.flogvit.com): songs about the Bible, with words that
+  light up as you sing along
+- [video.flogvit.com](https://video.flogvit.com): animated films of the stories for
+  children, with the Bible text itself read aloud
+- [games.flogvit.com](https://games.flogvit.com): the film stops, and the child plays what
+  happens next
+
+### What is in this repository
+
+The texts, the material around them, the drawings, and the scripts that make them. The site
+itself is a separate repository. Here is also a [verse numbering](#verse-numbering-as-a-library)
+that lets any translation be compared with any other, verse by verse.
 
 ## What you can use today
 
@@ -96,6 +123,11 @@ own English is here in full. In today's English the New Testament is done.
 
 ## Can you trust a Bible made by a language model?
 
+The translations are made with large language models. This is not an attempt to produce
+*the correct* translation: you can bring up the Hebrew or Greek, see it explained, and
+judge the rendering for yourself. Where a verse was changed, the earlier reading and the
+reason are kept in the data.
+
 That question deserves a real answer rather than reassurance, and it is in
 [docs/how-the-text-is-made.md](docs/how-the-text-is-made.md): how a chapter is
 translated, what the proofreading does and does not catch, what is known to be
@@ -104,8 +136,8 @@ weak, and how to check any single verse against the source yourself.
 ## The drawings
 
 [`graphics/`](graphics/README.md) has every drawing on bible.flogvit.com as an SVG of
-its own: a cover for each book, a picture for almost every chapter, and nearly two
-thousand people. Use them for whatever you like. They are drawn with Claude Design, and so
+its own: a cover for each book, a picture for almost every chapter, 1,355 stories, 1,617 moments in
+the lives of the people, and the 1,897 people themselves. Use them for whatever you like. They are drawn with Claude Design, and so
 is the [walk through time](https://bible.flogvit.com/en/tidslinje/vandring) along the timeline.
 
 ## Which models made what
