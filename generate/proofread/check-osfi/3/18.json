@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-31T01:46:02.397Z",
+ "signature": "d0d5a4530d80da9d",
+ "findings": {
+  "fi": [
+   {
+    "verseId": 28,
+    "quote": "ulos saastuttamisenne vuoksi",
+    "replacement": "ulos sen vuoksi, että saastutatte sen",
+    "type": "error",
+    "reason": "Alkutekstin objekti ”sen” (maan) puuttuu, ja ”saastuttamisenne” ymmärtyy niin, että saastutettavina ovat puhuteltavat eikä maa."
+   },
+   {
+    "verseId": 28,
+    "quote": "saastuttamisenne vuoksi",
+    "replacement": "sen vuoksi, että saastutatte sen",
+    "type": "error",
+    "reason": "Alkutekstin objekti אֹתָהּ (’sen’, maan) puuttuu, joten ei käy ilmi, että saastuttamisen kohteena on maa.",
+    "text": "fi"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "fi",
+   "verseId": 28,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Silloin te ette saastuta maata, eikä se oksenna teitä ulos, niin kuin se oksensi ulos kansan, joka oli siellä ennen teitä.",
+   "type": "error",
+   "reason": "Sanoista ”saastuttamisenne vuoksi” puuttui alkutekstin objekti ”sen” eli maa, ja ne saattoi ymmärtää niin, että saastutettavina olivat puhuteltavat. Nyt käy ilmi, että kyse on maan saastuttamisesta.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-31T01:46:02.397Z",
+ "appliedSignature": "4489f3b4630c1805"
+}
