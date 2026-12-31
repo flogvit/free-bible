@@ -67,8 +67,8 @@ languages come after it.
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|---|
 | The Bible | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | 1,189 chapters |
 | Book summaries | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 66 books |
-| Chapter summaries | 99 % | 99 % | 99 % | 99 % | – | – | – | – | 1,189 chapters |
-| Background to the chapters | 99 % | 99 % | 99 % | 99 % | – | – | – | – | 1,189 chapters |
+| Chapter summaries | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 1,189 chapters |
+| Background to the chapters | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 1,189 chapters |
 | Background to the books | ✓ | ✓ | ✓ | – | – | – | – | – | 66 books |
 | People | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 1,897 people |
 | Themes | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 136 themes |

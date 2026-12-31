@@ -17,8 +17,8 @@ as someone else — see [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Word-for-word](#word-for-word) | 31,172 / 31,167 verses | complete | Claude (costs money) |
 | [Key words per chapter](#key-words-per-chapter) | 1,189 / 1,189 chapters | complete | local model |
 | [Day mentions](#day-mentions) | 549 / 1,189 chapters | **640** chapters | local model |
-| [Chapter summaries](#chapter-summaries) | 1,188 / 1,189 chapters | **1** chapters | local model |
-| [Chapter context](#chapter-context) | 1,188 / 1,189 chapters | **1** chapters | local model |
+| [Chapter summaries](#chapter-summaries) | 1,189 / 1,189 chapters | complete | local model |
+| [Chapter context](#chapter-context) | 1,189 / 1,189 chapters | complete | local model |
 | [Book summaries and book context](#book-summaries-and-book-context) | 132 / 132 documents | complete | local model |
 | [Translation notes per verse](#translation-notes-per-verse) | 1 / 31,167 verses | **31,166** verses | Claude (costs money) |
 | [People](#people) | 1,897 people | — | Claude (costs money) |
@@ -36,8 +36,8 @@ language. ✓ is finished, – is not begun.
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|---|
 | The Bible | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | 1,189 chapters |
 | Book summaries | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 66 books |
-| Chapter summaries | 99 % | 99 % | 99 % | 99 % | – | – | – | – | 1,189 chapters |
-| Background to the chapters | 99 % | 99 % | 99 % | 99 % | – | – | – | – | 1,189 chapters |
+| Chapter summaries | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 1,189 chapters |
+| Background to the chapters | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 1,189 chapters |
 | Background to the books | ✓ | ✓ | ✓ | – | – | – | – | – | 66 books |
 | People | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 1,897 people |
 | Themes | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 136 themes |
@@ -118,25 +118,13 @@ Issue: #33
 
 One paragraph on what happens in the chapter. Written in Norwegian; other languages get them by translation, not by generating again.
 
-**1,188 of 1,189 chapters.**
-
-Missing: Joel 4
-
-```
-bun generate/chapter-summary.ts --local --book 29 --chapter 4
-```
+**1,189 of 1,189 chapters.** Complete.
 
 ## Chapter context
 
 Historical, literary and theological background for the chapter.
 
-**1,188 of 1,189 chapters.**
-
-Missing: Joel 4
-
-```
-bun generate/chapter-context.ts --local --book 29 --chapter 4
-```
+**1,189 of 1,189 chapters.** Complete.
 
 ## Book summaries and book context
 
