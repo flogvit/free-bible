@@ -52,6 +52,12 @@ Gemini through the `agy` command line program: the subscription it is signed in 
 
 *Hand-rolled argument parsing — the flags are not generated from here.*
 
+### `generate/bibel2026.ts`
+
+The Kingdom Holding translation (bibelen.ai) from the publisher's own spreadsheet: the sheet «Verses», one verse per row, written to `bibles_raw/bibel2026/` as it stands.
+
+*Hand-rolled argument parsing — the flags are not generated from here.*
+
 ### `generate/bible-persons.ts`
 
 | flag | type | default | meaning |
@@ -960,4 +966,4 @@ Not executable, and therefore have no flags:
 
 ---
 
-73 of 83 scripts use the common flag contract.
+73 of 84 scripts use the common flag contract.

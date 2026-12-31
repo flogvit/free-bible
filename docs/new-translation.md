@@ -168,6 +168,16 @@ Testament is CC BY 4.0. `statement` must say both.
 `coverage`, `features`, `provenance`. `coverage` is computed from the data — do
 not write it by hand.
 
+### `audio.json` — a translation that is read aloud
+
+Optional. `url` is the whole audiobook, and `chapters` has one link per chapter, by
+`<book>-<chapter>`. The site shows the link on that translation only, and opens the whole
+audiobook for a chapter that has no link of its own yet.
+
+```json
+{"provider": "spotify", "url": "https://open.spotify.com/show/…", "chapters": {"1-1": "https://open.spotify.com/episode/…"}}
+```
+
 ## Step 7 — Regenerate the index
 
 ```bash

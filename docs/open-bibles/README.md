@@ -46,6 +46,8 @@ reasons and sources are in their `license.json`.
 - **7 CC BY-NC-ND** — matched and free-ish, but **NonCommercial + NoDerivatives**: incompatible
   with a freemium/commercial platform. Excluded (`jv_jvn`, `so_jimale`, `tg_tgk`, `bo_ntb`,
   `ur_geo`, `wo_kyg`, `wo_wol_nt_2010`).
+  One such is published: `bibel2026`, which its publisher gave us for the site (#309). It is
+  shown for free and word for word.
 - **14 excluded** — confirmed copyrighted / permission-only (NET Bible, NVI, several national
   Bible-society editions).
 - **1041 unmatched** — the bulk of the downloaded collection. Their descriptive translation names

@@ -79,6 +79,10 @@ generate/bibles_raw/osnb/1/1.json          # Genesis 1
 CC BY 4.0, so text from a New Testament here must credit it. The exact wording is
 in each translation's `license.json`.
 
+One more modern Norwegian translation is here with its publisher's leave: `bibel2026`, from
+Kingdom Holding AS ([bibelen.ai](https://bibelen.ai)). It is **not** ours and not MIT: it is
+CC BY-NC-ND 4.0, so it may be shared as it stands and with credit, but not changed or sold.
+
 Around 80 further translations, harvested from open sources rather than made
 here, are also in `generate/bibles_raw/` with their own licences. Check the
 `license.json` before using one; they are not all as permissive.
