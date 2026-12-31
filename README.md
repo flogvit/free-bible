@@ -73,7 +73,7 @@ languages come after it.
 | People | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 1,897 people |
 | Themes | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 136 themes |
 | Stories | ✓ | ✓ | ✓ | – | – | – | – | – | 1,355 stories |
-| Key words | ✓ | ✓ | ✓ | – | – | – | – | – | 1,189 chapters |
+| Important words | ✓ | ✓ | ✓ | – | – | – | – | – | 1,189 chapters |
 | Insights | ✓ | ✓ | ✓ | 1 % | – | – | – | – | 96 chapters |
 | Timeline | ✓ | ✓ | ✓ | – | – | – | – | – | 56 files |
 | Prophecies and gospel parallels | ✓ | ✓ | ✓ | – | – | – | – | – | 2 files |

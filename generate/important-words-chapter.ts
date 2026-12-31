@@ -77,7 +77,8 @@ async function write(keys: string[]): Promise<Record<string, Word[]>> {
     const answer = await askClaude(`Choose and explain the key words of ${keys.length > 1 ? 'each of these chapters' : 'this chapter'} of the Bible, in bokmål (nb), nynorsk (nn) and English (en).\n${RULES}\n\n${chapters(keys)}`,
         obj({chapters: list({chapter: str, words: list({nb: pair, nn: pair, en: pair})})}), MODEL, 'medium');
     const written: Record<string, Word[]> = {};
-    for (const c of answer.chapters) written[c.chapter] = c.words;
+    // The order says which chapter it is: now and then the answer gives a chapter another name than its key.
+    for (const [i, c] of answer.chapters.entries()) written[answer.chapters.length === keys.length ? keys[i]! : c.chapter] = c.words;
     for (const key of keys) if (!written[key]?.length) throw new Error(`no words for ${key}`);
     return written;
 }
