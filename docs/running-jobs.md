@@ -14,7 +14,7 @@ correct. This page is about *how* to run, not *what*.
 Both exist, and which one you get is not always obvious.
 
 **Most scripts go to the Claude API if you forget `--local`.** That is the
-default, not the exception. `bun generate/important-words-chapter.ts` uses Claude
+default, not the exception. `bun generate/chapter-summary.ts` uses Claude
 and costs money; the same command with `--local` uses Ollama and costs nothing.
 
 Two scripts are the other way round and take `--remote` instead, because local is
@@ -109,7 +109,7 @@ in both directions; read the measured columns instead.
 | model | downloaded | resident | used for |
 |---|---|---|---|
 | `bge-m3` | 1.2 GB | — | embeddings — semantic references, text verification |
-| `qwen3.5:27b` | 17 GB | 35.0 GB | triage, key words, osmain verification |
+| `qwen3.5:27b` | 17 GB | 35.0 GB | triage, osmain verification |
 | `granite4.1:30b` | 17 GB | 52.6 GB | second judge in text verification |
 | `gemma4:31b` | 19 GB | — | first judge, mapping generation, song references |
 | `qwen3.6:35b` | 23 GB | 28.8 GB | judging semantic cross-reference candidates |

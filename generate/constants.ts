@@ -96,10 +96,6 @@ export const taskModels: Record<string, string> = {
     // sendte aldri noe modellvalg, så den falt til ollamaModel. Tabellen sa 27b,
     // og det var død config. Satt til det som faktisk har produsert tag-dataene.
     tags: "qwen3.5:122b",
-    // Nøkkelordekstraksjon per kapittel (#5). 27b og ikke 122b med vilje: dette
-    // er samme klasse arbeid som tags, og trenger ikke den store modellen når
-    // den er ledig.
-    words: "qwen3.5:27b",
     references: "qwen3.5:122b",
     translate: "qwen3.5:122b",
     songs: "gemma4:31b",

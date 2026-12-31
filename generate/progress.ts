@@ -38,7 +38,7 @@ export const KINDS: Kind[] = [
     {title: 'People', unit: 'people', dirs: ['persons']},
     {title: 'Themes', unit: 'themes', dirs: ['themes']},
     {title: 'Stories', unit: 'stories', dirs: ['stories']},
-    {title: 'Key words', unit: 'chapters', of: 'chapters', dirs: ['important_words']},
+    {title: 'Important words', unit: 'chapters', of: 'chapters', dirs: ['important_words']},
     {title: 'Insights', unit: 'chapters', dirs: ['chapter_insights']},
     {title: 'Timeline', unit: 'files', dirs: ['timeline']},
     {title: 'Prophecies and gospel parallels', unit: 'files', dirs: ['prophecies', 'gospel_parallels']},

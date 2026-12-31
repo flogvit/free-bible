@@ -376,15 +376,15 @@ Key-term consistency across a translation.
 
 ### `generate/important-words-chapter.ts`
 
-Nøkkelord per kapittel, med forklaring på norsk.
+The important words of each chapter, explained for an ordinary reader, in bokmål, nynorsk and English at once.
 
 | flag | type | default | meaning |
 |---|---|---|---|
-| `--language` | string | `nb` | language code, e.g. nb |
 | `--book` | range | — | book or book range, e.g. 1 or 1-5 |
 | `--chapter` | range | — | chapter or chapter range |
-| `--local` | boolean | — | use the local Ollama instead of Claude |
-| `--gemini` | boolean | — | Gemini through agy (the subscription): bokmål and English at once |
+| `--force` | boolean | — | run again even if the output already exists |
+| `--jobs` | number | `6` | how many calls at a time |
+| `--max-week` | number | `70` | stop when this much of the subscription's week is used, in per cent |
 | `--help` | boolean | — | show this text |
 
 ### `generate/kjor-na.ts`
