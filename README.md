@@ -56,6 +56,44 @@ Around 80 further translations, harvested from open sources rather than made
 here, are also in `generate/bibles_raw/` with their own licences. Check the
 `license.json` before using one; they are not all as permissive.
 
+## How far each language has come
+
+The Bible comes first in every language. The material around it is written in bokmål and
+translated from there, one kind at a time: Spanish is being done now, and the other
+languages come after it.
+
+<!-- progress: written by generate/build-status.ts, do not edit by hand -->
+| | Bokmål | Nynorsk | English | Spanish | Swedish | Finnish | French | German | the whole is |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|---|
+| The Bible | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | 1,189 chapters |
+| Book summaries | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 66 books |
+| Chapter summaries | 99 % | 99 % | 99 % | 99 % | – | – | – | – | 1,189 chapters |
+| Background to the chapters | 99 % | 99 % | 99 % | 99 % | – | – | – | – | 1,189 chapters |
+| Background to the books | ✓ | ✓ | ✓ | – | – | – | – | – | 66 books |
+| People | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 1,897 people |
+| Themes | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 136 themes |
+| Stories | ✓ | ✓ | ✓ | – | – | – | – | – | 1,355 stories |
+| Key words | ✓ | ✓ | ✓ | – | – | – | – | – | 1,189 chapters |
+| Insights | ✓ | ✓ | ✓ | 1 % | – | – | – | – | 96 chapters |
+| Timeline | ✓ | ✓ | ✓ | – | – | – | – | – | 56 files |
+| Prophecies and gospel parallels | ✓ | ✓ | ✓ | – | – | – | – | – | 2 files |
+| Numbers and what they mean | ✓ | ✓ | ✓ | – | – | – | – | – | 326 numbers |
+| Days of the church year | ✓ | ✓ | ✓ | – | – | – | – | – | 48 days |
+| Reading plans | ✓ | ✓ | ✓ | – | – | – | – | – | 38 plans |
+| Verse of the day, prayers and sermons | ✓ | ✓ | ✓ | – | – | – | – | – | 11 files |
+| Tags | ✓ | – | ✓ | – | – | – | – | – | 42 files |
+| «How are you?» | ✓ | – | – | – | – | – | – | – | 1 file |
+| Why one verse leads to another | 95 % | – | 34 % | – | – | – | – | – | 31,167 verses |
+| Hebrew and Greek word for word | ✓ | – | – | – | – | – | – | – | 31,167 verses |
+| Matthew Henry in today's language | ✓ | – | 21 % | – | – | – | – | – | 1,189 chapters |
+<!-- /progress -->
+
+✓ is finished, – is not begun. The links between verses are the same in every language, so a
+reader has them everywhere; what is translated is the sentence that says why. Matthew Henry's
+own English is here in full. In today's English the New Testament is done.
+
+[STATUS.md](STATUS.md) has the counts behind this, and what to run to fill a gap.
+
 ## Can you trust a Bible made by a language model?
 
 That question deserves a real answer rather than reassurance, and it is in

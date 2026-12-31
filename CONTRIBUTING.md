@@ -99,6 +99,10 @@ One pull request per claimed range, titled with the range.
 on every run, and if every contributor regenerated it, every pull request would
 conflict. It is regenerated after merge.
 
+The table in `README.md` comes from the same command. Leave it out too, unless your range
+starts or finishes a kind of material in a language: then `generate/progress.test.ts` is red
+until you run `bun generate/build-status.ts` and commit `README.md` with your work.
+
 Data files are large. If your range produced thousands of them, say so in the
 description — that is expected, not a mistake.
 
