@@ -98,7 +98,10 @@ export const WORKS: Record<string, Work> = {
     },
 };
 
-const LANGUAGES: Record<string, string> = {nb: 'dagens norske bokmål'};
+const LANGUAGES: Record<string, string> = {nb: 'dagens norske bokmål', 'en-modern': "today's English"};
+
+/** The source's own language made new: its prompts are in English, and the original stays beside it (#281). */
+const MODERN_ENGLISH = 'en-modern';
 
 // ---------------------------------------------------------------- OSIS → paragraphs
 
@@ -345,7 +348,31 @@ Formatet:
 
 Ord som har gitt feil mening før: «undo» er å gjøre ugjort eller oppheve, aldri «gjøre om igjen» (det er å gjenta). «Bones» er knokler, ikke «bein» der det kan leses som legger og føtter. «His generation» er samtiden, ikke «hans slekt».`;
 
+const ENGLISH_BRIEF = (w: Work) => `The task is to put ${w.author}'s commentary (${w.title}, ${w.written}) into today's English for people who read the Bible now. The content stays; only the language is made new. Write freely and naturally, as a good English writer would put it today: divide long sentences, change the order and the words where it reads better. But every line of reasoning must be there: every claim, premise, conclusion, piece of evidence, quotation and reference. Nothing is added, nothing is taken away or shortened, nothing is explained or softened. ${w.author}'s views, faith and tone are kept, also where they are dated, and so are his images and his pointed sayings: a proverb or a play on words is given in words that work today, not flattened.
+
+The language:
+- Plain, warm, international English that works for British and American readers and for those who have English as their second language. American spelling.
+- No thee, thou, ye, hath, doth, -eth, "it is observable that", "improve" for "make use of". No slang, no management words, no contractions in the author's own voice.
+- Words that have changed their meaning are given in the sense they had: prevent = go before, conversation = way of life, let = hinder, want = lack, meat = food, charity = love, discover = reveal or show, presently = at once, nice = overly exact, affections = the inclinations of the heart, sensible of = aware of, professor = one who professes the faith, peculiar = his own, painful = painstaking, awful = awe-inspiring, admire = wonder at, own = acknowledge, carnal = worldly or sinful, by and by = immediately, still = always.
+- God, Christ and the Holy Spirit (Holy Ghost) are "he" with a small letter.
+
+The format:
+- Paragraph by paragraph: as many paragraphs as the source, in the same order.
+- Markup stays where it is: <h>heading</h>, <i>…</i>, <b>…</b>, <sup>verse number</sup>, <br>, <note>…</note>.
+- <ref osisRef="…">…</ref>: osisRef exactly as in the source. The text inside is written as a modern reference (John iii. 21 → John 3:21; Eccles. 12. 13 → Eccles. 12:13; ver. 14, 15 → vv. 14–15). His numbered points (I., II., 1., (1.), [1.]) stay as they are.
+- The Bible text that opens a paragraph (the King James quotation with <sup>verse numbers</sup>) and the Bible words quoted in the text are given in modern English close to the King James wording, since the commentary discusses just those words. Where the point rests on an old word, keep the word and let the sentence show its sense. Do not quote a modern Bible translation from memory.
+- References to other works keep all numbers and letters (§ 3, p. 329, cap. 18 → ch. 18, l. 4 → book 4). No reference is added.
+- Latin, Greek and Hebrew words and quotations stand as in the source.`;
+
 const numbered = (ps: string[]) => ps.map((p, i) => `[${i + 1}] ${p}`).join('\n\n');
+
+function whereInEnglish(file: ChapterFile, u: Unit): string {
+    const s = file.sections[u.section];
+    const verses = file.chapter === 0 ? 'the introduction to the book'
+        : s.from === 0 ? `the introduction to chapter ${file.chapter}`
+        : `chapter ${file.chapter}, ${s.to > s.from ? `verses ${s.from}–${s.to}` : `verse ${s.from}`}`;
+    return `book ${file.book} (of 66), ${verses}${s.paragraphs.length > u.end - u.start ? `, paragraphs ${u.start + 1}–${u.end} of ${s.paragraphs.length}` : ''}`;
+}
 
 function where(file: ChapterFile, u: Unit): string {
     const s = file.sections[u.section];
@@ -365,6 +392,15 @@ function where(file: ChapterFile, u: Unit): string {
 export interface Prompt { fixed: string; unit: string }
 
 export function translatePrompt(w: Work, lang: string, file: ChapterFile, u: Unit): Prompt {
+    if (lang === MODERN_ENGLISH) return {
+        fixed: `${ENGLISH_BRIEF(w)}
+
+Answer with "paragraphs": one string for each paragraph of the source.`,
+        unit: `The text is from ${whereInEnglish(file, u)}.
+
+SOURCE (${sourceOf(file, u).length} paragraphs):
+${numbered(sourceOf(file, u))}`,
+    };
     return {
         fixed: `Du gjengir ${w.describe} på ${LANGUAGES[lang]}.
 
@@ -379,10 +415,11 @@ ${numbered(sourceOf(file, u))}`,
 }
 
 export function reviewPrompt(w: Work, lang: string, file: ChapterFile, u: Unit): Prompt {
+    const english = lang === MODERN_ENGLISH;
     const source = sourceOf(file, u);
     const mechanical = mechanicalProblems(source, u.text!);
     const advisory = source.flatMap((s, i) => referenceProblems(s, u.text![i] ?? '')
-        .filter(p => !p.blocking).map(p => `avsnitt ${i + 1}: ${formatProblem(p)}`));
+        .filter(p => !p.blocking).map(p => `${english ? 'paragraph' : 'avsnitt'} ${i + 1}: ${formatProblem(p)}`));
     const found = [...mechanical, ...advisory];
     // On its last send a unit carries what its last review found: findings, the argument, and quotes that did not match.
     const last = u.retried ? u.reviews.at(-1) : undefined;
@@ -391,6 +428,31 @@ export function reviewPrompt(w: Work, lang: string, file: ChapterFile, u: Unit):
         ...(last.argument.problems ? [`argumentasjonen: ${last.argument.problems}`] : []),
         ...last.skipped.map(x => `ikke rettet, sitatet stemte ikke: ${x}`),
     ] : [];
+    if (english) return {
+        fixed: `You are the proofreader of a rendering of an old commentary. This was the brief:
+
+${ENGLISH_BRIEF(w)}
+
+Go through the rendering against the source, paragraph by paragraph.
+
+1. The argument. Find each line of reasoning in the source (the premises, the conclusions and the evidence: Bible passages, quotations, authorities) and check that each is in the rendering with the same content and the same weight. Say in "argument" whether the premises, the conclusions and the evidence are kept, and in "problems" what is missing, changed or added (an empty string if nothing).
+2. Errors: wrong meaning (above all old words read in their modern sense), content that is missing, shortened or added, a wrong reference or number, markup that is gone, grammar, and language that is still old or stiff.
+
+Each finding carries only the place that is changed:
+- "paragraph": the number of the paragraph in the rendering
+- "quote": the exact text in the rendering that is to be replaced, character by character with markup, just long enough to be found once in the paragraph
+- "replacement": what is to stand there instead
+Never send whole paragraphs. Free, natural English is part of the task and is not an error: do not report taste.
+Severity: critical = the meaning is wrong, or content is missing or added; major = a reference, a number, a piece of evidence or a shade of meaning the argument rests on is wrong; minor = language and style that is wrong, not only different.
+If the rendering is good, "issues" is empty. "score" is 0–10, where 10 is faithful and well written with nothing left to do.`,
+        unit: `The text is from ${whereInEnglish(file, u)}.
+${found.length ? `\nMechanical check of the references (numbers that differ from the source; judge each and correct what is wrong):\n${found.map(f => '- ' + f).join('\n')}\n` : ''}${earlier.length ? `\nThe last review found this. See whether each point still holds, and correct what does, with a quote that stands exactly so in the rendering:\n${earlier.map(f => '- ' + f).join('\n')}\n` : ''}
+SOURCE (${source.length} paragraphs):
+${numbered(source)}
+
+RENDERING (${u.text!.length} paragraphs):
+${numbered(u.text!)}`,
+    };
     return {
         fixed: `Du er korrekturleser for en gjengivelse av ${w.describe} på ${LANGUAGES[lang]}.
 
@@ -751,6 +813,9 @@ function chunk<T>(items: T[], size: (t: T) => number): T[][] {
 
 // ---------------------------------------------------------------- publishing
 
+/** Latin words and names as English prints them today: «Caesar» and «quae», not «Cæsar» and «quæ». */
+export const modernLetters = (text: string) => text.replace(/[æœÆŒ]/g, c => ({æ: 'ae', œ: 'oe', Æ: 'Ae', Œ: 'Oe'})[c]!);
+
 /**
  * A book's rendered chapters, once every unit in it is settled: a stuck one is marked `unchecked`, and shown in the
  * source's words if it has no rendering (#173: a book is not left behind for one unit). Undefined while work is left.
@@ -764,7 +829,7 @@ export function bookFiles(states: ChapterState[], sources: Map<string, ChapterFi
             const unchecked = us.filter(u => u.status !== 'checked').map(u => ({start: u.start, end: u.end, ...(u.text ? {} : {english: true as const})}));
             return {
                 from: s.from, to: s.to,
-                paragraphs: us.flatMap(u => u.text ?? sourceOf(src, u)),
+                paragraphs: us.flatMap(u => u.text ?? sourceOf(src, u)).map(p => lang === MODERN_ENGLISH ? modernLetters(p) : p),
                 models: [...new Set(us.flatMap(u => [u.translator, u.model]).filter((m): m is string => !!m))],
                 ...(unchecked.length ? {unchecked} : {}),
             };
