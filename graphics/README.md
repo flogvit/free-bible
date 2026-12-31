@@ -12,11 +12,14 @@ written in the file.
 
 | folder | what | name of the file |
 |---|---|---|
-| `covers/` | one for each of the 66 books | `01-genesis.svg` |
+| `covers/` | one for each of the 66 books, and one for the time between the testaments | `01-genesis.svg` |
 | `chapters/` | one for each chapter that has its own | `01-genesis/002.svg` |
 | `people/` | the people of the Bible | the id in `generate/persons/` |
 | `themes/` | one for each theme | the id in `generate/themes/` |
 | `stories/` | one for each story | the id in `generate/stories/` |
+| `days/`, `readings/` | the days of the church year, and Sundays without a name by where the gospel begins | the id in `generate/days/`, `43.10.11.svg` |
+| `events/`, `prophecies/`, `parallels/` | what is drawn for an event, a prophecy or what the Gospels tell together; the others have the picture of a story | the id in `generate/timeline/`, `generate/prophecies/`, `generate/gospel_parallels/` |
+| `moments/` | moments in the life of a person that no story tells | `into-the-ark.svg` |
 | `things/` | the single things the chapters are put together from | `anchor.svg` |
 | `walk/` | the walk through time: a picture for each stop | the id in `generate/timeline/`, as `flood.svg` |
 | `walk/gates/` | the gate each period begins with | `exodus.svg` |
