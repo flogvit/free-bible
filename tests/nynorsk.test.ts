@@ -31,7 +31,9 @@ describe.each(KINDS)('%s', (kind) => {
     test('no file that bokmål does not have', () => expect(filesOf(nn).filter((f) => !filesOf(nb).includes(f))).toEqual([]));
     if (WHOLE.includes(kind)) test('all of it, or nothing', () => expect(filesOf(nn)).toEqual(filesOf(nb)));
     test('what is not words is the same', () => {
-        expect(filesOf(nn).filter((f) => JSON.stringify(shape(open(nn, f))) !== JSON.stringify(shape(open(nb, f))))).toEqual([]);
+        // An important word stands as in our Bible in the language: «666» in osnb is «seks hundre og sekstiseks» in osnn.
+        const compared = (dir: string, f: string) => { const o = open(dir, f); return JSON.stringify(shape(kind === 'important_words' ? o.map((w: {explanation: string}) => w.explanation) : o)); };
+        expect(filesOf(nn).filter((f) => compared(nn, f) !== compared(nb, f))).toEqual([]);
     });
     test('no bokmål is left', () => {
         // An id is not a text: «disiplene».

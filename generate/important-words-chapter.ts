@@ -41,7 +41,7 @@ const RULES = `The words stand in a list beside the chapter on a Bible site for 
 - What is not in the text (history, geography, the meaning of a Hebrew or Greek name) only when it is well established; when it is not sure, leave it out.
 - Written from the faith of the church, a Lutheran one, that the Bible is the word of God: no reservations about what it tells ("according to tradition", "in Jewish and Christian belief", "is said to have"), no source criticism. Old Testament promises are fulfilled in Christ; say so only where the chapter bears it, and not in every line. Miracles, angels and demons are told as they are told.
 - God is «Herren» in nb and nn, "the LORD" in English in the Old Testament. Never name Bible editions or publishers.
-- Bokmål: natural, modern, moderate. Nynorsk: real nynorsk and not bokmål respelled, with infinitives in -a (vera, koma, gjera), «blir/vart», «ikkje», «frå», «dei», short genitives without -s where it is natural («folket til Gud», «Guds folk» is fine). English: plain, American spelling. Quotation marks «» in nb and nn, "" in English.`;
+- Bokmål: natural, modern, moderate. Nynorsk: real nynorsk and not bokmål respelled, with infinitives in -a (vera, koma, gjera), «blir/vart», «ikkje», «frå», «dei», «kapittelet», short genitives without -s where it is natural («folket til Gud», «Guds folk» is fine). English: plain, American spelling. Quotation marks «» in nb and nn, "" in English.`;
 
 const chapters = (keys: string[]) => keys.map(key => {
     const [book, chapter] = key.split('-').map(Number);
