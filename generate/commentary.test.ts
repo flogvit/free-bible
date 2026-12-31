@@ -1,6 +1,6 @@
 import {describe, expect, test} from 'bun:test';
 import {
-    apiAccounts, spentIn, afterReview, afterTranslation, applyFindings, bookFiles, chaptersFromEntries, costOf, failed, isCreditExhausted,
+    apiAccounts, spentIn, afterReview, afterTranslation, applyFindings, bookFiles, chaptersFromEntries, modernLetters, costOf, failed, isCreditExhausted,
     lastSend, mechanicalProblems, nextRequests, osisToParagraphs, recheck, reviewPrompt, splitParagraphs, translatePrompt, WORKS, worstCase,
     type Review, type Unit,
 } from './commentary.js';
@@ -156,6 +156,11 @@ describe('prompt caching (#163: as cheap as it can be)', () => {
             expect(make(w, 'nb', file, a).fixed).toBe(make(w, 'nb', {...file, chapter: 9}, b).fixed);
             expect(make(w, 'nb', file, a).fixed).not.toContain('In the beginning');
             expect(make(w, 'nb', file, a).unit).toContain('In the beginning');
+            // Modern English (#281) is asked for in English, with nothing of the Norwegian brief in it.
+            const english = make(w, 'en-modern', file, a);
+            expect(english.fixed).toContain("today's English");
+            expect(english.fixed + english.unit).not.toMatch(/[æøå]|avsnitt|kilde/i);
+            expect(english.unit).toContain('In the beginning');
         }
     });
     test('cache writes and reads are counted in what was spent', () => {
@@ -240,4 +245,8 @@ test('each account has its own month: rows from before accounts were named are t
     expect(spentIn(rows, now, 'vhanssen-menneske.no', 'vhanssen-menneske.no')).toBe(190);
     expect(spentIn(rows, now, 'other', 'vhanssen-menneske.no')).toBe(5);
     expect(spentIn(rows, now)).toBe(195);
+});
+
+test('modern English prints Latin with today\'s letters', () => {
+    expect(modernLetters('Ælian and Cæsar: <i>pœnæ</i>')).toBe('Aelian and Caesar: <i>poenae</i>');
 });
