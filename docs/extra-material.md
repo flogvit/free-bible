@@ -7,6 +7,7 @@ Summaries, people, themes, stories and the rest, from bokmål to a language we h
 3. **Try a few files:** `bun generate/extra-material.ts es chapter_summaries <file> <file>` with the names of a few files from the nb folder (Genesis 22 and Romans 8 are good ones), and read them.
 4. **Run a kind:** `bun generate/extra-material.ts es chapter_summaries`. It goes on where it was when started again, and waits by itself when the quota is used up.
 5. **The last reading:** the same with `--leftovers`. What is still doubtful is in `~/.cache/flogvit-extra/es/todo-<kind>.json`, and is not written to `generate/`.
-6. `bun test tests`, a pull request, and out with the next load of data. Whatever is not there yet is shown in English.
+6. **Themes need a hand:** `alsoCalled` (what a reader types in the search) comes out in bokmål, and the helplines are Norwegian. Write search words in the language, and give helplines that can be called where it is spoken, each looked up first. The Spanish ones show how; `tests/themes.test.ts` is red until it is done.
+7. `bun test tests`, a pull request, and out with the next load of data. Whatever is not there yet is shown in English.
 
 The order is by what a reader meets first: summaries, introductions, people, themes and stories. References and word for word are the largest and come last.
