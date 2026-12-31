@@ -813,6 +813,9 @@ function chunk<T>(items: T[], size: (t: T) => number): T[][] {
 
 // ---------------------------------------------------------------- publishing
 
+/** Latin words and names as English prints them today: «Caesar» and «quae», not «Cæsar» and «quæ». */
+export const modernLetters = (text: string) => text.replace(/[æœÆŒ]/g, c => ({æ: 'ae', œ: 'oe', Æ: 'Ae', Œ: 'Oe'})[c]!);
+
 /**
  * A book's rendered chapters, once every unit in it is settled: a stuck one is marked `unchecked`, and shown in the
  * source's words if it has no rendering (#173: a book is not left behind for one unit). Undefined while work is left.
@@ -826,7 +829,7 @@ export function bookFiles(states: ChapterState[], sources: Map<string, ChapterFi
             const unchecked = us.filter(u => u.status !== 'checked').map(u => ({start: u.start, end: u.end, ...(u.text ? {} : {english: true as const})}));
             return {
                 from: s.from, to: s.to,
-                paragraphs: us.flatMap(u => u.text ?? sourceOf(src, u)),
+                paragraphs: us.flatMap(u => u.text ?? sourceOf(src, u)).map(p => lang === MODERN_ENGLISH ? modernLetters(p) : p),
                 models: [...new Set(us.flatMap(u => [u.translator, u.model]).filter((m): m is string => !!m))],
                 ...(unchecked.length ? {unchecked} : {}),
             };
