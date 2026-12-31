@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-31T02:11:19.694Z",
+ "signature": "e59972b800dd2133",
+ "findings": {
+  "fi": [
+   {
+    "verseId": 27,
+    "quote": "Filippin Kesarean",
+    "replacement": "Filippoksen Kesarean",
+    "type": "error",
+    "reason": "Kaupunki on nimetty Filippos-nimisen hallitsijan mukaan, mutta ”Filippin” on Filippi-kaupungin genetiivi eli viittaa väärään nimeen."
+   },
+   {
+    "verseId": 27,
+    "quote": "Filippin Kesarean",
+    "replacement": "Filippoksen Kesarean",
+    "type": "error",
+    "reason": "Alkutekstin Φιλίππου on henkilönnimen Filippos genetiivi, mutta ”Filippin” on Makedonian Filippi-kaupungin genetiivi eli viittaa toiseen paikkaan.",
+    "text": "fi"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "fi",
+   "verseId": 27,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Jeesus ja hänen opetuslapsensa lähtivät Filippoksen Kesarean kyliin. Matkalla hän kysyi opetuslapsiltaan: ”Kuka minä ihmisten mielestä olen?”",
+   "type": "error",
+   "reason": "”Filippin” on Filippi-kaupungin nimen genetiivi, mutta alkuteksti tarkoittaa hallitsija Filipposta, jonka mukaan kaupunki on nimetty. Siksi oikea muoto on ”Filippoksen Kesarean”.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-31T02:11:19.699Z",
+ "appliedSignature": "6b8a86072a9c8764"
+}

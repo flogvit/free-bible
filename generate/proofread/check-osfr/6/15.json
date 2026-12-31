@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-31T02:27:02.514Z",
+ "signature": "d3773d36d109e392",
+ "findings": {
+  "fr": [
+   {
+    "verseId": 1,
+    "quote": "désert de Sin",
+    "replacement": "désert de Tsin",
+    "type": "error",
+    "reason": "L’hébreu porte צִן (Tsin), au sud de Juda, et non סִין (Sin), qui est un autre désert, celui d’Exode 16."
+   },
+   {
+    "verseId": 3,
+    "quote": "passait à Sin",
+    "replacement": "passait à Tsin",
+    "type": "error",
+    "reason": "L’hébreu porte צִנָה (vers Tsin), et non Sin, qui désigne un autre lieu."
+   },
+   {
+    "verseId": 1,
+    "quote": "désert de Sin",
+    "replacement": "désert de Tsin",
+    "type": "error",
+    "reason": "L’hébreu צִן (avec tsadé) désigne le désert de Tsin, près de Kadès, et non le désert de Sin (סִין) d’Exode 16, qui est un autre lieu.",
+    "text": "fr"
+   },
+   {
+    "verseId": 3,
+    "quote": "passait à Sin",
+    "replacement": "passait à Tsin",
+    "type": "error",
+    "reason": "L’hébreu צִנָה désigne Tsin, près de Kadès-Barnéa, et non Sin (סִין), qui est un autre lieu.",
+    "text": "fr"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "fr",
+   "verseId": 1,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Le lot de la tribu des fils de Juda, selon leurs clans, s’étendait jusqu’à la frontière d’Édom, jusqu’au désert de Tsin, vers le sud, à l’extrême sud.",
+   "type": "error",
+   "reason": "« désert de Sin » nommait un autre lieu, le désert d’Exode 16. L’hébreu porte ici Tsin, le désert proche de Kadès, au sud de Juda.",
+   "oldDefensible": false
+  },
+  {
+   "text": "fr",
+   "verseId": 3,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Elle sortait au sud de la montée d’Akrabbim, passait à Tsin, montait au sud de Kadès-Barnéa, passait à Hetsron, montait à Addar et tournait vers Karkaa.",
+   "type": "error",
+   "reason": "« passait à Sin » nommait un autre lieu. L’hébreu porte ici Tsin, près de Kadès-Barnéa.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-31T02:27:02.515Z",
+ "appliedSignature": "5c6f01a313ea89f5"
+}

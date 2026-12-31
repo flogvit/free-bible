@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-31T02:25:50.381Z",
+ "signature": "aa5d46d3efd12712",
+ "findings": {
+  "fr": [
+   {
+    "verseId": 3,
+    "quote": "désert de Sin",
+    "replacement": "désert de Tsin",
+    "type": "error",
+    "reason": "L’original porte צִן (Tsin), près de Kadès ; « Sin » désigne en français un autre désert (סִין, Exode 16.1).",
+    "text": "fr"
+   },
+   {
+    "verseId": 4,
+    "quote": "passera par Sin",
+    "replacement": "passera par Tsin",
+    "type": "error",
+    "reason": "L’original porte צִן (Tsin) ; « Sin » est le nom d’un autre lieu (סִין).",
+    "text": "fr"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "fr",
+   "verseId": 3,
+   "confirmed": [
+    1
+   ],
+   "verse": "Du côté sud, votre territoire partira du désert de Tsin et longera Édom. À l’est, votre frontière sud commencera à l’extrémité de la mer Salée.",
+   "type": "error",
+   "reason": "« désert de Sin » désignait un autre lieu, le désert d’Exode 16.1. L’hébreu porte ici Tsin, le désert proche de Kadès.",
+   "oldDefensible": false
+  },
+  {
+   "text": "fr",
+   "verseId": 4,
+   "confirmed": [
+    2
+   ],
+   "verse": "Puis votre frontière tournera au sud de la montée d’Akrabbim, passera par Tsin et aboutira au sud de Kadès-Barnéa. Elle continuera vers Hatsar-Addar et passera par Atsmon.",
+   "type": "error",
+   "reason": "« passera par Sin » donnait le nom d’un autre lieu, celui d’Exode 16.1. L’hébreu porte ici Tsin, près de Kadès-Barnéa.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-31T02:25:50.383Z",
+ "appliedSignature": "3a4bb8b4e3a838bf"
+}

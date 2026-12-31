@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-31T02:46:41.311Z",
+ "signature": "6cde96dfb99451c8",
+ "findings": {
+  "fr": [
+   {
+    "verseId": 5,
+    "quote": "tous les saints,",
+    "replacement": "tous les saints.",
+    "type": "grammar",
+    "reason": "La phrase s’achève ici, puisque le verset 6 commence une nouvelle phrase par « Je prie » avec une majuscule : il faut un point et non une virgule."
+   },
+   {
+    "verseId": 5,
+    "quote": "tous les saints,",
+    "replacement": "tous les saints.",
+    "type": "grammar",
+    "reason": "La phrase s’achève ici, puisque le verset 6 ouvre une nouvelle phrase avec « Je prie » : il faut un point et non une virgule.",
+    "text": "fr"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "fr",
+   "verseId": 5,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "car j’entends parler de ton amour et de la foi que tu as envers le Seigneur Jésus et à l’égard de tous les saints.",
+   "type": "grammar",
+   "reason": "La phrase se terminait par une virgule (« tous les saints, ») alors que le verset suivant commence une nouvelle phrase par « Je prie ». Il fallait un point.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-31T02:46:41.313Z",
+ "appliedSignature": "b7675d1842c54cc2"
+}

@@ -1,0 +1,58 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-31T02:25:40.371Z",
+ "signature": "fb9de347bb2fa918",
+ "findings": {
+  "fr": [
+   {
+    "verseId": 14,
+    "quote": "désert de Sin, quand",
+    "replacement": "désert de Tsin, quand",
+    "type": "error",
+    "reason": "L’hébreu porte צִן (Tsin), le désert de Kadès, et non סִין (Sin), un autre désert, situé entre Élim et le Sinaï (Exode 16.1)."
+   },
+   {
+    "verseId": 14,
+    "quote": "désert de Sin.",
+    "replacement": "désert de Tsin.",
+    "type": "error",
+    "reason": "Même confusion de lieu : Kadès se trouve dans le désert de Tsin (צִן), et non dans celui de Sin (סִין)."
+   },
+   {
+    "verseId": 14,
+    "quote": "désert de Sin, quand",
+    "replacement": "désert de Tsin, quand",
+    "type": "error",
+    "reason": "L’hébreu porte צִן (Tsin), le désert de Kadès, et non סִין (Sin), un autre désert, situé entre Élim et le Sinaï.",
+    "text": "fr"
+   },
+   {
+    "verseId": 14,
+    "quote": "à Kadès, dans le désert de Sin.",
+    "replacement": "à Kadès, dans le désert de Tsin.",
+    "type": "error",
+    "reason": "Même confusion de lieu : Kadès se trouve dans le désert de Tsin (צִן), et non dans celui de Sin (סִין).",
+    "text": "fr"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "fr",
+   "verseId": 14,
+   "confirmed": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "verse": "Car dans le désert de Tsin, quand la communauté a cherché querelle, vous vous êtes rebellés contre mon ordre, au lieu de manifester ma sainteté sous leurs yeux, par l’eau. » Ce sont les eaux de Meriba, à Kadès, dans le désert de Tsin.",
+   "type": "error",
+   "reason": "« Désert de Sin » désignait, aux deux endroits du verset, un autre lieu que celui du texte hébreu. L’hébreu porte צִן (Tsin), le désert où se trouve Kadès, et non סִין (Sin), le désert situé entre Élim et le Sinaï (Exode 16.1).",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-31T02:25:40.372Z",
+ "appliedSignature": "f5d98eb556add622"
+}

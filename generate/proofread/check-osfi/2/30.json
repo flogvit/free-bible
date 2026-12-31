@@ -1,0 +1,52 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-31T01:44:57.642Z",
+ "signature": "5efc100b478ee0ec",
+ "findings": {
+  "fi": [
+   {
+    "verseId": 31,
+    "quote": "sano: Tämä",
+    "replacement": "sano: ’Tämä",
+    "type": "grammar",
+    "reason": "Puheen sisällä oleva, israelilaisille välitettävä puhe alkaa ilman sisäkkäistä lainausmerkkiä ’.",
+    "text": "fi"
+   },
+   {
+    "verseId": 33,
+    "quote": "kansastaan.”",
+    "replacement": "kansastaan.’”",
+    "type": "grammar",
+    "reason": "Jakeessa 31 alkava sisäkkäinen puhe päättyy tähän, mutta sen lopettava lainausmerkki ’ puuttuu.",
+    "text": "fi"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "fi",
+   "verseId": 31,
+   "confirmed": [
+    1
+   ],
+   "verse": "Puhu israelilaisille ja sano: ’Tämä on oleva minun pyhä voiteluöljyni sukupolvesta toiseen.",
+   "type": "grammar",
+   "reason": "Israelilaisille välitettävä puhe alkoi kohdassa ”sano: Tämä” ilman sisäkkäistä lainausmerkkiä. Puhe jatkuu jakeen 33 loppuun.",
+   "oldDefensible": false
+  },
+  {
+   "text": "fi",
+   "verseId": 33,
+   "confirmed": [
+    2
+   ],
+   "verse": "Jokainen, joka sekoittaa sen kaltaista voidetta tai sivelee sitä ulkopuoliseen, on poistettava kansastaan.’”",
+   "type": "grammar",
+   "reason": "Jakeessa 31 alkava israelilaisille välitettävä puhe päättyy sanaan ”kansastaan”, mutta sen lopettava sisäkkäinen lainausmerkki puuttui.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-31T01:44:57.649Z",
+ "appliedSignature": "a631d31089aecec8"
+}

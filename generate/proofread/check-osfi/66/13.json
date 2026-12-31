@@ -1,0 +1,33 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-31T02:17:53.899Z",
+ "signature": "15300d733d273188",
+ "findings": {
+  "fi": [
+   {
+    "verseId": 1,
+    "quote": "ja päissään rienaavia nimiä",
+    "replacement": "ja sen päissä oli rienaavia nimiä",
+    "type": "error",
+    "reason": "Muoto ”päissään” on vakiintunut merkitsemään ’humalassa’, joten ääneen luettuna lause sanoo muuta kuin alkutekstin ”sen päissä” (ἐπὶ τὰς κεφαλὰς αὐτοῦ).",
+    "text": "fi"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "fi",
+   "verseId": 1,
+   "confirmed": [
+    1
+   ],
+   "verse": "Ja minä näin, kuinka merestä nousi peto. Sillä oli kymmenen sarvea ja seitsemän päätä, sarvissaan sillä oli kymmenen kruunua ja sen päissä oli rienaavia nimiä.",
+   "type": "error",
+   "reason": "Sana ”päissään” tarkoittaa vakiintuneesti ’humalassa’, joten ”päissään rienaavia nimiä” voitiin ääneen luettuna ymmärtää väärin. Alkuteksti sanoo, että nimet olivat pedon päissä.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-31T02:17:53.901Z",
+ "appliedSignature": "8ee3ccfbeca907f3"
+}

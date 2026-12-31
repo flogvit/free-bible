@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-31T02:30:36.481Z",
+ "signature": "a4c0037e1d6b8006",
+ "findings": {
+  "fr": [
+   {
+    "verseId": 55,
+    "quote": "Balaam et ses pâturages",
+    "replacement": "Bileam et ses pâturages",
+    "type": "error",
+    "reason": "Balaam est en français le nom du devin, fils de Beor ; la ville lévitique de Manassé s’appelle Bileam."
+   },
+   {
+    "verseId": 55,
+    "quote": "Balaam",
+    "replacement": "Bileam",
+    "type": "error",
+    "reason": "Il s’agit de la ville de Bileam, en Manassé ; « Balaam » est en français le nom du devin, donc d’un autre que le lieu désigné ici.",
+    "text": "fr"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "fr",
+   "verseId": 55,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "et, de la moitié de la tribu de Manassé : Aner et ses pâturages, Bileam et ses pâturages. Ces villes furent pour le clan des fils de Kehath qui restaient.",
+   "type": "error",
+   "reason": "« Balaam » est en français le nom du devin, fils de Beor, alors qu’il s’agit ici d’une ville de Manassé, appelée Bileam. L’hébreu écrit les deux noms de la même façon, mais l’usage français les distingue.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-31T02:30:36.483Z",
+ "appliedSignature": "e9cee8e3f944cb14"
+}
