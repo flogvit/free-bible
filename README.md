@@ -73,7 +73,7 @@ languages come after it.
 | People | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 1,897 people |
 | Themes | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 136 themes |
 | Stories | ✓ | ✓ | ✓ | – | – | – | – | – | 1,355 stories |
-| Key words | ✓ | ✓ | ✓ | – | – | – | – | – | 1,189 chapters |
+| Important words | ✓ | ✓ | ✓ | – | – | – | – | – | 1,189 chapters |
 | Insights | ✓ | ✓ | ✓ | 1 % | – | – | – | – | 96 chapters |
 | Timeline | ✓ | ✓ | ✓ | – | – | – | – | – | 56 files |
 | Prophecies and gospel parallels | ✓ | ✓ | ✓ | – | – | – | – | – | 2 files |
@@ -128,7 +128,8 @@ says what the scripts were set to when the files were made.
 | word for word, summaries, background, most of the timeline | Claude Opus 4.5 | |
 | people and themes | Claude Opus, several versions from 4.5 on | Claude Opus 5.6 (every article) |
 | stories, numbers, the days of the church year | Claude Opus 4.6 and 4.7 | |
-| key words of each chapter, tags | Qwen 3.5 122B, on our own machine | |
+| important words of each chapter | Claude Opus 5.6 | the same model (every explanation) |
+| tags | Qwen 3.5 122B, on our own machine | |
 | cross references | Claude Opus and Qwen 3.5 122B, and Qwen 3.6 35B as judge of what `bge-m3` found | |
 | songs and the verses they build on | Gemma 4 31B | |
 | the texts around the Bible in English | Qwen 3.5 122B | |

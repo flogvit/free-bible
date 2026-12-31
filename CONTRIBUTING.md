@@ -64,7 +64,7 @@ Everything runs through [Bun](https://bun.sh); there is no build step.
 
 ```bash
 bun install
-bun generate/important-words-chapter.ts --help    # every script explains itself
+bun generate/chapter-summary.ts --help            # every script explains itself
 ```
 
 Local jobs need [Ollama](https://ollama.com) with the model the job asks for.
@@ -76,7 +76,7 @@ larger model than intended.
 Always do one chapter or one book before the whole thing:
 
 ```bash
-bun generate/important-words-chapter.ts --local --book 40 --chapter 17
+bun generate/chapter-summary.ts --local --book 40 --chapter 17
 ```
 
 Then open the file it wrote. A model that produces nonsense produces it quietly,

@@ -15,7 +15,7 @@ as someone else — see [CONTRIBUTING.md](CONTRIBUTING.md).
 | [The Bible texts](#the-bible-texts) | 8 / 8 complete translations | complete | Claude (costs money) |
 | [Cross references](#cross-references) | 29,628 / 31,167 verses | **1,539** verses | local model |
 | [Word-for-word](#word-for-word) | 31,172 / 31,167 verses | complete | Claude (costs money) |
-| [Key words per chapter](#key-words-per-chapter) | 1,189 / 1,189 chapters | complete | local model |
+| [Important words per chapter](#important-words-per-chapter) | 1,189 / 1,189 chapters | complete | Claude subscription |
 | [Day mentions](#day-mentions) | 549 / 1,189 chapters | **640** chapters | local model |
 | [Chapter summaries](#chapter-summaries) | 1,189 / 1,189 chapters | complete | local model |
 | [Chapter context](#chapter-context) | 1,189 / 1,189 chapters | complete | local model |
@@ -42,7 +42,7 @@ language. ✓ is finished, – is not begun.
 | People | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 1,897 people |
 | Themes | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 136 themes |
 | Stories | ✓ | ✓ | ✓ | – | – | – | – | – | 1,355 stories |
-| Key words | ✓ | ✓ | ✓ | – | – | – | – | – | 1,189 chapters |
+| Important words | ✓ | ✓ | ✓ | – | – | – | – | – | 1,189 chapters |
 | Insights | ✓ | ✓ | ✓ | 1 % | – | – | – | – | 96 chapters |
 | Timeline | ✓ | ✓ | ✓ | – | – | – | – | – | 56 files |
 | Prophecies and gospel parallels | ✓ | ✓ | ✓ | – | – | – | – | – | 2 files |
@@ -88,7 +88,7 @@ Every Hebrew and Greek word with transliteration, grammar and gloss — what let
 
 Only `tanach` and `sblgnt` are correct sources here; older output from other translations was wrong and was deleted.
 
-## Key words per chapter
+## Important words per chapter
 
 The words a reader needs explained — «grace», «covenant», «Son of Man» — with a sentence on each. Shown beside the chapter text.
 
@@ -96,7 +96,7 @@ The words a reader needs explained — «grace», «covenant», «Son of Man» �
 
 A chapter that fails is skipped without stopping the run, so the list of missing chapters above is the only way to know you are done.
 
-Issue: #34
+Issue: #273
 
 ## Day mentions
 

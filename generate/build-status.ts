@@ -139,7 +139,7 @@ function kapittelNavn(nøkkel: string): string {
 
 // === Hva vi rapporterer ===
 
-type Motor = 'local model' | 'Claude (costs money)' | 'no script yet';
+type Motor = 'local model' | 'Claude subscription' | 'Claude (costs money)' | 'no script yet';
 
 interface Post {
     /** Overskriften, slik en bidragsyter ville spurt etter tingen. */
@@ -213,20 +213,18 @@ function poster(): Post[] {
                 + 'translations was wrong and was deleted.',
         },
         {
-            tittel: 'Key words per chapter',
+            tittel: 'Important words per chapter',
             hva: 'The words a reader needs explained — «grace», «covenant», «Son of Man» — '
                 + 'with a sentence on each. Shown beside the chapter text.',
             mål: kapittelMål('important_words/nb', 'bok-kapittel'),
             enhet: 'chapters',
-            motor: 'local model',
+            motor: 'Claude subscription',
             kommando: [
-                'bun generate/important-words-chapter.ts --gemini   # the subscription, bokmål and English at once',
-                'bun generate/important-words-chapter.ts --local',
-                'bun generate/important-words-chapter.ts --local --book 40 --chapter 17   # one chapter',
+                'bun generate/important-words-chapter.ts   # bokmål, nynorsk and English at once, on a Claude subscription',
             ],
             merk: 'A chapter that fails is skipped without stopping the run, so the list of '
                 + 'missing chapters above is the only way to know you are done.',
-            issue: '#34',
+            issue: '#273',
         },
         {
             tittel: 'Day mentions',

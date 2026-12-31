@@ -107,7 +107,7 @@ The order is not free. What has to come first:
 | `persons` | `persons-reconcile*.ts` → `persons-audit.ts` → `persons-apply-*.ts` | reconciliation: propose → a human looks → write |
 | `stories` | `scan-stories.ts`, `stories.ts` | systematic scan, then generation |
 | `number-symbolism` | `number-symbolism.ts` | number symbolism |
-| `important_words` | `important-words-chapter.ts` | key words (#34) |
+| `important_words` | `important-words-chapter.ts` | important words, written in the three languages at once (#273) |
 | `word4word` | `word4word-fill.ts`, `word4word.ts` | word-for-word. **Only correct for `tanach` and `sblgnt`**. `word4word-fill.ts` finds the verses that do not have all their words, and explains them |
 | `verse-translation` | `verse-translation.ts` | notes per verse |
 | `chapter_summaries`, `book_summaries` | `chapter-summary.ts`, `book-summary.ts` | |
