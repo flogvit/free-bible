@@ -1,0 +1,33 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-31T02:07:48.520Z",
+ "signature": "0a669aefbdd97361",
+ "findings": {
+  "fi": [
+   {
+    "verseId": 6,
+    "quote": "puhui minulle temppelistä",
+    "replacement": "puhui minulle temppelin sisältä",
+    "type": "error",
+    "reason": "”Puhui temppelistä” ymmärretään puheen aiheeksi, mutta alkutekstin מֵהַבַּיִת ilmaisee paikan, josta ääni kuului.",
+    "text": "fi"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "fi",
+   "verseId": 6,
+   "confirmed": [
+    1
+   ],
+   "verse": "Minä kuulin, että joku puhui minulle temppelin sisältä, ja vieressäni seisoi mies.",
+   "type": "error",
+   "reason": "Sanat ”puhui minulle temppelistä” ymmärretään luontevimmin niin, että temppeli oli puheen aihe. Alkuteksti kertoo, että ääni kuului temppelistä.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-31T02:07:48.521Z",
+ "appliedSignature": "4683fa8ed363d32b"
+}

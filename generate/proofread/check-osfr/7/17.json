@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-31T02:27:43.159Z",
+ "signature": "b76b9c37f2b2b598",
+ "findings": {
+  "fr": [
+   {
+    "verseId": 1,
+    "quote": "Mica",
+    "replacement": "Michée",
+    "type": "error",
+    "reason": "Le même homme s’appelle Michée dans la suite du chapitre (v. 5, 8-10, 12-13) ; « Mica » fait croire à un autre personnage."
+   },
+   {
+    "verseId": 4,
+    "quote": "Mica",
+    "replacement": "Michée",
+    "type": "error",
+    "reason": "Le même homme s’appelle Michée dès le verset suivant ; « Mica » fait croire à un autre personnage."
+   },
+   {
+    "verseId": 1,
+    "quote": "s’appelait Mica",
+    "replacement": "s’appelait Michée",
+    "type": "error",
+    "reason": "Le même homme est appelé Michée à partir du verset 5 ; avec deux formes du nom, l’auditeur croit entendre deux personnes différentes.",
+    "text": "fr"
+   },
+   {
+    "verseId": 4,
+    "quote": "la maison de Mica",
+    "replacement": "la maison de Michée",
+    "type": "error",
+    "reason": "Le même homme est appelé Michée à partir du verset 5 ; le nom doit garder une seule forme française.",
+    "text": "fr"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "fr",
+   "verseId": 1,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Il y avait un homme de la montagne d’Éphraïm qui s’appelait Michée.",
+   "type": "error",
+   "reason": "« Mica » désignait ici le même homme que « Michée » à partir du verset 5, ce qui faisait croire à deux personnages. L’hébreu emploie ici une forme longue du même nom, mais il s’agit d’une seule personne.",
+   "oldDefensible": true
+  },
+  {
+   "text": "fr",
+   "verseId": 4,
+   "confirmed": [
+    3,
+    4
+   ],
+   "verse": "Il rendit donc l’argent à sa mère. Elle prit deux cents pièces d’argent et les donna à l’orfèvre, qui en fit une image taillée et une image de métal fondu. Elles furent placées dans la maison de Michée.",
+   "type": "error",
+   "reason": "« la maison de Mica » semblait être celle d’un autre homme que le « Michée » du verset suivant. C’est la même personne, et son nom garde maintenant une seule forme française.",
+   "oldDefensible": true
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-31T02:27:43.160Z",
+ "appliedSignature": "22260986f2333ff4"
+}

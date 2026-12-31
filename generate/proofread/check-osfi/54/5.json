@@ -1,0 +1,59 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-31T02:16:23.794Z",
+ "signature": "4f0bd8b4ce355807",
+ "findings": {
+  "fi": [
+   {
+    "verseId": 8,
+    "quote": "ja varsinkaan",
+    "replacement": "eikä varsinkaan",
+    "type": "grammar",
+    "reason": "Kieltolauseessa -kaan-loppuinen jäsen rinnastetaan sanalla eikä, ei sanalla ja."
+   },
+   {
+    "verseId": 10,
+    "quote": "kaikenlaiseen hyvään työhön",
+    "replacement": "kaikenlaiselle hyvälle työlle",
+    "type": "grammar",
+    "reason": "Verbin omistautua täydennys on allatiivissa (omistautua jollekin), ei illatiivissa."
+   },
+   {
+    "verseId": 10,
+    "quote": "omistautunut kaikenlaiseen hyvään työhön",
+    "replacement": "omistautunut kaikenlaiselle hyvälle työlle",
+    "type": "grammar",
+    "reason": "Verbi omistautua saa yleiskielessä allatiivin (omistautua jollekin), ei illatiivia.",
+    "text": "fi"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "fi",
+   "verseId": 8,
+   "confirmed": [
+    1
+   ],
+   "verse": "Mutta jos joku ei pidä huolta omaisistaan eikä varsinkaan omasta perheestään, hän on kieltänyt uskon ja on pahempi kuin se, joka ei usko.",
+   "type": "grammar",
+   "reason": "Kieltolauseessa «ja varsinkaan» on virheellinen rinnastus: kielteinen «varsinkaan» liitetään edelliseen sanalla «eikä».",
+   "oldDefensible": false
+  },
+  {
+   "text": "fi",
+   "verseId": 10,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "ja jonka hyvistä teoista todistetaan: että hän on kasvattanut lapsia, osoittanut vieraanvaraisuutta, pessyt pyhien jalkoja, auttanut ahdingossa olevia ja omistautunut kaikenlaiselle hyvälle työlle.",
+   "type": "grammar",
+   "reason": "Sanamuodossa «omistautunut kaikenlaiseen hyvään työhön» oli väärä sijamuoto: yleiskielessä omistaudutaan jollekin, ei johonkin.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-31T02:16:23.795Z",
+ "appliedSignature": "3040f51c629b85db"
+}

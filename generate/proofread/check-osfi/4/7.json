@@ -1,0 +1,31 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-31T01:46:22.266Z",
+ "signature": "1887fa1c5c2a2fe1",
+ "findings": {
+  "fi": [
+   {
+    "verseId": 89,
+    "quote": "puhumaan hänen kanssaan",
+    "replacement": "puhumaan HERRAN kanssa",
+    "type": "error",
+    "reason": "Pronominilla ”hänen” ei ole korrelaattia (HERRA mainittu viimeksi jakeessa 11), joten kuulijalle jää epäselväksi, kenen kanssa Mooses menee puhumaan."
+   },
+   {
+    "verseId": 89,
+    "quote": "puhumaan hänen kanssaan",
+    "replacement": "puhumaan HERRAN kanssa",
+    "type": "error",
+    "reason": "Pronominilla ”hänen” ei ole korrelaattia, ja heti perään ”hän” tarkoittaa Moosesta, joten kuulija ei tiedä, että Mooses meni puhumaan HERRAN kanssa.",
+    "text": "fi"
+   }
+  ]
+ },
+ "rulings": [],
+ "refused": [
+  "fi 89: «puhumaan hänen kanssaan» → «puhumaan HERRAN kanssa»: Pronominilla ”hänen” ei ole korrelaattia (HERRA mainittu viimeksi jakeessa 11), joten kuulijalle jää epäselväksi, kenen kanssa Mooses menee puhumaan.",
+  "fi 89: «puhumaan hänen kanssaan» → «puhumaan HERRAN kanssa»: Pronominilla ”hänen” ei ole korrelaattia, ja heti perään ”hän” tarkoittaa Moosesta, joten kuulija ei tiedä, että Mooses meni puhumaan HERRAN kanssa."
+ ],
+ "appliedAt": "2026-12-31T01:46:22.267Z",
+ "appliedSignature": "1887fa1c5c2a2fe1"
+}

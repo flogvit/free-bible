@@ -6,7 +6,7 @@
  *   1. three readings: bokmål alone, nynorsk alone, and the two side by side
  *   2. one ruling on every finding, with the forms looked up in Norsk Ordbank, which also writes the
  *      corrected verse
- *   (osen, oses and ossv: alone, and beside the checked osnb; no word bank)
+ *   (osen, oses, ossv, osfi and osfr: alone, and beside the checked osnb; no word bank)
  *   3. the confirmed corrections go into the text; the old reading goes to `versions`
  * The findings, the rulings and the refused findings are kept in proofread/check/<book>/<chapter>.json (check-osen/, check-oses/), so
  * a chapter is never checked twice for the same text. Chosen from the trial in eval/proofread/trial.ts.
@@ -29,7 +29,7 @@ import {NOTES, compactPrompt, pairPrompt, witnessPrompt, finding, askClaude, usa
 const GEN = import.meta.dir;
 const RAW = path.join(GEN, 'bibles_raw');
 const ORDBANK = process.env.ORDBANK_DIR ?? path.join(os.homedir(), '.cache', 'flogvit-ordbank');
-export const TEXTS = {nb: 'osnb', nn: 'osnn', en: 'osen', es: 'oses', sv: 'ossv'} as const;
+export const TEXTS = {nb: 'osnb', nn: 'osnn', en: 'osen', es: 'oses', sv: 'ossv', fi: 'osfi', fr: 'osfr'} as const;
 export type Lang = keyof typeof TEXTS;
 /** What --text checks: the two Norwegian texts against each other, or the English or Spanish beside the checked osnb. */
 const RUNS: Record<string, {langs: Lang[]; dir: string}> = {
@@ -37,11 +37,13 @@ const RUNS: Record<string, {langs: Lang[]; dir: string}> = {
     osen: {langs: ['en'], dir: 'check-osen'},
     oses: {langs: ['es'], dir: 'check-oses'},
     ossv: {langs: ['sv'], dir: 'check-ossv'},
+    osfi: {langs: ['fi'], dir: 'check-osfi'},
+    osfr: {langs: ['fr'], dir: 'check-osfr'},
 };
 export interface TextVerse {verseId: number; text: string; versions?: any[]}
 export interface Finding {verseId: number; quote: string; replacement: string; type: 'error' | 'grammar'; reason: string}
 export interface Ruling {text: Lang; verseId: number; confirmed: number[]; verse: string; type: 'error' | 'grammar'; reason: string; oldDefensible: boolean}
-const LANGUAGE: Record<Lang, string> = {nb: 'Norwegian bokmål', nn: 'Norwegian nynorsk', en: 'American English', es: 'Spanish', sv: 'Swedish'};
+const LANGUAGE: Record<Lang, string> = {nb: 'Norwegian bokmål', nn: 'Norwegian nynorsk', en: 'American English', es: 'Spanish', sv: 'Swedish', fi: 'Finnish', fr: 'French'};
 interface Record_ {model: string; at: string; signature: string; findings: Partial<Record<Lang, Finding[]>>; rulings: Ruling[]; refused: string[]; appliedAt?: string; appliedSignature?: string}
 
 const read = (t: string, b: number, c: number): TextVerse[] => JSON.parse(fs.readFileSync(path.join(RAW, t, `${b}`, `${c}.json`), 'utf8'));
@@ -67,7 +69,7 @@ export function wordFacts(lang: 'nb' | 'nn', before: string, after: string): str
 }
 
 const RULING_SCHEMA = {type: 'object', properties: {rulings: {type: 'array', items: {type: 'object', properties: {
-    text: {type: 'string', enum: ['nb', 'nn', 'en', 'es', 'sv']}, verseId: {type: 'integer'}, confirmed: {type: 'array', items: {type: 'integer'}}, verse: {type: 'string'},
+    text: {type: 'string', enum: ['nb', 'nn', 'en', 'es', 'sv', 'fi', 'fr']}, verseId: {type: 'integer'}, confirmed: {type: 'array', items: {type: 'integer'}}, verse: {type: 'string'},
     type: {type: 'string', enum: ['error', 'grammar']}, reason: {type: 'string'}, oldDefensible: {type: 'boolean'},
 }, required: ['text', 'verseId', 'confirmed', 'verse', 'type', 'reason', 'oldDefensible'], additionalProperties: false}}}, required: ['rulings'], additionalProperties: false};
 

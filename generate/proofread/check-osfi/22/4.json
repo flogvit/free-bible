@@ -1,0 +1,41 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-31T02:02:25.921Z",
+ "signature": "6ad58decfab95865",
+ "findings": {
+  "fi": [
+   {
+    "verseId": 8,
+    "quote": "Abanan",
+    "replacement": "Amanan",
+    "type": "error",
+    "reason": "Väärä nimi: alkutekstissä on Amana-vuori (אֲמָנָה), kun taas Abana on Damaskoksen joki."
+   },
+   {
+    "verseId": 8,
+    "quote": "Abanan huipulta",
+    "replacement": "Amanan huipulta",
+    "type": "error",
+    "reason": "Alkutekstissä on Amana (אֲמָנָה), vuoren nimi, kun taas Abana on Damaskoksen joki eli eri paikka.",
+    "text": "fi"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "fi",
+   "verseId": 8,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "Tule kanssani Libanonilta, morsiameni, tule kanssani Libanonilta! Katso alas Amanan huipulta, Senirin ja Hermonin huipulta, leijonien luolilta, leopardien vuorilta.",
+   "type": "error",
+   "reason": "Vanhassa tekstissä luki ”Abanan huipulta”, mutta alkutekstissä on vuoren nimi Amana. Abana on Damaskoksen joki.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-31T02:02:25.929Z",
+ "appliedSignature": "6ea9f2a6d510cec9"
+}

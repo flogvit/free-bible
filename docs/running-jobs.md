@@ -261,10 +261,10 @@ where they belong rather than here:
   `docs/supporting-material.md`. Cross references come last in its
   order on purpose: more than ten thousand files, and it runs for days.
 
-### Checking osnb, osnn, osen, oses and ossv on the subscription
+### Checking osnb, osnn, osen, oses, ossv, osfi and osfr on the subscription
 
 `generate/check-text.ts` checks both Norwegian texts against the source and corrects them, and the
-English, Spanish and Swedish with `--text osen`, `--text oses` and `--text ossv` (records in `check-osen/`, `check-oses/` and `check-ossv/`; osnb should be checked first, since it
+English, Spanish, Swedish, Finnish and French with `--text osen`, `--text oses`, `--text ossv`, `--text osfi` and `--text osfr` (records in `check-osen/`, `check-oses/`, `check-ossv/`, `check-osfi/` and `check-osfr/`; osnb should be checked first, since it
 stands beside them as a witness). It
 runs on the owner's Claude subscription through `claude -p`, so it costs no API money.
 
@@ -335,6 +335,11 @@ flight.
    `index.json`. `--retry-stuck` gives them new rounds, and `--again --model <newer>` lets a newer model review
    everything an older one wrote (set `commentaryModel` in `generate/constants.ts`
    when one wins the trial in `generate/eval/reference-works/`).
+
+**In modern English** it is the same job with `--language en-modern` (the New Testament,
+`--book 40-66`, cost $148 on 2026-12-31; the Old Testament, `--book 1-39`, is about twice as
+long and is not started). `generate/commentary/mhc/en-modern/index.json` says which books are
+out; the site shows those to English readers, with his own words behind a button.
 
 #### The budget: the job uses it up and waits — that is normal, and never reported
 

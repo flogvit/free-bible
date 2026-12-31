@@ -24,6 +24,8 @@ written in the file.
 | `walk/beside/`, `walk/far/` | what stands beside the road, and far off | `palm.svg`, `pyramids.svg` |
 | `figures/` | figures that explain a text, in eight languages | `camp/en.svg` |
 | `sky/` | the town under the sky, for each light and time of the church year | `sky-star-night.svg` |
+| `weather/` | the house of «How are you?» in six kinds of weather, alone, and with its light on | `heavy.svg` |
+| `answers/` | the answers there that no story or theme has a picture of | the id in `generate/how_are_you/` |
 | `tribes/` | the signs of the twelve tribes | `asjer.svg` |
 | `icons/` | the line icons, in the colour of the text around them | `map.svg` |
 

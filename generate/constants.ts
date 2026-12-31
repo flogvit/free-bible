@@ -5,6 +5,8 @@ export const bibles: Record<string, string> = {
     "osen": "English",
     "oses": "Spanish",
     "ossv": "Swedish",
+    "osfi": "Finnish",
+    "osfr": "French",
 }
 
 /**
@@ -22,6 +24,8 @@ export const bibleStyles: Record<string, string> = {
     osen: "oral",
     oses: "oral",
     ossv: "oral",
+    osfi: "oral",
+    osfr: "oral",
 };
 
 export function getBibleStyle(bible: string): string {

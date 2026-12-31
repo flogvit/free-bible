@@ -46,7 +46,7 @@ const ROOT = join(GENERATE, '..');
 const BASIS = 'osnb';
 
 /** Oversettelsene dette prosjektet selv har laget. Resten er høstet inn. */
-const VÅRE_OVERSETTELSER = ['osnb', 'osnn', 'osen', 'oses', 'ossv'];
+const VÅRE_OVERSETTELSER = ['osnb', 'osnn', 'osen', 'oses', 'ossv', 'osfi', 'osfr'];
 
 /**
  * Katalogene som skrives på norsk og oversettes derfra.

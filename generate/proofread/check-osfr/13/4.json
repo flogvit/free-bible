@@ -1,0 +1,80 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-31T02:30:34.648Z",
+ "signature": "26385bc6dc67ec53",
+ "findings": {
+  "fr": [
+   {
+    "verseId": 5,
+    "quote": "Naaratha",
+    "replacement": "Naara",
+    "type": "error",
+    "reason": "La femme d’Ashhur s’appelle Naara (נַעֲרָה) ; Naaratha est le nom d’une ville (Josué 16.7).",
+    "text": "fr"
+   },
+   {
+    "verseId": 6,
+    "quote": "Naaratha lui donna",
+    "replacement": "Naara lui donna",
+    "type": "error",
+    "reason": "La femme d’Ashhur s’appelle Naara (נַעֲרָה) ; Naaratha est le nom d’une ville (Josué 16.7).",
+    "text": "fr"
+   },
+   {
+    "verseId": 6,
+    "quote": "les fils de Naaratha",
+    "replacement": "les fils de Naara",
+    "type": "error",
+    "reason": "La mère s’appelle Naara (נַעֲרָה) ; Naaratha est le nom d’une ville (Josué 16.7).",
+    "text": "fr"
+   },
+   {
+    "verseId": 16,
+    "quote": "Azareel",
+    "replacement": "Asareel",
+    "type": "error",
+    "reason": "L’hébreu porte אֲשַׂרְאֵל (Asareel) ; Azareel (עֲזַרְאֵל) est un autre nom, porté par d’autres personnes.",
+    "text": "fr"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "fr",
+   "verseId": 5,
+   "confirmed": [
+    1
+   ],
+   "verse": "Ashhur, père de Tekoa, eut deux femmes : Hélea et Naara.",
+   "type": "error",
+   "reason": "« Naaratha » n’est pas le nom de cette femme : l’hébreu l’appelle Naara. Naaratha est une ville (Josué 16.7).",
+   "oldDefensible": false
+  },
+  {
+   "text": "fr",
+   "verseId": 6,
+   "confirmed": [
+    2,
+    3
+   ],
+   "verse": "Naara lui donna Achuzzam, Hépher, Témeni et Achashthari. Ce sont les fils de Naara.",
+   "type": "error",
+   "reason": "« Naaratha », écrit deux fois, n’est pas le nom de cette mère : l’hébreu l’appelle Naara. Naaratha est une ville (Josué 16.7).",
+   "oldDefensible": false
+  },
+  {
+   "text": "fr",
+   "verseId": 16,
+   "confirmed": [
+    4
+   ],
+   "verse": "Fils de Jehalléleel : Ziph, Zipha, Tiria et Asareel.",
+   "type": "error",
+   "reason": "« Azareel » est un autre nom hébreu, porté par d’autres personnes. Le texte hébreu porte ici Asareel.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-31T02:30:34.649Z",
+ "appliedSignature": "bf683444173fdd27"
+}

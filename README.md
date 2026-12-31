@@ -23,8 +23,10 @@ and the scripts that produce both.
 | `osen` | English | spoken | [MIT, New Testament CC BY 4.0](#licence) |
 | `oses` | Spanish | spoken | [MIT, New Testament CC BY 4.0](#licence) |
 | `ossv` | Swedish | spoken | [MIT, New Testament CC BY 4.0](#licence) |
+| `osfi` | Finnish | spoken | [MIT, New Testament CC BY 4.0](#licence) |
+| `osfr` | French | spoken | [MIT, New Testament CC BY 4.0](#licence) |
 
-All four are complete: 66 books, 1,189 chapters, translated from the Hebrew
+All of them are complete: 66 books, 1,189 chapters, translated from the Hebrew
 (Leningrad Codex, [tanach.us](https://www.tanach.us)) and the Greek
 ([SBLGNT](https://sblgnt.com)) — not from another translation.
 
@@ -79,7 +81,10 @@ says what the scripts were set to when the files were made.
 | `osnb`, `osnn` | Claude Opus 4.5 and 4.6 | Claude Opus 5.5 (New Testament), then Claude Opus 5.6 (every chapter) |
 | `osen`, `oses` | Claude Opus 5 | Claude Opus 5.6 (every chapter) |
 | `ossv` | Claude Opus 5.6 | the same model, twice (every chapter) |
+| `osfi` | Claude Opus 5.6 | the same model, twice (every chapter) |
+| `osfr` | Claude Opus 5.6 | the same model, twice (every chapter) |
 | Matthew Henry in bokmål | Claude Fable 5.2 (Genesis to Jeremiah 14), Claude Opus 5.6 (from there on) | the same model as the translator |
+| Matthew Henry in modern English | Claude Opus 5.6 | the same model |
 | word for word, summaries, background, most of the timeline | Claude Opus 4.5 | |
 | people and themes | Claude Opus, several versions from 4.5 on | Claude Opus 5.6 (every article) |
 | stories, numbers, the days of the church year | Claude Opus 4.6 and 4.7 | |
@@ -139,6 +144,10 @@ paragraph *n*, and each section names the `models` that wrote and checked it.
 Paragraphs use a small HTML subset: `<h>`, `<i>`, `<b>`, `<sup>` (verse number),
 `<br>`, `<note>`, and `<ref osisRef="John.3.21">Joh 3,21</ref>`.
 
+The New Testament is in modern English too, in `generate/commentary/mhc/en-modern/`, made
+the same way and in the same form: nothing is shortened, only the language is new. The Old
+Testament is not done.
+
 Two models have done it, each translating and proofreading its own books: Claude
 Fable 5.2 from Genesis to Jeremiah 14, and Claude Opus 5.6 from there on
 (`commentaryModel` in `generate/constants.ts`). Both run through the Message
@@ -170,10 +179,10 @@ ask for no credit.
 | part | licence |
 |---|---|
 | the scripts and the verse numbering (`kvn/`) | MIT |
-| the Old Testament in `osnb`, `osnn`, `osen`, `oses`, `ossv` and `osmain` | MIT. The Hebrew it is made from is free to use |
-| the New Testament in the same five | CC BY 4.0, because the Greek it is made from (SBLGNT) is. Credit [sblgnt.com](https://sblgnt.com) |
+| the Old Testament in `osnb`, `osnn`, `osen`, `oses`, `ossv`, `osfi`, `osfr` and `osmain` | MIT. The Hebrew it is made from is free to use |
+| the New Testament in the same texts | CC BY 4.0, because the Greek it is made from (SBLGNT) is. Credit [sblgnt.com](https://sblgnt.com) |
 | the Greek word for word (`generate/word4word/sblgnt/`) | CC BY 4.0, for the same reason |
-| Matthew Henry's commentary in bokmål | MIT. His own text is in the public domain |
+| Matthew Henry's commentary in bokmål and in modern English | MIT. His own text is in the public domain |
 | the texts around the Bible: summaries, background, words, cross references, people, stories, themes, prophecies, numbers, the timeline | MIT |
 | the drawings (`graphics/`) | MIT, except the two maps in `figures/journeys/` and `figures/city/`: CC BY 4.0, because the places are from [OpenBible.info](https://www.openbible.info/geo/) |
 

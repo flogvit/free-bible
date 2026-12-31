@@ -1,0 +1,78 @@
+{
+ "model": "claude-opus-5-6",
+ "at": "2026-12-31T01:54:12.169Z",
+ "signature": "52b751b7b5017031",
+ "findings": {
+  "fi": [
+   {
+    "verseId": 8,
+    "quote": "Asan poika. Asa oli",
+    "replacement": "Asasin poika. Asas oli",
+    "type": "error",
+    "reason": "Alkutekstin nimi on Asas (עָזָז), mutta käännöksen Asa on eri henkilö, Juudan kuningas (אָסָא)."
+   },
+   {
+    "verseId": 31,
+    "quote": "Bukkille",
+    "replacement": "Bukille",
+    "type": "grammar",
+    "reason": "Nimen Bukki taivutuksesta puuttuu astevaihtelu kk : k, joten allatiivi on Bukille."
+   },
+   {
+    "verseId": 8,
+    "quote": "Asan poika. Asa oli",
+    "replacement": "Asasin poika. Asas oli",
+    "type": "error",
+    "reason": "Alkutekstin nimi on Asas (עָזָז), kun taas Asa on toinen henkilö (Juudan kuningas Asa).",
+    "text": "fi"
+   },
+   {
+    "verseId": 13,
+    "quote": "Saba",
+    "replacement": "Seba",
+    "type": "error",
+    "reason": "Alkutekstin nimi on Seba (שֶׁבַע), kun taas Saba on eri nimi (שְׁבָא), joka tarkoittaa toista henkilöä ja maata.",
+    "text": "fi"
+   }
+  ]
+ },
+ "rulings": [
+  {
+   "text": "fi",
+   "verseId": 8,
+   "confirmed": [
+    1,
+    2
+   ],
+   "verse": "ja Bela, joka oli Asasin poika. Asas oli Seman poika ja Sema Joelin poika. Bela asui Aroerissa, ja hänen alueensa ulottui Neboon ja Baal-Meoniin asti.",
+   "type": "error",
+   "reason": "Alkutekstin nimi on Asas (עָזָז). Aiempi muoto ”Asan poika. Asa oli” antoi miehelle toisen nimen, joka kuuluu Juudan kuninkaalle Asalle.",
+   "oldDefensible": false
+  },
+  {
+   "text": "fi",
+   "verseId": 13,
+   "confirmed": [
+    3
+   ],
+   "verse": "Heidän veljensä perhekunnittain olivat Mikael, Mesullam, Seba, Jorai, Jakan, Sia ja Eber, yhteensä seitsemän.",
+   "type": "error",
+   "reason": "Alkutekstin nimi on Seba (שֶׁבַע). Aiempi muoto ”Saba” on eri nimi (שְׁבָא).",
+   "oldDefensible": false
+  },
+  {
+   "text": "fi",
+   "verseId": 31,
+   "confirmed": [
+    4
+   ],
+   "verse": "Abisualle syntyi Bukki, ja Bukille syntyi Ussi.",
+   "type": "grammar",
+   "reason": "Muodosta ”Bukkille” puuttui astevaihtelu kk : k. Nimi Bukki taipuu Bukin, Bukille.",
+   "oldDefensible": false
+  }
+ ],
+ "refused": [],
+ "appliedAt": "2026-12-31T01:54:12.178Z",
+ "appliedSignature": "3e79c7fbaa1f634f"
+}

@@ -55,7 +55,7 @@ export function lostSentences(text: string, older: string): string[] {
 }
 
 describe('own translations: no verse has lost a sentence', () => {
-  for (const ed of ['osnb', 'osnn', 'osen', 'oses', 'ossv']) {
+  for (const ed of ['osnb', 'osnn', 'osen', 'oses', 'ossv', 'osfi', 'osfr']) {
     it(ed, () => {
       const books = readdirSync(join(rawDir, ed)).filter((b) => /^\d+$/.test(b));
       expect(books.length).toBe(66);
