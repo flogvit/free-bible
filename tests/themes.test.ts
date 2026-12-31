@@ -60,3 +60,11 @@ test('nothing is told from outside the faith', () => {
     const text = (d: object) => JSON.stringify({...d, versions: undefined});
     expect([...nb, ...en, ...personsNb, ...personsEn].filter(([, d]) => OUTSIDE.test(text(d))).map(([id]) => id)).toEqual([]);
 });
+
+// The bokmål themes send the reader to Norwegian helplines. A translation has to give one the reader can call.
+const NORWEGIAN_HELP = /Mental Helse|Kirkens SOS|Kreftforeningen|RUSinfo|\bNav\b|\bLEVE\b|gjeldsordning|116 123|116 006|55 55 33 39|22 40 00 40|21 49 49 21|22 36 17 00|90 90 48 48|915 08 588/;
+test.each(fs.readdirSync(path.join(GENERATE, 'themes')).filter((l) => !['nb', 'nn', 'en'].includes(l)))('themes in %s give no Norwegian helpline and have search words of their own', (lang) => {
+    const themes = read('themes', lang);
+    expect([...themes].filter(([, t]) => NORWEGIAN_HELP.test(JSON.stringify(t))).map(([id]) => id)).toEqual([]);
+    expect([...themes].filter(([id, t]) => t.alsoCalled && t.alsoCalled.join() === nb.get(id).alsoCalled?.join()).map(([id]) => id)).toEqual([]);
+});
