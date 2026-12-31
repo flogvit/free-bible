@@ -24,6 +24,7 @@ and the scripts that produce both.
 | `oses` | Spanish | spoken | [MIT, New Testament CC BY 4.0](#licence) |
 | `ossv` | Swedish | spoken | [MIT, New Testament CC BY 4.0](#licence) |
 | `osfi` | Finnish | spoken | [MIT, New Testament CC BY 4.0](#licence) |
+| `osfr` | French | spoken | [MIT, New Testament CC BY 4.0](#licence) |
 
 All of them are complete: 66 books, 1,189 chapters, translated from the Hebrew
 (Leningrad Codex, [tanach.us](https://www.tanach.us)) and the Greek
@@ -81,6 +82,7 @@ says what the scripts were set to when the files were made.
 | `osen`, `oses` | Claude Opus 5 | Claude Opus 5.6 (every chapter) |
 | `ossv` | Claude Opus 5.6 | the same model, twice (every chapter) |
 | `osfi` | Claude Opus 5.6 | the same model, twice (every chapter) |
+| `osfr` | Claude Opus 5.6 | the same model, twice (every chapter) |
 | Matthew Henry in bokmål | Claude Fable 5.2 (Genesis to Jeremiah 14), Claude Opus 5.6 (from there on) | the same model as the translator |
 | word for word, summaries, background, most of the timeline | Claude Opus 4.5 | |
 | people and themes | Claude Opus, several versions from 4.5 on | Claude Opus 5.6 (every article) |
@@ -172,7 +174,7 @@ ask for no credit.
 | part | licence |
 |---|---|
 | the scripts and the verse numbering (`kvn/`) | MIT |
-| the Old Testament in `osnb`, `osnn`, `osen`, `oses`, `ossv`, `osfi` and `osmain` | MIT. The Hebrew it is made from is free to use |
+| the Old Testament in `osnb`, `osnn`, `osen`, `oses`, `ossv`, `osfi`, `osfr` and `osmain` | MIT. The Hebrew it is made from is free to use |
 | the New Testament in the same texts | CC BY 4.0, because the Greek it is made from (SBLGNT) is. Credit [sblgnt.com](https://sblgnt.com) |
 | the Greek word for word (`generate/word4word/sblgnt/`) | CC BY 4.0, for the same reason |
 | Matthew Henry's commentary in bokmål | MIT. His own text is in the public domain |

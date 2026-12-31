@@ -13,7 +13,7 @@ import { fileURLToPath } from 'url';
  */
 
 const rawDir = join(dirname(fileURLToPath(import.meta.url)), '..', 'generate', 'bibles_raw');
-const OWN = ['osnb', 'osnn', 'osen', 'oses', 'ossv', 'osfi'];
+const OWN = ['osnb', 'osnn', 'osen', 'oses', 'ossv', 'osfi', 'osfr'];
 
 /** A note written into verse text, in any of the forms that were found. */
 export const INLINE_NOTE =

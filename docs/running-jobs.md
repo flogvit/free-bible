@@ -261,10 +261,10 @@ where they belong rather than here:
   `docs/supporting-material.md`. Cross references come last in its
   order on purpose: more than ten thousand files, and it runs for days.
 
-### Checking osnb, osnn, osen, oses, ossv and osfi on the subscription
+### Checking osnb, osnn, osen, oses, ossv, osfi and osfr on the subscription
 
 `generate/check-text.ts` checks both Norwegian texts against the source and corrects them, and the
-English, Spanish, Swedish and Finnish with `--text osen`, `--text oses`, `--text ossv` and `--text osfi` (records in `check-osen/`, `check-oses/`, `check-ossv/` and `check-osfi/`; osnb should be checked first, since it
+English, Spanish, Swedish, Finnish and French with `--text osen`, `--text oses`, `--text ossv`, `--text osfi` and `--text osfr` (records in `check-osen/`, `check-oses/`, `check-ossv/`, `check-osfi/` and `check-osfr/`; osnb should be checked first, since it
 stands beside them as a witness). It
 runs on the owner's Claude subscription through `claude -p`, so it costs no API money.
 
