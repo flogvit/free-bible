@@ -12,10 +12,10 @@ as someone else — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 | what | coverage | missing | runs on |
 |---|---|---|---|
-| [The Bible texts](#the-bible-texts) | 4 / 4 complete translations | complete | Claude (costs money) |
+| [The Bible texts](#the-bible-texts) | 8 / 8 complete translations | complete | Claude (costs money) |
 | [Cross references](#cross-references) | 29,628 / 31,167 verses | **1,539** verses | local model |
-| [Word-for-word](#word-for-word) | 30,537 / 31,167 verses | **630** verses | Claude (costs money) |
-| [Key words per chapter](#key-words-per-chapter) | 1,178 / 1,189 chapters | **11** chapters | local model |
+| [Word-for-word](#word-for-word) | 31,172 / 31,167 verses | complete | Claude (costs money) |
+| [Key words per chapter](#key-words-per-chapter) | 1,189 / 1,189 chapters | complete | local model |
 | [Day mentions](#day-mentions) | 549 / 1,189 chapters | **640** chapters | local model |
 | [Chapter summaries](#chapter-summaries) | 1,188 / 1,189 chapters | **1** chapters | local model |
 | [Chapter context](#chapter-context) | 1,188 / 1,189 chapters | **1** chapters | local model |
@@ -23,35 +23,48 @@ as someone else — see [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Translation notes per verse](#translation-notes-per-verse) | 1 / 31,167 verses | **31,166** verses | Claude (costs money) |
 | [People](#people) | 1,897 people | — | Claude (costs money) |
 | [Song references](#song-references) | 456 / 6,076 songs | **5,620** songs | local model |
-| [Stories](#stories) | 1,358 stories | — | local model |
+| [Stories](#stories) | 1,356 stories | — | local model |
 | [Section headings](#section-headings) | 0 / 1,189 chapters | **1,189** chapters | local model |
 
-## Supporting material in other languages
+## Each language
 
-Content *about* the text is written in Norwegian and translated from there — it is
-not generated again per language, so that the same material says the same thing in
-every language. Counted as files relative to Norwegian.
+Content *about* the text is written in bokmål and translated from there — it is not
+generated again per language, so that the same material says the same thing in every
+language. ✓ is finished, – is not begun.
 
-| language | files | missing |
-|---|---|---|
-| English (`en`) | 18,500 / 37,862 | 19,362 |
-| Spanish (`es`) | 4 / 37,862 | 37,858 |
-| Norwegian nynorsk (`nn`) | 4,680 / 37,862 | 33,182 |
+| | Bokmål | Nynorsk | English | Spanish | Swedish | Finnish | French | German | the whole is |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|---|
+| The Bible | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | 1,189 chapters |
+| Book summaries | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 66 books |
+| Chapter summaries | 99 % | 99 % | 99 % | 99 % | – | – | – | – | 1,189 chapters |
+| Background to the chapters | 99 % | 99 % | 99 % | 99 % | – | – | – | – | 1,189 chapters |
+| Background to the books | ✓ | ✓ | ✓ | – | – | – | – | – | 66 books |
+| People | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 1,897 people |
+| Themes | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 136 themes |
+| Stories | ✓ | ✓ | ✓ | – | – | – | – | – | 1,355 stories |
+| Key words | ✓ | ✓ | ✓ | – | – | – | – | – | 1,189 chapters |
+| Insights | ✓ | ✓ | ✓ | 1 % | – | – | – | – | 96 chapters |
+| Timeline | ✓ | ✓ | ✓ | – | – | – | – | – | 56 files |
+| Prophecies and gospel parallels | ✓ | ✓ | ✓ | – | – | – | – | – | 2 files |
+| Numbers and what they mean | ✓ | ✓ | ✓ | – | – | – | – | – | 326 numbers |
+| Days of the church year | ✓ | ✓ | ✓ | – | – | – | – | – | 48 days |
+| Reading plans | ✓ | ✓ | ✓ | – | – | – | – | – | 38 plans |
+| Verse of the day, prayers and sermons | ✓ | ✓ | ✓ | – | – | – | – | – | 11 files |
+| Tags | ✓ | – | ✓ | – | – | – | – | – | 42 files |
+| «How are you?» | ✓ | – | – | – | – | – | – | – | 1 file |
+| Why one verse leads to another | 95 % | – | 34 % | – | – | – | – | – | 31,167 verses |
+| Hebrew and Greek word for word | ✓ | – | – | – | – | – | – | – | 31,167 verses |
+| Matthew Henry in today's language | ✓ | – | 21 % | – | – | – | – | – | 1,189 chapters |
 
-Runs on a local model, so it costs nothing but time:
-
-```
-bun generate/translate.ts --language es --status
-bun generate/translate.ts --language es
-```
+How a kind is translated into a language: [docs/extra-material.md](docs/extra-material.md).
 
 ## The Bible texts
 
-The translations themselves, one JSON document per chapter. This is what most people come here for, and all four are complete.
+The translations themselves, one JSON document per chapter. This is what most people come here for.
 
-**4 of 4 complete translations.** Complete.
+**8 of 8 complete translations.** Complete.
 
-Making a new one is a project of its own: see `docs/new-translation.md`. Around $250 and several weeks.
+Making a new one is a project of its own: see `docs/new-translation.md`. Around $250 in API usage.
 
 ## Cross references
 
@@ -71,12 +84,7 @@ Issue: #31
 
 Every Hebrew and Greek word with transliteration, grammar and gloss — what lets a reader check the translation against the source themselves.
 
-**30,537 of 31,167 verses.**
-
-```
-bun generate/word4word-fill.ts --list   # verses without all their words
-bun generate/word4word-fill.ts          # explain them, on the Gemini subscription
-```
+**31,172 of 31,167 verses.** Complete.
 
 Only `tanach` and `sblgnt` are correct sources here; older output from other translations was wrong and was deleted.
 
@@ -84,15 +92,7 @@ Only `tanach` and `sblgnt` are correct sources here; older output from other tra
 
 The words a reader needs explained — «grace», «covenant», «Son of Man» — with a sentence on each. Shown beside the chapter text.
 
-**1,178 of 1,189 chapters.**
-
-Missing: Matthew 17, Matthew 18, Matthew 21, Mark 9, Mark 16, Luke 1, Luke 10, Acts 14, 1 Peter 5, Revelation 2, Revelation 22
-
-```
-bun generate/important-words-chapter.ts --gemini   # the subscription, bokmål and English at once
-bun generate/important-words-chapter.ts --local
-bun generate/important-words-chapter.ts --local --book 40 --chapter 17   # one chapter
-```
+**1,189 of 1,189 chapters.** Complete.
 
 A chapter that fails is skipped without stopping the run, so the list of missing chapters above is the only way to know you are done.
 
@@ -180,7 +180,7 @@ Issue: #8
 
 The narrative units of the Bible, named and summarised, across chapter boundaries.
 
-**1,358 stories.**
+**1,356 stories.**
 
 ```
 bun generate/scan-stories.ts --local
