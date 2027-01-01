@@ -43,7 +43,7 @@ language. ✓ is finished, – is not begun.
 | Themes | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 136 themes |
 | Stories | ✓ | ✓ | ✓ | – | – | – | – | – | 1,355 stories |
 | Important words | ✓ | ✓ | ✓ | – | – | – | – | – | 1,189 chapters |
-| Bible dictionary | ✓ | – | – | – | – | – | – | – | 10 articles |
+| Bible dictionary | ✓ | – | – | – | – | – | – | – | 2,003 articles |
 | Insights | ✓ | ✓ | ✓ | 1 % | – | – | – | – | 96 chapters |
 | Timeline | ✓ | ✓ | ✓ | – | – | – | – | – | 56 files |
 | Prophecies and gospel parallels | ✓ | ✓ | ✓ | – | – | – | – | – | 2 files |
