@@ -1,5 +1,6 @@
 // The Bible dictionary (#302): whole articles, passages and quotations that are in our own
 // Bible text, and the words beside the chapters that lead to an article.
+import {bestSound, plainSound} from '../generate/dictionary-sounds';
 import {describe, expect, test} from 'bun:test';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -50,6 +51,17 @@ describe('the Bible dictionary', () => {
             .flatMap((t) => [...t.matchAll(/«([^»]+)»/g)].map((m) => m[1]!))
             .filter((q) => q.split(' ').length > 5 && !OTHER.includes(q) && !bible.includes(plain(q).trim())).map((q) => `${id}: ${q}`));
         expect(wrong).toEqual([]);
+    });
+
+    test('a word sounds the same in every article', () => {
+        expect(['ke-a-RA', 'giv-ON', 'TRY-bli-on', 'ruach', 'riv (med lang i)', "sja'ar"].map(plainSound)).toEqual(['keará', 'givón', 'trýblion', 'ruakh', 'riv', "sja'ar"]);
+        expect(bestSound(['ruakh', 'rúakh', 'rúakh', 'ruakh'])).toBe('rúakh');
+        const sounds = new Map<string, Set<string>>();
+        for (const a of articles.values()) for (const o of a.original) {
+            const k = `${o.strongs} ${o.word}`;
+            sounds.set(k, (sounds.get(k) ?? new Set()).add(o.sound));
+        }
+        expect([...sounds].filter(([, s]) => s.size > 1).map(([k, s]) => `${k}: ${[...s].join(', ')}`)).toEqual([]);
     });
 
     test('a word that is a person leads to a person we have, the same one in every language', () => {
