@@ -8,7 +8,7 @@ const GENERATE = path.join(import.meta.dir, '..', 'generate');
 const LANGUAGES = fs.readdirSync(path.join(GENERATE, 'confessions')).sort();
 /** What a sentence is about: the site puts the confessions side by side by these, in this order. */
 const SUBJECTS = ['troen', 'skriften', 'treenigheten', 'gud', 'utvelgelsen', 'synden', 'frivilje', 'jesus', 'fodsel', 'dod', 'dodsriket', 'oppstandelse', 'himmelfart', 'gjenkomst', 'anden', 'rettferdig', 'gjerninger', 'kirken', 'embetet', 'skikker', 'helgener', 'tilgivelse', 'de-dodes-oppstandelse', 'evig-liv', 'budene', 'bonnen', 'sakramentene', 'dapen', 'omvendelse', 'skriftemal', 'nattverden', 'hverdagen', 'ekteskapet', 'klosterliv', 'dagen'];
-const TRADITIONS = ['felles', 'luthersk', 'reformert'];
+const TRADITIONS = ['felles', 'luthersk', 'reformert', 'anglikansk', 'metodistisk'];
 /** What git calls a file of 0 bytes. */
 const EMPTY_BLOB = 'e69de29bb2d1d6434b8b29ae775ad8c2e48c5391';
 interface Part {subject?: string; heading?: string; question?: string; text: string; west?: string; original: string; verses: {bookId: number; chapter: number; verses: number[]}[]}
