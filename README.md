@@ -1,7 +1,7 @@
 # Free Bibles
 
 **The whole Bible in eight languages, translated from the Hebrew and the Greek, with
-everything a reader needs to understand it, and more than 7,000 drawings. It is free to
+everything a reader needs to understand it, and more than 8,000 drawings. It is free to
 read, and free to take and build on.**
 
 <p align="center">
@@ -17,6 +17,9 @@ Open a chapter and you find more than the text:
 - **What it is about:** a summary, the background, and the words a reader today needs explained.
 - **Who is in it:** 1,897 people, each with an article and a portrait of their own.
 - **What happens:** 1,355 stories, each with a drawing, and a timeline you can walk along.
+  More than 200 of them play out before you as moving drawings, without words.
+- **What the words mean:** a Bible dictionary with 2,003 articles, from Aaron's staff to
+  Zion, with a small map where the word is a place. In Norwegian so far.
 - **What it means:** 136 themes, the prophecies and where they are fulfilled, and Matthew
   Henry's commentary on the whole Bible in today's language.
 - **What it says in the original:** every Hebrew and Greek word, explained one by one.
@@ -166,6 +169,7 @@ says what the scripts were set to when the files were made.
 | people and themes | Claude Opus, several versions from 4.5 on | Claude Opus 5.6 (every article) |
 | stories, numbers, the days of the church year | Claude Opus 4.6 and 4.7 | |
 | important words of each chapter | Claude Opus 5.6 | the same model (every explanation) |
+| Bible dictionary | Claude Opus 5.6 | the same model (every article) |
 | tags | Qwen 3.5 122B, on our own machine | |
 | cross references | Claude Opus and Qwen 3.5 122B, and Qwen 3.6 35B as judge of what `bge-m3` found | |
 | songs and the verses they build on | Gemma 4 31B | |
