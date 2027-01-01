@@ -30,6 +30,7 @@ export const TEXTUAL_BASIS = [
     'majority', // Byzantine / Majority Text
     'wh',       // Westcott-Hort (the 19th-century critical text)
     'resultant', // The Resultant Greek Testament (Weymouth's eclectic text)
+    'nestle1904',
     'na28',     // Nestle-Aland
     'ubs5',     // UBS Greek New Testament
     'sblgnt',   // SBL Greek New Testament

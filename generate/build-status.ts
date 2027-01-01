@@ -1,7 +1,7 @@
 #!/usr/bin/env bun
 
 /**
- * Genererer `STATUS.md` — hva som finnes, hva som gjenstår, og kommandoen som
+ * Genererer `STATUS.md` og framdriftstabellen i `README.md` — hva som finnes, hva som gjenstår, og kommandoen som
  * gjør noe med det.
  *
  * To valg er verdt å forklare, for begge er tatt etter å ha gjort det motsatte:
@@ -22,7 +22,7 @@
  * Utdata er engelsk fordi det er bidragsyterens dokument, ikke vårt.
  *
  * Bruk:
- *   bun generate/build-status.ts            # skriv STATUS.md
+ *   bun generate/build-status.ts            # skriv STATUS.md og tabellen i README.md
  *   bun generate/build-status.ts --print    # skriv til skjerm i stedet
  */
 
@@ -30,12 +30,13 @@ import {readdirSync, readFileSync, writeFileSync, existsSync} from 'fs';
 import {dirname, join} from 'path';
 import {fileURLToPath} from 'url';
 
-import {getBookName, languageNames} from './constants.js';
+import {getBookName} from './constants.js';
 import {parseArgs, formatHelp, COMMON_FLAGS} from './cli.js';
 import type {FlagSpec} from './cli.js';
+import {measure, type Row, PROGRESS_LANGUAGES, progressTable, withProgress} from './progress.js';
 
 const SPEC: Record<string, FlagSpec> = {
-    print: {kind: 'boolean', help: 'skriv til skjerm i stedet for å oppdatere STATUS.md'},
+    print: {kind: 'boolean', help: 'skriv STATUS.md til skjerm, og ikke endre noen fil'},
     help: COMMON_FLAGS.help,
 };
 
@@ -46,22 +47,7 @@ const ROOT = join(GENERATE, '..');
 const BASIS = 'osnb';
 
 /** Oversettelsene dette prosjektet selv har laget. Resten er høstet inn. */
-const VÅRE_OVERSETTELSER = ['osnb', 'osnn', 'osen', 'oses', 'ossv', 'osfi', 'osfr', 'osde'];
-
-/**
- * Katalogene som skrives på norsk og oversettes derfra.
- *
- * Leses fra disken — enhver katalog med en `nb/` under seg — framfor å
- * importere `CONTENT_DIRS` fra `translate.ts`. Det følger samme regel som
- * `build-script-docs.ts`: dokumentasjon skal ikke laste skript som gjør arbeid.
- * Bivirkningen er at en ny katalog kommer med av seg selv.
- */
-function språkkataloger(): string[] {
-    return readdirSync(GENERATE, {withFileTypes: true})
-        .filter(e => e.isDirectory() && existsSync(join(GENERATE, e.name, 'nb')))
-        .map(e => e.name)
-        .sort();
-}
+const VÅRE_OVERSETTELSER = PROGRESS_LANGUAGES.map(l => l.bible);
 
 // === Måling ===
 
@@ -153,7 +139,7 @@ function kapittelNavn(nøkkel: string): string {
 
 // === Hva vi rapporterer ===
 
-type Motor = 'local model' | 'Claude (costs money)' | 'no script yet';
+type Motor = 'local model' | 'Claude subscription' | 'Claude (costs money)' | 'no script yet';
 
 interface Post {
     /** Overskriften, slik en bidragsyter ville spurt etter tingen. */
@@ -190,7 +176,7 @@ function poster(): Post[] {
         {
             tittel: 'The Bible texts',
             hva: 'The translations themselves, one JSON document per chapter. This is what '
-                + 'most people come here for, and all four are complete.',
+                + 'most people come here for.',
             mål: () => {
                 const rot = join(GENERATE, 'bibles_raw');
                 const våre = VÅRE_OVERSETTELSER.filter(t => existsSync(join(rot, t)));
@@ -199,7 +185,7 @@ function poster(): Post[] {
             enhet: 'complete translations',
             motor: 'Claude (costs money)',
             merk: 'Making a new one is a project of its own: see `docs/new-translation.md`. '
-                + 'Around $250 and several weeks.',
+                + 'Around $250 in API usage.',
         },
         {
             tittel: 'Cross references',
@@ -227,20 +213,18 @@ function poster(): Post[] {
                 + 'translations was wrong and was deleted.',
         },
         {
-            tittel: 'Key words per chapter',
+            tittel: 'Important words per chapter',
             hva: 'The words a reader needs explained — «grace», «covenant», «Son of Man» — '
                 + 'with a sentence on each. Shown beside the chapter text.',
             mål: kapittelMål('important_words/nb', 'bok-kapittel'),
             enhet: 'chapters',
-            motor: 'local model',
+            motor: 'Claude subscription',
             kommando: [
-                'bun generate/important-words-chapter.ts --gemini   # the subscription, bokmål and English at once',
-                'bun generate/important-words-chapter.ts --local',
-                'bun generate/important-words-chapter.ts --local --book 40 --chapter 17   # one chapter',
+                'bun generate/important-words-chapter.ts   # bokmål, nynorsk and English at once, on a Claude subscription',
             ],
             merk: 'A chapter that fails is skipped without stopping the run, so the list of '
                 + 'missing chapters above is the only way to know you are done.',
-            issue: '#34',
+            issue: '#273',
         },
         {
             tittel: 'Day mentions',
@@ -334,32 +318,13 @@ function poster(): Post[] {
     ];
 }
 
-/** Oversettelsen av tilleggsmaterialet til andre språk, målt mot norsk. */
-function språkstatus(): Array<{språk: string; har: number; av: number}> {
-    const kataloger = språkkataloger();
-    const tell = (lang: string) => kataloger.reduce((n, d) => n + tellFiler(`${d}/${lang}`, ''), 0);
-
-    // …men bare hvis navnet er et språk. `gospel_parallels/temp_verify` er en
-    // arbeidskatalog, ikke spansk.
-    const språk = new Set<string>();
-    for (const d of kataloger) {
-        const abs = join(GENERATE, d);
-        if (!existsSync(abs)) continue;
-        for (const e of readdirSync(abs, {withFileTypes: true}))
-            if (e.isDirectory() && e.name !== 'nb' && languageNames[e.name]) språk.add(e.name);
-    }
-
-    const nb = tell('nb');
-    return [...språk].sort().map(s => ({språk: s, har: tell(s), av: nb}));
-}
-
 // === Utskrift ===
 
 function tall(n: number): string {
     return n.toLocaleString('en-GB');
 }
 
-function bygg(): string {
+function bygg(framdrift: Row[]): string {
     const alle = poster();
     const målinger = alle.map(p => ({post: p, m: p.mål()}));
 
@@ -388,23 +353,12 @@ function bygg(): string {
         ut.push(`| [${post.tittel}](#${anker(post.tittel)}) | ${dekning} ${post.enhet} | ${igjen} | ${post.motor} |`);
     }
 
-    const språk = språkstatus();
-    if (språk.length) {
-        ut.push('', '## Supporting material in other languages', '',
-            'Content *about* the text is written in Norwegian and translated from there — it is',
-            'not generated again per language, so that the same material says the same thing in',
-            'every language. Counted as files relative to Norwegian.', '');
-        ut.push('| language | files | missing |', '|---|---|---|');
-        for (const s of språk)
-            ut.push(`| ${languageNames[s.språk] ?? s.språk} (\`${s.språk}\`) | ${tall(s.har)} / ${tall(s.av)} | ${tall(Math.max(0, s.av - s.har))} |`);
-
-        const størst = [...språk].sort((a, b) => (b.av - b.har) - (a.av - a.har))[0]!;
-        ut.push('', 'Runs on a local model, so it costs nothing but time:', '',
-            '```',
-            `bun generate/translate.ts --language ${størst.språk} --status`,
-            `bun generate/translate.ts --language ${størst.språk}`,
-            '```');
-    }
+    ut.push('', '## Each language', '',
+        'Content *about* the text is written in bokmål and translated from there — it is not',
+        'generated again per language, so that the same material says the same thing in every',
+        'language. ✓ is finished, – is not begun.', '',
+        progressTable(framdrift), '',
+        'How a kind is translated into a language: [docs/extra-material.md](docs/extra-material.md).');
 
     for (const {post, m} of målinger) {
         const ferdig = m.av !== undefined && m.har >= m.av;
@@ -447,19 +401,22 @@ function main(): void {
     const {flags} = parseArgs(process.argv.slice(2), SPEC);
     if (flags.help) {
         console.log(formatHelp('generate/build-status.ts',
-            'måler hva som finnes under generate/ og skriver STATUS.md',
+            'måler hva som finnes under generate/ og skriver STATUS.md og tabellen i README.md',
             SPEC,
             ['bun generate/build-status.ts', 'bun generate/build-status.ts --print']));
         return;
     }
 
-    const innhold = bygg() + '\n';
+    const framdrift = measure(GENERATE);
+    const innhold = bygg(framdrift) + '\n';
     if (flags.print) {
         console.log(innhold);
         return;
     }
     writeFileSync(join(ROOT, 'STATUS.md'), innhold);
-    console.log('STATUS.md oppdatert.');
+    const readme = join(ROOT, 'README.md');
+    writeFileSync(readme, withProgress(readFileSync(readme, 'utf-8'), progressTable(framdrift)));
+    console.log('STATUS.md og README.md oppdatert.');
 }
 
 if (import.meta.main) {

@@ -46,6 +46,18 @@ saying nothing about it.
 
 Translation, proofreading and all the supporting material.
 
+### `generate/agy.ts`
+
+Gemini through the `agy` command line program: the subscription it is signed in to, no API key and no bill.
+
+*Hand-rolled argument parsing — the flags are not generated from here.*
+
+### `generate/bibel2026.ts`
+
+The Kingdom Holding translation (bibelen.ai) from the publisher's own spreadsheet: the sheet «Verses», one verse per row, written to `bibles_raw/bibel2026/` as it stands.
+
+*Hand-rolled argument parsing — the flags are not generated from here.*
+
 ### `generate/bible-persons.ts`
 
 | flag | type | default | meaning |
@@ -156,11 +168,11 @@ Genererer `docs/skript.md` fra koden (#113).
 
 ### `generate/build-status.ts`
 
-Genererer `STATUS.md` — hva som finnes, hva som gjenstår, og kommandoen som gjør noe med det.
+Genererer `STATUS.md` og framdriftstabellen i `README.md` — hva som finnes, hva som gjenstår, og kommandoen som gjør noe med det.
 
 | flag | type | default | meaning |
 |---|---|---|---|
-| `--print` | boolean | — | skriv til skjerm i stedet for å oppdatere STATUS.md |
+| `--print` | boolean | — | skriv STATUS.md til skjerm, og ikke endre noen fil |
 | `--help` | boolean | — | show this text |
 
 ### `generate/build-tanach.ts`
@@ -229,6 +241,28 @@ Build generate/translations/index.json — one merged record per translation, re
 | `--nt` | boolean | — | New Testament only |
 | `--local` | boolean | — | use the local Ollama instead of Claude |
 | `--force` | boolean | — | run again even if the output already exists |
+| `--help` | boolean | — | show this text |
+
+### `generate/check-prompts.ts`
+
+The questions check-text.ts asks, and how it asks them: a fresh `claude -p` on the subscription.
+
+*Hand-rolled argument parsing — the flags are not generated from here.*
+
+### `generate/check-text.ts`
+
+Check osnb, osnn, osen and oses against the source on the owner's Claude subscription, not the API (#205).
+
+| flag | type | default | meaning |
+|---|---|---|---|
+| `--text` | string | `norwegian` | norwegian (osnb and osnn together), osen or oses |
+| `--book` | string | — | book or range, 1-66 |
+| `--chapter` | number | — | one chapter only |
+| `--parallel` | number | `4` | chapters at the same time (three calls each) |
+| `--max-week` | number | `75` | stop when this much of the weekly subscription limit is used, in percent |
+| `--model` | string | `claude-opus-5-6` | Claude model |
+| `--effort` | string | `high` | effort |
+| `--dry-run` | boolean | — | save the rulings, write nothing into the text |
 | `--help` | boolean | — | show this text |
 
 ### `generate/commentary.ts`
@@ -315,6 +349,12 @@ convert-refs.ts — Convert plain-text Bible references to [ref:...|...] markup.
 | `--force` | boolean | — | bygg vektorene på nytt |
 | `--help` | boolean | — | show this text |
 
+### `generate/extra-material.ts`
+
+The supporting material from bokmål to another language than nynorsk (that one has a word list of its own, `nynorsk.ts`): from `generate/<kind>/nb` to `generate/<kind>/<language>`, with Gemini through `agy` (the owner's subscription, no API key).
+
+*Hand-rolled argument parsing — the flags are not generated from here.*
+
 ### `generate/glossary.ts`
 
 Key-term consistency across a translation.
@@ -342,15 +382,22 @@ Key-term consistency across a translation.
 
 ### `generate/important-words-chapter.ts`
 
-Nøkkelord per kapittel, med forklaring på norsk.
+The important words of each chapter, explained for an ordinary reader, in bokmål, nynorsk and English at once.
 
 | flag | type | default | meaning |
 |---|---|---|---|
-| `--language` | string | `nb` | language code, e.g. nb |
 | `--book` | range | — | book or book range, e.g. 1 or 1-5 |
 | `--chapter` | range | — | chapter or chapter range |
-| `--local` | boolean | — | use the local Ollama instead of Claude |
+| `--force` | boolean | — | run again even if the output already exists |
+| `--jobs` | number | `6` | how many calls at a time |
+| `--max-week` | number | `70` | stop when this much of the subscription's week is used, in per cent |
 | `--help` | boolean | — | show this text |
+
+### `generate/kjor-na.ts`
+
+The owner's word before any paid API call (#177).
+
+*Hand-rolled argument parsing — the flags are not generated from here.*
 
 ### `generate/number-symbolism.ts`
 
@@ -374,6 +421,16 @@ Nøkkelord per kapittel, med forklaring på norsk.
 | `--force` | boolean | — | run again even if the output already exists |
 | `--local` | boolean | — | use the local Ollama instead of Claude |
 | `--help` | boolean | — | show this text |
+
+### `generate/dictionary.ts`
+
+The articles of the Bible dictionary and the links to them from the chapters' important words, with Claude on the subscription. How to: [dictionary.md](dictionary.md).
+
+### `generate/nynorsk.ts`
+
+The supporting material from bokmål to nynorsk: people, themes, stories, summaries and the rest (`KINDS`), from `generate/<kind>/nb` to `generate/<kind>/nn`, with Gemini through `agy` (Vegard's subscription, no API key).
+
+*Hand-rolled argument parsing — the flags are not generated from here.*
 
 ### `generate/parse-lesetekster.ts`
 
@@ -427,6 +484,12 @@ Nøkkelord per kapittel, med forklaring på norsk.
 |---|---|---|---|
 | `--help` | boolean | — | show this text |
 
+### `generate/progress.ts`
+
+How far each language has come, kind by kind, counted from the files under `generate/`.
+
+*Hand-rolled argument parsing — the flags are not generated from here.*
+
 ### `generate/refcheck.ts`
 
 Mechanical reference check between a source text and a rendering of it in another language or spelling: every reference in the source must be in the rendering with the same numbers, and the rendering must not have references the source lacks.
@@ -468,7 +531,7 @@ Mechanical reference check between a source text and a rendering of it in anothe
 | `--proofread` | boolean | — | kjør korrektur etter genereringen |
 | `--apply` | boolean | — | utfør korrekturens rettinger på referansefila |
 | `--validate` | boolean | — | sveip referansene som alt ligger på disk, uten å generere |
-| `--fix` | boolean | — | fjern de døde adressene --validate finner |
+| `--fix` | boolean | — | med --validate: fjern døde adresser, og skriv europeisk nummerering om til vår |
 | `--help` | boolean | — | show this text |
 
 ### `generate/scan-stories.ts`
@@ -575,6 +638,12 @@ Reader for CrossWire SWORD modules in the compressed verse formats (zText/zCom a
 | `--proofread` | boolean | — | kjør korrektur etter genereringen |
 | `--apply` | boolean | — | skriv korrekturens forslag inn i forklaringsfila |
 | `--help` | boolean | — | show this text |
+
+### `generate/word4word-fill.ts`
+
+Word for word in the source texts: explains the verses whose words are not the words of the verse (#179).
+
+*Hand-rolled argument parsing — the flags are not generated from here.*
 
 ### `generate/word4word.ts`
 
@@ -901,4 +970,4 @@ Not executable, and therefore have no flags:
 
 ---
 
-72 of 75 scripts use the common flag contract.
+73 of 84 scripts use the common flag contract.

@@ -1,18 +1,48 @@
 # Free Bibles
 
-Bible translations made with large language models, free to use, plus a
-canonical verse-numbering layer that lets any translation be cross-referenced
-against any other.
+**The whole Bible in eight languages, translated from the Hebrew and the Greek, with
+everything a reader needs to understand it, and more than 8,000 drawings. It is free to
+read, and free to take and build on.**
 
-This is not an attempt to produce *the correct* translation. It is a
-transparency layer over the source text: the reader can bring up the Hebrew or
-Greek, see it explained, and judge the rendering for themselves. Any translation
-is only one of the versions you could produce, so where a verse was changed, the
-earlier reading and the reason are kept in the data rather than discarded.
+<p align="center">
+<img src="graphics/walk/day-1.svg" width="150" alt="The first day" title="The first day">
+<img src="graphics/stories/noahs-dager-og-arken.svg" width="150" alt="Noah and the ark" title="Noah and the ark">
+<img src="graphics/walk/david-goliath.svg" width="150" alt="David and Goliath" title="David and Goliath">
+<img src="graphics/stories/daniel-i-lovehulen.svg" width="150" alt="Daniel in the lions' den" title="Daniel in the lions' den">
+<img src="graphics/stories/jesus-stiller-stormen.svg" width="150" alt="Jesus stills the storm" title="Jesus stills the storm">
+</p>
 
-Read it at **[bible.flogvit.com](https://bible.flogvit.com)**. The web frontend
-is a separate repository; this one holds the texts, the material around them,
-and the scripts that produce both.
+Open a chapter and you find more than the text:
+
+- **What it is about:** a summary, the background, and the words a reader today needs explained.
+- **Who is in it:** 1,897 people, each with an article and a portrait of their own.
+- **What happens:** 1,355 stories, each with a drawing, and a timeline you can walk along.
+  More than 200 of them play out before you as moving drawings, without words.
+- **What the words mean:** a Bible dictionary with 2,003 articles, from Aaron's staff to
+  Zion, with a small map where the word is a place. In Norwegian so far.
+- **What it means:** 136 themes, the prophecies and where they are fulfilled, and Matthew
+  Henry's commentary on the whole Bible in today's language.
+- **What it says in the original:** every Hebrew and Greek word, explained one by one.
+
+**Read it at [bible.flogvit.com](https://bible.flogvit.com).** Not everything is in every
+language yet: [here is how far each one has come](#how-far-each-language-has-come).
+
+### More from the same Bible
+
+Three sister sites are being built on this, and open in time:
+
+- [music.flogvit.com](https://music.flogvit.com): songs about the Bible, with words that
+  light up as you sing along
+- [video.flogvit.com](https://video.flogvit.com): animated films of the stories for
+  children, with the Bible text itself read aloud
+- [games.flogvit.com](https://games.flogvit.com): the film stops, and the child plays what
+  happens next
+
+### What is in this repository
+
+The texts, the material around them, the drawings, and the scripts that make them. The site
+itself is a separate repository. Here is also a [verse numbering](#verse-numbering-as-a-library)
+that lets any translation be compared with any other, verse by verse.
 
 ## What you can use today
 
@@ -52,11 +82,60 @@ generate/bibles_raw/osnb/1/1.json          # Genesis 1
 CC BY 4.0, so text from a New Testament here must credit it. The exact wording is
 in each translation's `license.json`.
 
+One more modern Norwegian translation is here with its publisher's leave: `bibel2026`, from
+Kingdom Holding AS ([bibelen.ai](https://bibelen.ai)). It is **not** ours and not MIT: it is
+CC BY-NC-ND 4.0, so it may be shared as it stands and with credit, but not changed or sold.
+
 Around 80 further translations, harvested from open sources rather than made
 here, are also in `generate/bibles_raw/` with their own licences. Check the
 `license.json` before using one; they are not all as permissive.
 
+## How far each language has come
+
+The Bible comes first in every language. The material around it is written in bokmål and
+translated from there, one kind at a time: Spanish is being done now, and the other
+languages come after it.
+
+<!-- progress: written by generate/build-status.ts, do not edit by hand -->
+| | Bokmål | Nynorsk | English | Spanish | Swedish | Finnish | French | German | the whole is |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|---|
+| The Bible | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | 1,189 chapters |
+| Book summaries | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 66 books |
+| Chapter summaries | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 1,189 chapters |
+| Background to the chapters | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 1,189 chapters |
+| Background to the books | ✓ | ✓ | ✓ | – | – | – | – | – | 66 books |
+| People | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 1,897 people |
+| Themes | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 136 themes |
+| Stories | ✓ | ✓ | ✓ | – | – | – | – | – | 1,355 stories |
+| Important words | ✓ | ✓ | ✓ | – | – | – | – | – | 1,189 chapters |
+| Bible dictionary | ✓ | – | – | – | – | – | – | – | 2,003 articles |
+| Insights | ✓ | ✓ | ✓ | 1 % | – | – | – | – | 96 chapters |
+| Timeline | ✓ | ✓ | ✓ | – | – | – | – | – | 56 files |
+| Prophecies and gospel parallels | ✓ | ✓ | ✓ | – | – | – | – | – | 2 files |
+| Numbers and what they mean | ✓ | ✓ | ✓ | – | – | – | – | – | 326 numbers |
+| Days of the church year | ✓ | ✓ | ✓ | – | – | – | – | – | 48 days |
+| Confessions of the churches | ✓ | ✓ | ✓ | – | – | – | – | – | 16 confessions |
+| Reading plans | ✓ | ✓ | ✓ | – | – | – | – | – | 39 plans |
+| Verse of the day, prayers and sermons | ✓ | ✓ | ✓ | – | – | – | – | – | 11 files |
+| Tags | ✓ | – | ✓ | – | – | – | – | – | 42 files |
+| «How are you?» | ✓ | – | – | – | – | – | – | – | 1 file |
+| Why one verse leads to another | 95 % | – | 34 % | – | – | – | – | – | 31,167 verses |
+| Hebrew and Greek word for word | ✓ | – | – | – | – | – | – | – | 31,167 verses |
+| Matthew Henry in today's language | ✓ | – | 21 % | – | – | – | – | – | 1,189 chapters |
+<!-- /progress -->
+
+✓ is finished, – is not begun. The links between verses are the same in every language, so a
+reader has them everywhere; what is translated is the sentence that says why. Matthew Henry's
+own English is here in full. In today's English the New Testament is done.
+
+[STATUS.md](STATUS.md) has the counts behind this, and what to run to fill a gap.
+
 ## Can you trust a Bible made by a language model?
+
+The translations are made with large language models. This is not an attempt to produce
+*the correct* translation: you can bring up the Hebrew or Greek, see it explained, and
+judge the rendering for yourself. Where a verse was changed, the earlier reading and the
+reason are kept in the data.
 
 That question deserves a real answer rather than reassurance, and it is in
 [docs/how-the-text-is-made.md](docs/how-the-text-is-made.md): how a chapter is
@@ -66,8 +145,8 @@ weak, and how to check any single verse against the source yourself.
 ## The drawings
 
 [`graphics/`](graphics/README.md) has every drawing on bible.flogvit.com as an SVG of
-its own: a cover for each book, a picture for almost every chapter, and nearly two
-thousand people. Use them for whatever you like. They are drawn with Claude Design, and so
+its own: a cover for each book, a picture for almost every chapter, 1,355 stories, 1,617 moments in
+the lives of the people, and the 1,897 people themselves. Use them for whatever you like. They are drawn with Claude Design, and so
 is the [walk through time](https://bible.flogvit.com/en/tidslinje/vandring) along the timeline.
 
 ## Which models made what
@@ -90,7 +169,9 @@ says what the scripts were set to when the files were made.
 | word for word, summaries, background, most of the timeline | Claude Opus 4.5 | |
 | people and themes | Claude Opus, several versions from 4.5 on | Claude Opus 5.6 (every article) |
 | stories, numbers, the days of the church year | Claude Opus 4.6 and 4.7 | |
-| key words of each chapter, tags | Qwen 3.5 122B, on our own machine | |
+| important words of each chapter | Claude Opus 5.6 | the same model (every explanation) |
+| Bible dictionary | Claude Opus 5.6 | the same model (every article) |
+| tags | Qwen 3.5 122B, on our own machine | |
 | cross references | Claude Opus and Qwen 3.5 122B, and Qwen 3.6 35B as judge of what `bge-m3` found | |
 | songs and the verses they build on | Gemma 4 31B | |
 | the texts around the Bible in English | Qwen 3.5 122B | |

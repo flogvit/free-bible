@@ -1,6 +1,6 @@
 /**
  * Gemini through the `agy` command line program: the subscription it is signed in to, no API
- * key and no bill. Used by nynorsk.ts, word4word-fill.ts and important-words-chapter.ts.
+ * key and no bill. Used by nynorsk.ts, extra-material.ts and word4word-fill.ts.
  * Waits when the quota is used up; `agy -p "/usage"` says when it opens.
  */
 import * as fs from 'fs';
