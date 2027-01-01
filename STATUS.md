@@ -50,7 +50,7 @@ language. ✓ is finished, – is not begun.
 | Numbers and what they mean | ✓ | ✓ | ✓ | – | – | – | – | – | 326 numbers |
 | Days of the church year | ✓ | ✓ | ✓ | – | – | – | – | – | 48 days |
 | Confessions of the churches | ✓ | ✓ | ✓ | – | – | – | – | – | 16 confessions |
-| Reading plans | ✓ | ✓ | ✓ | – | – | – | – | – | 39 plans |
+| Reading plans | ✓ | ✓ | ✓ | – | – | – | – | – | 40 plans |
 | Verse of the day, prayers and sermons | ✓ | ✓ | ✓ | – | – | – | – | – | 11 files |
 | Tags | ✓ | – | ✓ | – | – | – | – | – | 42 files |
 | «How are you?» | ✓ | – | – | – | – | – | – | – | 1 file |
