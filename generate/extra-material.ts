@@ -28,7 +28,7 @@ interface Language {
 export const LANGUAGES: Record<string, Language> = {
     es: {
         name: 'Spanish', bible: 'oses',
-        names: {Jesus: 'Jesús', Jesu: 'Jesús', Assur: 'Asiria / Asur', Babel: 'Babilonia / Babel', Kristus: 'Cristo'},
+        names: {Jesus: 'Jesús', Jesu: 'Jesús', Assur: 'Asiria / Asur', Babel: 'Babilonia / Babel', Kristus: 'Cristo', Noa: 'Noé / Noa (the daughter of Zelophehad)'},
         rules: `- Spanish as it is written in Latin America: ustedes for the plural (never vosotros), tú for one person, a neutral vocabulary that is understood everywhere.
 - The divine name is «el Señor». «Espíritu Santo», «Hijo del Hombre», «evangelio», «discípulos», «sumo sacerdote», «el tabernáculo», «el arca del pacto», «Pascua», «iglesia».
 - a. C. and d. C. for f.Kr. and e.Kr. Books: Génesis, Éxodo, Jueces, Salmos, Cantares, Hechos, Apocalipsis. A place in the Bible is written «Génesis 3:15» or, short, «Gn 3:15»: the comma between chapter and verse becomes a colon.
