@@ -44,9 +44,21 @@ describe('the Bible dictionary', () => {
     // A phrase in its dictionary form is not a quotation, and is written here.
     test('what is quoted stands so in our translation', () => {
         // Up to five words may also be what a Hebrew word means («paktens herre» for Baal-Berit).
+        // A hymn, and what a word means.
+        const OTHER = ['Vår Gud han er så fast en borg', 'de som gjør tjeneste i huset'];
         const wrong = [...articles].flatMap(([id, a]) => [a.introduction, ...a.sections.map((s) => s.description)]
             .flatMap((t) => [...t.matchAll(/«([^»]+)»/g)].map((m) => m[1]!))
-            .filter((q) => q.split(' ').length > 5 && !bible.includes(plain(q).trim())).map((q) => `${id}: ${q}`));
+            .filter((q) => q.split(' ').length > 5 && !OTHER.includes(q) && !bible.includes(plain(q).trim())).map((q) => `${id}: ${q}`));
+        expect(wrong).toEqual([]);
+    });
+
+    test('a word that is a person leads to a person we have, the same one in every language', () => {
+        const people = new Set(files('persons', 'nb').map((f) => f.slice(0, -5))), wrong: string[] = [];
+        for (const f of files('important_words', 'nb')) {
+            const [nb, ...others] = ['nb', 'nn', 'en'].map((l) => (read('important_words', l, f) as {person?: string; article?: string}[]));
+            for (const w of nb!) if (w.person && (!people.has(w.person) || w.article)) wrong.push(`${f}: ${w.person}`);
+            for (const o of others) if (o.some((w, i) => w.person !== nb![i]!.person)) wrong.push(`${f}: not the same in every language`);
+        }
         expect(wrong).toEqual([]);
     });
 
