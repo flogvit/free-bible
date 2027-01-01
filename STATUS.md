@@ -38,20 +38,20 @@ language. ✓ is finished, – is not begun.
 | Book summaries | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 66 books |
 | Chapter summaries | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 1,189 chapters |
 | Background to the chapters | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 1,189 chapters |
-| Background to the books | ✓ | ✓ | ✓ | – | – | – | – | – | 66 books |
+| Background to the books | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 66 books |
 | People | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 1,897 people |
 | Themes | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 136 themes |
 | Stories | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 1,355 stories |
 | Important words | ✓ | ✓ | ✓ | – | – | – | – | – | 1,189 chapters |
 | Bible dictionary | ✓ | – | – | – | – | – | – | – | 2,003 articles |
-| Insights | ✓ | ✓ | ✓ | 1 % | – | – | – | – | 96 chapters |
+| Insights | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 96 chapters |
 | Timeline | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 56 files |
-| Prophecies and gospel parallels | ✓ | ✓ | ✓ | – | – | – | – | – | 2 files |
-| Numbers and what they mean | ✓ | ✓ | ✓ | – | – | – | – | – | 326 numbers |
+| Prophecies and gospel parallels | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 2 files |
+| Numbers and what they mean | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 326 numbers |
 | Days of the church year | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 48 days |
 | Confessions of the churches | ✓ | ✓ | ✓ | – | – | – | – | – | 16 confessions |
-| Reading plans | ✓ | ✓ | ✓ | – | – | – | – | – | 44 plans |
-| Verse of the day, prayers and sermons | ✓ | ✓ | ✓ | – | – | – | – | – | 11 files |
+| Reading plans | ✓ | ✓ | ✓ | 86 % | – | – | – | – | 44 plans |
+| Verse of the day, prayers and sermons | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 11 files |
 | Tags | ✓ | – | ✓ | – | – | – | – | – | 42 files |
 | «How are you?» | ✓ | – | – | – | – | – | – | – | 1 file |
 | Why one verse leads to another | 95 % | – | 34 % | – | – | – | – | – | 31,167 verses |
