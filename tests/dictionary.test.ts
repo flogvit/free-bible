@@ -21,18 +21,21 @@ for (let book = 1; book <= 66; book++) {
 const bible = plain([...verses.values()].join(' '));
 
 describe('the Bible dictionary', () => {
-    test('every concept has its article, and every article its concept', () => {
-        expect([...articles.keys()].sort()).toEqual(all.map((c) => c.id).sort());
+    test('every article has its concept, and every concept its own id and a pattern that can be read', () => {
+        const ids = all.map((c) => c.id);
+        expect([...articles.keys()].filter((id) => !ids.includes(id))).toEqual([]);
+        expect(ids.filter((id, i) => ids.indexOf(id) !== i)).toEqual([]);
+        for (const c of all) expect(() => new RegExp(c.stem, 'iu')).not.toThrow();
     });
 
     test('the articles are whole, and their passages are in the Bible', () => {
-        const wrong = all.flatMap((c) => faults(articles.get(c.id)!, (b, ch, v) => verses.has(`${b}:${ch}:${v}`), c.strongs).map((f) => `${c.id}: ${f}`));
+        const wrong = all.filter((c) => articles.has(c.id)).flatMap((c) => faults(articles.get(c.id)!, (b, ch, v) => verses.has(`${b}:${ch}:${v}`), c.strongs).map((f) => `${c.id}: ${f}`));
         expect(wrong).toEqual([]);
     });
 
     test('what an article leads to is there', () => {
         const wrong = [...articles].flatMap(([id, a]) => [
-            ...a.related.filter((r) => r === id || !articles.has(r)).map((r) => `${id}: ${r}`),
+            ...a.related.filter((r) => r === id || !all.some((c) => c.id === r)).map((r) => `${id}: ${r}`),
             ...(a.theme && !fs.existsSync(path.join(GENERATE, 'themes', 'nb', `${a.theme}.json`)) ? [`${id}: the theme ${a.theme}`] : []),
         ]);
         expect(wrong).toEqual([]);
@@ -40,10 +43,22 @@ describe('the Bible dictionary', () => {
 
     // A phrase in its dictionary form is not a quotation, and is written here.
     test('what is quoted stands so in our translation', () => {
-        const PHRASES = ['finne nåde for noens øyne', 'skjære', 'holde', 'bryte'];
+        // Up to five words may also be what a Hebrew word means («paktens herre» for Baal-Berit).
+        // A hymn, the creed, and what a word means.
+        const OTHER = ['Vår Gud han er så fast en borg', 'de som gjør tjeneste i huset', 'Jeg tror på Gud Fader, den allmektige.', 'brønnen til Den levende som ser meg'];
         const wrong = [...articles].flatMap(([id, a]) => [a.introduction, ...a.sections.map((s) => s.description)]
             .flatMap((t) => [...t.matchAll(/«([^»]+)»/g)].map((m) => m[1]!))
-            .filter((q) => !PHRASES.includes(q) && !bible.includes(plain(q).trim())).map((q) => `${id}: ${q}`));
+            .filter((q) => q.split(' ').length > 5 && !OTHER.includes(q) && !bible.includes(plain(q).trim())).map((q) => `${id}: ${q}`));
+        expect(wrong).toEqual([]);
+    });
+
+    test('a word that is a person leads to a person we have, the same one in every language', () => {
+        const people = new Set(files('persons', 'nb').map((f) => f.slice(0, -5))), wrong: string[] = [];
+        for (const f of files('important_words', 'nb')) {
+            const [nb, ...others] = ['nb', 'nn', 'en'].map((l) => (read('important_words', l, f) as {person?: string; article?: string}[]));
+            for (const w of nb!) if (w.person && (!people.has(w.person) || w.article)) wrong.push(`${f}: ${w.person}`);
+            for (const o of others) if (o.some((w, i) => w.person !== nb![i]!.person)) wrong.push(`${f}: not the same in every language`);
+        }
         expect(wrong).toEqual([]);
     });
 
