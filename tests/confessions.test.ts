@@ -7,7 +7,7 @@ import path from 'node:path';
 const GENERATE = path.join(import.meta.dir, '..', 'generate');
 const LANGUAGES = fs.readdirSync(path.join(GENERATE, 'confessions')).sort();
 /** What a sentence is about: the site puts the confessions side by side by these, in this order. */
-const SUBJECTS = ['troen', 'treenigheten', 'gud', 'jesus', 'fodsel', 'dod', 'dodsriket', 'oppstandelse', 'himmelfart', 'gjenkomst', 'anden', 'kirken', 'tilgivelse', 'de-dodes-oppstandelse', 'evig-liv', 'budene', 'bonnen', 'dapen', 'skriftemal', 'nattverden', 'hverdagen', 'dagen'];
+const SUBJECTS = ['troen', 'treenigheten', 'gud', 'synden', 'frivilje', 'jesus', 'fodsel', 'dod', 'dodsriket', 'oppstandelse', 'himmelfart', 'gjenkomst', 'anden', 'rettferdig', 'gjerninger', 'kirken', 'embetet', 'skikker', 'helgener', 'tilgivelse', 'de-dodes-oppstandelse', 'evig-liv', 'budene', 'bonnen', 'sakramentene', 'dapen', 'omvendelse', 'skriftemal', 'nattverden', 'hverdagen', 'ekteskapet', 'klosterliv', 'dagen'];
 const TRADITIONS = ['felles', 'luthersk'];
 interface Part {subject?: string; heading?: string; question?: string; text: string; west?: string; original: string; verses: {bookId: number; chapter: number; verses: number[]}[]}
 interface Confession {title: string; tradition: string; year: number; when: string; original: {language: string; edition: string}; introduction: string; sections: {title: string; lead?: string; preface?: true; parts: Part[]}[]}
