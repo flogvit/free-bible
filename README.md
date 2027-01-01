@@ -106,7 +106,7 @@ languages come after it.
 | Background to the books | ✓ | ✓ | ✓ | – | – | – | – | – | 66 books |
 | People | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 1,897 people |
 | Themes | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 136 themes |
-| Stories | ✓ | ✓ | ✓ | – | – | – | – | – | 1,355 stories |
+| Stories | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 1,355 stories |
 | Important words | ✓ | ✓ | ✓ | – | – | – | – | – | 1,189 chapters |
 | Bible dictionary | ✓ | – | – | – | – | – | – | – | 2,003 articles |
 | Insights | ✓ | ✓ | ✓ | 1 % | – | – | – | – | 96 chapters |
