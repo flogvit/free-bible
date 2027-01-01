@@ -45,6 +45,7 @@ export const KINDS: Kind[] = [
     {title: 'Prophecies and gospel parallels', unit: 'files', dirs: ['prophecies', 'gospel_parallels']},
     {title: 'Numbers and what they mean', unit: 'numbers', dirs: ['number_symbolism']},
     {title: 'Days of the church year', unit: 'days', dirs: ['days']},
+    {title: 'Confessions of the churches', unit: 'confessions', dirs: ['confessions']},
     {title: 'Reading plans', unit: 'plans', dirs: ['reading_plans']},
     {title: 'Verse of the day, prayers and sermons', unit: 'files', dirs: ['daily_verse', 'verse_prayer', 'verse_sermon']},
     {title: 'Tags', unit: 'files', dirs: ['tags', 'day_tags']},
