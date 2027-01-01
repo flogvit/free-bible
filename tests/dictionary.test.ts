@@ -44,8 +44,8 @@ describe('the Bible dictionary', () => {
     // A phrase in its dictionary form is not a quotation, and is written here.
     test('what is quoted stands so in our translation', () => {
         // Up to five words may also be what a Hebrew word means («paktens herre» for Baal-Berit).
-        // A hymn, and what a word means.
-        const OTHER = ['Vår Gud han er så fast en borg', 'de som gjør tjeneste i huset'];
+        // A hymn, the creed, and what a word means.
+        const OTHER = ['Vår Gud han er så fast en borg', 'de som gjør tjeneste i huset', 'Jeg tror på Gud Fader, den allmektige.', 'brønnen til Den levende som ser meg'];
         const wrong = [...articles].flatMap(([id, a]) => [a.introduction, ...a.sections.map((s) => s.description)]
             .flatMap((t) => [...t.matchAll(/«([^»]+)»/g)].map((m) => m[1]!))
             .filter((q) => q.split(' ').length > 5 && !OTHER.includes(q) && !bible.includes(plain(q).trim())).map((q) => `${id}: ${q}`));
