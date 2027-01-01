@@ -132,7 +132,7 @@ export const KINDS: Record<string, Kind> = {
     gospel_parallels: {what: 'titlar og merknader til parallelltekstar i evangelia', fields: /^(description|sections\.0\.(name|description)|parallels\.0\.(title|notes))$/},
     prophecies: {what: 'tekstar om profetiar og korleis dei vart oppfylte', fields: /^(categories\.0\.(name|description)|prophecies\.0\.(title|explanation))$/},
     timeline: {what: 'hendingar på ei tidslinje over Bibelen og verdshistoria', fields: /^(periods\.0\.(name|description)|events\.0\.(title|description|year_display)|book_name|sections\.0\.(title|description))$/},
-    reading_plans: {what: 'namn på og omtalar av leseplanar', fields: /^(0\.)?(name|description|readings\.0\.label)$/},
+    reading_plans: {what: 'namn på og omtalar av leseplanar', fields: /^(0\.)?(name|description|readings\.0\.(label|title|text|prayer))$/},
     chapter_insights: {what: 'oversikter til kapittel i Bibelen', fields: /(^|\.)(title|buttonText|hint|intro|text|note|content|leftTitle|rightTitle|description|deed|name|years|created\.0|footer)$/},
     number_symbolism: {what: 'tekstar om tal i Bibelen', fields: /^(meaning|description|footnotes\.0\.text)$/},
     daily_verse: {what: 'korte stikkord til dagens vers', fields: /^(description|verses\.0\.note)$/},
