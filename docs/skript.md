@@ -422,6 +422,10 @@ The owner's word before any paid API call (#177).
 | `--local` | boolean | — | use the local Ollama instead of Claude |
 | `--help` | boolean | — | show this text |
 
+### `generate/dictionary.ts`
+
+The articles of the Bible dictionary and the links to them from the chapters' important words, with Claude on the subscription. How to: [dictionary.md](dictionary.md).
+
 ### `generate/nynorsk.ts`
 
 The supporting material from bokmål to nynorsk: people, themes, stories, summaries and the rest (`KINDS`), from `generate/<kind>/nb` to `generate/<kind>/nn`, with Gemini through `agy` (Vegard's subscription, no API key).
