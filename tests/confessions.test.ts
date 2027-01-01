@@ -9,6 +9,8 @@ const LANGUAGES = fs.readdirSync(path.join(GENERATE, 'confessions')).sort();
 /** What a sentence is about: the site puts the confessions side by side by these, in this order. */
 const SUBJECTS = ['troen', 'skriften', 'treenigheten', 'gud', 'utvelgelsen', 'synden', 'frivilje', 'jesus', 'fodsel', 'dod', 'dodsriket', 'oppstandelse', 'himmelfart', 'gjenkomst', 'anden', 'rettferdig', 'gjerninger', 'kirken', 'embetet', 'skikker', 'helgener', 'tilgivelse', 'de-dodes-oppstandelse', 'evig-liv', 'budene', 'bonnen', 'sakramentene', 'dapen', 'omvendelse', 'skriftemal', 'nattverden', 'hverdagen', 'ekteskapet', 'klosterliv', 'dagen'];
 const TRADITIONS = ['felles', 'luthersk', 'reformert'];
+/** What git calls a file of 0 bytes. */
+const EMPTY_BLOB = 'e69de29bb2d1d6434b8b29ae775ad8c2e48c5391';
 interface Part {subject?: string; heading?: string; question?: string; text: string; west?: string; original: string; verses: {bookId: number; chapter: number; verses: number[]}[]}
 interface Confession {title: string; tradition: string; year: number; when: string; original: {language: string; edition: string}; introduction: string; sections: {title: string; lead?: string; preface?: true; parts: Part[]}[]}
 const read = (lang: string) => new Map(fs.readdirSync(path.join(GENERATE, 'confessions', lang)).filter((f) => f.endsWith('.json')).sort()
@@ -21,6 +23,11 @@ const fixed = (c: Confession) => JSON.stringify([c.tradition, c.year, c.original
 
 describe('the confessions', () => {
     test('there are some, in bokmål, nynorsk and English', () => expect(LANGUAGES).toEqual(expect.arrayContaining(['en', 'nb', 'nn'])));
+    test('every confession in git has something in it', () => {
+        const sizes = Bun.spawnSync(['git', 'ls-files', '-s', 'generate/confessions'], {cwd: path.join(GENERATE, '..')}).stdout.toString().split('\n').filter(Boolean);
+        expect(sizes.length).toBeGreaterThan(0);
+        expect(sizes.filter((l) => l.includes(EMPTY_BLOB)).map((l) => l.split('\t')[1])).toEqual([]); // what is committed, not what lies on the disk
+    });
     test('the same ones in every language, with the same original, parts and passages', () => {
         const nb = all.get('nb')!;
         for (const [lang, texts] of all) {
