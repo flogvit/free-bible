@@ -50,6 +50,12 @@ const [TRANSLATOR, READER] = ['gemini-helium-high', 'gemini-helium-low'];
 const PARALLEL = Number(process.env.EXTRA_PARALLEL ?? 6);
 const BATCH = 9000; // characters of bokmål
 const read = (f: string) => JSON.parse(fs.readFileSync(f, 'utf-8'));
+/** `[ref:Jes 5:26|Isaías 5:26]`: what a reader sees is translated, the address is the site's own and stays as it is in bokmål. */
+const withAddresses = (text: string, nb: string) => {
+    const addresses = [...nb.matchAll(/\[ref:([^|\]]*)/g)].map((m) => m[1]!);
+    let i = 0;
+    return text.replace(/\[ref:([^|\]]*)(\|?)/g, (all, theirs: string, bar: string) => { const ours = addresses[i++]; return !ours || ours === theirs ? all : `[ref:${ours}${bar || `|${theirs}`}`; });
+};
 const write = (f: string, d: unknown) => { fs.mkdirSync(path.dirname(f), {recursive: true}); fs.writeFileSync(f, JSON.stringify(d, null, 2) + '\n'); };
 const NAMES_FILE = path.join(WORK, 'names.json');
 
@@ -218,7 +224,7 @@ ${JSON.stringify(rows, null, 1)}`, ['k', 'find', 'replace', 'why']);
         if (!items.every((p) => fs.existsSync(kept(p.id)))) continue;
         const wrong = items.flatMap((p) => stillWrong(p).map(([k, v]) => ({k, v, nb: p.nb[k], text: read(kept(p.id)).texts[k]})));
         if (wrong.length) { todo[file] = wrong; continue; }
-        const texts: Texts = Object.assign({}, ...items.map((p) => read(kept(p.id)).texts)), to = path.join(import.meta.dir, kind, language, file);
+        const texts: Texts = Object.assign({}, ...items.map((p) => Object.fromEntries(Object.entries(read(kept(p.id)).texts as Texts).map(([k, v]) => [k, withAddresses(v, p.nb[k] ?? '')])))), to = path.join(import.meta.dir, kind, language, file);
         if (kind === 'persons') write(to, withTexts(read(path.join(from, file)), texts));
         else if (file.endsWith('.json')) write(to, withLeaves(read(path.join(from, file)), texts));
         else { fs.mkdirSync(path.dirname(to), {recursive: true}); fs.writeFileSync(to, `${texts.text!.trim()}\n`); }
