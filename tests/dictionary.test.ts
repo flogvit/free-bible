@@ -21,18 +21,21 @@ for (let book = 1; book <= 66; book++) {
 const bible = plain([...verses.values()].join(' '));
 
 describe('the Bible dictionary', () => {
-    test('every concept has its article, and every article its concept', () => {
-        expect([...articles.keys()].sort()).toEqual(all.map((c) => c.id).sort());
+    test('every article has its concept, and every concept its own id and a pattern that can be read', () => {
+        const ids = all.map((c) => c.id);
+        expect([...articles.keys()].filter((id) => !ids.includes(id))).toEqual([]);
+        expect(ids.filter((id, i) => ids.indexOf(id) !== i)).toEqual([]);
+        for (const c of all) expect(() => new RegExp(c.stem, 'iu')).not.toThrow();
     });
 
     test('the articles are whole, and their passages are in the Bible', () => {
-        const wrong = all.flatMap((c) => faults(articles.get(c.id)!, (b, ch, v) => verses.has(`${b}:${ch}:${v}`), c.strongs).map((f) => `${c.id}: ${f}`));
+        const wrong = all.filter((c) => articles.has(c.id)).flatMap((c) => faults(articles.get(c.id)!, (b, ch, v) => verses.has(`${b}:${ch}:${v}`), c.strongs).map((f) => `${c.id}: ${f}`));
         expect(wrong).toEqual([]);
     });
 
     test('what an article leads to is there', () => {
         const wrong = [...articles].flatMap(([id, a]) => [
-            ...a.related.filter((r) => r === id || !articles.has(r)).map((r) => `${id}: ${r}`),
+            ...a.related.filter((r) => r === id || !all.some((c) => c.id === r)).map((r) => `${id}: ${r}`),
             ...(a.theme && !fs.existsSync(path.join(GENERATE, 'themes', 'nb', `${a.theme}.json`)) ? [`${id}: the theme ${a.theme}`] : []),
         ]);
         expect(wrong).toEqual([]);

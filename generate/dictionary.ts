@@ -14,7 +14,7 @@ import {COMMON_FLAGS, formatHelp, parseArgs, type FlagSpec} from './cli.js';
 import {books, getBookName} from './constants.js';
 import {fileExists, readRawChapter} from './lib.js';
 
-export interface Concept {id: string; title: string; stem: string; strongs: string[]; theme?: string}
+export interface Concept {id: string; title: string; stem: string; strongs: string[]; theme?: string; words?: string[]}
 export interface Passage {bookId: number; chapter: number; verses: number[]}
 export interface Article {
     title: string;
@@ -42,9 +42,9 @@ const at = (v: {bookId: number; chapter: number; verse: number}) => `${v.bookId}
 /** Evenly over the whole, so a word that stands 600 times is seen in every part of the Bible. */
 export const spread = <T>(all: T[], most: number): T[] => all.length <= most ? all : Array.from({length: most}, (_, i) => all[Math.floor(i * all.length / most)]!);
 
-const str = {type: 'string'}, int = {type: 'integer'};
-const obj = (properties: Record<string, object>) => ({type: 'object', properties, required: Object.keys(properties), additionalProperties: false});
-const list = (items: object) => ({type: 'array', items});
+export const str = {type: 'string'}, int = {type: 'integer'};
+export const obj = (properties: Record<string, object>) => ({type: 'object', properties, required: Object.keys(properties), additionalProperties: false});
+export const list = (items: object) => ({type: 'array', items});
 const SCHEMA = obj({
     introduction: str,
     original: list(obj({language: {type: 'string', enum: ['hebrew', 'aramaic', 'greek']}, word: str, sound: str, strongs: str, meaning: str})),
@@ -62,18 +62,34 @@ const RULES = `It is an article in a Bible dictionary, for an ordinary reader wh
 ${FAITH}
 - introduction: two or three sentences. The first says straight out what the word means, so that one who reads no more has the answer. The next says why it matters.
 - original: the one to four Hebrew and Greek words that stand behind it, the most important first. "word" in its dictionary form in Hebrew (with vowels) or Greek letters (with accents), "sound" a simple transcription a Norwegian can read aloud, "strongs" its number as given below, "meaning" one short sentence in bokmål on what the word says in itself. Only what is well established; no guessed roots and no word play that is not certain.
-- Three to six sections; a weighty word of faith needs five or six, a thing, a weight or an office three or four. Each has a short title in sentence case and a text of 70 to 160 words in one to three short paragraphs, parted by a blank line. Together they give: what it is, concretely (how it was done, what it looked like, who did it); the way through the Old Testament; the different senses when the Bible uses the word in several ways, said clearly; how it is fulfilled in Christ, where Scripture bears it; what it means for one who believes today. Let the word decide: nothing forced.
+- Two to six sections; a weighty word of faith needs five or six, a thing, a place, a people or an office three or four, and what stands only once or twice in the Bible two: never fill out. Each has a short title in sentence case and a text of 70 to 160 words in one to three short paragraphs, parted by a blank line. Together they give: what it is, concretely (how it was done, what it looked like, who did it); the way through the Old Testament; the different senses when the Bible uses the word in several ways, said clearly; how it is fulfilled in Christ, where Scripture bears it; what it means for one who believes today. Of a place: where it lay, what happened there, in order. Of a people: who they were, and how they met Israel. A measure, a plant, a tool or a place need not end in Christ or in an application when Scripture does not go there itself. Let the word decide: nothing forced.
 - It EXPLAINS the word. It is not a sermon and not a meditation: clear, concrete, warm, with facts a reader can use. It speaks to the reader at most once or twice, near the end.
 - passages: for each section one to three, the ones that truly show it in their own context: book number 1-66, chapter, first and last verse in one chapter, at most eight verses each. They stand in full right below the text, so do not repeat them; a few telling words may be quoted exactly as in our translation below. No verse references in the texts. Not the same passage twice.
 - Numbers, measures, dates and customs only when the Bible says them or they are well established; say «omtrent» where it is so.
 - Natural modern bokmål, written as Norwegian and not translated. Short words, sentences of varied length, no academic words, no lists of adjectives, no «ikke X, men Y» for effect, no rhetorical questions in rows, no long dashes. Explain every hard word. God is «Herren» in the Old Testament. Quotation marks «». Write «tempelet» and «Det gamle testamentet». Never name Bible editions.
 - related: ids of up to four of the other articles that truly belong to it; empty if none does.`;
 
+const entries = (() => { let all: {key: string; n: number; e: Entry}[] | null = null; return () => all ??= keys.flatMap(([b, ch]) => read<Entry[]>('important_words', 'nb', `${b}-${ch}.json`).map((e, n) => ({key: `${b}-${ch}`, n, e}))); })();
+
+/** The articles whose words stand beside the same chapters, most often together first. */
+function near(c: Concept, all: Concept[]): string[] {
+    const of = new Map(all.flatMap(x => (x.words ?? []).map(w => [w, x.id] as const))), chapters = new Map<string, Set<string>>(), total = new Map<string, number>();
+    for (const {key, e} of entries()) {
+        const id = e.article ?? of.get(e.word);
+        if (!id) continue;
+        chapters.set(key, (chapters.get(key) ?? new Set()).add(id));
+        total.set(id, (total.get(id) ?? 0) + 1);
+    }
+    const score = new Map<string, number>();
+    for (const ids of chapters.values()) if (ids.has(c.id)) for (const id of ids) if (id !== c.id) score.set(id, (score.get(id) ?? 0) + 1 / Math.sqrt(total.get(id)!));
+    return [...score].sort((a, b) => b[1] - a[1]).slice(0, 60).map(([id]) => id);
+}
+
 /** What the code can see is wrong. */
 export function faults(a: Article, has: (bookId: number, chapter: number, verse: number) => boolean, numbers: string[]): string[] {
     const out: string[] = [], seen = new Set<string>();
     if (a.introduction.length < 120 || a.introduction.length > 700) out.push(`introduction of ${a.introduction.length} signs`);
-    if (a.sections.length < 3 || a.sections.length > 6) out.push(`${a.sections.length} sections`);
+    if (a.sections.length < 2 || a.sections.length > 6) out.push(`${a.sections.length} sections`);
     if (!a.original.length) out.push('no Hebrew or Greek word');
     for (const o of a.original) {
         if (!numbers.includes(o.strongs)) out.push(`${o.strongs} is not one of its numbers`);
@@ -103,17 +119,22 @@ const article = (c: Concept, w: Written): Article => ({
 });
 
 async function make(c: Concept, all: Concept[], own: Verse[], numbered: Verse[]): Promise<string[]> {
-    const stem = new RegExp(`(?<!\\p{L})\\p{L}*(${c.stem})`, 'iu'), bible = new Map(own.map(v => [at(v), v.text]));
+    const stem = new RegExp(`${c.stem.replaceAll('\\b', '(?:(?<=\\p{L})(?!\\p{L})|(?<!\\p{L})(?=\\p{L}))')}`, 'iu'), bible = new Map(own.map(v => [at(v), v.text]));
     const where = own.filter(v => stem.test(v.text));
     const counts = c.strongs.map(n => {
         const hits = numbered.filter(v => v.text.includes(`{${n}}`)), per = new Map<number, number>();
         for (const v of hits) per.set(v.bookId, (per.get(v.bookId) ?? 0) + 1);
-        return `${n}: in ${hits.length} verses (${[...per].sort((a, b) => b[1] - a[1]).slice(0, 8).map(([b, n]) => `${getBookName(b, 'nb')} ${n}`).join(', ')})`;
+        const english = new Map<string, number>();
+        for (const v of hits) for (const m of v.text.matchAll(new RegExp(`([\\p{L}' -]+?)(?:\\{[HG]\\d+\\})*\\{${n}\\}`, 'gu'))) { const w = m[1]!.trim().toLowerCase(); if (w) english.set(w, (english.get(w) ?? 0) + 1); }
+        const said = [...english].sort((a, b) => b[1] - a[1]).slice(0, 5).map(([w]) => `«${w}»`).join(', ');
+        return `${n}: ${said ? `in the King James ${said}; ` : ''}in ${hits.length} verses (${[...per].sort((a, b) => b[1] - a[1]).slice(0, 8).map(([b, n]) => `${getBookName(b, 'nb')} ${n}`).join(', ')})`;
     });
+    const said = spread(entries().filter(e => c.words?.includes(e.e.word)).map(e => `${e.e.word} (${e.key}): ${e.e.explanation}`), 12);
     const theme = c.theme ? read<{title: string; introduction: string; sections: {title: string}[]}>('themes', 'nb', `${c.theme}.json`) : null;
     const facts = `THE WORD: ${c.title} (id ${c.id})
 THE NUMBERS OF THE HEBREW AND GREEK WORDS (Strong), and how often they stand in the Bible:\n${counts.join('\n')}
-THE OTHER ARTICLES (ids): ${all.filter(x => x.id !== c.id).map(x => x.id).join(', ')}
+HOW THE LISTS BESIDE THE CHAPTERS EXPLAIN IT, each for its own chapter: ${said.join(' | ')}
+OTHER ARTICLES (ids) that may belong to it: ${near(c, all).join(', ')}
 ${theme ? `A THEME PAGE «${theme.title}» is linked from the article and teaches the matter at length (${theme.sections.map(s => s.title).join('; ')}). Keep to the word itself here: what it means, where it comes from, how it is used.\n` : ''}
 WHERE THE WORD STANDS IN OUR TRANSLATION (${where.length} verses${where.length > 220 ? ', 220 of them' : ''}; book:chapter:verse):\n${spread(where, 220).map(v => `${at(v)} ${v.text}`).join('\n')}`;
     const first = await askClaude(`Write one article, in Norwegian bokmål.\n${RULES}\n\n${facts}`, SCHEMA, MODEL, 'high') as Written;
@@ -126,21 +147,27 @@ WHERE THE WORD STANDS IN OUR TRANSLATION (${where.length} verses${where.length >
     return faults(done, has, c.strongs);
 }
 
-/** Every entry in the chapters' lists that is this concept, and not only a word with the same letters. */
+/** The entries beside the chapters that lead to this article: those with one of its words. The same word may be another thing in another chapter. */
 async function link(c: Concept): Promise<number> {
-    const stem = new RegExp(`(${c.stem})`, 'iu'), found: {key: string; n: number; e: Entry}[] = [];
-    for (const [b, ch] of keys) for (const [n, e] of read<Entry[]>('important_words', 'nb', `${b}-${ch}.json`).entries()) if (stem.test(e.word)) found.push({key: `${b}-${ch}`, n, e});
-    const {introduction} = read<Article>('dictionary', 'nb', `${c.id}.json`);
-    const answer = await askClaude(`A Bible site has an article on «${c.title}»: ${introduction}\nBelow are words from lists beside the chapters, each with its explanation there. Which of them should lead a reader who wants to know more to this article? Yes when the word is this, a form of it, or a close compound the article helps with. No when it is another thing that only has the same letters, or a thing of its own that deserves its own article. Give the numbers of those that are yes.\n\n${found.map((f, i) => `${i + 1}. ${f.e.word}: ${f.e.explanation}`).join('\n')}`, obj({yes: list(int)}), MODEL, 'medium') as {yes: number[]};
-    const yes = new Set(answer.yes);
-    for (const [i, f] of found.entries()) for (const language of WORDS) {
-        const words = read<Entry[]>('important_words', language, `${f.key}.json`), {article: _, ...rest} = words[f.n]!;
-        words[f.n] = yes.has(i + 1) ? {...rest, article: c.id} : words[f.n]!.article === c.id ? rest : words[f.n]!;
-        write(words, 'important_words', language, `${f.key}.json`);
+    const stem = new RegExp(c.stem, 'iu'), found = entries().filter(({e}) => c.words?.includes(e.word) || (e.article === c.id) || (!c.words && stem.test(e.word)));
+    const often = new Map<string, number>();
+    for (const {e} of found) often.set(e.word, (often.get(e.word) ?? 0) + 1);
+    const doubt = found.filter(({e}) => !e.article && (!c.words || often.get(e.word)! > 3)), no = new Set<(typeof found)[number]>();
+    if (doubt.length) {
+        const {introduction} = read<Article>('dictionary', 'nb', `${c.id}.json`);
+        const answer = await askClaude(`A Bible site has an article on «${c.title}»: ${introduction}\nBelow are words from lists beside the chapters, each with its explanation there. Which of them are ANOTHER thing that only has the same name or the same letters, so the article would not help? Give their numbers; none is the usual answer.\n\n${doubt.map((f, i) => `${i + 1}. ${f.e.word} (${f.key}): ${f.e.explanation}`).join('\n')}`, obj({other: list(int)}), MODEL, 'low') as {other: number[]};
+        for (const n of answer.other) if (doubt[n - 1]) no.add(doubt[n - 1]!);
     }
-    const no = found.filter((_, i) => !yes.has(i + 1)).map(f => f.e.word);
-    if (no.length) console.log(`  ${c.id}, not linked: ${no.join(', ')}`);
-    return yes.size;
+    for (const f of found) if (!no.has(f)) {
+        f.e.article = c.id;
+        for (const language of WORDS) {
+            const words = read<Entry[]>('important_words', language, `${f.key}.json`);
+            words[f.n] = {...words[f.n]!, article: c.id};
+            write(words, 'important_words', language, `${f.key}.json`);
+        }
+    }
+    if (no.size) console.log(`  ${c.id}, not linked: ${[...no].map(f => `${f.e.word} (${f.key})`).join(', ')}`);
+    return found.length - no.size;
 }
 
 const SPEC: Record<string, FlagSpec> = {
@@ -148,6 +175,7 @@ const SPEC: Record<string, FlagSpec> = {
     force: COMMON_FLAGS.force,
     'links-only': {kind: 'boolean', help: 'only find the entries in the lists again'},
     jobs: {kind: 'number', default: 5, help: 'how many articles at a time'},
+    most: {kind: 'number', default: 5000, help: 'write no more than this many, the most used first'},
     'max-week': {kind: 'number', default: 70, help: "stop when this much of the subscription's week is used, in per cent"},
     help: COMMON_FLAGS.help,
 };
@@ -162,20 +190,22 @@ async function main(): Promise<void> {
         return;
     }
     const all = concepts(), onlyLinks = Boolean(flags['links-only']);
-    const queue = all.filter(c => (!flags.id || c.id === flags.id) && (onlyLinks || flags.force || !fileExists(path.join(HERE, 'dictionary', 'nb', `${c.id}.json`))));
-    const own = verses('osnb'), numbered = verses('kjv_strongs'), done: Concept[] = [];
+    const queue = all.filter(c => (!flags.id || c.id === flags.id) && (onlyLinks || flags.force || !fileExists(path.join(HERE, 'dictionary', 'nb', `${c.id}.json`)))).slice(0, flags.most as number);
+    const own = verses('osnb'), numbered = verses('kjv_strongs');
+    let stopped = '';
     await Promise.all(Array.from({length: flags.jobs as number}, async () => {
-        while (queue.length && week.used * 100 < (flags['max-week'] as number)) {
+        while (queue.length && !stopped && week.used * 100 < (flags['max-week'] as number)) {
             const c = queue.shift()!;
             try {
                 if (!onlyLinks) for (const f of await make(c, all, own, numbered)) console.log(`  look at ${c.id}: ${f}`);
-                done.push(c);
-                console.log(`${c.id}: written, ${Math.round(week.used * 100)} % of the week`);
-            } catch (e) { console.log(`FAILED ${c.id}: ${(e as Error).message.slice(0, 200)}`); }
+                console.log(`${c.id}: ${await link(c)} words lead to it, ${Math.round(week.used * 1000) / 10} % of the week`);
+            } catch (e) {
+                const why = (e as Error).message;
+                console.log(`FAILED ${c.id}: ${why.slice(0, 200)}`);
+                if (/limit/i.test(why)) stopped = why;
+            }
         }
     }));
-    // One after the other: two concepts may have words in the same chapter.
-    for (const c of done) console.log(`${c.id}: ${await link(c)} words lead to it`);
     console.log(`Done: ${usage.calls} calls, ${queue.length} left`);
 }
 
