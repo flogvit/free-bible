@@ -36,8 +36,8 @@ describe.each(KINDS)('%s', (kind) => {
         expect(filesOf(nn).filter((f) => compared(nn, f) !== compared(nb, f))).toEqual([]);
     });
     test('no bokmål is left', () => {
-        // An id is not a text: «disiplene».
-        const textsIn = (o: unknown): string[] => typeof o === 'string' ? (/^[a-z0-9-]+$/.test(o) ? [] : [o]) : o && typeof o === 'object' ? Object.values(o).flatMap(textsIn) : [];
+        // An id is not a text: «disiplene». Nor is the original of a confession nynorsk: «datter» is Dutch for «that there».
+        const textsIn = (o: unknown): string[] => typeof o === 'string' ? (/^[a-z0-9-]+$/.test(o) ? [] : [o]) : o && typeof o === 'object' ? Object.entries(o).flatMap(([k, v]) => k === 'original' ? [] : textsIn(v)) : [];
         const found = filesOf(nn).flatMap((f) => textsIn(open(nn, f)).flatMap((t) => { const m = BOKMAAL.exec(t); return m ? [`${f}: ${t.slice(Math.max(0, m.index - 30), m.index + 30)}`] : []; }));
         expect(found).toEqual([]);
     });
