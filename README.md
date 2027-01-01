@@ -110,7 +110,7 @@ languages come after it.
 | Important words | ✓ | ✓ | ✓ | – | – | – | – | – | 1,189 chapters |
 | Bible dictionary | ✓ | – | – | – | – | – | – | – | 2,003 articles |
 | Insights | ✓ | ✓ | ✓ | 1 % | – | – | – | – | 96 chapters |
-| Timeline | ✓ | ✓ | ✓ | – | – | – | – | – | 56 files |
+| Timeline | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 56 files |
 | Prophecies and gospel parallels | ✓ | ✓ | ✓ | – | – | – | – | – | 2 files |
 | Numbers and what they mean | ✓ | ✓ | ✓ | – | – | – | – | – | 326 numbers |
 | Days of the church year | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 48 days |
