@@ -39,6 +39,7 @@ export const KINDS: Kind[] = [
     {title: 'Themes', unit: 'themes', dirs: ['themes']},
     {title: 'Stories', unit: 'stories', dirs: ['stories']},
     {title: 'Important words', unit: 'chapters', of: 'chapters', dirs: ['important_words']},
+    {title: 'Bible dictionary', unit: 'articles', dirs: ['dictionary']},
     {title: 'Insights', unit: 'chapters', dirs: ['chapter_insights']},
     {title: 'Timeline', unit: 'files', dirs: ['timeline']},
     {title: 'Prophecies and gospel parallels', unit: 'files', dirs: ['prophecies', 'gospel_parallels']},
