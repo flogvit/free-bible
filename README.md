@@ -107,7 +107,7 @@ languages come after it.
 | People | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 1,897 people |
 | Themes | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 136 themes |
 | Stories | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 1,355 stories |
-| Important words | ✓ | ✓ | ✓ | – | – | – | – | – | 1,189 chapters |
+| Important words | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 1,189 chapters |
 | Bible dictionary | ✓ | – | – | – | – | – | – | – | 2,003 articles |
 | Insights | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 96 chapters |
 | Timeline | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 56 files |
@@ -115,7 +115,7 @@ languages come after it.
 | Numbers and what they mean | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 326 numbers |
 | Days of the church year | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 48 days |
 | Confessions of the churches | ✓ | ✓ | ✓ | – | – | – | – | – | 16 confessions |
-| Reading plans | ✓ | ✓ | ✓ | 86 % | – | – | – | – | 44 plans |
+| Reading plans | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 44 plans |
 | Verse of the day, prayers and sermons | ✓ | ✓ | ✓ | ✓ | – | – | – | – | 11 files |
 | Tags | ✓ | – | ✓ | – | – | – | – | – | 42 files |
 | «How are you?» | ✓ | – | – | – | – | – | – | – | 1 file |
