@@ -337,8 +337,8 @@ flight.
    when one wins the trial in `generate/eval/reference-works/`).
 
 **In modern English** it is the same job with `--language en-modern` (the New Testament,
-`--book 40-66`, cost $148 on 2026-12-31; the Old Testament, `--book 1-39`, is about twice as
-long and is not started). `generate/commentary/mhc/en-modern/index.json` says which books are
+`--book 40-66`, cost $148 on 2026-12-31; Genesis to the Psalms $197 on 2027-01-02. Proverbs to Malachi, `--book 20-39`, is about
+$90 more). `generate/commentary/mhc/en-modern/index.json` says which books are
 out; the site shows those to English readers, with his own words behind a button.
 
 #### The budget: the job uses it up and waits — that is normal, and never reported
