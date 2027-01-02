@@ -56,7 +56,7 @@ language. ✓ is finished, – is not begun.
 | «How are you?» | ✓ | – | – | – | – | – | – | – | 1 file |
 | Why one verse leads to another | 95 % | – | 34 % | – | – | – | – | – | 31,167 verses |
 | Hebrew and Greek word for word | ✓ | – | – | – | – | – | – | – | 31,167 verses |
-| Matthew Henry in today's language | ✓ | – | 21 % | – | – | – | – | – | 1,189 chapters |
+| Matthew Henry in today's language | ✓ | – | 74 % | – | – | – | – | – | 1,189 chapters |
 
 How a kind is translated into a language: [docs/extra-material.md](docs/extra-material.md).
 

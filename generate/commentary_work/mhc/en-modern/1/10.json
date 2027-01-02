@@ -1,0 +1,298 @@
+{
+ "book": 1,
+ "chapter": 10,
+ "units": [
+  {
+   "id": "1-10-0-0",
+   "section": 0,
+   "start": 0,
+   "end": 1,
+   "status": "checked",
+   "rounds": 2,
+   "attempts": 0,
+   "versions": [
+    {
+     "text": [
+      "This chapter shows in more detail what was said in general terms about the three sons of Noah (<ref osisRef=\"Gen.9.19\">ch. 9:19</ref>), that \"from them the whole earth was overspread.\" It also shows the fruit of that blessing, \"replenish the earth\" (<ref osisRef=\"Gen.9.1\">ch. 9:1</ref>, <ref osisRef=\"Gen.9.7\">7</ref>). It is the only reliable account in existence of the origin of nations. And yet perhaps no nation except the Jews can be confident from which of these seventy fountains (for there are that many here) its own streams flow. Early records are lacking, peoples have mixed, nations have risen and fallen, and much time has passed; and so the knowledge of how the present inhabitants of the earth descend, line by line, has been lost. Nor were any genealogies preserved except those of the Jews, and that was for the sake of the Messiah. Only in this chapter do we have a brief account: I. Of the descendants of Japheth, <ref osisRef=\"Gen.10.2-Gen.10.5\">vv. 2–5</ref>. II. Of the descendants of Ham (<ref osisRef=\"Gen.10.6-Gen.10.20\">vv. 6–20</ref>), among whom Nimrod is given particular notice, <ref osisRef=\"Gen.10.8-Gen.10.10\">vv. 8–10</ref>. III. Of the descendants of Shem, <ref osisRef=\"Gen.10.21-Gen.10.32\">v. 21</ref>, etc."
+     ],
+     "explanation": "Here \"only\" is the old conjunction meaning \"except that\" or \"however\". It qualifies the statement that no genealogies but those of the Jews were preserved. The rendering turns it into \"nowhere but in this chapter\" and loses the link to the sentence before. | In the King James wording \"replenish\" means \"fill\". Today it means \"fill again\", which misleads the reader. Nothing in the argument rests on the old word, so it should be given in the sense it had.",
+     "model": "claude-opus-5-6"
+    }
+   ],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": false,
+      "evidence": true,
+      "problems": "The last step is changed. In the source, \"only\" means \"except that\": no genealogies were preserved but those of the Jews, except that this chapter gives a brief account of the other nations. The rendering reads \"only\" in its modern sense, so the exception becomes a new claim that a brief account is found in this chapter alone."
+     },
+     "issues": [
+      {
+       "paragraph": 1,
+       "quote": "Only in this chapter do we have a brief account:",
+       "replacement": "In this chapter, however, we do have a brief account:",
+       "type": "meaning",
+       "severity": "major",
+       "explanation": "Here \"only\" is the old conjunction meaning \"except that\" or \"however\". It qualifies the statement that no genealogies but those of the Jews were preserved. The rendering turns it into \"nowhere but in this chapter\" and loses the link to the sentence before."
+      },
+      {
+       "paragraph": 1,
+       "quote": "\"replenish the earth\"",
+       "replacement": "\"fill the earth\"",
+       "type": "language",
+       "severity": "minor",
+       "explanation": "In the King James wording \"replenish\" means \"fill\". Today it means \"fill again\", which misleads the reader. Nothing in the argument rests on the old word, so it should be given in the sense it had."
+      }
+     ],
+     "summary": "A faithful and natural rendering: the references, markup, numbered points and the image of fountains and streams are all kept, and the long sentences are divided well. One connecting word is misread: \"only\" in the sense of \"except that\" has become \"only in this chapter\", which changes the last step of the reasoning. \"Replenish\" should also be given in its old sense, \"fill\".",
+     "score": 8,
+     "model": "claude-opus-5-6",
+     "mechanical": [],
+     "skipped": []
+    },
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "The rendering is complete and faithful. The link back to ch. 9, the claim that this is the only reliable account of the origin of nations, the exception of the Jews, the four causes of the lost lineage, the reason the Jewish genealogies were preserved, and the three-part outline are all there with the same weight. The image of the seventy fountains and their streams is kept. \"Want\" is correctly read as lack and \"replenish\" as fill. All references, osisRef values and numbered points are correct, and the long sentences are divided naturally into plain modern English.",
+     "score": 10,
+     "model": "claude-opus-5-6",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
+   "text": [
+    "This chapter shows in more detail what was said in general terms about the three sons of Noah (<ref osisRef=\"Gen.9.19\">ch. 9:19</ref>), that \"from them the whole earth was overspread.\" It also shows the fruit of that blessing, \"fill the earth\" (<ref osisRef=\"Gen.9.1\">ch. 9:1</ref>, <ref osisRef=\"Gen.9.7\">7</ref>). It is the only reliable account in existence of the origin of nations. And yet perhaps no nation except the Jews can be confident from which of these seventy fountains (for there are that many here) its own streams flow. Early records are lacking, peoples have mixed, nations have risen and fallen, and much time has passed; and so the knowledge of how the present inhabitants of the earth descend, line by line, has been lost. Nor were any genealogies preserved except those of the Jews, and that was for the sake of the Messiah. In this chapter, however, we do have a brief account: I. Of the descendants of Japheth, <ref osisRef=\"Gen.10.2-Gen.10.5\">vv. 2–5</ref>. II. Of the descendants of Ham (<ref osisRef=\"Gen.10.6-Gen.10.20\">vv. 6–20</ref>), among whom Nimrod is given particular notice, <ref osisRef=\"Gen.10.8-Gen.10.10\">vv. 8–10</ref>. III. Of the descendants of Shem, <ref osisRef=\"Gen.10.21-Gen.10.32\">v. 21</ref>, etc."
+   ],
+   "translator": "claude-opus-5-6",
+   "model": "claude-opus-5-6"
+  },
+  {
+   "id": "1-10-1-0",
+   "section": 1,
+   "start": 0,
+   "end": 3,
+   "status": "checked",
+   "rounds": 1,
+   "attempts": 0,
+   "versions": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "The rendering is complete and faithful. Both reasons for beginning with Japheth are kept, as are the brief treatment of his line, the principle that scripture is the history of the church, and both numbered observations. The saying 'He who had killed now makes alive' keeps its point. 'Interested in' is correctly given as 'involved in', and 'posterity' as 'descendants'. All three references, their osisRef values, the verse numbers and the italics are intact. The long sentences are divided naturally, and the language is plain and modern.",
+     "score": 10,
+     "model": "claude-opus-5-6",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
+   "text": [
+    "<h>The Generations of Noah. (2347 B.C.)</h>",
+    "<sup>1</sup> Now these <i>are</i> the generations of the sons of Noah: Shem, Ham, and Japheth. And sons were born to them after the flood. <sup>2</sup> The sons of Japheth: Gomer, and Magog, and Madai, and Javan, and Tubal, and Meshech, and Tiras. <sup>3</sup> And the sons of Gomer: Ashkenaz, and Riphath, and Togarmah. <sup>4</sup> And the sons of Javan: Elishah, and Tarshish, Kittim, and Dodanim. <sup>5</sup> By these the isles of the Gentiles were divided in their lands, every one according to his language, according to their families, in their nations.",
+    "Moses begins with Japheth's family. He does so either because Japheth was the eldest, or because his family lived farthest from Israel and had the least to do with them at the time when Moses wrote. For that reason he mentions that line very briefly, and hurries on to give an account of the descendants of Ham, who were Israel's enemies, and of Shem, who were Israel's ancestors. For it is the church whose history the scripture is designed to be; it deals with the nations of the world only as they were in some way or other related to Israel and involved in the affairs of Israel. Observe, 1. We are told that the sons of Noah had sons born to them after the flood, to repair and rebuild the world of mankind which the flood had ruined. He who had killed now makes alive. 2. The descendants of Japheth were allotted to the isles of the Gentiles (<ref osisRef=\"Gen.10.5\">v. 5</ref>). These were solemnly divided among them, by lot, after a survey, and this island of ours was probably among them. All places beyond the sea from Judea are called <i>isles</i> (<ref osisRef=\"Jer.25.22\">Jer. 25:22</ref>), and this guides us to understand that promise (<ref osisRef=\"Isa.42.4\">Isa. 42:4</ref>), <i>the isles shall wait for his law,</i> as speaking of the conversion of the Gentiles to the faith of Christ."
+   ],
+   "translator": "claude-opus-5-6",
+   "model": "claude-opus-5-6"
+  },
+  {
+   "id": "1-10-2-0",
+   "section": 2,
+   "start": 0,
+   "end": 5,
+   "status": "checked",
+   "rounds": 1,
+   "attempts": 0,
+   "versions": [
+    {
+     "text": [
+      "<sup>6</sup> And the sons of Ham: Cush, and Mizraim, and Phut, and Canaan. <sup>7</sup> And the sons of Cush: Seba, and Havilah, and Sabtah, and Raamah, and Sabtecha; and the sons of Raamah: Sheba and Dedan. <sup>8</sup> And Cush fathered Nimrod; he began to be a mighty one in the earth. <sup>9</sup> He was a mighty hunter before the Lord; therefore it is said, Like Nimrod, the mighty hunter before the Lord. <sup>10</sup> And the beginning of his kingdom was Babel, and Erech, and Accad, and Calneh, in the land of Shinar. <sup>11</sup> Out of that land Asshur went forth and built Nineveh, and the city Rehoboth, and Calah, <sup>12</sup> and Resen between Nineveh and Calah; the same <i>is</i> a great city. 13 And Mizraim fathered Ludim, and Anamim, and Lehabim, and Naphtuhim, <sup>14</sup> and Pathrusim, and Casluhim (from whom came Philistim), and Caphtorim.",
+      "What deserves our notice in these verses, and what we can profit from, is the account given here of Nimrod, <ref osisRef=\"Gen.10.8-Gen.10.10\">vv. 8–10</ref>. He is presented as a great man in his day: <i>He began to be a mighty one in the earth.</i> That is, those who went before him were content to stand on the same level as their neighbors, and though every man ruled in his own house, no man claimed anything beyond that. But Nimrod's ambitious mind could not rest there. He was determined to tower above his neighbors, and not only to be eminent among them but to lord it over them. The same spirit that drove the giants before the flood (who became <i>mighty men, and men of renown,</i> <ref osisRef=\"Gen.6.4\">ch. 6:4</ref>) now came to life again in him. So soon was that terrible judgment forgotten which the pride and tyranny of those mighty men had brought upon the world! Note, there are some people in whom ambition and the craving to rule seem to be bred in the bone. There have been such people and there will be, even though the wrath of God has often been revealed from heaven against them. Nothing this side of hell will humble and break the proud spirits of some men, who in this are like Lucifer, <ref osisRef=\"Isa.14.14-Isa.14.15\">Isa. 14:14–15</ref>. Now,",
+      "I. Nimrod was a great hunter. With this he began, and for this he became so famous that his name turned into a proverb: every great hunter is called a <i>Nimrod</i> in memory of him. 1. Some think that he did good with his hunting. He served his country by ridding it of the wild beasts that overran it, and in this way he worked himself into the affections of his neighbors and came to be their prince. Those who exercise authority either are <i>benefactors,</i> or at least would like to be called so, <ref osisRef=\"Luke.22.25\">Luke 22:25</ref>. 2. Others think that, under the pretense of hunting, he gathered men under his command while he was really after other game: to make himself master of the country and to bring the people into subjection. He was a <i>mighty hunter,</i> that is, he violently invaded the rights and property of his neighbors and persecuted innocent men, sweeping all before him and trying to make everything his own by force and violence. He thought himself a mighty prince, but <i>before the Lord</i> (that is, in God's estimation) he was only a <i>mighty hunter.</i> Note, great conquerors are only great hunters. Alexander and Caesar would not cut such a figure in the history of Scripture as they do in ordinary history; the former is represented in prophecy as no more than a he-goat, butting with his horns, <ref osisRef=\"Dan.8.5\">Dan. 8:5</ref>. Nimrod was a mighty hunter <i>against</i> the Lord, as the LXX has it. That is, (1.) He set up idolatry, as Jeroboam did, to secure the dominion he had seized. In order to set up a new government, he set up a new religion on the ruins of what both had been from the beginning. <i>Babel was the mother of harlots.</i> Or, (2.) He carried on his oppression and violence in defiance of God himself. He dared Heaven with his ungodly deeds, as if he and his huntsmen could outface the Almighty and were a match for the Lord of hosts and all his armies. <i>As if it were a small thing to weary men, he thinks to weary my God also,</i> <ref osisRef=\"Isa.7.13\">Isa. 7:13</ref>.",
+      "II. Nimrod was a great ruler: <i>The beginning of his kingdom was Babel,</i> <ref osisRef=\"Gen.10.10\">v. 10</ref>. In one way or another, by wits or by weapons, he came to power, either because he was chosen for it or because he forced his way to it. So he laid the foundations of a monarchy that was afterwards a head of gold and the terror of the mighty, and that looked likely to take in the whole world. It does not appear that he had any right to rule by birth. Either his fitness for government recommended him for election, as some think, or by power and shrewdness he advanced to the throne step by step, and perhaps without anyone noticing. See how ancient civil government is, and particularly the form of it that places sovereignty in a single person. If Nimrod and his neighbors began it, other nations soon learned to unite under one head for their common safety and welfare. And however it began, this proved so great a blessing to the world that things were thought to be going badly indeed when there <i>was no king in Israel.</i>",
+      "III. Nimrod was a great builder. He was probably the architect in the building of Babel, and there he began his kingdom. But when his plan to rule all the sons of Noah was defeated by the confusion of languages, <i>out of that land he went forth into Assyria</i> (so the margin reads it, <ref osisRef=\"Gen.10.11\">v. 11</ref>) <i>and built Nineveh,</i> and so on, so that, having built these cities, he might command them and rule over them. Observe, in Nimrod, the nature of ambition. 1. It is boundless. Much always wants more, and still cries, <i>Give, give.</i> 2. It is restless. When Nimrod had four cities under his command, he could not be content until he had four more. 3. It is expensive. Nimrod would rather bear the cost of raising cities than go without the honor of ruling them. The passion for building commonly springs from a spirit of pride. 4. It is daring, and will stop at nothing. Nimrod's name means rebellion, and this (if he did indeed abuse his power to oppress his neighbors) teaches us that those who are tyrants to men are rebels to God, and their <i>rebellion is as the sin of witchcraft.</i>"
+     ],
+     "explanation": "In the source the whole statement depends on \"Some think\". The new sentence makes Nimrod's service to his country sound like Henry's own assertion, although he is only setting one opinion beside another (\"Others think\"). | \"Still\" here has its old sense of \"always\". Left as it is, a modern reader takes it as \"even now\" or \"nevertheless\". Moving \"always\" to the crying gives the right sense and keeps the proverb short.",
+     "model": "claude-opus-5-6"
+    }
+   ],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": "Nothing is missing or added. One small shift of weight: in paragraph 3, point 1, the view that Nimrod served his country and so won his neighbors is part of what \"some think\" in the source, but the rendering's new sentence states it as fact."
+     },
+     "issues": [
+      {
+       "paragraph": 3,
+       "quote": "hunting. He served",
+       "replacement": "hunting, that he served",
+       "type": "meaning",
+       "severity": "minor",
+       "explanation": "In the source the whole statement depends on \"Some think\". The new sentence makes Nimrod's service to his country sound like Henry's own assertion, although he is only setting one opinion beside another (\"Others think\")."
+      },
+      {
+       "paragraph": 5,
+       "quote": "Much always wants more, and still cries,",
+       "replacement": "Much wants more, and is always crying,",
+       "type": "meaning",
+       "severity": "minor",
+       "explanation": "\"Still\" here has its old sense of \"always\". Left as it is, a modern reader takes it as \"even now\" or \"nevertheless\". Moving \"always\" to the crying gives the right sense and keeps the proverb short."
+      }
+     ],
+     "summary": "A faithful and very readable rendering. All of Henry's points, numbered divisions, quotations and references are there, the markup is intact, and old words such as \"affectation\", \"insensibly\", \"improvable\" and \"bade fair\" are correctly understood. The images and pointed sayings work well in modern English (\"by wits or by weapons\"). Only two small corrections are needed: an opinion that reads as fact in paragraph 3, and \"still\" in its old sense in paragraph 5.",
+     "score": 9,
+     "model": "claude-opus-5-6",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
+   "text": [
+    "<sup>6</sup> And the sons of Ham: Cush, and Mizraim, and Phut, and Canaan. <sup>7</sup> And the sons of Cush: Seba, and Havilah, and Sabtah, and Raamah, and Sabtecha; and the sons of Raamah: Sheba and Dedan. <sup>8</sup> And Cush fathered Nimrod; he began to be a mighty one in the earth. <sup>9</sup> He was a mighty hunter before the Lord; therefore it is said, Like Nimrod, the mighty hunter before the Lord. <sup>10</sup> And the beginning of his kingdom was Babel, and Erech, and Accad, and Calneh, in the land of Shinar. <sup>11</sup> Out of that land Asshur went forth and built Nineveh, and the city Rehoboth, and Calah, <sup>12</sup> and Resen between Nineveh and Calah; the same <i>is</i> a great city. 13 And Mizraim fathered Ludim, and Anamim, and Lehabim, and Naphtuhim, <sup>14</sup> and Pathrusim, and Casluhim (from whom came Philistim), and Caphtorim.",
+    "What deserves our notice in these verses, and what we can profit from, is the account given here of Nimrod, <ref osisRef=\"Gen.10.8-Gen.10.10\">vv. 8–10</ref>. He is presented as a great man in his day: <i>He began to be a mighty one in the earth.</i> That is, those who went before him were content to stand on the same level as their neighbors, and though every man ruled in his own house, no man claimed anything beyond that. But Nimrod's ambitious mind could not rest there. He was determined to tower above his neighbors, and not only to be eminent among them but to lord it over them. The same spirit that drove the giants before the flood (who became <i>mighty men, and men of renown,</i> <ref osisRef=\"Gen.6.4\">ch. 6:4</ref>) now came to life again in him. So soon was that terrible judgment forgotten which the pride and tyranny of those mighty men had brought upon the world! Note, there are some people in whom ambition and the craving to rule seem to be bred in the bone. There have been such people and there will be, even though the wrath of God has often been revealed from heaven against them. Nothing this side of hell will humble and break the proud spirits of some men, who in this are like Lucifer, <ref osisRef=\"Isa.14.14-Isa.14.15\">Isa. 14:14–15</ref>. Now,",
+    "I. Nimrod was a great hunter. With this he began, and for this he became so famous that his name turned into a proverb: every great hunter is called a <i>Nimrod</i> in memory of him. 1. Some think that he did good with his hunting, that he served his country by ridding it of the wild beasts that overran it, and in this way he worked himself into the affections of his neighbors and came to be their prince. Those who exercise authority either are <i>benefactors,</i> or at least would like to be called so, <ref osisRef=\"Luke.22.25\">Luke 22:25</ref>. 2. Others think that, under the pretense of hunting, he gathered men under his command while he was really after other game: to make himself master of the country and to bring the people into subjection. He was a <i>mighty hunter,</i> that is, he violently invaded the rights and property of his neighbors and persecuted innocent men, sweeping all before him and trying to make everything his own by force and violence. He thought himself a mighty prince, but <i>before the Lord</i> (that is, in God's estimation) he was only a <i>mighty hunter.</i> Note, great conquerors are only great hunters. Alexander and Caesar would not cut such a figure in the history of Scripture as they do in ordinary history; the former is represented in prophecy as no more than a he-goat, butting with his horns, <ref osisRef=\"Dan.8.5\">Dan. 8:5</ref>. Nimrod was a mighty hunter <i>against</i> the Lord, as the LXX has it. That is, (1.) He set up idolatry, as Jeroboam did, to secure the dominion he had seized. In order to set up a new government, he set up a new religion on the ruins of what both had been from the beginning. <i>Babel was the mother of harlots.</i> Or, (2.) He carried on his oppression and violence in defiance of God himself. He dared Heaven with his ungodly deeds, as if he and his huntsmen could outface the Almighty and were a match for the Lord of hosts and all his armies. <i>As if it were a small thing to weary men, he thinks to weary my God also,</i> <ref osisRef=\"Isa.7.13\">Isa. 7:13</ref>.",
+    "II. Nimrod was a great ruler: <i>The beginning of his kingdom was Babel,</i> <ref osisRef=\"Gen.10.10\">v. 10</ref>. In one way or another, by wits or by weapons, he came to power, either because he was chosen for it or because he forced his way to it. So he laid the foundations of a monarchy that was afterwards a head of gold and the terror of the mighty, and that looked likely to take in the whole world. It does not appear that he had any right to rule by birth. Either his fitness for government recommended him for election, as some think, or by power and shrewdness he advanced to the throne step by step, and perhaps without anyone noticing. See how ancient civil government is, and particularly the form of it that places sovereignty in a single person. If Nimrod and his neighbors began it, other nations soon learned to unite under one head for their common safety and welfare. And however it began, this proved so great a blessing to the world that things were thought to be going badly indeed when there <i>was no king in Israel.</i>",
+    "III. Nimrod was a great builder. He was probably the architect in the building of Babel, and there he began his kingdom. But when his plan to rule all the sons of Noah was defeated by the confusion of languages, <i>out of that land he went forth into Assyria</i> (so the margin reads it, <ref osisRef=\"Gen.10.11\">v. 11</ref>) <i>and built Nineveh,</i> and so on, so that, having built these cities, he might command them and rule over them. Observe, in Nimrod, the nature of ambition. 1. It is boundless. Much wants more, and is always crying, <i>Give, give.</i> 2. It is restless. When Nimrod had four cities under his command, he could not be content until he had four more. 3. It is expensive. Nimrod would rather bear the cost of raising cities than go without the honor of ruling them. The passion for building commonly springs from a spirit of pride. 4. It is daring, and will stop at nothing. Nimrod's name means rebellion, and this (if he did indeed abuse his power to oppress his neighbors) teaches us that those who are tyrants to men are rebels to God, and their <i>rebellion is as the sin of witchcraft.</i>"
+   ],
+   "translator": "claude-opus-5-6",
+   "model": "claude-opus-5-6"
+  },
+  {
+   "id": "1-10-3-0",
+   "section": 3,
+   "start": 0,
+   "end": 2,
+   "status": "checked",
+   "rounds": 2,
+   "attempts": 0,
+   "versions": [
+    {
+     "text": [
+      "<sup>15</sup> And Canaan became the father of Sidon his firstborn, and of Heth, <sup>16</sup> and of the Jebusite, and the Amorite, and the Girgasite, <sup>17</sup> and the Hivite, and the Arkite, and the Sinite, <sup>18</sup> and the Arvadite, and the Zemarite, and the Hamathite; and afterward the families of the Canaanites were spread abroad. <sup>19</sup> And the border of the Canaanites was from Sidon, as you come to Gerar, as far as Gaza; and as you go to Sodom, and Gomorrah, and Admah, and Zeboim, as far as Lasha. <sup>20</sup> These <i>are</i> the sons of Ham, by their families, by their languages, in their countries, <i>and</i> in their nations.",
+      "Notice here: 1. The account of Canaan's descendants, of the families and nations that came from him and of the land they possessed, is more detailed than any other in this chapter. This is because these were the nations that were to be subdued before Israel, and their land was in the course of time to become the holy land, <i>Immanuel's land</i>. God had this in view when, in the meantime, he cast the lot of that accursed race, devoted to destruction, in the very spot of ground he had chosen for his own people. Moses takes notice of this in <ref osisRef=\"Deut.32.8\">Deut. 32:8</ref>: <i>When the Most High divided to the nations their inheritance, he set the bounds of the people according to the number of the children of Israel.</i> 2. This account shows that Canaan's descendants were numerous and rich, and lived in a very pleasant place; and yet Canaan was under a curse, a divine curse, and not a curse without cause. Note, Those who are under the curse of God may still, perhaps, thrive and prosper greatly in this world; for we cannot know love or hatred, the blessing or the curse, by what is before us, but only by what is within us, <ref osisRef=\"Eccl.9.1\">Eccl. 9:1</ref>. The curse of God always works really and always terribly. But perhaps it is a secret curse, a curse on the soul, and does not work visibly; or a slow curse, and does not work immediately. Yet by it sinners are reserved for a day of wrath, and bound over to it. Canaan here has a better land than either Shem or Japheth, and yet they have a better lot, for they inherit the blessing."
+     ],
+     "explanation": "In the King James wording \"the people\" here means the nations or peoples in general. Today the singular reads as one people, easily taken as Israel, which blurs the point that God set the nations' borders with Israel in view. | \"Divided to\" is an old construction that is no longer idiomatic; \"divided among\" keeps the King James verb and reads naturally today.",
+     "model": "claude-opus-5-6"
+    },
+    {
+     "text": [
+      "<sup>15</sup> And Canaan became the father of Sidon his firstborn, and of Heth, <sup>16</sup> and of the Jebusite, and the Amorite, and the Girgasite, <sup>17</sup> and the Hivite, and the Arkite, and the Sinite, <sup>18</sup> and the Arvadite, and the Zemarite, and the Hamathite; and afterward the families of the Canaanites were spread abroad. <sup>19</sup> And the border of the Canaanites was from Sidon, as you come to Gerar, as far as Gaza; and as you go to Sodom, and Gomorrah, and Admah, and Zeboim, as far as Lasha. <sup>20</sup> These <i>are</i> the sons of Ham, by their families, by their languages, in their countries, <i>and</i> in their nations.",
+      "Notice here: 1. The account of Canaan's descendants, of the families and nations that came from him and of the land they possessed, is more detailed than any other in this chapter. This is because these were the nations that were to be subdued before Israel, and their land was in the course of time to become the holy land, <i>Immanuel's land</i>. God had this in view when, in the meantime, he cast the lot of that accursed race, devoted to destruction, in the very spot of ground he had chosen for his own people. Moses takes notice of this in <ref osisRef=\"Deut.32.8\">Deut. 32:8</ref>: <i>When the Most High divided among the nations their inheritance, he set the bounds of the peoples according to the number of the children of Israel.</i> 2. This account shows that Canaan's descendants were numerous and rich, and lived in a very pleasant place; and yet Canaan was under a curse, a divine curse, and not a curse without cause. Note, Those who are under the curse of God may still, perhaps, thrive and prosper greatly in this world; for we cannot know love or hatred, the blessing or the curse, by what is before us, but only by what is within us, <ref osisRef=\"Eccl.9.1\">Eccl. 9:1</ref>. The curse of God always works really and always terribly. But perhaps it is a secret curse, a curse on the soul, and does not work visibly; or a slow curse, and does not work immediately. Yet by it sinners are reserved for a day of wrath, and bound over to it. Canaan here has a better land than either Shem or Japheth, and yet they have a better lot, for they inherit the blessing."
+     ],
+     "explanation": "\"Works really\" is not idiomatic today. Henry means that the curse truly takes effect even when it is unseen or slow, and the wording should make that clear.",
+     "model": "claude-opus-5-6"
+    }
+   ],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [
+      {
+       "paragraph": 2,
+       "quote": "the bounds of the people according",
+       "replacement": "the bounds of the peoples according",
+       "type": "meaning",
+       "severity": "major",
+       "explanation": "In the King James wording \"the people\" here means the nations or peoples in general. Today the singular reads as one people, easily taken as Israel, which blurs the point that God set the nations' borders with Israel in view."
+      },
+      {
+       "paragraph": 2,
+       "quote": "divided to the nations their inheritance",
+       "replacement": "divided among the nations their inheritance",
+       "type": "language",
+       "severity": "minor",
+       "explanation": "\"Divided to\" is an old construction that is no longer idiomatic; \"divided among\" keeps the King James verb and reads naturally today."
+      }
+     ],
+     "summary": "A faithful and readable rendering. Both numbered points, the reasoning about the curse, the two references and all markup are kept, and \"devoted\" is rightly given as \"devoted to destruction\". Only the quotation from Deut. 32:8 needs two small corrections: \"people\" should be \"peoples\", and \"divided to\" is still old English.",
+     "score": 9,
+     "model": "claude-opus-5-6",
+     "mechanical": [],
+     "skipped": []
+    },
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [
+      {
+       "paragraph": 2,
+       "quote": "always works really and always terribly",
+       "replacement": "is always real in its working, and always terrible",
+       "type": "language",
+       "severity": "minor",
+       "explanation": "\"Works really\" is not idiomatic today. Henry means that the curse truly takes effect even when it is unseen or slow, and the wording should make that clear."
+      }
+     ],
+     "summary": "The rendering is faithful and complete. Both of Henry's numbered points, the note on outward prosperity under God's curse, the distinction between a secret and a slow curse, and the closing contrast between the better land and the better lot are all kept with their proper weight. \"Devoted\" is correctly given as \"devoted to destruction\", and the references, osisRef values, verse numbers and italics are in order. Only one phrase still reads as old English.",
+     "score": 9,
+     "model": "claude-opus-5-6",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
+   "text": [
+    "<sup>15</sup> And Canaan became the father of Sidon his firstborn, and of Heth, <sup>16</sup> and of the Jebusite, and the Amorite, and the Girgasite, <sup>17</sup> and the Hivite, and the Arkite, and the Sinite, <sup>18</sup> and the Arvadite, and the Zemarite, and the Hamathite; and afterward the families of the Canaanites were spread abroad. <sup>19</sup> And the border of the Canaanites was from Sidon, as you come to Gerar, as far as Gaza; and as you go to Sodom, and Gomorrah, and Admah, and Zeboim, as far as Lasha. <sup>20</sup> These <i>are</i> the sons of Ham, by their families, by their languages, in their countries, <i>and</i> in their nations.",
+    "Notice here: 1. The account of Canaan's descendants, of the families and nations that came from him and of the land they possessed, is more detailed than any other in this chapter. This is because these were the nations that were to be subdued before Israel, and their land was in the course of time to become the holy land, <i>Immanuel's land</i>. God had this in view when, in the meantime, he cast the lot of that accursed race, devoted to destruction, in the very spot of ground he had chosen for his own people. Moses takes notice of this in <ref osisRef=\"Deut.32.8\">Deut. 32:8</ref>: <i>When the Most High divided among the nations their inheritance, he set the bounds of the peoples according to the number of the children of Israel.</i> 2. This account shows that Canaan's descendants were numerous and rich, and lived in a very pleasant place; and yet Canaan was under a curse, a divine curse, and not a curse without cause. Note, Those who are under the curse of God may still, perhaps, thrive and prosper greatly in this world; for we cannot know love or hatred, the blessing or the curse, by what is before us, but only by what is within us, <ref osisRef=\"Eccl.9.1\">Eccl. 9:1</ref>. The curse of God is always real in its working, and always terrible. But perhaps it is a secret curse, a curse on the soul, and does not work visibly; or a slow curse, and does not work immediately. Yet by it sinners are reserved for a day of wrath, and bound over to it. Canaan here has a better land than either Shem or Japheth, and yet they have a better lot, for they inherit the blessing."
+   ],
+   "translator": "claude-opus-5-6",
+   "model": "claude-opus-5-6"
+  },
+  {
+   "id": "1-10-4-0",
+   "section": 4,
+   "start": 0,
+   "end": 6,
+   "status": "checked",
+   "rounds": 1,
+   "attempts": 0,
+   "versions": [],
+   "reviews": [
+    {
+     "argument": {
+      "premises": true,
+      "conclusions": true,
+      "evidence": true,
+      "problems": ""
+     },
+     "issues": [],
+     "summary": "The rendering is faithful and complete. Both titles of Shem, the reasoning about Eber and the Hebrews, the contrast with Ham and Canaan, the union of Gentiles and Jews in the church, and both explanations of Peleg's name are all kept with their original weight. References, osisRef values, numbering and markup are correct. Old words such as 'professors', 'entailed' and 'apostasy' are given in their proper sense, and the pointed sayings keep their force. The English is clear and natural, with long sentences sensibly divided.",
+     "score": 10,
+     "model": "claude-opus-5-6",
+     "mechanical": [],
+     "skipped": []
+    }
+   ],
+   "text": [
+    "<sup>21</sup> To Shem also, the father of all the children of Eber, the brother of Japheth the elder, even to him <i>children</i> were born. <sup>22</sup> The children of Shem: Elam, and Asshur, and Arphaxad, and Lud, and Aram. <sup>23</sup> And the children of Aram: Uz, and Hul, and Gether, and Mash. <sup>24</sup> And Arphaxad fathered Salah; and Salah fathered Eber. <sup>25</sup> And to Eber were born two sons: the name of one <i>was</i> Peleg, for in his days the earth was divided; and his brother's name <i>was</i> Joktan. <sup>26</sup> And Joktan fathered Almodad, and Sheleph, and Hazarmaveth, and Jerah, <sup>27</sup> and Hadoram, and Uzal, and Diklah, <sup>28</sup> and Obal, and Abimael, and Sheba, <sup>29</sup> and Ophir, and Havilah, and Jobab: all these <i>were</i> the sons of Joktan. <sup>30</sup> And their dwelling place was from Mesha, as you go toward Sephar, a mountain of the east. <sup>31</sup> These <i>are</i> the sons of Shem, by their families, by their languages, in their lands, by their nations. <sup>32</sup> These <i>are</i> the families of the sons of Noah, by their generations, in their nations; and by these the nations were divided on the earth after the flood.",
+    "Two things especially deserve our notice in this account of the descendants of Shem:—",
+    "I. The description of Shem, v. 21. We are given not only his name, <i>Shem,</i> which means <i>a name,</i> but also two titles to distinguish him by:—",
+    "1. He was <i>the father of all the children of Eber.</i> Eber was his great-grandson. Why, then, should Shem be called the father of all <i>Eber's</i> children, rather than of all Arphaxad's, or Salah's, and so on? Probably because Abraham and his seed, God's covenant people, not only descended from Heber but were called <i>Hebrews</i> after him: <ref osisRef=\"Gen.14.13\">ch. 14:13</ref>, <i>Abram the Hebrew.</i> Paul counted it a privilege that he was a <i>Hebrew of the Hebrews,</i> <ref osisRef=\"Phil.3.5\">Phil. 3:5</ref>. Eber himself, we may suppose, was a man outstanding for his religion in a time when people everywhere were falling away from God, and a great example of godliness to his family. And since the holy language is commonly called <i>Hebrew</i> after him, it is probable that he kept it in his family during the confusion of Babel, as a special token of God's favor to him. From him, too, those who professed the true religion were called <i>the children of Eber.</i> Now, when the inspired writer wants to give Shem a title of honor, he calls him <i>the father of the Hebrews.</i> When Moses wrote this, they were a poor, despised people, slaves in bondage in Egypt; yet, because they were God's people, it was an honor to a man to be related to them. Ham had many sons, yet he is disowned by being called <i>the father of Canaan,</i> on whose seed the <i>curse</i> was settled as an inheritance (<ref osisRef=\"Gen.9.22\">ch. 9:22</ref>). In the same way Shem, though he had many sons, is dignified with the title of <i>the father of Eber,</i> on whose seed the blessing was settled. Note, a family of saints is more truly honorable than a family of nobles: Shem's holy seed more than Ham's royal seed, Jacob's twelve patriarchs more than Ishmael's twelve princes, <ref osisRef=\"Gen.17.20\">ch. 17:20</ref>. Goodness is true greatness.",
+    "2. He was <i>the brother of Japheth the elder.</i> From this it appears that, although Shem is commonly put first, he was not Noah's firstborn; Japheth was older. But why should this also be made part of Shem's title and description, that he <i>was the brother of Japheth,</i> when it had in effect been said often before? And was he not just as much a brother to Ham? Probably this was intended to signify the union of the Gentiles with the Jews in the church. The sacred historian had mentioned it as Shem's honor that he was the father of the Hebrews. But so that Japheth's seed should not for that reason be looked on as shut out of the church forever, he reminds us here that Shem <i>was the brother of Japheth,</i> not in birth only, but in blessing; for <i>Japheth was to dwell in the tents of Shem.</i> Note, (1.) The best kind of brothers are those who are brothers by grace, and who meet in the covenant of God and in the communion of saints. (2.) When God gives out his grace, he does not go by seniority. The younger sometimes gets ahead of the elder in coming into the church; <i>so the last shall be first and the first last.</i>",
+    "II. The reason for the name of Peleg (<ref osisRef=\"Gen.10.25\">v. 25</ref>): Because <i>in his days</i> (that is, about the time of his birth, when his name was given him) <i>the earth was divided</i> among the children of men who were to inhabit it. This was either when Noah divided it by an orderly distribution, as Joshua divided the land of Canaan by lot, or when, because they refused to comply with that division, God in justice divided them by the confusion of languages. Whichever of these was the occasion, godly Heber saw reason to keep the memory of it alive in the name of his son. And our own sons may justly be called by the same name, for in our days, in another sense, the earth, the church, is most wretchedly divided."
+   ],
+   "translator": "claude-opus-5-6",
+   "model": "claude-opus-5-6"
+  }
+ ]
+}
